@@ -1,0 +1,57 @@
+{
+ "abstract": "INTRODUCTION: The near-infrared fluorophore IRDye700DX is a photosensitizer used in near-infrared photoimmunotherapy to induce targeted cancer cell death when conjugated to tumor-targeting antibodies. The dye's fluorescence can also be used for targeted cancer imaging. The present study aims to determine the in vivo tumor labeling performance of IRDye700DX compared to IRDye800CW, both conjugated to the humanized anti-carcinoembryonic antigen (CEA) antibody M5A.\nMETHODS: Two human pancreatic adenocarcinoma cell lines, BxPC-3 (CEA-high) and MIA PaCa-2 (CEA-low), were implanted subcutaneously in nude mice and received 75 μg of M5A-IRDye700DX (n = 3) or M5A-IRDye800 CW (n = 3) intravenously. Mice were imaged every 24 h for 4 d using the LI-COR Pearl Near-Infrared Small Animal Imaging System. Tumor-to-background ratios (TBRs) were calculated using mean fluorescence intensity. An orthotopic BxPC-3 model was also established. Mice received 50 μg of each conjugate (n = 4 per group) and were imaged 72 h after injection using the LI-COR Pearl and Arthrex Synergy Vision System & Exoscope.\nRESULTS: Both conjugates produced specific fluorescence labeling of subcutaneous BxPC-3 tumors, with significantly greater TBRs than MIA PaCa-2 tumors (P < 0.05). In the orthotopic model, both conjugates labeled BxPC-3 tumors with high TBRs on the Pearl system. Arthrex laparoscope imaging yielded adequate tumor-to-liver ratios for both conjugates.\nCONCLUSION: M5A-IRDye700DX provided high-contrast in vivo labeling of human pancreatic cancers, demonstrating proof-of-concept for its function in real-time tumor localization and imaging. While off-target gastrointestinal fluorescence represents an imaging limitation, the present findings support continued investigation of this agent for both imaging and therapy.",
+ "authors": [
+  "Kobayashi KJ",
+  "Amirfakhri S",
+  "Jaiswal S",
+  "Bravo J",
+  "Eddins B",
+  "Mehta S",
+  "Jitender J",
+  "Zaker J"
+ ],
+ "categories": [
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-11-29",
+ "history": [
+  {
+   "date": "2026-11-29",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43103051",
+ "importance": 0.57,
+ "key_points_ko": [],
+ "last_updated": "2026-11-29",
+ "links": {
+  "doi": "10.1016/j.jss.2026.10.046",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43103051"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-27",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Surg Res",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43103051/"
+ },
+ "summary_ko": "INTRODUCTION: The near-infrared fluorophore IRDye700DX is a photosensitizer used in near-infrared photoimmunotherapy to induce targeted cancer cell death when conjugated to tumor-targeting antibodies. The dye's fluorescence can also be used for targeted cancer imaging.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Comparison of Anti-Carcinoembryonic Antigen IRDye700 Versus IRDye800 for Labeling Pancreatic Cancer in Orthotopic Mouse Models",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

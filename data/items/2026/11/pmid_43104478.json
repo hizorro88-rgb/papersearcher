@@ -1,0 +1,57 @@
+{
+ "abstract": "BACKGROUND: Central pancreatectomy (CP) is a targeted surgical procedure that involves removal of lesions in the neck and proximal body of the pancreas that are unsuitable for enucleation due to their deep-seated location within the gland. The procedure is rarely done in most sub-Saharan African centers due to resource limitations and technical abilities.\nCASE PRESENTATION: We present a 54-year-old Black Ghanaian woman of the Akan ethnic group, who presented with a year's history of upper abdominal symptoms which was confirmed to be an adenoma of the neck of pancreas. CP was performed in a resource-limited setting with good outcome.\nCONCLUSION: Central pancreatectomy may be a safe and effective organ-preserving option for selected benign and low-grade tumors located at the neck and body of the pancreas, particularly when performed by experienced surgeons in appropriately selected patients.",
+ "authors": [
+  "Offei AK",
+  "Tsatsu S",
+  "Brown GD",
+  "Newton EO",
+  "Osei F",
+  "Appau A",
+  "Apeadu S"
+ ],
+ "categories": [
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "case",
+ "first_seen": "2026-11-29",
+ "history": [
+  {
+   "date": "2026-11-29",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43104478",
+ "importance": 0.54,
+ "key_points_ko": [],
+ "last_updated": "2026-11-29",
+ "links": {
+  "doi": "10.1186/s13256-026-06274-7",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43104478"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Case Reports"
+ ],
+ "published_at": "2026-09-07",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Med Case Rep",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43104478/"
+ },
+ "summary_ko": "BACKGROUND: Central pancreatectomy (CP) is a targeted surgical procedure that involves removal of lesions in the neck and proximal body of the pancreas that are unsuitable for enucleation due to their deep-seated location within the gland. The procedure is rarely done in most sub-Saharan African centers due to resource limitations and technical abilities.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Central pancreatectomy for neck and body tumors of the pancreas: a case report",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

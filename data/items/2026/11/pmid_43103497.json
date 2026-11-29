@@ -1,0 +1,57 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is one of the most lethal human malignancies with limited therapeutic options and poor clinical prognosis. In this study, we conducted a cell-based phenotypic screen of an in-house compound library containing clinical drugs and natural products to identify potent anti-PDAC small-molecule compounds. Trioxacarcin A (Txn-A) was identified as a promising hit compound, exhibiting nanomolar-range antiproliferative activity across multiple PDAC cell lines. Functional assays demonstrated that Txn-A suppressed clonogenic survival and triggered dose-dependent apoptosis in PK59 pancreatic cancer cells. Kinome profiling excluded broad pan-kinase inhibition as its primary mechanism of action. Furthermore, thermal proteome profiling (TPP), followed by validation using conventional cellular thermal shift (CETSA)-immunoblotting assays, revealed that Txn-A specifically stabilized keratin 18 (KRT18), which may partially account for its anti-tumor effects against PDAC. Collectively, our findings identify Trioxacarcin A as a potent cytotoxic agent against PDAC and implicate KRT18 as a putative molecular target mediating its anti-PDAC activity.",
+ "authors": [
+  "Xun Q",
+  "Ding A",
+  "Xu Y",
+  "Gu Z",
+  "Song X",
+  "Zhang F",
+  "Xiong Y",
+  "Wang Z"
+ ],
+ "categories": [
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-11-29",
+ "history": [
+  {
+   "date": "2026-11-29",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43103497",
+ "importance": 0.64,
+ "key_points_ko": [],
+ "last_updated": "2026-11-29",
+ "links": {
+  "doi": "10.1016/j.bmcl.2026.130822",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43103497"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-27",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Bioorg Med Chem Lett",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43103497/"
+ },
+ "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) is one of the most lethal human malignancies with limited therapeutic options and poor clinical prognosis. In this study, we conducted a cell-based phenotypic screen of an in-house compound library containing clinical drugs and natural products to identify potent anti-PDAC small-molecule compounds.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Identification of Trioxacarcin A as a potent anti-pancreatic adenocarcinoma agent",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

@@ -16,12 +16,97 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 635건 · 최근 30일 336건
+전체 638건 · 최근 30일 312건
 
 월별 보기: [2026-11](diagnosis/2026-11.md) · [2026-10](diagnosis/2026-10.md)
 
 ## 최근 30일
 
+<a id="nct-nct06182072"></a>
+#### [전이성 췌장관선암 환자를 대상으로 한 ProAgio 병용요법의 1/1b상 임상시험](https://clinicaltrials.gov/study/NCT06182072)
+<small>ProAgio in Pancreatic Ductal Adenocarcinoma (PDAC)</small>
+
+`임상시험` `1상` `신약·치료제` `치료 전반` `진단·조기발견` · 2023-12-26 · ClinicalTrials.gov · ProDa BioTech, LLC · 중요도 0.84
+
+**NCT06182072** · 1상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT06182072.md)
+
+이 임상시험은 이전 치료 경험이 없는 전이성 췌관선암(PDAC) 환자를 대상으로 ProAgio(프로아지오) 단독 및 gemcitabine(젬시타빈)+nab-paclitaxel(나브-파클리탁셀) 또는 atezolizumab(아테졸리주맙)과의 병용요법의 안전성과 약동학, 임상적 효과를 평가하는 1/1b상 연구입니다. 용량 증량 단계를 통해 2상 권장 용량(RP2D)과 최대 내약 용량(MTD)을 확인하고, 확장 코호트에서 병용 치료의 안전성 및 예비 효과를 검증합니다. 총 46명의 환자를 대상으로 진행되며 치료 반응 및 생존 기간을 지속적으로 평가합니다.
+
+- 전이성 췌관선암 환자 46명을 대상으로 ProAgio 단독 및 젬시타빈, 나브-파클리탁셀, 아테졸리주맙 병용 투여의 용량 증량 및 확장을 평가하는 1/1b상 임상시험입니다.
+- 주요 평가항목은 안전성, 약동학 및 객관적 반응률(ORR), 무진행 생존기간(PFS), 전체 생존기간(OS) 등입니다.
+- 이전 젬시타빈 및 나브-파클리탁셀 치료 경험이 없어야 하며, ECOG 수행능력 평가 점수 0~1점인 환자가 참여 대상입니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT06182072) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06182072)</small>
+
+---
+<a id="pmid-43099794"></a>
+#### [국소 진행성 췌장암에 대한 동시 다중 용량 증강 탄소이온 방사선 치료: 주간 확인 CT를 통한 선량학적 타당성 및 분할 간 선량 안정성 평가](https://pubmed.ncbi.nlm.nih.gov/43099794/)
+<small>Simultaneous integrated boost carbon ion radiotherapy for locally advanced pancreatic cancer: Dosimetric feasibility and interfractional dose stability on weekly verification CT</small>
+
+`논문` `관찰연구` `치료 전반` `진단·조기발견` · 2026-12-01 · PubMed · J Appl Clin Med Phys · 중요도 0.69
+
+국소 진행성 췌장암(LAPC) 환자 16명을 대상으로 탄소이온 방사선 치료(CIRT) 시 동시 다중 용량 증강(SIB) 기법의 타당성을 분석한 후향적 선량 연구입니다. 연구진은 15회에 걸쳐 종양 부위(iGTV)에 75 Gy(RBE)를 조사하는 증강 계획(SIBPD)과 기존 67.5 Gy(RBE) 치료 계획(CPD)을 비교 평가했습니다. 총 48건의 주간 확인 CT를 재계산한 결과, 증강 계획은 위장관 장기의 선량 증가를 최소화하면서 종양 표적 선량을 우수하게 높였습니다. 주간 선량 기준 초과율은 두 기법 간에 동일하게 나타나 치료 중 선량 저하가 유의하게 증가하지 않았습니다.
+
+- 국소 진행성 췌장암 환자 16명을 대상으로 15회에 걸쳐 75 Gy(RBE)를 조사하는 동시 다중 용량 증강(SIB) 탄소이온 치료의 선량학적 실현 가능성을 입증했습니다.
+- 위장관 장기의 근접 최대 선량(D2cc) 증가율은 평균 3% 미만으로 유지되어 장기 보호 기준을 충족했습니다.
+- 48건의 주간 확인 CT 분석 결과, 선량 기준 초과는 기존 계획과 증강 계획 모두 18건으로 동일하여 치료 중 유의미한 선량 저하는 관찰되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43099794/) · [DOI](https://doi.org/10.1002/acm2.70921) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13812523/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43099794)</small>
+
+---
+<a id="pmid-43105805"></a>
+#### [조기 발병 췌장암: 뚜렷한 종양 아형에 대한 근거 - 체계적 문헌고찰 및 메타분석](https://pubmed.ncbi.nlm.nih.gov/43105805/)
+<small>Early-onset pancreatic cancer: evidence for a distinct tumor subtype-a systematic review and meta-analysis</small>
+
+`논문` `종설` `진단·조기발견` `기초연구` `신약·치료제` `제약사·규제` · 2026-11-18 · PubMed · ESMO Gastrointest Oncol · 중요도 0.68
+
+55세 이하에서 발생하는 조기 발병 췌장암(EOPC)과 일반 발병 췌장암(AOPC)의 특성을 비교 분석한 체계적 문헌고찰 및 메타분석 연구입니다. 총 25개의 관찰 연구에서 조기 발병 환자 18,366명과 일반 발병 환자 295,317명의 데이터를 종합 분석했습니다. 연구 결과 조기 발병 췌장암은 남성과 흡연자에서 더 흔하게 발생했습니다. 또한 일반 발병 환자에 비해 KRAS, TP53, CDKN2A, SMAD4 등 주요 유전자 변이의 빈도가 더 낮았습니다.
+
+- 조기 발병 췌장암은 남성(교차비 1.38)과 흡연자(교차비 1.52)에서 발생 비율이 더 높았습니다.
+- 조기 발병 환자군은 일반 발병 환자군에 비해 KRAS 유전자 변이 빈도가 유의하게 낮았습니다(교차비 0.54, 95% 신뢰구간 0.46-0.65).
+- TP53, CDKN2A, SMAD4 등 주요 체세포 드라이버 유전자 변이 비율도 조기 발병 환자에서 더 낮게 보고되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43105805/) · [DOI](https://doi.org/10.1016/j.esmogo.2026.100432) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13813825/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43105805)</small>
+
+---
+<a id="pmid-43104232"></a>
+#### [ASO Author Reflections: Which Pancreatic Cancer Patients Should Undergo Staging Laparoscopy?](https://pubmed.ncbi.nlm.nih.gov/43104232/)
+`논문` `기타` `진단·조기발견` · 2026-11-27 · PubMed · Ann Surg Oncol · 중요도 0.60
+
+원문을 확인하세요.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43104232/) · [DOI](https://doi.org/10.1245/s10434-026-20928-2) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43104232)</small>
+
+---
+<a id="pmid-43099098"></a>
+#### [H&E 염색 전체 슬라이드 병리 이미지를 활용한 암종별 콜라겐 및 관련 특징의 딥러닝 기반 정량화](https://pubmed.ncbi.nlm.nih.gov/43099098/)
+<small>Deep learning-based quantification of collagen and associated features from H&amp;E-stained whole slide pathology images across cancer types</small>
+
+`논문` `관찰연구` `기초연구` `진단·조기발견` · 2026-08-14 · PubMed · Commun Med (Lond) · 중요도 0.53
+
+헤마톡실린-에오신(H&E) 염색 조직 이미지에서 직접 콜라겐을 검출하고 정량화하는 딥러닝(Deep Learning) 모델인 iQMAI가 개발되었습니다. 이 모델은 콜라겐의 강도와 섬유 형태학적 특징을 정밀하게 추출하여 암 유전체 지도(TCGA) 데이터와 비교 검증되었습니다. 췌장관선암(Pancreatic adenocarcinoma) 분석 결과, 콜라겐 섬유 두께의 증가가 환자의 더 긴 전체 생존기간(OS)과 연관되어 있었습니다.
+
+- iQMAI 딥러닝 모델은 H&E 염색 이미지에서 콜라겐 섬유의 구불거림, 길이, 두께, 상대적 각도 등 형태학적 특징을 추출했습니다.
+- 췌장암 데이터에서 콜라겐 섬유 밀도와 두께는 LRRC-15 유전자 발현 시그니처와 음의 연관성을 보였습니다.
+- 췌장암 환자군에서 콜라겐 섬유 두께가 증가할수록 더 긴 전체 생존기간(OS)을 보였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43099098/) · [DOI](https://doi.org/10.1038/s43856-026-01809-x) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13812055/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43099098)</small>
+
+---
+<a id="pmid-43105907"></a>
+#### [세포진 검사로 췌장암의 전이 가능성을 평가할 수 있는가?](https://pubmed.ncbi.nlm.nih.gov/43105907/)
+<small>Can cytology read metastatic potential in pancreatic cancer?</small>
+
+`논문` `기타` `진단·조기발견` `기초연구` `치료 전반` · 2026-10-22 · PubMed · Cytojournal · 중요도 0.50
+
+본 글은 췌장암 세포진 검사(cytology)를 통해 암의 전이 가능성(metastatic potential)을 예측할 수 있는지 논의하는 사설(Editorial)입니다. 세부 연구 방법 및 구체적인 결과 수치는 초록에 명시되지 않았습니다. 췌장암 세포의 형태학적·분자적 특성을 통한 진단적 활용 가능성을 다룹니다.
+
+- 췌장암 세포진 검사(cytology)를 통한 전이 가능성 평가 여부를 다룬 사설입니다.
+- 구체적인 임상 연구 결과나 수치는 초록에 명시되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43105907/) · [DOI](https://doi.org/10.25259/Cytojournal_86_2026) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13814044/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43105907)</small>
+
+---
 <a id="nct-nct02465060"></a>
 #### [진행성 불응성 고형암, 림프종 또는 다발성 골수종 환자를 대상으로 유전자 검사 기반 표적 치료를 평가하는 NCI-MATCH 스크리닝 임상시험](https://clinicaltrials.gov/study/NCT02465060)
 <small>Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma (The MATCH Screening Trial)</small>
@@ -40,31 +125,20 @@ search:
 
 ---
 <a id="nct-nct07961447"></a>
-#### [Nimotuzumab, Serplulimab, and Chemotherapy for Advanced Pancreatic Cancer](https://clinicaltrials.gov/study/NCT07961447)
-`임상시험` `2상` `치료 전반` `신약·치료제` `진단·조기발견` · 2026-11-27 · ClinicalTrials.gov · West China Hospital · 중요도 0.87
+#### [국소 진행성 췌장암 환자를 대상으로 한 니모투주맙, 서플루리맙 및 항암화학요법 3종 병용 임상 2상 시험](https://clinicaltrials.gov/study/NCT07961447)
+<small>Nimotuzumab, Serplulimab, and Chemotherapy for Advanced Pancreatic Cancer</small>
+
+`임상시험` `2상` `신약·치료제` `치료 전반` `진단·조기발견` · 2026-11-27 · ClinicalTrials.gov · West China Hospital · 중요도 0.87
 
 **NCT07961447** · 2상 · 모집 예정 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07961447.md)
 
-This is a prospective, multicenter, randomized, open-label, phase II clinical trial evaluating the efficacy and safety of a triplet regimen combining targeted therapy (nimotuzumab), immunotherapy (serplulimab), and chemotherapy (GnP regimen: gemcitabine plus nab-paclitaxel) versus GnP regimen alone as first-line treatment for patients with locally advanced pancreatic adenocarcinoma.
+이 임상시험은 이전 치료 경험이 없는 국소 진행성 췌관선암(LAPC) 환자를 대상으로 시행되는 무작위 배정, 공개, 다기관 2상 연구입니다. 표적치료제인 nimotuzumab(니모투주맙) 및 면역항암제 serplulimab(서플루리맙)을 기존 젬시타빈+알부민 결합 파클리탁셀(GnP) 항암화학요법과 병용하는 3종 치료법의 효과와 안전성을 평가합니다. 1차 치료로서 3종 병용요법을 GnP 단독 요법과 비교하여 효능을 검증합니다.
 
-<small>[원문](https://clinicaltrials.gov/study/NCT07961447) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07961447)</small>
+- 국소 진행성 췌관선암 환자 116명을 대상으로 진행하는 무작위 배정 2상 임상시험입니다.
+- 표적치료제 니모투주맙, 면역항암제 서플루리맙, 항암화학요법(GnP) 3종 병용의 1차 치료 효과를 검증합니다.
+- 대조군으로 GnP(젬시타빈+알부민 결합 파클리탁셀) 단독 항암화학요법과 비교 평가합니다.
 
----
-<a id="nct-nct06182072"></a>
-#### [전이성 췌장선암 환자를 위한 ProAgio 병용 1상 임상시험](https://clinicaltrials.gov/study/NCT06182072)
-<small>ProAgio in Pancreatic Ductal Adenocarcinoma (PDAC)</small>
-
-`임상시험` `1상` `신약·치료제` `치료 전반` `진단·조기발견` · 2023-12-26 · ClinicalTrials.gov · ProDa BioTech, LLC · 중요도 0.84
-
-**NCT06182072** · 1상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT06182072.md)
-
-본 임상시험은 이전에 치료받지 않은 전이성 췌장선암(PDAC) 환자를 대상으로 ProAgio를 gemcitabine(젬시타빈), nab-paclitaxel(납-패클리탁셀) 또는 atezolizumab(아테졸리주맙)과 병용하여 투여하는 공개, 1/1b상 용량 팽창·증량 연구입니다. 연구의 목적은 안전성, 약동학 및 임상적 활성을 평가하고 권장 2상 용량(RP2D)을 확정하는 것입니다. 환자들은 안전성 확인 및 예비 활성 데이터를 수집하기 위해 여러 코호트로 나누어 등록됩니다. 평가지표로는 이상반응, 객관적 반응률(ORR), 반응 지속기간, 무진행 생존기간(PFS) 및 전체 생존기간(OS)이 포함됩니다.
-
-- 목표 환자 수는 총 46명입니다.
-- ProAgio와 gemcitabine, nab-paclitaxel 및 atezolizumab의 병용 요법에 대한 안전성과 용량을 평가합니다.
-- 반응 평가는 RECIST 기준을 사용하여 2개월마다 이루어집니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT06182072) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06182072)</small>
+<small>[원문](https://clinicaltrials.gov/study/NCT07961447) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07961447)</small>
 
 ---
 <a id="pmid-43099111"></a>
@@ -82,37 +156,35 @@ This is a prospective, multicenter, randomized, open-label, phase II clinical tr
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43099111/) · [DOI](https://doi.org/10.1038/s41575-026-01281-x) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43099111)</small>
 
 ---
-<a id="pmid-43099794"></a>
-#### [국소 진행성 췌장암에 대한 동시 다중 용량 증강 탄소이온 방사선 치료: 주간 확인 CT를 통한 선량학적 타당성 및 분할 간 선량 안정성 평가](https://pubmed.ncbi.nlm.nih.gov/43099794/)
-<small>Simultaneous integrated boost carbon ion radiotherapy for locally advanced pancreatic cancer: Dosimetric feasibility and interfractional dose stability on weekly verification CT</small>
+<a id="pmid-43101045"></a>
+#### [췌장 종양의 생물학 및 결정 중심 PET/CT 검사: FDG, FAP 표적, 소마토스타틴 수용체 영상](https://pubmed.ncbi.nlm.nih.gov/43101045/)
+<small>Biology- and decision-driven PET/CT for pancreatic masses: fluorodeoxyglucose, fibroblast activation protein-targeted, and somatostatin receptor imaging</small>
 
-`논문` `관찰연구` `치료 전반` `진단·조기발견` · 2026-12-01 · PubMed · J Appl Clin Med Phys · 중요도 0.69
+`논문` `종설` `진단·조기발견` `치료 전반` · 2026-11-12 · PubMed · Front Oncol · 중요도 0.68
 
-국소 진행성 췌장암(LAPC) 환자 16명을 대상으로 탄소이온 방사선 치료(CIRT) 시 동시 다중 용량 증강(SIB) 기법의 타당성을 분석한 후향적 선량 연구입니다. 연구진은 15회에 걸쳐 종양 부위(iGTV)에 75 Gy(RBE)를 조사하는 증강 계획(SIBPD)과 기존 67.5 Gy(RBE) 치료 계획(CPD)을 비교 평가했습니다. 총 48건의 주간 확인 CT를 재계산한 결과, 증강 계획은 위장관 장기의 선량 증가를 최소화하면서 종양 표적 선량을 우수하게 높였습니다. 주간 선량 기준 초과율은 두 기법 간에 동일하게 나타나 치료 중 선량 저하가 유의하게 증가하지 않았습니다.
+이 논문은 췌관선암(PDAC) 및 췌장 신경내분비종양(pNET) 등 췌장 종양의 진단과 치료 결정에 사용되는 양전자방출단층촬영/컴퓨터단층촬영(PET/CT)의 역할을 다룬 검토 논문입니다. 표준 해부학적 영상인 CT와 자성공명영상(MRI) 외에 플루오로데옥시글루코스(FDG), 섬유아세포 활성화 단백질(FAP) 표적, 소마토스타틴 수용체(SSTR) 등 세 가지 추적자의 유용성과 한계를 분석했습니다. FDG는 당대사를 반영하여 병기 판정과 재발 확인에 유용하며, FAPI는 섬유화가 심한 췌장암의 미세 전이 발견에 잠재력을 보입니다. 연구진은 해부학적 영상 후 환자의 생물학적 특성과 임상적 질문에 맞춰 추적자를 선택하는 단계를 제안했습니다.
 
-- 국소 진행성 췌장암 환자 16명을 대상으로 15회에 걸쳐 75 Gy(RBE)를 조사하는 동시 다중 용량 증강(SIB) 탄소이온 치료의 선량학적 실현 가능성을 입증했습니다.
-- 위장관 장기의 근접 최대 선량(D2cc) 증가율은 평균 3% 미만으로 유지되어 장기 보호 기준을 충족했습니다.
-- 48건의 주간 확인 CT 분석 결과, 선량 기준 초과는 기존 계획과 증강 계획 모두 18건으로 동일하여 치료 중 유의미한 선량 저하는 관찰되지 않았습니다.
+- FDG PET/CT는 췌관선암의 당대사율을 평가하여 전이, 재발 확인, 치료 반응 평가 및 예후 예측에 유용하나 췌장염 등의 염증성 섭취로 인한 진단상 한계가 있습니다.
+- FAP 표적(FAPI) 영상은 섬유화가 심한 췌장암에서 높은 대조도를 보이며 미세 림프절, 복막, 원격 전이를 발견하는 데 도움을 줄 수 있으나 임상 증거는 아직 축적 단계입니다.
+- 소마토스타틴 수용체(SSTR) 영상은 췌장 신경내분비종양의 전신 병기 설정과 수용체 표적 치료 대상자 선정에 핵심적인 역할을 합니다.
+- PET 검사에서 추가 병변이 발견되었다고 해서 그것이 항상 치료 방침 변경이나 환자의 이득으로 이어지는 것은 아닙니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43099794/) · [DOI](https://doi.org/10.1002/acm2.70921) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43099794)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43101045/) · [DOI](https://doi.org/10.3389/fonc.2026.1947027) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13809804/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43101045)</small>
 
 ---
 <a id="pmid-43101452"></a>
-#### [Shared miRNA regulatory network at the interface of pancreatic ductal adenocarcinoma and diabetes](https://pubmed.ncbi.nlm.nih.gov/43101452/)
-`논문` `종설` `지지요법·삶의질` `진단·조기발견` · 2026-11-12 · PubMed · Front Oncol · 중요도 0.68
+#### [췌장관선암과 당뇨병의 접점에 있는 공유 miRNA 조절 네트워크](https://pubmed.ncbi.nlm.nih.gov/43101452/)
+<small>Shared miRNA regulatory network at the interface of pancreatic ductal adenocarcinoma and diabetes</small>
 
-Pancreatic ductal adenocarcinoma (PDAC) and Type 2 Diabetes Mellitus (T2DM) are diseases with well-established clinical linked, but it is a complex relationship that are poorly understood at the biological level. T2DM precedes the diagnosis of PDAC in many cases, and this suggests an underlying interactions that extends beyond its epidemiological link.
+`논문` `종설` `기초연구` `진단·조기발견` `지지요법·삶의질` · 2026-11-12 · PubMed · Front Oncol · 중요도 0.68
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43101452/) · [DOI](https://doi.org/10.3389/fonc.2026.1934820) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13809964/) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43101452)</small>
+췌장관선암(PDAC)과 제2형 당뇨병(T2DM)은 임상 연관성이 높지만 생물학적 기전은 명확히 밝혀지지 않았습니다. 본 종설 논문은 췌장 암화 과정과 대사 기능 장애를 연결하는 마이크로RNA(miRNA) 조절 네트워크를 탐구했습니다. β-세포 정체성, 인슐린/IGF 신호전달, PI3K/AKT 신호전달, 염증 리모델링 등 주요 경로에서 miRNA 이상 조절이 두 질환 모두에 영향을 미침을 확인했습니다. 이는 대사 장애와 췌장암을 연결하는 분자적 가교로서 공통 miRNA 네트워크의 중요성을 강조합니다.
 
----
-<a id="pmid-43101045"></a>
-#### [Biology- and decision-driven PET/CT for pancreatic masses: fluorodeoxyglucose, fibroblast activation protein-targeted, and somatostatin receptor imaging](https://pubmed.ncbi.nlm.nih.gov/43101045/)
-`논문` `종설` `진단·조기발견` `치료 전반` · 2026-11-12 · PubMed · Front Oncol · 중요도 0.68
+- 제2형 당뇨병(T2DM)은 췌장관선암(PDAC) 진단에 앞서 다수 발생하며, miRNA 이상 조절이 두 질환을 연결하는 기전으로 제시되었습니다.
+- β-세포 정체성, 인슐린/IGF 및 PI3K/AKT 신호전달, 염증 리모델링 등의 경로에서 공통적인 miRNA 수렴 증거가 확인되었습니다.
+- 연구 간 이질성과 바이오마커 치중 현상으로 인해 정확한 인과관계 및 발생 시점 입증에는 한계가 존재합니다.
 
-Pancreatic masses comprise diseases with divergent biology and treatment pathways, particularly pancreatic ductal adenocarcinoma and pancreatic neuroendocrine tumors. Pancreatic-protocol computed tomography and magnetic resonance imaging remain indispensable for lesion characterization, vascular mapping, and local resectability assessment.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43101045/) · [DOI](https://doi.org/10.3389/fonc.2026.1947027) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13809804/) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43101045)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43101452/) · [DOI](https://doi.org/10.3389/fonc.2026.1934820) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13809964/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43101452)</small>
 
 ---
 <a id="pmid-43099570"></a>
@@ -203,21 +275,6 @@ Pancreatic masses comprise diseases with divergent biology and treatment pathway
 - 췌장암(BxPC-3) 마우스 이식 모델에서 고용량(13.8 mg/kg) 3주 투여 시 100.2%의 종양 성장 억제율(TGI)을 기록했습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43097853/) · [DOI](https://doi.org/10.1016/j.intimp.2026.117682) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43097853)</small>
-
----
-<a id="pmid-43099098"></a>
-#### [H&E 염색 전체 슬라이드 병리 이미지를 활용한 암종별 콜라겐 및 관련 특징의 딥러닝 기반 정량화](https://pubmed.ncbi.nlm.nih.gov/43099098/)
-<small>Deep learning-based quantification of collagen and associated features from H&amp;E-stained whole slide pathology images across cancer types</small>
-
-`논문` `관찰연구` `기초연구` `진단·조기발견` · 2026-08-14 · PubMed · Commun Med (Lond) · 중요도 0.53
-
-헤마톡실린-에오신(H&E) 염색 조직 이미지에서 직접 콜라겐을 검출하고 정량화하는 딥러닝(Deep Learning) 모델인 iQMAI가 개발되었습니다. 이 모델은 콜라겐의 강도와 섬유 형태학적 특징을 정밀하게 추출하여 암 유전체 지도(TCGA) 데이터와 비교 검증되었습니다. 췌장관선암(Pancreatic adenocarcinoma) 분석 결과, 콜라겐 섬유 두께의 증가가 환자의 더 긴 전체 생존기간(OS)과 연관되어 있었습니다.
-
-- iQMAI 딥러닝 모델은 H&E 염색 이미지에서 콜라겐 섬유의 구불거림, 길이, 두께, 상대적 각도 등 형태학적 특징을 추출했습니다.
-- 췌장암 데이터에서 콜라겐 섬유 밀도와 두께는 LRRC-15 유전자 발현 시그니처와 음의 연관성을 보였습니다.
-- 췌장암 환자군에서 콜라겐 섬유 두께가 증가할수록 더 긴 전체 생존기간(OS)을 보였습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43099098/) · [DOI](https://doi.org/10.1038/s43856-026-01809-x) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43099098)</small>
 
 ---
 <a id="nct-nct07259317"></a>
@@ -2312,51 +2369,5 @@ Pancreatic masses comprise diseases with divergent biology and treatment pathway
 - 연구 설계의 차이, 천식 확인 기준의 다양성, 교란 변수 통제 미흡이 결과 불일치의 주요 요인으로 분석되었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43026779/) · [DOI](https://doi.org/10.3390/cancers18213457) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13761428/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43026779)</small>
-
----
-<a id="pmid-43026840"></a>
-#### [RAS 억제 시너지: 췌장암에서 진화하는 표적 병용 치료 전략](https://pubmed.ncbi.nlm.nih.gov/43026840/)
-<small>Synergizing Against RAS: The Evolving Landscape of Targeted Combinations in Pancreatic Cancer</small>
-
-`논문` `종설` `신약·치료제` `치료 전반` `진단·조기발견` · 2026-11-02 · PubMed · Cancers (Basel) · 중요도 0.68
-
-췌관선암(PDAC)의 90% 이상에서 종양 진행과 면역 회피를 유도하는 KRAS 변이가 나타납니다. 과거 공략이 어렵다고 여겨졌던 RAS는 돌연변이 선택적 억제제와 범-RAS(pan-RAS) 억제제 등의 개발로 치료 표적으로 발전했습니다. 전이성 췌장암에서 daraxonrasib(다락소나십)의 미국 식품의약국(FDA) 승인은 RAS 차단의 임상적 유효성을 입증했습니다. KRAS 표적 치료제와 표준 항암화학요법의 병용 요법은 고무적인 반응률을 보였으며 현재 여러 3상 임상시험이 진행되고 있습니다.
-
-- 췌관선암 환자의 90% 이상에서 종양 발생과 성장을 이끄는 활성화된 KRAS 변이가 나타납니다.
-- 전이성 췌장암에 대한 daraxonrasib(다락소나십)의 FDA 승인은 췌관선암에서 최초의 규제 당국 승인 사례입니다.
-- KRAS 표적 치료제와 표준 항암화학요법의 병용 요법이 고무적인 반응률을 보여 다수의 3상 임상시험으로 이어졌습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43026840/) · [DOI](https://doi.org/10.3390/cancers18213519) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13761501/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43026840)</small>
-
----
-<a id="doi-10.21203-rs.3.rs-10942935-v1"></a>
-#### [국소 췌장암에서 수술 전 선행 항암치료 및 수술 후 KRAS 순환 종양 DNA의 정량적 변화를 통한 조기 재발 예측](https://europepmc.org/article/PPR/PPR1366618)
-<small>Quantitative KRAS ctDNA Dynamics Predict Early Recurrence After Neoadjuvant Therapy and Surgery in Pancreatic Cancer</small>
-
-`프리프린트` `관찰연구` `진단·조기발견` `치료 전반` `수술` `신약·치료제` · 2026-11-13 · Europe PMC (preprint) · Research Square · 중요도 0.66
-
-국소 췌관선암(PDAC) 환자를 대상으로 수술 전 선행 항암치료(NAC) 및 수술 후 순환 종양 DNA(ctDNA) 내 KRAS 변이를 측정하여 미세 잔존 질환(MRD)과 조기 재발 간의 연관성을 분석한 연구입니다. 등록된 130명의 환자 중 선행 항암치료와 수술을 모두 마친 55명을 분석했습니다. 혈액 내 ctDNA 검출은 영상 검사로 재발이 확인되기 중앙값 7.6개월 전에 조기 발견되었습니다. 수술 후 KRAS ctDNA가 지속적으로 검출된 환자는 재발 위험이 유의하게 높았으며, 치료 후 ctDNA가 제거된 환자는 재발 없는 생존기간이 개선되었습니다.
-
-- ctDNA는 영상학적 검사로 재발이 확인되기 중앙값 7.6개월 전에 먼저 검출되었습니다.
-- 수술 후 KRAS ctDNA가 검출된 경우 무재발 생존기간(RFS) 악화와 독립적으로 연관되었습니다(위험비 3.30, p=0.010).
-- 선행 항암치료 및 수술 후 ctDNA가 제거된 환자는 무재발 생존기간이 유의하게 향상되었습니다(위험비 0.23, p=0.035).
-- 혈중 변이 대립유전자 빈도(mVAF)가 중앙값(0.03%)보다 높은 환자는 무재발 생존기간이 12.8개월로, 낮은 환자의 26.3개월에 비해 짧았습니다(p=0.027).
-
-<small>[원문](https://europepmc.org/article/PPR/PPR1366618) · [DOI](https://doi.org/10.21203/rs.3.rs-10942935/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-10942935/v1)</small>
-
----
-<a id="pmid-43026792"></a>
-#### [췌장암 환자 여정 전반에서의 순환 종양 DNA: 분자 프로파일링부터 동적 질환 모니터링까지](https://pubmed.ncbi.nlm.nih.gov/43026792/)
-<small>Circulating Tumor DNA Across the Patient Journey in Pancreatic Cancer: From Molecular Profiling to Dynamic Disease Monitoring</small>
-
-`논문` `종설` `진단·조기발견` `치료 전반` `수술` · 2026-10-27 · PubMed · Cancers (Basel) · 중요도 0.66
-
-이 논문은 췌관선암(PDAC) 환자의 진단, 선행치료, 수술 후 미세잔존질환(MRD) 평가, 재발 감시 및 전신 치료 중 동적 모니터링에서 순환 종양 DNA(ctDNA)의 임상적 가치와 한계를 검토한 종설(리뷰)입니다. 국소 질환에서는 혈중 배출량이 적어 진단적 민감도가 낮지만, 수술 후 ctDNA 양성은 재발 위험 증가와 일관되게 연관되어 있습니다. 전이·진행성 질환에서는 반복 측정을 통해 치료 반응과 질병 진행을 파악하는 데 유용한 정보를 제공합니다. 그러나 ctDNA 결과에 따라 치료나 감시 방식을 바꿨을 때 실제 환자의 생존율 등 치료 성적이 개선되는지에 대한 근거는 아직 부족합니다.
-
-- 수술 후 ctDNA가 양성으로 검출되는 경우 재발 위험이 높음을 일관되게 보여주나, 음성이라고 해서 잔존 질환이 없다고 확신할 수는 없습니다.
-- 추적 관찰 기간 동안 새롭게 검출되거나 수치가 상승하는 ctDNA는 영상의학적 재발 확인보다 앞서 나타날 수 있습니다.
-- 진행성 췌장암에서 연속적인 ctDNA 수치 변화는 치료 반응과 질병 진행을 평가하는 데 유용하지만, 이를 바탕으로 치료 결정을 내리는 것이 환자 예후를 향상시키는지에 대한 전향적 임상시험 근거는 아직 충분하지 않습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43026792/) · [DOI](https://doi.org/10.3390/cancers18213471) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13761749/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43026792)</small>
 
 ---

@@ -1,0 +1,57 @@
+{
+ "abstract": "BACKGROUND: Pancreatic cancer (PC) is highly aggressive, and neutrophil extracellular traps (NETs) have been implicated in its progression. This study aimed to identify NET-related candidate genes associated with PC and investigate their functional significance.\nMETHODS: Transcriptomic datasets from GEO and TCGA were integrated to identify NET-related differentially expressed genes. Machine-learning models, protein-protein interaction networks, and survival analyses were used to prioritize candidate genes. ACTB expression was evaluated using single-cell and spatial transcriptomics, immunohistochemistry (29 cancer and 27 normal tissues), and pancreatic cell lines. Single-cell comparisons were performed at the biological-sample level, with pseudobulk validation. ACTB function was assessed through overexpression and knockdown experiments and a mouse xenograft model. Serum dsDNA and blood NE/MPO mRNA levels were measured as NET-associated markers.\nRESULTS: Sixteen NET-related differentially expressed genes were identified. The optimal RF+plsRglm model achieved AUCs of 0.938, 0.877, and 0.836 in the training and two validation cohorts, respectively. ACTB emerged as a candidate hub gene and showed higher protein expression in pancreatic cancer tissues (P = 1.3 × 10-¹0). Exploratory Kaplan-Meier analysis suggested an association with survival, although continuous-expression Cox analysis was nonsignificant. In GSE212966, sample-level ACTB expression did not differ significantly between PDAC and adjacent non-tumor ductal/epithelial cells (P = 0.3095), consistent with pseudobulk analysis (FDR = 0.8898). Spatial transcriptomics revealed heterogeneous ACTB expression. ACTB overexpression promoted pancreatic cancer cell proliferation, migration, invasion, and xenograft growth, whereas knockdown suppressed malignant phenotypes in vitro. Increased serum dsDNA and blood NE/MPO mRNA levels accompanied ACTB overexpression in vivo.\nCONCLUSIONS: ACTB is a NET-related candidate gene that promotes pancreatic cancer aggressiveness. Its association with increased NET-associated markers warrants further investigation, as direct regulation of NET formation remains unproven.",
+ "authors": [
+  "Hu C",
+  "Wu B",
+  "Shen Y",
+  "Lu F"
+ ],
+ "categories": [
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-11-29",
+ "history": [
+  {
+   "date": "2026-11-29",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43105162",
+ "importance": 0.59,
+ "key_points_ko": [
+  "머신러닝 모델 분석을 통해 선별된 ACTB 단백질 발현은 정상 조직 대비 췌장암 조직에서 유의하게 높았습니다(P = 1.3 × 10-¹0).",
+  "췌장암 세포 및 생쥐 이종이식 모델에서 ACTB 과발현은 암세포 증식, 이동, 침습 및 종양 성장을 촉진한 반면 발현 억제 시 악성 표현형이 억제되었습니다.",
+  "ACTB 과발현 동물 모델에서 혈청 dsDNA 및 혈액 NE/MPO mRNA 등 호중구 세포외 덫 관련 표지자가 증가했으나 직접적인 조절 기전은 추가 연구가 필요합니다."
+ ],
+ "last_updated": "2026-11-29",
+ "links": {
+  "doi": "10.3389/fimmu.2026.1999604",
+  "nct": [],
+  "pmcid": "PMC13812363",
+  "pmid": "43105162"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-13",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Immunol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43105162/"
+ },
+ "summary_ko": "본 연구는 췌장암의 진행과 관련된 호중구 세포외 덫(NETs) 관련 유전자를 발굴하고 그 기능을 분석한 기초 연구입니다. 공공 데이터베이스 전사체 분석과 머신러닝 모델을 통해 ACTB 유전자가 핵심 후보 인자로 도출되었습니다. 면역조직화학 분석에서 ACTB 단백질 발현은 정상 조직 대비 췌장암 조직에서 유의하게 높았습니다. 세포 및 동물 실험 결과, ACTB 과발현은 췌장암 세포의 증식, 이동, 침습 및 이종이식 종양의 성장을 촉진했고 NET 관련 혈액 표지자 상승을 동반했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Integrative profiling of neutrophil extracellular trap-related genes identifies ACTB as a promoter of pancreatic cancer aggressiveness",
+ "title_ko": "호중구 세포외 덫 관련 유전자 통합 프로파일링을 통한 췌장암 악성도 촉진 인자 ACTB 규명",
+ "trial": null,
+ "type": "paper"
+}

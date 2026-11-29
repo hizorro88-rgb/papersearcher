@@ -28,7 +28,7 @@
   "TNG462를 RMC-6236, RMC-9805, mFOLFIRINOX 또는 gemcitabine(게무시타빈)/nab-paclitaxel(나브-팍리탁셀)과 병용하여 투여합니다.",
   "이전 표준 치료 이력이 있고 ECOG 수행능력 평가 점수 0~1점인 환자 183명을 모집합니다."
  ],
- "last_updated": "2026-11-28",
+ "last_updated": "2026-11-29",
  "links": {
   "doi": null,
   "nct": [
@@ -51,8 +51,8 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT06922591"
  },
- "summary_ko": "본 임상시험은 MTAP 결손 및 RAS 변이가 있는 췌장관선암(PDAC)과 비소세포폐암(NSCLC) 환자를 대상으로 경구 표적항암제 TNG462와 다른 표적치료제(RMC-6236, RMC-9805) 또는 항암화학요법(mFOLFIRINOX, 게무시타빈/나브-팍리탁셀)의 병용투여 안전성 및 초기 효과를 평가합니다. 연구는 용량 증량(1상)과 용량 확장(2상) 단계로 나누어 진행됩니다. 총 183명의 환자를 대상으로 치료 효과와 투여 용량을 조사합니다.",
- "summary_source": "llm",
+ "summary_ko": "TNG462-C102 is a Phase 1/2, open-label, multicenter study designed to determine the safety, tolerability, PK, PD, and preliminary antineoplastic activity of oral TNG462 in combination with RMC-6236, RMC-9805, mFOLFIRINOX or gemcitabine/nab-paclitaxel. The study comprises a dose escalation phase and a dose expansion phase.",
+ "summary_source": "excerpt",
  "tags": [
   "PRMT5 inhibitor",
   "RAS G12D",
@@ -101,28 +101,21 @@
   "match": {
    "biomarkers_excluded": [],
    "biomarkers_required": [
-    "KRAS_mutant",
-    "other"
+    "KRAS_mutant"
    ],
    "ecog_max": 1,
-   "key_exclusions_ko": [
-    "이전 PRMT5 또는 MAT2A 억제제 치료 이력",
-    "증상이 있는 활동성 또는 미치료 뇌전이",
-    "경구 약물 흡수 장애를 유발하는 위장관 질환",
-    "임상적으로 유의한 심혈관 질환 또는 활동성 간질환",
-    "전신 치료가 필요한 활동성 감염"
-   ],
+   "key_exclusions_ko": [],
    "max_prior_lines": null,
    "measurable_required": true,
    "min_prior_lines": 1,
-   "notes_ko": "이전 표준 치료를 받은 MTAP 결손(및 RAS 변이) 진행성 또는 전이성 췌장암 환자",
+   "notes_ko": "",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [
     "metastatic",
     "locally_advanced"
    ],
-   "source": "llm"
+   "source": "rules"
   },
   "max_age": null,
   "min_age": "18 Years",

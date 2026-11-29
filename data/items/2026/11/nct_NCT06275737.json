@@ -20,11 +20,11 @@
  "id": "nct:NCT06275737",
  "importance": 0.71,
  "key_points_ko": [
-  "절제 가능 또는 경계성 절제 가능한 국소 췌관선암 및 식도위암 환자 총 20명을 대상으로 진행하는 타당성 연구입니다.",
-  "선행 항암화학요법 기간 및 수술 전 8주, 그리고 수술 후 8주 동안 운동, 영양, 심리 지원의 삼중 재활 프로그램을 적용합니다.",
-  "월 1회 병원 방문 기능 평가, 주 3회 신체 활동(전문 트레이너 원격 지도 및 자율 운동), 주 1회 화상 간호 상담으로 관리합니다."
+  "선행 3제 항암화학요법(FOLFIRINOX 등)을 받고 수술이 예정된 국소 췌관선암 환자 20명을 대상으로 진행합니다.",
+  "영양 평가, 심리 지원, 개인 맞춤형 운동(주 3회)으로 구성된 8주간의 삼중 재활 프로그램을 수술 전후로 시행합니다.",
+  "모바일 앱 및 비디오 상담을 통해 항암 독성, 체중 변화 및 운동 이행도를 지속적으로 원격 모니터링합니다."
  ],
- "last_updated": "2026-11-28",
+ "last_updated": "2026-11-29",
  "links": {
   "doi": null,
   "nct": [
@@ -47,18 +47,18 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT06275737"
  },
- "summary_ko": "이 연구는 수술 전 선행 3제 복합 항암치료 및 수술을 받는 국소 췌관선암(PDAC) 및 식도위암 환자를 대상으로 8주간의 삼중 사전재활 프로그램의 타당성을 평가하는 다기관, 단일군 임상시험입니다. 사전재활 프로그램은 맞춤형 신체 활동(운동), 영양 평가, 심리적 지원으로 구성되며 전용 앱과 전담 간호사의 원격 모니터링을 병행합니다. 프로그램은 수술 전 선행치료 기간(8주)과 수술 후 퇴원 1주 뒤부터 8주간 진행됩니다. 이를 통해 환자의 신체 기능 유지와 항암 및 수술 치료의 순응도를 높이고자 합니다.",
+ "summary_ko": "수술 전 선행 3제 항암화학요법을 받는 국소 췌관선암(PDAC) 및 식도위암 환자를 대상으로 8주간의 삼중(영양, 심리 지원, 맞춤 신체활동) 재활 프로그램의 타당성을 평가하는 연구입니다. 모바일 앱과 비디오 상담을 활용한 원격 모니터링을 병행하여 수술 전과 수술 후 각각 8주 동안 환자의 상태를 관리합니다. 치료 순응도와 신체 기능 유지 및 개선 효과를 확인하는 것을 목표로 합니다.",
  "summary_source": "llm",
  "tags": [],
  "title": "POP-UP: a Single-arm, Two-cohort Study: an 8-week Trimodal Pre-habilitation Program for Patients With Pancreatic Ductal Adenocarcinoma and Oesogastric",
- "title_ko": "수술 전후 3제 항암치료 및 수술을 받는 국소 췌장암 및 식도위암 환자를 위한 8주 삼중 사전재활 프로그램: POP-UP 단일군 연구",
+ "title_ko": "국소 췌관선암 및 식도위암 환자를 위한 8주간의 삼중 수술 전 재활 프로그램 임상시험(POP-UP)",
  "trial": {
   "conditions": [
    "Pancreatic Ductal Adenocarcinoma",
    "Esophageal Cancer"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n- 만 18세 이상이며 조직학적 또는 세포학적으로 국소 췌관선암(절제 가능 또는 경계성 절제 가능) 또는 식도위암으로 진단된 환자\n- 수술 전 4주기(8주) 이상의 선행 3제 복합 항암화학요법(FOLFIRINOX 등) 적용 대상자로 다학제 진료를 통해 결정된 환자\n- 항암화학요법 시작 전 해당 암종에 대해 이전에 치료를 받은 적이 없는 환자\n- ECOG 수행능력(PS) 0~1점인 환자 (만 75세 이상인 경우 G8 점수 14점 이상 또는 노인종양 전문의 승인 필요)\n- CT 또는 MRI 상 측정 가능하거나 평가 가능한 병변이 1개 이상 있는 환자\n- 3제 복합 항암요법을 받을 수 있는 적절한 혈액학적 및 장기 기능 보유자\n\n제외 기준:\n- 영상 검사상 원격 전이가 확인된 환자\n- 선암(adenocarcinoma) 이외의 조직형인 환자\n- 운동을 수행하기 어려운 심혈관, 호흡기, 정신과, 근골격계 또는 신경계 질환이 있는 환자\n- 전신 상태나 동반 질환으로 인해 수술을 받을 수 없는 환자\n- 임신 중이거나 수유 중인 환자",
+  "eligibility_ko": "선정 기준: • 만 18세 이상 (75세 이상은 G8 노인 평가 14점 이상) • 조직학적 또는 세포학적으로 확진된 국소 췌관선암 또는 식도위암 • 최소 4주기(8주) 이상의 선행 3제 항암화학요법 대상자 • ECOG 수행능력 평가 0~1점 • 이전 항암 치료 경험이 없는 환자 • CT 또는 MRI로 측정/평가 가능한 병변 보유 제외 기준: • 원격 전이가 확인된 환자 • 선암 이외의 병리 조직 • 운동 수행이 금기되는 심혈관, 호흡기, 근골격계, 신경계 질환 보유자 • 전신 상태 불량으로 수술을 받지 못하는 환자 • 임신 또는 수유 중인 환자",
   "eligibility_text": "Inclusion Criteria:\n\n1. Signed and dated patient informed consent form (ICF) and willingness to comply with all study procedures and availability for the study duration,\n2. Histologically or cytologically proven, localized PDAC or OGC,\n3. Indication to a neoadjuvant treatment with triplet chemotherapy for ≥ 4 cycles (8 weeks) validated by the multidisciplinary board, Note: Patient treated for PDAC, dose reduction of oxaliplatin or irinotecan is authorized.\n4. Age \\> 18 years; If aged ≥ 75 years: G8 score must be ≥ 14 and if \\< 14 validation of oncogeriatric specialist,\n5. Eastern Cooperative Oncology Group performance status (ECOG PS) of 0-1 at the inclusion visit,\n6. No prior treatment for PDAC or OGC before starting chemotherapy (FLOT or FOLFIRINOX),\n7. At least one measurable or evaluable lesion as assessed by Computerized Tomography scan or Magnetic resonance imaging according to RECIST 1.1 and feasibility of repeated radiological assessments,\n8. Adequate hematologic and end-organ function allowing the triple combination chemotherapy protocol,\n9. Registration in a national health care system (PUMa - Protection Universelle Maladie included).\n\nExclusion Criteria:\n\n1. Evidence of metastatic disease at imaging (validated in multidisciplinary team evaluation),\n2. Histology of other than adenocarcinoma,\n3. Any medical (including cardiovascular, respiratory, psychiatric, musculoskeletal, or neurological) condition contra-indicating exercise practice,\n4. Patients with medical contraindication to surgery due to general condition or comorbidities\n5. Pregnancy or breast-feeding,\n6. Patient under a legal protection regime (guardianship, curatorship, judicial safeguard) or administrative decision or incapable of giving his/her consent,",
   "enrollment": 20,
   "has_results": false,
@@ -75,15 +75,15 @@
    "biomarkers_required": [],
    "ecog_max": 1,
    "key_exclusions_ko": [
-    "영상 검사에서 원격 전이가 확인된 경우",
-    "심혈관, 호흡기, 근골격계 질환 등으로 신체 운동이 불가능한 경우",
-    "전신 상태나 동반 질환으로 수술을 진행할 수 없는 경우",
-    "임신 또는 수유 중인 경우"
+    "원격 전이 확인",
+    "운동이 금기되는 심혈관·호흡기·근골격계·신경계 질환",
+    "동반 질환으로 인한 수술 불가",
+    "임신 또는 수유 중인 환자"
    ],
    "max_prior_lines": 0,
    "measurable_required": true,
    "min_prior_lines": 0,
-   "notes_ko": "수술 전 선행 3제 복합 항암치료(FOLFIRINOX 등) 및 수술 예정인 국소 췌장암(수술 가능 또는 경계성) 환자",
+   "notes_ko": "선행 3제 항암화학요법 후 수술이 예정되어 있고 이전 치료 경험이 없는 국소 췌관선암 환자",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [

@@ -1,0 +1,62 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) remains one of the most lethal cancers, marked by late-stage diagnosis, a dense stromal microenvironment, and the rapid emergence of chemoresistance. Gemcitabine (Gem) monotherapy offers limited survival benefits, highlighting the urgent need for novel therapeutic approaches. We developed tumor-targeted Butein-loaded PLGA nanoparticles (TP-PLGA-B) to enhance drug delivery and evaluate their synergistic effects with Gem in PDAC models. Nanoparticles were characterized by size, stability, and drug release profiles. Biological efficacy was assessed through in vitro cytotoxicity, migration, colony formation assays, and in vivo therapeutic studies in a syngeneic orthotopic PDAC mouse model. TP-PLGA-B nanoparticles (∼170 nm) demonstrated pH-sensitive drug release and selective tumor targeting. Combination therapy with TP-PLGA-B and low-dose Gem significantly reduced the IC50 by 2.5-6.2-fold compared with controls and was more synergistic than free drug combinations, inhibited EGFR, cMET, and p-STAT3 pathways, and suppressed pro-inflammatory cytokine expression. In vivo, this combination markedly decreased tumor volume, enhanced apoptosis, and extended median survival from 24 to 56 days without noticeable toxicity. Our findings support TP-PLGA-B nanoparticles as a promising strategy to enhance Gem sensitivity, reduce chemoresistance, and improve therapeutic outcomes in PDAC.",
+ "authors": [
+  "Nakka NMR",
+  "Rachamala HK",
+  "Madamsetty VS",
+  "Angom RS",
+  "Dutta SK",
+  "Wang E",
+  "Bhattacharya S",
+  "Pal K"
+ ],
+ "categories": [
+  "basic",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-11-29",
+ "history": [
+  {
+   "date": "2026-11-29",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43105595",
+ "importance": 0.54,
+ "key_points_ko": [
+  "TP-PLGA-B 나노입자와 저용량 젬시타빈 병용 시 대조군 대비 반수 억제 농도(IC50)가 2.5~6.2배 감소하여 유의한 시너지 효과를 보였습니다.",
+  "췌장암 마우스 모델에서 병용 요법은 뚜렷한 독성 없이 중앙 생존기간을 24일에서 56일로 연장했습니다.",
+  "종양 조직 내 세포자멸사(apoptosis)를 촉진하고 EGFR, cMET, p-STAT3 등 주요 신호 전달 경로를 억제했습니다."
+ ],
+ "last_updated": "2026-11-29",
+ "links": {
+  "doi": "10.1016/j.gendis.2026.102181",
+  "nct": [],
+  "pmcid": "PMC13812967",
+  "pmid": "43105595"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-04-06",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Genes Dis",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43105595/"
+ },
+ "summary_ko": "췌관선암(PDAC)의 젬시타빈(gemcitabine) 단독 요법 한계를 극복하기 위해 종양을 표적하는 부테인(Butein) 탑재 PLGA 나노입자(TP-PLGA-B)를 개발했습니다. 세포 및 동소이식 췌장암 마우스 모델을 통해 해당 나노입자와 저용량 젬시타빈의 병용 효과를 평가했습니다. 연구 결과, 병용 투여 시 암세포 증식 및 EGFR, cMET, p-STAT3 신호 경로가 억제되었고 염증성 사이토카인 발현이 감소했습니다. 동물 실험에서는 뚜렷한 독성 없이 종양 크기가 줄어들고 중앙 생존기간이 24일에서 56일로 연장되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Tumor-targeted butein-loaded PLGA nanoparticles improve gemcitabine sensitivity and prolong survival in pancreatic ductal adenocarcinoma",
+ "title_ko": "종양 표적 부테인 탑재 PLGA 나노입자를 통한 췌관선암의 젬시타빈 감수성 향상 및 생존기간 연장 연구",
+ "trial": null,
+ "type": "paper"
+}

@@ -33,8 +33,22 @@ search:
 | [췌장관선암 및 비소세포폐암 환자 대상 TNG462 병용요법의 안전성, 내약성 및 유효성 평가 1/2상 임상시험](../trials/NCT06922591.md) | 1상/2상 | 모집 중 | - |
 | [특정 RAS 변이가 있는 진행성 고형암 환자를 대상으로 한 RMC-6236 연구](../trials/NCT05379985.md) | 1상/2상 | 모집 중 | - |
 
-## 타임라인 (16)
+## 타임라인 (17)
 
+<a id="pmid-43103954"></a>
+#### [다락소나십(daraxonrasib, Rasonque): 췌장암을 위한 다중 선택적 RAS(ON) 억제제](https://pubmed.ncbi.nlm.nih.gov/43103954/)
+<small>Daraxonrasib (Rasonque): a multi-selective RAS(ON) inhibitor for pancreatic cancer</small>
+
+`논문` `종설` `신약·치료제` `치료 전반` · 2026-11-27 · PubMed · Trends Pharmacol Sci · 중요도 0.62
+
+이 논문은 췌장암 치료를 위한 다중 선택적 RAS(ON) 억제제인 daraxonrasib(다락소나십, Rasonque)을 다룬 논문입니다. 구체적인 연구 내용과 임상 데이터는 제공된 정보에 명시되지 않았습니다. 상세한 치료 결과 및 세부 기전은 본문에 명시되지 않았습니다.
+
+- daraxonrasib(다락소나십)은 췌장암을 대상으로 하는 다중 선택적 RAS(ON) 억제제입니다.
+- 구체적인 임상 수치 및 연구 결과는 제공된 텍스트에 명시되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43103954/) · [DOI](https://doi.org/10.1016/j.tips.2026.11.005) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43103954)</small>
+
+---
 <a id="pmid-43050238"></a>
 #### [치명적인 표적의 공략: 췌장암 RAS 억제제의 최신 발전](https://pubmed.ncbi.nlm.nih.gov/43050238/)
 <small>Targeting the &quot;Undruggable&quot;: Advances in RAS Inhibition for Pancreatic Cancer</small>

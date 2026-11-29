@@ -16,12 +16,79 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 408건 · 최근 30일 203건
+전체 410건 · 최근 30일 198건
 
 월별 보기: [2026-11](surgery/2026-11.md) · [2026-10](surgery/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43098952"></a>
+#### [췌장암 수술 후 단기 생존자와 장기 생존자의 종양 분자 및 전사체 특성 규명](https://pubmed.ncbi.nlm.nih.gov/43098952/)
+<small>Defining tumour molecular and transcriptomic characteristics of short-term and long-term survivors after pancreatic cancer surgery</small>
+
+`논문` `관찰연구` `수술` `기초연구` `치료 전반` · 2026-12-01 · PubMed · Clin Transl Med · 중요도 0.75
+
+췌장암 수술을 받은 환자 중 단기 생존자(1.5년 미만)와 장기 생존자(3년 초과)의 종양 조직을 전장 엑솜(WES) 및 RNA 시퀀싱으로 분석했습니다. 바로 수술을 받은 140명과 선행보조항암화학요법 후 수술을 받은 45명을 나누어 종양의 생물학적 특성을 비교했습니다. 분석 결과 바로 수술받은 장기 생존자의 종양은 클래식(classical) 아형 및 면역 세포가 풍부한 미세환경을 보인 반면, 단기 생존자는 기저양(basal-like) 아형 및 섬유화 미세환경 특성을 나타냈습니다. 또한 S100A2, S100A3, HMGA2, A2ML1 유전자의 과발현이 짧은 전체 생존기간(OS)과 연관되어 있음을 독립된 코호트에서 확인했습니다.
+
+- 바로 수술을 받은 140명(단기 생존 81명, 장기 생존 59명)과 선행항암 후 수술을 받은 45명(단기 생존 29명, 장기 생존 16명)을 비교 분석했습니다.
+- 장기 생존자는 클래식 아형과 면역 풍부 미세환경을 보였고, 단기 생존자는 기저양 아형과 섬유화 및 기질 세포 관련 유전자 발현이 높았습니다.
+- S100A2, S100A3, HMGA2, A2ML1 유전자의 높은 발현은 짧은 전체 생존기간과 유의하게 연관되어 잠재적 예후 바이오마커로 확인되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43098952/) · [DOI](https://doi.org/10.1002/ctm2.70912) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13811855/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43098952)</small>
+
+---
+<a id="nct-nct06282809"></a>
+#### [히스토트립시 기법을 활용한 췌관선암 치료에서 HistoSonics Edison™ 시스템의 안전성 평가 임상시험](https://clinicaltrials.gov/study/NCT06282809)
+<small>The HistoSonics Edison™ System for Treatment of Pancreatic Adenocarcinoma Using Histotripsy</small>
+
+`임상시험` `기타` `치료 전반` `수술` · 2024-02-28 · ClinicalTrials.gov · HistoSonics, Inc. · 중요도 0.74
+
+**NCT06282809** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT06282809.md)
+
+본 연구는 수술이 불가능한 국소 진행성(3기) 또는 전이성(4기) 췌장암 환자를 대상으로 HistoSonics Edison™ 시스템을 이용한 히스토트립시(histotripsy, 음파파쇄술) 치료의 안전성을 평가하는 단일군 임상시험입니다. 총 80명의 환자를 대상으로 시행되며 초음파 및 음파 에너지를 이용해 췌장 종양 조직을 파괴하는 방식을 시험합니다. 대상 환자는 최소 8주 이상의 항암화학요법 치료 이력이 있어야 하며, 시술 후 최대 365일까지 추적 관찰을 진행합니다.
+
+- 수술이 불가능한 3기 또는 4기 췌장암 환자 80명을 대상으로 진행되는 안전성 및 타당성 평가 연구입니다.
+- 시술 대상 췌장 종양은 가장 긴 지름이 2cm 이상이어야 하며 시술 중 1개의 종양만 치료합니다.
+- 4기 전이성 환자의 경우 전이 병변이 간 또는 폐에만 10개 이하로 제한되고 안정된 상태여야 합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT06282809) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06282809)</small>
+
+---
+<a id="nct-nct06275737"></a>
+#### [국소 췌관선암 및 식도위암 환자를 위한 8주간의 삼중 수술 전 재활 프로그램 임상시험(POP-UP)](https://clinicaltrials.gov/study/NCT06275737)
+<small>POP-UP: a Single-arm, Two-cohort Study: an 8-week Trimodal Pre-habilitation Program for Patients With Pancreatic Ductal Adenocarcinoma and Oesogastric</small>
+
+`임상시험` `기타` `지지요법·삶의질` `치료 전반` `수술` · 2024-02-23 · ClinicalTrials.gov · GERCOR - Multidisciplinary Oncology Cooperative Group · 중요도 0.71
+
+**NCT06275737** · 해당 없음 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT06275737.md)
+
+수술 전 선행 3제 항암화학요법을 받는 국소 췌관선암(PDAC) 및 식도위암 환자를 대상으로 8주간의 삼중(영양, 심리 지원, 맞춤 신체활동) 재활 프로그램의 타당성을 평가하는 연구입니다. 모바일 앱과 비디오 상담을 활용한 원격 모니터링을 병행하여 수술 전과 수술 후 각각 8주 동안 환자의 상태를 관리합니다. 치료 순응도와 신체 기능 유지 및 개선 효과를 확인하는 것을 목표로 합니다.
+
+- 선행 3제 항암화학요법(FOLFIRINOX 등)을 받고 수술이 예정된 국소 췌관선암 환자 20명을 대상으로 진행합니다.
+- 영양 평가, 심리 지원, 개인 맞춤형 운동(주 3회)으로 구성된 8주간의 삼중 재활 프로그램을 수술 전후로 시행합니다.
+- 모바일 앱 및 비디오 상담을 통해 항암 독성, 체중 변화 및 운동 이행도를 지속적으로 원격 모니터링합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT06275737) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06275737)</small>
+
+---
+<a id="pmid-43104233"></a>
+#### [Divergence of Prognostic Factors After 5-Fluorouracil- Versus Gemcitabine-Based Neoadjuvant Chemotherapy in Resected Pancreatic Ductal Adenocarcinoma](https://pubmed.ncbi.nlm.nih.gov/43104233/)
+`논문` `기타` `치료 전반` `수술` `신약·치료제` · 2026-11-27 · PubMed · Ann Surg Oncol · 중요도 0.70
+
+BACKGROUND: Prognostic factors in resected pancreatic ductal adenocarcinoma (PDAC) have diverging impact on survival across the neoadjuvant (NAT) and upfront surgery settings. However, there is a lack of evidence regarding the impact of specific NAT regimens on prognostic factors.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43104233/) · [DOI](https://doi.org/10.1245/s10434-026-20717-x) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43104233)</small>
+
+---
+<a id="pmid-43104478"></a>
+#### [Central pancreatectomy for neck and body tumors of the pancreas: a case report](https://pubmed.ncbi.nlm.nih.gov/43104478/)
+`논문` `증례` `수술` · 2026-09-07 · PubMed · J Med Case Rep · 중요도 0.54
+
+BACKGROUND: Central pancreatectomy (CP) is a targeted surgical procedure that involves removal of lesions in the neck and proximal body of the pancreas that are unsuitable for enucleation due to their deep-seated location within the gland. The procedure is rarely done in most sub-Saharan African centers due to resource limitations and technical abilities.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43104478/) · [DOI](https://doi.org/10.1186/s13256-026-06274-7) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43104478)</small>
+
+---
 <a id="nct-nct07616362"></a>
 #### [경계성 수술 가능 췌관선암 환자를 위한 유전자 서명 기반 맞춤형 선행 항암화학요법 임상시험](https://clinicaltrials.gov/study/NCT07616362)
 <small>Personalize (Signature Driven) Neoadjuvant Chemotherapy Trial for Patients With Resectable Borderline Pancreatic Ductal Adenocarcinoma.</small>
@@ -69,55 +136,6 @@ search:
 - 수술 후 지방간이 발생한 환자는 무재발 생존기간도 유의하게 짧았습니다(통합 보정 위험비 1.68).
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43097948/) · [DOI](https://doi.org/10.1016/j.jss.2026.10.060) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43097948)</small>
-
----
-<a id="pmid-43098952"></a>
-#### [췌장암 수술 후 단기 생존자와 장기 생존자의 종양 분자 및 전사체 특성 규명](https://pubmed.ncbi.nlm.nih.gov/43098952/)
-<small>Defining tumour molecular and transcriptomic characteristics of short-term and long-term survivors after pancreatic cancer surgery</small>
-
-`논문` `관찰연구` `수술` `기초연구` `치료 전반` · 2026-12-01 · PubMed · Clin Transl Med · 중요도 0.75
-
-췌장암 수술을 받은 환자 중 단기 생존자(1.5년 미만)와 장기 생존자(3년 초과)의 종양 조직을 전장 엑솜(WES) 및 RNA 시퀀싱으로 분석했습니다. 바로 수술을 받은 140명과 선행보조항암화학요법 후 수술을 받은 45명을 나누어 종양의 생물학적 특성을 비교했습니다. 분석 결과 바로 수술받은 장기 생존자의 종양은 클래식(classical) 아형 및 면역 세포가 풍부한 미세환경을 보인 반면, 단기 생존자는 기저양(basal-like) 아형 및 섬유화 미세환경 특성을 나타냈습니다. 또한 S100A2, S100A3, HMGA2, A2ML1 유전자의 과발현이 짧은 전체 생존기간(OS)과 연관되어 있음을 독립된 코호트에서 확인했습니다.
-
-- 바로 수술을 받은 140명(단기 생존 81명, 장기 생존 59명)과 선행항암 후 수술을 받은 45명(단기 생존 29명, 장기 생존 16명)을 비교 분석했습니다.
-- 장기 생존자는 클래식 아형과 면역 풍부 미세환경을 보였고, 단기 생존자는 기저양 아형과 섬유화 및 기질 세포 관련 유전자 발현이 높았습니다.
-- S100A2, S100A3, HMGA2, A2ML1 유전자의 높은 발현은 짧은 전체 생존기간과 유의하게 연관되어 잠재적 예후 바이오마커로 확인되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43098952/) · [DOI](https://doi.org/10.1002/ctm2.70912) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43098952)</small>
-
----
-<a id="nct-nct06282809"></a>
-#### [초음파 조직파쇄술(히스토트립시)을 이용한 췌장선암 치료에서 히스토소닉스 에디슨 시스템의 타당성 및 안전성 평가 임상시험](https://clinicaltrials.gov/study/NCT06282809)
-<small>The HistoSonics Edison™ System for Treatment of Pancreatic Adenocarcinoma Using Histotripsy</small>
-
-`임상시험` `기타` `치료 전반` `수술` · 2024-02-28 · ClinicalTrials.gov · HistoSonics, Inc. · 중요도 0.74
-
-**NCT06282809** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT06282809.md)
-
-수술이 불가능한 국소 진행성(3기) 또는 전이성(4기) 췌장선암 환자를 대상으로 초음파 조직파쇄술(히스토트립시, histotripsy) 의료기기인 히스토소닉스 에디슨 시스템(HistoSonics Edison™ System)의 안전성을 평가하는 전향적 단일군 탐색 임상시험입니다. 최소 8주 이상의 항암화학요법을 받은 80명의 환자를 모집합니다. 시술 후 36시간 이내에 영상 검사를 수행하고, 최장 365일까지 추적 관찰을 진행합니다.
-
-- 수술 불가능한 국소 진행성 또는 전이성 췌장선암 환자 80명을 대상으로 히스토소닉스 에디슨 시스템의 안전성을 평가하는 단일군 임상시험입니다.
-- 치료 대상 췌장 종양의 장경이 2cm 이상이어야 하며, 십이지장이나 위 등 주변 소화관 장기로부터 1.0cm 이상 떨어져 있어야 합니다.
-- 전이성(4기)인 경우 간 또는 폐 전이 병변이 10개 이하이고 안정된 상태여야 참여할 수 있습니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT06282809) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06282809)</small>
-
----
-<a id="nct-nct06275737"></a>
-#### [수술 전후 3제 항암치료 및 수술을 받는 국소 췌장암 및 식도위암 환자를 위한 8주 삼중 사전재활 프로그램: POP-UP 단일군 연구](https://clinicaltrials.gov/study/NCT06275737)
-<small>POP-UP: a Single-arm, Two-cohort Study: an 8-week Trimodal Pre-habilitation Program for Patients With Pancreatic Ductal Adenocarcinoma and Oesogastric</small>
-
-`임상시험` `기타` `지지요법·삶의질` `치료 전반` `수술` · 2024-02-23 · ClinicalTrials.gov · GERCOR - Multidisciplinary Oncology Cooperative Group · 중요도 0.71
-
-**NCT06275737** · 해당 없음 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT06275737.md)
-
-이 연구는 수술 전 선행 3제 복합 항암치료 및 수술을 받는 국소 췌관선암(PDAC) 및 식도위암 환자를 대상으로 8주간의 삼중 사전재활 프로그램의 타당성을 평가하는 다기관, 단일군 임상시험입니다. 사전재활 프로그램은 맞춤형 신체 활동(운동), 영양 평가, 심리적 지원으로 구성되며 전용 앱과 전담 간호사의 원격 모니터링을 병행합니다. 프로그램은 수술 전 선행치료 기간(8주)과 수술 후 퇴원 1주 뒤부터 8주간 진행됩니다. 이를 통해 환자의 신체 기능 유지와 항암 및 수술 치료의 순응도를 높이고자 합니다.
-
-- 절제 가능 또는 경계성 절제 가능한 국소 췌관선암 및 식도위암 환자 총 20명을 대상으로 진행하는 타당성 연구입니다.
-- 선행 항암화학요법 기간 및 수술 전 8주, 그리고 수술 후 8주 동안 운동, 영양, 심리 지원의 삼중 재활 프로그램을 적용합니다.
-- 월 1회 병원 방문 기능 평가, 주 3회 신체 활동(전문 트레이너 원격 지도 및 자율 운동), 주 1회 화상 간호 상담으로 관리합니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT06275737) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06275737)</small>
 
 ---
 <a id="pmid-43100239"></a>
@@ -2337,37 +2355,5 @@ search:
 - 외부 다기관 검증이 추가로 필요합니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/42993282/) · [DOI](https://doi.org/10.1007/s00464-026-13401-4) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42993282)</small>
-
----
-<a id="pmid-42987704"></a>
-#### [소아 및 젊은 성인의 악성 췌장 종양에서 종양적출술과 해부학적 절제술의 예후 비교](https://pubmed.ncbi.nlm.nih.gov/42987704/)
-<small>Enucleation Versus Anatomical Resection of Malignant Pancreatic Tumors in Children and Young Adults</small>
-
-`논문` `관찰연구` `수술` `치료 전반` `진단·조기발견` · 2026-11-05 · PubMed · J Surg Res · 중요도 0.75
-
-본 연구는 미국 SEER 데이터베이스를 활용하여 0세에서 39세 사이의 악성 췌장 종양 환자 1,619명을 대상으로 종양적출술(enucleation)과 해부학적 절제술(anatomical resection)의 전체생존기간(OS)을 비교했습니다. 분석 결과에서 췌관선암 환자는 제외되었습니다. 다변량 분석 결과, 저등급 악성 종양을 가진 소아 및 젊은 성인 환자에서 종양적출술은 해부학적 절제술과 비교하여 동등하거나 우수한 생존 결과를 보였습니다. 종양학적으로 적절한 조건을 갖춘 일부 환자에게 종양적출술을 치료 옵션으로 고려할 수 있습니다.
-
-- 총 1,619명(중앙연령 30세)의 소아 및 젊은 성인 췌장 종양 환자 데이터를 분석했습니다.
-- 다변량 분석에서 종양적출술을 받은 환자는 해부학적 절제술 대비 사망 위험이 감소하는 경향을 보였습니다(위험비[HR] 0.65, 95% 신뢰구간[CI] 0.40-1.06).
-- 고형 유사유두상 종양(HR 0.68, 95% CI 0.52-0.88)은 사망 위험 감소와 관련이 있었으며, 신경내분비암(HR 1.89, 95% CI 1.44-2.49)과 보조 항암화학요법(HR 3.80, 95% CI 2.68-5.40)은 높은 사망 위험과 관련이 있었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42987704/) · [DOI](https://doi.org/10.1016/j.jss.2026.10.022) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42987704)</small>
-
----
-<a id="nct-nct06069297"></a>
-#### [췌장 수술 전 사전 재활(Prehabilitation) 임상시험](https://clinicaltrials.gov/study/NCT06069297)
-<small>Prehabilitation in Pancreatic Surgery</small>
-
-`임상시험` `기타` `수술` `지지요법·삶의질` `진단·조기발견` · 2023-10-05 · ClinicalTrials.gov · IRCCS San Raffaele · 중요도 0.71
-
-**NCT06069297** · 해당 없음 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT06069297.md)
-
-이 임상시험은 수술이 가능한 국소 췌장암 또는 주유두부암(periampullary cancer) 환자 238명을 대상으로 4주간의 다중 모달 사전 재활(multimodal prehabilitation) 프로그램의 효과를 평가합니다. 환자들은 사전 재활을 받는 중재군과 받지 않는 대조군에 1:1로 무작위 배정됩니다. 연구의 목표는 수술 전후 이병률(postoperative morbidity), 기능적 및 영양적 상태, 그리고 건강 관련 삶의 질에 미치는 영향을 확인하는 것입니다. 또한 순환하는 근감소증(sarcopenia) 및 암 악액질(cancer cachexia) 생체표지자(biomarker)에 미치는 영향도 탐색합니다.
-
-- 목표 환자 수는 총 238명입니다.
-- 중재군은 4주간의 운동, 영양, 심리적 중재를 포함하는 다중 모달 사전 재활 프로그램을 받습니다.
-- 환자들은 사전 재활군과 대조군(표준 치료)에 1:1로 무작위 배정됩니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT06069297) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06069297)</small>
 
 ---

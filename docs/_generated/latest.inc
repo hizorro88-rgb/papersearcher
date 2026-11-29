@@ -1,6 +1,6 @@
-<div class="ps-stats"><div class="ps-stat"><b>1,538</b><span>누적 수집<br><small>논문·소식 926 · 임상시험 612</small></span></div><div class="ps-stat"><b>+25</b><span>오늘 신규<br><small>갱신 11건</small></span></div><div class="ps-stat"><b>32</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
+<div class="ps-stats"><div class="ps-stat"><b>1,551</b><span>누적 수집<br><small>논문·소식 939 · 임상시험 612</small></span></div><div class="ps-stat"><b>+13</b><span>오늘 신규<br><small>갱신 9건</small></span></div><div class="ps-stat"><b>32</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
 
-최근 수집일: [2026-11-28](_generated/daily/2026/11/28.md)
+최근 수집일: [2026-11-29](_generated/daily/2026/11/29.md)
 
 <a id="nct-nct07562152"></a>
 #### [전이성 췌장암 환자의 1차 치료로서 atebimetinib 및 GnP 병용 요법](https://clinicaltrials.gov/study/NCT07562152)

@@ -1,0 +1,55 @@
+{
+ "abstract": "BackgroundClinical trials are crucial in advancing novel therapeutic interventions for pancreatic cancer. Given the increased cost of modern health care, cost considerations in clinical trials are important yet remain underrepresented in the literature.MethodsA comprehensive search of ClinicalTrials.gov identified all pancreatic cancer studies including cost in the trial description or as a study outcome. Data collected included type of cost outcome, recruitment status, clinical trial phase, study population, trial type, clinical trial design component, and either interventional or non-interventional focus.ResultsAmong 4773 pancreatic cancer-focused clinical trials, cost was reported as a primary outcome in 5 (0.1%) clinical trials, a secondary outcome in 53 (1.1%) trials, and an exploratory or other outcome in 16 (0.3%) trials. Of the 74 pancreatic cancer clinical trials listing cost as an outcome, most (n = 52, 70%) were interventional, and the most common primary interventions were supportive care interventions (n = 19, 37%) or surgical procedures (n = 20, 38%). The median enrollment was 120 participants.DiscussionThe inclusion of cost in pancreatic cancer clinical trials is limited, with only 0.1% of trials including cost as a primary outcome. The paucity of available study results hinders the assessment of the ultimate impact on patients, insurance companies, and health care systems. Given the rising cost pressures in modern health care systems, the low prevalence of cost endpoints and cost-effectiveness analyses underscores the need for increased awareness and investment in this domain.",
+ "authors": [
+  "Rogers JL",
+  "Fahey AL",
+  "Bradley EM",
+  "Siddiqui MT",
+  "Idrees K",
+  "LeCompte MT"
+ ],
+ "categories": [
+  "trial"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-11-29",
+ "history": [
+  {
+   "date": "2026-11-29",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43102982",
+ "importance": 0.7,
+ "key_points_ko": [],
+ "last_updated": "2026-11-29",
+ "links": {
+  "doi": "10.1177/00031348261513880",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43102982"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-27",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Am Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43102982/"
+ },
+ "summary_ko": "BackgroundClinical trials are crucial in advancing novel therapeutic interventions for pancreatic cancer. Given the increased cost of modern health care, cost considerations in clinical trials are important yet remain underrepresented in the literature.MethodsA comprehensive search of ClinicalTrials.gov identified all pancreatic cancer studies including cost in the trial description or as a study outcome.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Cost Evaluation in Pancreatic Cancer Clinical Trials: Implications for High-Value Care",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

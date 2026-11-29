@@ -1,0 +1,59 @@
+{
+ "abstract": "BACKGROUND: Prognostic factors in resected pancreatic ductal adenocarcinoma (PDAC) have diverging impact on survival across the neoadjuvant (NAT) and upfront surgery settings. However, there is a lack of evidence regarding the impact of specific NAT regimens on prognostic factors. The purpose of this study was to analyse the divergence of prognostic factors after 5-fluorouracil (5-FU) versus gemcitabine-based NAT in resected PDAC.\nMETHODS: Patients undergoing resection after 5-FU or gemcitabine-based NAT for PDAC were identified from the Dutch Pancreatic Cancer Group Recurrence Database and institutional databases at NYU Langone Health and the Johns Hopkins Hospital (2014-2019). Overall survival (OS), calculated from initiation of NAT, was estimated using Kaplan-Meier curves. Cox-regression analyses with interaction terms between prognostic factors and NAT regimen were modelled as hazard ratios (HR) with corresponding 95% confidence intervals (CI).\nRESULTS: Overall, 694 patients were included, of whom 527 (76%) received 5-FU-based and 167 (24%) received gemcitabine-based NAT. Median OS was similar between 5-FU-based NAT patients and gemcitabine-based NAT patients (29 months vs. 24 months, p = 0.119, adjusted HR 0.65, 95% CI 0.35-1.21). Interaction analysis suggested that, for patients treated with 5-FU, hazard was attenuated for perineural invasion and increased for poor/moderate treatment response.\nCONCLUSIONS: Some clinicopathologic factors may have divergent prognostic importance across 5-FU versus gemcitabine-based NAT followed by resection. If replicated, these results may inform personalized prognostication strategies and correlative studies to understand differential treatment responses to chemotherapeutic regimens.",
+ "authors": [
+  "Javed AA",
+  "Andel PCM",
+  "Mahmud O",
+  "Fatimi AS",
+  "Habib JR",
+  "Campbell BA",
+  "Salinas CH",
+  "Cirkel GA"
+ ],
+ "categories": [
+  "treatment",
+  "surgery",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-11-29",
+ "history": [
+  {
+   "date": "2026-11-29",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43104233",
+ "importance": 0.7,
+ "key_points_ko": [],
+ "last_updated": "2026-11-29",
+ "links": {
+  "doi": "10.1245/s10434-026-20717-x",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43104233"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-27",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Ann Surg Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43104233/"
+ },
+ "summary_ko": "BACKGROUND: Prognostic factors in resected pancreatic ductal adenocarcinoma (PDAC) have diverging impact on survival across the neoadjuvant (NAT) and upfront surgery settings. However, there is a lack of evidence regarding the impact of specific NAT regimens on prognostic factors.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Divergence of Prognostic Factors After 5-Fluorouracil- Versus Gemcitabine-Based Neoadjuvant Chemotherapy in Resected Pancreatic Ductal Adenocarcinoma",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

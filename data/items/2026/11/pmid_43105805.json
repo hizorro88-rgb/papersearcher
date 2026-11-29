@@ -1,0 +1,65 @@
+{
+ "abstract": "BACKGROUND: Pancreatic ductal adenocarcinoma (PDAC) is a disease of the elderly and rarely occurs in young patients. Definitions of early-onset pancreatic cancer (EOPC) and reported risk factors vary substantially.\nPATIENTS AND METHODS: A systematic review and meta-analysis were conducted according to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses guidelines, searching MEDLINE, Embase, and Cochrane databases. Various age cut-offs were considered, and the meta-analysis was restricted to studies reporting on patients aged ≤55 years with EOPC versus older patients with average-onset pancreatic cancer (AOPC). The primary outcomes were clinical and molecular characteristics of EOPC. Secondary endpoints were other reported factors. Random-effects models with restricted maximum likelihood variance estimation and Hartung-Knapp-Sidik-Jonkman inference were applied. Risk of bias was assessed using Risk of Bias in Nonrandomized Studies of Exposure and level of evidence was evaluated on the basis of the Grading of Recommendations Assessment, Development and Evaluation approach.\nRESULTS: Of 3392 abstracts, 39 studies were included in the systematic review, of which 25 observational case-control studies were included in the meta-analysis, with a total of 18 366 patients with EOPC and 295 317 patients with AOPC. The median number of subjects with EOPC per study was 84. EOPC was more common among males [odds ratio (OR) = 1.38, 95% confidence interval [CI] 1.20-1.58] and smokers (OR = 1.52, 95% CI 1.23-1.89). Lower prevalences of somatic driver mutations in the KRas proto-oncogene, GTPase (KRAS), tumor protein p53 (TP53), cyclin dependent kinase inhibitor 2A (CDKN2A), and SMAD family member 4 (SMAD4) genes were reported in EOPC, with an OR of 0.54 for KRAS mutation in EOPC versus AOPC (95% CI 0.46-0.65). Other reported factors included overall survival, alcohol consumption, obesity, diabetes, mutations in the BRCA1 DNA repair associated (BRCA1) or BRCA2 DNA repair associated (BRCA2) genes, family history of PDAC, and pancreatitis. However, varying definitions precluded meta-analysis of effect estimates. Certainty of evidence was low to moderate for most outcome parameters.\nCONCLUSIONS: Male sex and smoking, as well as lower prevalence of KRAS mutation, are associated with EOPC. Most included studies were observational with small EOPC sample sizes and at high risk of bias. Substantial heterogeneity in exposure definitions, age cut-offs, and outcomes was noted. International efforts to standardize definitions are urgently required.",
+ "authors": [
+  "Stauffer MF",
+  "Narbekovas K",
+  "Kuemmerli C",
+  "Pedarnig L",
+  "Hampe LZ",
+  "Strobel O",
+  "O'Reilly EM",
+  "Rimassa L"
+ ],
+ "categories": [
+  "diagnosis",
+  "basic",
+  "drug",
+  "industry"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-11-29",
+ "history": [
+  {
+   "date": "2026-11-29",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43105805",
+ "importance": 0.68,
+ "key_points_ko": [
+  "조기 발병 췌장암은 남성(교차비 1.38)과 흡연자(교차비 1.52)에서 발생 비율이 더 높았습니다.",
+  "조기 발병 환자군은 일반 발병 환자군에 비해 KRAS 유전자 변이 빈도가 유의하게 낮았습니다(교차비 0.54, 95% 신뢰구간 0.46-0.65).",
+  "TP53, CDKN2A, SMAD4 등 주요 체세포 드라이버 유전자 변이 비율도 조기 발병 환자에서 더 낮게 보고되었습니다."
+ ],
+ "last_updated": "2026-11-29",
+ "links": {
+  "doi": "10.1016/j.esmogo.2026.100432",
+  "nct": [],
+  "pmcid": "PMC13813825",
+  "pmid": "43105805"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-11-18",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "ESMO Gastrointest Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43105805/"
+ },
+ "summary_ko": "55세 이하에서 발생하는 조기 발병 췌장암(EOPC)과 일반 발병 췌장암(AOPC)의 특성을 비교 분석한 체계적 문헌고찰 및 메타분석 연구입니다. 총 25개의 관찰 연구에서 조기 발병 환자 18,366명과 일반 발병 환자 295,317명의 데이터를 종합 분석했습니다. 연구 결과 조기 발병 췌장암은 남성과 흡연자에서 더 흔하게 발생했습니다. 또한 일반 발병 환자에 비해 KRAS, TP53, CDKN2A, SMAD4 등 주요 유전자 변이의 빈도가 더 낮았습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Early-onset pancreatic cancer: evidence for a distinct tumor subtype-a systematic review and meta-analysis",
+ "title_ko": "조기 발병 췌장암: 뚜렷한 종양 아형에 대한 근거 - 체계적 문헌고찰 및 메타분석",
+ "trial": null,
+ "type": "paper"
+}

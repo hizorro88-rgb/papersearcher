@@ -16,12 +16,43 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 239건 · 최근 30일 117건
+전체 240건 · 최근 30일 112건
 
 월별 보기: [2026-11](supportive/2026-11.md) · [2026-10](supportive/2026-10.md)
 
 ## 최근 30일
 
+<a id="nct-nct06275737"></a>
+#### [국소 췌관선암 및 식도위암 환자를 위한 8주간의 삼중 수술 전 재활 프로그램 임상시험(POP-UP)](https://clinicaltrials.gov/study/NCT06275737)
+<small>POP-UP: a Single-arm, Two-cohort Study: an 8-week Trimodal Pre-habilitation Program for Patients With Pancreatic Ductal Adenocarcinoma and Oesogastric</small>
+
+`임상시험` `기타` `지지요법·삶의질` `치료 전반` `수술` · 2024-02-23 · ClinicalTrials.gov · GERCOR - Multidisciplinary Oncology Cooperative Group · 중요도 0.71
+
+**NCT06275737** · 해당 없음 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT06275737.md)
+
+수술 전 선행 3제 항암화학요법을 받는 국소 췌관선암(PDAC) 및 식도위암 환자를 대상으로 8주간의 삼중(영양, 심리 지원, 맞춤 신체활동) 재활 프로그램의 타당성을 평가하는 연구입니다. 모바일 앱과 비디오 상담을 활용한 원격 모니터링을 병행하여 수술 전과 수술 후 각각 8주 동안 환자의 상태를 관리합니다. 치료 순응도와 신체 기능 유지 및 개선 효과를 확인하는 것을 목표로 합니다.
+
+- 선행 3제 항암화학요법(FOLFIRINOX 등)을 받고 수술이 예정된 국소 췌관선암 환자 20명을 대상으로 진행합니다.
+- 영양 평가, 심리 지원, 개인 맞춤형 운동(주 3회)으로 구성된 8주간의 삼중 재활 프로그램을 수술 전후로 시행합니다.
+- 모바일 앱 및 비디오 상담을 통해 항암 독성, 체중 변화 및 운동 이행도를 지속적으로 원격 모니터링합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT06275737) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06275737)</small>
+
+---
+<a id="pmid-43104234"></a>
+#### [ASO 저자의 성찰: 가이드라인에 따른 췌장암 치료 수용에서 사회적 박탈과 농촌 지역성이 미치는 영향 규명](https://pubmed.ncbi.nlm.nih.gov/43104234/)
+<small>ASO Author Reflections: Uncovering the Role of Social Deprivation and Rurality in Receipt of Guideline Concordant Pancreatic Cancer Care</small>
+
+`논문` `기타` `치료 전반` `지지요법·삶의질` · 2026-11-27 · PubMed · Ann Surg Oncol · 중요도 0.60
+
+본 논문은 췌장암 환자가 가이드라인에 부합하는 표준 치료를 받는 과정에서 사회적 박탈(social deprivation)과 농촌 지역 거주(rurality)가 미치는 영향을 다룬 논문입니다. 거주 지역 및 사회경제적 요인에 따른 췌장암 치료 격차를 분석하고 고찰했습니다. 구체적인 환자 수나 분석 수치는 제공된 텍스트에 명시되지 않았습니다.
+
+- 사회경제적 박탈 수준과 농촌 지역 거주 여부가 가이드라인 준수 췌장암 치료 수용에 미치는 역할을 다루었습니다.
+- 세부적인 연구 결과 및 구체적인 수치는 초록에 명시되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43104234/) · [DOI](https://doi.org/10.1245/s10434-026-20976-8) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43104234)</small>
+
+---
 <a id="pmid-43097948"></a>
 #### [췌관선암 절제술 후 새로 발생한 지방간과 생존율 저하의 연관성](https://pubmed.ncbi.nlm.nih.gov/43097948/)
 <small>Postoperative De Novo Hepatic Steatosis Is Associated With Worse Survival After PDAC Resection</small>
@@ -37,30 +68,19 @@ search:
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43097948/) · [DOI](https://doi.org/10.1016/j.jss.2026.10.060) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43097948)</small>
 
 ---
-<a id="nct-nct06275737"></a>
-#### [수술 전후 3제 항암치료 및 수술을 받는 국소 췌장암 및 식도위암 환자를 위한 8주 삼중 사전재활 프로그램: POP-UP 단일군 연구](https://clinicaltrials.gov/study/NCT06275737)
-<small>POP-UP: a Single-arm, Two-cohort Study: an 8-week Trimodal Pre-habilitation Program for Patients With Pancreatic Ductal Adenocarcinoma and Oesogastric</small>
-
-`임상시험` `기타` `지지요법·삶의질` `치료 전반` `수술` · 2024-02-23 · ClinicalTrials.gov · GERCOR - Multidisciplinary Oncology Cooperative Group · 중요도 0.71
-
-**NCT06275737** · 해당 없음 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT06275737.md)
-
-이 연구는 수술 전 선행 3제 복합 항암치료 및 수술을 받는 국소 췌관선암(PDAC) 및 식도위암 환자를 대상으로 8주간의 삼중 사전재활 프로그램의 타당성을 평가하는 다기관, 단일군 임상시험입니다. 사전재활 프로그램은 맞춤형 신체 활동(운동), 영양 평가, 심리적 지원으로 구성되며 전용 앱과 전담 간호사의 원격 모니터링을 병행합니다. 프로그램은 수술 전 선행치료 기간(8주)과 수술 후 퇴원 1주 뒤부터 8주간 진행됩니다. 이를 통해 환자의 신체 기능 유지와 항암 및 수술 치료의 순응도를 높이고자 합니다.
-
-- 절제 가능 또는 경계성 절제 가능한 국소 췌관선암 및 식도위암 환자 총 20명을 대상으로 진행하는 타당성 연구입니다.
-- 선행 항암화학요법 기간 및 수술 전 8주, 그리고 수술 후 8주 동안 운동, 영양, 심리 지원의 삼중 재활 프로그램을 적용합니다.
-- 월 1회 병원 방문 기능 평가, 주 3회 신체 활동(전문 트레이너 원격 지도 및 자율 운동), 주 1회 화상 간호 상담으로 관리합니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT06275737) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06275737)</small>
-
----
 <a id="pmid-43101452"></a>
-#### [Shared miRNA regulatory network at the interface of pancreatic ductal adenocarcinoma and diabetes](https://pubmed.ncbi.nlm.nih.gov/43101452/)
-`논문` `종설` `지지요법·삶의질` `진단·조기발견` · 2026-11-12 · PubMed · Front Oncol · 중요도 0.68
+#### [췌장관선암과 당뇨병의 접점에 있는 공유 miRNA 조절 네트워크](https://pubmed.ncbi.nlm.nih.gov/43101452/)
+<small>Shared miRNA regulatory network at the interface of pancreatic ductal adenocarcinoma and diabetes</small>
 
-Pancreatic ductal adenocarcinoma (PDAC) and Type 2 Diabetes Mellitus (T2DM) are diseases with well-established clinical linked, but it is a complex relationship that are poorly understood at the biological level. T2DM precedes the diagnosis of PDAC in many cases, and this suggests an underlying interactions that extends beyond its epidemiological link.
+`논문` `종설` `기초연구` `진단·조기발견` `지지요법·삶의질` · 2026-11-12 · PubMed · Front Oncol · 중요도 0.68
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43101452/) · [DOI](https://doi.org/10.3389/fonc.2026.1934820) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13809964/) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43101452)</small>
+췌장관선암(PDAC)과 제2형 당뇨병(T2DM)은 임상 연관성이 높지만 생물학적 기전은 명확히 밝혀지지 않았습니다. 본 종설 논문은 췌장 암화 과정과 대사 기능 장애를 연결하는 마이크로RNA(miRNA) 조절 네트워크를 탐구했습니다. β-세포 정체성, 인슐린/IGF 신호전달, PI3K/AKT 신호전달, 염증 리모델링 등 주요 경로에서 miRNA 이상 조절이 두 질환 모두에 영향을 미침을 확인했습니다. 이는 대사 장애와 췌장암을 연결하는 분자적 가교로서 공통 miRNA 네트워크의 중요성을 강조합니다.
+
+- 제2형 당뇨병(T2DM)은 췌장관선암(PDAC) 진단에 앞서 다수 발생하며, miRNA 이상 조절이 두 질환을 연결하는 기전으로 제시되었습니다.
+- β-세포 정체성, 인슐린/IGF 및 PI3K/AKT 신호전달, 염증 리모델링 등의 경로에서 공통적인 miRNA 수렴 증거가 확인되었습니다.
+- 연구 간 이질성과 바이오마커 치중 현상으로 인해 정확한 인과관계 및 발생 시점 입증에는 한계가 존재합니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43101452/) · [DOI](https://doi.org/10.3389/fonc.2026.1934820) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13809964/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43101452)</small>
 
 ---
 <a id="nct-nct07494994"></a>
@@ -1754,99 +1774,5 @@ Pancreatic ductal adenocarcinoma (PDAC) and Type 2 Diabetes Mellitus (T2DM) are 
 - 환자는 총췌장절제술과 mFOLFIRINOX 보조항암치료를 받았으며, 피부 병변은 수술 후 첫 주 안에 사라졌습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/42958068/) · [DOI](https://doi.org/10.1186/s12876-026-05174-w) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13718008/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42958068)</small>
-
----
-<a id="nct-nct07895498"></a>
-#### [췌장암 환자에서 daraxonrasib(다락소나십) 유발 피부 독성에 대한 ivermectin(이베르멕틴) 병용 표준 예방 치료의 효과 연구](https://clinicaltrials.gov/study/NCT07895498)
-<small>A Study of Standard of Care Drugs With or Without Ivermectin for Daraxonrasib-Induced Skin Toxicity in People With Pancreatic Cancer</small>
-
-`임상시험` `2상` `신약·치료제` `지지요법·삶의질` · 2026-10-26 · ClinicalTrials.gov · Memorial Sloan Kettering Cancer Center · 중요도 0.90
-
-**NCT07895498** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07895498.md)
-
-본 연구는 daraxonrasib(다락소나십) 치료로 발생하는 피부 부작용(피부 독성)을 완화하기 위해 ivermectin(이베르멕틴)과 표준 예방 치료(SOCP)의 병용 효과를 평가하는 2상 임상시험입니다. 진행성 췌장관선암 환자를 대상으로 ivermectin과 표준 예방 치료 병용군을 표준 예방 치료 단독군과 비교합니다. 연구진은 설문 조사를 통해 치료법이 환자의 삶의 질에 미치는 영향도 함께 측정합니다.
-
-- daraxonrasib(다락소나십) 치료로 인한 피부 독성 예방 및 완화를 위해 ivermectin(이베르멕틴) 병용요법의 효과를 평가하는 2상 임상시험입니다.
-- 진행성 췌장관선암 환자 총 122명을 대상으로 표준 예방 치료 단독군과 비교합니다.
-- 치료에 따른 부작용 완화 정도와 함께 환자의 삶의 질 평가를 수행합니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07895498) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07895498)</small>
-
----
-<a id="pmid-42934316"></a>
-#### [사망에 임박한 진행성 췌장암 남녀 환자의 신체 이미지 고통 - MISTRAL 임상시험 사후 분석](https://pubmed.ncbi.nlm.nih.gov/42934316/)
-<small>Body image distress in women and men with advanced pancreatic cancer approaching death - post-hoc analyses from the MISTRAL-trial</small>
-
-`논문` `무작위` `지지요법·삶의질` · 2026-10-27 · PubMed · Support Care Cancer · 중요도 0.86
-
-본 연구는 진행성 췌장암 환자가 사망에 임박함에 따라 신체 이미지 고통과 체중 관련 걱정이 어떻게 변화하는지 및 성별 차이를 조사한 MISTRAL 임상시험의 사후 분석입니다. MISTRAL 임상시험에 참여한 환자 125명(여성 64명, 51.2%)의 EORTC QLQ-PAN-26 설문 데이터를 바탕으로 사망 전 1개월부터 6개월까지의 변화를 분석했습니다. 분석 결과, 사망 전 6개월 동안 신체 이미지 고통과 체중 관련 걱정이 모두 유의하게 증가했습니다. 남녀 간 변화 속도의 통계적 차이는 없었으나, 사망에 가까워질수록 여성은 신체 이미지 고통을, 남성은 체중 걱정을 더 크게 보고하는 경향을 보였습니다.
-
-- 총 125명의 진행성 췌장암 환자(여성 51.2%)를 대상으로 사망 전 1개월에서 6개월까지의 신체 변화 고통을 분석했습니다.
-- 사망 전 6개월 동안 신체 이미지 고통(β = 3.54, 95% CI: 1.67-5.41)과 체중 걱정(β = 2.98, 95% CI: 0.53-5.44)이 유의하게 증가했습니다.
-- 변화 속도에서 남녀 간 통계적으로 유의한 차이는 없었으나, 여성은 신체 이미지 고통을, 남성은 체중 걱정을 더 크게 호소하는 경향을 보였습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42934316/) · [DOI](https://doi.org/10.1007/s00520-026-11420-4) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13710564/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42934316)</small>
-
----
-<a id="pmid-42946425"></a>
-#### [췌장암 환자의 사회인구학적 특성, 진단 시 병기 및 치료 접근성의 지역적 차이](https://pubmed.ncbi.nlm.nih.gov/42946425/)
-<small>Regional Differences in Sociodemographic Characteristics, Stage at Diagnosis, and Access to Care Among Patients With Pancreatic Cancer</small>
-
-`논문` `관찰연구` `지지요법·삶의질` `진단·조기발견` · 2026-11-01 · PubMed · Anticancer Res · 중요도 0.75
-
-미국 국립암데이터베이스(NCDB)를 활용하여 2004년부터 2020년 사이에 췌장암으로 진단받은 환자 417,942명을 대상으로 지역별 격차를 분석한 연구입니다. 환자들을 미국 6개 지역으로 나누어 인구통계학적 특성, 소득 수준, 보험 상태, 진단 병기 및 치료를 위해 이동한 거리를 비교했습니다. 모든 지역에서 4기 췌장암 진단 비율이 약 절반으로 가장 높았으나, 인종 분포, 저소득 가구 비율, 무보험률 및 치료를 위한 이동 거리에서 뚜렷한 지역적 차이가 관찰되었습니다. 연구진은 이러한 결과가 전문적인 췌장암 치료에 대한 공평한 접근성을 개선하기 위한 기초 자료를 제공한다고 결론지었습니다.
-
-- 총 417,942명의 췌장암 환자를 분석했으며, 평균 연령은 69.0세였고 남성이 50.9%였습니다.
-- 모든 지역에서 진단 시 4기(Stage IV) 질환의 비율이 가장 높았으며, 전체 환자의 약 절반에 해당했습니다.
-- 치료를 위한 평균 이동 거리는 로키산맥(Mountain) 지역이 62.7마일로 가장 길었고, 북동부(Northeast) 지역이 26.8마일로 가장 짧았습니다.
-- 저소득 가구 비율은 남서부(82.0%)에서 가장 높고 북동부(50.7%)에서 가장 낮았으며, 무보험 비율도 남서부(5.3%)에서 가장 높았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42946425/) · [DOI](https://doi.org/10.21873/anticanres.18446) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42946425)</small>
-
----
-<a id="pmid-42938881"></a>
-#### [간담췌 악성종양에서의 액체 생검: 현재 근거와 수술 임상에서의 시사점](https://pubmed.ncbi.nlm.nih.gov/42938881/)
-<small>Liquid Biopsy in Hepatobiliary and Pancreatic Malignancies: Current Evidence and Implications for Surgical Practice</small>
-
-`논문` `종설` `진단·조기발견` `치료 전반` `기초연구` `지지요법·삶의질` · 2026-10-16 · PubMed · Cancers (Basel) · 중요도 0.62
-
-이 문헌은 순환 종양 DNA(ctDNA), 순환 종양 세포(CTC), 세포외 소포체(EV) 분석을 통한 간담췌 악성종양의 액체 생검(liquid biopsy) 적용 가능성을 다룬 서사적 고찰(narrative review)입니다. 수술 전 예후 평가, 수술 후 미세 잔존 질환 탐지, 재발 모니터링, 치료 조정에 초점을 맞추었습니다. 특히 ctDNA는 수술 전후 예후와 불리한 종양학적 결과, 특히 수술 후 재발 간의 연관성이 입증되었습니다. 그러나 현재의 근거는 주로 관찰 연구에 기반하며, 임상적 유용성을 확립하기 위해서는 표준화된 방법론과 전향적 중재 임상시험이 필요합니다.
-
-- 액체 생검은 순환 종양 DNA(ctDNA), 순환 종양 세포(CTC), 세포외 소포체(EV)를 분석하여 종양 생물학에 대한 정보를 제공합니다.
-- 췌장관선암(pancreatic ductal adenocarcinoma) 등을 포함한 연구에서 ctDNA 검출은 수술 후 재발 등 불리한 결과와 연관성을 보였습니다.
-- 생물학적 절제 가능성 개념이나 ctDNA 기반 치료 수정은 아직 전향적으로 검증되지 않았으며 임상적 이점이 입증되지 않았습니다.
-- 현재 액체 생검은 표준 치료 결정 인자가 아닌 유망한 연구용 예후 도구로 간주되어야 합니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42938881/) · [DOI](https://doi.org/10.3390/cancers18203349) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13702558/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42938881)</small>
-
----
-<a id="pmid-42941397"></a>
-#### [간담췌암에서의 PG-SGA, GLIM, CONUT: 서로 다른 임상적 질문을 위한 상호 보완적 도구](https://pubmed.ncbi.nlm.nih.gov/42941397/)
-<small>PG-SGA, GLIM, and CONUT in Hepatopancreatobiliary Cancer: Complementary Tools for Different Clinical Questions</small>
-
-`논문` `종설` `지지요법·삶의질` `치료 전반` · 2026-10-13 · PubMed · J Clin Med · 중요도 0.62
-
-이 논문은 간담췌암(hepatopancreatobiliary cancer) 환자에서 영양 상태 평가를 위해 사용되는 세 가지 도구인 PG-SGA, GLIM, CONUT의 특성과 증거를 비교 분석한 서사적 문헌고찰(narrative review)입니다. 환자-생성 주관적 영양평가(PG-SGA)는 영양 증상 파악과 중재에 유용하고, 영양부족 글로벌 리더십 이니셔티브(GLIM) 프레임워크는 진단 및 심각도 평가를 제공하며, 통제된 영양 상태(CONUT) 점수는 혈액 검사로 예후를 예측하는 데 적합합니다. 세 도구는 서로 상호 교환해서 쓸 수 없으며, 임상적 질문과 자원에 따라 보완적으로 활용해야 합니다.
-
-- 동일한 환자군에 적용했을 때 세 도구는 서로 다른 유병률을 보이며 서로 다른 환자들을 영양 불량으로 분류합니다.
-- PG-SGA는 가장 많은 환자를 영양 불량으로 분류하며 영양 영향 증상을 기록하고 중재를 유도하는 유일한 도구입니다.
-- CONUT 점수는 세 가지 정기 혈액 검사 값으로 계산되어 자원이 가장 적게 들며 예후 예측과 연관이 있습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42941397/) · [DOI](https://doi.org/10.3390/jcm15207883) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13706593/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42941397)</small>
-
----
-<a id="pmid-42948302"></a>
-#### [췌관내 유두상 점액 종양의 확진을 위한 eyeMAX 및 ERCP 활용 생검 병용: 증례 보고](https://pubmed.ncbi.nlm.nih.gov/42948302/)
-<small>A combination of biopsy using eyeMAX and ERCP for the definitive diagnosis of intraductal papillary mucinous neoplasm: A case report</small>
-
-`논문` `증례` `진단·조기발견` `치료 전반` `제약사·규제` `지지요법·삶의질` · 2026-10-09 · PubMed · Exp Ther Med · 중요도 0.49
-
-췌장암 전구 병변인 췌관내 유두상 점액 종양(IPMN) 의심 환자에게 eyeMAX를 활용한 내시경 역행 췌담관 조영술(ERCP) 기반 생검을 시행한 증례입니다. 환자는 수술 위험성에 대한 우려로 수술적 치료를 거부했으나, eyeMAX ERCP를 통해 주췌관(MPD) 내부의 유두상 돌기를 직접 관찰하고 조직 생검을 진행했습니다. 병리 검사 결과 악성도가 낮은 저등급 이형성증으로 확인되어 수술 대신 추적 관찰을 결정했습니다.
-
-- eyeMAX를 사용한 ERCP로 주췌관 내부 병변을 직접 관찰하고 4개의 조직을 채취하여 생검을 시행했습니다.
-- 병리 조직 검사 결과 저등급 이형성증(low-grade dysplasia)으로 확인되어 수술을 피하고 추적 관찰 치료 계획을 수립했습니다.
-- 추적 관찰 동안 환자는 황달, 췌장염, 복통 등의 증상 없이 양호한 상태를 유지했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42948302/) · [DOI](https://doi.org/10.3892/etm.2026.13332) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13712098/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42948302)</small>
 
 ---
