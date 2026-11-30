@@ -16,12 +16,21 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 56건 · 최근 30일 29건
+전체 57건 · 최근 30일 29건
 
 월별 보기: [2026-11](industry/2026-11.md) · [2026-10](industry/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43106688"></a>
+#### [Association of Pre-Diagnosis Vigorous-Intensity Physical Activity With Survival in Pancreatic Cancer: A Nationwide Cohort Study With Metabolic Prognostic Markers](https://pubmed.ncbi.nlm.nih.gov/43106688/)
+`논문` `관찰연구` `치료 전반` `진단·조기발견` `제약사·규제` · 2026-12-01 · PubMed · Cancer Rep (Hoboken) · 중요도 0.77
+
+OBJECTIVE: Pancreatic cancer is characterized by poor survival, and evidence regarding modifiable lifestyle factors associated with mortality remains limited. This study investigated the association between physical activity intensity and all-cause mortality in a propensity score-matched cohort including patients with pancreatic cancer and non-cancer controls, and examined metabolic and comorbidity-related indicators of mortality.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43106688/) · [DOI](https://doi.org/10.1002/cnr2.70777) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43106688)</small>
+
+---
 <a id="pmid-43105805"></a>
 #### [조기 발병 췌장암: 뚜렷한 종양 아형에 대한 근거 - 체계적 문헌고찰 및 메타분석](https://pubmed.ncbi.nlm.nih.gov/43105805/)
 <small>Early-onset pancreatic cancer: evidence for a distinct tumor subtype-a systematic review and meta-analysis</small>
@@ -451,21 +460,5 @@ Revolution Medicines가 개발한 경구용 다중선택적 비공유 결합 RAS
 - 정확도 역시 기존 PET/CT 65.6%에서 지연 PET/MR 90.5%로 향상되었습니다(P<0.001).
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/42972535/) · [DOI](https://doi.org/10.1186/s12880-026-02641-4) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13729658/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42972535)</small>
-
----
-<a id="pmid-42956271"></a>
-#### [국소 진행성 또는 전이성 췌관선암에서 KRAS 표적 치료의 유효성 및 안전성: 최신 체계적 문헌고찰 및 메타분석](https://pubmed.ncbi.nlm.nih.gov/42956271/)
-<small>Efficacy and Safety of KRAS-Targeted Therapy in Locally Advanced or Metastatic Pancreatic Ductal Adenocarcinoma: An Updated Systematic Review and Meta-Analysis of Pooled Proportions</small>
-
-`논문` `메타분석` `신약·치료제` `치료 전반` `제약사·규제` · 2026-10-20 · PubMed · Am J Clin Oncol · 중요도 0.88
-
-국소 진행성 또는 전이성 췌관선암 환자를 대상으로 KRAS 표적 치료제의 치료 반응과 안전성을 평가한 체계적 문헌고찰 및 메타분석 연구입니다. 총 7건의 임상시험에서 1,008명의 환자 데이터가 분석에 포함되었습니다. 전체 객관적 반응률(ORR)은 38.9%, 질병 조절률(DCR)은 87.6%로 집계되었습니다. 특히 단독요법보다 병용요법에서, 그리고 이전 치료 차수가 적을수록 더 높은 반응률을 보였습니다.
-
-- KRAS 표적 치료의 전체 객관적 반응률(ORR)은 38.9%였으며 병용요법에서 60.5%, G12D 선택적 억제제에서 31.0%를 나타냈습니다.
-- 반응률은 이전 치료 경험이 없는 환자(72.5%)에서 3차 이상 치료 환자(32.5%)로 진행될수록 감소했습니다.
-- 3상 임상시험인 RASolute 302에서 daraxonrasib(다락소나십)은 화학요법 대비 전체 생존기간(OS) 중앙값을 13.2개월 대 6.6개월로 약 2배 연장했습니다.
-- 전체 환자군에서 3등급 이상의 치료 관련 부작용은 47.3%에서 발생했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42956271/) · [DOI](https://doi.org/10.1097/COC.0000000000001387) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42956271)</small>
 
 ---

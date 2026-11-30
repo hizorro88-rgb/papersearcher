@@ -20,8 +20,8 @@ search:
 | [adagrasib](adagrasib.md) | 약물 | 2 | 2026-11-18 |
 | [olaparib](olaparib.md) | 약물 | 10 | 2026-11-27 |
 | [NALIRIFOX](nalirifox.md) | 요법 | 33 | 2026-11-28 |
-| [FOLFIRINOX](folfirinox.md) | 요법 | 106 | 2026-11-28 |
-| [gemcitabine plus nab-paclitaxel](gem-nabp.md) | 요법 | 143 | 2026-11-28 |
+| [FOLFIRINOX](folfirinox.md) | 요법 | 106 | 2026-11-30 |
+| [gemcitabine plus nab-paclitaxel](gem-nabp.md) | 요법 | 143 | 2026-11-30 |
 | [autogene cevumeran](autogene-cevumeran.md) | 약물 | 0 | - |
 | [zolbetuximab](zolbetuximab.md) | 약물 | 3 | 2026-11-05 |
 | [Whipple](whipple.md) | 시술·수술 | 56 | 2026-11-28 |

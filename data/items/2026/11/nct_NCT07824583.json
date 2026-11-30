@@ -20,11 +20,11 @@
  "id": "nct:NCT07824583",
  "importance": 0.61,
  "key_points_ko": [
-  "흉부 및 상복부 병변에 대해 숨 참기 방식의 체부 정밀 방사선 치료(SBRT)가 예정된 환자 20명을 대상으로 진행됩니다.",
-  "차세대 방사선 치료 플랫폼(NGDS)에서 모의 치료를 시행하여 숨 참기 워크플로우의 실행 가능성을 평가합니다.",
-  "방사선 조사 시간 단축과 환자의 순응도 향상 가능성을 검증합니다."
+  "차세대 방사선 조사 시스템(NGDS)을 활용한 호흡 조절 방사선 치료 워크플로우의 타당성을 평가합니다.",
+  "흉부 및 상복부(췌장암, 간암, 폐암 등)에 SBRT 치료를 받기로 계획된 환자 20명을 대상으로 진행합니다.",
+  "실제 치료 전 차세대 플랫폼에서 모의 치료 및 정렬 영상 획득을 진행합니다."
  ],
- "last_updated": "2026-11-29",
+ "last_updated": "2026-11-30",
  "links": {
   "doi": null,
   "nct": [
@@ -47,7 +47,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT07824583"
  },
- "summary_ko": "본 연구는 흉부 및 상복부 암 환자를 대상으로 차세대 방사선 치료 시스템(NGDS)의 가용성과 효율성을 평가하는 다기관 임상시험입니다. 체부 정밀 방사선 치료(SBRT)를 받는 췌장암 등의 환자가 연구에 참여하여 새로운 치료 기기 플랫폼에서 숨 참기 조건 하에 모의 치료를 받게 됩니다. 이를 통해 방사선 치료 시간 단축 및 환자의 숨 참기 부담 감소 효과를 확인하고자 합니다.",
+ "summary_ko": "이 연구는 차세대 방사선 조사 시스템(NGDS)을 평가하기 위한 전향적 다기관 임상시험입니다. 방사선 조사 시간을 단축하고 호흡 참기 부담을 줄여 환자의 치료 편의성을 높일 수 있는지 확인합니다. 흉부 및 상복부 표적에 대해 호흡 조절 하에 정밀 체외 방사선 치료(SBRT)를 받는 환자를 대상으로 합니다. 연구 참여 환자는 새로운 플랫폼에서 위치 확인 및 정렬을 위한 모의 치료 시뮬레이션을 수행합니다.",
  "summary_source": "llm",
  "tags": [
   "Stereotactic body radiation therapy",
@@ -62,7 +62,7 @@
   "motion monitoring"
  ],
  "title": "A Study Evaluating a New Radiation Treatment Workflow (NGDS)",
- "title_ko": "차세대 방사선 치료 시스템(NGDS) 워크플로우 평가 연구",
+ "title_ko": "새로운 방사선 치료 워크플로우(NGDS) 평가 연구",
  "trial": {
   "conditions": [
    "Lung Cancer (Diagnosis)",
@@ -72,7 +72,7 @@
    "Abdominal Cancer"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n• 흉부 또는 상복부에 위치한 표적 병변이 있는 환자\n• 숨 참기 조건 하에 기존 방사선 치료기기(C-arm 또는 ring gantry CBCT 유도 선형 가속기)로 체부 정밀 방사선 치료(SBRT)를 받을 예정인 환자\n• ECOG 수행능력 평가 점수 0~1점\n• 만 21세 이상\n• 서면 동의서에 서명할 수 있는 환자\n\n제외 기준:\n• 본 연구와 충돌이 있다고 연구자가 판단하는 다른 임상 연구에 참여 중인 환자\n• 연구자의 판단에 따라 연구 참여가 부적절한 기타 의학적 상태가 있는 환자",
+  "eligibility_ko": "선정 기준:\n- 흉부 또는 상복부에 표적 병변이 있는 환자\n- 기존 장비에서 호흡 조절 조건으로 정밀 체외 방사선 치료(SBRT)를 받을 예정인 환자\n- ECOG 수행능력 평가(ECOG performance status) 점수 0~1점\n- 만 21세 이상\n- 동의서 서명이 가능한 환자\n\n제외 기준:\n- 본 연구와 충돌할 가능성이 있다고 연구자가 판단한 다른 임상시험에 참여 중인 환자\n- 기타 연구자 판단상 임상시험 참여가 부적절한 의학적 상태나 검사 수치를 가진 환자",
   "eligibility_text": "Inclusion Criteria:\n\n1. Target lesions in the thorax or upper abdomen\n2. Planned to undergo SBRT radiation treatment delivered on a conventional \"C-arm\" or ring gantry CBCT guided linear accelerator under breath hold conditions\n3. ECOG performance status 0-1\n4. At least 21 years of age\n5. Able to sign informed consent\n\nExclusion Criteria:\n\n1. Participants enrolled in another clinical investigation the investigator believes to be in conflict with this clinical investigation.\n2. Participants with any other medical condition or laboratory value that would, at the discretion of the investigator, preclude the patient from participation in this clinical investigation.",
   "enrollment": 20,
   "has_results": false,
@@ -89,13 +89,13 @@
    "biomarkers_required": [],
    "ecog_max": 1,
    "key_exclusions_ko": [
-    "본 연구와 충돌하는 다른 임상시험에 참여 중인 환자",
-    "연구자 판단에 따라 참여가 부적절한 기타 의학적 상태가 있는 환자"
+    "본 연구와 충돌하는 다른 임상연구 참여자",
+    "연구자 판단으로 참여가 부적절한 의학적 상태가 있는 환자"
    ],
    "max_prior_lines": null,
    "measurable_required": null,
    "min_prior_lines": null,
-   "notes_ko": "숨 참기 조건 하에서 체부 정밀 방사선 치료(SBRT)를 받을 예정인 췌장암 등 상복부 또는 흉부 암 환자",
+   "notes_ko": "호흡 조절 조건으로 흉부 또는 상복부 정밀 체외 방사선 치료(SBRT)가 예정된 환자.",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [],

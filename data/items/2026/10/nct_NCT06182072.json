@@ -22,11 +22,11 @@
  "id": "nct:NCT06182072",
  "importance": 0.84,
  "key_points_ko": [
-  "전이성 췌관선암 환자 46명을 대상으로 ProAgio 단독 및 젬시타빈, 나브-파클리탁셀, 아테졸리주맙 병용 투여의 용량 증량 및 확장을 평가하는 1/1b상 임상시험입니다.",
-  "주요 평가항목은 안전성, 약동학 및 객관적 반응률(ORR), 무진행 생존기간(PFS), 전체 생존기간(OS) 등입니다.",
-  "이전 젬시타빈 및 나브-파클리탁셀 치료 경험이 없어야 하며, ECOG 수행능력 평가 점수 0~1점인 환자가 참여 대상입니다."
+  "이전에 전신 항암 치료를 받지 않은 4기 전이성 췌장암 환자 46명을 대상으로 진행하는 1/1b상 임상시험입니다.",
+  "ProAgio와 gemcitabine, nab-paclitaxel 및 atezolizumab 병용요법의 안전성과 권장 2상 용량(RP2D)을 확인합니다.",
+  "이차 평가변수로 객관적 반응률(ORR), 무진행 생존기간(PFS), 전체 생존기간(OS) 등을 수치화하여 평가할 계획입니다."
  ],
- "last_updated": "2026-11-29",
+ "last_updated": "2026-11-30",
  "links": {
   "doi": null,
   "nct": [
@@ -49,11 +49,11 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT06182072"
  },
- "summary_ko": "이 임상시험은 이전 치료 경험이 없는 전이성 췌관선암(PDAC) 환자를 대상으로 ProAgio(프로아지오) 단독 및 gemcitabine(젬시타빈)+nab-paclitaxel(나브-파클리탁셀) 또는 atezolizumab(아테졸리주맙)과의 병용요법의 안전성과 약동학, 임상적 효과를 평가하는 1/1b상 연구입니다. 용량 증량 단계를 통해 2상 권장 용량(RP2D)과 최대 내약 용량(MTD)을 확인하고, 확장 코호트에서 병용 치료의 안전성 및 예비 효과를 검증합니다. 총 46명의 환자를 대상으로 진행되며 치료 반응 및 생존 기간을 지속적으로 평가합니다.",
+ "summary_ko": "이 임상시험은 이전에 치료받지 않은 전이성 췌관선암(PDAC) 환자를 대상으로 ProAgio(프로아지오) 단독 및 gemcitabine(젬시타빈), nab-paclitaxel(냅-파클리탁셀) 또는 atezolizumab(아테졸리주맙)과의 병용요법에 대한 안전성, 약동학(PK), 임상 효과를 평가하는 1/1b상 연구입니다. 용량 증량 단계를 통해 권장 2상 임상시험 용량(RP2D)을 확정한 후, 각 조합의 안전성과 초기 효과를 평가하는 코호트 확장을 진행합니다. 총 목표 환자 수는 46명입니다. 주요 이차 평가변수로 객관적 반응률(ORR), 무진행 생존기간(PFS), 전체 생존기간(OS) 등을 분석할 예정입니다.",
  "summary_source": "llm",
  "tags": [],
  "title": "ProAgio in Pancreatic Ductal Adenocarcinoma (PDAC)",
- "title_ko": "전이성 췌장관선암 환자를 대상으로 한 ProAgio 병용요법의 1/1b상 임상시험",
+ "title_ko": "전이성 췌장암 환자를 대상으로 한 ProAgio 병용요법의 1/1b상 임상시험",
  "trial": {
   "conditions": [
    "Pancreatic Ductal Adenocarcinoma (PDAC)"
@@ -70,7 +70,7 @@
     "phone": null
    }
   ],
-  "eligibility_ko": "선정 기준: • 만 18세 이상이며 임상 4기 췌관선암(PDAC)으로 진단받은 환자 • RECIST 1.1 기준에 따라 측정 가능한 병변이 있는 환자 • 생체 검사가 가능한 병변이 있는 환자 • ECOG 수행능력 평가 점수가 0점 또는 1점인 환자 • 적절한 장기 기능(혈액, 간, 신장 수치 등)을 충족하는 환자 • 증량 단계의 경우 젬시타빈 및 나브-파클리탁셀 투여 적격자, 확장 단계의 경우 최근 12개월 내 5-FU 기반 치료 이력이 있는 환자 제외 기준: • 이전에 젬시타빈(gemcitabine) 및 나브-파클리탁셀(nab-paclitaxel) 치료를 받은 이력이 있는 환자 • 임상적으로 유의미한 말초 신경병증이 있는 환자 • 치료받지 않은 중추신경계(뇌) 전이가 있는 환자 • 최근 2주 이내 주요 수술을 받았거나 감염으로 입원 치료를 받은 환자 • 조절되지 않는 자가면역 질환, 간염 또는 HIV 감염이 있는 환자",
+  "eligibility_ko": "선정 기준:\n- 만 18세 이상이며 4기 췌관선암으로 진단받은 환자\n- ECOG 수행능력 평가 점수가 0~1인 환자\n- RECIST 1.1 기준에 따라 측정 가능한 병변이 있는 환자\n- 용량 증량 단계: gemcitabine 및 nab-paclitaxel 치료를 받을 수 있는 환자\n- 용량 확장 단계: 최근 12개월 이내에 전이성 또는 보조요법으로 5-FU 기반 치료를 받은 환자\n- 생체검사(생검)가 가능한 병변이 존재하는 환자\n\n제외 기준:\n- 이전에 gemcitabine 및 nab-paclitaxel 치료 경험이 있는 환자\n- 임상적으로 유의미한 말초신경병증이 있는 환자\n- 치료되지 않은 중추신경계(CNS) 전이 병변이 있는 환자\n- 활동성 자가면역 질환, 장기/골수 이식력 또는 간질성 폐질환이 있는 환자\n- 최근 2주 이내에 주요 수술을 받았거나 감염으로 입원했던 환자",
   "eligibility_text": "Inclusion Criteria:\n\n1. Must be ≥ 18 years of age on day of signing informed consent.\n2. Histologic or cytologic diagnosis of pancreatic adenocarcinoma with clinical stage IV.\n3. In the dose escalation phase: patients must be eligible for gemcitabine and nab paclitaxel. For dose expansion phase: patients must have received 5FU-based therapy for metastatic disease or for neoadjuvant/adjuvant therapy in prior 12 months.\n4. Presence of a lesion that can be safely biopsied for correlative assays.\n5. Patient must meet the following laboratory values at the screening visit:\n\n   * Absolute Neutrophil Count ≥1.5 x 10'9/L\n   * Platelets ≥100 x 10'9/L\n   * Hemoglobin (Hgb) ≥9 g/dL\n   * Serum creatinine \\<1.5 mg/dL OR Creatinine Clearance ≥60 mL/min using Cockcroft-Gault formula\n   * Total bilirubin ≤1.5 x ULN\n   * Aspartate transaminase (AST) ≤2.5 x ULN, except for subjects with liver metastasis, who may only be included if AST ≤5.0 x ULN\n   * Alanine transaminase (ALT) ≤2.5 x ULN, except for subjects with liver metastasis, who may only be included if ALT ≤5.0 x ULN\n6. Presence of measurable disease by RECIST 1.1 criteria\n7. Patient has an Eastern Cooperative Oncology Group (ECOG) performance status 0-1.\n8. Written informed consent must be obtained prior to any screening procedures.\n9. Normal ECG defined as the following: QTcF at screening \\<450 ms (male subjects), \\<460 ms (female subjects)\n10. Before enrollment, a woman must be either:\n\n    1. Not of childbearing potential: postmenopausal (\\>45 years of age with amenorrhea for at least 12 months or any age with amenorrhea for at least 6 months and a serum follicle stimulating hormone (FSH) level \\>40 IU/mL); permanently sterilized (eg, tubal occlusion, hysterectomy, bilateral salpingectomy); or otherwise be incapable of pregnancy.\n    2. Of childbearing potential and practicing (during the study and for 6 months after receiving the last dose of study agent) a highly effective method of birth control consistent with local regulations regarding the use of birth control methods for subjects participating in clinical studies: eg, established use of oral, injected or implanted hormonal methods of contraception; placement of an intrauterine device (IUD) or intrauterine system (IUS); barrier methods; true abstinence (when this is in line with the preferred and usual lifestyle of the subject).\n    3. Note: If the childbearing potential changes after start of the study (eg, woman who is not heterosexually active becomes active) a woman must begin a highly effective method of birth control, as described above.\n11. A woman of childbearing potential must have a negative serum (β-human chorionic gonadotropin \\[β-hCG\\]) or urine pregnancy test at screening.\n12. During the study and for 6 months after receiving the last dose of study agent, a woman must agree not to donate eggs (ova, oocytes) for the purposes of assisted reproduction.\n13. A man who is sexually active with a woman of childbearing potential and has not had a vasectomy must agree to use a barrier method of birth control eg, either condom with spermicidal foam/gel/film/cream/suppository or partner with occlusive cap (diaphragm or cervical/vault caps) with spermicidal foam/gel/film/cream/suppository, and all men must also not donate sperm during the study and for 3 months after receiving the last dose of study drug.\n14. Sign an informed consent document indicating that they understand the purpose of and procedures required for the study, are willing to participate in the study, and are willing and able to adhere to the prohibitions and restrictions specified in this protocol. Informed consent must be obtained before performing any study specific procedures.\n\nExclusion Criteria:\n\n1. Prior exposure to gemcitabine and nab paclitaxel\n2. Clinically significant peripheral neuropathy\n3. Any untreated central nervous system (CNS) lesion. However, subjects are eligible if:\n\n   a) all known CNS lesions have been treated with radiotherapy or surgery and b) patient remained without evidence of CNS disease progression ≥4 weeks after treatment.\n4. Use of hematopoietic colony-stimulating growth factors (eg, G-CSF, GMCSF, M-CSF), thrombopoietin mimetics or erythroid stimulating agents ≤ 2 weeks prior start of study treatment. If erythroid stimulating agents were initiated more than 2 weeks prior to the first dose of study treatment and the patient is on a stable dose, they can be maintained.\n5. Active unstable autoimmune disease. Documented history of autoimmune disease that is well controlled on stable immune suppressive therapy can be enrolled after discussion with principal investigator.\n6. Allogenic bone marrow or solid organ transplant.\n7. Known history or current interstitial lung disease or non-infectious pneumonitis.\n8. Malignant disease, other than that being treated in this study. Exceptions to this exclusion include the following: malignancies that were treated curatively and have not recurred within 2 years prior to study treatment; completely resected basal cell and squamous cell skin cancers and any completely resected carcinoma in situ.\n9. Clinically significant infection, including known HIV or hepatitis C infection, or known hepatitis B surface antigen positivity. Testing of asymptomatic patients will not be required.\n10. Clinically significant ongoing infection.\n11. Received an investigational drug (including investigational vaccines) or used an invasive investigational medical device within 14 days or 5 half-lives before enrollment or is currently enrolled in the treatment stage of an investigational study.\n12. A woman who is pregnant or breast-feeding, or a woman who is planning to become pregnant or a man who plans to father a child while enrolled in this study or within 30 days after the last dose of study agent.\n13. Had hospitalization for infection or major surgery (eg, requiring general anesthesia) within 2 weeks before enrollment or have not fully recovered from surgery. Note: subjects with surgical procedures conducted under local anesthesia may participate.\n14. History or current diagnosis of cardiac disease indicating significant risk of safety for subjects participating in the study such as uncontrolled or significant cardiac disease, including any of the following:\n\n    1. recent myocardial infarction (within last 6 months),\n    2. uncontrolled congestive heart failure,\n    3. unstable angina (within last 6 months),\n    4. clinically significant (symptomatic) cardiac arrhythmias (e.g., sustained ventricular tachycardia, and clinically significant second or third degree AV block without a pacemaker).\n\n    Following additional exclusion criteria applies only to the patients in the cohort including atezolizumab:\n15. Active or prior documented autoimmune or inflammatory disorders (including, but not limited to inflammatory bowel disease \\[e.g., colitis or Crohn's disease\\], systemic lupus erythematosus, Sarcoidosis syndrome, or Wegener syndrome \\[granulomatosis with polyangiitis, Graves' disease, rheumatoid arthritis, hypophysitis, uveitis, etc\\]). The following are exceptions to this criterion:\n\n    * Patients with vitiligo or alopecia\n    * Patients with hypothyroidism (e.g., following Hashimoto syndrome) stable on hormone replacement\n    * Any chronic skin condition that does not require systemic therapy\n    * Patients without active disease in the last 5 years may be included but only after consultation with the study physician\n    * Patients with celiac disease controlled by diet alone\n    * Patients with type I diabetes mellitus who are on an insulin regimen are eligible for the study\n16. Current or prior use of immunosuppressive medication ≤ 14 days prior to registration.\n\n    The following are exceptions to this criterion:\n    * Intranasal, inhaled, topical steroids, or local steroid injections (e.g., intra articular injection)\n    * Systemic corticosteroids at physiologic doses not to exceed 10 mg/day of prednisone or its equivalent Steroids as premedication for hypersensitivity reactions (e.g., CT scan premedication)\n17. Receipt of live attenuated vaccine ≤30 days prior to registration. Note: Patients, if enrolled, should not receive live vaccine whilst on study treatment and up to 30 days after the last dose of study treatment.\n18. History of pneumonitis/interstitial lung disease",
   "enrollment": 46,
   "has_results": false,
@@ -88,16 +88,16 @@
    "biomarkers_required": [],
    "ecog_max": 1,
    "key_exclusions_ko": [
-    "이전 젬시타빈 및 나브-파클리탁셀 치료 이력",
-    "치료받지 않은 뇌전이",
-    "임상적으로 유의한 말초 신경병증",
-    "활동성 감염 또는 자가면역 질환",
-    "최근 2주 이내 주요 수술 이력"
+    "이전에 gemcitabine 및 nab-paclitaxel(냅-파클리탁셀) 치료를 받은 경험",
+    "치료되지 않은 뇌전이(중추신경계 전이)",
+    "임상적으로 유의미한 말초신경병증",
+    "활동성 자가면역 질환, 장기/골수 이식력 또는 간질성 폐질환",
+    "최근 2주 이내 주요 수술 또는 감염으로 인한 입원"
    ],
    "max_prior_lines": 1,
    "measurable_required": true,
    "min_prior_lines": 0,
-   "notes_ko": "이전에 젬시타빈 및 나브-파클리탁셀 치료를 받은 적 없는 4기 전이성 췌장암 환자",
+   "notes_ko": "이전에 gemcitabine 및 nab-paclitaxel 치료를 받지 않은 4기 전이성 췌장암 환자를 위한 1/1b상 임상시험",
    "prior_excluded": [
     "gemcitabine",
     "taxane"

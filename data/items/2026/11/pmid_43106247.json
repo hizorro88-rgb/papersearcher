@@ -1,0 +1,61 @@
+{
+ "abstract": "PURPOSE: Peptide receptor radionuclide therapy (PRRT) with [177Lu]Lu-DOTA-TATE and temozolomide plus capecitabine (TEMCAP) are established systemic treatments for advanced gastroenteropancreatic neuroendocrine tumours (GEP-NETs), yet direct comparative evidence is limited. We aimed to compare real-world overall survival (OS) and further selected secondary clinical outcomes between PRRT and TEMCAP in patients with GEP-NETs using the TriNetX US Collaborative Network.\nMETHODS: We conducted a retrospective cohort study including adult patients with GEP-NETs treated with PRRT or TEMCAP. The first recorded treatment served as index event. Propensity score matching (1:1) balanced baseline characteristics, including demographics, metastatic distribution, prior somatostatin analogue therapy, and laboratory parameters. The primary outcome was OS at 4 years. Secondary outcomes included hospitalizations, emergency admissions, and further clinical events. Subgroup analyses were performed by primary tumour site.\nRESULTS: After propensity score matching, 353 patients were included in each cohort. Four-year OS was significantly higher with PRRT than with TEMCAP (63.80% vs 50.58%; hazard ratio [HR] with 95% confidence interval [CI] 0.602 [0.455-0.796]). Associations with longer observed survival with PRRT were observed across primary tumour subgroups, including pancreatic NETs (HR 0.531 [95% CI 0.341-0.826]), small intestinal NETs (HR 0.490 [95% CI 0.265-0.905]), and other gastrointestinal NETs (HR 0.446 [95% CI 0.230-0.865]). PRRT was associated with fewer all-cause hospitalizations and lower incidences of anaemia, thrombocytopenia, kidney failure, liver failure as well as dermatitis and associated symptoms.\nCONCLUSION: PRRT was associated with longer OS and lower incidences of several selected adverse clinical outcomes compared with TEMCAP in patients with advanced GEP-NETs.",
+ "authors": [
+  "Kappenstein M",
+  "Ninosu N",
+  "Hamm AF",
+  "Klimek K",
+  "Koehler VF",
+  "Koch C",
+  "Bojunga J",
+  "Werner RA"
+ ],
+ "categories": [
+  "drug",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-11-30",
+ "history": [
+  {
+   "date": "2026-11-30",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43106247",
+ "importance": 0.65,
+ "key_points_ko": [],
+ "last_updated": "2026-11-30",
+ "links": {
+  "doi": "10.1007/s00259-026-08279-2",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43106247"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Comparative Study"
+ ],
+ "published_at": "2026-11-28",
+ "relevance": 0.42,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Eur J Nucl Med Mol Imaging",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43106247/"
+ },
+ "summary_ko": "PURPOSE: Peptide receptor radionuclide therapy (PRRT) with [177Lu]Lu-DOTA-TATE and temozolomide plus capecitabine (TEMCAP) are established systemic treatments for advanced gastroenteropancreatic neuroendocrine tumours (GEP-NETs), yet direct comparative evidence is limited. We aimed to compare real-world overall survival (OS) and further selected secondary clinical outcomes between PRRT and TEMCAP in patients with GEP-NETs using the TriNetX US Collaborative Network.",
+ "summary_source": "excerpt",
+ "tags": [
+  "신경내분비종양"
+ ],
+ "title": "Comparative effectiveness of [177Lu]Lu-DOTA-TATE versus temozolomide plus capecitabine in gastroenteropancreatic neuroendocrine tumours: A retrospective, real-world cohort study",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

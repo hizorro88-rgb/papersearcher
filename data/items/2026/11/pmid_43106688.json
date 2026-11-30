@@ -1,0 +1,52 @@
+{
+ "abstract": "OBJECTIVE: Pancreatic cancer is characterized by poor survival, and evidence regarding modifiable lifestyle factors associated with mortality remains limited. This study investigated the association between physical activity intensity and all-cause mortality in a propensity score-matched cohort including patients with pancreatic cancer and non-cancer controls, and examined metabolic and comorbidity-related indicators of mortality.\nMETHODS: A total of 2820 patients with PDAC (2009-2018) were identified from the Korean National Health Insurance Service database. Physical activity was assessed by self-report at a baseline NHISS health examination conducted before PDAC diagnosis and was categorized as none, moderate only (≥ 30 min/day on ≥ 1 day/week with no vigorous activity), or vigorous (≥ 20 min/day on ≥ 1 day/week). The exposure was based on a single baseline assessment rather than an average of repeated biennial examinations. Survival follow-up began at the date of PDAC diagnosis. Survival was analyzed using Kaplan-Meier and multivariable Cox proportional hazards models, and the prognostic performance of metabolic markers was evaluated using ROC curves.\nRESULTS: During a median 4.5-year follow-up period, 1230 deaths occurred in the matched cohort (1008 among patients with PDAC and 222 among non-cancer controls). Kaplan-Meier survival probabilities differed significantly across physical activity categories (log-rank p < 0.001), with the vigorous-intensity category showing the highest observed survival probability. After multivariable adjustment, vigorous-intensity physical activity was associated with a lower hazard of all-cause mortality (HR 0.64, 95% CI 0.56-0.73), whereas moderate-intensity activity was not statistically significant (HR 0.85, 95% CI 0.71-1.03).\nCONCLUSIONS: Vigorous-intensity physical activity was associated with lower all-cause mortality in this nationwide propensity-matched cohort. However, given the observational design, self-reported physical activity, unavailable oncologic characteristics, and potential reverse causality, this association should not be interpreted as evidence that vigorous physical activity causally improves survival in patients with PDAC. Metabolic and comorbidity-related factors provided additional prognostic information.",
+ "authors": [
+  "Jee H"
+ ],
+ "categories": [
+  "treatment",
+  "diagnosis",
+  "industry"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-11-30",
+ "history": [
+  {
+   "date": "2026-11-30",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43106688",
+ "importance": 0.77,
+ "key_points_ko": [],
+ "last_updated": "2026-11-30",
+ "links": {
+  "doi": "10.1002/cnr2.70777",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43106688"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Rep (Hoboken)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43106688/"
+ },
+ "summary_ko": "OBJECTIVE: Pancreatic cancer is characterized by poor survival, and evidence regarding modifiable lifestyle factors associated with mortality remains limited. This study investigated the association between physical activity intensity and all-cause mortality in a propensity score-matched cohort including patients with pancreatic cancer and non-cancer controls, and examined metabolic and comorbidity-related indicators of mortality.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Association of Pre-Diagnosis Vigorous-Intensity Physical Activity With Survival in Pancreatic Cancer: A Nationwide Cohort Study With Metabolic Prognostic Markers",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

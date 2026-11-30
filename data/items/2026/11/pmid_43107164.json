@@ -1,0 +1,51 @@
+{
+ "abstract": "BACKGROUND: Early progression (EP) after first-line chemotherapy is associated with poor outcomes in patients with de novo metastatic pancreatic ductal adenocarcinoma (PDAC). However, clinical and laboratory predictors of EP remain poorly defined. This study aimed to identify baseline predictors of EP in patients with de novo metastatic PDAC receiving first-line chemotherapy.\nMETHODS: This retrospective single-center study included 69 patients diagnosed between January 2023 and January 2025. EP was defined as progression occurring within 6.7 months, corresponding to the cohort-specific median progression-free survival (PFS). Clinical and laboratory variables associated with EP were evaluated using univariable and multivariable logistic regression analyses.\nRESULTS: Among 69 patients, 39 (56.5%) experienced EP. Patients aged ≥65 years and those with ECOG performance status ≥2 were significantly more likely to experience EP (p=0.02 and p<0.001, respectively). Elevated baseline CA19-9 levels were also associated with EP (p=0.02). In multivariable analysis, ECOG performance status ≥2 remained the only independent predictor of EP (OR: 30.40, 95% CI: 6.46-143.02, p<0.001). Patients with EP had significantly shorter overall survival compared with those with late progression (4.33 vs. 12.8 months, log-rank p<0.0001).\nCONCLUSION: ECOG performance status ≥2 emerged as the strongest independent predictor of EP in de novo metastatic PDAC. These findings suggest that baseline ECOG performance status may help identify patients at increased risk of early progression. However, external validation is required before routine clinical application.",
+ "authors": [
+  "Dilli İ",
+  "Kavak EE"
+ ],
+ "categories": [
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-11-30",
+ "history": [
+  {
+   "date": "2026-11-30",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43107164",
+ "importance": 0.65,
+ "key_points_ko": [],
+ "last_updated": "2026-11-30",
+ "links": {
+  "doi": "10.1177/11795549261499918",
+  "nct": [],
+  "pmcid": "PMC13815449",
+  "pmid": "43107164"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-10-18",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Clin Med Insights Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43107164/"
+ },
+ "summary_ko": "BACKGROUND: Early progression (EP) after first-line chemotherapy is associated with poor outcomes in patients with de novo metastatic pancreatic ductal adenocarcinoma (PDAC). However, clinical and laboratory predictors of EP remain poorly defined.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Clinical and Laboratory Predictors of Early Progression in De Novo Metastatic Pancreatic Ductal Adenocarcinoma: A Retrospective Cohort Study",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

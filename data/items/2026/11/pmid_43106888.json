@@ -1,0 +1,56 @@
+{
+ "abstract": "Pancreatic cancer causes substantial health losses, but its welfare burden in low- and middle-income countries (LMICs) is rarely quantified. We combined Global Burden of Disease Study 2023 (GBD) 2023, World Bank economic indicators, and healthy life expectancy data to quantify disability-adjusted life years (DALYs) and value of lost welfare (VLW) across 122 LMICs from 1990 to 2023 and project continuation-of-trend scenarios to 2050. In 2023, pancreatic cancer caused 6.47 million DALYs and US$772 billion in VLW at income elasticity (IE) = 1.0, equal to 0.80% of total GDP; estimates ranged from US$411 billion to US$1.50 trillion across IE = 1.5-0.5. Upper-middle-income countries contributed 88.3% of absolute VLW, whereas relative burden was highest in selected Eastern European middle-income countries. DALYs and VLW peaked at ages 65-69 years and were higher in males. By 2050, the primary ARIMA scenario reached 10.88 million DALYs and US$1.20 trillion in VLW. These estimates position pancreatic cancer as a growing health-system and development concern in LMICs.",
+ "authors": [
+  "Wang G",
+  "Cui Y",
+  "Zhu H",
+  "Wei Y",
+  "Xu S",
+  "Sun Q",
+  "Wang C"
+ ],
+ "categories": [
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-11-30",
+ "history": [
+  {
+   "date": "2026-11-30",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43106888",
+ "importance": 0.61,
+ "key_points_ko": [],
+ "last_updated": "2026-11-30",
+ "links": {
+  "doi": "10.1016/j.isci.2026.118312",
+  "nct": [],
+  "pmcid": "PMC13815196",
+  "pmid": "43106888"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-20",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "iScience",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43106888/"
+ },
+ "summary_ko": "Pancreatic cancer causes substantial health losses, but its welfare burden in low- and middle-income countries (LMICs) is rarely quantified. We combined Global Burden of Disease Study 2023 (GBD) 2023, World Bank economic indicators, and healthy life expectancy data to quantify disability-adjusted life years (DALYs) and value of lost welfare (VLW) across 122 LMICs from 1990 to 2023 and project continuation-of-trend scenarios to 2050.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Economic welfare burden of pancreatic cancer in low- and middle-income countries",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

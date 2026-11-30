@@ -16,27 +16,62 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 638건 · 최근 30일 312건
+전체 640건 · 최근 30일 307건
 
 월별 보기: [2026-11](diagnosis/2026-11.md) · [2026-10](diagnosis/2026-10.md)
 
 ## 최근 30일
 
+<a id="nct-nct07961447"></a>
+#### [국소 진행성 췌장암 환자를 대상으로 한 nimotuzumab, serplulimab 및 항암화학요법 병용 임상 2상 시험](https://clinicaltrials.gov/study/NCT07961447)
+<small>Nimotuzumab, Serplulimab, and Chemotherapy for Advanced Pancreatic Cancer</small>
+
+`임상시험` `2상` `신약·치료제` `치료 전반` `진단·조기발견` · 2026-11-27 · ClinicalTrials.gov · West China Hospital · 중요도 0.87
+
+**NCT07961447** · 2상 · 모집 예정 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07961447.md)
+
+이 임상시험은 국소 진행성 췌관선암(LAPC) 환자를 대상으로 진행하는 무작위 배정 2상 연구입니다. 표적치료제 nimotuzumab(니모투주맙), 면역항암제 serplulimab(서플루리맙), 항암화학요법(gemcitabine(젬시타빈) + nab-paclitaxel(알부민 결합 파클리탁셀), GnP 용법) 삼중 병용요법의 유효성과 안전성을 평가합니다. 1차 치료(first-line)로서 GnP 단독 요법과 비교하며 총 116명의 환자를 대상으로 진행됩니다.
+
+- 국소 진행성 췌관선암 환자 116명을 대상으로 1차 치료 효과를 평가하는 다기관 무작위 2상 임상시험입니다.
+- 표적치료제 nimotuzumab(니모투주맙)과 면역항암제 serplulimab(서플루리맙)을 기존 GnP 화학요법과 함께 투여하는 삼중 치료 전략입니다.
+- 수술이나 항암화학요법 등 이전 치료 이력이 없는 환자를 대상으로 치료 효과를 비교합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT07961447) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07961447)</small>
+
+---
 <a id="nct-nct06182072"></a>
-#### [전이성 췌장관선암 환자를 대상으로 한 ProAgio 병용요법의 1/1b상 임상시험](https://clinicaltrials.gov/study/NCT06182072)
+#### [전이성 췌장암 환자를 대상으로 한 ProAgio 병용요법의 1/1b상 임상시험](https://clinicaltrials.gov/study/NCT06182072)
 <small>ProAgio in Pancreatic Ductal Adenocarcinoma (PDAC)</small>
 
 `임상시험` `1상` `신약·치료제` `치료 전반` `진단·조기발견` · 2023-12-26 · ClinicalTrials.gov · ProDa BioTech, LLC · 중요도 0.84
 
 **NCT06182072** · 1상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT06182072.md)
 
-이 임상시험은 이전 치료 경험이 없는 전이성 췌관선암(PDAC) 환자를 대상으로 ProAgio(프로아지오) 단독 및 gemcitabine(젬시타빈)+nab-paclitaxel(나브-파클리탁셀) 또는 atezolizumab(아테졸리주맙)과의 병용요법의 안전성과 약동학, 임상적 효과를 평가하는 1/1b상 연구입니다. 용량 증량 단계를 통해 2상 권장 용량(RP2D)과 최대 내약 용량(MTD)을 확인하고, 확장 코호트에서 병용 치료의 안전성 및 예비 효과를 검증합니다. 총 46명의 환자를 대상으로 진행되며 치료 반응 및 생존 기간을 지속적으로 평가합니다.
+이 임상시험은 이전에 치료받지 않은 전이성 췌관선암(PDAC) 환자를 대상으로 ProAgio(프로아지오) 단독 및 gemcitabine(젬시타빈), nab-paclitaxel(냅-파클리탁셀) 또는 atezolizumab(아테졸리주맙)과의 병용요법에 대한 안전성, 약동학(PK), 임상 효과를 평가하는 1/1b상 연구입니다. 용량 증량 단계를 통해 권장 2상 임상시험 용량(RP2D)을 확정한 후, 각 조합의 안전성과 초기 효과를 평가하는 코호트 확장을 진행합니다. 총 목표 환자 수는 46명입니다. 주요 이차 평가변수로 객관적 반응률(ORR), 무진행 생존기간(PFS), 전체 생존기간(OS) 등을 분석할 예정입니다.
 
-- 전이성 췌관선암 환자 46명을 대상으로 ProAgio 단독 및 젬시타빈, 나브-파클리탁셀, 아테졸리주맙 병용 투여의 용량 증량 및 확장을 평가하는 1/1b상 임상시험입니다.
-- 주요 평가항목은 안전성, 약동학 및 객관적 반응률(ORR), 무진행 생존기간(PFS), 전체 생존기간(OS) 등입니다.
-- 이전 젬시타빈 및 나브-파클리탁셀 치료 경험이 없어야 하며, ECOG 수행능력 평가 점수 0~1점인 환자가 참여 대상입니다.
+- 이전에 전신 항암 치료를 받지 않은 4기 전이성 췌장암 환자 46명을 대상으로 진행하는 1/1b상 임상시험입니다.
+- ProAgio와 gemcitabine, nab-paclitaxel 및 atezolizumab 병용요법의 안전성과 권장 2상 용량(RP2D)을 확인합니다.
+- 이차 평가변수로 객관적 반응률(ORR), 무진행 생존기간(PFS), 전체 생존기간(OS) 등을 수치화하여 평가할 계획입니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT06182072) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06182072)</small>
+
+---
+<a id="pmid-43106688"></a>
+#### [Association of Pre-Diagnosis Vigorous-Intensity Physical Activity With Survival in Pancreatic Cancer: A Nationwide Cohort Study With Metabolic Prognostic Markers](https://pubmed.ncbi.nlm.nih.gov/43106688/)
+`논문` `관찰연구` `치료 전반` `진단·조기발견` `제약사·규제` · 2026-12-01 · PubMed · Cancer Rep (Hoboken) · 중요도 0.77
+
+OBJECTIVE: Pancreatic cancer is characterized by poor survival, and evidence regarding modifiable lifestyle factors associated with mortality remains limited. This study investigated the association between physical activity intensity and all-cause mortality in a propensity score-matched cohort including patients with pancreatic cancer and non-cancer controls, and examined metabolic and comorbidity-related indicators of mortality.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43106688/) · [DOI](https://doi.org/10.1002/cnr2.70777) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43106688)</small>
+
+---
+<a id="pmid-43106652"></a>
+#### [ASO Author Reflections: Integrating Preoperative CA19-9 and Host Immunonutritional Status to Stratify Overall Survival After Resection for Recurrent Pancreatic Ductal Adenocarcinoma](https://pubmed.ncbi.nlm.nih.gov/43106652/)
+`논문` `기타` `수술` `치료 전반` `진단·조기발견` `지지요법·삶의질` · 2026-11-28 · PubMed · Ann Surg Oncol · 중요도 0.60
+
+원문을 확인하세요.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43106652/) · [DOI](https://doi.org/10.1245/s10434-026-20977-7) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43106652)</small>
 
 ---
 <a id="pmid-43099794"></a>
@@ -122,23 +157,6 @@ search:
 - 2차 목적으로 6개월 시점의 무진행 생존율 및 질병 진행까지의 시간을 평가합니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT02465060) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT02465060)</small>
-
----
-<a id="nct-nct07961447"></a>
-#### [국소 진행성 췌장암 환자를 대상으로 한 니모투주맙, 서플루리맙 및 항암화학요법 3종 병용 임상 2상 시험](https://clinicaltrials.gov/study/NCT07961447)
-<small>Nimotuzumab, Serplulimab, and Chemotherapy for Advanced Pancreatic Cancer</small>
-
-`임상시험` `2상` `신약·치료제` `치료 전반` `진단·조기발견` · 2026-11-27 · ClinicalTrials.gov · West China Hospital · 중요도 0.87
-
-**NCT07961447** · 2상 · 모집 예정 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07961447.md)
-
-이 임상시험은 이전 치료 경험이 없는 국소 진행성 췌관선암(LAPC) 환자를 대상으로 시행되는 무작위 배정, 공개, 다기관 2상 연구입니다. 표적치료제인 nimotuzumab(니모투주맙) 및 면역항암제 serplulimab(서플루리맙)을 기존 젬시타빈+알부민 결합 파클리탁셀(GnP) 항암화학요법과 병용하는 3종 치료법의 효과와 안전성을 평가합니다. 1차 치료로서 3종 병용요법을 GnP 단독 요법과 비교하여 효능을 검증합니다.
-
-- 국소 진행성 췌관선암 환자 116명을 대상으로 진행하는 무작위 배정 2상 임상시험입니다.
-- 표적치료제 니모투주맙, 면역항암제 서플루리맙, 항암화학요법(GnP) 3종 병용의 1차 치료 효과를 검증합니다.
-- 대조군으로 GnP(젬시타빈+알부민 결합 파클리탁셀) 단독 항암화학요법과 비교 평가합니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07961447) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07961447)</small>
 
 ---
 <a id="pmid-43099111"></a>
@@ -2339,35 +2357,5 @@ search:
 - 전자의무기록 포털을 활용하여 NCCN 지침 안내 메시지를 발송하고 선택적 유전자 검사 및 설문조사를 진행했습니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT06744595) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06744595)</small>
-
----
-<a id="pmid-43028346"></a>
-#### [수술 후 보조 항암치료를 받은 췌관선암 환자에서 예후 바이오마커로서 조직 내 miR-143 및 miR-29b 발현](https://pubmed.ncbi.nlm.nih.gov/43028346/)
-<small>Tissue miR-143 and miR-29b Expression as Prognostic Biomarkers in Patients with Resected Pancreatic Ductal Adenocarcinoma Receiving Adjuvant Chemotherapy</small>
-
-`논문` `관찰연구` `진단·조기발견` `치료 전반` · 2026-10-24 · PubMed · Diagnostics (Basel) · 중요도 0.70
-
-수술 후 보조 항암화학요법을 받은 췌관선암(PDAC) 환자 50명을 대상으로 10가지 마이크로RNA(miRNA) 발현과 재발 및 생존율의 연관성을 후향적으로 분석한 연구입니다. 종양 조직 내에서 miR-143 발현이 높을수록 국소 재발 위험과 연관이 있었습니다. 또한 miR-29b 발현이 높을수록 무질병 생존기간(DFS)이 유의하게 단축되었습니다. 연구진은 이러한 탐색적 결과가 더 큰 규모의 독립적인 환자 코호트에서 검증될 필요가 있다고 결론지었습니다.
-
-- 단일 기관에서 수술 및 보조 항암치료를 받은 췌관선암 환자 50명의 종양 조직을 정량적 실시간 PCR로 분석했습니다.
-- 종양 조직 내 miR-143의 높은 발현은 국소 재발과 연관되었고, miR-29b의 높은 발현은 무질병 생존기간 단축과 관련이 있었습니다.
-- 선편평세포암(adenosquamous) 조직형은 무질병 생존기간(DFS) 및 전체 생존기간(OS) 단축과 독립적으로 연관되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43028346/) · [DOI](https://doi.org/10.3390/diagnostics16213473) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13762054/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43028346)</small>
-
----
-<a id="pmid-43026779"></a>
-#### [천식과 췌장암의 연관성: 체계적 문헌고찰](https://pubmed.ncbi.nlm.nih.gov/43026779/)
-<small>The Association Between Asthma and Pancreatic Cancer: A Systematic Review</small>
-
-`논문` `종설` `진단·조기발견` `제약사·규제` `치료 전반` · 2026-10-26 · PubMed · Cancers (Basel) · 중요도 0.68
-
-본 연구는 면역 질환인 천식과 췌장암 발생 및 사망률 사이의 연관성을 규명하기 위해 진행된 체계적 문헌고찰(Systematic Review)입니다. 연구진은 1978년부터 2025년 12월까지 발표된 총 27편(환자-대조군 연구 14편, 코호트 연구 13편)의 비교 연구를 종합적으로 분석했습니다. 분석 결과, 일부 연구에서는 천식이 췌장암 위험을 낮추는 보호 효과가 보고되었으나, 다른 연구에서는 연관성이 없거나 오히려 위험이 증가하는 등 상반된 결과가 나타났습니다. 연구진은 연구 설계, 천식 진단 방식, 교란 요인 보정의 차이로 인해 결과가 불일치하므로 명확한 결론을 내리기 위해 추가 연구가 필요하다고 평가했습니다.
-
-- 총 27편(환자-대조군 연구 14편, 코호트 연구 13편)의 문헌을 분석하여 천식과 췌장암의 상관관계를 평가했습니다.
-- 기존 연구들 사이에서 천식이 췌장암 위험을 감소시킨다는 보고와 위험 증가 또는 유의미한 영향이 없다는 보고가 공존하여 결과가 일관되지 않았습니다.
-- 연구 설계의 차이, 천식 확인 기준의 다양성, 교란 변수 통제 미흡이 결과 불일치의 주요 요인으로 분석되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43026779/) · [DOI](https://doi.org/10.3390/cancers18213457) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13761428/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43026779)</small>
 
 ---

@@ -1,0 +1,60 @@
+{
+ "abstract": null,
+ "authors": [
+  "Hirose Y",
+  "Sakata J",
+  "Takizawa K",
+  "Nomura T",
+  "Takano K",
+  "Kitami C",
+  "Nakano T",
+  "Aono T"
+ ],
+ "categories": [
+  "surgery",
+  "treatment",
+  "diagnosis",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-11-30",
+ "history": [
+  {
+   "date": "2026-11-30",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43106652",
+ "importance": 0.6,
+ "key_points_ko": [],
+ "last_updated": "2026-11-30",
+ "links": {
+  "doi": "10.1245/s10434-026-20977-7",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43106652"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-28",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Ann Surg Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43106652/"
+ },
+ "summary_ko": "원문을 확인하세요.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "ASO Author Reflections: Integrating Preoperative CA19-9 and Host Immunonutritional Status to Stratify Overall Survival After Resection for Recurrent Pancreatic Ductal Adenocarcinoma",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

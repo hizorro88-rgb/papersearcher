@@ -10,7 +10,8 @@
   "Apeadu S"
  ],
  "categories": [
-  "surgery"
+  "surgery",
+  "treatment"
  ],
  "entities": [],
  "evidence": "case",
@@ -24,12 +25,16 @@
  ],
  "id": "pmid:43104478",
  "importance": 0.54,
- "key_points_ko": [],
- "last_updated": "2026-11-29",
+ "key_points_ko": [
+  "췌장 경부 아데노마를 진단받은 54세 여성 환자에게 중앙 췌장절제술(CP)을 시행했습니다.",
+  "의료 자원이 제한된 환경에서도 성공적인 수술 경과를 확인했습니다.",
+  "췌장의 경부 및 체부에 생긴 양성 및 저등급 종양 치료에서 장기 보존 수술로서의 유용성을 보여줍니다."
+ ],
+ "last_updated": "2026-11-30",
  "links": {
   "doi": "10.1186/s13256-026-06274-7",
   "nct": [],
-  "pmcid": null,
+  "pmcid": "PMC13813534",
   "pmid": "43104478"
  },
  "pub_types": [
@@ -47,11 +52,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43104478/"
  },
- "summary_ko": "BACKGROUND: Central pancreatectomy (CP) is a targeted surgical procedure that involves removal of lesions in the neck and proximal body of the pancreas that are unsuitable for enucleation due to their deep-seated location within the gland. The procedure is rarely done in most sub-Saharan African centers due to resource limitations and technical abilities.",
- "summary_source": "excerpt",
+ "summary_ko": "췌장 경부에 발생한 아데노마(선종) 환자를 대상으로 중앙 췌장절제술(CP)을 시행한 증례 보고입니다. 54세 가나 여성 환자에게 자원이 제한된 의료 환경에서 수술을 시행하여 양호한 결과를 얻었습니다. 중앙 췌장절제술은 췌장 경부 및 체부의 양성 또는 저등급 종양 환자에게 장기를 보존할 수 있는 안전한 치료 옵션이 될 수 있습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Central pancreatectomy for neck and body tumors of the pancreas: a case report",
- "title_ko": null,
+ "title_ko": "췌장 경부 및 체부 종양에 대한 중앙 췌장절제술: 증례 보고",
  "trial": null,
  "type": "paper"
 }
