@@ -1,0 +1,62 @@
+{
+ "abstract": "BACKGROUND: Pancreatic cancer (PC) is a highly lethal malignancy, and its growing global burden remains closely linked to diagnosis at advanced stages. Understanding the range of factors that have been investigated in relation to pancreatic cancer risk can help clarify where evidence is most consistent and where important gaps remain for prevention and future research.\nMETHODS: This scoping review was conducted in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews (PRISMA-ScR) guidelines and the Joanna Briggs Institute methodology. PubMed/MEDLINE, Scopus, Web of Science, ProQuest, and ScienceDirect were searched from database inception to 13 July 2026. Observational studies investigating factors associated with pancreatic cancer risk were included. Two reviewers independently screened studies, extracted data, appraised methodological quality using the Critical Appraisal Skills Programme (CASP) checklists, and synthesized the evidence using thematic analysis.\nRESULTS: A total of 130 studies published between 2001 and 2026 were included. Sixteen major themes of factors associated with pancreatic cancer risk were identified. Substance use was the most frequently investigated theme, followed by metabolic disorders, body weight and composition, dietary habits, and pancreatic conditions. Smoking, diabetes mellitus, chronic pancreatitis, obesity-related measures, increasing age, and family history of pancreatic cancer were the factors most frequently reported across the included studies. The evidence also covered hepatobiliary and kidney disorders, systemic and oral health conditions, chronic inflammation, infectious agents, environmental exposures, demographic characteristics, genetic factors, socioeconomic and psychosocial factors, and medication-related exposures, although these areas were investigated less often.\nCONCLUSION: The evidence identified in this review was concentrated around several established risk factors, particularly smoking, diabetes mellitus, chronic pancreatitis, obesity-related measures, increasing age, and family history of pancreatic cancer. At the same time, the literature extends beyond these commonly studied factors to a broader set of clinical, behavioral, environmental, genetic, and social exposures, for which the available evidence is less extensive and often heterogeneous. These findings indicate that important areas of pancreatic cancer risk remain insufficiently characterized. Future prospective studies with standardized and clearly defined exposure assessment are needed to address these gaps and support more reliable pancreatic cancer risk stratification.",
+ "authors": [
+  "Ghanbari-Jahromi M",
+  "Zare Z",
+  "Jalali FS",
+  "Dastan H",
+  "Sarikhani Y",
+  "Nematollahi MS"
+ ],
+ "categories": [
+  "diagnosis",
+  "basic",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-01",
+ "history": [
+  {
+   "date": "2026-12-01",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43107961",
+ "importance": 0.62,
+ "key_points_ko": [
+  "2001년부터 2026년 사이에 발표된 총 130편의 관찰 연구가 포함되었습니다.",
+  "췌장암 위험 요인과 관련하여 16가지 주요 주제가 확인되었습니다.",
+  "흡연, 당뇨병, 만성 췌장염, 비만 관련 지표, 고령, 췌장암 가족력이 가장 자주 연구된 위험 요인입니다."
+ ],
+ "last_updated": "2026-12-01",
+ "links": {
+  "doi": "10.1186/s12885-026-16945-9",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43107961"
+ },
+ "pub_types": [
+  "Scoping Review",
+  "Journal Article"
+ ],
+ "published_at": "2026-09-08",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "BMC Cancer",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43107961/"
+ },
+ "summary_ko": "이 연구는 췌장암(pancreatic cancer, PC) 위험과 관련된 다양한 요인을 조사한 기존 관찰 연구들을 검토한 범위 문헌 고찰(scoping review)입니다. 2001년부터 2026년 사이에 발표된 총 130편의 연구가 포함되었습니다. 흡연, 당뇨병(diabetes mellitus), 만성 췌장염(chronic pancreatitis), 비만 관련 지표, 고령, 췌장암 가족력이 가장 빈번하게 보고된 위험 요인으로 나타났습니다. 약물, 감염원, 환경 노출 등 다른 영역의 요인들은 상대적으로 연구가 적고 이질적이었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Pancreatic cancer risk factors across behavioral, metabolic, clinical, genetic, environmental, and social domains: a scoping review",
+ "title_ko": "행동, 대사, 임상, 유전, 환경 및 사회적 영역에 걸친 췌장암 위험 요인: 범위 문헌 고찰",
+ "trial": null,
+ "type": "paper"
+}

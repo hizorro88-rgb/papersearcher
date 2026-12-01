@@ -1,0 +1,62 @@
+{
+ "abstract": "INTRODUCTION: Identifying pathological markers to differentiate between high- and low-grade pancreatic intraepithelial neoplasia (PanIN) remains an unmet clinical need. Recent studies suggest that the tumor microenvironment undergoes dynamic changes during PanIN progression. To establish objective pathological markers, this study investigated histological, immunohistochemical, and molecular alterations in PanIN-associated stroma across different grades.\nMETHODS: Fibroblastic cluster (FC) was defined and characterized using immunohistochemistry (IHC) for SMA, CD31, and CD34, and their frequency was assessed according to PanIN grade in 202 PanIN lesions and 58 normal ducts. To identify molecular differences among PanIN types, multiple gene expression analysis (MGEA) was performed for six normal ducts and for three PanIN1, three PanIN2, and six PanIN3 lesions. IHC and fluorescent dual IHC for CD31 and CD36 were performed to quantify CD36-positive stromal vessels. RNA scope for PPARγ and IHC for thrombospondin-1 (TSP-1) and forkhead box O1 (FOXO-1) were performed to explore the molecular basis of CD36 downregulation.\nRESULTS: FCs were identified in 86.6% of PanIN3 stroma and were significantly more frequent than in lower-grade PanINs. MGEA revealed downregulation of CD36 in PanIN2-3 compared with PanIN1, and CD36-positive vessels were significantly fewer in higher-grade PanIN stroma. PPARγ signals were present in low-grade but absent in high-grade PanIN stroma. TSP-1 expression paralleled CD36 expression. These findings suggest that the possible relationship between the repression of CD36 in the stromal vasculature of high-grade PanIN and reduced PPARγ and TSP-1 signaling.\nCONCLUSIONS: Higher-grade PanINs harbor a unique stroma characterized by FC formation and an increased proportion of CD36-negative vessels.",
+ "authors": [
+  "Aoki Y",
+  "Fukumura Y",
+  "Nakahodo J",
+  "Mezawa Y",
+  "Maimaitiaili Y",
+  "Maimaitituerxun M",
+  "Yao T"
+ ],
+ "categories": [
+  "basic",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-01",
+ "history": [
+  {
+   "date": "2026-12-01",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43112301",
+ "importance": 0.69,
+ "key_points_ko": [
+  "섬유아세포 군집(FC)은 PanIN3 기질의 86.6%에서 확인되어 저등급 PanIN에 비해 유의하게 빈도가 높았습니다.",
+  "다중 유전자 발현 분석에서 CD36은 PanIN1에 비해 PanIN2-3에서 발현이 감소했습니다.",
+  "고등급 PanIN 기질에서는 CD36 양성 혈관이 유의하게 적었습니다.",
+  "CD36 발현 감소는 저등급 기질에는 존재하지만 고등급 기질에는 없는 PPARγ 및 TSP-1 신호전달과 관련이 있는 것으로 나타났습니다."
+ ],
+ "last_updated": "2026-12-01",
+ "links": {
+  "doi": "10.1159/000553573",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43112301"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-30",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Oncology",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43112301/"
+ },
+ "summary_ko": "이 연구는 췌장 상피내 신생물(PanIN)의 등급에 따른 종양 미세환경과 기질의 변화를 조사했습니다. 202개의 PanIN 병변과 58개의 정상 관을 대상으로 조직학적, 면역조직화학적, 분자적 분석을 수행했습니다. 연구 결과 고등급 PanIN에서는 섬유아세포 군집(FC) 형성이 86.6%로 현저히 증가했고, CD36 양성 혈관은 감소하는 독특한 기질 특징이 관찰되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Unique Stroma of Higher-Grade Pancreatic Intraepithelial Neoplasia: Fibroblastic Cluster Formation and CD36 Downregulation",
+ "title_ko": "고등급 췌장 상피내 신생물의 독특한 기질: 섬유아세포 군집 형성 및 CD36 발현 감소",
+ "trial": null,
+ "type": "paper"
+}

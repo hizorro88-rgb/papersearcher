@@ -16,12 +16,173 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 411건 · 최근 30일 190건
+전체 419건 · 최근 30일 186건
 
-월별 보기: [2026-11](surgery/2026-11.md) · [2026-10](surgery/2026-10.md)
+월별 보기: [2026-12](surgery/2026-12.md) · [2026-11](surgery/2026-11.md) · [2026-10](surgery/2026-10.md)
 
 ## 최근 30일
 
+<a id="nct-nct07900789"></a>
+#### [주술기 췌장암 치료를 위한 항종양제 병용 HRS-4642 임상시험](https://clinicaltrials.gov/study/NCT07900789)
+<small>HRS-4642 Combined With Antitumor Agents for the Treatment of Perioperative Pancreatic Cancer</small>
+
+`임상시험` `3상` `신약·치료제` `치료 전반` `수술` · 2026-10-28 · ClinicalTrials.gov · Shanghai Hengrui Pharmaceutical Co., Ltd. · 중요도 1.00
+
+**NCT07900789** · 3상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07900789.md)
+
+이 연구는 고위험 수술 가능 또는 경계성 수술 가능 췌장암(HR-RPC/BRPC) 환자를 대상으로 HRS-4642와 젬시타빈(Gemcitabine Hydrochloride for Injection) 및 냅-파클리탁셀(Paclitaxel for Injection)(± SHR-1316) 병용요법의 유효성을 표준 치료와 비교하여 평가합니다. 주요 평가지표는 무사건 생존기간(EFS)입니다. 대상 환자는 만 18세부터 75세까지의 전신 치료 경험이 없는 췌장암 환자 825명입니다. 초록에 명시되지 않음.
+
+- 목표 환자 수는 825명입니다.
+- 대상 질환은 전신 치료 경험이 없는 고위험 수술 가능 또는 경계성 수술 가능 췌장암입니다.
+- 중재 방법으로 HRS-4642, SHR-1316, 젬시타빈(gemcitabine), 냅-파클리탁셀(nab-paclitaxel)이 사용됩니다.
+- 초록에 명시되지 않음.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT07900789) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07900789)</small>
+
+---
+<a id="nct-nct07796997"></a>
+#### [GI-06: 췌장 부분 절제술을 받는 환자에서 수술 전후 하이드로코르티손의 영향](https://clinicaltrials.gov/study/NCT07796997)
+<small>GI-06: The Impact of Perioperative Hydrocortisone on Patients Undergoing Partial Pancreatectomy</small>
+
+`임상시험` `1상` `수술` `치료 전반` `제약사·규제` · 2026-09-01 · ClinicalTrials.gov · University of Illinois at Chicago · 중요도 0.94
+
+**NCT07796997** · 1상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07796997.md)
+
+이 임상시험은 췌장 절제술을 받는 췌장암 등의 환자들을 대상으로 수술 전후 하이드로코르티손(hydrocortisone) 사용의 영향을 평가합니다. 총 20명의 환자를 무작위로 배정하여 수술 전후 하이드로코르티손을 투여하는 군과 표준 치료를 받는 군을 비교합니다. 주요 평가 항목은 수술 후 합병증, 부작용(adverse events), 항암 치료 시작 시기, 전체 생존기간(overall survival) 등입니다. 연구 기간은 4년으로 계획되었습니다.
+
+- 목표 인원은 총 20명이며, 단일 기관에서 진행되는 무작위 통제 임상시험입니다.
+- 시험군 환자들은 수술 시점에 하이드로코르티손 100밀리그램(mg)을 정맥 투여받고, 이후 8시간 간격으로 2회 더 투여받습니다.
+- 대조군은 표준 수술 전후 치료를 받으며 추가적인 스테로이드 치료를 받지 않습니다.
+- 수술 후 합병증, 부작용, 항암 치료 시작 시기, 전체 생존기간 등의 예후를 추적 관찰합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT07796997) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07796997)</small>
+
+---
+<a id="nct-nct02446093"></a>
+#### [경계성 절제 가능 췌장암에서 항암방사선치료 또는 SBRT와 병용한 수술 전 CAN-2409 임상시험](https://clinicaltrials.gov/study/NCT02446093)
+<small>Neoadjuvant CAN-2409 in Combination With Chemoradiation or SBRT for Borderline Resectable Pancreatic Adenocarcinoma</small>
+
+`임상시험` `2상` `신약·치료제` `치료 전반` `수술` · 2015-05-18 · ClinicalTrials.gov · Candel Therapeutics, Inc. · 중요도 0.87
+
+**NCT02446093** · 2상 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT02446093.md)
+
+이 연구는 FOLFIRINOX 선행 치료를 받은 경계성 절제 가능 췌장암 환자를 대상으로 CAN-2409와 전구약물(valacyclovir 또는 acyclovir)을 화학방사선치료(chemoradiation) 또는 정위체부방사선치료(SBRT)와 병용할 때의 안전성, 예비 효능, 면역 생물학적 활성을 평가하기 위한 임상시험입니다. 공개, 제2상 임상시험으로 진행되었으며 시험군은 표준 치료에 CAN-2409 병용을, 대조군은 표준 치료 단독을 2:1 비율로 무작위 배정받았습니다. 목표 환자 수는 26명이며 완료된 상태입니다.
+
+- 대상 질환은 경계성 절제 가능 췌장암(borderline resectable pancreatic adenocarcinoma)입니다.
+- FOLFIRINOX 기반 선행 항암화학요법을 최소 4개월(8주기) 이상 받은 환자가 참여했습니다.
+- 목표 인원은 26명이며, 시험군은 표준 치료에 CAN-2409와 전구약물을 추가로 투여받았습니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT02446093) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT02446093)</small>
+
+---
+<a id="nct-nct01174121"></a>
+#### [전이성 암 환자를 위한 종양 침윤 림프구(TIL)를 이용한 면역요법](https://clinicaltrials.gov/study/NCT01174121)
+<small>Immunotherapy Using Tumor Infiltrating Lymphocytes for Patients With Metastatic Cancer</small>
+
+`임상시험` `2상` `신약·치료제` `치료 전반` `수술` `신경내분비종양` · 2010-08-03 · ClinicalTrials.gov · National Cancer Institute (NCI) · 중요도 0.77
+
+**NCT01174121** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT01174121.md)
+
+이 임상시험은 표준 항암 치료에 불응성인 전이성 암 환자를 대상으로 자가 종양 침윤 림프구(TIL)와 면역관문억제제 pembrolizumab(펨브롤리주맙, 상품명 Keytruda) 및 고용량 aldesleukin(알데스류킨) 병용 요법의 안전성과 종양 축소 효과를 평가하는 2상 임상시험입니다. 전이성 췌장암을 포함한 상하부 위장관암, 간담도암, 비뇨생식기암, 유방암, 난소/자궁내막암, 내분비선암 환자 총 332명을 목표로 진행됩니다. 환자의 tumor(종양)에서 분리하여 실험실에서 배양한 TIL을 림프구 고갈 전처치(cyclophosphamide, fludarabine)와 함께 정맥 투여합니다. 주요 목적은 환자 맞춤형 TIL 세포 치료가 종양 축소를 유도할 수 있는지 확인하는 것입니다.
+
+- 목표 인원은 최대 332명이며 췌장암을 포함한 다양한 전이성 고형암 환자가 참여합니다.
+- 자가 종양 침윤 림프구(autologous TIL) 세포 치료와 pembrolizumab, 고용량 aldesleukin을 병용합니다.
+- 표준 전신 항암 치료에 실패한(refractory) 진행성 암 환자를 대상으로 합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT01174121) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT01174121)</small>
+
+---
+<a id="pmid-43112077"></a>
+#### [화학요법을 받은 절제 불가능한 췌장관선암 환자의 생존 예측을 위한 CT 라디오믹스: 후향적 연구](https://pubmed.ncbi.nlm.nih.gov/43112077/)
+<small>CT radiomics for predicting survival in patients with unresectable pancreatic ductal adenocarcinoma after chemotherapy: A retrospective study</small>
+
+`논문` `관찰연구` `진단·조기발견` `치료 전반` `수술` · 2026-11-30 · PubMed · Medicine (Baltimore) · 중요도 0.71
+
+이 연구는 화학요법을 받은 절제 불가능한 췌장관선암(pancreatic ductal adenocarcinoma) 환자 146명의 임상·방사선 자료와 CT 라디오믹스(radiomics) 특징을 후향적으로 분석했습니다. 855개의 라디오믹스 특징 중 15개를 선정하여 생존 예측 모델을 개발하고 검증했습니다. 라디오믹스 위험 점수와 임상 지표를 결합한 모델은 검증 세트에서 0.949의 C-지수(C-index)를 기록하며 전체 생존기간(overall survival)을 우수하게 예측했습니다. 결론적으로 라디오믹스 서명은 환자의 전체 생존을 예측하는 강력한 지표입니다.
+
+- 총 146명의 환자(훈련 코호트 102명, 테스트 코호트 44명)의 데이터가 분석되었습니다.
+- 결합 모델은 검증 세트에서 0.949(95% 신뢰구간 0.889-1.000)의 C-지수를 기록했습니다.
+- 라디오믹스 모델 단독의 C-지수는 0.901이었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43112077/) · [DOI](https://doi.org/10.1097/MD.0000000000051628) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43112077)</small>
+
+---
+<a id="pmid-43111558"></a>
+#### [유도 항암치료 후 절제 불가능한 국소 진행성 췌장암 환자에서 자기공명영상 유도 적응 방사선치료와 온열치료의 병합: HOTPANC 전향적 1상 임상시험](https://pubmed.ncbi.nlm.nih.gov/43111558/)
+<small>Consolidative MRI-guided adaptive radiotherapy combined with hyperthermia in locally advanced pancreatic cancer patients unsuitable for resection after induction chemotherapy (HOTPANC): a prospective phase I trial</small>
+
+`논문` `1상` `임상시험` `치료 전반` `지지요법·삶의질` `수술` · 2026-11-30 · PubMed · Strahlenther Onkol · 중요도 0.71
+
+본 연구는 유도 항암치료 후 질병 진행이 없고 수술이 불가능한 국소 진행성 췌장암(LAPC) 환자를 대상으로 자기공명영상 유도 온라인 적응 방사선치료(MRIgRT)와 지역 온열치료(RHT)를 결합한 1상 임상시험입니다. 총 16명의 환자가 등록되며, 치료의 타당성과 내인성을 평가하기 위한 전향적 단일군 연구입니다. 1차 평가변수는 치료 관련 3등급 이상의 독성 발생 여부입니다. 본 연구는 MRIgRT와 RHT를 병합하여 안전한 선량 증가와 국소 종양 제어 향상을 목표로 합니다.
+
+- 총 16명의 절제 불가능한 국소 진행성 췌장암 환자가 등록 대상입니다.
+- 자기공명영상 유도 온라인 적응 방사선치료(MRIgRT)와 지역 온열치료(RHT)를 병합합니다.
+- 1차 평가변수는 치료 시작부터 완료 후 12개월까지의 치료 관련 3등급 이상의 독성입니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43111558/) · [DOI](https://doi.org/10.1007/s00066-026-02624-y) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43111558)</small>
+
+---
+<a id="pmid-43108331"></a>
+#### [췌장암 수술 환자에서 로봇 수술 접근법과 수술까지의 시간 및 전체 생존율의 연관성](https://pubmed.ncbi.nlm.nih.gov/43108331/)
+<small>Association of Robotic Surgical Approach With Time to Surgery and Overall Survival Among Patients Undergoing Pancreatic Cancer Surgery</small>
+
+`논문` `관찰연구` `수술` `치료 전반` · 2026-11-29 · PubMed · J Surg Oncol · 중요도 0.71
+
+국가 암 데이터베이스(National Cancer Database)의 2010년부터 2019년까지 데이터를 바탕으로, 췌장관선암(pancreatic ductal adenocarcinoma) 환자 24,392명을 대상으로 수술 접근법이 수술까지의 시간(TTS)과 생존에 미치는 영향을 분석했습니다. 연구 결과 로봇 수술은 개복 수술에 비해 수술까지의 시간(TTS)이 15~42일 또는 43~120일 길어질 가능성이 더 높았습니다. 그러나 수술까지의 시간이 길어졌다고 해서 사망 위험이 더 높아지지는 않았습니다. 따라서 수술 일정이 다소 지연되더라도 적절한 로봇 수술 접근법을 배제할 필요는 없을 수 있습니다.
+
+- 총 24,392명의 환자 중 6,932명(28.4%), 13,486명(55.3%), 3,974명(16.3%)이 각각 수술까지의 시간(TTS) 1~14일, 15~42일, 43~120일 내에 수술을 받았습니다.
+- 로봇 수술은 개복 수술에 비해 TTS가 15~42일(수정 오즈비[aOR] 1.30, 95% 신뢰구간 1.11-1.51, p=0.003) 및 43~120일(aOR 1.45, 95% 신뢰구간 1.20-1.74, p<0.001)일 오즈가 더 높았습니다.
+- 로봇 수술 그룹 내에서 수술까지의 시간이 길어진 것은 더 높은 사망률과 연관이 없었습니다(p=0.476).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43108331/) · [DOI](https://doi.org/10.1002/jso.70468) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43108331)</small>
+
+---
+<a id="pmid-43108260"></a>
+#### [췌장 선암종의 췌장 절제술 및 완화적 위장관 우회술 후 초기 지질-단백질 리모델링: 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43108260/)
+<small>Early lipid-protein remodeling after pancreatic resection and palliative gastrointestinal bypass in pancreatic adenocarcinoma: a retrospective cohort study</small>
+
+`논문` `관찰연구` `수술` `치료 전반` `지지요법·삶의질` · 2026-09-08 · PubMed · Lipids Health Dis · 중요도 0.67
+
+이 연구는 췌장 선암종(pancreatic adenocarcinoma) 환자 213명을 대상으로 췌장 절제술 또는 완화적 위장관 수술 후 초기 30일 동안의 지질 및 단백질 변화를 평가한 후향적 단일기관 코호트 연구입니다. 수술 후 30일에 알부민(albumin), 고밀도 지단백 콜레스테롤(HDL cholesterol), 총 단백질이 유의하게 감소한 반면, 중성지방(triglycerides)은 특히 췌장 절제술 후 증가했습니다. 알부민 저하 현상은 완화적 위장관 문합술 후 85.3%, 췌장십이지장절제술(pancreaticoduodenectomy) 후 67.7%에서 나타났습니다. 연구 결과는 수술 후 대사 및 영양 상태 변화를 파악하기 위해 지질 수치를 활용할 수 있음을 시사합니다.
+
+- 수술 후 30일에 알부민은 8.65 g/L 감소했고, HDL 콜레스테롤은 9.0 mg/dL 감소했습니다.
+- 중성지방은 34.5 mg/dL 증가했으며, 주로 췌장 절제술 후 두드러진 변화를 보였습니다.
+- 저알부민혈증은 완화적 위장관문합술 환자의 85.3%와 췌장십이지장절제술 환자의 67.7%에서 발생했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43108260/) · [DOI](https://doi.org/10.1186/s12944-026-03040-y) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43108260)</small>
+
+---
+<a id="doi-10.21203-rs.3.rs-10861230-v1"></a>
+#### [호주 내 고령 췌장암 환자의 치료 양상 및 임상 결과: 실제 임상 데이터 분석](https://europepmc.org/article/PPR/PPR1380878)
+<small>Patterns of care and clinical outcomes for elderly patients in Australia with pancreatic cancer: analysis of real-world data</small>
+
+`프리프린트` `관찰연구` `치료 전반` `지지요법·삶의질` `수술` · 2026-11-30 · Europe PMC (preprint) · Research Square · 중요도 0.64
+
+이 연구는 호주의 23개 센터에서 수집된 데이터를 바탕으로 70세 이상의 고령 췌장암(pancreatic cancer, PC) 환자 2,232명을 대상으로 치료 양상과 결과를 분석했습니다. 환자들은 70~79세 그룹과 80세 이상 그룹으로 나누어 비교되었습니다. 분석 결과, 적극적인 치료를 받은 고령 환자들은 최적지지요법(best supportive care)만을 받은 환자들에 비해 전체 생존기간이 유의하게 더 높았습니다. 저자들은 나이 자체가 적극적인 치료 여부를 결정하는 유일한 기준이 되어야 하는 것은 아니라고 결론지었습니다.
+
+- 총 2,232명의 70세 이상 환자가 포함되었으며, 1,428명(64.0%)은 70~79세, 804명(36.0%)은 80세 이상이었습니다.
+- 진단 당시 수술 가능(resectable) 24.8%, 경계성 수술 가능(borderline resectable) 11.2%, 국소 진행성(unresectable locally advanced) 19.9%, 전이성(metastatic) 41.8%였습니다.
+- 70~79세 환자의 73.4%와 80세 이상 환자의 48.9%가 초기 수술을 받았습니다.
+- 모든 그룹에서 gemcitabine + nab-paclitaxel 병용요법이 가장 흔한 완화적 항암화학요법이었습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1380878) · [DOI](https://doi.org/10.21203/rs.3.rs-10861230/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-10861230/v1)</small>
+
+---
+<a id="pmid-43113361"></a>
+#### [수술 불가 췌장암에서 CT 유도 요오드-125 씨앗 삽입술 병행 화학요법과 단독 화학요법의 비교를 위한 체계적 문헌고찰 및 메타분석 프로토콜](https://pubmed.ncbi.nlm.nih.gov/43113361/)
+<small>Protocol for a systematic review and meta-analysis of CT-guided iodine-125 seed implantation plus chemotherapy versus chemotherapy alone in unresectable pancreatic cancer</small>
+
+`논문` `종설` `치료 전반` `기초연구` `수술` `진단·조기발견` · 2026-11-30 · PubMed · BMJ Open · 중요도 0.62
+
+이 논문은 수술이 불가능한 췌장암 환자를 대상으로 CT 유도 요오드-125 씨앗 삽입술(iodine-125 seed implantation)과 화학요법(chemotherapy)을 병행한 치료가 화학요법 단독 치료에 비해 효과와 안전성이 우수한지 평가하기 위한 체계적 문헌고찰과 메타분석의 프로토콜입니다. 연구자들은 주요 데이터베이스를 검색하여 관련 연구들을 수집하고 분석할 예정입니다. 초록에 구체적인 환자 수나 결과 수치는 명시되지 않았습니다.
+
+- 수술 불가 췌장암 환자를 대상으로 한 CT 유도 요오드-125 씨앗 삽입술 병행 화학요법과 단독 화학요법을 비교합니다.
+- 체계적 문헌고찰과 메타분석을 위한 연구 계획(프로토콜)을 다루고 있습니다.
+- 초록에 구체적인 환자 수나 생존기간 등의 수치는 명시되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43113361/) · [DOI](https://doi.org/10.1136/bmjopen-2026-123568) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43113361)</small>
+
+---
 <a id="nct-nct06282809"></a>
 #### [히스토트립시를 이용한 췌장선암 치료를 위한 HistoSonics Edison™ System의 안전성 평가 임상시험](https://clinicaltrials.gov/study/NCT06282809)
 <small>The HistoSonics Edison™ System for Treatment of Pancreatic Adenocarcinoma Using Histotripsy</small>
@@ -57,12 +218,17 @@ search:
 
 ---
 <a id="pmid-43106652"></a>
-#### [ASO Author Reflections: Integrating Preoperative CA19-9 and Host Immunonutritional Status to Stratify Overall Survival After Resection for Recurrent Pancreatic Ductal Adenocarcinoma](https://pubmed.ncbi.nlm.nih.gov/43106652/)
-`논문` `기타` `수술` `치료 전반` `진단·조기발견` `지지요법·삶의질` · 2026-11-28 · PubMed · Ann Surg Oncol · 중요도 0.60
+#### [ASO 저자 소견: 재발성 췌관선암 절제술 후 전체 생존율 분류를 위한 수술 전 CA19-9 및 숙주 면역영양 상태 통합](https://pubmed.ncbi.nlm.nih.gov/43106652/)
+<small>ASO Author Reflections: Integrating Preoperative CA19-9 and Host Immunonutritional Status to Stratify Overall Survival After Resection for Recurrent Pancreatic Ductal Adenocarcinoma</small>
 
-원문을 확인하세요.
+`논문` `종설` `수술` `치료 전반` `진단·조기발견` `지지요법·삶의질` · 2026-11-28 · PubMed · Ann Surg Oncol · 중요도 0.62
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43106652/) · [DOI](https://doi.org/10.1245/s10434-026-20977-7) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43106652)</small>
+이 논문은 재발성 췌관선암(pancreatic ductal adenocarcinoma) 절제술을 받은 환자들을 대상으로 수술 전 CA19-9 수치와 숙주의 면역영양 상태를 결합하여 전체 생존율(overall survival)을 계층화하는 방법을 다룹니다. 환자의 예후를 예측하기 위해 이러한 지표들을 통합하는 방안을 고찰했습니다. 초록에 세부 환자 수나 구체적인 수치 결과는 명시되지 않았습니다.
+
+- 수술 전 CA19-9 수치와 숙주의 면역영양 상태를 결합하여 재발성 췌관선암 절제술 후 전체 생존율을 예측합니다.
+- 구체적인 환자 수나 생존기간 수치는 초록에 명시되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43106652/) · [DOI](https://doi.org/10.1245/s10434-026-20977-7) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43106652)</small>
 
 ---
 <a id="pmid-43104478"></a>
@@ -80,6 +246,21 @@ search:
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43104478/) · [DOI](https://doi.org/10.1186/s13256-026-06274-7) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13813534/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43104478)</small>
 
 ---
+<a id="pmid-43104233"></a>
+#### [절제된 췌장관선암에서 5-플루오로우라실 대 젬시타빈 기반 선행화학요법 후 예후 요인의 차이](https://pubmed.ncbi.nlm.nih.gov/43104233/)
+<small>Divergence of Prognostic Factors After 5-Fluorouracil- Versus Gemcitabine-Based Neoadjuvant Chemotherapy in Resected Pancreatic Ductal Adenocarcinoma</small>
+
+`논문` `관찰연구` `치료 전반` `수술` `신약·치료제` · 2026-11-27 · PubMed · Ann Surg Oncol · 중요도 0.77
+
+이 연구는 선행화학요법(neoadjuvant chemotherapy, NAT) 후 수술을 받은 췌장관선암(pancreatic ductal adenocarcinoma, PDAC) 환자들을 대상으로 5-플루오로우라실(5-fluorouracil, 5-FU) 기반 치료와 젬시타빈(gemcitabine) 기반 치료에 따른 예후 요인의 차이를 분석했습니다. 네덜란드 및 미국 의료기관에서 2014년부터 2019년까지 수술을 받은 총 694명의 환자 데이터가 포함되었습니다. 전체 생존기간(overall survival, OS)은 5-FU 기반 치료군이 29개월, 젬시타빈 기반 치료군이 24개월로 나타났습니다. 상호작용 분석 결과, 5-FU로 치료받은 환자의 경우 신경외침윤(perineural invasion)에 따른 위험도는 완화되었고, 불량하거나 중등도의 치료 반응에는 위험도가 증가했습니다.
+
+- 총 694명의 환자가 포함되었으며 527명(76%)이 5-FU 기반, 167명(24%)이 젬시타빈 기반 선행화학요법을 받았습니다.
+- 전체 생존기간은 5-FU 기반 치료군 29개월, 젬시타빈 기반 치료군 24개월로 유사했습니다(p = 0.119, 조정 위험비 0.65, 95% 신뢰구간 0.35-1.21).
+- 5-FU 치료 환자에서 신경외침윤은 위험도가 낮아졌고, 불량하거나 중등도의 치료 반응은 위험도가 높아졌습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43104233/) · [DOI](https://doi.org/10.1245/s10434-026-20717-x) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43104233)</small>
+
+---
 <a id="pmid-43098952"></a>
 #### [췌장암 수술 후 단기 생존자와 장기 생존자의 종양 분자 및 전사체 특성 규명](https://pubmed.ncbi.nlm.nih.gov/43098952/)
 <small>Defining tumour molecular and transcriptomic characteristics of short-term and long-term survivors after pancreatic cancer surgery</small>
@@ -95,13 +276,19 @@ search:
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43098952/) · [DOI](https://doi.org/10.1002/ctm2.70912) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13811855/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43098952)</small>
 
 ---
-<a id="pmid-43104233"></a>
-#### [Divergence of Prognostic Factors After 5-Fluorouracil- Versus Gemcitabine-Based Neoadjuvant Chemotherapy in Resected Pancreatic Ductal Adenocarcinoma](https://pubmed.ncbi.nlm.nih.gov/43104233/)
-`논문` `기타` `치료 전반` `수술` `신약·치료제` · 2026-11-27 · PubMed · Ann Surg Oncol · 중요도 0.70
+<a id="pmid-43104232"></a>
+#### [ASO 저자 소고: 어떤 췌장암 환자가 병기 설정 복강경 검사를 받아야 하는가?](https://pubmed.ncbi.nlm.nih.gov/43104232/)
+<small>ASO Author Reflections: Which Pancreatic Cancer Patients Should Undergo Staging Laparoscopy?</small>
 
-BACKGROUND: Prognostic factors in resected pancreatic ductal adenocarcinoma (PDAC) have diverging impact on survival across the neoadjuvant (NAT) and upfront surgery settings. However, there is a lack of evidence regarding the impact of specific NAT regimens on prognostic factors.
+`논문` `종설` `수술` `진단·조기발견` · 2026-11-27 · PubMed · Ann Surg Oncol · 중요도 0.62
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43104233/) · [DOI](https://doi.org/10.1245/s10434-026-20717-x) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43104233)</small>
+이 논문은 췌장암 환자 중 어떤 환자가 병기 설정 복강경 검사(staging laparoscopy)를 받아야 하는지에 대한 저자의 성찰을 다룹니다. 초록에 세부 환자 수, 생존기간, 반응률 등의 구체적인 수치는 명시되지 않았습니다. 본 문헌은 수술 전 평가 과정에서 복강경 검사의 적절한 대상 선정에 대한 고찰을 제공합니다.
+
+- 초록에 구체적인 환자 수는 명시되지 않았습니다.
+- 초록에 구체적인 생존기간 수치는 명시되지 않았습니다.
+- 초록에 구체적인 위험비 수치는 명시되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43104232/) · [DOI](https://doi.org/10.1245/s10434-026-20928-2) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43104232)</small>
 
 ---
 <a id="nct-nct07616362"></a>
@@ -1498,23 +1685,6 @@ BACKGROUND: Prognostic factors in resected pancreatic ductal adenocarcinoma (PDA
 <small>[원문](https://clinicaltrials.gov/study/NCT07930936) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07930936)</small>
 
 ---
-<a id="nct-nct01174121"></a>
-#### [전이성 암 환자를 위한 종양침윤림프구(TIL)를 이용한 면역요법](https://clinicaltrials.gov/study/NCT01174121)
-<small>Immunotherapy Using Tumor Infiltrating Lymphocytes for Patients With Metastatic Cancer</small>
-
-`임상시험` `2상` `신약·치료제` `치료 전반` `수술` `신경내분비종양` · 2010-08-03 · ClinicalTrials.gov · National Cancer Institute (NCI) · 중요도 0.77
-
-**NCT01174121** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT01174121.md)
-
-본 임상시험은 표준 항암 치료에 실패한 전이성 상·하부 위장관암, 간담도암, 비뇨기생식기암, 유방암, 난소/자궁내막암, 내분비선암 환자를 대상으로 합니다. 환자 자신의 종양에서 분리·배양한 종양침윤림프구(TIL)를 림프구 고갈 전처치 화학요법, 고용량 알데스루킨(aldesleukin, IL-2), 그리고 펨브롤리주맙(pembrolizumab, 상품명 키트루다 Keytruda)과 함께 투여합니다. 연구의 목적은 이 맞춤형 세포 치료가 종양을 줄이는지 확인하고 안전성을 평가하는 것입니다.
-
-- 목표 환자 수는 최대 332명이며 2상 임상시험으로 진행됩니다.
-- 중재 방법으로 pembrolizumab, fludarabine, cyclophosphamide, aldesleukin, 자가 TIL을 사용합니다.
-- 객관적 반응률 20%를 목표로 설정하여 종양 축소 효과를 평가합니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT01174121) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT01174121)</small>
-
----
 <a id="nct-nct07009119"></a>
 #### [복강경 췌십이지장절제술](https://clinicaltrials.gov/study/NCT07009119)
 <small>Laparoscopic Pancreaticoduodenectomy</small>
@@ -2199,160 +2369,5 @@ BACKGROUND: Prognostic factors in resected pancreatic ductal adenocarcinoma (PDA
 - 기증자의 정상 조직 및 췌장암 환자의 수술 검체 중 비종양성 조직 부위를 포함하여 정상 췌장 미세구조 분석의 기준 프레임워크를 제공합니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/42995188/) · [DOI](https://doi.org/10.1038/s41597-026-08613-1) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13743551/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42995188)</small>
-
----
-<a id="pmid-42999014"></a>
-#### [CARG 점수를 통한 췌장암 수술 전후 항암화학요법 완수 예측 및 완수 여부와 전체 생존기간의 연관성](https://pubmed.ncbi.nlm.nih.gov/42999014/)
-<small>CARG Score Predicts Perioperative Chemotherapy Completion in Pancreatic Cancer: Association of Completion with Overall Survival</small>
-
-`논문` `관찰연구` `치료 전반` `수술` `지지요법·삶의질` · 2026-11-07 · PubMed · Ann Surg Oncol · 중요도 0.69
-
-수술 가능 및 정맥 침범이 있는 경계성 절제 가능 췌장암 환자 122명을 대상으로 수술 전후 항암화학요법 완수율과 전체 생존기간(OS)의 연관성을 후향적으로 분석했습니다. 전체 환자 중 52명(42.6%)이 수술 전후 항암화학요법을 기준치 이상으로 완수했습니다. 랜드마크 분석 시점을 통과한 102명 중 항암치료를 완수한 군의 5년 생존율은 42.8%로 미완수군(29.8%)에 비해 유의하게 높았습니다. 또한 항암제 독성 예측 도구인 CARG 점수가 높을수록 수술 전후 항암화학요법을 완수하지 못할 가능성이 유의하게 높았습니다.
-
-- 수술 전후 항암화학요법을 완수한 군의 5년 생존율은 42.8%로, 완수하지 못한 군의 29.8%보다 유의하게 높았습니다(p=0.022).
-- 다변량 분석 결과 수술 전후 항암치료를 완수하지 못한 환자는 사망 위험이 약 2.7배 높았습니다(HR 2.708, p=0.008).
-- 항암 독성 예측 도구인 CARG 점수가 높은 환자는 항암치료를 완전히 마칠 확률이 유의하게 낮았습니다(오즈비 0.204, p=0.021).
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42999014/) · [DOI](https://doi.org/10.1245/s10434-026-20864-1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42999014)</small>
-
----
-<a id="pmid-42995363"></a>
-#### [ASO 비주얼 초록: 임상적 M0 병기 췌장암에서 잠재적 전이의 예측 인자: 진단적 복강경 검사에 대한 전향적 다기관 분석](https://pubmed.ncbi.nlm.nih.gov/42995363/)
-<small>ASO Visual Abstract: Predictive Factors for Occult Metastases in Clinically M0 Pancreatic Cancer: A Prospective Multicenter Analysis of Staging Laparoscopy</small>
-
-`논문` `관찰연구` `수술` `진단·조기발견` · 2026-11-06 · PubMed · Ann Surg Oncol · 중요도 0.67
-
-본 논문은 임상적으로 원격 전이가 없는(M0) 췌장암 환자를 대상으로 진단적 복강경 검사(Staging Laparoscopy)를 통해 잠재적 전이를 예측하는 인자를 분석한 전향적 다기관 연구입니다. 수술 전 진단 단계에서 육안이나 영상으로 보이지 않던 잠재적 전이를 확인하는 데 목적이 있습니다. 세부 수치 및 연구 결과는 초록에 명시되지 않았습니다.
-
-- 임상적 M0 병기 췌장암 환자에서 진단적 복강경 검사를 통한 잠재적 전이 예측 인자를 분석한 전향적 다기관 연구입니다.
-- 세부 연구 결과 및 구체적 수치는 초록에 명시되지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42995363/) · [DOI](https://doi.org/10.1245/s10434-026-20879-8) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42995363)</small>
-
----
-<a id="pmid-42996876"></a>
-#### [복잡한 췌장암에서 다학제팀 기반 수술 기회 프레임워크의 개발 및 예비 임상 특성: 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/42996876/)
-<small>Development and preliminary clinical characterization of an MDT-defined surgical-window framework for complex pancreatic cancer: a retrospective cohort study</small>
-
-`논문` `관찰연구` `수술` `치료 전반` `지지요법·삶의질` · 2026-09-29 · PubMed · J Gastrointest Oncol · 중요도 0.61
-
-까다로운 혈관 침범, 간 소수전이(oligometastases), 심한 증상 등을 동반하여 표준 지침의 경계선에 있는 복잡한 췌장암 환자 37명을 대상으로 다학제팀(MDT) 논의를 통한 치료 경로를 후향적으로 분석했습니다. 환자들은 MDT 결정에 따라 수술을 포함한 수술 기회 경로 20명과 비수술 경로 17명으로 분류되어 경과를 추적 관찰받았습니다. 초기 MDT 결정 중 9건(24.3%)은 표준 지침을 벗어나 수술을 포함하는 전략이었으며, 이는 모두 종양 부담이 적은 4기 환자 중 매우 선별된 환자에서 적용되었습니다. 연구진은 이 결과가 수술의 인과적 이득을 입증한 것은 아니며 향후 전향적 검증이 필요하다고 결론지었습니다.
-
-- 복잡한 병태를 지닌 췌장암 환자 37명 중 20명은 수술을 포함한 경로로, 17명은 비수술 경로로 치료 방침이 결정되었습니다.
-- 표준 가이드라인을 벗어난 수술 포함 결정은 전체의 24.3%(9건)였으며, 모두 종양 부담이 낮은 4기 환자에서 신중하게 선택되었습니다.
-- 본 연구는 후향적 분석으로 수술이나 다학제 논의 자체의 생존 이득을 직접적으로 입증하지는 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42996876/) · [DOI](https://doi.org/10.21037/jgo-2026-0759) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13740579/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42996876)</small>
-
----
-<a id="pmid-42999012"></a>
-#### [국소 진행성 췌장암 환자 대상 냉동치료술의 안전성 및 유효성 분석 시각적 요약](https://pubmed.ncbi.nlm.nih.gov/42999012/)
-<small>ASO Visual Abstract: Analysis of the Safety and Efficacy of Cryoablation for Patients with Locally Advanced Pancreatic Cancer</small>
-
-`논문` `기타` `치료 전반` `수술` · 2026-11-07 · PubMed · Ann Surg Oncol · 중요도 0.60
-
-본 논문은 국소 진행성 췌장암(LAPC) 환자를 대상으로 냉동치료술(Cryoablation)의 안전성과 유효성을 분석한 연구의 시각적 요약입니다. 제공된 텍스트에 세부 초록 내용이 포함되어 있지 않아 구체적인 분석 수치는 확인할 수 없습니다. 자세한 연구 결과 및 치료 효과는 초록에 명시되지 않았습니다.
-
-- 국소 진행성 췌장암 환자에서 냉동치료술의 안전성과 유효성을 평가한 연구입니다.
-- 구체적인 생존기간, 안전성 수치 및 효과는 초록에 명시되지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42999012/) · [DOI](https://doi.org/10.1245/s10434-026-20840-9) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42999012)</small>
-
----
-<a id="pmid-42995914"></a>
-#### [NEIL2는 췌장암에서 전사-복제 충돌을 억제하기 위해 RNA 중합효소 II 동역학을 조절합니다](https://pubmed.ncbi.nlm.nih.gov/42995914/)
-<small>NEIL2 regulates RNA polymerase II dynamics to suppress transcription-replication conflicts in pancreatic cancer</small>
-
-`논문` `전임상` `기초연구` `수술` · 2026-10-20 · PubMed · bioRxiv · 중요도 0.59
-
-본 연구는 전사-복제 충돌(TRC)이 췌장암(PDAC) 환자의 종양 조직에서 증가되어 있으며 악성 진행과 연관되어 있음을 밝혔습니다. 연구진은 염기제거복구(BER) 경로의 DNA 글리코실레이스인 NEIL2가 췌장암 세포에서 전사-복제 충돌(TRC)을 조절하는 핵심 인자임을 규명했습니다. NEIL2의 손실은 RNA 중합효소 II(RNAPII)의 비정상적인 점유를 유발하여 복제 스트레스와 DNA 손상을 초래합니다. 이러한 결과는 NEIL2가 전사-복제 충돌(TRC)을 완화하는 새로운 역할을 함을 보여줍니다.
-
-- 전사-복제 충돌(TRC)은 췌장암 환자의 종양 조직에서 풍부하게 발견되며 악성 진행과 연관됩니다.
-- NEIL2의 손실은 RNA 중합효소 II(RNAPII)의 비정상적인 위치 점유를 유발합니다.
-- 변형된 RNAPII 동역학은 복제 스트레스, DNA 손상, 그리고 암세포 증식 저해로 이어집니다.
-- NEIL2의 전형적인 BER 기능에 필요한 DNA 결합 모티프는 TRC 조절에 필수가 아닙니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42995914/) · [DOI](https://doi.org/10.64898/2026.10.19.760262) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13738565/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42995914)</small>
-
----
-<a id="pmid-42999371"></a>
-#### [단일 세포 프로파일링을 통해 밝힌 췌장암의 쿠프로프토시스 조절 예후 바이오마커 GABBR1](https://pubmed.ncbi.nlm.nih.gov/42999371/)
-<small>Single-cell profiling reveals GABBR1 as a cuproptosis-regulated prognostic biomarker in pancreatic cancer</small>
-
-`논문` `전임상` `기초연구` `진단·조기발견` `수술` `치료 전반` · 2026-10-15 · PubMed · ILIVER · 중요도 0.53
-
-본 연구는 췌장암(PC)에서 구리 의존성 세포사멸인 쿠프로프토시스(cuproptosis)의 작용과 예후적 가치를 규명하기 위해 진행되었습니다. 단일 세포 유전자 분석과 면역조직화학 검사를 통해 암 관련 섬유아세포(CAF)가 쿠프로프토시스 활성이 가장 높은 세포군임을 확인했습니다. 연구진은 암 진행에 따라 발현이 감소하는 핵심 유전자 GABBR1을 발굴했으며, 이는 췌장암의 예후와 면역 반응을 예측하는 바이오마커로 활용될 수 있음을 제시했습니다.
-
-- 단일 세포 분석 결과 암 관련 섬유아세포(CAF)가 췌장암 조직 내에서 쿠프로프토시스 활성이 가장 높은 주요 세포 유형으로 확인되었습니다.
-- GABBR1, LIAS, LIPT1 유전자의 발현은 인접한 정상 조직에 비해 췌장암 종양 조직에서 현저하게 낮게 나타났습니다.
-- GABBR1 발현량이 높은 섬유아세포는 T세포 활성화 마커 및 면역 관문 유전자 발현이 증가되어 있어 환자의 예후 예측 모델에 유용함이 입증되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42999371/) · [DOI](https://doi.org/10.1016/j.iliver.2026.100276) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13743417/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42999371)</small>
-
----
-<a id="nct-nct05132504"></a>
-#### [수술 가능 췌장암 환자에서 선행화학요법 FOLFIRINOX와 pembrolizumab 병용 후 수술](https://clinicaltrials.gov/study/NCT05132504)
-<small>Neoadjuvant Folfirinox Combined With Pembrolizumab Followed by Surgery for Patients With Resectable Pancreatic Cancer</small>
-
-`임상시험` `2상` `신약·치료제` `치료 전반` `수술` · 2021-11-24 · ClinicalTrials.gov · Baylor College of Medicine · 중요도 0.90
-
-**NCT05132504** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT05132504.md)
-
-이 연구는 국소적이고 수술이 가능한 췌장 췌관선암(Pancreatic Ductal Adenocarcinoma) 환자를 대상으로 합니다. 환자들은 수술 전 선행치료로 pembrolizumab(펨브롤리주맙)이 포함된 FOLFIRINOX(폴피리녹스) 요법을 투여받습니다. 치료 후 수술적 절제와 수술 후 보조항암치료가 진행됩니다. 연구자들은 이 병용 요법의 안전성과 수술 전후 면역세포 반응 향상 효과를 평가합니다.
-
-- 목표 환자 수는 총 30명에서 39명 사이의 수술 가능 췌장암 환자입니다.
-- 환자들은 수술 전 6주기의 FOLFIRINOX와 2주기의 pembrolizumab을 투여받습니다.
-- 연구에서는 독성 모니터링을 통해 안전성을 지속적으로 평가합니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT05132504) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT05132504)</small>
-
----
-<a id="pmid-42994110"></a>
-#### [국소 췌관선암에서 선행 동시화학방사선요법 및 근치적 절제술 후 보조항암화학요법 완수가 생존에 미치는 영향](https://pubmed.ncbi.nlm.nih.gov/42994110/)
-<small>Survival impact of completing adjuvant chemotherapy after neoadjuvant chemoradiotherapy and curative-intent resection for localized pancreatic ductal adenocarcinoma</small>
-
-`논문` `관찰연구` `치료 전반` `수술` `신약·치료제` · 2026-11-03 · PubMed · Surg Oncol · 중요도 0.77
-
-본 연구는 국소 췌관선암 환자 158명을 대상으로 선행 동시화학방사선요법(NCRT)과 수술을 시행한 후, 수술 후 보조항암화학요법의 완수율과 생존 기간에 미치는 영향을 후향적으로 분석했습니다. 전체 환자 중 82.2%가 보조항암요법을 시작했고 54.4%가 5개월 이상 치료를 완수했습니다. 보조항암치료를 완수한 환자군의 전체 생존기간 중앙값은 63.7개월로, 미완수군(23.2개월)이나 미투여군(12.3개월)에 비해 유의하게 길었습니다. 연구진은 수술 후 보조치료의 순응도를 높이기 위한 주술기 관리 최적화가 환자의 예후를 향상시킬 수 있다고 결론지었습니다.
-
-- 보조항암화학요법을 완수한 환자의 전체 생존기간(OS) 중앙값은 63.7개월로 미완수군(23.2개월) 및 미투여군(12.3개월)보다 크게 연장되었습니다(p<0.001).
-- 보조항암치료 완수율은 절제 가능군(63.6%)에 비해 경계성 절제 가능군(47.8%)에서 유의하게 낮았습니다(p=0.048).
-- 고령과 수술 중 출혈량 증가는 보조항암치료를 끝까지 완수하지 못하게 만드는 독립적인 위험 요인으로 나타났습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42994110/) · [DOI](https://doi.org/10.1016/j.suronc.2026.102590) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42994110)</small>
-
----
-<a id="nct-nct07777211"></a>
-#### [진행성 췌장암 환자를 대상으로 하는 GKL-006 주사제에 대한 연구](https://clinicaltrials.gov/study/NCT07777211)
-<small>A Study of GKL-006 Injection in Patients With Advanced Pancreatic Cancer</small>
-
-`임상시험` `2상` `신약·치료제` `치료 전반` `수술` · 2026-08-20 · ClinicalTrials.gov · Beijing Gene Key Life Technology Co., Ltd · 중요도 1.00
-
-**NCT07777211** · 1상/2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07777211.md)
-
-이 임상시험은 진행성 췌장암 및 췌장 췌관선암(ductal adenocarcinoma of pancreas) 환자를 대상으로 GKL-006 주사제의 안전성, 내인성, 유효성을 평가하기 위한 다기관 1상/2a상 연구입니다. 1상은 주로 내인성과 안전성을 평가하며, 2상은 유효성을 중심적으로 평가합니다. GKL-006 주사제는 nab-paclitaxel(나브파클리탁셀) 및 gemcitabine(젬시타빈)과의 병용 요법으로 평가됩니다. 총 목표 환자 수는 52명입니다.
-
-- 목표 인원은 52명입니다.
-- 18세에서 75세 사이의 진행성 췌장암 환자가 대상입니다.
-- GKL-006 주사제와 nab-paclitaxel 및 gemcitabine의 병용 투여를 평가합니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07777211) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07777211)</small>
-
----
-<a id="nct-nct03073785"></a>
-#### [국소 진행성 췌장암에서 분할 정위체부 방사선 치료와 플루오로우라실 또는 카페시타빈 및 졸레드론산 병용 임상시험](https://clinicaltrials.gov/study/NCT03073785)
-<small>Hypofractionated Stereotactic Body Radiation &amp; Fluorouracil or Capecitabine for Locally Advanced Pancreatic Cancer</small>
-
-`임상시험` `2상` `신약·치료제` `치료 전반` `수술` · 2017-03-08 · ClinicalTrials.gov · University of Nebraska · 중요도 0.87
-
-**NCT03073785** · 2상 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT03073785.md)
-
-이 연구는 주변 조직이나 림프절로 퍼진 국소 진행성 췌장암 환자를 대상으로 정위체부 방사선 치료(SBRT)와 fluorouracil(플루오로우라실) 또는 capecitabine(카페시타빈)에 zoledronic acid(졸레드론산) 추가 여부에 따른 효과를 평가하는 2상 임상시험입니다. 주요 목적은 병용 치료의 효능과 독성을 평가하고, 국소 실패 없는 생존율, 전체 생존율, 수술적 절제율 및 반응률을 확인하는 것입니다. 환자들은 방사선 치료와 함께 항암화학요법 및 졸레드론산 치료를 받게 됩니다. 초록에 구체적인 생존율이나 반응률 수치는 명시되지 않았습니다.
-
-- 목표 환자 수는 46명이며 국소 진행성 췌장암 환자를 대상으로 합니다.
-- 분할 정위체부 방사선 치료(SBRT)와 fluorouracil 또는 capecitabine, zoledronic acid의 병용 효과를 평가합니다.
-- 초록에 구체적인 생존기간이나 반응률 등의 수치는 명시되지 않았습니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT03073785) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT03073785)</small>
 
 ---

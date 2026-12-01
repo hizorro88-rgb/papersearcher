@@ -16,7 +16,7 @@
   "drug"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "observational",
  "first_seen": "2026-11-29",
  "history": [
   {
@@ -26,8 +26,12 @@
   }
  ],
  "id": "pmid:43104233",
- "importance": 0.7,
- "key_points_ko": [],
+ "importance": 0.77,
+ "key_points_ko": [
+  "총 694명의 환자가 포함되었으며 527명(76%)이 5-FU 기반, 167명(24%)이 젬시타빈 기반 선행화학요법을 받았습니다.",
+  "전체 생존기간은 5-FU 기반 치료군 29개월, 젬시타빈 기반 치료군 24개월로 유사했습니다(p = 0.119, 조정 위험비 0.65, 95% 신뢰구간 0.35-1.21).",
+  "5-FU 치료 환자에서 신경외침윤은 위험도가 낮아졌고, 불량하거나 중등도의 치료 반응은 위험도가 높아졌습니다."
+ ],
  "last_updated": "2026-11-29",
  "links": {
   "doi": "10.1245/s10434-026-20717-x",
@@ -49,11 +53,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43104233/"
  },
- "summary_ko": "BACKGROUND: Prognostic factors in resected pancreatic ductal adenocarcinoma (PDAC) have diverging impact on survival across the neoadjuvant (NAT) and upfront surgery settings. However, there is a lack of evidence regarding the impact of specific NAT regimens on prognostic factors.",
- "summary_source": "excerpt",
+ "summary_ko": "이 연구는 선행화학요법(neoadjuvant chemotherapy, NAT) 후 수술을 받은 췌장관선암(pancreatic ductal adenocarcinoma, PDAC) 환자들을 대상으로 5-플루오로우라실(5-fluorouracil, 5-FU) 기반 치료와 젬시타빈(gemcitabine) 기반 치료에 따른 예후 요인의 차이를 분석했습니다. 네덜란드 및 미국 의료기관에서 2014년부터 2019년까지 수술을 받은 총 694명의 환자 데이터가 포함되었습니다. 전체 생존기간(overall survival, OS)은 5-FU 기반 치료군이 29개월, 젬시타빈 기반 치료군이 24개월로 나타났습니다. 상호작용 분석 결과, 5-FU로 치료받은 환자의 경우 신경외침윤(perineural invasion)에 따른 위험도는 완화되었고, 불량하거나 중등도의 치료 반응에는 위험도가 증가했습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Divergence of Prognostic Factors After 5-Fluorouracil- Versus Gemcitabine-Based Neoadjuvant Chemotherapy in Resected Pancreatic Ductal Adenocarcinoma",
- "title_ko": null,
+ "title_ko": "절제된 췌장관선암에서 5-플루오로우라실 대 젬시타빈 기반 선행화학요법 후 예후 요인의 차이",
  "trial": null,
  "type": "paper"
 }

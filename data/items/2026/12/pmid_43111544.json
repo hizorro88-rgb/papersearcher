@@ -1,0 +1,58 @@
+{
+ "abstract": "Pancreatic pseudotumors are non-neoplastic inflammatory, congenital, fatty, cystic, and vascular conditions that can closely mimic pancreatic ductal adenocarcinoma (PDAC) and lead to unnecessary intervention. Neoplastic PDAC mimics (neuroendocrine tumors, lymphoma, metastases, solid pseudopapillary neoplasms) are intentionally excluded; the focus is non-neoplastic entities, particularly those that commonly prompt unnecessary resection such as autoimmune pancreatitis (AIP) and intrapancreatic accessory spleen (IPAS) misdiagnosed as neuroendocrine tumor. This review synthesizes the imaging features of the principal mimics, with emphasis on autoimmune pancreatitis, paraduodenal pancreatitis, mass-forming chronic pancreatitis, intrapancreatic accessory spleen, lipomatous pseudohypertrophy, congenital variants, and vascular lesions. Useful discriminators include duct penetration or smooth tapering, duodenal wall cysts, signal and enhancement matching the spleen, fat-specific MRI behavior, preserved ductal and vascular anatomy, and direct continuity with vessels. Abrupt duct cutoff, upstream dilatation or atrophy, invasive vascular involvement, and metastases favor PDAC. Because individual findings and quantitative measures overlap, diagnosis should integrate pancreatic-protocol CT, MRI with MRCP, clinical history, prior imaging, and selective EUS-guided sampling or confirmatory nuclear imaging. The unifying principle throughout is that pseudotumors tend to preserve normal ductal and vascular architecture whereas PDAC tends to obliterate it. Familiarity with these patterns can reduce unnecessary surgery, prevent hazardous biopsy of vascular lesions, and avoid delayed cancer diagnosis.",
+ "authors": [
+  "Torkzad MR",
+  "Miller FH",
+  "Mittal PK"
+ ],
+ "categories": [
+  "diagnosis",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-01",
+ "history": [
+  {
+   "date": "2026-12-01",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43111544",
+ "importance": 0.72,
+ "key_points_ko": [
+  "췌장 가성종양은 췌관선암(PDAC)과 유사하게 보여 불필요한 수술로 이어질 수 있는 비종양성 질환입니다.",
+  "가성종양은 정상적인 관(duct) 및 혈관 구조를 보존하는 반면, 췌관선암(PDAC)은 이를 파괴하는 경향이 있습니다.",
+  "정확한 진단을 위해 췌장 프로토콜 CT, MRCP를 포함한 MRI, 임상 병력 및 EUS 조직검사 등을 통합하여 활용해야 합니다."
+ ],
+ "last_updated": "2026-12-01",
+ "links": {
+  "doi": "10.1007/s00261-026-05900-8",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43111544"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-11-30",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Abdom Radiol (NY)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43111544/"
+ },
+ "summary_ko": "이 논문은 췌관선암(PDAC)과 유사하게 보여 불필요한 시술이나 수술을 유발할 수 있는 비종양성 췌장 가성종양의 영상 특징을 정리한 문헌 고찰입니다. 자가면역성 췌장염(AIP) 및 췌장 내 부비장(IPAS) 등을 중점적으로 다루며, 가성종양은 정상적인 관 및 혈관 구조를 보존하는 경향이 있음을 강조합니다. 진단을 위해서는 췌장 프로토콜 CT, 자기공명담췌관조영술(MRCP)을 포함한 MRI, 임상 병력, 초음파내시경(EUS) 유도하 조직검사 등을 종합해야 합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Imaging characteristics of pancreatic pseudotumors: a review of inflammatory and non-inflammatory mimics of cancer",
+ "title_ko": "췌장 가성종양의 영상 소견: 암을 모방하는 염증성 및 비염증성 병변에 대한 고찰",
+ "trial": null,
+ "type": "paper"
+}

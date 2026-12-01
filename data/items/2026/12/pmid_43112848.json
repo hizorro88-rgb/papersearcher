@@ -1,0 +1,57 @@
+{
+ "abstract": null,
+ "authors": [
+  "Benhima N",
+  "Van Laethem JL",
+  "Sclafani F"
+ ],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-01",
+ "history": [
+  {
+   "date": "2026-12-01",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43112848",
+ "importance": 0.67,
+ "key_points_ko": [
+  "초록에 구체적인 환자 수는 명시되지 않았습니다.",
+  "초록에 생존기간이나 반응률 등 핵심 수치는 명시되지 않았습니다.",
+  "췌장암에서 인간 백혈구 항원(HLA)의 역할을 다루고 있습니다."
+ ],
+ "last_updated": "2026-12-01",
+ "links": {
+  "doi": "10.1016/S1470-2045(26)00438-9",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43112848"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Lancet Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43112848/"
+ },
+ "summary_ko": "이 논문은 췌장암(pancreatic cancer)에서 인간 백혈구 항원(HLA)이 미치는 영향에 대해 다룹니다. 초록에 환자 수, 생존기간, 반응률 등의 구체적인 수치는 명시되지 않았습니다. 본 연구는 종양 게놈 외의 요소가 췌장암에 작용하는 방식을 고찰합니다. 자세한 임상적 결과는 초록에 명시되지 않았습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Beyond the tumour genome: does HLA shape pancreatic cancer?",
+ "title_ko": "종양 게놈을 넘어: HLA가 췌장암에 영향을 미치는가?",
+ "trial": null,
+ "type": "paper"
+}

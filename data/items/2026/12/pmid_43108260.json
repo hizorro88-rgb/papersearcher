@@ -1,0 +1,63 @@
+{
+ "abstract": "BACKGROUND: Routine lipid parameters may provide accessible markers of postoperative metabolic adaptation after pancreatic cancer surgery, but their early perioperative trajectories remain incompletely characterized, particularly across different resectional and non-resectional procedures. We evaluated perioperative lipid-protein remodeling and its relationship with nutritional deterioration after pancreatic resection and palliative gastrointestinal surgery.\nMETHODS: This retrospective single-center cohort included 213 adults with histopathologically confirmed pancreatic adenocarcinoma (resected specimen or biopsy) undergoing pancreaticoduodenectomy, distal pancreatectomy with splenectomy, palliative gastrojejunostomy, or exploratory laparotomy without resection. Preoperative and approximately 30-day postoperative lipid profile, albumin, total protein, and CA 19 - 9 were analyzed using paired tests, mixed-effects models, ANCOVA, and correlation analyses.\nRESULTS: At 30 days, albumin decreased by 8.65 g/L (95% CI -9.80 to -7.50; -21.3%; p < 0.001), HDL cholesterol by 9.0 mg/dL (-20.0%; p < 0.001), and total protein by 8.5 g/L (p < 0.001); total and LDL cholesterol also decreased. Conversely, triglycerides increased by 34.5 mg/dL (95% CI + 21.0 to + 49.0; +30.3%; p < 0.001), predominantly after pancreatic resection, with a significant time × group interaction (p = 0.002). CA 19 - 9 remained stable (p = 0.68). Hypoalbuminaemia (< 35 g/L) occurred in 85.3% after palliative gastrojejunostomy and 67.7% after pancreaticoduodenectomy. In ANCOVA, postoperative albumin was lower after palliative gastrojejunostomy (β = -5.64 g/L; p = 0.003) and pancreaticoduodenectomy (β = -4.33 g/L; p = 0.02) versus distal pancreatectomy.\nCONCLUSIONS: Early postoperative lipid-protein remodeling is common after pancreatic and palliative gastrointestinal surgery for pancreatic adenocarcinoma. The combination of generalized albumin/HDL decline and procedure-specific triglyceride increase after pancreatic resection suggests distinct postoperative metabolic phenotypes. Routine lipid fractions, particularly triglycerides and HDL cholesterol, may provide clinically accessible insight into early postoperative lipid-metabolic trajectories and help identify patients requiring closer nutritional and metabolic follow-up, although prospective validation is needed.",
+ "authors": [
+  "Grząsiak-Kraj O",
+  "Kraj T",
+  "Antos G",
+  "Sicińska M",
+  "Strzelczyk J"
+ ],
+ "categories": [
+  "surgery",
+  "treatment",
+  "supportive"
+ ],
+ "entities": [
+  "whipple",
+  "distal-pancreatectomy"
+ ],
+ "evidence": "observational",
+ "first_seen": "2026-12-01",
+ "history": [
+  {
+   "date": "2026-12-01",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43108260",
+ "importance": 0.67,
+ "key_points_ko": [
+  "수술 후 30일에 알부민은 8.65 g/L 감소했고, HDL 콜레스테롤은 9.0 mg/dL 감소했습니다.",
+  "중성지방은 34.5 mg/dL 증가했으며, 주로 췌장 절제술 후 두드러진 변화를 보였습니다.",
+  "저알부민혈증은 완화적 위장관문합술 환자의 85.3%와 췌장십이지장절제술 환자의 67.7%에서 발생했습니다."
+ ],
+ "last_updated": "2026-12-01",
+ "links": {
+  "doi": "10.1186/s12944-026-03040-y",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43108260"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-09-08",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Lipids Health Dis",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43108260/"
+ },
+ "summary_ko": "이 연구는 췌장 선암종(pancreatic adenocarcinoma) 환자 213명을 대상으로 췌장 절제술 또는 완화적 위장관 수술 후 초기 30일 동안의 지질 및 단백질 변화를 평가한 후향적 단일기관 코호트 연구입니다. 수술 후 30일에 알부민(albumin), 고밀도 지단백 콜레스테롤(HDL cholesterol), 총 단백질이 유의하게 감소한 반면, 중성지방(triglycerides)은 특히 췌장 절제술 후 증가했습니다. 알부민 저하 현상은 완화적 위장관 문합술 후 85.3%, 췌장십이지장절제술(pancreaticoduodenectomy) 후 67.7%에서 나타났습니다. 연구 결과는 수술 후 대사 및 영양 상태 변화를 파악하기 위해 지질 수치를 활용할 수 있음을 시사합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Early lipid-protein remodeling after pancreatic resection and palliative gastrointestinal bypass in pancreatic adenocarcinoma: a retrospective cohort study",
+ "title_ko": "췌장 선암종의 췌장 절제술 및 완화적 위장관 우회술 후 초기 지질-단백질 리모델링: 후향적 코호트 연구",
+ "trial": null,
+ "type": "paper"
+}

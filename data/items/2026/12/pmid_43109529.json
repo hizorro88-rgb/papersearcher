@@ -1,0 +1,59 @@
+{
+ "abstract": "PURPOSE: While Helicobacter pylori infection has been linked to hepatopancreatobiliary (HPB) cancers, the impact of H. pylori eradication (HPE) on HPB cancers remains unclear. We compared the incidence and mortality of HPB cancer in H. pylori-treated individuals with those of the general population.\nMATERIALS AND METHODS: We performed a population-based study of 929395 individuals aged ≥20 years who underwent HPE therapy between 2009 and 2011. Standardized incidence ratios (SIRs) and standardized mortality ratios (SMRs) for HPB cancers were calculated using the one-sample log-rank test. HPB cancers analyzed included liver, gallbladder (GB)/biliary tract, and pancreatic cancers.\nRESULTS: Over a median follow-up period of 12.4 years, individuals who underwent HPE exhibited significantly lower incidence and mortality rates for HPB cancers than the general population [SIR, 0.73; 95% confidence interval (CI), 0.71-0.74; and SMR, 0.73; 95% CI, 0.72-0.75]. Similar significant results were observed for liver, GB/biliary tract, and pancreatic cancers when analyzed individually: the SIRs (95% CIs) were 0.73 (0.71-0.75), 0.79 (0.76-0.83), and 0.63 (0.60-0.66), respectively, and the SMRs (95% CIs) were 0.64 (0.62-0.67), 0.77 (0.73-0.81), and 0.91 (0.87-0.95), respectively.\nCONCLUSION: In this study, individuals who underwent HPE showed lower incidence and mortality rates of HPB cancers compared with the general population. These findings highlight the potential of HPE as a preventive measure against HPB cancers, extending beyond gastric cancer prevention. Given that HPB cancers are difficult to diagnose early and have high mortality rates, HPE represents a simple, effective intervention to mitigate the cancer burden.",
+ "authors": [
+  "Jung YS",
+  "Jeon S",
+  "Park B",
+  "Moon CM"
+ ],
+ "categories": [
+  "diagnosis",
+  "supportive",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-01",
+ "history": [
+  {
+   "date": "2026-12-01",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43109529",
+ "importance": 0.73,
+ "key_points_ko": [
+  "총 929,395명의 헬리코박터 파일로리 제균 치료 환자를 대상으로 인구 기반 연구를 수행했습니다.",
+  "중앙 12.4년 추적 관찰 결과, 전체 간담췌암의 표준화 발생비(SIR)는 0.73, 표준화 사망비(SMR)는 0.73이었습니다.",
+  "췌장암의 경우 표준화 발생비(SIR)는 0.63(95% 신뢰구간 0.60-0.66), 표준화 사망비(SMR)는 0.91(95% 신뢰구간 0.87-0.95)이었습니다."
+ ],
+ "last_updated": "2026-12-01",
+ "links": {
+  "doi": "10.3349/ymj.2025.0524",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43109529"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Yonsei Med J",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43109529/"
+ },
+ "summary_ko": "이 연구는 헬리코박터 파일로리 제균 치료(Helicobacter pylori eradication, HPE)를 받은 20세 이상 성인 929,395명을 대상으로 간담췌암(hepatopancreatobiliary cancers)의 발생률과 사망률을 일반 인구와 비교했습니다. 중앙 12.4년의 추적 관찰 기간 동안, 제균 치료를 받은 사람들은 일반 인구에 비해 간담췌암 발생률과 사망률이 유의하게 낮았습니다. 췌장암의 경우 표준화 발생비(SIR)는 0.63, 표준화 사망비(SMR)는 0.91로 나타났습니다. 이 결과는 헬리코박터 파일로리 제균 치료가 위암 예방을 넘어 간담췌암 예방을 위한 잠재적 수단임을 보여줍니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Reduced Incidence and Mortality of Hepatopancreatobiliary Cancers Following Helicobacter pylori Eradication",
+ "title_ko": "헬리코박터 파일로리 제균 치료 후 간담췌암 발생률 및 사망률 감소",
+ "trial": null,
+ "type": "paper"
+}

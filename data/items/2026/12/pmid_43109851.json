@@ -1,0 +1,62 @@
+{
+ "abstract": "BACKGROUND: Tumor-associated autoantibodies (TAAbs) are promising biomarkers for the early detection of pancreatic cancer (PC). This study aimed to identify TAAbs and develop a TAAb-based adjunctive model for PC detection.\nMETHODS: Serological proteome analysis (SERPA) was used to screen PC-associated TAAs from three pancreatic cancer cell lines. Differential immunoreactive spots between pooled PC and healthy sera were identified by two-dimensional electrophoresis and immunoblotting, followed by LC-MS/MS. Ten candidate TAAs were selected. Indirect ELISA was then performed in a multi-stage design using serum samples from PC patients, benign pancreatic diseases (BPDs) and healthy controls, with an independent temporal cohort for external validation. LASSO-regularized regression and supervised learning approaches were applied to develop diagnostic models based on TAAb optical density values.\nRESULTS: Nine TAAbs showed significantly higher levels in patients with PC than in those with BPDs and controls (adjusted P < 0.05). Compared with healthy controls, individual TAAbs showed AUCs of 0.52-0.73 with specificities of approximately 91-93%, and anti-MIP3a and anti-MDH2 had relatively higher AUCs than the other TAAbs. A logistic regression model based on seven TAAbs (anti-FUCA2, anti-HSPA5, anti-KRT2, anti-MDH2, anti-MIP3a, anti-SLAMF6, anti-TXLNA) achieved AUCs of 0.79 in both training and validation sets and 0.81 in the external set. The model also performed well in early-stage and CA19-9-negative PCs, and its combination with CA19-9 further improved the positive detection rate.\nCONCLUSIONS: A seven-TAAb logistic regression model showed robust discrimination of PC, including early-stage and CA19-9-negative disease, and may serve as a useful non-invasive adjunctive tool for PC detection.",
+ "authors": [
+  "Wei S",
+  "Liu Y",
+  "Li J",
+  "Lu M",
+  "Song Y",
+  "Sun J",
+  "Zhu J",
+  "Li T"
+ ],
+ "categories": [
+  "diagnosis",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-01",
+ "history": [
+  {
+   "date": "2026-12-01",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43109851",
+ "importance": 0.66,
+ "key_points_ko": [
+  "9개의 TAAb가 양성 췌장질환 및 대조군에 비해 췌장암 환자에서 유의하게 높은 수치를 보였습니다(조정된 P < 0.05).",
+  "개별 TAAb는 0.52~0.73의 AUC와 약 91~93%의 특이도를 나타냈습니다.",
+  "7가지 TAAb로 구성된 모델은 훈련 및 검증 세트에서 0.79, 외부 세트에서 0.81의 AUC를 달성했습니다."
+ ],
+ "last_updated": "2026-12-01",
+ "links": {
+  "doi": "10.1016/j.pan.2026.11.011",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43109851"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-25",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Pancreatology",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43109851/"
+ },
+ "summary_ko": "이 연구는 췌장암(PC) 조기 진단을 위한 종양 관련 자가항체(TAAb) 바이오마커를 발굴하고 진단 모델을 개발하기 위해 수행되었습니다. 혈청  protéome 분석(SERPA)을 통해 후보 항원을 선별하고, 환자 및 대조군 혈청을 이용한 다단계 검증을 거쳤습니다. 7개의 TAAb로 구성된 로지스틱 회귀 모델은 훈련, 검증 및 외부 검증 세트에서 각각 0.79에서 0.81의 AUC를 기록했습니다. 이 모델은 조기 췌장암과 CA19-9 음성 췌장암에서도 우수한 성능을 보였으며, CA19-9와의 결합 시 진단율이 더욱 향상되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "SERPA-guided identification of tumor-associated autoantibodies enables a multi-stage validation approach for pancreatic cancer detection",
+ "title_ko": "SERPA 기반 종양 관련 자가항체 발굴을 통한 췌장암 진단을 위한 다단계 검증 접근법",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,60 @@
+{
+ "abstract": "To investigate the ability of preoperative computed tomography (CT)-based radiomics signature to be used as prognostic indicators of unresectable pancreatic ductal adenocarcinoma () after chemotherapy and to develop radiomics-based prediction models, clinical-radiological data and radiomics features of 146 pancreatic cancer patients (102 in the training cohort and 44 in the testing cohort) were retrospectively reviewed. Radiomics features were selected using the least absolute shrinkage and selection operator Cox regression model. Multivariate Cox regression analysis was used to establish the radiomics model, clinical-radiological model, and combined model in the training cohort to predict survival of after chemotherapy, and the models were then validated in the testing cohort. Of the 855 radiomics features extracted from portal venous images, the 15 most stable features were selected. Multivariate Cox regression analysis identified the radiomics model risk score, diabetes, common hepatic artery invasion, and splenic vein invasion to construct a combined model for predicting overall survival of unresectable, with a C-index of 0.949 in the validation set (95% confidence interval [], 0.889-1.000). The C-indexes of the radiomics model and the clinical-radiological model were 0.901 (95%, 0.812-0.990) and 0.556 (95%, 0.382-0.730), respectively. In conclusion, radiomics signature is a powerful predictor associated with overall survival in patients with unresectable after chemotherapy, and the combined model performed well in predicting survival.",
+ "authors": [
+  "Zhu Y",
+  "Cui W",
+  "Jin H",
+  "Wang Z",
+  "Wang J"
+ ],
+ "categories": [
+  "diagnosis",
+  "treatment",
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-01",
+ "history": [
+  {
+   "date": "2026-12-01",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43112077",
+ "importance": 0.71,
+ "key_points_ko": [
+  "총 146명의 환자(훈련 코호트 102명, 테스트 코호트 44명)의 데이터가 분석되었습니다.",
+  "결합 모델은 검증 세트에서 0.949(95% 신뢰구간 0.889-1.000)의 C-지수를 기록했습니다.",
+  "라디오믹스 모델 단독의 C-지수는 0.901이었습니다."
+ ],
+ "last_updated": "2026-12-01",
+ "links": {
+  "doi": "10.1097/MD.0000000000051628",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43112077"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-30",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Medicine (Baltimore)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43112077/"
+ },
+ "summary_ko": "이 연구는 화학요법을 받은 절제 불가능한 췌장관선암(pancreatic ductal adenocarcinoma) 환자 146명의 임상·방사선 자료와 CT 라디오믹스(radiomics) 특징을 후향적으로 분석했습니다. 855개의 라디오믹스 특징 중 15개를 선정하여 생존 예측 모델을 개발하고 검증했습니다. 라디오믹스 위험 점수와 임상 지표를 결합한 모델은 검증 세트에서 0.949의 C-지수(C-index)를 기록하며 전체 생존기간(overall survival)을 우수하게 예측했습니다. 결론적으로 라디오믹스 서명은 환자의 전체 생존을 예측하는 강력한 지표입니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "CT radiomics for predicting survival in patients with unresectable pancreatic ductal adenocarcinoma after chemotherapy: A retrospective study",
+ "title_ko": "화학요법을 받은 절제 불가능한 췌장관선암 환자의 생존 예측을 위한 CT 라디오믹스: 후향적 연구",
+ "trial": null,
+ "type": "paper"
+}

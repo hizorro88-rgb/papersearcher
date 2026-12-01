@@ -1,0 +1,63 @@
+{
+ "abstract": "BACKGROUND: Pancreatic ductal adenocarcinoma (PDAC) has a poor prognosis, and the aryl hydrocarbon receptor (AHR) may promote its progression. This study aimed to investigate AHR- and cell proliferation-related genes (ACRGs) in PDAC.\nMETHODS: We analyzed PDAC datasets from public databases. Differential expression, Mendelian randomization (MR), and univariate Cox regression were used to identify prognostic ACRGs and construct a risk model. We performed functional enrichment, immune microenvironment, and drug sensitivity analyses. Single-cell RNA sequencing (GSE197177 dataset) profiled ACRG expression in key cells, and reverse transcription quantitative polymerase chain reaction (RT-qPCR) validated their expression levels.\nRESULTS: A risk model comprising three prognostic ACRGs (EIF2AK2, TGFBI, and BST2) was validated as the optimal prognostic signature. Subsequently, pathways like \"FceRI-mediated MAPK activation\" and immune cells like dendritic cells (DCs) and T helper 1 (Th1) cells were associated with risk stratification in PDAC patients. High-risk patients exhibited distinct immune evasion characteristics, with significantly increased expression of immune checkpoints. High-risk patients might respond to bortezomib, cediranib, and dasatinib. Moreover, dynamic changes in the expression of EIF2AK2, TGFBI, and BST2 were observed during the differentiation of key cells (DCs). Importantly, GSE62452 and RT-qPCR confirmed that EIF2AK2, TGFBI, and BST2 were highly expressed in PDAC patients.\nCONCLUSION: This study identified EIF2AK2, TGFBI, and BST2 as potential AHR- and cell proliferation-related prognostic markers for PDAC using MR, scRNA-seq, and RT-qPCR. The risk model showed potential predictive value and offers a reference for exploratory patient stratification and personalized treatment strategies. These findings warrant confirmation through further validation.",
+ "authors": [
+  "Li J",
+  "Wu S",
+  "Wang C",
+  "Geng C",
+  "Zhang J",
+  "Zhang S",
+  "Xu X",
+  "Liu C"
+ ],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-01",
+ "history": [
+  {
+   "date": "2026-12-01",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43112334",
+ "importance": 0.7,
+ "key_points_ko": [
+  "EIF2AK2, TGFBI, BST2를 포함하는 3개의 ACRG 위험 모델이 PDAC의 최적 예후 예측 서명으로 확인되었습니다.",
+  "고위험군 환자는 면역 체크포인트 발현이 유의하게 증가하는 등 뚜렷한 면역 회피 특성을 보였습니다.",
+  "고위험군은 bortezomib, cediranib, dasatinib 치료에 반응할 수 있는 것으로 예측되었습니다.",
+  "GSE62452 및 RT-qPCR 검증 결과 EIF2AK2, TGFBI, BST2는 PDAC 환자에서 높게 발현되었습니다."
+ ],
+ "last_updated": "2026-12-01",
+ "links": {
+  "doi": "10.1371/journal.pgen.1012315",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43112334"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-30",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "PLoS Genet",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43112334/"
+ },
+ "summary_ko": "본 연구는 공개 데이터베이스의 췌관선암(PDAC) 데이터를 분석하여 아릴 탄화수소 수용체(AHR) 및 세포 증식 관련 유전자(ACRG)의 예후적 가치를 조사했습니다. EIF2AK2, TGFBI, BST2의 세 가지 유전자로 구성된 위험 모델이 최적의 예후 예측 서명으로 확인되었습니다. 고위험군 환자들은 뚜렷한 면역 회피 특성을 보였으며, bortezomib, cediranib, dasatinib 등에 반응할 수 있는 것으로 나타났습니다. 또한 GSE62452 데이터셋과 역전사 1실시간 중합효소연쇄반응(RT-qPCR)을 통해 EIF2AK2, TGFBI, BST2가 췌관선암 환자에서 높게 발현됨을 확인했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Comprehensive analysis of aryl hydrocarbon receptor and cell proliferation-related gene signatures for prognosis in pancreatic ductal adenocarcinoma: Insights from multi-omics and Mendelian randomization",
+ "title_ko": "다중오믹스와 멘델리안 무작위화를 통한 췌관선암(PDAC)의 아릴 탄화수소 수용체 및 세포 증식 관련 유전자 서명 통합 분석",
+ "trial": null,
+ "type": "paper"
+}

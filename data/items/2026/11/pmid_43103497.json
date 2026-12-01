@@ -11,7 +11,8 @@
   "Wang Z"
  ],
  "categories": [
-  "basic"
+  "basic",
+  "drug"
  ],
  "entities": [],
  "evidence": "preclinical",
@@ -25,7 +26,11 @@
  ],
  "id": "pmid:43103497",
  "importance": 0.64,
- "key_points_ko": [],
+ "key_points_ko": [
+  "Trioxacarcin A(Txn-A)는 여러 췌관선암(PDAC) 세포주에서 나노몰 범위의 세포 증식 억제 활성을 보였습니다.",
+  "Txn-A는 PK59 췌장암 세포에서 콜로니 형성 생존을 억제하고 용량 의존적인 세포 자멸사(apoptosis)를 유발했습니다.",
+  "열 단백질 프로파일링(TPP) 분석 결과, Txn-A는 keratin 18(KRT18)을 특이적으로 안정화하는 것으로 나타났습니다."
+ ],
  "last_updated": "2026-11-29",
  "links": {
   "doi": "10.1016/j.bmcl.2026.130822",
@@ -47,11 +52,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43103497/"
  },
- "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) is one of the most lethal human malignancies with limited therapeutic options and poor clinical prognosis. In this study, we conducted a cell-based phenotypic screen of an in-house compound library containing clinical drugs and natural products to identify potent anti-PDAC small-molecule compounds.",
- "summary_source": "excerpt",
+ "summary_ko": "본 연구는 췌관선암(PDAC)에 효과적인 저분자 화합물을 찾기 위해 세포 기반 표현형 스크리닝을 진행했습니다. 그 결과 Trioxacarcin A(Txn-A)가 여러 PDAC 세포주에서 나노몰 범위의 세포 증식 억제 활성을 보이는 유망한 선도 물질로 확인되었습니다. 기능적 분석에서 Txn-A는 PK59 췌장암 세포의 콜로니 형성 생존을 억제하고 용량 의존적 세포 자멸사(apoptosis)를 유발했습니다. 또한, 열 단백질 프로파일링(TPP)과 세포 열 전환(CETSA) 분석을 통해 Txn-A가 keratin 18(KRT18)을 특이적으로 안정화한다는 사실을 밝혔습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Identification of Trioxacarcin A as a potent anti-pancreatic adenocarcinoma agent",
- "title_ko": null,
+ "title_ko": "강력한 항췌장암 활성제로서 Trioxacarcin A의 발굴",
  "trial": null,
  "type": "paper"
 }

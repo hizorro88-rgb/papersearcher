@@ -11,10 +11,11 @@
   "Miura T"
  ],
  "categories": [
+  "surgery",
   "diagnosis"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "review",
  "first_seen": "2026-11-29",
  "history": [
   {
@@ -24,8 +25,12 @@
   }
  ],
  "id": "pmid:43104232",
- "importance": 0.6,
- "key_points_ko": [],
+ "importance": 0.62,
+ "key_points_ko": [
+  "초록에 구체적인 환자 수는 명시되지 않았습니다.",
+  "초록에 구체적인 생존기간 수치는 명시되지 않았습니다.",
+  "초록에 구체적인 위험비 수치는 명시되지 않았습니다."
+ ],
  "last_updated": "2026-11-29",
  "links": {
   "doi": "10.1245/s10434-026-20928-2",
@@ -47,11 +52,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43104232/"
  },
- "summary_ko": "원문을 확인하세요.",
- "summary_source": "excerpt",
+ "summary_ko": "이 논문은 췌장암 환자 중 어떤 환자가 병기 설정 복강경 검사(staging laparoscopy)를 받아야 하는지에 대한 저자의 성찰을 다룹니다. 초록에 세부 환자 수, 생존기간, 반응률 등의 구체적인 수치는 명시되지 않았습니다. 본 문헌은 수술 전 평가 과정에서 복강경 검사의 적절한 대상 선정에 대한 고찰을 제공합니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "ASO Author Reflections: Which Pancreatic Cancer Patients Should Undergo Staging Laparoscopy?",
- "title_ko": null,
+ "title_ko": "ASO 저자 소고: 어떤 췌장암 환자가 병기 설정 복강경 검사를 받아야 하는가?",
  "trial": null,
  "type": "paper"
 }

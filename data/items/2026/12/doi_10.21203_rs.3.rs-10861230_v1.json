@@ -1,0 +1,66 @@
+{
+ "abstract": "<title>Abstract</title>  <p>Background  Pancreatic cancer (PC) is a leading cause of cancer-related deaths in high income countries and affects elderly people disproportionately. This study aims to investigate treatment patterns and outcomes for elderly patients with PC, with comparison between the 70–79 year and ≥ 80-year age groups. Methods  This observational study analysed prospectively collected data from the PURPLE Translational Registry, comprising data from twenty-three centres across Australia. Patients aged ≥ 70 years diagnosed with PC from 2010–2024 were included. Presentation, staging, and treatment patterns were analysed. Outcomes were compared against treatment patterns. Results  2232 patients were included, with 1428 (64.0%) aged 70–79 and 804 (36.0%) aged ≥ 80. At diagnosis, 24.8% (554/2232) had resectable PC (RPC), 11.2% (250/2232) had borderline resectable PC (BRPC), 19.9% (445/2232) had unresectable locally advanced PC (uLAPC) and 41.8% (933/2232) had metastatic PC (MPC). 2.24% (50/2232) had an unknown disease stage at diagnosis. The most common presenting symptoms were pain (41.4%), jaundice (34.6%) and weight loss ≥ 10% (27.6%). For RPC patients, upfront surgery occurred in 73.4% (303/413) of patients aged 70–79 years, and 48.9% (69/141) aged ≥ 80 years. In BRPC neoadjuvant therapy was administered in 57% (114/199) of patients aged 70–79 years and 17.6% (9/51) in those aged ≥ 80 years. 31.6% (36/114) of 70–79 patients who received neoadjuvant therapy underwent subsequent tumour resection. Within the uLAPC cohort, 49.6% (116/234) and 22.3% (47/211) of patients aged 70–79 and ≥ 80 years respectively, and 54.4% (307/564) and 19.2% (71/ 369) of MPC patients respectively received at least one line of palliative chemotherapy. Gemcitabine + Nab-Paclitaxel was the most common palliative chemotherapy regimen across all groups. Median overall survival was significantly higher in patients aged ≥ 70 who received curative or palliative intent treatment compared to patients who received best supportive care only. Conclusion  Treatment was significantly associated with improved median overall survival in elderly patients at all stages suggesting that age alone should not be determinant for active therapy. More prospective studies are warranted to understand the long-term outcomes of elderly pancreatic cancer patients.</p>",
+ "authors": [
+  "Hameed Z",
+  "Pilgrim CH",
+  "Nikfarjam M",
+  "Lum C",
+  "Day F",
+  "Wong R",
+  "Ananda S",
+  "Lomma C"
+ ],
+ "categories": [
+  "treatment",
+  "supportive",
+  "surgery"
+ ],
+ "entities": [
+  "gem-nabp"
+ ],
+ "evidence": "observational",
+ "first_seen": "2026-12-01",
+ "history": [
+  {
+   "date": "2026-12-01",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.21203/rs.3.rs-10861230/v1",
+ "importance": 0.64,
+ "key_points_ko": [
+  "총 2,232명의 70세 이상 환자가 포함되었으며, 1,428명(64.0%)은 70~79세, 804명(36.0%)은 80세 이상이었습니다.",
+  "진단 당시 수술 가능(resectable) 24.8%, 경계성 수술 가능(borderline resectable) 11.2%, 국소 진행성(unresectable locally advanced) 19.9%, 전이성(metastatic) 41.8%였습니다.",
+  "70~79세 환자의 73.4%와 80세 이상 환자의 48.9%가 초기 수술을 받았습니다.",
+  "모든 그룹에서 gemcitabine + nab-paclitaxel 병용요법이 가장 흔한 완화적 항암화학요법이었습니다."
+ ],
+ "last_updated": "2026-12-01",
+ "links": {
+  "doi": "10.21203/rs.3.rs-10861230/v1",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-11-30",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Research Square",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1380878"
+ },
+ "summary_ko": "이 연구는 호주의 23개 센터에서 수집된 데이터를 바탕으로 70세 이상의 고령 췌장암(pancreatic cancer, PC) 환자 2,232명을 대상으로 치료 양상과 결과를 분석했습니다. 환자들은 70~79세 그룹과 80세 이상 그룹으로 나누어 비교되었습니다. 분석 결과, 적극적인 치료를 받은 고령 환자들은 최적지지요법(best supportive care)만을 받은 환자들에 비해 전체 생존기간이 유의하게 더 높았습니다. 저자들은 나이 자체가 적극적인 치료 여부를 결정하는 유일한 기준이 되어야 하는 것은 아니라고 결론지었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Patterns of care and clinical outcomes for elderly patients in Australia with pancreatic cancer: analysis of real-world data",
+ "title_ko": "호주 내 고령 췌장암 환자의 치료 양상 및 임상 결과: 실제 임상 데이터 분석",
+ "trial": null,
+ "type": "preprint"
+}

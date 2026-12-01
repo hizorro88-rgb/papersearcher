@@ -24,9 +24,9 @@
  "id": "nct:NCT06922591",
  "importance": 0.9,
  "key_points_ko": [
-  "MTAP 유전자 결손 및 RAS 변이를 가진 진행성/전이성 췌장암 환자를 대상으로 TNG462 병용요법을 평가하는 1/2상 임상시험입니다.",
-  "TNG462를 RMC-6236, RMC-9805, mFOLFIRINOX 또는 gemcitabine(게무시타빈)/nab-paclitaxel(나브-팍리탁셀)과 병용하여 투여합니다.",
-  "이전 표준 치료 이력이 있고 ECOG 수행능력 평가 점수 0~1점인 환자 183명을 모집합니다."
+  "목표 환자 수는 총 183명입니다.",
+  "연구는 용량 증량(Phase 1)과 용량 확장(Phase 2) 두 단계로 진행됩니다.",
+  "초록에 구체적인 생존기간이나 반응률 수치는 명시되지 않았습니다."
  ],
  "last_updated": "2026-11-29",
  "links": {
@@ -51,8 +51,8 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT06922591"
  },
- "summary_ko": "TNG462-C102 is a Phase 1/2, open-label, multicenter study designed to determine the safety, tolerability, PK, PD, and preliminary antineoplastic activity of oral TNG462 in combination with RMC-6236, RMC-9805, mFOLFIRINOX or gemcitabine/nab-paclitaxel. The study comprises a dose escalation phase and a dose expansion phase.",
- "summary_source": "excerpt",
+ "summary_ko": "이 연구는 경구용 TNG462를 RMC-6236, RMC-9805, mFOLFIRINOX 또는 gemcitabine/nab-paclitaxel과 병용 투여할 때의 안전성과 항종양 효과를 평가하는 1/2상 임상시험입니다. MTAP 결손 및 RAS 변이가 있는 전이성 췌관선암(PDAC) 환자 등을 대상으로 용량 증량 및 확장 단계로 진행됩니다. 초록에 세부 생존기간이나 반응률 수치는 명시되지 않았습니다.",
+ "summary_source": "llm",
  "tags": [
   "PRMT5 inhibitor",
   "RAS G12D",
@@ -63,7 +63,7 @@
   "Targeted therapy"
  ],
  "title": "Study to Evaluate the Safety, Tolerability & Efficacy of TNG462 in Combination in PDAC & NSCLC Patients",
- "title_ko": "췌장관선암 및 비소세포폐암 환자 대상 TNG462 병용요법의 안전성, 내약성 및 유효성 평가 1/2상 임상시험",
+ "title_ko": "췌장암 및 비소세포폐암 환자에서 TNG462 병용 투여의 안전성, 내인성, 약동학 및 유효성을 평가하기 위한 임상시험",
  "trial": {
   "conditions": [
    "PDAC",
@@ -82,7 +82,7 @@
     "phone": "857-320-4899"
    }
   ],
-  "eligibility_ko": "선정 기준:\n- 만 18세 이상\n- ECOG 수행능력 평가 점수(ECOG PS) 0점 또는 1점\n- MTAP 단백질 소실 또는 MTAP 유전자의 이중 대립유전자 결실이 확인된 종양\n- RAS 변이 보유 (Arm A, B 해당)\n- 병리학적으로 확인된 전이성 췌장관선암(PDAC) 또는 국소 진행성/재발성/전이성 비소세포폐암(NSCLC)\n- 이전 표준 항암 치료 이력 보유\n- RECIST v1.1 기준 측정 가능한 병변 보유\n\n제외 기준:\n- 이전에 PRMT5 억제제 또는 MAT2A 억제제 치료를 받은 환자\n- RAS 표적 치료 이력 (Arm A, B 해당)\n- TNG462 또는 병용 약물 성분에 대한 과민반응/알레르기 보유\n- 전신 치료가 필요한 활동성 감염 또는 조절되지 않는 전신 질환\n- 경구 약물 흡수에 영향을 주는 위장관 기능 장애\n- 증상이 있는 활동성 또는 미치료 중추신경계(CNS) 뇌전이\n- 임상적으로 유의한 심혈관 질환 또는 간질환",
+  "eligibility_ko": "선정 기준:\n- 만 18세 이상 성인\n- ECOG 수행능력(PS) 0 또는 1\n- MTAP 단백질 소실 또는 MTAP 유전자의 양측 대립유전자 결손이 있는 종양\n- (A군 및 B군) RAS 변이가 있는 종양\n- 병리학적으로 확진된 전이성 PDAC 또는 국소 진행성, 재발성, 전이성 NSCLC\n- 이전 표준 치료를 받은 경험이 있는 환자\n- (A군 및 B군) 이전 RAS 표적 치료 경험이 없어야 함\n- RECIST v1.1 기준에 따른 측정 가능한 병변 존재\n\n제외 기준:\n- PRMT5 억제제 또는 MAT2A 억제제로 이전 치료를 받은 적이 있는 환자\n- (A군 및 B군) RMC-6236 또는 RMC-9805의 3상 임상시험에 참여한 적이 있는 환자\n- TNG462 및 병용 약물에 대한 알려진 알레르기나 과민반응이 있는 환자\n- 치료되지 않은 활성 중추신경계(CNS) 전이가 있는 환자\n- 활성 감염, 임산부, 수유부 등",
   "eligibility_text": "Inclusion Criteria:\n\n1. Is ≥18 years of age at the time of signature of the main study ICF.\n2. Has an ECOG PS of 0 or 1.\n3. Has a tumor with loss of MTAP protein or bi-allelic deletion of the MTAP gene\n4. Arms A and B only: Has a tumor with a RAS mutation\n5. Pathologically documented metastatic PDAC or locally advanced, recurrent or metastatic NSCLC\n6. Has received prior standard therapy\n7. Arms A and B only: Must not have received prior RAS-targeted therapy\n8. Has evidence of measurable disease based on RECIST v1.1.\n9. Adequate organ function\n10. Must be able to swallow tablets.\n11. Negative pregnancy test at screening\n12. Written informed consent must be obtained according to local guidelines\n\nExclusion Criteria:\n\n1. Has received prior treatment with a PRMT5 inhibitor, or MAT2A inhibitor\n2. Arms A and B only: Prior enrollment in any phase 3 clinical trial of RMC-6236 or RMC-9805\n3. Known allergy, hypersensitivity or intolerance to TNG462 (all arms), RMC-6236 Arm A), RMC-9805 (Arm B), mFOLFIRINOX (Arm C), gemcitabine/nab-paclitaxel (Arm D) or their excipients\n4. Has uncontrolled intercurrent illness that will limit compliance with the study requirements.\n5. Has an active infection requiring systemic therapy.\n6. Is currently participating in or has planned concurrent participation in a study of another investigational agent or device.\n7. Has impairment of GI function or disease that may significantly alter the absorption of the oral medications\n8. Has known or suspected active or untreated CNS metastases associated with progressive neurological symptoms\n9. Has current active liver disease from any cause\n10. Is known to be HIV positive, unless all the following criteria are met:\n\n    1. CD4+ count ≥300/µL.\n    2. Undetectable viral load.\n    3. Receiving highly active antiretroviral therapy\n11. Has clinically relevant cardiovascular disease\n12. History of or presence of active interstitial lung disease\n13. Is a female patient who is pregnant or lactating\n14. Is unwilling or unable to comply with the scheduled visits, study treatment administration plan, laboratory tests or other study procedures and study restrictions.\n15. Has a prior or ongoing clinically significant illness, medical condition, surgical history, physical finding, or laboratory abnormality that, in the investigator's opinion may affect the safety of the patient or impair the ability to assess study results",
   "enrollment": 183,
   "has_results": false,
@@ -104,18 +104,25 @@
     "KRAS_mutant"
    ],
    "ecog_max": 1,
-   "key_exclusions_ko": [],
+   "key_exclusions_ko": [
+    "치료되지 않은 중추신경계(CNS) 전이",
+    "활동성 감염",
+    "PRMT5 또는 MAT2A 억제제 이전 치료력",
+    "임산부 또는 수유부"
+   ],
    "max_prior_lines": null,
    "measurable_required": true,
    "min_prior_lines": 1,
-   "notes_ko": "",
-   "prior_excluded": [],
+   "notes_ko": "MTAP 결손 및 RAS 변이가 있는 전이성 또는 국소 진행성 췌장암(PDAC) 환자",
+   "prior_excluded": [
+    "KRAS_inhibitor"
+   ],
    "prior_required": [],
    "setting": [
     "metastatic",
     "locally_advanced"
    ],
-   "source": "rules"
+   "source": "llm"
   },
   "max_age": null,
   "min_age": "18 Years",

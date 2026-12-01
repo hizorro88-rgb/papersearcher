@@ -4,6 +4,7 @@
   "Jee H"
  ],
  "categories": [
+  "supportive",
   "treatment",
   "diagnosis",
   "industry"
@@ -20,12 +21,16 @@
  ],
  "id": "pmid:43106688",
  "importance": 0.77,
- "key_points_ko": [],
- "last_updated": "2026-11-30",
+ "key_points_ko": [
+  "총 2,820명의 췌관선암(PDAC) 환자가 포함된 코호트에서 4.5년의 중간 추적 관찰 기간 동안 1,230건의 사망이 발생했습니다.",
+  "다변량 보정 후 고강도 신체활동은 모든 원인에 의한 사망 위험 감소와 연관되었습니다(위험비[HR] 0.64, 95% 신뢰구간 0.56-0.73).",
+  "중등도 신체활동은 통계적으로 유의하지 않았습니다(위험비[HR] 0.85, 95% 신뢰구간 0.71-1.03)."
+ ],
+ "last_updated": "2026-12-01",
  "links": {
   "doi": "10.1002/cnr2.70777",
   "nct": [],
-  "pmcid": null,
+  "pmcid": "PMC13816339",
   "pmid": "43106688"
  },
  "pub_types": [
@@ -42,11 +47,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43106688/"
  },
- "summary_ko": "OBJECTIVE: Pancreatic cancer is characterized by poor survival, and evidence regarding modifiable lifestyle factors associated with mortality remains limited. This study investigated the association between physical activity intensity and all-cause mortality in a propensity score-matched cohort including patients with pancreatic cancer and non-cancer controls, and examined metabolic and comorbidity-related indicators of mortality.",
- "summary_source": "excerpt",
+ "summary_ko": "이 연구는 국민건강보험공단 데이터베이스를 이용하여 췌관선암(PDAC) 환자 2,820명을 대상으로 진단 전 신체활동 강도와 모든 원인에 의한 사망률 간의 연관성을 조사했습니다. 분석 결과, 진단 전 고강도 신체활동은 사망 위험 감소와 연관성이 있었으나, 관찰 연구의 한계로 인해 인과관계로 해석할 수는 없습니다. 대사 지표와 동반 질환 관련 지표들도 추가적인 예후 정보를 제공했습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Association of Pre-Diagnosis Vigorous-Intensity Physical Activity With Survival in Pancreatic Cancer: A Nationwide Cohort Study With Metabolic Prognostic Markers",
- "title_ko": null,
+ "title_ko": "췌장암 환자에서 진단 전 고강도 신체활동과 생존율의 연관성: 대사적 예후 지표를 포함한 전국 규모 코호트 연구",
  "trial": null,
  "type": "paper"
 }

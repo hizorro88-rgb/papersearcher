@@ -26,12 +26,17 @@
  ],
  "id": "pmid:43106247",
  "importance": 0.65,
- "key_points_ko": [],
- "last_updated": "2026-11-30",
+ "key_points_ko": [
+  "4년 전체 생존기간(OS)은 PRRT 군이 63.80%, TEMCAP 군이 50.58%였습니다.",
+  "위험비(HR)는 0.602로 PRRT 군에서 사망 위험이 유의하게 낮았습니다.",
+  "췌장 신경내분비종양 하위 그룹에서도 PRRT 군의 생존 기간이 더 길었습니다(위험비 0.531).",
+  "PRRT 군은 TEMCAP 군에 비해 입원 횟수와 빈혈, 혈소판감소증, 신부전 등의 부작용 발생률이 낮았습니다."
+ ],
+ "last_updated": "2026-12-01",
  "links": {
   "doi": "10.1007/s00259-026-08279-2",
   "nct": [],
-  "pmcid": null,
+  "pmcid": "PMC13816302",
   "pmid": "43106247"
  },
  "pub_types": [
@@ -49,13 +54,13 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43106247/"
  },
- "summary_ko": "PURPOSE: Peptide receptor radionuclide therapy (PRRT) with [177Lu]Lu-DOTA-TATE and temozolomide plus capecitabine (TEMCAP) are established systemic treatments for advanced gastroenteropancreatic neuroendocrine tumours (GEP-NETs), yet direct comparative evidence is limited. We aimed to compare real-world overall survival (OS) and further selected secondary clinical outcomes between PRRT and TEMCAP in patients with GEP-NETs using the TriNetX US Collaborative Network.",
- "summary_source": "excerpt",
+ "summary_ko": "본 연구는 진행성 위장관·췌장 신경내분비종양(GEP-NETs) 환자를 대상으로 방사성 리간드 치료인 [177Lu]Lu-DOTA-TATE(PRRT)와 temozolomide plus capecitabine(TEMCAP) 치료의 실제 임상 성과를 비교했습니다. TriNetX 미국 협력 네트워크를 활용한 후향적 코호트 연구이며 성향 점수 매칭을 통해 1:1로 환자군을 균형 있게 맞추었습니다. 연구 결과, PRRT는 TEMCAP에 비해 4년 전체 생존기간(OS)이 유의하게 더 높았습니다. 또한 PRRT는 TEMCAP 대비 전반적인 입원 횟수와 빈혈, 혈소판감소증, 신부전, 간부전 등의 부작용 발생률이 더 낮았습니다.",
+ "summary_source": "llm",
  "tags": [
   "신경내분비종양"
  ],
  "title": "Comparative effectiveness of [177Lu]Lu-DOTA-TATE versus temozolomide plus capecitabine in gastroenteropancreatic neuroendocrine tumours: A retrospective, real-world cohort study",
- "title_ko": null,
+ "title_ko": "위장관·췌장 신경내분비종양에서 [177Lu]Lu-DOTA-TATE와 temozolomide 및 capecitabine 병용요법의 비교 효과: 후향적 실제 임상 코호트 연구",
  "trial": null,
  "type": "paper"
 }

@@ -1,0 +1,63 @@
+{
+ "abstract": "IntroductionPhysical exercise reduces tumor growth in animal models and is associated with both lower cancer risk and reduced mortality in cancer patients. However, little is known about the effect of exercise on pancreatic cancer growth and progression.MethodsIn this exploratory study, patients scheduled for hepatopancreatobiliary surgery were assigned to two different groups based on results of a cardiopulmonary exercise test: either a single acute exercise session (n = 10), or a four-to five-week training program (n = 10). The training program, prescribed by a sports physician, combined endurance and high-intensity interval exercises, with changes in aerobic fitness measured by cardiopulmonary exercise testing. Serum samples were collected immediately before and after acute exercise, or at rest before and after the training program. Serum was applied to MiaPaCa-2 and PANC-1 pancreatic cancer cells for 72 hours, after which cell viability, migration, and invasion were measured. Serum cytokine levels were assessed using multiplex immunoassays.ResultsSerum collected after acute exercise reduced viability of MiaPaCa-2 and PANC-1 from 25.9% [95% CI 17.1-34.8%] to 17.6% [95% CI 12.8-22.5%] (p = 0.002), and from 52.9% [95% CI 38.8-67.0%] to 39.6% [95% CI 27.0-52.3%], (p = 0.015), respectively, without affecting migration or invasion. Acute exercise significantly increased serum levels of CCL11, Flt3-L, CXCL1, CXCL2, IL-1α, IL-1RA, IL-7, CXCL10, CCL19, PD-L1, CCL5, TNF-α, TNF-β, TRAIL, and VEGF. Despite improved aerobic fitness, no differences were observed in cell viability, migration, invasion, or cytokine levels between pre- and post-training serum.ConclusionsSerum collected after acute exercise reduced pancreatic cancer cell viability in vitro, suggesting that exercise-induced circulating factors may contribute to anti-tumor cell viability. These findings provide preliminary evidence that acute exercise modulates cancer cell behavior, though further in vivo and mechanistic studies are required to confirm clinical relevance.",
+ "authors": [
+  "Bos MD",
+  "Ho CSL",
+  "Kuikhoven M",
+  "Meyer NH",
+  "Bockhorn M",
+  "Kruyt FAE",
+  "Klaase JM",
+  "Hoogwater FJH"
+ ],
+ "categories": [
+  "basic",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-01",
+ "history": [
+  {
+   "date": "2026-12-01",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43111442",
+ "importance": 0.61,
+ "key_points_ko": [
+  "급성 운동 후 채취한 혈청은 MiaPaCa-2 세포의 생존력을 25.9%에서 17.6%로 감소시켰습니다 (p = 0.002).",
+  "급성 운동 후 채취한 혈청은 PANC-1 세포의 생존력을 52.9%에서 39.6%로 감소시켰습니다 (p = 0.015).",
+  "급성 운동은 CCL11, Flt3-L, CXCL1, CXCL2, IL-1α, IL-1RA, IL-7, CXCL10, CCL19, PD-L1, CCL5, TNF-α, TNF-β, TRAIL, VEGF의 혈청 수치를 유의하게 증가시켰습니다.",
+  "4~5주의 단기 트레이닝 프로그램 전후의 혈청은 세포 생존력이나 사이토카인 수치에 차이를 보이지 않았습니다."
+ ],
+ "last_updated": "2026-12-01",
+ "links": {
+  "doi": "10.1177/10732748261511115",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43111442"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-30",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Control",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43111442/"
+ },
+ "summary_ko": "본 연구는 간담췌 수술을 앞둔 환자들을 대상으로 급성 운동 또는 4~5주의 단기 운동 프로그램 전후에 채취한 혈청이 체외 췌장암 세포주(MiaPaCa-2 및 PANC-1)에 미치는 영향을 조사했습니다. 급성 운동 직후에 채취한 혈청은 세포 생존력을 유의하게 감소시켰으나 세포 이동이나 침윤에는 영향을 주지 않았습니다. 반면 4~5주의 단기 트레이닝 프로그램 전후에 채취한 혈청은 세포 생존력, 이동, 침윤, 사이토카인 수치에 변화를 보이지 않았습니다. 초록에 명시되지 않은 결과는 초록에 명시되지 않았습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Effects of Serum Collected After Acute Exercise and Short-Term Training on Pancreatic Cancer Cells in Vitro: Two Exploratory Paired Analyses",
+ "title_ko": "급성 운동 및 단기 트레이닝 후 채취한 혈청이 체외 췌장암 세포에 미치는 영향: 두 건의 탐색적 짝지은 분석",
+ "trial": null,
+ "type": "paper"
+}

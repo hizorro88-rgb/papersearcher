@@ -1,0 +1,59 @@
+{
+ "abstract": "BACKGROUND AND OBJECTIVES: Robotic pancreatic surgery is increasingly used, but scheduling may lengthen time to surgery (TTS) in solid malignancies. The association of surgical approach with TTS and the interaction between TTS and surgical approach in relation to survival were evaluated.\nMATERIALS AND METHODS: This retrospective cohort study included adults with pancreatic ductal adenocarcinoma undergoing upfront resection in the National Cancer Database (2010-2019). Multinomial logistic regression evaluated approach and TTS (1-14, 15-42, and 43-120 days). Extended Cox models evaluated mortality after a 120-day landmark and TTS-by-approach interactions.\nRESULTS: Of the 24,392 patients, 6932 (28.4%), 13,486 (55.3%), and 3,974 (16.3%) underwent surgery within 1-14, 15-42, and 43-120 days, respectively. Compared with open surgery, robotic surgery was associated with higher odds of TTS of 15-42 days (adjusted odds ratio [aOR], 1.30; 95% CI, 1.11-1.51; p = 0.003) and 43-120 days (aOR, 1.45; 95% CI, 1.20-1.74; p < 0.001). Among 20,383 landmark-eligible patients, TTS of 15-42 versus 1-14 days was associated with a lower hazard of death at 12 months after the landmark (hazard ratio [HR], 0.92; 95% CI, 0.89-0.96; p < 0.001), while TTS of 43-120 days was associated with lower mortality at 12 months (HR, 0.94; 95% CI, 0.89-0.99; p = 0.012), but not at 36 or 60 months. The TTS-mortality association did not differ by approach (p = 0.476); within the robotic group, longer TTS was not associated with higher mortality.\nCONCLUSION: Although robotic surgery was associated with longer TTS, TTS was not associated with higher post-landmark mortality. Modest scheduling delays alone may not warrant excluding an otherwise appropriate robotic approach.",
+ "authors": [
+  "Mohamed K",
+  "Yuza K",
+  "Needleman B",
+  "Meara M",
+  "Pawlik TM"
+ ],
+ "categories": [
+  "surgery",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-01",
+ "history": [
+  {
+   "date": "2026-12-01",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43108331",
+ "importance": 0.71,
+ "key_points_ko": [
+  "총 24,392명의 환자 중 6,932명(28.4%), 13,486명(55.3%), 3,974명(16.3%)이 각각 수술까지의 시간(TTS) 1~14일, 15~42일, 43~120일 내에 수술을 받았습니다.",
+  "로봇 수술은 개복 수술에 비해 TTS가 15~42일(수정 오즈비[aOR] 1.30, 95% 신뢰구간 1.11-1.51, p=0.003) 및 43~120일(aOR 1.45, 95% 신뢰구간 1.20-1.74, p<0.001)일 오즈가 더 높았습니다.",
+  "로봇 수술 그룹 내에서 수술까지의 시간이 길어진 것은 더 높은 사망률과 연관이 없었습니다(p=0.476)."
+ ],
+ "last_updated": "2026-12-01",
+ "links": {
+  "doi": "10.1002/jso.70468",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43108331"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-29",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Surg Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43108331/"
+ },
+ "summary_ko": "국가 암 데이터베이스(National Cancer Database)의 2010년부터 2019년까지 데이터를 바탕으로, 췌장관선암(pancreatic ductal adenocarcinoma) 환자 24,392명을 대상으로 수술 접근법이 수술까지의 시간(TTS)과 생존에 미치는 영향을 분석했습니다. 연구 결과 로봇 수술은 개복 수술에 비해 수술까지의 시간(TTS)이 15~42일 또는 43~120일 길어질 가능성이 더 높았습니다. 그러나 수술까지의 시간이 길어졌다고 해서 사망 위험이 더 높아지지는 않았습니다. 따라서 수술 일정이 다소 지연되더라도 적절한 로봇 수술 접근법을 배제할 필요는 없을 수 있습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Association of Robotic Surgical Approach With Time to Surgery and Overall Survival Among Patients Undergoing Pancreatic Cancer Surgery",
+ "title_ko": "췌장암 수술 환자에서 로봇 수술 접근법과 수술까지의 시간 및 전체 생존율의 연관성",
+ "trial": null,
+ "type": "paper"
+}

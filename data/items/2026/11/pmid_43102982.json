@@ -9,10 +9,13 @@
   "LeCompte MT"
  ],
  "categories": [
+  "treatment",
+  "supportive",
+  "industry",
   "trial"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "review",
  "first_seen": "2026-11-29",
  "history": [
   {
@@ -22,8 +25,13 @@
   }
  ],
  "id": "pmid:43102982",
- "importance": 0.7,
- "key_points_ko": [],
+ "importance": 0.72,
+ "key_points_ko": [
+  "총 4773개의 췌장암 임상시험 중 비용을 주요 결과로 포함한 경우는 5건(0.1%)뿐이었습니다.",
+  "비용을 결과로 다룬 74건의 임상시험 중 53건(1.1%)은 부차적 결과, 16건(0.3%)은 탐색적 결과였습니다.",
+  "비용을 포함한 임상시험 중 52건(70%)이 중재적 연구였으며, 주요 중재는 수술(38%)과 지지 요법(37%)이었습니다.",
+  "비용 결과와 비용 효과 분석의 부족은 환자, 보험사, 의료 시스템에 미치는 영향을 평가하는 데 장애물이 됩니다."
+ ],
  "last_updated": "2026-11-29",
  "links": {
   "doi": "10.1177/00031348261513880",
@@ -45,11 +53,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43102982/"
  },
- "summary_ko": "BackgroundClinical trials are crucial in advancing novel therapeutic interventions for pancreatic cancer. Given the increased cost of modern health care, cost considerations in clinical trials are important yet remain underrepresented in the literature.MethodsA comprehensive search of ClinicalTrials.gov identified all pancreatic cancer studies including cost in the trial description or as a study outcome.",
- "summary_source": "excerpt",
+ "summary_ko": "이 연구는 ClinicalTrials.gov를 통해 췌장암 임상시험에서 비용이 어떻게 평가되고 있는지 조사했습니다. 총 4773개의 췌장암 임상시험 중 비용을 주요 결과로 다룬 경우는 5건(0.1%), 부차적 결과로 다룬 경우는 53건(1.1%)에 불과했습니다. 비용을 결과로 포함한 임상시험 중 대부분은 중재적 연구였으며, 주로 지지 요법(supportive care)이나 수술(surgery)과 관련이 있었습니다. 연구진은 췌장암 임상시험에서 비용 평가의 부족이 환자와 의료 시스템에 미치는 영향을 평가하기 어렵게 만든다고 지적했습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Cost Evaluation in Pancreatic Cancer Clinical Trials: Implications for High-Value Care",
- "title_ko": null,
+ "title_ko": "췌장암 임상시험에서의 비용 평가: 고가치 치료를 위한 시사점",
  "trial": null,
  "type": "paper"
 }

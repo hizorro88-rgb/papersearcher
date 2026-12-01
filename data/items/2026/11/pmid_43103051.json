@@ -11,7 +11,8 @@
   "Zaker J"
  ],
  "categories": [
-  "basic"
+  "basic",
+  "diagnosis"
  ],
  "entities": [],
  "evidence": "preclinical",
@@ -25,7 +26,11 @@
  ],
  "id": "pmid:43103051",
  "importance": 0.57,
- "key_points_ko": [],
+ "key_points_ko": [
+  "M5A-IRDye700DX와 M5A-IRDye800CW 모두 피하 BxPC-3 종양에서 MIA PaCa-2 종양보다 유의하게 더 높은 종양 대 배경비(TBR)를 보였습니다(P < 0.05).",
+  "정위 마우스 모델에서 두 결합체 모두 높은 TBR로 BxPC-3 종양을 표지했습니다.",
+  "M5A-IRDye700DX는 실시간 종양 위치 확인 및 이미징을 위한 개념 증명을 입증했습니다."
+ ],
  "last_updated": "2026-11-29",
  "links": {
   "doi": "10.1016/j.jss.2026.10.046",
@@ -47,11 +52,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43103051/"
  },
- "summary_ko": "INTRODUCTION: The near-infrared fluorophore IRDye700DX is a photosensitizer used in near-infrared photoimmunotherapy to induce targeted cancer cell death when conjugated to tumor-targeting antibodies. The dye's fluorescence can also be used for targeted cancer imaging.",
- "summary_source": "excerpt",
+ "summary_ko": "이 연구는 인간 암배아항원(CEA)에 대한 항체인 M5A에 결합된 근적외선 형광 물질인 IRDye700DX와 IRDye800CW의 생체 내 종양 표적화 성능을 비교했습니다. BxPC-3(CEA 고발현) 및 MIA PaCa-2(CEA 저발현) 인간 췌장암 세포주를 이식한 마우스 모델에 각각 정맥 주사하여 형광 이미징을 수행했습니다. 두 결합체 모두 피하 BxPC-3 종양에서 특이적 형광 표지를 나타냈으며, 정위 모델에서도 높은 종양 대 배경비(TBR)를 확인했습니다. 초록에 명시된 환자 수와 수치 결과는 본문 내용에 구체적인 생존기간이나 위험비 없이 소수의 마우스 실험(n=3 또는 n=4)을 대상으로 진행되었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Comparison of Anti-Carcinoembryonic Antigen IRDye700 Versus IRDye800 for Labeling Pancreatic Cancer in Orthotopic Mouse Models",
- "title_ko": null,
+ "title_ko": "정위 마우스 모델에서 췌장암 표적화를 위한 항암아로배아항원 IRDye700과 IRDye800의 비교",
  "trial": null,
  "type": "paper"
 }

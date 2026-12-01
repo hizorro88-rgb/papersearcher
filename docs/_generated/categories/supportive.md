@@ -16,12 +16,119 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 241건 · 최근 30일 113건
+전체 249건 · 최근 30일 116건
 
-월별 보기: [2026-11](supportive/2026-11.md) · [2026-10](supportive/2026-10.md)
+월별 보기: [2026-12](supportive/2026-12.md) · [2026-11](supportive/2026-11.md) · [2026-10](supportive/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43106688"></a>
+#### [췌장암 환자에서 진단 전 고강도 신체활동과 생존율의 연관성: 대사적 예후 지표를 포함한 전국 규모 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43106688/)
+<small>Association of Pre-Diagnosis Vigorous-Intensity Physical Activity With Survival in Pancreatic Cancer: A Nationwide Cohort Study With Metabolic Prognostic Markers</small>
+
+`논문` `관찰연구` `지지요법·삶의질` `치료 전반` `진단·조기발견` `제약사·규제` · 2026-12-01 · PubMed · Cancer Rep (Hoboken) · 중요도 0.77
+
+이 연구는 국민건강보험공단 데이터베이스를 이용하여 췌관선암(PDAC) 환자 2,820명을 대상으로 진단 전 신체활동 강도와 모든 원인에 의한 사망률 간의 연관성을 조사했습니다. 분석 결과, 진단 전 고강도 신체활동은 사망 위험 감소와 연관성이 있었으나, 관찰 연구의 한계로 인해 인과관계로 해석할 수는 없습니다. 대사 지표와 동반 질환 관련 지표들도 추가적인 예후 정보를 제공했습니다.
+
+- 총 2,820명의 췌관선암(PDAC) 환자가 포함된 코호트에서 4.5년의 중간 추적 관찰 기간 동안 1,230건의 사망이 발생했습니다.
+- 다변량 보정 후 고강도 신체활동은 모든 원인에 의한 사망 위험 감소와 연관되었습니다(위험비[HR] 0.64, 95% 신뢰구간 0.56-0.73).
+- 중등도 신체활동은 통계적으로 유의하지 않았습니다(위험비[HR] 0.85, 95% 신뢰구간 0.71-1.03).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43106688/) · [DOI](https://doi.org/10.1002/cnr2.70777) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13816339/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43106688)</small>
+
+---
+<a id="pmid-43109529"></a>
+#### [헬리코박터 파일로리 제균 치료 후 간담췌암 발생률 및 사망률 감소](https://pubmed.ncbi.nlm.nih.gov/43109529/)
+<small>Reduced Incidence and Mortality of Hepatopancreatobiliary Cancers Following Helicobacter pylori Eradication</small>
+
+`논문` `관찰연구` `진단·조기발견` `지지요법·삶의질` `기초연구` · 2026-12-01 · PubMed · Yonsei Med J · 중요도 0.73
+
+이 연구는 헬리코박터 파일로리 제균 치료(Helicobacter pylori eradication, HPE)를 받은 20세 이상 성인 929,395명을 대상으로 간담췌암(hepatopancreatobiliary cancers)의 발생률과 사망률을 일반 인구와 비교했습니다. 중앙 12.4년의 추적 관찰 기간 동안, 제균 치료를 받은 사람들은 일반 인구에 비해 간담췌암 발생률과 사망률이 유의하게 낮았습니다. 췌장암의 경우 표준화 발생비(SIR)는 0.63, 표준화 사망비(SMR)는 0.91로 나타났습니다. 이 결과는 헬리코박터 파일로리 제균 치료가 위암 예방을 넘어 간담췌암 예방을 위한 잠재적 수단임을 보여줍니다.
+
+- 총 929,395명의 헬리코박터 파일로리 제균 치료 환자를 대상으로 인구 기반 연구를 수행했습니다.
+- 중앙 12.4년 추적 관찰 결과, 전체 간담췌암의 표준화 발생비(SIR)는 0.73, 표준화 사망비(SMR)는 0.73이었습니다.
+- 췌장암의 경우 표준화 발생비(SIR)는 0.63(95% 신뢰구간 0.60-0.66), 표준화 사망비(SMR)는 0.91(95% 신뢰구간 0.87-0.95)이었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43109529/) · [DOI](https://doi.org/10.3349/ymj.2025.0524) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43109529)</small>
+
+---
+<a id="pmid-43111558"></a>
+#### [유도 항암치료 후 절제 불가능한 국소 진행성 췌장암 환자에서 자기공명영상 유도 적응 방사선치료와 온열치료의 병합: HOTPANC 전향적 1상 임상시험](https://pubmed.ncbi.nlm.nih.gov/43111558/)
+<small>Consolidative MRI-guided adaptive radiotherapy combined with hyperthermia in locally advanced pancreatic cancer patients unsuitable for resection after induction chemotherapy (HOTPANC): a prospective phase I trial</small>
+
+`논문` `1상` `임상시험` `치료 전반` `지지요법·삶의질` `수술` · 2026-11-30 · PubMed · Strahlenther Onkol · 중요도 0.71
+
+본 연구는 유도 항암치료 후 질병 진행이 없고 수술이 불가능한 국소 진행성 췌장암(LAPC) 환자를 대상으로 자기공명영상 유도 온라인 적응 방사선치료(MRIgRT)와 지역 온열치료(RHT)를 결합한 1상 임상시험입니다. 총 16명의 환자가 등록되며, 치료의 타당성과 내인성을 평가하기 위한 전향적 단일군 연구입니다. 1차 평가변수는 치료 관련 3등급 이상의 독성 발생 여부입니다. 본 연구는 MRIgRT와 RHT를 병합하여 안전한 선량 증가와 국소 종양 제어 향상을 목표로 합니다.
+
+- 총 16명의 절제 불가능한 국소 진행성 췌장암 환자가 등록 대상입니다.
+- 자기공명영상 유도 온라인 적응 방사선치료(MRIgRT)와 지역 온열치료(RHT)를 병합합니다.
+- 1차 평가변수는 치료 시작부터 완료 후 12개월까지의 치료 관련 3등급 이상의 독성입니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43111558/) · [DOI](https://doi.org/10.1007/s00066-026-02624-y) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43111558)</small>
+
+---
+<a id="pmid-43108260"></a>
+#### [췌장 선암종의 췌장 절제술 및 완화적 위장관 우회술 후 초기 지질-단백질 리모델링: 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43108260/)
+<small>Early lipid-protein remodeling after pancreatic resection and palliative gastrointestinal bypass in pancreatic adenocarcinoma: a retrospective cohort study</small>
+
+`논문` `관찰연구` `수술` `치료 전반` `지지요법·삶의질` · 2026-09-08 · PubMed · Lipids Health Dis · 중요도 0.67
+
+이 연구는 췌장 선암종(pancreatic adenocarcinoma) 환자 213명을 대상으로 췌장 절제술 또는 완화적 위장관 수술 후 초기 30일 동안의 지질 및 단백질 변화를 평가한 후향적 단일기관 코호트 연구입니다. 수술 후 30일에 알부민(albumin), 고밀도 지단백 콜레스테롤(HDL cholesterol), 총 단백질이 유의하게 감소한 반면, 중성지방(triglycerides)은 특히 췌장 절제술 후 증가했습니다. 알부민 저하 현상은 완화적 위장관 문합술 후 85.3%, 췌장십이지장절제술(pancreaticoduodenectomy) 후 67.7%에서 나타났습니다. 연구 결과는 수술 후 대사 및 영양 상태 변화를 파악하기 위해 지질 수치를 활용할 수 있음을 시사합니다.
+
+- 수술 후 30일에 알부민은 8.65 g/L 감소했고, HDL 콜레스테롤은 9.0 mg/dL 감소했습니다.
+- 중성지방은 34.5 mg/dL 증가했으며, 주로 췌장 절제술 후 두드러진 변화를 보였습니다.
+- 저알부민혈증은 완화적 위장관문합술 환자의 85.3%와 췌장십이지장절제술 환자의 67.7%에서 발생했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43108260/) · [DOI](https://doi.org/10.1186/s12944-026-03040-y) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43108260)</small>
+
+---
+<a id="doi-10.21203-rs.3.rs-10861230-v1"></a>
+#### [호주 내 고령 췌장암 환자의 치료 양상 및 임상 결과: 실제 임상 데이터 분석](https://europepmc.org/article/PPR/PPR1380878)
+<small>Patterns of care and clinical outcomes for elderly patients in Australia with pancreatic cancer: analysis of real-world data</small>
+
+`프리프린트` `관찰연구` `치료 전반` `지지요법·삶의질` `수술` · 2026-11-30 · Europe PMC (preprint) · Research Square · 중요도 0.64
+
+이 연구는 호주의 23개 센터에서 수집된 데이터를 바탕으로 70세 이상의 고령 췌장암(pancreatic cancer, PC) 환자 2,232명을 대상으로 치료 양상과 결과를 분석했습니다. 환자들은 70~79세 그룹과 80세 이상 그룹으로 나누어 비교되었습니다. 분석 결과, 적극적인 치료를 받은 고령 환자들은 최적지지요법(best supportive care)만을 받은 환자들에 비해 전체 생존기간이 유의하게 더 높았습니다. 저자들은 나이 자체가 적극적인 치료 여부를 결정하는 유일한 기준이 되어야 하는 것은 아니라고 결론지었습니다.
+
+- 총 2,232명의 70세 이상 환자가 포함되었으며, 1,428명(64.0%)은 70~79세, 804명(36.0%)은 80세 이상이었습니다.
+- 진단 당시 수술 가능(resectable) 24.8%, 경계성 수술 가능(borderline resectable) 11.2%, 국소 진행성(unresectable locally advanced) 19.9%, 전이성(metastatic) 41.8%였습니다.
+- 70~79세 환자의 73.4%와 80세 이상 환자의 48.9%가 초기 수술을 받았습니다.
+- 모든 그룹에서 gemcitabine + nab-paclitaxel 병용요법이 가장 흔한 완화적 항암화학요법이었습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1380878) · [DOI](https://doi.org/10.21203/rs.3.rs-10861230/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-10861230/v1)</small>
+
+---
+<a id="pmid-43107961"></a>
+#### [행동, 대사, 임상, 유전, 환경 및 사회적 영역에 걸친 췌장암 위험 요인: 범위 문헌 고찰](https://pubmed.ncbi.nlm.nih.gov/43107961/)
+<small>Pancreatic cancer risk factors across behavioral, metabolic, clinical, genetic, environmental, and social domains: a scoping review</small>
+
+`논문` `종설` `진단·조기발견` `기초연구` `지지요법·삶의질` · 2026-09-08 · PubMed · BMC Cancer · 중요도 0.62
+
+이 연구는 췌장암(pancreatic cancer, PC) 위험과 관련된 다양한 요인을 조사한 기존 관찰 연구들을 검토한 범위 문헌 고찰(scoping review)입니다. 2001년부터 2026년 사이에 발표된 총 130편의 연구가 포함되었습니다. 흡연, 당뇨병(diabetes mellitus), 만성 췌장염(chronic pancreatitis), 비만 관련 지표, 고령, 췌장암 가족력이 가장 빈번하게 보고된 위험 요인으로 나타났습니다. 약물, 감염원, 환경 노출 등 다른 영역의 요인들은 상대적으로 연구가 적고 이질적이었습니다.
+
+- 2001년부터 2026년 사이에 발표된 총 130편의 관찰 연구가 포함되었습니다.
+- 췌장암 위험 요인과 관련하여 16가지 주요 주제가 확인되었습니다.
+- 흡연, 당뇨병, 만성 췌장염, 비만 관련 지표, 고령, 췌장암 가족력이 가장 자주 연구된 위험 요인입니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43107961/) · [DOI](https://doi.org/10.1186/s12885-026-16945-9) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43107961)</small>
+
+---
+<a id="pmid-43111442"></a>
+#### [급성 운동 및 단기 트레이닝 후 채취한 혈청이 체외 췌장암 세포에 미치는 영향: 두 건의 탐색적 짝지은 분석](https://pubmed.ncbi.nlm.nih.gov/43111442/)
+<small>Effects of Serum Collected After Acute Exercise and Short-Term Training on Pancreatic Cancer Cells in Vitro: Two Exploratory Paired Analyses</small>
+
+`논문` `전임상` `기초연구` `지지요법·삶의질` · 2026-11-30 · PubMed · Cancer Control · 중요도 0.61
+
+본 연구는 간담췌 수술을 앞둔 환자들을 대상으로 급성 운동 또는 4~5주의 단기 운동 프로그램 전후에 채취한 혈청이 체외 췌장암 세포주(MiaPaCa-2 및 PANC-1)에 미치는 영향을 조사했습니다. 급성 운동 직후에 채취한 혈청은 세포 생존력을 유의하게 감소시켰으나 세포 이동이나 침윤에는 영향을 주지 않았습니다. 반면 4~5주의 단기 트레이닝 프로그램 전후에 채취한 혈청은 세포 생존력, 이동, 침윤, 사이토카인 수치에 변화를 보이지 않았습니다. 초록에 명시되지 않은 결과는 초록에 명시되지 않았습니다.
+
+- 급성 운동 후 채취한 혈청은 MiaPaCa-2 세포의 생존력을 25.9%에서 17.6%로 감소시켰습니다 (p = 0.002).
+- 급성 운동 후 채취한 혈청은 PANC-1 세포의 생존력을 52.9%에서 39.6%로 감소시켰습니다 (p = 0.015).
+- 급성 운동은 CCL11, Flt3-L, CXCL1, CXCL2, IL-1α, IL-1RA, IL-7, CXCL10, CCL19, PD-L1, CCL5, TNF-α, TNF-β, TRAIL, VEGF의 혈청 수치를 유의하게 증가시켰습니다.
+- 4~5주의 단기 트레이닝 프로그램 전후의 혈청은 세포 생존력이나 사이토카인 수치에 차이를 보이지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43111442/) · [DOI](https://doi.org/10.1177/10732748261511115) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43111442)</small>
+
+---
 <a id="nct-nct06275737"></a>
 #### [국소 췌장관선암 및 식도위암 환자를 대상으로 한 8주간의 3재조합 수술 전 재활 프로그램의 타당성 연구 (POP-UP)](https://clinicaltrials.gov/study/NCT06275737)
 <small>POP-UP: a Single-arm, Two-cohort Study: an 8-week Trimodal Pre-habilitation Program for Patients With Pancreatic Ductal Adenocarcinoma and Oesogastric</small>
@@ -39,13 +146,50 @@ search:
 <small>[원문](https://clinicaltrials.gov/study/NCT06275737) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06275737)</small>
 
 ---
+<a id="pmid-43106888"></a>
+#### [저소득 및 중소득 국가에서 췌장암의 경제적 복지 부담](https://pubmed.ncbi.nlm.nih.gov/43106888/)
+<small>Economic welfare burden of pancreatic cancer in low- and middle-income countries</small>
+
+`논문` `관찰연구` `기초연구` `지지요법·삶의질` `치료 전반` · 2026-11-20 · PubMed · iScience · 중요도 0.68
+
+저소득 및 중소득 국가(LMIC)에서 췌장암이 초래하는 건강 손실과 경제적 복지 부담을 측정하기 위해 연구를 진행했습니다. 2023년 기준 췌장암은 122개 저소득 및 중소득 국가에서 647만 건의 장애보정생존연수(DALY)와 7,720억 달러의 손실 복지 가치(VLW)를 발생시켰습니다. 상위 중소득 국가가 절대적 손실 복지 가치의 88.3%를 기여했습니다. 2050년까지 주요 시나리오에 따르면 DALY는 1,088만 건, 손실 복지 가치는 1조 2,000억 달러에 이를 것으로 전망되었습니다.
+
+- 2023년 췌장암은 122개 저소득 및 중소득 국가에서 6.47 million DALYs(장애보정생존연수)를 발생시켰습니다.
+- 2023년 소득 탄력성(IE) = 1.0 기준 손실 복지 가치(VLW)는 US$772 billion으로 전체 GDP의 0.80%에 달했습니다.
+- 상위 중소득 국가는 절대적 손실 복지 가치의 88.3%를 차지했습니다.
+- 2050년에는 10.88 million DALYs와 US$1.20 trillion의 손실 복지 가치(VLW)에 도달할 것으로 전망되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43106888/) · [DOI](https://doi.org/10.1016/j.isci.2026.118312) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13815196/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43106888)</small>
+
+---
 <a id="pmid-43106652"></a>
-#### [ASO Author Reflections: Integrating Preoperative CA19-9 and Host Immunonutritional Status to Stratify Overall Survival After Resection for Recurrent Pancreatic Ductal Adenocarcinoma](https://pubmed.ncbi.nlm.nih.gov/43106652/)
-`논문` `기타` `수술` `치료 전반` `진단·조기발견` `지지요법·삶의질` · 2026-11-28 · PubMed · Ann Surg Oncol · 중요도 0.60
+#### [ASO 저자 소견: 재발성 췌관선암 절제술 후 전체 생존율 분류를 위한 수술 전 CA19-9 및 숙주 면역영양 상태 통합](https://pubmed.ncbi.nlm.nih.gov/43106652/)
+<small>ASO Author Reflections: Integrating Preoperative CA19-9 and Host Immunonutritional Status to Stratify Overall Survival After Resection for Recurrent Pancreatic Ductal Adenocarcinoma</small>
 
-원문을 확인하세요.
+`논문` `종설` `수술` `치료 전반` `진단·조기발견` `지지요법·삶의질` · 2026-11-28 · PubMed · Ann Surg Oncol · 중요도 0.62
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43106652/) · [DOI](https://doi.org/10.1245/s10434-026-20977-7) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43106652)</small>
+이 논문은 재발성 췌관선암(pancreatic ductal adenocarcinoma) 절제술을 받은 환자들을 대상으로 수술 전 CA19-9 수치와 숙주의 면역영양 상태를 결합하여 전체 생존율(overall survival)을 계층화하는 방법을 다룹니다. 환자의 예후를 예측하기 위해 이러한 지표들을 통합하는 방안을 고찰했습니다. 초록에 세부 환자 수나 구체적인 수치 결과는 명시되지 않았습니다.
+
+- 수술 전 CA19-9 수치와 숙주의 면역영양 상태를 결합하여 재발성 췌관선암 절제술 후 전체 생존율을 예측합니다.
+- 구체적인 환자 수나 생존기간 수치는 초록에 명시되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43106652/) · [DOI](https://doi.org/10.1245/s10434-026-20977-7) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43106652)</small>
+
+---
+<a id="pmid-43102982"></a>
+#### [췌장암 임상시험에서의 비용 평가: 고가치 치료를 위한 시사점](https://pubmed.ncbi.nlm.nih.gov/43102982/)
+<small>Cost Evaluation in Pancreatic Cancer Clinical Trials: Implications for High-Value Care</small>
+
+`논문` `종설` `치료 전반` `지지요법·삶의질` `제약사·규제` `임상시험` · 2026-11-27 · PubMed · Am Surg · 중요도 0.72
+
+이 연구는 ClinicalTrials.gov를 통해 췌장암 임상시험에서 비용이 어떻게 평가되고 있는지 조사했습니다. 총 4773개의 췌장암 임상시험 중 비용을 주요 결과로 다룬 경우는 5건(0.1%), 부차적 결과로 다룬 경우는 53건(1.1%)에 불과했습니다. 비용을 결과로 포함한 임상시험 중 대부분은 중재적 연구였으며, 주로 지지 요법(supportive care)이나 수술(surgery)과 관련이 있었습니다. 연구진은 췌장암 임상시험에서 비용 평가의 부족이 환자와 의료 시스템에 미치는 영향을 평가하기 어렵게 만든다고 지적했습니다.
+
+- 총 4773개의 췌장암 임상시험 중 비용을 주요 결과로 포함한 경우는 5건(0.1%)뿐이었습니다.
+- 비용을 결과로 다룬 74건의 임상시험 중 53건(1.1%)은 부차적 결과, 16건(0.3%)은 탐색적 결과였습니다.
+- 비용을 포함한 임상시험 중 52건(70%)이 중재적 연구였으며, 주요 중재는 수술(38%)과 지지 요법(37%)이었습니다.
+- 비용 결과와 비용 효과 분석의 부족은 환자, 보험사, 의료 시스템에 미치는 영향을 평가하는 데 장애물이 됩니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43102982/) · [DOI](https://doi.org/10.1177/00031348261513880) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43102982)</small>
 
 ---
 <a id="pmid-43104234"></a>
@@ -1687,101 +1831,5 @@ search:
 - 수술 후 통증 강도, 신체 기능 회복, 부작용 및 혈역학적 안정성을 비교 분석합니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07901582) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07901582)</small>
-
----
-<a id="nct-nct07072728"></a>
-#### [암 환자의 적응장애 치료를 위한 실로시빈 보조 심리치료 2b상 임상시험](https://clinicaltrials.gov/study/NCT07072728)
-<small>Psilocybin-Assisted Psychotherapy in Cancer Patients With Adjustment Disorder</small>
-
-`임상시험` `2상` `지지요법·삶의질` `신약·치료제` `진단·조기발견` · 2025-07-18 · ClinicalTrials.gov · Psyence Australia Pty Ltd · 중요도 0.80
-
-**NCT07072728** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07072728.md)
-
-본 임상시험은 암 진단으로 인해 적응장애(Adjustment Disorder) 및 불안 증상을 겪는 18세 이상 80세 이하의 암 환자를 대상으로 진행됩니다. 참가자들은 NPX-5(실로시빈, Psilocybin) 25mg, 10mg, 1mg(저용량 대조군) 중 하나를 무작위로 투여받으며 심리치료 세션을 병행하게 됩니다. 치료 10주 차에 반응이 없는 환자는 추가로 1회의 치료 주기를 더 진행할 수 있습니다. 암 진단 후 발생하는 극심한 정신적 스트레스와 불안을 완화하기 위한 새로운 지지요법의 효과와 안전성을 검증하는 것이 목적입니다.
-
-- 암 진단 후 적응장애 및 중등도 이상의 불안을 겪으며 예상 수명이 6개월 이상인 환자 87명을 대상으로 합니다.
-- NPX-5 25mg, 10mg, 1mg 투여군으로 1:1:1 무작위 배정되어 약물 투여와 8시간 심리치료 세션을 진행합니다.
-- ECOG 수행능력 평가 0~2점인 환자가 참여할 수 있으며, 최장 3개월간 장기 안전성을 추적 관찰합니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07072728) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07072728)</small>
-
----
-<a id="pmid-42958223"></a>
-#### [췌십이지장절제술을 위한 예방적 항생제: 타조박탐/피페라실린과 암피실린/설박탐을 비교하는 다기관 무작위 배정 임상시험 프로토콜](https://pubmed.ncbi.nlm.nih.gov/42958223/)
-<small>Prophylactic antibiotics for pancreaticoduodenectomy: study protocol for a multicenter randomized controlled trial comparing tazobactam/piperacillin versus ampicillin/sulbactam</small>
-
-`논문` `무작위` `수술` `지지요법·삶의질` `임상시험` · 2026-08-01 · PubMed · BMC Surg · 중요도 0.80
-
-췌십이지장절제술(PD) 후 흔히 발생하는 수술 부위 감염(SSI)을 예방하기 위해 두 가지 예방적 항생제를 비교하는 다기관 무작위 배정 임상시험의 연구 계획서입니다. 췌십이지장절제술을 받는 환자 320명을 대상으로 타조박탐/피페라실린(TAZ/PIPC) 또는 암피실린/설박탐(ABPC/SBT)을 투여하도록 배정합니다. 수술 후 30일 이내에 발생하는 수술 부위 감염 발생률의 차이를 확인하여 최적의 예방적 항생제 요법을 규명하고자 합니다.
-
-- 췌십이지장절제술을 받는 환자 총 320명을 대상으로 TAZ/PIPC와 ABPC/SBT를 1:1로 비교합니다.
-- 일차 평가변수는 미국 질병통제예방센터(CDC) 기준에 따른 수술 후 30일 이내 수술 부위 감염(SSI) 발생률입니다.
-- 수술 전 담즙 배액술 여부, 최소 침습 수술 여부, 췌관선암(PDAC) 여부에 따라 층화 무작위 배정이 이루어집니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42958223/) · [DOI](https://doi.org/10.1186/s12893-026-04092-8) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13717995/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42958223)</small>
-
----
-<a id="nct-nct07387263"></a>
-#### [유전자 검사의 주류화: 종양학 의사 주도 유전자 검사의 확장 및 확산을 위한 디지털 애플리케이션 평가](https://clinicaltrials.gov/study/NCT07387263)
-<small>Mainstreaming Genetics: Evaluation of a Digital Application to Scale and Spread Oncologist-initiated Genetic Testing</small>
-
-`임상시험` `기타` `지지요법·삶의질` `진단·조기발견` `치료 전반` · 2026-02-04 · ClinicalTrials.gov · Unity Health Toronto · 중요도 0.69
-
-**NCT07387263** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07387263.md)
-
-이 연구는 종양학 의사가 직접 생식세포(germline) 유전자 검사를 주도하는 환경에서 디지털 플랫폼인 'GA-Mainstream'의 효과를 평가하는 무작위 대조 임상시험입니다. 췌장암, 유방암, 난소암, 전립선암, 위장관암 환자 180명을 대상으로 기존 표준 교육 방식과 비교합니다. 유전자 검사 전후 과정에서 디지털 플랫폼을 제공하여 환자의 심리적 스트레스를 줄이고 유전 질환 지식 및 임파워먼트를 향상시킬 수 있는지 확인합니다.
-
-- 췌장암을 포함한 5가지 성인 암 환자 180명을 대상으로 진행하는 무작위 대조 임상시험입니다.
-- 종양학 의사가 주도하는 유전자 검사 시 디지털 플랫폼(GA-Mainstream) 활용군과 기존 표준 관리군을 비교합니다.
-- 주요 평가 지표는 암 위험 평가 다차원 영향 설문(MICRA)으로 측정한 유전자 검사 관련 심리적 스트레스 변화입니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07387263) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07387263)</small>
-
----
-<a id="pmid-42957528"></a>
-#### [췌장암 조기 진단 향상을 위한 전략 및 도구](https://pubmed.ncbi.nlm.nih.gov/42957528/)
-<small>Strategies and tools for enhancing early detection of pancreatic cancer</small>
-
-`논문` `종설` `진단·조기발견` `치료 전반` `지지요법·삶의질` · 2026-10-29 · PubMed · J Formos Med Assoc · 중요도 0.69
-
-본 종설 논문은 5년 생존율이 약 12%에 불과한 췌장암의 조기 진단률을 높이기 위한 최신 전략과 기술을 정리했습니다. BRCA2, STK11, CDKN2A 유전자 변이 보유자나 가족성 췌장암 고위험군을 대상으로 내시경 초음파(EUS) 및 자기공명영상(MRI) 감시 검사가 권장됩니다. 또한 혈중 순환 종양 DNA(ctDNA) 등 최신 생체 표지자(바이오마커)와 인공지능(AI) 기반 영상 분석, 췌장암 관련 당뇨병 등 당뇨·악액질 증상을 종합 활용하는 방안을 제시합니다.
-
-- 췌장암은 초기 증상이 없고 영상으로 발견하기 어려워 진단이 늦어지며 5년 생존율은 약 12% 수준입니다.
-- 유전자 변이(BRCA2, STK11, CDKN2A) 보유자 및 가족성 췌장암 고위험군은 내시경 초음파(EUS)와 자기공명영상(MRI)을 통한 정기적 감시 검사가 권장됩니다.
-- 혈중 순환 종양 DNA(ctDNA), 세포외 소포체 등 새로운 바이오마커와 CA19-9 결합 검사, 인공지능(AI) 영상 분석 기법이 조기 진단 가능성을 높이고 있습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42957528/) · [DOI](https://doi.org/10.1016/j.jfma.2026.10.024) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42957528)</small>
-
----
-<a id="pmid-42961246"></a>
-#### [췌장 신경내분비종양: 수술적 절제 후 임상병리학적 분석 및 수술 후 생존율 - 3차 대학병원에서의 10년간 경험](https://pubmed.ncbi.nlm.nih.gov/42961246/)
-<small>PANCREATIC NEUROENDOCRINE TUMORS: CLINICOPATHOLOGICAL ANALYSIS AND POSTOPERATIVE SURVIVAL FOLLOWING SURGICAL RESECTION-A DECADE OF EXPERIENCE AT A TERTIARY UNIVERSITY HOSPITAL</small>
-
-`논문` `관찰연구` `수술` `치료 전반` `지지요법·삶의질` `신경내분비종양` · 2026-10-26 · PubMed · Arq Gastroenterol · 중요도 0.68
-
-이 연구는 2013년부터 2023년까지 췌장 신경내분비종양(PNET)으로 수술적 절제를 받은 환자 24명을 대상으로 한 후향적 코호트 연구입니다. 환자들의 임상병리학적 특징과 수술 후 결과를 분석했습니다. 연구 결과, 평균 전체 생존기간(overall survival)은 70.4 ± 58개월이었으며, 1등급 종양이 2등급에 비해 더 긴 생존 경향을 보였습니다. 수술 후 사망률은 8.3%였으며 췌십이지장절제술(pancreaticoduodenectomy)과 연관되었습니다. 저자들은 조직학적 등급이 PNET의 핵심 예후 인자라고 결론지었습니다.
-
-- 총 24명의 환자가 수술적 절제를 받았으며, 평균 전체 생존기간(overall survival)은 70.4 ± 58개월입니다.
-- 조직학적 분류는 2등급(grade 2)이 62.5%, 1등급(grade 1)이 33.3%, MiNEN이 4.2%였습니다.
-- 1등급 종양의 평균 생존기간은 98 ± 68.1개월, 2등급은 59.1 ± 49.5개월로 1등급에서 더 긴 생존 경향을 보였습니다(P=0.06).
-- 수술 후 사망률은 8.3%였으며 췌십이지장절제술(pancreaticoduodenectomy)과 관련이 있었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42961246/) · [DOI](https://doi.org/10.1590/S0004-2803.24612025-089) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13721020/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42961246)</small>
-
----
-<a id="pmid-42958068"></a>
-#### [췌장관선암의 유일한 임상 양상으로 나타난 췌장성 지방조직염: 증례 보고](https://pubmed.ncbi.nlm.nih.gov/42958068/)
-<small>Pancreatic panniculitis as the sole manifestation of pancreatic ductal adenocarcinoma: a case report</small>
-
-`논문` `증례` `진단·조기발견` `수술` `치료 전반` `지지요법·삶의질` · 2026-08-01 · PubMed · BMC Gastroenterol · 중요도 0.54
-
-이 논문은 복통이나 체중 감소 없이 림프절 결절 형태의 피부 증상만으로 내원한 79세 여성 환자의 증례를 보고합니다. 혈중 리파제(lipase) 수치가 상승해 있었고, 피부 조직검사와 복부 영상 검사를 통해 췌장두부의 췌장관선암(pancreatic ductal adenocarcinoma)과 동반된 췌장성 지방조직염(pancreatic panniculitis)으로 진단되었습니다. 환자는 총췌장절제술(total pancreatectomy)을 받았고 수술 후 보조항암치료로 mFOLFIRINOX를 시행했으며, 피부 병변은 수술 후 첫 주 이내에 소실되었습니다.
-
-- 79세 여성 환자가 복통이나 체중 감소 없이 하지의 통증을 동반한 피하 결절을 유일한 증상으로 내원했습니다.
-- 혈중 리파제 수치가 1000 U/L 이상으로 상승해 있었고, 피부 생검에서 췌장성 지방조직염의 특징적인 소견이 확인되었습니다.
-- 복부 영상 검사에서 췌장두부에 14mm 크기의 종괴가 발견되었고, 수술 후 조직검사에서 25mm 크기의 췌장관선암(pT2N2R0)으로 확진되었습니다.
-- 환자는 총췌장절제술과 mFOLFIRINOX 보조항암치료를 받았으며, 피부 병변은 수술 후 첫 주 안에 사라졌습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42958068/) · [DOI](https://doi.org/10.1186/s12876-026-05174-w) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13718008/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42958068)</small>
 
 ---

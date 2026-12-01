@@ -1,0 +1,63 @@
+{
+ "abstract": "In this work, we designed, synthesized, and characterized two luminescent cyclometalated Ir(III) complexes, [Ir(N^C)2(TPBT)](PF6), featuring a triazolopyridine-benzothiazole (TPBT) ancillary ligand obtained through an unusual ring-chain-ring isomerization, where HN^C represents 2-phenylpyridine (Hppy) for [1][PF6] and 2-(3,5-difluorophenyl)pyridine (H-3,5-dfppy) for [2][PF6]. Both complexes exhibited structured phosphorescence emission bands with microsecond-scale excited-state lifetimes that were modulated by fluorination of the cyclometalating ligand. Density functional theory (DFT) calculations further revealed that the lowest triplet excited states of both complexes are predominantly ligand-centered (3LC), with spin density mainly localized on the TPBT framework. Electrochemical studies revealed a TPBT-centered reduction process in both complexes, further highlighting the role of the ancillary ligand in their electronic properties. Additionally, both complexes were capable of generating reactive oxygen species (ROS) and catalyzing NADH photooxidation under light irradiation. Upon irradiation at 420 nm, [1]+ and [2]+ exhibited potent photocytotoxicity against three pancreatic cancer cell lines (AsPC-1, BxPC-3, and CFPAC-1), with IC50 values of 6 ± 0-15 ± 4 nM and phototoxicity indices of up to 247.4 under normoxic conditions. Notably, both complexes retained nanomolar photocytotoxicity under hypoxia while exhibiting substantially lower cytotoxicity toward nonmalignant pancreatic ductal epithelial cells. Further investigations revealed enhanced lipid peroxidation and ferrostatin-1-mediated recovery of cell viability, suggesting the involvement of a ferroptosis-associated cell-death pathway in [2]+-mediated photocytotoxicity. These findings highlight the role of ligand design in regulating the excited-state properties and biological activity of Ir(III) complexes, supporting their potential development as photoactive agents for pancreatic cancer treatment.",
+ "authors": [
+  "Hsieh CY",
+  "Chang HY",
+  "Liu CT",
+  "Pan YJ",
+  "Lin SJ",
+  "Chien SY",
+  "Weng CC",
+  "Hua SA"
+ ],
+ "categories": [
+  "basic",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-01",
+ "history": [
+  {
+   "date": "2026-12-01",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43109246",
+ "importance": 0.49,
+ "key_points_ko": [
+  "두 이리듐(III) 착물은 420 nm 빛 조사 시 췌장암 세포주(AsPC-1, BxPC-3, CFPAC-1)에 대해 6 ± 0에서 15 ± 4 nM 범위의 IC50 값을 보였습니다.",
+  "정상 산소 상태에서 광독성 지수(phototoxicity index)는 최대 247.4에 달했습니다.",
+  "저산소 상태에서도 나노몰 수준의 광세포독성을 유지했습니다.",
+  "페로토시스 억제제인 ferrostatin-1을 통해 세포 생존력이 회복되어, 철-의존적 세포 사멸(ferroptosis) 경로가 관여함을 시사했습니다."
+ ],
+ "last_updated": "2026-12-01",
+ "links": {
+  "doi": "10.1039/d6dt02541b",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43109246"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-30",
+ "relevance": 0.3,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Dalton Trans",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43109246/"
+ },
+ "summary_ko": "본 연구에서는 새로운 이리듐(III) 착물인 [1][PF6]과 [2][PF6]을 설계하고 합성했습니다. 이 두 착물은 빛을 조사했을 때 활성산소종(ROS)을 생성하고 NADH 광산화를 촉매하는 능력을 보였습니다. 420 nm 파장의 빛을 조사했을 때, 이 착물들은 세 가지 췌장암 세포주(AsPC-1, BxPC-3, CFPAC-1)에 대해 강력한 광세포독성을 나타냈습니다. 또한 정상 췌장 도관 상피세포에 대해서는 현저히 낮은 독성을 보였으며, 세포 사멸 경로로 페로토시스(ferroptosis)가 관여함을 확인했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Luminescent Ir(III) [1,2,3]-triazolo-[1,5-a]-pyridine-benzothiazole complexes: synthesis, characterization and photodynamic therapy",
+ "title_ko": "발광성 이리듐(III) 착물의 합성, 특성 분석 및 광역학 치료",
+ "trial": null,
+ "type": "paper"
+}

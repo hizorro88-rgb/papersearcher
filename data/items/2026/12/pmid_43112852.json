@@ -1,0 +1,65 @@
+{
+ "abstract": "BACKGROUND: The aetiology of sporadic pancreatic ductal adenocarcinoma is complex, involving interactions between genetic and non-genetic risk factors over time. Several genetic susceptibility loci have been identified through genome-wide association studies; however, the role of germline variation in the HLA region in pancreatic ductal adenocarcinoma genetic susceptibility and survival remains unexplored.\nMETHODS: We analysed HLA class I and II alleles in the PanGenEU multicentre case-control study. We validated findings in four independent datasets: UK Biobank, The Cancer Genome Atlas, the Erasmus MC cohort, and the Caris clinical trial. Associations with pancreatic ductal adenocarcinoma risk were assessed using logistic regression and meta-analyses. Survival analyses were done with Cox proportional hazards models, adjusted for clinical covariates, and meta-analysed across cohorts.\nFINDINGS: Before multiple-testing correction, HLA-A*02:01 (OR 0·86, 95% CI 0·78-0·95; p=0·0019), HLA-B*49 (0·68, 0·47-0·98; p=0·038), HLA-B*39 (1·42, 1·06-1·92; p=0·020), and HLA-DPB1*04 (1·10, 1·01-1·19; p=0·029) showed risk-association signals with pancreatic ductal adenocarcinoma. Only HLA-A*02:01 remained significant (0·86, 0·78-0·95; adjusted p=0·025) after multiple testing corrections. In a meta-analysis of 1282 patients from PanGenEU and the four additional datasets, in which cohort-specific median follow-up ranged from 6·03 months (IQR 1·98-14·70) to 24·46 months (IQR 16·90-36·27), with 56-506 deaths per cohort, HLA-A*02:01 carrier status yielded a pooled hazard ratio of 0·89 (95% CI 0·79-1·00; p=0·054). Stage-stratified analyses supported a clinically relevant interaction between HLA-A*02:01 and KRASG12V in stage I-II pancreatic ductal adenocarcinoma tumours (HR 0·25, 95% CI 0·08-0·78; p=0·017), but not in stage III-IV disease (0·93, 0·36-2·37; p=0·87) in the Erasmus MC and Caris populations, using individuals who were non-carriers of the allele and had other KRAS mutations as a reference group.\nINTERPRETATION: To our knowledge, this study provides the first large-scale allele-level evaluation of classical HLA variation in pancreatic ductal adenocarcinoma, identifying four candidate HLA susceptibility loci and highlighting HLA-A*02:01. Our results suggest HLA-A*02:01 is associated with reduced pancreatic ductal adenocarcinoma risk and interacts with KRASG12V mutations to improve survival in early-stage pancreatic ductal adenocarcinoma patients. Further validation is needed before implications for clinical monitoring or treatment stratification can be considered.\nFUNDING: None.",
+ "authors": [
+  "Langtry A",
+  "Rabadan R",
+  "Alonso L",
+  "van Eijck C",
+  "Macarulla T",
+  "Lawlor RT",
+  "Carrato A",
+  "Álvarez-Gallego R"
+ ],
+ "categories": [
+  "basic",
+  "diagnosis",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "meta",
+ "first_seen": "2026-12-01",
+ "history": [
+  {
+   "date": "2026-12-01",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43112852",
+ "importance": 1.0,
+ "key_points_ko": [
+  "다중 검정 보정 후 HLA-A*02:01은 췌장암 위험 감소와 유의한 연관성을 유지했습니다 (OR 0.86, 95% CI 0.78-0.95, 보정된 p=0.025).",
+  "5개 코호트의 메타분석에서 HLA-A*02:01 보인자의 통합 위험비(pooled hazard ratio)는 0.89였습니다 (95% CI 0.79-1.00, p=0.054).",
+  "1-2기 췌장암 환자에서 HLA-A*02:01과 KRAS G12V 변이의 상호작용은 생존율 개선과 관련이 있었습니다 (HR 0.25, 95% CI 0.08-0.78, p=0.017)."
+ ],
+ "last_updated": "2026-12-01",
+ "links": {
+  "doi": "10.1016/S1470-2045(26)00345-1",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43112852"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Meta-Analysis",
+  "Multicenter Study"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Lancet Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43112852/"
+ },
+ "summary_ko": "본 연구는 췌장암(췌관선암, pancreatic ductal adenocarcinoma) 환자들을 대상으로 생식세포 HLA(human leukocyte antigen) 변이가 질병 위험과 생존에 미치는 영향을 분석했습니다. PanGenEU 환자-대조군 연구와 4개의 독립적인 데이터세트를 활용하여 HLA 대립유전자와 췌장암 간의 연관성을 평가했습니다. 연구 결과, HLA-A*02:01 대립유전자는 췌장암 위험 감소와 유의한 연관성을 보였습니다. 또한 초기(1-2기) 췌장암 환자에서 HLA-A*02:01과 KRAS G12V 변이 사이의 상호작용이 생존율 향상과 관련이 있는 것으로 나타났습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Association of germline HLA variation with risk and survival of pancreatic ductal adenocarcinoma and interaction with KRAS: a multi-cohort evaluation and meta-analysis of several cohorts",
+ "title_ko": "생식세포 HLA 변이가 췌장암 위험 및 생존에 미치는 영향과 KRAS와의 상호작용: 다중 코호트 평가 및 메타분석",
+ "trial": null,
+ "type": "paper"
+}

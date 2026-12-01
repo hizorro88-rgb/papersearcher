@@ -10,10 +10,12 @@
   "Wang C"
  ],
  "categories": [
+  "basic",
+  "supportive",
   "treatment"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "observational",
  "first_seen": "2026-11-30",
  "history": [
   {
@@ -23,8 +25,13 @@
   }
  ],
  "id": "pmid:43106888",
- "importance": 0.61,
- "key_points_ko": [],
+ "importance": 0.68,
+ "key_points_ko": [
+  "2023년 췌장암은 122개 저소득 및 중소득 국가에서 6.47 million DALYs(장애보정생존연수)를 발생시켰습니다.",
+  "2023년 소득 탄력성(IE) = 1.0 기준 손실 복지 가치(VLW)는 US$772 billion으로 전체 GDP의 0.80%에 달했습니다.",
+  "상위 중소득 국가는 절대적 손실 복지 가치의 88.3%를 차지했습니다.",
+  "2050년에는 10.88 million DALYs와 US$1.20 trillion의 손실 복지 가치(VLW)에 도달할 것으로 전망되었습니다."
+ ],
  "last_updated": "2026-11-30",
  "links": {
   "doi": "10.1016/j.isci.2026.118312",
@@ -46,11 +53,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43106888/"
  },
- "summary_ko": "Pancreatic cancer causes substantial health losses, but its welfare burden in low- and middle-income countries (LMICs) is rarely quantified. We combined Global Burden of Disease Study 2023 (GBD) 2023, World Bank economic indicators, and healthy life expectancy data to quantify disability-adjusted life years (DALYs) and value of lost welfare (VLW) across 122 LMICs from 1990 to 2023 and project continuation-of-trend scenarios to 2050.",
- "summary_source": "excerpt",
+ "summary_ko": "저소득 및 중소득 국가(LMIC)에서 췌장암이 초래하는 건강 손실과 경제적 복지 부담을 측정하기 위해 연구를 진행했습니다. 2023년 기준 췌장암은 122개 저소득 및 중소득 국가에서 647만 건의 장애보정생존연수(DALY)와 7,720억 달러의 손실 복지 가치(VLW)를 발생시켰습니다. 상위 중소득 국가가 절대적 손실 복지 가치의 88.3%를 기여했습니다. 2050년까지 주요 시나리오에 따르면 DALY는 1,088만 건, 손실 복지 가치는 1조 2,000억 달러에 이를 것으로 전망되었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Economic welfare burden of pancreatic cancer in low- and middle-income countries",
- "title_ko": null,
+ "title_ko": "저소득 및 중소득 국가에서 췌장암의 경제적 복지 부담",
  "trial": null,
  "type": "paper"
 }
