@@ -19,11 +19,11 @@ search:
 | [sotorasib](sotorasib.md) | 약물 | 2 | 2026-11-18 |
 | [adagrasib](adagrasib.md) | 약물 | 2 | 2026-11-18 |
 | [olaparib](olaparib.md) | 약물 | 10 | 2026-11-27 |
-| [NALIRIFOX](nalirifox.md) | 요법 | 33 | 2026-11-28 |
-| [FOLFIRINOX](folfirinox.md) | 요법 | 107 | 2026-11-30 |
-| [gemcitabine plus nab-paclitaxel](gem-nabp.md) | 요법 | 145 | 2026-12-01 |
-| [autogene cevumeran](autogene-cevumeran.md) | 약물 | 0 | - |
+| [NALIRIFOX](nalirifox.md) | 요법 | 32 | 2026-11-28 |
+| [FOLFIRINOX](folfirinox.md) | 요법 | 107 | 2026-12-02 |
+| [gemcitabine plus nab-paclitaxel](gem-nabp.md) | 요법 | 149 | 2026-12-02 |
+| [autogene cevumeran](autogene-cevumeran.md) | 약물 | 1 | 2026-12-02 |
 | [zolbetuximab](zolbetuximab.md) | 약물 | 3 | 2026-11-05 |
-| [Whipple](whipple.md) | 시술·수술 | 57 | 2026-11-28 |
-| [distal pancreatectomy](distal-pancreatectomy.md) | 시술·수술 | 20 | 2026-11-18 |
-| [SBRT](sbrt.md) | 시술·수술 | 34 | 2026-11-26 |
+| [Whipple](whipple.md) | 시술·수술 | 60 | 2026-11-28 |
+| [distal pancreatectomy](distal-pancreatectomy.md) | 시술·수술 | 22 | 2026-11-18 |
+| [SBRT](sbrt.md) | 시술·수술 | 35 | 2026-11-26 |

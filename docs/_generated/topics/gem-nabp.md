@@ -17,16 +17,16 @@ search:
 - 종류: 요법
 - 별칭: gemcitabine plus nab-paclitaxel, gemcitabine/nab-paclitaxel, GnP, nab-paclitaxel, Abraxane
 
-## 관련 임상시험 (115)
+## 관련 임상시험 (117)
 
 | 시험 | 단계 | 상태 | 국내 |
 |---|---|---|---|
-| [새롭게 진단된 전이성 췌관선암 환자를 대상으로 VS-7375의 효과를 평가하는 3상 임상시험](../trials/NCT07963059.md) | 3상 | 모집 예정 | - |
+| [새로 진단된 전이성 췌관선암 환자를 대상으로 VS-7375를 평가하는 3상 임상시험](../trials/NCT07963059.md) | 3상 | 모집 중 | - |
 | [국소 진행성 췌장암 환자를 대상으로 한 nimotuzumab, serplulimab 및 항암화학요법 병용 임상 2상 시험](../trials/NCT07961447.md) | 2상 | 모집 예정 | - |
 | [젬시타빈 및 냅-파클리탁셀과 병행하는 변조 전기고주파온열치료(mEHT)의 2/3상 임상시험](../trials/NCT07952802.md) | 2상/3상 | 철회 | - |
 | [국소진행성 췌장암 환자의 1차 치료로서 QL1706(iparomlimab 및 tuvonralimab 주사)과 항암화학요법(A…](../trials/NCT07938658.md) | 2상 | 진행 중(모집 종료) | - |
 | [진행성 췌장암 치료에서 다중 모달 온열 치료와 toripalimab 및 AG 항암화학요법 병용에 관한 다기관 전향적 단일군…](../trials/NCT07928362.md) | 해당 없음 | 모집 예정 | - |
-| [주술기 췌장암 치료를 위한 항종양제 병용 HRS-4642 임상시험](../trials/NCT07900789.md) | 3상 | 모집 중 | - |
+| [주변부 췌장암 치료를 위한 항종약 제제와 결합된 HRS-4642](../trials/NCT07900789.md) | 3상 | 모집 중 | - |
 | [췌장암 치료를 위한 항말라리아제 메플로퀸(Mefloquine) 약물 재창출 1상 임상시험](../trials/NCT07875907.md) | 1상 | 모집 예정 | - |
 | [국소진행성 췌장암에서 유도 항암화학요법, MR-LINAC 방사선치료, 수술적 탐색술을 통한 절제율 향상 제2상 임상시험](../trials/NCT07871461.md) | 2상 | 모집 예정 | - |
 | [진행성 췌장암 1차 치료에서 젬시타빈 및 냅-파클리탁셀 병용에 L-글루타민 추가 병용 여부를 비교하는 2상 임상시험](../trials/NCT07864571.md) | 2상 | 모집 예정 | - |
@@ -37,7 +37,7 @@ search:
 | [전이성 췌관선암 환자의 1차 치료로서 젬시타빈/나브-파클리탁셀(GnP)과 SHR-1701 및 아파티닙(Apatinib) 병용…](../trials/NCT07802184.md) | 1상/2상 | 모집 중 | - |
 | [진행성 췌장암 환자를 대상으로 하는 GKL-006 주사제에 대한 연구](../trials/NCT07777211.md) | 1상/2상 | 모집 중 | - |
 | [췌담도암 성인 환자를 대상으로 telisotuzumab adizutecan 병용 투여를 평가하는 임상시험](../trials/NCT07769502.md) | 2상 | 모집 중 | - |
-| [수술 가능 및 경계성 수술 가능 췌관선암 환자를 위한 SMAD4 변이 기반 맞춤형 선행 화학요법 2상 임상시험 (SMART-…](../trials/NCT07748611.md) | 2상 | 모집 중 | - |
+| [수술 가능 및 경계성 수술 가능 췌장암 환자를 위한 SMAD4 맞춤형 선행항암치료 임상시험(SMART-PANC)](../trials/NCT07748611.md) | 2상 | 모집 중 | - |
 | [경계성 절제 가능 췌장암 환자의 수술 전 치료 반응 평가를 위한 동적 조영증강 자기공명영상(DCE-MRI) 연구](../trials/NCT07705919.md) | 1상/2상 | 모집 중 | - |
 | [새로 진단된 전이성 췌장암 환자에서 표준 항암화학요법과 병용한 VCN-01의 빈번한 투여 요법 연구](../trials/NCT07701486.md) | 1상/2상 | 모집 중 | - |
 | [MTAP 결손 진행성 고형암 환자에서 HSK41959와 표준 치료 병용 1상 임상시험](../trials/NCT07699757.md) | 1상 | 모집 예정 | - |
@@ -50,7 +50,7 @@ search:
 | [ODM-212에 대한 제1/2상 공개 임상시험](../trials/NCT07563738.md) | 1상/2상 | 모집 중 | - |
 | [전이성 췌장암 환자의 1차 치료로서 atebimetinib 및 GnP 병용 요법](../trials/NCT07562152.md) | 3상 | 모집 중 | 1 |
 | [경계성 절제 가능 또는 절제 불능 췌장암 환자를 위한 종양 내 MMR 백신 주사 임상시험](../trials/NCT07539155.md) | 1상/2상 | 모집 중 | - |
-| [전이성 췌장선암 환자의 1차 치료로서 daraxonrasib 및 daraxonrasib + GnP 병용요법에 대한 연구](../trials/NCT07491445.md) | 3상 | 모집 중 | 6 |
+| [전이성 췌장 선암 환자의 1차 치료로서 daraxonrasib 및 daraxonrasib + GnP 병용요법에 대한 연구](../trials/NCT07491445.md) | 3상 | 모집 중 | 6 |
 | [KRAS 변이가 있는 진행성 고형암 환자를 대상으로 한 KST-6051의 1상 용량 상승 및 확장 임상시험](../trials/NCT07458347.md) | 1상 | 모집 중 | - |
 | [CLDN18.2 양성 국소 진행성 절제 불가능 또는 전이성 췌장암 환자를 위한 화학요법과 병용한 ANO31905 1/2상 임…](../trials/NCT07444541.md) | 1상/2상 | 모집 중 | - |
 | [국소 진행성 췌장암 환자에서 전환 치료(conversion therapy)로서 HRS-4642와 AG(nab-paclitax…](../trials/NCT07438106.md) | 2상 | 모집 중 | - |
@@ -72,7 +72,7 @@ search:
 | [KRAS G12D 변이 고형암 환자를 대상으로 하는 VS-7375의 제1/2상 연구](../trials/NCT07020221.md) | 1상/2상 | 모집 중 | - |
 | [KRAS 야생형 절제 불가, 국소 진행성 또는 전이성 췌장암 환자에서 표준 항암화학요법에 panitumumab 병용 투여 여…](../trials/NCT06998940.md) | 3상 | 모집 중 | - |
 | [전이성 췌장암 환자에서 Ivonescimab, GnP, 그리고 정위체부방사선치료(SBRT)를 병용하는 제2상 임상시험](../trials/NCT06991491.md) | 2상 | 모집 예정 | - |
-| [체중 감소 및 피로를 동반한 전이성 췌장암 성인 환자에서 폰세그로맙(Ponsegromab)을 평가하는 2b/3상 연구](../trials/NCT06989437.md) | 2상/3상 | 모집 중 | 10 |
+| [전이성 췌장암 및 악액질 성인 환자를 위한 폰세그로맙(ponsegromab) 연구](../trials/NCT06989437.md) | 2상/3상 | 모집 중 | 10 |
 | [전이성 췌장암 1차 치료로서 QL1706 병용 요법에 대한 임상 2상 시험](../trials/NCT06951997.md) | 2상 | 모집 중 | - |
 | [복막 전이 췌장암 환자에서 온열 복강내 화학요법과 정맥 내 화학요법 병용의 안전성 및 유효성을 평가하는 2상 임상시험](../trials/NCT06946901.md) | 2상 | 모집 중 | - |
 | [경계성 절제 가능 췌장암 환자를 위한 선행치료로서 Ivonescimab 및 항암화학요법 병용 연구](../trials/NCT06944106.md) | 2상 | 모집 중 | - |
@@ -87,7 +87,7 @@ search:
 | [국소 진행성 및 전이성 췌장암 치료를 위한 화학요법과 알파선 방출기(DaRT) 병용 임상시험](../trials/NCT06698458.md) | 해당 없음 | 진행 중(모집 종료) | - |
 | [전이성 췌장암 환자를 위한 YL-13027 및/또는 HY-0102와 AG 요법 병용 임상 1/2상 시험](../trials/NCT06662669.md) | 1상/2상 | 모집 예정 | - |
 | [수술 가능 췌장관선암 환자에서의 수술 전후 fostamatinib, gemcitabine, nab-paclitaxel 병용…](../trials/NCT06639724.md) | 1상 | 모집 중 | - |
-| [전이성 췌관선암 환자에서 켐리클루스타트(quemliclustat) 및 항암화학요법 대 위약 및 항암화학요법을 비교하는 임상시험](../trials/NCT06608927.md) | 3상 | 진행 중(모집 종료) | 3 |
+| [전이성 췌장관선암 환자에서 quemliclustat 및 항암화학요법 대 위약 및 항암화학요법의 비교 연구](../trials/NCT06608927.md) | 3상 | 진행 중(모집 종료) | 3 |
 | [MOONRAY-01: KRAS G12D 변이 진행성 고형암 환자를 대상으로 한 LY3962673 연구](../trials/NCT06586515.md) | 1상 | 진행 중(모집 종료) | - |
 | [전이성 췌장암 환자를 대상으로 ONO-7475, ONO-4538 및 젬시타빈/납-파클리탁셀(GnP) 병용요법의 내인성 및 안…](../trials/NCT06532331.md) | 1상 | 진행 중(모집 종료) | - |
 | [진행성 췌장암 1차 치료로서 리포조말 이리노테칸, 켑시타빈/ nab-paclitaxel, gemcitabine 병용요법에 대…](../trials/NCT06513455.md) | 1상/2상 | 모집 예정 | - |
@@ -111,6 +111,7 @@ search:
 | [전이성 췌장암 환자를 대상으로 한 냅-팍리탁셀 및 젬시타빈에 VCN-01 병용 투여의 효과를 평가하는 2b상 임상시험](../trials/NCT05673811.md) | 2상 | 완료 | - |
 | [진행성 또는 전이성 고형암 환자에서 IMM-1-104의 제1/2a상 연구](../trials/NCT05585320.md) | 1상/2상 | 진행 중(모집 종료) | - |
 | [수술 가능 및 경계성 절제 가능 췌장암 대상 신틸리맙, 냅-파클리탁셀, 젬시타빈 선행·보조 요법 2상 임상시험](../trials/NCT05562297.md) | 2상 | 모집 예정 | - |
+| [전이성 췌장선암 환자에서 Abraxane 및 Gemcitabine과 함께 투여하는 Minnelide의 1상 임상시험](../trials/NCT05557851.md) | 1상 | 완료 | 1 |
 | [진행성 췌장암 환자를 대상으로 젬시타빈, 냅-파클리탁셀 및 IM156 병용요법을 평가하는 1b상 임상시험](../trials/NCT05497778.md) | 1상 | 진행 중(모집 종료) | - |
 | [진행성 위장관 암 환자에서 단독 또는 병용 요법으로 Spevatamig(PT886)의 안전성과 유효성을 평가하는 임상시험(T…](../trials/NCT05482893.md) | 1상/2상 | 모집 중 | - |
 | [진행성 간췌담도암 환자를 위한 durvalumab, tremelimumab, propranolol 및 항암화학요법 병용 2상…](../trials/NCT05451043.md) | 2상 | 진행 중(모집 종료) | - |
@@ -131,14 +132,46 @@ search:
 | [국소 진행성 또는 전이성 췌장암 환자에서 표준 항암화학요법과 병용 면역요법(Aldoxorubicin HCl, N-803, P…](../trials/NCT04390399.md) | 2상 | 진행 중(모집 종료) | - |
 | [진행성 췌장암 환자에서 NaliCap(리포조말 리리노테칸/카페시타빈) 대 NAPOLI(리포조말 이리노테칸/5-FU/LV) 비…](../trials/NCT04371224.md) | 2상 | 진행 중(모집 종료) | 2 |
 | [위장관·췌장 및 원발부위 불명의 전이성 3등급 저분화 신경내분비암종 환자를 대상으로 한 항암화학요법 2상 임상시험](../trials/NCT04325425.md) | 2상 | 모집 중 | - |
-| [PRIMUS 001: 전이성 췌장암 환자를 대상으로 두 가지 항암화학요법 요법을 비교하는 연구](../trials/NCT04151277.md) | 2상 | 완료 | - |
-| [전이성 췌장암 성인 환자를 대상으로 한 zolbetuximab(IMAB362) 연구](../trials/NCT03816163.md) | 2상 | 완료 | 10 |
+| [PRIMUS 001: 전이성 췌장암 환자를 대상으로 두 가지 항암화학요법 병용요법을 비교하는 연구](../trials/NCT04151277.md) | 2상 | 완료 | - |
+| [진행성 췌장암 환자의 체중 안정을 위한 telotristat ethyl 임상시험](../trials/NCT03910387.md) | 2상 | 완료 | - |
+| [전이성 췌장암 성인 환자를 대상으로 한 zolbetuximab(이미아브362) 연구](../trials/NCT03816163.md) | 2상 | 완료 | 10 |
 | [수술 전 젬시타빈,  nab-paclitaxel 및 방사선 치료를 병용하는 수술 가능 췌장암 2상 임상시험](../trials/NCT03492671.md) | 2상 | 모집 중 | - |
 | [진행성 췌장관선암 환자를 위한 Gemcitabine, Nab-paclitaxel, PEGPH20 및 Rivaroxaban 병…](../trials/NCT02921022.md) | 해당 없음 | 진행 중(모집 종료) | - |
 | [수술 불가 췌장암 환자에서 젬시타빈, 냅-파클리탁셀, 메트포르민 및 표준화된 식이 보충제 병용 요법의 1상 임상시험](../trials/NCT02336087.md) | 1상 | 진행 중(모집 종료) | - |
 
-## 타임라인 (30)
+## 타임라인 (32)
 
+<a id="pmid-43121118"></a>
+#### [휴면 상태에서 폭발로: 항암화학요법이 노화-중성구 세포외 트랩-CCDC25 축을 활성화하여 간 내 휴면 췌장암 세포를 다시 깨웁니다](https://pubmed.ncbi.nlm.nih.gov/43121118/)
+<small>From Dormancy to Detonation: Chemotherapy Ignites a Senescence-Neutrophil Extracellular Trap-CCDC25 Axis to Reawaken Dormant Pancreatic Cancer Cells in the Liver</small>
+
+`논문` `전임상` `기초연구` `치료 전반` `수술` · 2026-12-02 · PubMed · Cancer Res · 중요도 0.60
+
+이 논문은 항암화학요법이 간의 미세환경을 변화시켜 간 내에 잠들어 있는 휴면 전이 종양 세포(DTC)를 다시 활성화하는 기전을 규명했습니다. 수술 전후 보조항암요법으로 사용되는 gemcitabine/nab-paclitaxel(AG) 치료가 역설적으로 간 전이 성장을 촉진할 수 있음을 동물 모델을 통해 확인했습니다. 구체적으로 항암제는 간세포 노화를 유도하고, 이로 인해 분비된 TGFβ가 중성구 세포외 트랩(NET) 방출을 유도하여 휴면 상태의 암세포를 깨우는 것으로 나타났습니다. 이 경로(세포 노화-TGFβ-NET-CCDC25 축)를 유전자 또는 약물로 차단하면 암세포의 재활성화와 전이 진행을 강력하게 억제할 수 있습니다.
+
+- 초기 췌관선암(PDAC) 환자의 약 3분의 2가 수술 후 주로 간에 전이성 재발을 경험합니다.
+- 동물 모델 실험에서 수술 전후 gemcitabine/nab-paclitaxel(AG) 치료는 역설적으로 간 전이 성장을 촉진했습니다.
+- 항암제로 인한 간세포 노화는 TGFβ 분비와 중성구 세포외 트랩(NET) 형성을 유발하여 CCDC25 수용체를 통해 휴면 중인 암세포를 깨웁니다.
+- 이 경로를 차단하면 항암 치료의 이점을 유지하면서 휴면 췌장암 세포의 재발을 막는 전략이 될 수 있습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43121118/) · [DOI](https://doi.org/10.1158/0008-5472.CAN-26-4218) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43121118)</small>
+
+---
+<a id="doi-10.21203-rs.3.rs-11642295-v1"></a>
+#### [췌장관선암에서의 아미노산 대사 재프로그래밍: 종양 미세환경 생태학부터 순환 바이오마커 적용까지](https://europepmc.org/article/PPR/PPR1382218)
+<small>Amino-acid metabolic reprogramming in pancreatic ductal adenocarcinoma: from tumour microenvironment ecology to circulating biomarker translation</small>
+
+`프리프린트` `전임상` `기초연구` `진단·조기발견` `신약·치료제` · 2026-12-01 · Europe PMC (preprint) · Research Square · 중요도 0.50
+
+본 연구는 췌장관선암(PDAC) 세포 구획 간의 아미노산 대사 발현 프로그램을 분석하고, 젬시타빈(gemcitabine)과 넥스파클리탁셀(nab-paclitaxel, GnP) 기반 치료에 대한 반응을 예측하는 순환 아미노산의 가능성을 평가했습니다. 대규모 전사체 데이터, PRINCE 임상시험 데이터, 환자 유래 오가노이드(PDO) 약물 감수성 검사, 그리고 41명의 환자를 대상으로 한 치료 전 혈중 아미노산 측정을 통합 분석했습니다. 연구 결과, 히스티딘(Histidine)과 방향족/트립토판(Aromatic/Tryptophan) 점수가 GnP 기반 병용 치료 반응과 연관성을 보였습니다. 또한 아미노산 기반의 HPG(histidine/phenylalanine/glutamate) 모델은 보정된 AUC 0.818을 기록하여 치료 반응 예측 바이오마커로서의 잠재력을 확인했습니다.
+
+- PRINCE 임상시험에서 히스티딘 및 방향족/트립토판 점수는 치료 반응과 유의한 연관성을 보였습니다(교차비 오즈비 각 2.27, 2.38).
+- 환자 유래 오가노이드(PDO)에서 GOT2 발현은 젬시타빈 AUC와 음의 상관관계를 보였습니다(rho -0.623).
+- 조정된 HPG(histidine/phenylalanine/glutamate) 모델은 낙관 보정 AUC 0.818 및 Brier 점수 0.162를 기록했습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1382218) · [DOI](https://doi.org/10.21203/rs.3.rs-11642295/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-11642295/v1)</small>
+
+---
 <a id="doi-10.21203-rs.3.rs-10861230-v1"></a>
 #### [호주 내 고령 췌장암 환자의 치료 양상 및 임상 결과: 실제 임상 데이터 분석](https://europepmc.org/article/PPR/PPR1380878)
 <small>Patterns of care and clinical outcomes for elderly patients in Australia with pancreatic cancer: analysis of real-world data</small>

@@ -1,0 +1,118 @@
+{
+ "abstract": "The goal of this clinical study is to learn whether a new PET imaging agent, \\[68Ga/18F\\]C03B, can show tumors that contain a protein called MUC16 in adults with ovarian, pancreatic, or gastric cancer. MUC16 is the protein measured by the CA125 blood test. The study will also look at whether the imaging agent is safe.\n\nThe main questions it aims to answer are:\n\n* How well does \\[68Ga/18F\\]C03B PET/CT find primary tumors and tumors that have spread, compared with the results of tissue examination after surgery?\n* Does \\[68Ga/18F\\]C03B cause side effects or changes in vital signs, heart tracings (ECG), or blood test results?\n\nAbout 30 participants will take part: 10 with ovarian cancer, 10 with pancreatic cancer, and 10 with gastric cancer.\n\nParticipants will:\n\n* Have blood tests, an ECG, and an abdominal ultrasound before the scan\n* Receive one injection of \\[68Ga/18F\\]C03B into a vein\n* Have one PET/CT scan starting about 60 minutes after the injection, then stay for 1 hour of observation\n* Return about 1 week after the scan for a check-up with a repeat ECG and blood tests\n* Have their planned surgery. Tumor tissue removed during surgery will be compared with the PET/CT results\n\nBackground MUC16 (mucin 16) is a large transmembrane glycoprotein. Its shed extracellular portion is measured in blood as the tumor marker CA125. A hypoglycosylated form of MUC16 is expressed mainly in cancer tissue, including ovarian and pancreatic cancers, and is associated with tumor growth, invasion, immune evasion, and peritoneal spread. MUC16 is expressed in more than 95% of stage III/IV nonmucinous epithelial ovarian cancers and is also overexpressed in several other cancers, including endometrial, cervical, pancreatic, lung, and gastric cancers.\n\nSerum CA125 is widely used in ovarian cancer care, but it has limited sensitivity in early-stage disease and can be elevated in benign conditions such as endometriosis, pelvic inflammatory disease, and pregnancy. Large screening trials (PLCO and UKCTOCS) showed that CA125-based strategies have limited accuracy for early detection. A blood test also cannot show where MUC16-expressing tumor is located in the body. Imaging MUC16 expression directly in tumors may support diagnosis, staging, and selection of patients for MUC16-targeted therapies.\n\nAn earlier antibody-based PET agent, \\[89Zr\\]Zr-DFO-huAR9.6, showed MUC16-expressing ovarian tumors in preclinical models. However, zirconium-89 has a long half-life, and release of free 89Zr from the DFO chelator can lead to bone uptake and additional radiation dose.\n\nInvestigational Agent The study team developed C03B, a single-domain antibody that binds MUC16 with high affinity (IC50 = 0.24 nM). C03B is conjugated with NOTA and labeled with gallium-68 or fluorine-18 to produce \\[68Ga/18F\\]C03B. Radiochemical purity exceeds 99% by thin-layer chromatography. In mice bearing subcutaneous OVCAR3 ovarian cancer xenografts, \\[68Ga/18F\\]C03B clearly showed the tumors, with low background uptake apart from the kidneys and high tumor-to-muscle and tumor-to-blood ratios. No toxic effects, organ damage, or deaths were observed in animal imaging and abnormal toxicity studies. The tracer is synthesized on the day of imaging by the PET Center of Huashan Hospital, Fudan University, and each batch must meet predefined quality control specifications before use.\n\nStudy Design This is a single-center, prospective, exploratory, open-label study with surgical pathology as the reference standard. There is no randomization. The study plans to enroll 30 participants: 10 with ovarian cancer, 10 with pancreatic cancer, and 10 with gastric cancer. Ten participants per cancer type were chosen to allow a preliminary assessment of safety and tracer uptake, consistent with early clinical studies of similar novel PET agents. The sample size will be re-estimated from the preliminary results to guide a larger study.\n\nStudy Procedures Each participant will receive a single intravenous injection of \\[68Ga/18F\\]C03B at 3.7 MBq/kg (0.1 mCi/kg) and undergo one whole-body PET/CT scan on a United Imaging 510 PET/CT scanner starting 60 minutes after injection. Vital signs will be checked before and after injection, and participants will be observed for 1 hour after the scan. The estimated effective radiation dose is about 10 mSv per examination, including about 5 mSv from CT and about 5 mSv from the tracer. A follow-up visit about 1 week after the scan will include a repeat ECG, laboratory tests, and collection of adverse event information. Tumor tissue obtained at surgery will be stained and compared with the PET/CT findings.\n\nImage Analysis Experienced PET/CT physicians will read the images visually. Regions of interest will be drawn over tumors and normal organs to measure standardized uptake values (SUV), tumor-to-background ratios, and tumor-to-blood ratios. PET/CT findings will be compared with surgical pathology to estimate sensitivity and specificity. Descriptive statistics will be calculated using SPSS 22.0.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "diagnosis",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "phase1",
+ "first_seen": "2026-12-02",
+ "history": [
+  {
+   "date": "2026-12-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT07969234",
+ "importance": 0.84,
+ "key_points_ko": [
+  "목표 인원은 총 30명이며, 이 중 췌장암 환자는 10명이 참여합니다.",
+  "참여 환자는 [68Ga/18F]C03B 정맥 주사 후 약 60분 뒤에 전신 PET/CT 스캔을 받습니다.",
+  "초록에 명시된 생존기간이나 반응률 등의 유효성 수치는 초록에 명시되지 않음."
+ ],
+ "last_updated": "2026-12-02",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT07969234"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:EARLY_PHASE1"
+ ],
+ "published_at": "2026-12-02",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Huashan Hospital",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT07969234"
+ },
+ "summary_ko": "이 임상시험은 난소암, 췌장암, 위암 성인 환자를 대상으로 새로운 양전자 방출 단층촬영(PET) 영상 검사제인 [68Ga/18F]C03B의 안전성과 종양 검출 능력을 평가하기 위해 진행됩니다. MUC16 단백질을 발현하는 원발 및 전이 종양을 [68Ga/18F]C03B PET/CT가 얼마나 잘 찾아내는지 수술 후 조직 검사 결과와 비교합니다. 난소암, 췌장암, 위암 환자 각 10명씩 총 30명이 참여하며, 약물 주사 후 PET/CT 스캔을 받고 안전성과 부작용을 관찰합니다. 초록에 명시되지 않은 치료 효과나 생존기간 수치는 초록에 명시되지 않음.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Study on PET Imaging of MUC16 Antigen Expression in Various Tumors",
+ "title_ko": "다양한 암에서 MUC16 항원 발현의 PET 영상화 연구",
+ "trial": {
+  "conditions": [
+   "Cancer",
+   "Gastric Cancer (GC)",
+   "Lung Cancer (NSCLC)",
+   "Pancreatic Cancer"
+  ],
+  "contacts": [
+   {
+    "email": "wyf15166919753@163.com",
+    "name": "Yi hui Guan",
+    "phone": "+86 13764308300"
+   }
+  ],
+  "eligibility_ko": "선정 기준:\n- 연령 18세~65세\n- 침습적 생검 또는 수술적 병리로 확진된 난소암, 췌장암, 위암\n- 환자 또는 법정 대리인의 서면 동의\n- 모든 연구 절차를 준수할 의지와 능력\n\n제외 기준:\n- 중증의 간 또는 신장 기능 장애\n- PET/CT 스캔 전 방사선치료, 항암화학치료 또는 표적치료 받은 경우\n- 신장 및 간 기능 수치가 정상 상한선을 초과하는 경우\n- 최근 1개월 이내 주요 수술 병력\n- 다른 임상시험에 동시 참여 중인 경우",
+  "eligibility_text": "Inclusion Criteria:\n\n1. Age 18-65 years, either sex.\n2. Ovarian, pancreatic, or gastric cancer confirmed by needle biopsy or surgical pathology.\n3. Written informed consent signed by the participant or their legal guardian.\n4. Willingness and ability to comply with all study procedures.\n\nExclusion Criteria:\n\n1. Severe hepatic or renal impairment.\n2. Radiotherapy, chemotherapy, or targeted therapy before the PET/CT scan.\n3. Renal function: serum creatinine at or below the upper limit of normal. Hepatic function: bilirubin, AST (SGOT), and ALT (SGPT) at or below the upper limits of normal.\n4. History of major surgery within the past month.\n5. Concurrent participation in another clinical trial.",
+  "enrollment": 30,
+  "has_results": false,
+  "interventions": [
+   "[68Ga/18F]C03B,single dose"
+  ],
+  "last_update_posted": "2026-12-02",
+  "location_countries": [
+   "China"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [],
+   "ecog_max": null,
+   "key_exclusions_ko": [
+    "중증의 간 또는 신장 기능 장애",
+    "PET/CT 스캔 전 방사선치료, 항암화학치료, 표적치료 이력",
+    "최근 1개월 이내 주요 수술 병력",
+    "다른 임상시험 동시 참여"
+   ],
+   "max_prior_lines": 0,
+   "measurable_required": null,
+   "min_prior_lines": 0,
+   "notes_ko": "수술 전 방사선, 항암, 표적치료를 받지 않은 확진된 췌장암 환자",
+   "prior_excluded": [
+    "radiotherapy"
+   ],
+   "prior_required": [],
+   "setting": [
+    "metastatic",
+    "locally_advanced",
+    "resectable"
+   ],
+   "source": "llm"
+  },
+  "max_age": null,
+  "min_age": "18 Years",
+  "n_locations": 1,
+  "nct_id": "NCT07969234",
+  "phase": "EARLY_PHASE1",
+  "primary_completion_date": "2027-12-31",
+  "sex": "ALL",
+  "sponsor": "Huashan Hospital",
+  "start_date": "2026-10-01",
+  "status": "RECRUITING",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

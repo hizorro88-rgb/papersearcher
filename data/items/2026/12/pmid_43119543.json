@@ -1,0 +1,61 @@
+{
+ "abstract": "Pancreatic cancer is emerging as a major global health concern due to its high lethality and increasing prevalence. Despite recent advances in cancer therapy, overall survival rates for pancreatic cancer patients have not shown significant improvement. Therefore, the development of new therapeutic strategies, including radiation therapy and immunotherapy, is critical needed. Orthotopic mouse models are an accurate approach to recapitulate the histological and physiological aspects of the pancreatic cancer in humans. In this manuscript, we propose a model which can be used to test the effectiveness of radiotherapy combined with different treatment strategies, including immunotherapy.",
+ "authors": [
+  "Wong P",
+  "Sainz C",
+  "Ugarte I",
+  "Andueza A",
+  "Fernández M",
+  "Dubrot J"
+ ],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-02",
+ "history": [
+  {
+   "date": "2026-12-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43119543",
+ "importance": 0.5,
+ "key_points_ko": [
+  "췌장암은 높은 치명률과 증가하는 유병률을 보이지만 전체 생존율은 크게 향상되지 않았습니다.",
+  "방사선 치료와 면역치료를 포함한 새로운 치료 전략의 개발이 절실히 필요합니다.",
+  "동소이식 마우스 모델은 인간 췌장암의 조직학적 및 생리학적 측면을 정확하게 재현합니다.",
+  "본 논문은 방사선 치료와 면역치료를 포함한 다양한 치료 전략의 효과를 테스트하는 데 사용할 수 있는 모델을 제안합니다."
+ ],
+ "last_updated": "2026-12-02",
+ "links": {
+  "doi": "10.1016/bs.mcb.2026.09.001",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43119543"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-10-09",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Methods Cell Biol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43119543/"
+ },
+ "summary_ko": "췌장암은 높은 치명률과 증가하는 유병률로 인해 주요 전 세계적 건강 문제로 대부각되고 있습니다. 치료법의 최근 발전에도 불구하고 췌장암 환자의 전체 생존율은 크게 향상되지 않았습니다. 따라서 방사선 치료와 면역치료를 포함한 새로운 치료 전략의 개발이 절실히 필요합니다. 본 논문에서는 인간 췌장암의 조직학적 및 생리학적 측면을 재현하기 위한 정확한 접근법인 동소이식 마우스 모델을 제안합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "An orthotopic model of pancreatic cancer for radiotherapy research",
+ "title_ko": "방사선 치료 연구를 위한 췌장암 동소이식 모델",
+ "trial": null,
+ "type": "paper"
+}

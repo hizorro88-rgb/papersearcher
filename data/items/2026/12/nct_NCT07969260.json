@@ -1,0 +1,120 @@
+{
+ "abstract": "This study will investigate the diagnostic performance and safety of \\[⁶⁸Ga\\]Ga-269-H4 in ovarian, pancreatic, and gastric cancers. It will assess the sensitivity and specificity of \\[⁶⁸Ga\\]Ga-269-H4 for detecting primary and metastatic lesions. This study will provide a new method for noninvasive, target-specific diagnosis across multiple tumor types, including ovarian, pancreatic, and gastric cancers, and yield clear, direct imaging evidence to support clinical diagnosis, differential diagnosis, and treatment.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "diagnosis",
+  "drug",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-02",
+ "history": [
+  {
+   "date": "2026-12-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT07969260",
+ "importance": 0.69,
+ "key_points_ko": [
+  "대상 질환에는 난소암, 췌장암, 위암이 포함됩니다.",
+  "중재 방법으로 [⁶⁸Ga]Ga-269-H4 PET/CT 촬영을 진행합니다.",
+  "목표 등록 환자 수는 30명입니다."
+ ],
+ "last_updated": "2026-12-02",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT07969260"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:NA"
+ ],
+ "published_at": "2026-12-02",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Huashan Hospital",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT07969260"
+ },
+ "summary_ko": "이 연구는 난소암, 췌장암, 위암 환자를 대상으로 [⁶⁸Ga]Ga-269-H4의 진단 성능과 안전성을 평가합니다. 원발 병변과 전이 병변을 발견하는 데 있어 [⁶⁸Ga]Ga-269-H4의 민감도와 특이도를 측정합니다. 이를 통해 비침습적이고 표적 특이적인 진단 방법을 제공하여 임상 진단과 치료를 지원하고자 합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "A Pan-Cancer PET Imaging Study of Mesothelin (MSLN) Antigen Expression",
+ "title_ko": "중피종(MSLN) 항원 발현을 확인하기 위한 범암종 양전자 방출 단층촬영(PET) 영상 연구",
+ "trial": {
+  "conditions": [
+   "Ovarian Cancer",
+   "Lung Cancer (NSCLC)",
+   "Pancreatic Cancer Cachexia",
+   "Gastric Cancer (GC)",
+   "Cancer"
+  ],
+  "contacts": [
+   {
+    "email": "guanyihui@hotmail.com",
+    "name": "Yi hui Guan",
+    "phone": "+86 13764308300"
+   }
+  ],
+  "eligibility_ko": "선정 기준:\n* 18세에서 65세 사이의 연령\n* 바늘 생검이나 수술적 병리로 확진된 난소암, 췌장암, 위암\n* 서면 동의서 서명 완료\n* 모든 연구 절차를 준수할 의지와 능력\n\n제외 기준:\n* 심각한 간 또는 신장 기능 장애\n* PET/CT 스캔 전 방사선치료, 항암화학요법 또는 표적치료 받은 경우\n* 최근 한 달 이내 주요 수술 병력\n* 다른 임상시험에 동시 참여 중인 경우",
+  "eligibility_text": "Inclusion Criteria:\n\n* 1\\. Age 18-65 years, regardless of sex. 2. Ovarian, pancreatic, or gastric cancer confirmed by needle biopsy or surgical pathology.\n\n  3\\. Written informed consent signed by the participant or their legal guardian or caregiver.\n\n  4\\. Willingness and ability to comply with all study procedures.\n\nExclusion Criteria:\n\n* 1\\. Severe hepatic or renal impairment. 2. Radiotherapy, chemotherapy, or targeted therapy before the PET/CT scan. For renal function, the serum creatinine level must be at or below the upper limit of normal.\n\n  3\\. For hepatic function, bilirubin, AST (SGOT), and ALT (SGPT) levels must be at or below the upper limits of normal.\n\n  4\\. History of major surgery within the past month. 5. Concurrent participation in another clinical trial.",
+  "enrollment": 30,
+  "has_results": false,
+  "interventions": [
+   "[68Ga]Ga-269-H4"
+  ],
+  "last_update_posted": "2026-12-02",
+  "location_countries": [
+   "China"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [],
+   "ecog_max": null,
+   "key_exclusions_ko": [
+    "심각한 간 또는 신장 기능 장애",
+    "최근 한 달 이내 주요 수술 병력",
+    "다른 임상시험 동시 참여"
+   ],
+   "max_prior_lines": 0,
+   "measurable_required": null,
+   "min_prior_lines": null,
+   "notes_ko": "이전 치료를 받지 않은 췌장암 환자를 위한 진단 목적의 PET 영상 임상시험",
+   "prior_excluded": [
+    "taxane",
+    "radiotherapy"
+   ],
+   "prior_required": [],
+   "setting": [
+    "metastatic",
+    "locally_advanced",
+    "resectable"
+   ],
+   "source": "llm"
+  },
+  "max_age": null,
+  "min_age": "18 Years",
+  "n_locations": 1,
+  "nct_id": "NCT07969260",
+  "phase": "NA",
+  "primary_completion_date": "2027-12-31",
+  "sex": "ALL",
+  "sponsor": "Huashan Hospital",
+  "start_date": "2002-03-01",
+  "status": "RECRUITING",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

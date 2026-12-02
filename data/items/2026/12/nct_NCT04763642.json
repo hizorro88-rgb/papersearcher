@@ -1,0 +1,116 @@
+{
+ "abstract": "The Comparison of Miniinvasive and Open Pancreaticoduodenectomy for Cancer Pancreaticobiliary Zone\n\nMinimally invasive surgery is undoubtedly the method of choice for multiple gastrointestinal surgical procedures because of its minimally invasive nature and number of benefits such as reducing postoperative pain, shorter hospital stays, and earlier return to work. Current advances in technological innovation and surgical strategies have made surgical procedures on the pancreas a routine practice. However, the use of new surgical techniques in pancreatic surgery has been slow due to the complexity of the operations and the steep learning curve required for their use. For example, minimally invasive pancreatoduodenectomies (MIPD) have not yet become widespread. Due to these interventions have a complex reconstructive stage MIPD are still performed in a very few centers by specialized surgeons.\n\nAlthough laparoscopic PD was first described in 1994 and the robotic approach in 2003, MIPD still account for less than 14% of all DPE cases. The multicenter randomized controlled trial (LEOPARD-2) for the first time compared laparoscopic and open pancreatoduodenectomy for pancreatic or periampullary tumors. The study that involved 99 patients did not reveal the superiority of laparoscopic PD (LPD) and provided an estimated mortality of 6%; 5 patients died in the laparoscopy group and 1 patient died in the group open PD. The trial was stopped early due to high mortality in the migratory invasive interventions group. Therefore, advantages of minimally invasive procedures for removal of pancreato-biliary zone tumors remain controversial.\n\nIn our study, we analyzed perioperative surgical outcomes and short-term survival outcomes in patients undergoing MIPD, including LPD and robotic PD (RPD), as well as \"open\" proximal pancreatoduodenectomy (OPD).",
+ "authors": [],
+ "categories": [
+  "trial",
+  "surgery",
+  "treatment",
+  "supportive"
+ ],
+ "entities": [
+  "whipple"
+ ],
+ "evidence": "other",
+ "first_seen": "2026-12-02",
+ "history": [
+  {
+   "date": "2026-12-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT04763642",
+ "importance": 0.71,
+ "key_points_ko": [
+  "최소침습 수술은 통증 감소와 입원 기간 단축 등의 이점이 있으나 췌장 수술에서는 복잡성으로 인해 널리 보급되지 않았습니다.",
+  "이전의 다기관 무작위 대조 임상시험(LEOPARD-2)에서는 복강경 췌십이지장절제술(LPD) 그룹의 높은 사망률로 인해 연구가 조기 중단되었습니다.",
+  "본 연구는 복강경 및 로봇 췌십이지장절제술을 포함한 최소침습 수술과 개복 수술의 주위 수술 결과를 분석했습니다."
+ ],
+ "last_updated": "2026-12-02",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT04763642"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:NA"
+ ],
+ "published_at": "2021-02-21",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "State Budget Public Health Institution Scientific Research Institute - Ochapovsky Regional Clinical Hospital",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT04763642"
+ },
+ "summary_ko": "본 연구는 췌담도 부위 암 환자를 대상으로 최소침습 췌십이지장절제술(MIPD)과 개복 췌십이지장절제술(OPD)의 수술 주기 성적과 단기 생존 결과를 비교했습니다. 최소침습 수술은 통증 감소와 입원 기간 단축 등의 장점이 있으나, 수술의 복잡성과 높은 학습 곡선으로 인해 췌장 수술에서의 도입이 느렸습니다. 기존 연구에서는 복강경 수술의 높은 사망률로 인해 조기 중단되기도 하여 그 장점이 여전히 논란의 여지가 있습니다. 본 임상시험은 완료(COMPLETED)되었으며 목표 인원은 320명입니다.",
+ "summary_source": "llm",
+ "tags": [
+  "pancreatoduodenectomy",
+  "miniinvasive",
+  "complication",
+  "Morbidity",
+  "Mortality"
+ ],
+ "title": "The Comparison of Miniinvasive and Open Pancreaticoduodenectomy for Cancer Pancreaticobiliary Zone",
+ "title_ko": "췌담도 부위 암 환자에서 최소침습 췌십이지장절제술과 개복 췌십이지장절제술의 비교",
+ "trial": {
+  "conditions": [
+   "Pancreatic Cancer",
+   "Bile Duct Cancer",
+   "Ampulla of Vater Cancer"
+  ],
+  "contacts": [],
+  "eligibility_ko": "선정 기준:\n* 연령: 21~75세\n* 임상적 또는 조직학적으로 확진된 암\n* 수술 전 영상 평가에서 절제 가능 또는 경계성 절제 가능\n\n제외 기준:\n* 췌장 두부의 양성 종양\n* 원격 전이\n* 개복술로의 전환\n* 종양 진행 소견\n* ASA Ⅲ-Ⅴ 등급의 전신 건강 상태\n* 급성 췌장염\n* 60 μmol/L를 초과하는 고빌리루빈혈증\n* 췌장 절제 경계부에서 종양 성장이 확인된 환자",
+  "eligibility_text": "Inclusion Criteria:\n\n* Age: 21-75 years\n* Clinically/histologically established diagnosis of the cancer;\n* Preoperative imaging assessment is resectable or borderline resectable\n\nExclusion Criteria:\n\n* Benign tumors of the head of pancreas;\n* Distant metastasis;\n* Conversion to laparotomy;\n* Instrumental findings of the tumor process prevalence;\n* General somatic status on the ASA III-V scale;\n* Acute pancreatitis;\n* Hyperbilirubinemia above 60 μmol/L (3.51 mg/dl) ((normal range, 4-20 μmol/L)).\n* Patients with intraoperative positive express-histological presence of tumor growth along the border of the pancreas resection",
+  "enrollment": 320,
+  "has_results": false,
+  "interventions": [
+   "pancreaticoduodenectomy"
+  ],
+  "last_update_posted": "2026-12-02",
+  "location_countries": [
+   "Russia"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [],
+   "ecog_max": null,
+   "key_exclusions_ko": [
+    "원격 전이",
+    "급성 췌장염",
+    "전신 건강 상태가 좋지 않은 경우(ASA Ⅲ-Ⅴ)"
+   ],
+   "max_prior_lines": null,
+   "measurable_required": null,
+   "min_prior_lines": null,
+   "notes_ko": "수술 가능 또는 경계성 절제 가능 단계의 췌담도 부위 암 환자",
+   "prior_excluded": [],
+   "prior_required": [],
+   "setting": [
+    "locally_advanced",
+    "resectable"
+   ],
+   "source": "llm"
+  },
+  "max_age": "80 Years",
+  "min_age": "21 Years",
+  "n_locations": 1,
+  "nct_id": "NCT04763642",
+  "phase": "NA",
+  "primary_completion_date": "2023-04-19",
+  "sex": "ALL",
+  "sponsor": "State Budget Public Health Institution Scientific Research Institute - Ochapovsky Regional Clinical Hospital",
+  "start_date": "2020-01-01",
+  "status": "COMPLETED",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

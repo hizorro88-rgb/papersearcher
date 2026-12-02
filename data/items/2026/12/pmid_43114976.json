@@ -1,0 +1,57 @@
+{
+ "abstract": "A multipeptide mutant KRAS vaccine (mKRAS-VAX) developed by Haldar, Huff, and colleagues induces broad and durable T-cell immunity in individuals with inherited risk of pancreatic cancer, extending a decades-old vaccination strategy from treating established disease toward cancer interception. These findings provide proof of concept for targeting mKRAS in this high-risk population and support further investigation of shared oncogenic drivers as vaccine targets for cancer prevention. See related article by Haldar et al., p. 2511.",
+ "authors": [
+  "Onkar S",
+  "Bhardwaj N",
+  "Saxena M"
+ ],
+ "categories": [
+  "basic",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-02",
+ "history": [
+  {
+   "date": "2026-12-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43114976",
+ "importance": 0.58,
+ "key_points_ko": [
+  "mKRAS-VAX 백신은 유전적 췌장암 위험이 있는 개인에게 광범위하고 지속적인 T세포 면역을 유도했습니다.",
+  "이 연구는 췌장암 치료를 넘어 암 예방을 위한 백신 전략의 가능성을 보여줍니다.",
+  "고위험군에서 변이 KRAS(mKRAS)를 표적하는 것에 대한 개념 증명을 제공합니다."
+ ],
+ "last_updated": "2026-12-02",
+ "links": {
+  "doi": "10.1158/2159-8290.CD-26-2070",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43114976"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Discov",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43114976/"
+ },
+ "summary_ko": "Haldar와 연구진이 개발한 다중 펩타이드 변이 KRAS 백신(mKRAS-VAX)은 유전적 췌장암 위험이 있는 사람들에게 광범위하고 지속적인 T세포 면역을 유도합니다. 이 연구는 확립된 질병 치료에서 암 예방으로 백신 전략을 확장합니다. 이러한 결과는 고위험군에서 mKRAS를 표적하는 것에 대한 개념 증명을 제공합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Intercepting Pancreatic Cancer at KRAS",
+ "title_ko": "KRAS 변이 표적 췌장암 예방 백신",
+ "trial": null,
+ "type": "paper"
+}

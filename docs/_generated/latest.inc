@@ -1,6 +1,6 @@
-<div class="ps-stats"><div class="ps-stat"><b>1,576</b><span>누적 수집<br><small>논문·소식 962 · 임상시험 614</small></span></div><div class="ps-stat"><b>+20</b><span>오늘 신규<br><small>갱신 11건</small></span></div><div class="ps-stat"><b>32</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
+<div class="ps-stats"><div class="ps-stat"><b>1,613</b><span>누적 수집<br><small>논문·소식 984 · 임상시험 629</small></span></div><div class="ps-stat"><b>+37</b><span>오늘 신규<br><small>갱신 24건</small></span></div><div class="ps-stat"><b>32</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
 
-최근 수집일: [2026-12-01](_generated/daily/2026/12/01.md)
+최근 수집일: [2026-12-02](_generated/daily/2026/12/02.md)
 
 <a id="pmid-43112852"></a>
 #### [생식세포 HLA 변이가 췌장암 위험 및 생존에 미치는 영향과 KRAS와의 상호작용: 다중 코호트 평가 및 메타분석](https://pubmed.ncbi.nlm.nih.gov/43112852/)
@@ -18,38 +18,38 @@
 
 ---
 <a id="nct-nct03816163"></a>
-#### [전이성 췌장암 성인 환자를 대상으로 한 zolbetuximab(IMAB362) 연구](https://clinicaltrials.gov/study/NCT03816163)
+#### [전이성 췌장암 성인 환자를 대상으로 한 zolbetuximab(이미아브362) 연구](https://clinicaltrials.gov/study/NCT03816163)
 <small>A Study of Zolbetuximab (IMAB362) in Adults With Pancreatic Cancer</small>
 
-`임상시험` `2상` `신약·치료제` `치료 전반` `진단·조기발견` · 2019-01-25 · ClinicalTrials.gov · Astellas Pharma Global Development, Inc. · 중요도 1.00
+`임상시험` `2상` `신약·치료제` `제약사·규제` `치료 전반` · 2019-01-25 · ClinicalTrials.gov · Astellas Pharma Global Development, Inc. · 중요도 1.00
 
 **NCT03816163** · 2상 · 완료 · 국내 10곳 · [참여 조건·기관 보기](_generated/trials/NCT03816163.md)
 
-이 연구는 전이성 췌장암 성인 환자를 대상으로 zolbetuximab(졸베툭시맙)과 화학요법을 함께 투여하는 임상시험입니다. 췌장암 종내에 발현되는 단백질인 Claudin 18.2(CLDN18.2)를 표적하여 신체 면역계가 종간을 공격하도록 돕는 원리입니다. 이 연구에는 안전성 도입 단계와 무작위 배정 단계가 포함되어 있습니다. 스폰서인 아스텔라스(Astellas)는 2025년 10월 최종 전체 생존기간(OS) 분석 이후 2025년 12월부터 졸베툭시맙 췌장암 개발 프로그램을 종료할 예정입니다.
+이 연구는 CLDN18.2 단백질이 발현된 전이성 췌장암 성인 환자를 대상으로 zolbetuximab(조베툭시맙)과 화학요법 병용요법의 안전성과 유효성을 평가하기 위한 임상시험입니다. 환자들은 zolbetuximab과 화학요법 또는 화학요법 단독 치료를 받게 됩니다. 초록에 따르면 아스텔라스(Astellas)사는 2025년 10월 최종 전체생존기간(OS) 분석 이후 2025년 12월부터 zolbetuximab의 췌장암 개발 프로그램을 중단하기로 했습니다.
 
-- 목표 인원은 393명이며 전 세계적으로 진행되었습니다.
-- 이전 화학요법 치료력이 없는 전이성 췌장암 환자를 대상으로 했습니다.
-- 종양 세포의 75% 이상에서 CLDN18.2 양성 발현을 보여야 참여가 가능했습니다.
-- 스폰서의 결정에 따라 2025년 12월부로 췌장암 개발 프로그램이 종료될 예정입니다.
+- 목표 인원은 393명이며 국내 10곳의 기관이 참여했습니다.
+- 이전 화학요법 치료를 받지 않은 전이성 췌장암 환자 중 종양 세포의 75% 이상에서 CLDN18.2 발현이 확인된 환자가 대상입니다.
+- 아스텔라스사는 최종 전체생존기간 분석에 따라 2025년 12월부터 본 췌장암 개발 프로그램을 종료할 예정입니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT03816163) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT03816163)</small>
 
 ---
-<a id="nct-nct07562152"></a>
-#### [전이성 췌장암 환자의 1차 치료로서 atebimetinib 및 GnP 병용 요법](https://clinicaltrials.gov/study/NCT07562152)
-<small>Atebimetinib + GnP as a First Line Treatment in Patients With Metastatic Pancreatic Adenocarcinoma</small>
+<a id="nct-nct06989437"></a>
+#### [전이성 췌장암 및 악액질 성인 환자를 위한 폰세그로맙(ponsegromab) 연구](https://clinicaltrials.gov/study/NCT06989437)
+<small>A Study to Learn About the Medicine Ponsegromab in Adults With Cancer of the Pancreas Which Has Spread and Caused Significant Body Weight Loss and Fatigue</small>
 
-`임상시험` `3상` `신약·치료제` `치료 전반` `진단·조기발견` · 2026-05-01 · ClinicalTrials.gov · Immuneering Corporation · 중요도 1.00
+`임상시험` `3상` `신약·치료제` `치료 전반` `지지요법·삶의질` · 2025-05-25 · ClinicalTrials.gov · Pfizer · 중요도 1.00
 
-**NCT07562152** · 3상 · 모집 중 · 국내 1곳 · [참여 조건·기관 보기](_generated/trials/NCT07562152.md)
+**NCT06989437** · 2상/3상 · 모집 중 · 국내 10곳 · [참여 조건·기관 보기](_generated/trials/NCT06989437.md)
 
-이 연구는 전이성 췌장암(metastatic pancreatic adenocarcinoma) 환자를 대상으로 atebimetinib과 변형된 GnP(gemcitabine 및 nab-paclitaxel) 병용 요법의 안전성과 유효성을 표준 GnP 단독 요법과 비교하기 위한 무작위 배정, 공개, 글로벌 3상 임상시험입니다. 환자들은 atebimetinib과 변형된 GnP 병용 투여군(A군) 또는 표준 GnP 투여군(B군)으로 무작위 배정됩니다. 이 시험은 1차 치료(first-line treatment)로서 전체 생존기간(overall survival) 향상 여부를 평가합니다.
+본 임상시험은 전이성 췌관선암(metastatic pancreatic ductal adenocarcinoma, mPDAC)과 악액질(cachexia)을 동반한 성인 환자의 1차 치료로서 전신 항암화학요법에 폰세그로맙(ponsegromab) 또는 위약(placebo)을 병용하여 효과, 안전성, 내인성을 평가합니다. 1차 항암화학요법(nab-paclitaxel(납-파클리탁셀) plus gemcitabine(젬시타빈) 또는 FOLFIRINOX(폴피리녹스))을 일정 기간 완료한 환자들을 대상으로 진행됩니다. 연구는 2b상과 3상 단계로 나누어 진행되며, 무작위 배정 및 이중맹검 방식으로 수행됩니다. 목표 인원은 982명이며, 국내 기관 10곳이 포함됩니다.
 
-- 목표 인원은 570명이며 글로벌 3상 임상시험으로 진행됩니다.
-- 이전 전신 항암 치료를 받지 않은 전이성 췌장암 환자를 대상으로 합니다.
-- Atebimetinib과 변형된 GnP 병용 요법과 표준 GnP 단독 요법의 효과를 비교합니다.
+- 대상 질환은 악액질을 동반한 전이성 췌관선암(mPDAC)입니다.
+- 시험 치료는 폰세그로맙(ponsegromab)과 전신 항암화학요법의 병용 치료입니다.
+- 대조군은 위약(placebo)과 전신 항암화학요법의 병용 치료입니다.
+- 목표 참여 인원은 총 982명이며, 국내 10개 기관이 참여합니다.
 
-<small>[원문](https://clinicaltrials.gov/study/NCT07562152) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07562152)</small>
+<small>[원문](https://clinicaltrials.gov/study/NCT06989437) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06989437)</small>
 
 ---
 <a id="pmid-43091440"></a>

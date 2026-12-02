@@ -1,0 +1,60 @@
+{
+ "abstract": "Objective: To develop a trophoblast cell-surface antigen 2 (Trop2)-targeted immunoPET probe, 64Cu-1, 4, 7-triazacyclononane-1, 4, 7-triacetic acid (NOTA)-sacituzumab govitecan (SG), and evaluate its ability to image Trop2 expression in vivo, targeting specificity, and biodistribution characteristics in breast and pancreatic cancer models. Methods: SG was conjugated with p-isothiocyanatobenzyl-NOTA (p-SCN-Bn-NOTA) and radiolabeled with 64Cu to prepare 64Cu-NOTA-SG, followed by evaluation of its radiochemical purity and in vitro stability. Cellular uptake and blocking experiments were performed using breast cancer cell lines (MDA-MB-468 and MDST8) and pancreatic cancer cell lines (BxPC3 and AsPC1) with high and low Trop2 expression. MicroPET imaging and biodistribution studies were conducted in the corresponding tumor-bearing mouse models, with near-infrared fluorescence imaging and immunohistochemical staining used to validate Trop2-targeting specificity. Preliminary radiation dosimetry was also estimated based on animal biodistribution data. Results: 64Cu-NOTA-SG achieved a radiolabeling yield>90% and a radiochemical purity>99%, with good in vitro stability. Cellular experiments showed higher uptake of the probe in cells with high Trop2 expression than in those with low expression, and uptake was effectively blocked by unlabeled antibody (all P<0.05). MicroPET imaging demonstrated intense and sustained accumulation of 64Cu-NOTA-SG in Trop2-high MDA-MB-468 breast tumors and BxPC3 pancreatic tumors, with tumor uptake at 48 h of (10.73±1.26)%ID/g and (8.81±1.15)%ID/g, respectively, higher than that in the low-expression and blocking groups. Near-infrared fluorescence imaging showed higher fluorescence signals in the Trop2-positive pancreatic cancer group than in the blocking group, both in vivo and ex vivo (all P<0.05). Trop2 immunohistochemistry revealed high Trop2 expression in MDA-MB-468 and BxPC3 tumor tissues and low expression in MDST8 and AsPC1 tumor tissues, consistent with the immunoPET imaging findings in the tumor-bearing mice. Dosimetric analysis showed that the estimated adult effective dose of 64Cu-NOTA-SG (0.035 mSv/MBq) was within the acceptable range for nuclear medicine research. Conclusion: 64Cu-NOTA-SG enables noninvasive, quantitative immunoPET imaging of Trop2 expression and demonstrates favorable targeting specificity and imaging performance in breast and pancreatic cancer models.",
+ "authors": [
+  "Huang WP",
+  "Li LM",
+  "Sun ZN",
+  "Luo S"
+ ],
+ "categories": [
+  "basic",
+  "diagnosis",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-02",
+ "history": [
+  {
+   "date": "2026-12-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43119423",
+ "importance": 0.64,
+ "key_points_ko": [
+  "64Cu-NOTA-SG는 90% 이상의 표지 효율과 99% 이상의 방사화학적 순도를 달성했습니다.",
+  "Trop2 고발현 BxPC3 췌장암 모델에서 48시간 후 종양 내 섭취율은 (8.81±1.15)%ID/g을 기록했습니다.",
+  "예상 성인 유효선량은 0.035 mSv/MBq로 핵의학 연구에 허용 가능한 범위 내였습니다."
+ ],
+ "last_updated": "2026-12-02",
+ "links": {
+  "doi": "10.3760/cma.j.cn112137-20260130-00342",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43119423"
+ },
+ "pub_types": [
+  "English Abstract",
+  "Journal Article"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Zhonghua Yi Xue Za Zhi",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43119423/"
+ },
+ "summary_ko": "본 연구는 트로포블라스트 세포표면 항원 2(Trop2)를 표적하는 면역PET 조영제인 64Cu-NOTA-sacituzumab govitecan(SG)을 개발하고 유방암 및 췌장암 모델에서의 체내 영상화 능력과 표적 특이성을 평가했습니다. 세포 실험과 마우스 모델을 통한 microPET 영상 결과, Trop2가 높게 발현되는 BxPC3 췌장암 종양에서 64Cu-NOTA-SG의 지속적이고 높은 축적이 확인되었습니다. 48시간 시점의 BxPC3 췌장암 종양 내 흡수율은 (8.81±1.15)%ID/g으로 측정되었습니다. 결론적으로 64Cu-NOTA-SG는 Trop2 발현을 비침습적으로 정량화할 수 있는 면역PET 영상 구현 가능성을 보여주었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "[Development of Trop2-targeted immunoPET imaging with 64Cu-NOTA-sacituzumab govitecan and evaluation in mouse models of breast and pancreatic cancer]",
+ "title_ko": "64Cu-NOTA-sacituzumab govitecan을 이용한 Trop2 표적 면역PET 영상 개발 및 유방암·췌장암 마우스 모델 평가",
+ "trial": null,
+ "type": "paper"
+}

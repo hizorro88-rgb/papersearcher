@@ -1,0 +1,61 @@
+{
+ "abstract": "<title>Abstract</title>  <p>Background  Despite the importance of clinical trials in cancer care, less than 10% of patients are offered study participation and existing trials suffer from problems with participant accrual. Factors influencing trial participation include sociodemographic aspects, personal attitudes, and healthcare system-related factors. This study aims to address a knowledge gap regarding patients’ reasoning around participation in a placebo controlled randomized trial in the field of complementary and integrative oncology, here as mistletoe extract added to standard oncological treatment and care in patients with advanced pancreatic cancer (MISTRAL). Methods  This study used a purposive sample of 31 participants drawn from 290 individuals enrolled in the trial MISTRAL. Semi-structured interviews were conducted with the participants 2–3 months after trial inclusion. Using the analytical framework of interpretive description, the analysis focused on generating clinically relevant knowledge in relation to thechoice to participate in the study. Results  The analysis resulted in two main themes and seven categories. Participants’ reasoning included various personal motivations for joining the trial, including altruistic goals and possible personal benefits. Although the herbal nature of the intervention was not a central factor in participants’ decisions to participate, for some participants with prior knowledge of complementary therapies, the trial's herbal nature served as a meaningful motivator for participation. Decision‑making was generally described as autonomous, ranging from rapid, self‑directed choices to more reflective decisions involving discussion with others. Conclusion  Consistent with previous research, trial participation was influenced by a combination of factors on a personal and system‑level. While the herbal nature of the intervention was of limited relevance for most participants, it acted as a meaningful motivator for some by evoking both personal and altruistic considerations.</p>",
+ "authors": [
+  "Sunde B",
+  "Bernhardson B",
+  "Bergqvist J",
+  "Wode K",
+  "Fransson P",
+  "Nordberg JH."
+ ],
+ "categories": [
+  "supportive",
+  "treatment",
+  "trial"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-02",
+ "history": [
+  {
+   "date": "2026-12-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.21203/rs.3.rs-10830975/v1",
+ "importance": 0.61,
+ "key_points_ko": [
+  "임상시험(MISTRAL)에 참여한 290명 중 31명의 환자를 대상으로 질적 인터뷰를 진행했습니다.",
+  "참가자들은 이타적 목표와 개인적 이점 등 다양한 개인적 동기로 임상시험에 참여했습니다.",
+  "겨우살이 추출물이라는 식물성 치료제의 특성은 일부 환자에게 의미 있는 참여 동기로 작용했습니다."
+ ],
+ "last_updated": "2026-12-02",
+ "links": {
+  "doi": "10.21203/rs.3.rs-10830975/v1",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Research Square",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1382463"
+ },
+ "summary_ko": "본 연구는 진행성 췌장암 환자를 대상으로 표준 항암 치료에 겨우살이(mistletoe) 추출물을 추가하는 무작위 위장 대조 임상시험(MISTRAL)에 참여한 환자들의 경험과 동기를 분석한 질적 연구입니다. 임상시험에 등록된 290명 중 31명의 참가자를 대상으로 반구조화된 인터뷰를 진행했습니다. 분석 결과 참가자들의 결정은 이타적 동기와 개인적 이점 등 다양한 개인적, 시스템적 요인의 영향을 받은 것으로 나타났습니다. 약물의 식물성 특성은 대부분의 참가자에게 중심적 요인은 아니었으나, 일부 환자에게는 의미 있는 동기 부여가 되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Patients’ experiences of participation in a randomized placebo controlled clinical trial with mistletoe extract in the context of pancreatic cancer: a qualitative study",
+ "title_ko": "진행성 췌장암 환자의 겨우살이 추출물 위장 대조 임상시험 참여 경험에 관한 질적 연구",
+ "trial": null,
+ "type": "preprint"
+}

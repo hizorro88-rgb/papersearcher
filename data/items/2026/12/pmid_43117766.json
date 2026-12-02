@@ -1,0 +1,64 @@
+{
+ "abstract": "INTRODUCTION: Chronic pancreatitis (CP) is a fibro-inflammatory syndrome characterized by irreversible tissue damage leading to exocrine and endocrine insufficiency, persistent pain, and an increased risk of pancreatic cancer. This study investigates the role of IL-18 in the activation process of pancreatic stellate cells (PSCs) and the progression of pancreatic fibrosis in CP.\nMETHODS: A total of 69 CP and 32 normal pancreatic tissue samples were analyzed using qRT-PCR and IHC to assess IL-18R1 expression. Primary PSCs were isolated from murine pancreata and cultured. Effects of recombinant IL-18 on PSC activation were evaluated using qRT-PCR and flow cytometry. Additionally, the impact of IL-18 binding protein (IL-18BP) and IL-18R1 antibody on PSC activation was examined.\nRESULTS: IL-18R1 expression was significantly upregulated in CP tissues compared to normal pancreatic tissues, correlating with fibrosis severity. Cultured PSCs showed increased α-SMA and IL-18R1 expression over time, indicating activation. Treatment with recombinant IL-18 induced a dose-dependent increase in α-SMA expression, confirming PSC activation. Furthermore, cultured PSCs secreted IL-18, suggesting an autocrine activation mechanism. IL-18BP and IL-18R1 antibody treatments reduced PSC activation, underscoring IL-18's regulatory role.\nCONCLUSION: Upregulation of IL-18R1 and its correlation with fibrosis severity in CP highlights the significant role of IL-18 in PSC activation and pancreatic fibrosis. These findings suggest that targeting the IL-18/IL-18R1 axis could be a promising therapeutic strategy to mitigate pancreatic fibrosis in CP, offering potential new avenues for treatment.",
+ "authors": [
+  "Aghamaliyev U",
+  "Li Z",
+  "Sirtl S",
+  "Munker S",
+  "Weniger M",
+  "Yu X",
+  "Lewis A",
+  "Brohawn PZ"
+ ],
+ "categories": [
+  "basic",
+  "surgery",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-02",
+ "history": [
+  {
+   "date": "2026-12-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43117766",
+ "importance": 0.64,
+ "key_points_ko": [
+  "만성 췌장염 조직 69개와 정상 췌장 조직 32개를 분석했습니다.",
+  "만성 췌장염 조직에서 IL-18R1 발현이 유의하게 증가했고 섬유화 심각성과 상관관계를 보였습니다.",
+  "재조합 IL-18 처리는 췌장 성상세포의 알파-평활근 알파(alpha-SMA) 발현을 용량 의존적으로 증가시켰습니다.",
+  "IL-18 결합 단백질(IL-18BP) 및 IL-18R1 항체 처리는 췌장 성상세포의 활성화를 감소시켰습니다."
+ ],
+ "last_updated": "2026-12-02",
+ "links": {
+  "doi": "10.1159/ddi/acnag004",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43117766"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-30",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Dig Dis",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43117766/"
+ },
+ "summary_ko": "만성 췌장염(CP) 환자와 정상 췌장 조직을 분석하여 IL-18R1 발현을 평가했습니다. 쥐의 췌장에서 분리한 췌장 성상세포(PSC)를 배양하여 재조합 IL-18이 세포 활성화에 미치는 영향을 조사했습니다. 연구 결과, 만성 췌장염 조직에서 IL-18R1 발현이 유의하게 증가했으며 섬유화 심각성과 상관관계를 보였습니다. 또한 IL-18/IL-18R1 경로를 차단하면 췌장 성상세포의 활성화가 감소하는 것으로 나타났습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "IL-18/IL-18R1 Involved in Pancreatic Fibrosis via Activating Pancreatic Stellate Cells",
+ "title_ko": "췌장 성상세포 활성화를 통한 췌장 섬유화에 관여하는 IL-18/IL-18R1",
+ "trial": null,
+ "type": "paper"
+}

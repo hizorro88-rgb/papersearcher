@@ -1,0 +1,58 @@
+{
+ "abstract": "Deep learning (DL) has emerged as a promising approach for improving the computed tomography (CT)-based detection of pancreatic ductal adenocarcinoma (PDAC). This systematic review and diagnostic test accuracy meta-analysis evaluated the diagnostic accuracy of DL for CT-based detection of PDAC. The review followed the PRISMA-DTA statement and PRISMA 2020 guidelines and was prospectively registered in PROSPERO (CRD420261450713). PubMed, IEEE Xplore, ScienceDirect, and Google Scholar were searched for studies published between 2015 and 2025. Eligible studies evaluated DL models for patient-level CT-based detection of PDAC. Diagnostic accuracy data were extracted following study screening, and methodological quality was assessed using QUADAS-2. Pooled estimates were calculated using the Reitsma bivariate random-effects model and hierarchical summary receiver operating characteristic (HSROC) analysis. Heterogeneity, threshold effects, subgroup analysis, and leave-one-out sensitivity analyses were performed. Seven studies comprising 11 diagnostic datasets (11,328 patients; 5049 with PDAC and 6279 controls) were included. DL models demonstrated high diagnostic accuracy, with a pooled sensitivity of 90.0% (95% CI, 86.9-92.5%) and specificity of 96.2% (95% CI, 91.9-98.2%). The pooled positive likelihood ratio was 23.43, the negative likelihood ratio was 0.104, the diagnostic odds ratio was 226.37, and the HSROC area under the curve was 0.951. Overall heterogeneity was moderate (I2 = 35.2%), and no significant threshold effect was observed (Spearman's ρ = 0.009, p = 0.979). Sensitivity was higher internally than externally validated datasets, whereas specificity remained high in both groups. Leave-one-out sensitivity analysis confirmed the statistical stability of the pooled estimates. Although deep learning models demonstrated high diagnostic performance, current evidence remains limited by retrospective study designs and methodological heterogeneity. Prospective multicenter studies with standardized imaging protocols and external validation are required before routine clinical implementation.",
+ "authors": [
+  "Kanaan S",
+  "Ahmad MM"
+ ],
+ "categories": [
+  "diagnosis",
+  "basic",
+  "industry"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-02",
+ "history": [
+  {
+   "date": "2026-12-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43113975",
+ "importance": 0.72,
+ "key_points_ko": [
+  "총 7개 연구의 11,328명 환자 데이터를 분석한 결과, 딥러닝 모델의 통합 민감도는 90.0%(95% CI, 86.9-92.5%)였습니다.",
+  "통합 특이도는 96.2%(95% CI, 91.9-98.2%)를 기록했습니다.",
+  "계층적 요약 수신자 작동 특성(HSROC) 곡선 아래 면적(AUC)은 0.951이었습니다."
+ ],
+ "last_updated": "2026-12-02",
+ "links": {
+  "doi": "10.1007/s10278-026-02541-7",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43113975"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-11-30",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Imaging Inform Med",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43113975/"
+ },
+ "summary_ko": "이 연구는 컴퓨터단층촬영(CT) 영상 기반의 췌관선암(PDAC) 진단에서 딥러닝(DL) 모델의 진단 정확도를 평가하기 위한 체계적 문헌고찰 및 메타분석입니다. 총 7개의 연구에서 11,328명의 환자(PDAC 환자 5,049명, 대조군 6,279명) 데이터를 분석했습니다. 딥러닝 모델은 민감도 90.0%, 특이도 96.2%로 높은 진단 정확도를 보였습니다. 저자들은 임상 도입을 위해 표준화된 프로토콜을 사용한 전향적 다기관 연구가 필요하다고 결론지었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Deep Learning for CT Detection of Pancreatic Ductal Adenocarcinoma: A Systematic Review and Diagnostic Test Accuracy Meta-analysis",
+ "title_ko": "컴퓨터단층촬영(CT)을 이용한 췌장암 딥러닝 진단: 체계적 문헌고찰 및 진단 정확도 메타분석",
+ "trial": null,
+ "type": "paper"
+}

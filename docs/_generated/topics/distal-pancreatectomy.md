@@ -17,14 +17,15 @@ search:
 - 종류: 시술·수술
 - 별칭: distal pancreatectomy, 원위췌장절제술
 
-## 관련 임상시험 (2)
+## 관련 임상시험 (3)
 
 | 시험 | 단계 | 상태 | 국내 |
 |---|---|---|---|
 | [수술 전 lanreotide 투여가 췌장 절제술 후 췌장 누공 예방에 미치는 효과를 평가하는 3상 임상시험](../trials/NCT06807437.md) | 3상 | 모집 중 | - |
+| [국소 진행성 및 절제 불가능한 췌장암에서 선행화학요법 후 수술적 절제 결과를 평가하는 임상시험](../trials/NCT06132087.md) | 해당 없음 | 진행 중(모집 종료) | - |
 | [췌장 수술 전 사전 재활(Prehabilitation) 임상시험](../trials/NCT06069297.md) | 해당 없음 | 진행 중(모집 종료) | - |
 
-## 타임라인 (18)
+## 타임라인 (19)
 
 <a id="pmid-43040170"></a>
 #### [국소 진행성 췌장암 수술 시 장간막문맥 단락술: 종양혈관 췌장 수술을 위한 표준화된 접근법의 결과](https://pubmed.ncbi.nlm.nih.gov/43040170/)
@@ -241,6 +242,21 @@ search:
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/42886037/) · [DOI](https://doi.org/10.1002/rcs.70245) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42886037)</small>
 
 ---
+<a id="pmid-43114431"></a>
+#### [소아에서 발생한 췌장 고형 가유두상 종양](https://pubmed.ncbi.nlm.nih.gov/43114431/)
+<small>Solid pseudopapillary neoplasm of the pancreas in children</small>
+
+`논문` `관찰연구` `수술` `치료 전반` `지지요법·삶의질` `진단·조기발견` · 2026-09-09 · PubMed · World J Surg Oncol · 중요도 0.67
+
+이 연구는 소아 췌장 고형 가유두상 종양(SPN) 환자 5명을 대상으로 임상적 특징과 수술 치료 결과를 후향적으로 분석했습니다. 9세에서 13세 사이의 소아 환자 5명 중 3명은 우연히 발견되었고 2명은 복통과 구토 증상을 보였습니다. 환자들은 종양 위치에 따라 종양 적출술, 췌장 비장 보존 절제술 등을 받았으며 모두 수술 후 양호하게 회복되었습니다. 결론적으로 소아 SPN은 예후가 좋은 저등급 악성 종양이며 췌장 기능을 보존하는 보존적 수술 전략이 좋은 결과를 나타냅니다.
+
+- 환자 5명(여아 3명, 남아 2명, 연령 9~13세)의 임상 데이터를 분석했습니다.
+- 종양의 위치는 췌장头부 2명, 췌장 경부 1명, 체미부 2명이었습니다.
+- 모든 환자가 수술 후 만족스럽게 회복되었으며 추적 관찰 기간 동안 증상이 없었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43114431/) · [DOI](https://doi.org/10.1186/s12957-026-04573-3) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13818411/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43114431)</small>
+
+---
 <a id="pmid-43108260"></a>
 #### [췌장 선암종의 췌장 절제술 및 완화적 위장관 우회술 후 초기 지질-단백질 리모델링: 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43108260/)
 <small>Early lipid-protein remodeling after pancreatic resection and palliative gastrointestinal bypass in pancreatic adenocarcinoma: a retrospective cohort study</small>
@@ -253,7 +269,7 @@ search:
 - 중성지방은 34.5 mg/dL 증가했으며, 주로 췌장 절제술 후 두드러진 변화를 보였습니다.
 - 저알부민혈증은 완화적 위장관문합술 환자의 85.3%와 췌장십이지장절제술 환자의 67.7%에서 발생했습니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43108260/) · [DOI](https://doi.org/10.1186/s12944-026-03040-y) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43108260)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43108260/) · [DOI](https://doi.org/10.1186/s12944-026-03040-y) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13818184/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43108260)</small>
 
 ---
 <a id="pmid-43015764"></a>

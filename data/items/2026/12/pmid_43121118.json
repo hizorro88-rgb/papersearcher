@@ -1,0 +1,61 @@
+{
+ "abstract": "Approximately two thirds of patients with early-stage pancreatic ductal adenocarcinoma (PDAC) develop metastatic recurrence following curative-intent surgery, most commonly in the liver. Although chemotherapy remains a standard-of-care treatment because it improves overall survival (OS) across disease stages, it also induces substantial injury to normal tissues. How chemotherapy alters the microenvironment of distant organs and the consequence for metastatic recurrence remain poorly understood. In this issue of Cancer Research, Shi and colleagues establish a mechanistic link between chemotherapy-induced liver remodeling and reawakening of dormant disseminated tumor cells (DTC). Using a dormancy-tracking system and elegant mouse models of spontaneous postresection hepatic metastasis, the authors demonstrate that neoadjuvant and adjuvant gemcitabine/nab-paclitaxel (gem-nab or AG) paradoxically promotes liver metastatic outgrowth. Mechanistically, AG induces hepatocyte senescence, leading to TGFβ secretion and subsequent neutrophil extracellular trap (NET) release. NETs engage the CCDC25 receptor on dormant DTCs, leading to lipid accumulation and ultimately DTC reawakening. Genetic or pharmacologic disruption along the hepatocyte senescence-derived TGFβ-NET-CCDC25 axis potently suppresses DTC reactivation and metastatic progression. These findings demonstrate that chemotherapy-induced hepatic remodeling activates well-established elements of the prometastatic liver niche. Targeting this axis may provide a strategy to preserve the therapeutic benefits of chemotherapy while preventing treatment-associated reawakening of dormant PDAC cells in the liver. See related article by Shi et al., p. 5870.",
+ "authors": [
+  "Facchine IM",
+  "Jayakrishnan P",
+  "Lytle NK"
+ ],
+ "categories": [
+  "basic",
+  "treatment",
+  "surgery"
+ ],
+ "entities": [
+  "gem-nabp"
+ ],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-02",
+ "history": [
+  {
+   "date": "2026-12-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43121118",
+ "importance": 0.6,
+ "key_points_ko": [
+  "초기 췌관선암(PDAC) 환자의 약 3분의 2가 수술 후 주로 간에 전이성 재발을 경험합니다.",
+  "동물 모델 실험에서 수술 전후 gemcitabine/nab-paclitaxel(AG) 치료는 역설적으로 간 전이 성장을 촉진했습니다.",
+  "항암제로 인한 간세포 노화는 TGFβ 분비와 중성구 세포외 트랩(NET) 형성을 유발하여 CCDC25 수용체를 통해 휴면 중인 암세포를 깨웁니다.",
+  "이 경로를 차단하면 항암 치료의 이점을 유지하면서 휴면 췌장암 세포의 재발을 막는 전략이 될 수 있습니다."
+ ],
+ "last_updated": "2026-12-02",
+ "links": {
+  "doi": "10.1158/0008-5472.CAN-26-4218",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43121118"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-02",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Res",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43121118/"
+ },
+ "summary_ko": "이 논문은 항암화학요법이 간의 미세환경을 변화시켜 간 내에 잠들어 있는 휴면 전이 종양 세포(DTC)를 다시 활성화하는 기전을 규명했습니다. 수술 전후 보조항암요법으로 사용되는 gemcitabine/nab-paclitaxel(AG) 치료가 역설적으로 간 전이 성장을 촉진할 수 있음을 동물 모델을 통해 확인했습니다. 구체적으로 항암제는 간세포 노화를 유도하고, 이로 인해 분비된 TGFβ가 중성구 세포외 트랩(NET) 방출을 유도하여 휴면 상태의 암세포를 깨우는 것으로 나타났습니다. 이 경로(세포 노화-TGFβ-NET-CCDC25 축)를 유전자 또는 약물로 차단하면 암세포의 재활성화와 전이 진행을 강력하게 억제할 수 있습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "From Dormancy to Detonation: Chemotherapy Ignites a Senescence-Neutrophil Extracellular Trap-CCDC25 Axis to Reawaken Dormant Pancreatic Cancer Cells in the Liver",
+ "title_ko": "휴면 상태에서 폭발로: 항암화학요법이 노화-중성구 세포외 트랩-CCDC25 축을 활성화하여 간 내 휴면 췌장암 세포를 다시 깨웁니다",
+ "trial": null,
+ "type": "paper"
+}

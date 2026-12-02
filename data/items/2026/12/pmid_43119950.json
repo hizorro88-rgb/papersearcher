@@ -1,0 +1,63 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is characterized by profound chemoresistance and a dense stromal microenvironment that critically influences therapeutic outcomes. While tumor cell-intrinsic resistance mechanisms are well-studied, how stromal cells adapt to cytotoxic therapy to promote tumor growth and resistance remains largely unexplored. Here, we show that chemotherapy-induced tumor cell death drives pancreatic stellate cells (PSCs) toward a tumor-promoting inflammatory cancer-associated fibroblast (iCAF) phenotype. Paracrine signals released from gemcitabine-treated PDAC cells induced MEK/ERK activation, transcriptional reprogramming toward an iCAF signature, and robust expression of interleukin-6 (IL-6) family cytokines in PSCs. Mechanistically, we identified extracellular ATP released from dying tumor cells as a key mediator of PSC polarization. Using selective receptor blockade, we demonstrate that P2X7 is the dominant receptor mediating ATP-driven PSC activation, linking tumor cell death to stromal inflammatory reprogramming via MEK/ERK signaling. Functionally, therapy-educated PSCs promoted PDAC cell proliferation, induced epithelial-mesenchymal transition and therapy resistance-associated transcriptional programs, and impaired cytotoxic T cell function by promoting exhaustion. Importantly, pharmacological inhibition of P2X7 reduced therapy-induced IL-6 expression in vivo and significantly enhanced the efficacy of gemcitabine in a PDAC mouse model. Together, our findings reveal a previously unrecognized mechanism by which cytotoxic therapy paradoxically promotes tumor progression: a therapy-induced ATP/P2X7/IL-6 axis that links tumor cell death to stromal reprogramming and adaptive resistance in PDAC. Targeting purinergic signaling may therefore represent a promising strategy to disrupt therapy-induced tumor-stroma crosstalk and improve treatment responses in PDAC.",
+ "authors": [
+  "McDonnell C",
+  "Zinina V",
+  "Othman A",
+  "Correia NC",
+  "Launhardt L",
+  "Chappidi S",
+  "Weber D",
+  "Brichkina A"
+ ],
+ "categories": [
+  "basic",
+  "drug",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-02",
+ "history": [
+  {
+   "date": "2026-12-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43119950",
+ "importance": 0.54,
+ "key_points_ko": [
+  "항암 치료로 죽어가는 췌관선암(PDAC) 세포에서 방출된 세포 외 ATP가 췌장 성상세포(PSC) 활성화의 핵심 매개체로 작용했습니다.",
+  "P2X7 수용체 차단은 ATP로 인한 PSC 활성화와 MEK/ERK 신호전달을 매개하는 것으로 나타났습니다.",
+  "P2X7의 약리적 억제는 생체 내(in vivo)에서 치료 유발성 IL-6 발현을 줄이고 gemcitabine의 항암 효과를 유의하게 높였습니다."
+ ],
+ "last_updated": "2026-12-02",
+ "links": {
+  "doi": "10.1038/s41419-026-09457-8",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43119950"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cell Death Dis",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43119950/"
+ },
+ "summary_ko": "췌관선암(PDAC)에서 화학항암치료로 인한 종양 세포 사멸이 췌장 성상세포(PSC)를 염증성 암 관련 섬유아세포(iCAF) 표현형으로 유도하는 기전을 밝혔습니다. 사멸하는 종양 세포에서 방출된 세포 외 ATP가 P2X7 수용체와 MEK/ERK 신호전달을 통해 PSC를 활성화하고 인터루킨-6(IL-6) 생성을 촉진함을 확인했습니다. 쥐 모델 실험에서 P2X7을 약리학적으로 억제하자 치료로 인한 IL-6 발현이 감소하고 gemcitabine의 효능이 유의하게 향상되었습니다. 본 연구는 항암 치료로 인한 ATP/P2X7/IL-6 경로가 종양 성장을 촉진할 수 있음을 보여줍니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Tumor cell death drives P2X7-dependent iCAF formation and IL-6 production",
+ "title_ko": "종양 세포 사멸이 P2X7 의존성 iCAF 형성 및 IL-6 생성을 유도합니다",
+ "trial": null,
+ "type": "paper"
+}

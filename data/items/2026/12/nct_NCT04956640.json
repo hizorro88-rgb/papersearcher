@@ -1,0 +1,160 @@
+{
+ "abstract": "The purpose of this study is to find out whether the study drug, LY3537982, is safe and effective in cancer patients who have a specific genetic mutation (KRAS G12C). Patients must have already received or were not able to tolerate the standard of care, except for specific groups who have not had cancer treatment. The study will last up to approximately 4 years.\n\nThis is an open-label, multicenter Phase 1/2 study to evaluate safety, tolerability, and preliminary efficacy of oral LY3537982 in patients with KRAS G12C-mutant solid tumors.\n\nThis study will be conducted in 4 parts: Phase 1a dose escalation, Phase 1b dose expansion, Phase 1b dose optimization, and Phase 2. KRAS G12C mutations will be identified through standard of care testing.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "drug",
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "phase2",
+ "first_seen": "2026-12-02",
+ "history": [
+  {
+   "date": "2026-12-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT04956640",
+ "importance": 0.82,
+ "key_points_ko": [
+  "목표 인원은 총 540명이며 국내 5곳의 기관에서 진행됩니다.",
+  "KRAS G12C 유전자 변이가 확인된 고형암 환자를 대상으로 합니다.",
+  "임상시험은 1상과 2상 단계로 안전성과 예비 효능을 평가합니다."
+ ],
+ "last_updated": "2026-12-02",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT04956640"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:PHASE1/PHASE2"
+ ],
+ "published_at": "2021-07-09",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Eli Lilly and Company",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT04956640"
+ },
+ "summary_ko": "이 연구는 KRAS G12C 변이가 있는 고형암 환자를 대상으로 경구용 약물 LY3537982의 안전성과 내독성, 예비 효능을 평가하기 위한 1/2상 임상시험입니다. 췌장암을 포함한 다양한 암 환자가 참여하며, 표준 치료를 받았거나 받을 수 없는 환자들을 대상으로 합니다. 연구는 용량 에스컬레이션, 용량 팽창, 용량 최적화 및 2상의 4가지 파트로 진행됩니다. 총 목표 인원은 540명이며, 국내 5곳의 기관이 참여합니다.",
+ "summary_source": "llm",
+ "tags": [
+  "Frontline",
+  "1L",
+  "First Line"
+ ],
+ "title": "Study of LY3537982 in Cancer Patients With a Specific Genetic Mutation (KRAS G12C)",
+ "title_ko": "특정 유전자 변이(KRAS G12C)가 있는 암 환자 대상 LY3537982 연구",
+ "trial": {
+  "conditions": [
+   "Carcinoma, Non-Small-Cell Lung",
+   "Colorectal Neoplasms",
+   "Endometrial Neoplasms",
+   "Ovarian Neoplasms",
+   "Pancreatic Neoplasms",
+   "Biliary Tract Neoplasms"
+  ],
+  "contacts": [],
+  "eligibility_ko": "선정 기준:\n- 고형암 반응평가기준(RECIST v1.1)에 따른 측정 가능한 병변이 있는 환자\n- 종양 조직 또는 순환 종양 DNA에서 KRAS G12C 변이 증거가 있는 환자\n- 국소 진행성, 절제 불가능 및/또는 전이성 암으로 조직학적 또는 세포학적으로 확진된 환자\n- 동유럽종양학협력그룹(ECOG) 수행능력 상태가 0 또는 1인 환자\n- 적절한 장기 기능을 가진 환자\n\n제외 기준:\n- 근치적 목적으로 시행하는 국소 치료가 가능한 질환\n- 활성 상태이거나 진행 중이거나 치료되지 않은 감염\n- 중증의 심장 질환\n- 등록 전 3년 이내에 진단 및/또는 치료를 받은 두 번째 활성 원발성 악성 종양\n- 이전에 KRAS G12C 저분자 억제제로 치료를 받은 적이 있는 환자 (프로토콜에 허용된 특정 시나리오 제외)",
+  "eligibility_text": "Inclusion Criteria:\n\n* Patients have measurable disease per Response Evaluation Criteria in Solid Tumors version 1.1 (RECIST v1.1).\n* Patients must have disease with evidence of KRAS G12C mutation in tumor tissue or circulating tumor deoxyribonucleic acid (DNA).\n* Participants must have a histological or a cytologically proven diagnosis of locally advanced, unresectable, and/or metastatic cancer and meet cohort-specific criteria.\n* Have an Eastern Cooperative Oncology Group (ECOG) Performance Status of 0 or 1.\n* Have adequate organ function.\n* Have discontinued all previous treatments for cancer with resolution of any significant ongoing adverse events (AEs), (except in certain scenarios).\n* Must be able to swallow capsule/tablet.\n* Agree and adhere to contraceptive use, if applicable.\n* For some parts of the study, (i.e., one of the two arms with LY3537982 in combination with pembrolizumab and the arm of LY3537982 in combination with pembrolizumab, pemetrexed, and platinum therapy) histologically or cytologically confirmed Stage IIIB-IIIC or Stage IV NSCLC that is previously untreated in the advanced/metastatic setting and not suitable for curative intent radical surgery or radiation therapy. Previously untreated patients who received adjuvant and neoadjuvant therapy are eligible if the last dose of the systemic treatment was completed at least 6 months prior to enrollment. For untreated patients in the arm with LY3537982 in combination with pembrolizumab noted above, a single cycle of pembrolizumab may be initiated within 21 days prior to enrollment. For untreated patients in the arm of LY3537982 in combination with pembrolizumab, pemetrexed, and platinum therapy, a single cycle of any or all of the drugs other than LY3537982 may be initiated within 21 days prior to enrollment. Start of study treatment may be delayed to allow sufficient time for recovery from treatment-related toxicity.\n* For one part of the study, participants must have received at least one prior oxaliplatin- or irinotecan-containing regimen for advanced or metastatic CRC.\n\nExclusion Criteria:\n\n* Disease suitable for local therapy administered with curative intent.\n* Have an active, ongoing, or untreated infection.\n* Have a serious pre-existing medical condition(s) that, in the judgment of the investigator, would preclude participation in this study.\n* Have a serious cardiac condition.\n* Have a second active primary malignancy or have been diagnosed and/or treated for an additional malignancy within 3 years prior to enrollment.\n* For some parts of the study only: have untreated active central nervous system (CNS) metastases and/or leptomeningeal disease. Patients with treated CNS metastases are eligible for this study if their disease is asymptomatic, radiographically stable for at least 30 days, and they do not require treatment with steroids in the two-week period prior to study treatment. Patients with active CNS metastases are eligible for one part of the study.\n* Have received prior treatment with any KRAS G12C small molecule inhibitor, except in certain scenarios where such prior therapy is allowed as per protocol.\n* The following patients will be excluded from some parts of the study:\n\n  * Experienced certain serious side effects with prior immunotherapy.\n  * Have an active autoimmune disease that has required systemic anti-autoimmune treatment in the past 2 years.\n  * Have received a live vaccine within 30 days prior to the first dose of study drug.\n* Pregnant, breastfeeding, or expecting to conceive or father children within the projected duration of the trial through 35 days after the last dose of study medication.\n* Known allergic reaction against any of the components of the study treatments.",
+  "enrollment": 540,
+  "has_results": false,
+  "interventions": [
+   "LY3537982",
+   "Pembrolizumab",
+   "Cetuximab",
+   "Pemetrexed",
+   "Cisplatin",
+   "Carboplatin"
+  ],
+  "last_update_posted": "2026-12-01",
+  "location_countries": [
+   "Australia",
+   "Canada",
+   "France",
+   "Japan",
+   "South Korea",
+   "United States"
+  ],
+  "locations_kr": [
+   {
+    "city": "Goyang-si",
+    "country": "South Korea",
+    "facility": "National Cancer Center",
+    "status": null
+   },
+   {
+    "city": "Suwon",
+    "country": "South Korea",
+    "facility": "The Catholic University of Korea, St. Vincent's Hospital",
+    "status": null
+   },
+   {
+    "city": "Hwasun-gun",
+    "country": "South Korea",
+    "facility": "Chonnam National University Hwasun Hospital",
+    "status": null
+   },
+   {
+    "city": "Seoul",
+    "country": "South Korea",
+    "facility": "Seoul National University Hospital",
+    "status": null
+   },
+   {
+    "city": "Seoul",
+    "country": "South Korea",
+    "facility": "Asan Medical Center",
+    "status": null
+   }
+  ],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [
+    "KRAS_G12C"
+   ],
+   "ecog_max": 1,
+   "key_exclusions_ko": [
+    "활동성 뇌전이 또는 연수막 질환",
+    "중증의 심장 질환",
+    "활동성 감염",
+    "이전에 KRAS G12C 억제제 치료 경험"
+   ],
+   "max_prior_lines": null,
+   "measurable_required": true,
+   "min_prior_lines": null,
+   "notes_ko": "이전 치료를 받았거나 표준 치료가 불가능한 KRAS G12C 변이 진행성 췌장암 환자",
+   "prior_excluded": [
+    "KRAS_inhibitor"
+   ],
+   "prior_required": [],
+   "setting": [
+    "metastatic",
+    "locally_advanced"
+   ],
+   "source": "llm"
+  },
+  "max_age": null,
+  "min_age": "18 Years",
+  "n_locations": 49,
+  "nct_id": "NCT04956640",
+  "phase": "PHASE1/PHASE2",
+  "primary_completion_date": "2027-04",
+  "sex": "ALL",
+  "sponsor": "Eli Lilly and Company",
+  "start_date": "2021-07-19",
+  "status": "ACTIVE_NOT_RECRUITING",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

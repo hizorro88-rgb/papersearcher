@@ -1,0 +1,62 @@
+{
+ "abstract": "<title>Abstract</title>  <p>Background  Amino-acid metabolic expression programmes vary across pancreatic ductal adenocarcinoma (PDAC) cell compartments, and related circulating amino acids may mark response to gemcitabine plus nab-paclitaxel (GnP)-based therapy. Methods  We integrated bulk, single-cell and spatial transcriptomic analyses with PRINCE trial data, pharmacotyping of 35 patient-derived organoid (PDO) models and exploratory perturbation analyses, and evaluated pretreatment fasting amino-acid measurements in 41 patients receiving GnP-based therapy. Results  Six of seven metabolic modules had lower expression scores in tumour than control tissue. Histidine–iCAF and Aromatic/Tryptophan–cytotoxic T/NK associations persisted after microenvironment-score adjustment, and hepatocyte expression suggested a host-liver contribution to apparent metastatic differences. In PRINCE, which combined GnP with immunotherapy, Histidine and Aromatic/Tryptophan scores were associated with response (OR 2.27 and 2.38; both FDR 0.047). PDO GOT2 expression correlated negatively with gemcitabine AUC (rho − 0.623; BH-FDR 0.000636). The adjusted histidine/phenylalanine/glutamate (HPG) model (33 patients, nine responders; 2,000 bootstrap replicates) had an optimism-corrected AUC of 0.818 and Brier score of 0.162; different complete-case sets precluded interpreting AUC differences as incremental value. Conclusions  Circulating HPG merits independent evaluation as a response marker during GnP-based therapy; the present findings do not establish treatment-selection utility.</p>",
+ "authors": [
+  "Zhou M",
+  "Zhou S",
+  "Ge W",
+  "Min D",
+  "Jiang M."
+ ],
+ "categories": [
+  "basic",
+  "diagnosis",
+  "drug"
+ ],
+ "entities": [
+  "gem-nabp"
+ ],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-02",
+ "history": [
+  {
+   "date": "2026-12-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.21203/rs.3.rs-11642295/v1",
+ "importance": 0.5,
+ "key_points_ko": [
+  "PRINCE 임상시험에서 히스티딘 및 방향족/트립토판 점수는 치료 반응과 유의한 연관성을 보였습니다(교차비 오즈비 각 2.27, 2.38).",
+  "환자 유래 오가노이드(PDO)에서 GOT2 발현은 젬시타빈 AUC와 음의 상관관계를 보였습니다(rho -0.623).",
+  "조정된 HPG(histidine/phenylalanine/glutamate) 모델은 낙관 보정 AUC 0.818 및 Brier 점수 0.162를 기록했습니다."
+ ],
+ "last_updated": "2026-12-02",
+ "links": {
+  "doi": "10.21203/rs.3.rs-11642295/v1",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Research Square",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1382218"
+ },
+ "summary_ko": "본 연구는 췌장관선암(PDAC) 세포 구획 간의 아미노산 대사 발현 프로그램을 분석하고, 젬시타빈(gemcitabine)과 넥스파클리탁셀(nab-paclitaxel, GnP) 기반 치료에 대한 반응을 예측하는 순환 아미노산의 가능성을 평가했습니다. 대규모 전사체 데이터, PRINCE 임상시험 데이터, 환자 유래 오가노이드(PDO) 약물 감수성 검사, 그리고 41명의 환자를 대상으로 한 치료 전 혈중 아미노산 측정을 통합 분석했습니다. 연구 결과, 히스티딘(Histidine)과 방향족/트립토판(Aromatic/Tryptophan) 점수가 GnP 기반 병용 치료 반응과 연관성을 보였습니다. 또한 아미노산 기반의 HPG(histidine/phenylalanine/glutamate) 모델은 보정된 AUC 0.818을 기록하여 치료 반응 예측 바이오마커로서의 잠재력을 확인했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Amino-acid metabolic reprogramming in pancreatic ductal adenocarcinoma: from tumour microenvironment ecology to circulating biomarker translation",
+ "title_ko": "췌장관선암에서의 아미노산 대사 재프로그래밍: 종양 미세환경 생태학부터 순환 바이오마커 적용까지",
+ "trial": null,
+ "type": "preprint"
+}

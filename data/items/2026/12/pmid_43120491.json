@@ -1,0 +1,62 @@
+{
+ "abstract": "BACKGROUND: Tithonia diversifolia (Hemsl.) A. Gray is an ethnomedicinal plant traditionally used to treat inflammatory and infectious diseases. Its phytochemical constituents, particularly sesquiterpene lactones and flavonoids, have demonstrated anti-inflammatory and anticancer activities. However, the molecular mechanisms underlying its effects against pancreatic ductal adenocarcinoma (PDAC) remain poorly understood. This study investigated the anticancer potential of T. diversifolia leaf extracts against pancreatic ductal adenocarcinoma using integrated phytochemical, computational, and experimental approaches.\nMETHODS: Phytochemical constituents of T. diversifolia leaf extracts were characterized by liquid chromatography-tandem mass spectrometry. Network pharmacology and bioinformatics analyses were applied to identify putative molecular targets and signaling pathways. Molecular docking and molecular dynamics simulations were conducted to evaluate ligand-protein interactions and binding stability. Cytotoxic effects were assessed in KPC, PANC-1, and MIA PaCa-2 pancreatic cancer cell lines using cell viability assays. Apoptosis induction was further evaluated by Annexin V/PI flow cytometry and Western blot analysis of apoptosis-related proteins.\nRESULTS: Among the tested fractions, the dichloromethane fraction (DF) exhibited the strongest cytotoxic activity, particularly against MIA PaCa-2 cells, with an IC50 value of 0.5 μg/mL, which was lower than that of gemcitabine under the same experimental conditions. In MIA PaCa-2 cells, apoptosis induction by DF was experimentally supported by increased Annexin V-positive populations and enhanced cleavage of caspase - 3, whereas a statistically significant increase in cleaved PARP was observed only at the higher DF concentration (1 µg/mL), supporting concentration-dependent activation of apoptotic signaling. Subsequent LC-MS/MS analysis of DF tentatively identified 33 phytochemical constituents. Network pharmacology predicted associations between these constituents and multiple PDAC-related targets and pathways, including PI3K-AKT signaling, apoptosis-related processes, and inflammatory pathways, with AKT1, STAT3, EGFR, and CASP3 identified as central hub proteins. Molecular docking suggested potential interactions between selected constituents and predicted protein targets, while molecular dynamics simulations supported the stability of selected ligand-AKT1 complexes.\nCONCLUSIONS: Tithonia diversifolia DF demonstrated in vitro cytotoxic and pro-apoptotic effects against PDAC cells, with apoptosis supported by flow-cytometric and Western blot analyses. In parallel, computational analyses predicted potential associations between its chemical constituents and PDAC-related targets and oncogenic signaling pathways, including PI3K-AKT signaling. Collectively, these findings provide a rationale for further direct experimental investigation of the predicted molecular pathways and support continued evaluation of T. diversifolia-derived compounds as potential candidates for pancreatic cancer research and drug development.",
+ "authors": [
+  "Pham NT",
+  "Phan TT",
+  "Le HG",
+  "Huynh QT",
+  "Shen YA",
+  "Fan YJ",
+  "Luu PV",
+  "Peng BR"
+ ],
+ "categories": [
+  "basic",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-02",
+ "history": [
+  {
+   "date": "2026-12-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43120491",
+ "importance": 0.64,
+ "key_points_ko": [
+  "Tithonia diversifolia 잎의 디클로로메탄 분획(DF)은 MIA PaCa-2 세포주에 대해 0.5 μg/mL의 IC50 값으로 가장 강한 세포 독성을 나타냈습니다.",
+  "DF 처리 후 Annexin V 양성 세포 증가와 caspase-3 절단 현상이 관찰되어 세포 사멸 유도가 확인되었습니다.",
+  "네트워크 약리학 분석을 통해 AKT1, STAT3, EGFR, CASP3가 중심 허브 단백질로 확인되었으며, PI3K-AKT 신호전달 경로 등이 예측되었습니다."
+ ],
+ "last_updated": "2026-12-02",
+ "links": {
+  "doi": "10.1186/s12906-026-05684-w",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43120491"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-02",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "BMC Complement Med Ther",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43120491/"
+ },
+ "summary_ko": "본 연구는 전통 약용 식물인 Tithonia diversifolia 잎 추출물이 췌관선암(PDAC) 세포주에 미치는 항암 효과와 분자적 기전을 조사했습니다. 액체 크로마토그래피-탠덤 질량분석법(LC-MS/MS), 네트워크 약리학, 분자 도킹, 그리고 KPC, PANC-1, MIA PaCa-2 세포주를 이용한 실험실 내(in vitro) 세포 생존력 및 세포 사멸 분석이 수행되었습니다. 연구 결과, 디클로로메탄 분획(DF)이 가장 강력한 세포 독성을 보였으며, 특히 MIA PaCa-2 세포에서 0.5 μg/mL의 IC50 값을 나타냈습니다. 또한 DF는 세포 사멸(apoptosis) 유도 효과와 함께 PI3K-AKT 신호전달 경로를 포함한 여러 종양 관련 경로와의 관련성을 보였습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Deciphering the anti-pancreatic ductal adenocarcinoma mechanisms of Tithonia diversifolia leaves through integrated network pharmacology, in silico, and in vitro analyses",
+ "title_ko": "통합 네트워크 약리학, 인실리코, 인트로 분석을 통한 Tithonia diversifolia 잎의 췌관선암 항암 작용 기전 규명",
+ "trial": null,
+ "type": "paper"
+}

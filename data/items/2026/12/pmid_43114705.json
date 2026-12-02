@@ -1,0 +1,63 @@
+{
+ "abstract": "Pancreatic cancer is a highly aggressive malignancy and closely associated with metabolic reprogramming, particularly the Warburg effect. Although astaxanthin (AST) has been reported to exert antitumor activity, its molecular mechanism in pancreatic cancer remains unclear. This study explored whether AST suppresses pancreatic cancer progression by targeting FAM111B and its downstream pathways. CCK-8, wound healing, Transwell assays and western blotting analysis were performed to determine the mechanism of AST-mediated anticancer activity in pancreatic cancer. We found that AST inhibited the proliferation, migration, and invasion of pancreatic cancer cells, and induced apoptosis. Transcriptomics analysis combined with GEPIA database analysis identified FAM111B as a potential key target of AST. FAM111B was highly expressed in pancreatic cancer and was linked to poor prognosis. Moreover, FAM111B expression was positively correlated with JNK activation. Mechanistically, AST downregulated FAM111B expression. FAM111B knockdown mimicked the effects of AST, reducing cell proliferation, migration, JNK phosphorylation, LDHA and PKM2 expression, glucose consumption, and lactate production. Rescue experiments further showed that FAM111B overexpression reversed the inhibitory effects of AST on JNK activation, glycolysis, and cell proliferation. In addition, the JNK agonist anisomycin partially rescued the phenotypes induced by FAM111B knockdown, while the JNK inhibitor SP600125 blocked the effects of FAM111B overexpression. Finally, a xenograft mouse model confirmed that AST suppressed pancreatic cancer tumor growth in vivo. Collectively, AST suppresses pancreatic cancer progression by downregulating FAM111B and inhibiting JNK-mediated glycolysis, suggesting that the FAM111B/JNK/glycolysis axis may represent a potential therapeutic target and prognostic biomarker for pancreatic cancer, and highlighting the translational potential of AST as a safe natural compound for clinical application.",
+ "authors": [
+  "Wang J",
+  "Zeng X",
+  "Kang W",
+  "Xu Q",
+  "Jiang W",
+  "Zhong M",
+  "Zhang Y",
+  "Xu H"
+ ],
+ "categories": [
+  "basic",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-02",
+ "history": [
+  {
+   "date": "2026-12-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43114705",
+ "importance": 0.64,
+ "key_points_ko": [
+  "아스타잔틴(AST)은 췌장암 세포의 증식, 이동, 침임을 억제하고 세포 사멸을 유도했습니다.",
+  "FAM111B는 췌장암에서 높게 발현되었으며 예후 불량과 연관되었습니다.",
+  "AST는 FAM111B 발현을 낮추고 JNK 매개 해당과정을 억제했습니다.",
+  "동물 모델 실험에서 AST 투여가 종장 성장을 억제하는 것으로 확인되었습니다."
+ ],
+ "last_updated": "2026-12-02",
+ "links": {
+  "doi": "10.1002/ddr.70409",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43114705"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Drug Dev Res",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43114705/"
+ },
+ "summary_ko": "이 연구는 아스타잔틴(astaxanthin, AST)이 췌장암 세포의 증식, 이동, 침침을 억제하고 세포 사멸을 유도하는 분자 기전을 조사했습니다. 전사체 분석을 통해 FAM111B가 AST의 주요 표적으로 확인되었습니다. 실험 결과, AST는 FAM111B를 하향 조절하고 JNK 인산화와 해당과정을 억제했습니다. 동물 모델(xenograft mouse model)에서도 AST가 췌장암 종장 성장을 억제하는 것으로 확인되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Astaxanthin Suppresses Pancreatic Cancer Progression By Downregulating FAM111B and Inhibiting JNK-Mediated Glycolysis",
+ "title_ko": "아스타잔틴은 FAM111B를 하향 조절하고 JNK 매개 해당과정을 억제하여 췌장암 진행을 억제합니다",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,62 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is characterized by an immunosuppressive tumor microenvironment (TME), resulting in primary resistance to immune checkpoint therapy and highlighting the need for precision therapeutic targets and effective drug design strategies. Here, we developed an AI-assisted workflow integrating single-cell multi-omics analysis and machine learning (ML) prognostic modeling to identify actionable vulnerabilities in PDAC. Analysis of 24 clinical PDAC single-cell RNA sequencing (scRNA-seq) samples revealed an IGF2BP2-high malignant cell subpopulation as a key driver of TME immunosuppression, with IGF2BP2 and SGMS2 synchronously upregulated during malignant progression. A robust ML signature was constructed and validated for patient stratification, and multidimensional network analysis prioritized the IGF2BP2-SGMS2 axis as a druggable therapeutic target. Virtual screening of FDA-approved compounds identified montelukast as a selective functional inhibitor of IGF2BP2, suppressing SGMS2-mediated lipid raft remodeling and membrane PD-L1 enrichment without altering IGF2BP2 expression. In vitro validation showed that montelukast restored CD8+ T cell cytotoxicity, increased pro-inflammatory cytokine secretion, and synergized with PD-L1 monoclonal antibody to induce tumor cell apoptosis. This study establishes an AI-assisted framework for target discovery and identifies the IGF2BP2-SGMS2 axis as a promising vulnerability for precision immunotherapy in PDAC.",
+ "authors": [
+  "Chen Y",
+  "Yan L",
+  "Zheng X",
+  "Liang X",
+  "Cai J",
+  "Zhang Y",
+  "Zhang W"
+ ],
+ "categories": [
+  "basic",
+  "drug",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-02",
+ "history": [
+  {
+   "date": "2026-12-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43120048",
+ "importance": 0.54,
+ "key_points_ko": [
+  "단일세포 멀티오믹스 분석을 통해 IGF2BP2가 높은 악성 세포 하위 집단이 종양미세환경(TME)의 면역억제 핵심 요인임을 밝혔습니다.",
+  "가상 스크리닝을 통해 montelukast가 IGF2BP2를 억제하여 SGMS2 매개 지질 래프트 리모델링과 막 PD-L1 농축을 억제함을 확인했습니다.",
+  "montelukast는 CD8+ T세포의 세포독성을 회복시키고 염증성 사이토카인 분비를 증가시켰으며, PD-L1 항체와 시너지 효과를 보였습니다."
+ ],
+ "last_updated": "2026-12-02",
+ "links": {
+  "doi": "10.1038/s41698-026-01665-x",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43120048"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-08-20",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "NPJ Precis Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43120048/"
+ },
+ "summary_ko": "췌관선암(PDAC) 환자 24명의 단일세포 RNA 시퀀싱(scRNA-seq) 분석과 기계학습 모델링을 통해 면역억제성 미세환경을 유발하는 IGF2BP2-SGMS2 축을 발굴했습니다. FDA 승인 약물 가상 스크리닝을 통해 montelukast가 IGF2BP2의 선택적 기능적 억제제임을 확인했습니다. 체외(in vitro) 검증 결과 montelukast는 CD8+ T세포의 세포독성을 회복시키고, PD-L1 단일클론항체와의 병용 시 종양세포 세포사멸을 유도했습니다. 초록에 명시되지 않음",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "AI-assisted multi-omics and virtual screening identify the IGF2BP2-SGMS2 axis for PDAC precision immunotherapy",
+ "title_ko": "AI 기반 멀티오믹스 및 가상 스크리닝을 통한 췌장암(PDAC) 정밀 면역치료를 위한 IGF2BP2-SGMS2 축 규명",
+ "trial": null,
+ "type": "paper"
+}

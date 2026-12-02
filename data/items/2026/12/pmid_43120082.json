@@ -1,0 +1,62 @@
+{
+ "abstract": "PURPOSE: Pancreatic ductal adenocarcinoma (PDAC) has poor survival rates due to late diagnosis and limited early detection methods. Existing serum biomarkers have inadequate sensitivity and specificity. This study assessed whether circulating cell-free DNA (cfDNA) fragmentomic features could distinguish PDAC from chronic pancreatitis (CP) and healthy controls.\nMETHODS: In this prospective single-center study, 83 participants were enrolled: 56 with histologically confirmed PDAC, 12 with CP, and 15 healthy controls. Plasma cfDNA was extracted from blood samples collected before intervention. cfDNA concentration and fragment length were analyzed. Diagnostic performance was evaluated using receiver operating characteristic (ROC) analysis.\nRESULTS: PDAC patients had significantly shorter cfDNA fragments (165 bp) than healthy controls (169 bp; p = 0.009), whereas no significant difference was observed compared with CP patients (166 bp; p = 0.900). cfDNA concentration was significantly higher in PDAC (45.6 ng/mL) than in CP (21.8 ng/mL; p = 0.026) and healthy controls (20.2 ng/mL; p = 0.002). ROC analysis demonstrated moderate diagnostic accuracy for fragment length (AUC 0.778) and concentration (AUC 0.737-0.796).\nCONCLUSION: Shorter cfDNA fragment length and higher concentration may help distinguish PDAC from CP and healthy individuals, supporting further investigation of cfDNA fragmentomics as a minimally invasive diagnostic tool.",
+ "authors": [
+  "Riauka R",
+  "Stukas D",
+  "Bartkeviciene A",
+  "Zievyte I",
+  "Ivanauskiene S",
+  "Kupcinskaite R",
+  "Grabauskyte I",
+  "Dambrauskas Z"
+ ],
+ "categories": [
+  "diagnosis",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-02",
+ "history": [
+  {
+   "date": "2026-12-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43120082",
+ "importance": 0.67,
+ "key_points_ko": [
+  "PDAC 환자의 cfDNA 단편 길이는 165 bp로 건강한 대조군의 169 bp보다 유의하게 짧았습니다.",
+  "cfDNA 농도는 PDAC 환자에서 45.6 ng/mL로 CP 환자의 21.8 ng/mL 및 건강한 대조군의 20.2 ng/mL보다 유의하게 높았습니다.",
+  "ROC 분석에서 단편 길이는 AUC 0.778, 농도는 AUC 0.737-0.796의 진단 정확도를 보였습니다."
+ ],
+ "last_updated": "2026-12-02",
+ "links": {
+  "doi": "10.1007/s00423-026-04267-0",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43120082"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-09-11",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Langenbecks Arch Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43120082/"
+ },
+ "summary_ko": "이 연구는 순환 세포 유리 DNA(cfDNA) 단편학적 특성이 췌장관선암(PDAC)을 만성 췌장염(CP) 및 건강한 대조군과 구별할 수 있는지 평가했습니다. 총 83명의 참가자(PDAC 56명, CP 12명, 건강한 대조군 15명)를 대상으로 혈장 cfDNA 농도와 단편 길이를 분석했습니다. 수신자 작업 특성(ROC) 곡선 분석 결과, cfDNA 단편 길이와 농도는 중등도의 진단 정확도를 보였습니다. 결론적으로 짧은 cfDNA 단편 길이와 높은 농도는 최소 침습적 진단 도구로서 cfDNA 단편학의 추가 연구를 뒷받침합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Circulating cell-free DNA fragmentomics distinguishes pancreatic ductal adenocarcinoma from non-malignant conditions",
+ "title_ko": "순환 세포 유리 DNA 단편학을 통한 췌장암과 비악성 질환의 감별",
+ "trial": null,
+ "type": "paper"
+}

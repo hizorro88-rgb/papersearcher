@@ -1,0 +1,61 @@
+{
+ "abstract": "IntroductionAn earlier study showed that exposure to outpatient palliative care (OPC) prior to home-based palliative care (HBPC) for patients with cancer was associated with modest improvements in end-of-life (EOL) outcomes. This study aims to understand implementation of guideline-recommended OPC and determine whether higher fidelity OPC provision was associated with differences in EOL outcomes.MethodsPatients with lung and pancreatic cancer (n = 81) with 4+ OPC encounters in the year before HBPC admission in Kaiser Permanente Southern California between January 2019-January 2020 were included. Standardized chart review assessed exposure to seven domains of high-quality palliative care, and patients were re-classified into low- (<4) or standard- (4+) dose OPC for analysis of EOL outcomes between groups.ResultsOf 81 patients, 27% and 73% received low- and standard-dose OPC, respectively. Race/ethnicity differed between groups, with a higher proportion of minoritized patients in the low-dose group (P = .02). Palliative care domain completion rates were high in both groups, with no significant differences between groups. Standard-dose patients had fewer acute (2.4 ± 3.9 vs 4.0 ± 5.6, P = .12) and inpatient days in the last 30 days of life (1.7 ± 3.4 vs 3.1 ± 5.2, P = .15) and were more likely to enroll in hospice (OR: 1.72 [95% CI: 0.76-3.92], P = .20), though these adjusted comparisons were not statistically significant.ConclusionsPatients received key palliative care domains regardless of OPC dose. There were no statistically significant differences in care processes or EOL outcomes between low- and standard-dose patients. Further research is needed to identify aspects of OPC that most strongly influence EOL outcomes in real-world settings.",
+ "authors": [
+  "Yeung AM",
+  "Chao BK",
+  "Haupt EC",
+  "Ngo J",
+  "Wang SE",
+  "Nguyen HQ"
+ ],
+ "categories": [
+  "supportive",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-02",
+ "history": [
+  {
+   "date": "2026-12-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43120876",
+ "importance": 0.69,
+ "key_points_ko": [
+  "총 81명의 폐암 및 췌장암 환자가 연구에 포함되었습니다.",
+  "환자의 27%는 저용량 OPC를, 73%는 표준용량 OPC를 받았습니다.",
+  "표준용량 환자군은 삶의 마지막 30일 동안 급성기 및 입원 일수가 더 적었으나 통계적으로 유의하지 않았습니다.",
+  "호스피스 등록 오즈비(odds ratio, OR)는 1.72 (95% 신뢰구간: 0.76-3.92, P = .20)였습니다."
+ ],
+ "last_updated": "2026-12-02",
+ "links": {
+  "doi": "10.1177/10499091261513598",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43120876"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Am J Hosp Palliat Care",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43120876/"
+ },
+ "summary_ko": "이 연구는 폐암 및 췌장암 환자(n=81)를 대상으로 외래 완화의료(outpatient palliative care, OPC)의 실행 과정을 이해하고, 권장 기준에 부합하는 완화의료 제공 정도가 임종기(end-of-life, EOL) 결과에 미치는 차이를 확인하고자 했습니다. 연구 결과 환자의 27%는 저용량(4회 미만), 73%는 표준용량(4회 이상)의 OPC를 받았습니다. 두 그룹 간 완화의료 영역 완수율은 높았으나, 임종기 결과나 치료 과정에서 통계적으로 유의미한 차이는 발견되지 않았습니다. 초록에 명시된 바와 같이, 실제 임상 현장에서 임종기 결과에 가장 큰 영향을 미치는 OPC의 요소를 파악하기 위해 추가적인 연구가 필요합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "An Exploratory Study of Outpatient Palliative Care Processes and End-of-Life Outcomes in Patients With Lung and Pancreatic Cancer",
+ "title_ko": "폐암 및 췌장암 환자의 외래 완화의료 과정과 임종기 결과에 대한 탐색적 연구",
+ "trial": null,
+ "type": "paper"
+}

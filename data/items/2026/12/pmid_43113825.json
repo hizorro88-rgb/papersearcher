@@ -1,0 +1,62 @@
+{
+ "abstract": "OBJECTIVE: To construct a nomogram based on contrast-enhanced computed tomography-derived habitat radiomics, conventional radiomics, and clinical features to improve the accuracy of preoperative prediction of lymphovascular invasion (LVI) in patients with pancreatic ductal adenocarcinoma (PDAC).\nMETHODS: We retrospectively analyzed 229 patients with PDAC from three centers and assigned them to a training set, an internal validation set, and an external test set. After feature extraction and selection, we developed a nomogram integrating habitat radiomics, conventional radiomics, and independent clinical predictors to identify patients with LVI. Model performance was evaluated using the area under the curve (AUC), and clinical utility was assessed using calibration curves and decision curve analysis.\nRESULTS: A total of 229 eligible patients were divided into a training set (n = 136), an internal validation set (n = 38), and an external test set (n = 55). For LVI prediction, the peritumoral 3 mm radiomics model (AUC:0.821) outperformed both the intratumoral radiomics model (AUC:0.727) and the habitat model (AUC:0.773) in the external test set. The integrated nomogram achieved the highest AUC of 0.894. Decision curve analysis and calibration curves indicated that the nomogram provided high net benefit and good calibration.\nCONCLUSION: The integrated nomogram demonstrated favorable performance for preoperative prediction of LVI in PDAC, and may help provide individualized risk stratification and clinical decision-making.",
+ "authors": [
+  "Long R",
+  "Pan R",
+  "Zhong Y",
+  "Wang X",
+  "Luo C",
+  "Zhang H",
+  "Ge Y",
+  "Deng Z"
+ ],
+ "categories": [
+  "diagnosis",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-02",
+ "history": [
+  {
+   "date": "2026-12-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43113825",
+ "importance": 0.75,
+ "key_points_ko": [
+  "총 229명의 췌장관선암 환자가 분석에 참여했습니다.",
+  "종양 주위 3mm 방사선ômics 모델은 외부 테스트 세트에서 0.821의 AUC를 기록했습니다.",
+  "통합 노모그램은 가장 높은 AUC인 0.894를 달성했습니다."
+ ],
+ "last_updated": "2026-12-02",
+ "links": {
+  "doi": "10.1007/s00261-026-05886-3",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43113825"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-30",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Abdom Radiol (NY)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43113825/"
+ },
+ "summary_ko": "이 연구는 췌장관선암(PDAC) 환자의 림프혈관 침윤(LVI)을 수술 전에 정확하게 예측하기 위해 조영증강 컴퓨터단층촬영(CT) 기반의 방사선ômics(radiomics)와 임상 특징을 결합한 노모그램을 개발했습니다. 세 개 기관에서 총 229명의 환자를 분석하여 훈련 세트, 내부 검증 세트, 외부 테스트 세트로 나누어 진행했습니다. 연구 결과, 종양 주위 3mm 방사선ômics 모델이 외부 테스트 세트에서 AUC 0.821을 기록하며 단독 모델들보다 우수한 성능을 보였습니다. 모든 요소를 통합한 최종 노모그램은 가장 높은 AUC인 0.894를 달성하며 우수한 예측 성능과 임상적 유용성을 입증했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Preoperative prediction of lymphovascular invasion in pancreatic ductal adenocarcinoma using a nomogram integrating intratumoral, peritumoral, and habitat CT radiomics",
+ "title_ko": "종양 내, 종양 주위, 서식지 CT 방사선ômics를 통합한 노모그램을 이용한 췌장관선암의 림프혈관 침윤 수술 전 예측",
+ "trial": null,
+ "type": "paper"
+}

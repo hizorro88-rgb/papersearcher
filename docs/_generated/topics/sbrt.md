@@ -43,9 +43,9 @@ search:
 | [국소 진행성 또는 전이성 췌장암 환자에서 표준 항암화학요법과 병용 면역요법(Aldoxorubicin HCl, N-803, P…](../trials/NCT04390399.md) | 2상 | 진행 중(모집 종료) | - |
 | [수술 전 젬시타빈,  nab-paclitaxel 및 방사선 치료를 병용하는 수술 가능 췌장암 2상 임상시험](../trials/NCT03492671.md) | 2상 | 모집 중 | - |
 | [국소 진행성 췌장암에서 분할 정위체부 방사선 치료와 플루오로우라실 또는 카페시타빈 및 졸레드론산 병용 임상시험](../trials/NCT03073785.md) | 2상 | 진행 중(모집 종료) | - |
-| [경계성 절제 가능 췌장암에서 항암방사선치료 또는 SBRT와 병용한 수술 전 CAN-2409 임상시험](../trials/NCT02446093.md) | 2상 | 완료 | - |
+| [경계성 절제 가능 췌장암 환자에서 방사선치료와 병용한 수술 전 선행치료로서 CAN-2409의 2상 임상시험](../trials/NCT02446093.md) | 2상 | 완료 | - |
 
-## 타임라인 (11)
+## 타임라인 (12)
 
 <a id="pmid-43084717"></a>
 #### [국소 진행성 췌장암에서 CCR2/5 길항제, 방사선 및 면역치료 병용 시 수술 가능성 및 종양 내 CD8+CD137+ T 세포 증가](https://pubmed.ncbi.nlm.nih.gov/43084717/)
@@ -75,6 +75,21 @@ search:
 - 선별된 6개 NRF2 관련 유전자 발현이 높은 경우 환자의 전체 생존기간(OS)이 유의하게 짧아지는 연관성을 확인했습니다.
 
 <small>[원문](https://europepmc.org/article/PPR/PPR1372089) · [DOI](https://doi.org/10.64898/2026.11.18.767683) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.11.18.767683)</small>
+
+---
+<a id="pmid-43121459"></a>
+#### [다양한 복합 치료 실패 후 국소 진행성 절제 불가능 췌장관선암에 대한 구제 국소 지역 치료로서의 히스토트립시: 증례 보고](https://pubmed.ncbi.nlm.nih.gov/43121459/)
+<small>Histotripsy as salvage locoregional therapy for locally advanced, previously unresectable pancreatic adenocarcinoma following multi-modality treatment failure: case report</small>
+
+`논문` `증례` `치료 전반` `수술` `신약·치료제` · 2026-11-17 · PubMed · Front Oncol · 중요도 0.57
+
+본 연구는 여러 치료에 실패한 국소 진행성 췌장관선암(pancreatic ductal adenocarcinoma) 환자에게 히스토트립시(histotripsy)를 구제 치료(salvage therapy)로 적용하여 지속적인 질병 조절을 얻은 증례를 보고합니다. 환자는 전신 항암치료와 방사선 치료 등이 진행된 49세 남성이며, 비침습적 집속초음파(focused-ultrasound) 기술인 히스토트립시로 치료받았습니다. 치료 후 외래에서 항응고 요법과 전신 항암치료를 재개했으며, 16개월 동안 치료 부위에 새로운 종괴 없이 지속적인 국소 조절을 보였습니다. 이는 다중 치료 실패 후 췌장암에 대한 구제 치료로서 히스토트립시의 가능성과 내인성을 보여줍니다.
+
+- 49세 남성 국소 진행성 췌장관선암 환자가 여러 치료 실패 후 히스토트립시(histotripsy) 구제 치료를 받았습니다.
+- 히스토트립시는 열이나 방사선 없이 음향 캐비테이션(acoustic cavitation)을 이용해 기계적으로 조직을 파괴하는 비침습적 초음파 기술입니다.
+- 치료 후 연속 영상 검사에서 대사 활동 감소와 치료 구역의 퇴축이 확인되었으며 16개월 동안 지속적인 국소 조절을 보였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43121459/) · [DOI](https://doi.org/10.3389/fonc.2026.1994649) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13820349/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43121459)</small>
 
 ---
 <a id="pmid-43035150"></a>

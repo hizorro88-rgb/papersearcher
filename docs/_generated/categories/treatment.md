@@ -16,149 +16,355 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 1107건 · 최근 30일 499건
+전체 1129건 · 최근 30일 525건
 
 월별 보기: [2026-12](treatment/2026-12.md) · [2026-11](treatment/2026-11.md) · [2026-10](treatment/2026-10.md)
 
 ## 최근 30일
 
 <a id="nct-nct03816163"></a>
-#### [전이성 췌장암 성인 환자를 대상으로 한 zolbetuximab(IMAB362) 연구](https://clinicaltrials.gov/study/NCT03816163)
+#### [전이성 췌장암 성인 환자를 대상으로 한 zolbetuximab(이미아브362) 연구](https://clinicaltrials.gov/study/NCT03816163)
 <small>A Study of Zolbetuximab (IMAB362) in Adults With Pancreatic Cancer</small>
 
-`임상시험` `2상` `신약·치료제` `치료 전반` `진단·조기발견` · 2019-01-25 · ClinicalTrials.gov · Astellas Pharma Global Development, Inc. · 중요도 1.00
+`임상시험` `2상` `신약·치료제` `제약사·규제` `치료 전반` · 2019-01-25 · ClinicalTrials.gov · Astellas Pharma Global Development, Inc. · 중요도 1.00
 
 **NCT03816163** · 2상 · 완료 · 국내 10곳 · [참여 조건·기관 보기](../../_generated/trials/NCT03816163.md)
 
-이 연구는 전이성 췌장암 성인 환자를 대상으로 zolbetuximab(졸베툭시맙)과 화학요법을 함께 투여하는 임상시험입니다. 췌장암 종내에 발현되는 단백질인 Claudin 18.2(CLDN18.2)를 표적하여 신체 면역계가 종간을 공격하도록 돕는 원리입니다. 이 연구에는 안전성 도입 단계와 무작위 배정 단계가 포함되어 있습니다. 스폰서인 아스텔라스(Astellas)는 2025년 10월 최종 전체 생존기간(OS) 분석 이후 2025년 12월부터 졸베툭시맙 췌장암 개발 프로그램을 종료할 예정입니다.
+이 연구는 CLDN18.2 단백질이 발현된 전이성 췌장암 성인 환자를 대상으로 zolbetuximab(조베툭시맙)과 화학요법 병용요법의 안전성과 유효성을 평가하기 위한 임상시험입니다. 환자들은 zolbetuximab과 화학요법 또는 화학요법 단독 치료를 받게 됩니다. 초록에 따르면 아스텔라스(Astellas)사는 2025년 10월 최종 전체생존기간(OS) 분석 이후 2025년 12월부터 zolbetuximab의 췌장암 개발 프로그램을 중단하기로 했습니다.
 
-- 목표 인원은 393명이며 전 세계적으로 진행되었습니다.
-- 이전 화학요법 치료력이 없는 전이성 췌장암 환자를 대상으로 했습니다.
-- 종양 세포의 75% 이상에서 CLDN18.2 양성 발현을 보여야 참여가 가능했습니다.
-- 스폰서의 결정에 따라 2025년 12월부로 췌장암 개발 프로그램이 종료될 예정입니다.
+- 목표 인원은 393명이며 국내 10곳의 기관이 참여했습니다.
+- 이전 화학요법 치료를 받지 않은 전이성 췌장암 환자 중 종양 세포의 75% 이상에서 CLDN18.2 발현이 확인된 환자가 대상입니다.
+- 아스텔라스사는 최종 전체생존기간 분석에 따라 2025년 12월부터 본 췌장암 개발 프로그램을 종료할 예정입니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT03816163) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT03816163)</small>
 
 ---
+<a id="nct-nct06989437"></a>
+#### [전이성 췌장암 및 악액질 성인 환자를 위한 폰세그로맙(ponsegromab) 연구](https://clinicaltrials.gov/study/NCT06989437)
+<small>A Study to Learn About the Medicine Ponsegromab in Adults With Cancer of the Pancreas Which Has Spread and Caused Significant Body Weight Loss and Fatigue</small>
+
+`임상시험` `3상` `신약·치료제` `치료 전반` `지지요법·삶의질` · 2025-05-25 · ClinicalTrials.gov · Pfizer · 중요도 1.00
+
+**NCT06989437** · 2상/3상 · 모집 중 · 국내 10곳 · [참여 조건·기관 보기](../../_generated/trials/NCT06989437.md)
+
+본 임상시험은 전이성 췌관선암(metastatic pancreatic ductal adenocarcinoma, mPDAC)과 악액질(cachexia)을 동반한 성인 환자의 1차 치료로서 전신 항암화학요법에 폰세그로맙(ponsegromab) 또는 위약(placebo)을 병용하여 효과, 안전성, 내인성을 평가합니다. 1차 항암화학요법(nab-paclitaxel(납-파클리탁셀) plus gemcitabine(젬시타빈) 또는 FOLFIRINOX(폴피리녹스))을 일정 기간 완료한 환자들을 대상으로 진행됩니다. 연구는 2b상과 3상 단계로 나누어 진행되며, 무작위 배정 및 이중맹검 방식으로 수행됩니다. 목표 인원은 982명이며, 국내 기관 10곳이 포함됩니다.
+
+- 대상 질환은 악액질을 동반한 전이성 췌관선암(mPDAC)입니다.
+- 시험 치료는 폰세그로맙(ponsegromab)과 전신 항암화학요법의 병용 치료입니다.
+- 대조군은 위약(placebo)과 전신 항암화학요법의 병용 치료입니다.
+- 목표 참여 인원은 총 982명이며, 국내 10개 기관이 참여합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT06989437) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06989437)</small>
+
+---
+<a id="nct-nct07491445"></a>
+#### [전이성 췌장 선암 환자의 1차 치료로서 daraxonrasib 및 daraxonrasib + GnP 병용요법에 대한 연구](https://clinicaltrials.gov/study/NCT07491445)
+<small>Study of Daraxonrasib and Daraxonrasib + GnP as First-line Treatment in Patients With Metastatic Pancreatic Adenocarcinoma</small>
+
+`임상시험` `3상` `신약·치료제` `치료 전반` · 2026-03-24 · ClinicalTrials.gov · Revolution Medicines, Inc. · 중요도 1.00
+
+**NCT07491445** · 3상 · 모집 중 · 국내 6곳 · [참여 조건·기관 보기](../../_generated/trials/NCT07491445.md)
+
+이 임상시험은 전이성 췌관선암(Pancreatic Ductal Adenocarcinoma, PDAC) 환자의 1차 치료로 연구용 RAS(ON) 억제제인 daraxonrasib 단독요법 또는 daraxonrasib과 gemcitabine, nab-paclitaxel 병용요법의 안전성과 유효성을 평가합니다. 환자들은 daraxonrasib 단독(A군), daraxonrasib + gemcitabine + nab-paclitaxel(B군), 또는 표준 치료인 gemcitabine + nab-paclitaxel(C군) 중 한 그룹으로 무작위 배정됩니다. 전 세계적으로 진행되며 국내 6개 기관이 참여합니다.
+
+- 목표 환자 수는 총 900명입니다.
+- 이전 전신 항암 치료를 받은 적이 없는 전이성 췌장 선암 환자를 대상으로 합니다.
+- daraxonrasib 단독 또는 daraxonrasib과 gemcitabine, nab-paclitaxel 병용요법을 표준 치료와 비교합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT07491445) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07491445)</small>
+
+---
 <a id="nct-nct07900789"></a>
-#### [주술기 췌장암 치료를 위한 항종양제 병용 HRS-4642 임상시험](https://clinicaltrials.gov/study/NCT07900789)
+#### [주변부 췌장암 치료를 위한 항종약 제제와 결합된 HRS-4642](https://clinicaltrials.gov/study/NCT07900789)
 <small>HRS-4642 Combined With Antitumor Agents for the Treatment of Perioperative Pancreatic Cancer</small>
 
 `임상시험` `3상` `신약·치료제` `치료 전반` `수술` · 2026-10-28 · ClinicalTrials.gov · Shanghai Hengrui Pharmaceutical Co., Ltd. · 중요도 1.00
 
 **NCT07900789** · 3상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07900789.md)
 
-이 연구는 고위험 수술 가능 또는 경계성 수술 가능 췌장암(HR-RPC/BRPC) 환자를 대상으로 HRS-4642와 젬시타빈(Gemcitabine Hydrochloride for Injection) 및 냅-파클리탁셀(Paclitaxel for Injection)(± SHR-1316) 병용요법의 유효성을 표준 치료와 비교하여 평가합니다. 주요 평가지표는 무사건 생존기간(EFS)입니다. 대상 환자는 만 18세부터 75세까지의 전신 치료 경험이 없는 췌장암 환자 825명입니다. 초록에 명시되지 않음.
+본 임상시험은 고위험 수술 가능 또는 경계성 절제 가능 췌장암(HR-RPC/BRPC) 환자를 대상으로 합니다. HRS-4642와 젬시타빈(gemcitabine) 및  nab-paclitaxel(AG) 병용 요법(± SHR-1316)의 유효성을 표준 치료와 비교하여 평가합니다. 주요 평가지표는 무이벤트 생존기간(EFS)입니다. 총 목표 환자 수는 825명입니다.
 
-- 목표 환자 수는 825명입니다.
-- 대상 질환은 전신 치료 경험이 없는 고위험 수술 가능 또는 경계성 수술 가능 췌장암입니다.
-- 중재 방법으로 HRS-4642, SHR-1316, 젬시타빈(gemcitabine), 냅-파클리탁셀(nab-paclitaxel)이 사용됩니다.
-- 초록에 명시되지 않음.
+- 대상 질환은 전신 치료를 받지 않은 고위험 수술 가능 또는 경계성 절제 가능 췌장암(HR-RPC/BRPC)입니다.
+- 중재 방법은 HRS-4642 + SHR-1316 + Gemcitabine + Paclitaxel, HRS-4642 + Gemcitabine + Paclitaxel, 그리고 대조군인 Gemcitabine + Paclitaxel입니다.
+- 목표 환자 수는 825명이며, 3상(PHASE3) 단계로 진행 중입니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07900789) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07900789)</small>
+
+---
+<a id="nct-nct06608927"></a>
+#### [전이성 췌장관선암 환자에서 quemliclustat 및 항암화학요법 대 위약 및 항암화학요법의 비교 연구](https://clinicaltrials.gov/study/NCT06608927)
+<small>Study of Quemliclustat and Chemotherapy Versus Placebo and Chemotherapy in Patients With Metastatic Pancreatic Ductal Adenocarcinoma</small>
+
+`임상시험` `3상` `신약·치료제` `치료 전반` `수술` · 2024-09-23 · ClinicalTrials.gov · Arcus Biosciences, Inc. · 중요도 1.00
+
+**NCT06608927** · 3상 · 진행 중(모집 종료) · 국내 3곳 · [참여 조건·기관 보기](../../_generated/trials/NCT06608927.md)
+
+이 연구는 전이성 췌장관선암(PDAC) 환자를 대상으로 quemliclustat, nab-paclitaxel(납파클리탁셀), gemcitabine(젬시타빈) 병용투여와 위약, nab-paclitaxel, gemcitabine 병용투여의 전체 생존기간(OS)을 비교하는 3상 임상시험입니다. 목표 인원은 610명이며 국내 3개 기관이 참여합니다. 이전 전이성 단계에서 치료받은 적이 없는 환자를 대상으로 합니다.
+
+- 목표 환자 수는 610명이며 국내 3개 기관이 참여합니다.
+- 시험군 치료는 quemliclustat와 nab-paclitaxel 및 gemcitabine 병용입니다.
+- 대조군 치료는 위약과 nab-paclitaxel 및 gemcitabine 병용입니다.
+- 주요 평가지표는 전체 생존기간(OS) 비교입니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT06608927) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06608927)</small>
+
+---
+<a id="nct-nct07963059"></a>
+#### [새로 진단된 전이성 췌관선암 환자를 대상으로 VS-7375를 평가하는 3상 임상시험](https://clinicaltrials.gov/study/NCT07963059)
+<small>A Phase 3 Study to Evaluate VS-7375 in Participants With Newly Diagnosed Metastatic Pancreatic Ductal Adenocarcinoma</small>
+
+`임상시험` `3상` `신약·치료제` `치료 전반` · 2026-11-27 · ClinicalTrials.gov · Verastem, Inc. · 중요도 1.00
+
+**NCT07963059** · 3상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07963059.md)
+
+이 임상시험은 암세포 성장을 돕는 KRAS G12D 단백질을 차단하는 경구용 시험약 VS-7375가 다른 항암 치료와 병용될 때 표준 항암화학요법보다 안전하고 효과적인지 확인합니다. 연구 대상은 전이가 발생하고 KRAS G12D 유전자 변이가 확인되었으며, 전이암에 대해 치료받은 적이 없는 췌장암 환자 354명입니다. 환자들은 VS-7375 병용 치료군 또는 표준 항암화학요법 대조군에 무작위 배정됩니다. 연구진은 치료 그룹 간의 암 성장 억제 효과, 생존 기간, 부작용을 비교합니다.
+
+- 목표 환자 수는 354명입니다.
+- 환자들은 세 가지 치료 그룹 중 하나로 무작위 배정됩니다.
+- 참가 자격은 KRAS G12D 변이가 있는 전이성 췌관선암 환자입니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT07963059) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07963059)</small>
 
 ---
 <a id="nct-nct07796997"></a>
 #### [GI-06: 췌장 부분 절제술을 받는 환자에서 수술 전후 하이드로코르티손의 영향](https://clinicaltrials.gov/study/NCT07796997)
 <small>GI-06: The Impact of Perioperative Hydrocortisone on Patients Undergoing Partial Pancreatectomy</small>
 
-`임상시험` `1상` `수술` `치료 전반` `제약사·규제` · 2026-09-01 · ClinicalTrials.gov · University of Illinois at Chicago · 중요도 0.94
+`임상시험` `1상` `수술` `지지요법·삶의질` `치료 전반` · 2026-09-01 · ClinicalTrials.gov · University of Illinois at Chicago · 중요도 0.94
 
 **NCT07796997** · 1상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07796997.md)
 
-이 임상시험은 췌장 절제술을 받는 췌장암 등의 환자들을 대상으로 수술 전후 하이드로코르티손(hydrocortisone) 사용의 영향을 평가합니다. 총 20명의 환자를 무작위로 배정하여 수술 전후 하이드로코르티손을 투여하는 군과 표준 치료를 받는 군을 비교합니다. 주요 평가 항목은 수술 후 합병증, 부작용(adverse events), 항암 치료 시작 시기, 전체 생존기간(overall survival) 등입니다. 연구 기간은 4년으로 계획되었습니다.
+이 임상시험은 췌장 절제술(부분 췌장切제술)을 받는 췌장암 및 관련 소화기암 환자들을 대상으로 수술 전후 스테로이드 약물인 hydrocortisone(하이드로코르티손) 투여의 효과를 평가합니다. 총 20명의 환자를 대상으로 하며, 하이드로코르티손 투여군과 표준 치료군으로 무작위 배정하여 비교합니다. 중재군은 수술 시점에 하이드로코르티손 100밀리그램(mg)을 정맥 주사로 투여받고, 8시간 간격으로 2회 추가 투여를 받습니다. 연구진은 수술 후 합병증, 부작용(AE), 항암 치료 시작 시기 및 전체 생존기간(OS) 등의 예후를 추적 관찰합니다.
 
-- 목표 인원은 총 20명이며, 단일 기관에서 진행되는 무작위 통제 임상시험입니다.
-- 시험군 환자들은 수술 시점에 하이드로코르티손 100밀리그램(mg)을 정맥 투여받고, 이후 8시간 간격으로 2회 더 투여받습니다.
-- 대조군은 표준 수술 전후 치료를 받으며 추가적인 스테로이드 치료를 받지 않습니다.
-- 수술 후 합병증, 부작용, 항암 치료 시작 시기, 전체 생존기간 등의 예후를 추적 관찰합니다.
+- 목표 인원은 총 20명이며, 예상 연구 기간은 4년입니다.
+- 중재군은 수술 시점부터 약 16시간 동안 하이드로코르티손 100mg을 총 3회 정맥 투여받습니다.
+- 평가 변수에는 수술 후 합병증, 부작용, 항암 치료 시작 시기 및 전체 생존기간이 포함됩니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07796997) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07796997)</small>
 
 ---
+<a id="nct-nct04858334"></a>
+#### [APOLLO: 수술 후 절제된 췌장암 및 BRCA1, BRCA2 또는 PALB2 변이 환자에서 올라파립 대 위약을 비교하는 무작위 2상 이중맹검 연구](https://clinicaltrials.gov/study/NCT04858334)
+<small>APOLLO: A Randomized Phase II Double-Blind Study of Olaparib Versus Placebo Following Curative Intent Therapy in Patients With Resected Pancreatic Cancer and a Pathogenic BRCA1, BRCA2 or PALB2 Mutation</small>
+
+`임상시험` `2상` `신약·치료제` `치료 전반` `수술` · 2021-04-26 · ClinicalTrials.gov · National Cancer Institute (NCI) · 중요도 0.90
+
+**NCT04858334** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04858334.md)
+
+이 2상 임상시험은 수술로 췌장암을 절제했고 BRCA1, BRCA2 또는 PALB2 유전자 변이가 있는 환자들을 대상으로 수술 및 항암화학요법 완료 후 유지요법으로 올라파립(olaparib) 투여의 효과를 평가합니다. 올라파립은 손상된 DNA의 복구를 돕는 효소인 PARP를 억제하여 종양 세포의 사멸을 유도하는 표적치료제입니다. 연구의 주요 목적은 유지요법으로서 올라파립 추가가 무재발 생존기간(RFS)에 미치는 이점을 확인하는 것입니다. 환자들은 무작위로 배정되어 올라파립 또는 위약을 경구 투여받으며 치료 효과와 안전성을 평가받습니다.
+
+- 목표 환자 수는 152명이며, 절제된 췌장암과 BRCA1, BRCA2 또는 PALB2 변이를 가진 환자를 대상으로 합니다.
+- 1차 평가변수는 수술 및 항암화학요법 완료 후 올라파립 유지요법에 따른 무재발 생존기간(RFS) 개선 여부입니다.
+- 2차 평가변수에는 백금 기반 주위수술기 항암화학요법 후 올라파립 투여군의 무재발 생존기간 및 전체 생존기간(OS) 평가 등이 포함됩니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT04858334) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04858334)</small>
+
+---
+<a id="nct-nct07748611"></a>
+#### [수술 가능 및 경계성 수술 가능 췌장암 환자를 위한 SMAD4 맞춤형 선행항암치료 임상시험(SMART-PANC)](https://clinicaltrials.gov/study/NCT07748611)
+<small>SMAD4 Tailored Neoadjuvant Therapy for the Treatment of Resectable and Borderline Resectable Pancreatic Ductal Adenocarcinoma, SMART-PANC Trial</small>
+
+`임상시험` `2상` `신약·치료제` `치료 전반` `수술` · 2026-08-06 · ClinicalTrials.gov · Northwestern University · 중요도 0.90
+
+**NCT07748611** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07748611.md)
+
+이 2상 임상시험은 수술이 가능한(resectable) 또는 경계성 수술 가능(borderline resectable) 췌장암(PDAC) 환자를 대상으로 SMAD4 유전자 변이 상태에 따라 맞춤형 선행항암치료(neoadjuvant therapy)를 시행하는 연구입니다. SMAD4 변이가 있는 환자(코호트 A)는 gemcitabine(젬시타빈)과 nab-paclitaxel(나브-파클리탁셀) 치료를 받고, 야생형 환자(코호트 B)는 주치의가 선택한 항암화학요법을 받습니다. 주요 목적은 SMAD4 변이 환자군의 R0/R1 외과적 절제율(surgical resection rate)을 확인하는 것입니다.
+
+- 목표 연구 대상자는 총 125명의 수술 가능 또는 경계성 수술 가능 췌장암 환자입니다.
+- SMAD4 변이 환자(코호트 A)는 gemcitabine과 nab-paclitaxel 치료를 받습니다.
+- SMAD4 야생형 환자(코호트 B)는 주치의가 선택한 항암화학요법을 받습니다.
+- 주요 평가목표는 수술 절제율, 무진행 생존기간(PFS), 전체 생존기간(OS) 등입니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT07748611) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07748611)</small>
+
+---
 <a id="nct-nct07488676"></a>
-#### [위식도암, 췌장암 또는 기타 고형암 환자를 대상으로 하는 ASP546C 연구](https://clinicaltrials.gov/study/NCT07488676)
+#### [위식도암, 췌장암 및 기타 고형암 성인 환자를 대상으로 한 ASP546C 임상시험](https://clinicaltrials.gov/study/NCT07488676)
 <small>A Study of ASP546C in Adults With Gastroesophageal Cancer, Pancreatic Cancer or Other Solid Tumors</small>
 
 `임상시험` `2상` `신약·치료제` `치료 전반` · 2026-03-23 · ClinicalTrials.gov · Astellas Pharma Global Development, Inc. · 중요도 0.90
 
 **NCT07488676** · 1상/2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07488676.md)
 
-이 연구는 위암, 위식도접합부암, 췌장암 및 기타 고형암 환자를 대상으로 ASP546C의 적절한 용량을 찾기 위한 임상시험입니다. 연구는 2부로 나뉘며, ASP546C는 3주 주기로 정맥 주사 형태로 투여됩니다. 1부에서는 위암 또는 위식도접합부암 환자를 대상으로 고용량 또는 저용량을 투여합니다. 2부에서는 췌장암 및 기타 고형암 환자를 대상으로 고용량을 투여합니다.
+이 연구는 위암, 위식도접합부(GEJ)암, 췌장암 및 기타 특정 고형암 환자를 대상으로 ASP546C의 적절한 용량을 찾기 위해 진행됩니다. 연구는 2개 파트로 나뉘며, ASP546C는 3주 주기로 정맥 주사 투여됩니다. 파트 2에서는 췌장암 또는 기타 고형암 환자를 대상으로 고용량의 ASP546C를 투여합니다. 초록에 명시되지 않음.
 
-- 목표 인원은 총 150명입니다.
-- ASP546C는 3주 주기로 정맥 투여됩니다.
-- 연구는 1상 및 2상 단계로 진행됩니다.
+- 목표 환자 수는 총 150명입니다.
+- 치료제 ASP546C는 3주 주기로 정맥 주사(infusion)를 통해 투여됩니다.
+- 국내 기관은 참여하지 않습니다(0곳).
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07488676) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07488676)</small>
 
 ---
+<a id="nct-nct02446093"></a>
+#### [경계성 절제 가능 췌장암 환자에서 방사선치료와 병용한 수술 전 선행치료로서 CAN-2409의 2상 임상시험](https://clinicaltrials.gov/study/NCT02446093)
+<small>Neoadjuvant CAN-2409 in Combination With Chemoradiation or Stereotactic Body Radiation Therapy for Borderline Resectable Pancreatic Adenocarcinoma</small>
+
+`임상시험` `2상` `신약·치료제` `치료 전반` `수술` · 2015-05-18 · ClinicalTrials.gov · Candel Therapeutics, Inc. · 중요도 0.87
+
+**NCT02446093** · 2상 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT02446093.md)
+
+이 연구는 FOLFIRINOX 기반 유도 항암화학요법을 마친 경계성 절제 가능(borderline resectable) 췌장암 환자를 대상으로 Aglatimagene besadenovec(CAN-2409)과 전구약물(valacyclovir 또는 acyclovir)을 화학방사선치료(chemoradiation) 또는 정위체부방사선치료(SBRT)와 병용했을 때의 안전성, 예비 유효성, 면역 생물학적 활성을 평가하기 위한 2상 공개 임상시험입니다. 환자들은 표준치료 단독군과 CAN-2409 추가군에 2대 1로 무작위 배정되었습니다. 등록된 환자들은 방사선치료 전, 동시 또는 직후, 그리고 절제 시점에 걸쳐 CAN-2409 치료를 받았습니다. 초록에 최종 유효성이나 생존기간 수치는 명시되지 않았습니다.
+
+- 목표 환자 수는 총 26명입니다.
+- FOLFIRINOX 기반 유도 항암화학요법을 최소 4개월(8주기) 이상 받은 환자가 참여했습니다.
+- 시험군과 대조군(표준치료)에 2:1 비율로 무작위 배정되었습니다.
+- 초록에 최종 유효성이나 생존기간 등의 수치 결과는 명시되지 않았습니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT02446093) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT02446093)</small>
+
+---
 <a id="nct-nct04151277"></a>
-#### [PRIMUS 001: 전이성 췌장암 환자를 대상으로 두 가지 항암화학요법 요법을 비교하는 연구](https://clinicaltrials.gov/study/NCT04151277)
+#### [PRIMUS 001: 전이성 췌장암 환자를 대상으로 두 가지 항암화학요법 병용요법을 비교하는 연구](https://clinicaltrials.gov/study/NCT04151277)
 <small>PRIMUS 001: A Study Looking at Two Different Chemotherapy Regimens in Patients With Metastatic Pancreatic Cancer</small>
 
 `임상시험` `2상` `신약·치료제` `치료 전반` `진단·조기발견` · 2019-11-05 · ClinicalTrials.gov · Judith Dixon-Hughes · 중요도 0.87
 
 **NCT04151277** · 2상 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04151277.md)
 
-이 연구는 전이성 췌장암(metastatic pancreatic cancer) 환자를 대상으로 두 가지 항암화학요법 조합인 FOLFOX-A와 Gemcitabine 및 Abraxane(AG)의 효과를 비교했습니다. 참가자들은 무작위로 두 그룹으로 나뉘어 질병 진행, 환자나 주치의의 결정, 또는 참기 힘든 독성이 나타날 때까지 치료를 받았습니다. 주요 목적은 전체 환자군과 바이오마커 양성군에서 무진행 생존기간(PFS)을 기준으로 FOLFOX-A의 효능을 AG와 비교하는 것입니다.
+이 연구는 전이성 췌장암(metastatic pancreatic cancer) 환자를 대상으로 두 가지 항암화학요법 병용인 FOLFOX-A와 Gemcitabine and Abraxane(AG)의 효과를 비교했습니다. 총 411명의 환자를 목표로 진행된 다기관, 무작위배정, 공개, 2상(phase II) 임상시험입니다. 1차 평가지표는 무진행 생존기간(PFS)을 이용해 전체 환자군과 바이오마커 양성군에서 FOLFOX-A와 AG의 유효성을 평가하는 것입니다. 치료는 질병이 진행되거나, 환자나 주치의의 결정이 있거나, 견딜 수 없는 독성이 나타날 때까지 지속되었습니다.
 
-- 전이성 췌장암 환자 411명을 목표로 두 가지 항암화학요법 요법(FOLFOX-A 대 AG)을 비교했습니다.
-- 1상 및 2상 중재적 임상시험(phase II interventional trial)으로 진행되었습니다.
-- 초록에 구체적인 생존기간이나 반응률 수치는 명시되지 않았습니다.
+- 전이성 췌장암 환자 411명을 목표로 한 2상 임상시험입니다.
+- FOLFOX-A 치료군과 Gemcitabine and Abraxane(AG) 치료군의 효과를 무작위로 비교했습니다.
+- 1차 목적은 무진행 생존기간(PFS)을 바탕으로 두 치료법의 효능을 평가하는 것입니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT04151277) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04151277)</small>
 
 ---
-<a id="nct-nct02446093"></a>
-#### [경계성 절제 가능 췌장암에서 항암방사선치료 또는 SBRT와 병용한 수술 전 CAN-2409 임상시험](https://clinicaltrials.gov/study/NCT02446093)
-<small>Neoadjuvant CAN-2409 in Combination With Chemoradiation or SBRT for Borderline Resectable Pancreatic Adenocarcinoma</small>
+<a id="nct-nct03910387"></a>
+#### [진행성 췌장암 환자의 체중 안정을 위한 telotristat ethyl 임상시험](https://clinicaltrials.gov/study/NCT03910387)
+<small>Telotristat Ethyl to Promote Weight Stability in Patients With Advanced Stage Pancreatic Cancer</small>
 
-`임상시험` `2상` `신약·치료제` `치료 전반` `수술` · 2015-05-18 · ClinicalTrials.gov · Candel Therapeutics, Inc. · 중요도 0.87
+`임상시험` `2상` `신약·치료제` `지지요법·삶의질` `치료 전반` · 2019-04-10 · ClinicalTrials.gov · Emory University · 중요도 0.87
 
-**NCT02446093** · 2상 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT02446093.md)
+**NCT03910387** · 2상 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT03910387.md)
 
-이 연구는 FOLFIRINOX 선행 치료를 받은 경계성 절제 가능 췌장암 환자를 대상으로 CAN-2409와 전구약물(valacyclovir 또는 acyclovir)을 화학방사선치료(chemoradiation) 또는 정위체부방사선치료(SBRT)와 병용할 때의 안전성, 예비 효능, 면역 생물학적 활성을 평가하기 위한 임상시험입니다. 공개, 제2상 임상시험으로 진행되었으며 시험군은 표준 치료에 CAN-2409 병용을, 대조군은 표준 치료 단독을 2:1 비율로 무작위 배정받았습니다. 목표 환자 수는 26명이며 완료된 상태입니다.
+이 2상 임상시험은 진행성 췌장암(pancreatic adenocarcinoma) 환자를 대상으로 telotristat ethyl(텔로트리스타트 에틸)이 체중 안정을 촉진하는 효과를 평가합니다. 환자들은 3개월간 telotristat ethyl과 항암화학요법(gemcitabine, nab-paclitaxel)을 병용하거나 항암화학요법만 받는 그룹으로 무작위 배정됩니다. 연구의 주요 목적은 10% 이상의 체중 감소가 있던 환자에서 3개월 치료 후의 체중 안정화 여부와 세로토닌 대사 물질 변화를 평가하는 것입니다. 이를 통해 체중 안정이 항암 치료 순응도와 생존 기간에 미치는 영향을 확인하고자 합니다.
 
-- 대상 질환은 경계성 절제 가능 췌장암(borderline resectable pancreatic adenocarcinoma)입니다.
-- FOLFIRINOX 기반 선행 항암화학요법을 최소 4개월(8주기) 이상 받은 환자가 참여했습니다.
-- 목표 인원은 26명이며, 시험군은 표준 치료에 CAN-2409와 전구약물을 추가로 투여받았습니다.
+- 목표 인원은 총 23명이며 2상 단계의 연구가 완료되었습니다.
+- 그룹 1은 gemcitabine/nab-paclitaxel 항암화학요법과 함께 telotristat ethyl을 경구 투여 받습니다.
+- 주요 평가목표는 치료 전 10% 이상 체중이 감소한 환자에서 3개월 치료 후 체중 안정성 평가입니다.
+- 부수적으로 수행능력 상태, 삶의 질, 근육량 변화, 그리고 반응률(RR), 무진행 생존기간(PFS), 전체 생존기간(OS) 등을 평가합니다.
 
-<small>[원문](https://clinicaltrials.gov/study/NCT02446093) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT02446093)</small>
+<small>[원문](https://clinicaltrials.gov/study/NCT03910387) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT03910387)</small>
+
+---
+<a id="nct-nct03104439"></a>
+#### [MSS 및 MSI 고빈도 대장암 및 췌장암 환자에서 Nivolumab, Ipilimumab 및 방사선 치료](https://clinicaltrials.gov/study/NCT03104439)
+<small>Nivolumab and Ipilimumab and Radiation Therapy in MSS and MSI High Colorectal and Pancreatic Cancer</small>
+
+`임상시험` `2상` `신약·치료제` `치료 전반` `진단·조기발견` · 2017-04-07 · ClinicalTrials.gov · Massachusetts General Hospital · 중요도 0.87
+
+**NCT03104439** · 2상 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT03104439.md)
+
+이 임상시험은 현미부수체 안정형(MSS) 대장암, 췌장암, 또는 MSI 고빈도(MSI-High) 대장암 환자를 대상으로 면역항암제인 nivolumab(니볼루맙)과 ipilimumab(이필리무맙)을 방사선 치료(Radiation Therapy)와 함께 병용 투여하는 연구입니다. 면역항암제는 면역계의 브레이크를 차단하여 암세포와 싸우게 돕고, 방사선 치료는 면역 반응의 반응 가능성을 높이는 것으로 기대됩니다. 본 연구는 2상(Phase II) 임상시험으로 진행되었습니다.
+
+- 연구 대상 질환은 미소위성체 안정형 대장암, 췌장암, MSI 고빈도 대장암입니다.
+- 사용된 중재법은 nivolumab, ipilimumab 및 방사선 치료의 병용입니다.
+- 목표 인원은 총 84명입니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT03104439) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT03104439)</small>
+
+---
+<a id="nct-nct05557851"></a>
+#### [전이성 췌장선암 환자에서 Abraxane 및 Gemcitabine과 함께 투여하는 Minnelide의 1상 임상시험](https://clinicaltrials.gov/study/NCT05557851)
+<small>Minnelide Along With Abraxane Plus Gemcitabine in Patients With Metastatic Adenocarcinoma of the Pancreas</small>
+
+`임상시험` `1상` `신약·치료제` `치료 전반` `진단·조기발견` · 2022-09-28 · ClinicalTrials.gov · Minneamrita Therapeutics LLC · 중요도 0.86
+
+**NCT05557851** · 1상 · 완료 · 국내 1곳 · [참여 조건·기관 보기](../../_generated/trials/NCT05557851.md)
+
+본 임상시험은 전이성 췌장선암(metastatic adenocarcinoma of the pancreas) 환자를 대상으로 항슈퍼인핸서(anti-super-enhancer) 약물인 Minnelide를 표준 치료인 nab-paclitaxel(Abraxane) 및 gemcitabine과 병용 투여하여 안전성과 약동학, 약력학을 평가하는 1b상 공개, 단일군 연구입니다. 초록에 무진행 생존기간(PFS) 등의 구체적인 결과 수치는 명시되지 않았습니다. 환자의 췌장암 세포에 소포체 스트레스(ER stress)를 증가시켜 치료 효과를 높이는 것을 목표로 합니다.
+
+- 대상 질환은 조직학적으로 확인된 전이성 췌장선암 환자 21명을 목표로 했습니다.
+- 중재 치료로 Minnelide를 1일~5일, 8일~12일, 15일~19일에 1일 1회 Abraxane 및 gemcitabine과 병용 투여했습니다.
+- 구체적인 유효성 및 생존기간 결과 수치는 초록에 명시되지 않았음.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT05557851) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT05557851)</small>
 
 ---
 <a id="nct-nct04616534"></a>
-#### [진행성 췌장암 및 난소암 환자에서 젬시타빈과 엘리무세르팁 병용 투여의 1상 임상시험](https://clinicaltrials.gov/study/NCT04616534)
+#### [진행성 췌장암 및 난소암 환자를 대상으로 젬시타빈에 ATR 억제제 엘리무세르팁(elimusertib)을 추가하는 임상 1상 시험](https://clinicaltrials.gov/study/NCT04616534)
 <small>Testing the Addition of an Anti-cancer Drug, Elimusertib (BAY 1895344) ATR Inhibitor, to the Chemotherapy Treatment (Gemcitabine) for Advanced Pancreatic and Ovarian Cancer, and Advanced Solid Tumors</small>
 
 `임상시험` `1상` `신약·치료제` `치료 전반` `진단·조기발견` · 2020-11-05 · ClinicalTrials.gov · National Cancer Institute (NCI) · 중요도 0.81
 
 **NCT04616534** · 1상 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04616534.md)
 
-이 1상 임상시험은 진행성 췌장암, 난소암 및 기타 고형암 환자를 대상으로 항암제 gemcitabine과 ATR 억제제인 elimusertib(BAY 1895344)을 병용 투여했을 때의 안전성, 내인성, 최적 용량 및 부작용을 평가합니다. Gemcitabine은 암세포의 DNA 합성을 차단하고, elimusertib은 세포 성장에 필요한 효소를 막아 암세포 성장을 억제합니다. 두 약물의 병용 투여는 암을 줄이거나 안정화하는 것을 목표로 합니다.
+이 임상 1상 시험은 진행성 췌장암, 난소암 및 기타 고형암 환자를 대상으로 항암제 젬시타빈(gemcitabine)과 ATR 억제제인 elimusertib(엘리무세르팁, BAY 1895344)을 병용 투여하여 안전성과 내인성을 평가하고 최적 용량을 찾습니다. 젬시타빈과 elimusertib의 병용 투여가 암세포의 성장을 막고 종경을 줄이거나 안정화할 수 있는지 확인합니다. 연구의 주요 목적은 부작용 평가를 통한 안전성 확인 및 최대 허용 용량 결정입니다.
 
-- 환자 대상은 진행성 췌장선암, 난소암 및 기타 고형암 환자 14명입니다.
-- 일차 목적은 gemcitabine과 elimusertib 병용 요법의 안전성, 내독성 및 최대耐용량(MTD) 평가입니다.
-- 치료는 21주기를 바탕으로 gemcitabine 정맥 투여와 elimusertib 경구 투여를 병행합니다.
+- 대상 질환에는 전이성 및 수술 불가 국소진행성 췌장선암이 포함됩니다.
+- 목표 환자 수는 총 14명이며, 국내 기관은 0곳입니다.
+- 치료는 21주기를 바탕으로 젬시타빈 정맥 주사와 elimusertib 경구 투여를 병행합니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT04616534) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04616534)</small>
 
 ---
+<a id="nct-nct05846516"></a>
+#### [진행성 췌장암 환자에서 ATP150/ATP152/ATP162, VSV-GP154 및 ezabenlimab을 평가하는 연구](https://clinicaltrials.gov/study/NCT05846516)
+<small>A Study to Evaluate ATP150/ATP152/ATP162, VSV-GP154 and Ezabenlimab in Patients With Pancreatic Ductal Adenocarcinoma</small>
+
+`임상시험` `1상` `신약·치료제` `치료 전반` `수술` · 2023-05-06 · ClinicalTrials.gov · Boehringer Ingelheim · 중요도 0.81
+
+**NCT05846516** · 1상 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT05846516.md)
+
+이 연구는 진행성 췌관선암(Pancreatic Ductal Adenocarcinoma, PDAC) 성인 환자를 대상으로 면역요법을 평가하는 임상 1상 시험입니다. 암세포를 파괴하고 면역계를 돕는 바이러스(VSV-GP154) 및 단백질 치료제(ATP150/ATP152/ATP162)를 항체 치료제인 ezabenlimab과 병용하여 시험합니다. 주요 목적은 단독 또는 병용 투여 시 환자가 견딜 수 있는 최고 용량을 찾는 것입니다. 현재 이 연구는 환자 모집이 중단된 상태입니다.
+
+- 대상 질환은 췌관선암(PDAC)이며 목표 인원은 59명입니다.
+- 치료법은 단백질 기반 면역요법(ATP150/ATP152/ATP162), 바이러스 치료제(VSV-GP154), 면역항암제(ezabenlimab)의 병용입니다.
+- 연구의 주요 목적은 내성 용량을 찾는 것이며, 후속 파트 C의 환자 모집은 중단되었습니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT05846516) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT05846516)</small>
+
+---
+<a id="nct-nct04161755"></a>
+#### [수술 가능한 췌장암 환자에서 맞춤형 종양 백신(PCV)과 PD-L1 억제제 연구](https://clinicaltrials.gov/study/NCT04161755)
+<small>Study of Personalized Tumor Vaccines (PCVs) and a PD-L1 Blocker in Patients With Pancreatic Cancer That Can be Treated With Surgery</small>
+
+`임상시험` `1상` `신약·치료제` `수술` `치료 전반` · 2019-11-13 · ClinicalTrials.gov · Memorial Sloan Kettering Cancer Center · 중요도 0.81
+
+**NCT04161755** · 1상 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04161755.md)
+
+이 연구는 수술이 가능한 췌장암(pancreatic cancer) 환자를 대상으로 수술 후 atezolizumab(아테졸리주맙), 맞춤형 암 백신(PCV, RO7198457), 그리고 화학요법(mFOLFIRINOX)을 투여하여 안전성과 치료 효과를 평가하는 1상(phase1) 임상시험입니다. Memorial Sloan Kettering Cancer Center에서 진행되었으며, 목표 인원은 29명입니다. 초록에 명시되지 않음.
+
+- 대상 질환: 수술 가능한 췌장암(pancreatic cancer)
+- 평가 항목: 안전성 및 치료 효과(초록에 명시되지 않음)
+- 목표 인원: 29명
+
+<small>[원문](https://clinicaltrials.gov/study/NCT04161755) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04161755)</small>
+
+---
 <a id="nct-nct04222413"></a>
-#### [전이성 고형암 환자를 위한 Metarrestin (ML-246) 1상 임상시험](https://clinicaltrials.gov/study/NCT04222413)
+#### [전이성 고형암 환자를 대상으로 하는 Metarrestin(ML-246) 1상 임상시험](https://clinicaltrials.gov/study/NCT04222413)
 <small>Metarrestin (ML-246) in Subjects With Metastatic Solid Tumors</small>
 
 `임상시험` `1상` `신약·치료제` `치료 전반` `진단·조기발견` · 2020-01-10 · ClinicalTrials.gov · National Cancer Institute (NCI) · 중요도 0.80
 
 **NCT04222413** · 1상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04222413.md)
 
-이 연구는 전이성 고형암, 췌장암, 대장암, 유방암 등의 환자를 대상으로 신약 metarrestin(메타레스틴)의 안전성과 최대내반용량(MTD)을 확인하고 종양 축소 효과 및 객관적 반응률(ORR)을 평가하기 위한 최초의 인체 대상 1상 임상시험입니다. 18세 이상의 성인 및 표준 치료 옵션이 없는 12~17세 소아 환자가 참여합니다. 환자들은 경구용 metarrestin을 질병이 진행되거나 허용할 수 없는 독성이 나타날 때까지 복용합니다.
+이 임상시험은 전이성 고형암(췌장암, 대장암, 유방암 등) 성인 환자 및 소아 환자를 대상으로 신약 metarrestin의 안전성과 최대내용량(MTD), 객관적반응률(ORR)을 평가합니다. 환자들은 경구용 metarrestin을 질병이 진행되거나 허용되지 않는 독성이 나타날 때까지 복용하게 됩니다. 초록에 구체적인 생존기간이나 반응률 수치는 명시되지 않았습니다.
 
-- 목표 인원은 최대 116명입니다.
-- 이전 표준 전신 항암 치료 후에 진행된 환자들을 대상으로 합니다.
-- 초록에 생존기간, 반응률 등의 구체적인 임상 결과 수치는 아직 명시되지 않았습니다.
+- 목표 인원은 최대 116명이며, 국내 기관 참여는 없습니다.
+- 이 연구는 metarrestin의 최대내용량(MTD) 결정 및 객관적반응률(ORR) 확인을 목표로 합니다.
+- 환자들은 표준 전신 항암 치료 이후에 질병이 진행된 상태여야 합니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT04222413) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04222413)</small>
+
+---
+<a id="nct-nct04361708"></a>
+#### [irinotecan, 5-FU, leucovorin, oxaliplatin, docetaxel 병용 요법의 안전성 연구](https://clinicaltrials.gov/study/NCT04361708)
+<small>Safety of Combining Irinotecan With 5-FU, Leucovorin/Folinic Acid, Oxaliplatin, and Docetaxel Chemotherapies</small>
+
+`임상시험` `1상` `신약·치료제` `치료 전반` · 2020-04-24 · ClinicalTrials.gov · University of Chicago · 중요도 0.80
+
+**NCT04361708** · 1상 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04361708.md)
+
+이 연구는 진행성 소화기 암 환자를 대상으로 irinotecan, 5-Fluorouracil(5-FU), leucovorin(류코보린), oxaliplatin(옥살리플라틴), docetaxel(도세탁셀)을 함께 투여하는 I-FLOAT(gFOLFOXIRITAX) 요법의 안전성을 확인하기 위한 1상 임상시험입니다. 18세 이상의 국소진행성 또는 전이성 췌장선암(pancreatic adenocarcinoma) 등을 포함한 환자를 대상으로 합니다. 목표 인원은 54명이며, 현재 환자 모집은 완료된 상태(ACTIVE_NOT_RECRUITING)입니다. 초록에 세부 생존율이나 반응률 수치는 명시되지 않았습니다.
+
+- 대상 질환에는 췌장선암(pancreatic adenocarcinoma) 등이 포함됩니다.
+- 목표 환자 수는 54명입니다.
+- 구체적인 유효성 및 생존율 결과는 초록에 명시되지 않았습니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT04361708) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04361708)</small>
 
 ---
 <a id="nct-nct01174121"></a>
@@ -169,13 +375,352 @@ search:
 
 **NCT01174121** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT01174121.md)
 
-이 임상시험은 표준 항암 치료에 불응성인 전이성 암 환자를 대상으로 자가 종양 침윤 림프구(TIL)와 면역관문억제제 pembrolizumab(펨브롤리주맙, 상품명 Keytruda) 및 고용량 aldesleukin(알데스류킨) 병용 요법의 안전성과 종양 축소 효과를 평가하는 2상 임상시험입니다. 전이성 췌장암을 포함한 상하부 위장관암, 간담도암, 비뇨생식기암, 유방암, 난소/자궁내막암, 내분비선암 환자 총 332명을 목표로 진행됩니다. 환자의 tumor(종양)에서 분리하여 실험실에서 배양한 TIL을 림프구 고갈 전처치(cyclophosphamide, fludarabine)와 함께 정맥 투여합니다. 주요 목적은 환자 맞춤형 TIL 세포 치료가 종양 축소를 유도할 수 있는지 확인하는 것입니다.
+본 임상시험은 표준 항암 치료에 불응한 전이성 상·하부 소화기암, 간담도암, 비뇨생식기암, 유방암, 난소암/자궁내막암 및 신경내분비종양 등 다양한 암 환자를 대상으로 합니다. 환자의 종양에서 분리하여 배양한 자가 종양 침윤 림프구(TIL, Tumor Infiltrating Lymphocytes)와 림프구 고갈 전처치 화학요법, 고용량 aldesleukin, 그리고 pembrolizumab(Keytruda) 병용 치료의 안전성과 종양 축소 효과를 평가합니다. 2상 임상시험으로 진행되며 최대 332명의 환자를 대상으로 합니다.
 
-- 목표 인원은 최대 332명이며 췌장암을 포함한 다양한 전이성 고형암 환자가 참여합니다.
-- 자가 종양 침윤 림프구(autologous TIL) 세포 치료와 pembrolizumab, 고용량 aldesleukin을 병용합니다.
-- 표준 전신 항암 치료에 실패한(refractory) 진행성 암 환자를 대상으로 합니다.
+- 목표 인원은 최대 332명이며, 전이성 암 환자를 대상으로 자가 TIL 세포 치료와 pembrolizumab 등의 병용 요법을 평가합니다.
+- 환자들은 림프구 고갈을 위한 화학요법(cyclophosphamide, fludarabine) 후 TIL 세포와 고용량 aldesleukin 투여를 받습니다.
+- 초록에 구체적인 객관적 반응률(ORR)이나 생존기간 수치는 명시되지 않았으며, 각 군당 초기 21명의 환자에서 임상 반응(부분반응 또는 완전반응)이 2명 이상 관찰될 경우 41명까지 확장하여 20%의 객관적 반응률 목표를 검증합니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT01174121) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT01174121)</small>
+
+---
+<a id="nct-nct07408505"></a>
+#### [진행성 췌장암 환자의 암 악액질에 대한 나노 메게스트롤 아세테이트의 임상시험](https://clinicaltrials.gov/study/NCT07408505)
+<small>Nano-Megestrol Acetate for Cancer Cachexia in Advanced Pancreatic Cancer</small>
+
+`임상시험` `기타` `신약·치료제` `지지요법·삶의질` `치료 전반` · 2026-02-13 · ClinicalTrials.gov · Shandong Cancer Hospital and Institute · 중요도 0.74
+
+**NCT07408505** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07408505.md)
+
+본 연구는 국소 진행성 또는 전이성 췌장암 환자 중 암 식욕부진-악액질 증후군(Cancer Anorexia-Cachexia Syndrome) 또는 전-악액질이 있는 환자를 대상(목표 인원 68명)으로 진행하는 무작위, 대조, 전향적 임상시험입니다. 표준치료(SoC)와 함께 나노결정질 메게스트롤 아세테이트(nanocrystalline megestrol acetate) 경구 현탁액을 병용 투여하는 군과 표준치료 단독 군을 비교합니다. 12주 차에 체중이 기저선 대비 5% 이상 증가한 환자의 비율을 주요 평가변수로 하며, 식욕, 신체 구성, 삶의 질, 생존 결과 등을 평가합니다. 이를 통해 진행성 췌장암 환자의 체중, 증상 부담 및 삶의 질 개선 효과를 확인하고자 합니다.
+
+- 목표 인원은 총 68명이며, 국소 진행성 또는 전이성 췌장암 환자를 대상으로 합니다.
+- 나노결정질 메게스트롤 아세테이트 625 mg/day 병용 투여군과 표준치료 단독 대조군을 비교합니다.
+- 주요 평가변수는 12주 차에 기저선 대비 체중이 5% 이상 증가한 환자의 비율입니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT07408505) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07408505)</small>
+
+---
+<a id="nct-nct04161417"></a>
+#### [정밀 췌장암 마스터 프로토콜: 췌장암 치료의 개인화](https://clinicaltrials.gov/study/NCT04161417)
+<small>Precision-Panc Master Protocol: Personalising Treatment for Pancreatic Cancer</small>
+
+`임상시험` `기타` `진단·조기발견` `치료 전반` · 2019-11-13 · ClinicalTrials.gov · Judith Dixon-Hughes · 중요도 0.74
+
+**NCT04161417** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04161417.md)
+
+Precision-Panc Master Protocol은 췌장암 환자들을 대상으로 분자 프로파일링을 위한 생검 조직을 수집하는 포털 프로토콜입니다. 영국의 여러 센터에서 진행되며, 결과에 따라 개별 맞춤형 우산 임상시험인 PRIMUS 연구에 등록될 기회를 제공합니다. 대상 질환은 췌장암(Neoplasms Pancreatic)이며 목표 인원은 2500명입니다. 초록에 명시되지 않음.
+
+- 목표 인원은 2500명입니다.
+- 환자들은 분자 프로파일링을 위해 종양 생검 및 혈액 수집에 참여합니다.
+- 중앙 실험실에서의 분석 결과는 PRIMUS 연구 등록을 안내하는 데 사용될 수 있습니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT04161417) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04161417)</small>
+
+---
+<a id="nct-nct07261631"></a>
+#### [고형암 환자 대상 [177Lu]Lu-DFC413의 제1상 임상시험](https://clinicaltrials.gov/study/NCT07261631)
+<small>Phase I Study of [177Lu]Lu-DFC413 in Patients With Solid Tumors</small>
+
+`임상시험` `1상` `신약·치료제` `치료 전반` · 2025-12-03 · ClinicalTrials.gov · Novartis Pharmaceuticals · 중요도 0.73
+
+**NCT07261631** · 1상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07261631.md)
+
+이 연구는 고형암 환자를 대상으로 [177Lu]Lu-DFC413의 안전성, 내인성, 선량 측정 및 예비 유효성과 [68Ga]Ga-NNS309의 안전성 및 영상 특성을 평가하기 위한 최초 인체 대상(First-in-human) 제1상 공개 연구입니다. 췌관선암(Pancreatic Ductal Adenocarcinoma)을 포함한 고형암 환자를 대상으로 하며, 용량 증량(dose escalation) 및 용량 확장(dose expansion) 단계로 진행됩니다. 환자들은 [68Ga]Ga-NNS309 양전자 방출 단층촬영(PET) 검사를 통해 [177Lu]Lu-DFC413 치료 적합성을 평가받습니다. 총 목표 인원은 180명이며, 국내 기관은 0곳입니다.
+
+- 대상 질환에는 췌관선암(Pancreatic Ductal Adenocarcinoma), 비소세포폐암, 유방암, 대장암 등이 포함됩니다.
+- 총 목표 환자 수는 180명이며, 국내 기관은 없습니다.
+- 환자들은 [68Ga]Ga-NNS309 양전자 방출 단층촬영(PET) 검사에서 병변의 섭취가 확인되어야 합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT07261631) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07261631)</small>
+
+---
+<a id="nct-nct04763642"></a>
+#### [췌담도 부위 암 환자에서 최소침습 췌십이지장절제술과 개복 췌십이지장절제술의 비교](https://clinicaltrials.gov/study/NCT04763642)
+<small>The Comparison of Miniinvasive and Open Pancreaticoduodenectomy for Cancer Pancreaticobiliary Zone</small>
+
+`임상시험` `기타` `수술` `치료 전반` `지지요법·삶의질` · 2021-02-21 · ClinicalTrials.gov · State Budget Public Health Institution Scientific Research Institute - Ochapovsky Regional Clinical Hospital · 중요도 0.71
+
+**NCT04763642** · 해당 없음 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04763642.md)
+
+본 연구는 췌담도 부위 암 환자를 대상으로 최소침습 췌십이지장절제술(MIPD)과 개복 췌십이지장절제술(OPD)의 수술 주기 성적과 단기 생존 결과를 비교했습니다. 최소침습 수술은 통증 감소와 입원 기간 단축 등의 장점이 있으나, 수술의 복잡성과 높은 학습 곡선으로 인해 췌장 수술에서의 도입이 느렸습니다. 기존 연구에서는 복강경 수술의 높은 사망률로 인해 조기 중단되기도 하여 그 장점이 여전히 논란의 여지가 있습니다. 본 임상시험은 완료(COMPLETED)되었으며 목표 인원은 320명입니다.
+
+- 최소침습 수술은 통증 감소와 입원 기간 단축 등의 이점이 있으나 췌장 수술에서는 복잡성으로 인해 널리 보급되지 않았습니다.
+- 이전의 다기관 무작위 대조 임상시험(LEOPARD-2)에서는 복강경 췌십이지장절제술(LPD) 그룹의 높은 사망률로 인해 연구가 조기 중단되었습니다.
+- 본 연구는 복강경 및 로봇 췌십이지장절제술을 포함한 최소침습 수술과 개복 수술의 주위 수술 결과를 분석했습니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT04763642) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04763642)</small>
+
+---
+<a id="nct-nct06132087"></a>
+#### [국소 진행성 및 절제 불가능한 췌장암에서 선행화학요법 후 수술적 절제 결과를 평가하는 임상시험](https://clinicaltrials.gov/study/NCT06132087)
+<small>PROACTIVE: Surgical Resection Outcomes in Locally Advanced and Unresectable Pancreatic Cancer After Neoadjuvant Chemotherapy</small>
+
+`임상시험` `기타` `수술` `치료 전반` `진단·조기발견` · 2023-11-15 · ClinicalTrials.gov · University of Southern California · 중요도 0.71
+
+**NCT06132087** · 해당 없음 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT06132087.md)
+
+이 연구는 선행화학요법(neoadjuvant chemotherapy)을 받은 국소 진행성(locally advanced) 및 절제 불가능한(unresectable) 췌장암(pancreatic adenocarcinoma) 환자를 대상으로 수술적 절제의 안전성과 효과를 평가합니다. 주요 목적은 완전 절제인 R0 절제율(R0 resection)을 평가하는 것이며, 전체 생존기간(OS), 무병 생존기간(DFS), 객관적 반응률(ORR) 등을 부수적 또는 탐색적 목적으로 측정합니다. 환자들은 표준 선행화학요법 완료 후 복강경검사 및 췌십이지장절제술(pancreaticoduodenectomy), 원위부 췌장절제술(distal pancreatectomy) 또는 전 췌장절제술(total pancreatectomy)을 받습니다.
+
+- 1차 목표는 선행화학요법과 수술을 받은 국소 진행성 췌장암 환자의 R0 절제율 평가입니다.
+- 2차 및 탐색적 목표에는 전체 생존기간(OS), 무병 생존기간(DFS), 객관적 반응률(ORR), 부작용 프로파일 평가가 포함됩니다.
+- 대상 환자는 NCCN 지침상 절제 불가능한 3기 국소 진행성 췌장암 환자 2명입니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT06132087) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06132087)</small>
+
+---
+<a id="nct-nct07132060"></a>
+#### [국소 진행성 췌장암 환자를 위한 MRI 유도 선량 강화 프로그램](https://clinicaltrials.gov/study/NCT07132060)
+<small>MRI-guided Dose Intensification Program Locally Advanced Pancreatic Cancer</small>
+
+`임상시험` `기타` `치료 전반` `진단·조기발견` `수술` · 2025-08-20 · ClinicalTrials.gov · Clinica Universidad de Navarra, Universidad de Navarra · 중요도 0.71
+
+**NCT07132060** · 해당 없음 · 모집 예정 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07132060.md)
+
+본 임상시험은 췌장암 환자를 대상으로 선량이 증가된 MRI 유도 방사선 치료(MR-guided Irradiation)가 질병 조절률을 높이는지 확인합니다. 수술 불가능, 경계성 절제 가능, 그리고 의학적으로 수술이 불가능한 췌장암 환자 30명을 대상으로 합니다. 주요 목표는 1년 생존율 85% 달성과 4~5등급 위장관 부작용 5% 미만 감소입니다. 초록에 명시되지 않음.
+
+- 목표 인원은 30명이며, 18세부터 80세까지의 환자가 참여합니다.
+- 주요 목표는 1년 생존율 85% 달성입니다.
+- 또 다른 주요 목표는 4~5등급 위장관 부작용을 5% 미만으로 줄이는 것입니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT07132060) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07132060)</small>
+
+---
+<a id="nct-nct03129139"></a>
+#### [진행성 고형암 환자를 대상으로 Minnelide 캡슐 단독 또는 protein-bound paclitaxel과 병용 투여하는 1상, 다기관, 공개, 용량 증량, 안전성, 약동학 및 약력학 연구](https://clinicaltrials.gov/study/NCT03129139)
+<small>A Phase 1, Multi-Center, Open-Label, Dose-Escalation, Safety, Pharmacokinetic, and Pharmacodynamic Study of Minnelide™ Capsules Given Alone or in Combination With Protein-Bound Paclitaxel in Patients With Advanced Solid Tumors</small>
+
+`임상시험` `1상` `신약·치료제` `치료 전반` · 2017-04-26 · ClinicalTrials.gov · Minneamrita Therapeutics LLC · 중요도 0.70
+
+**NCT03129139** · 1상 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT03129139.md)
+
+본 임상시험은 진행성 고형암, 췌장암, 유방암, 위암 환자를 대상으로 Minnelide 캡슐을 단독 또는 protein-bound paclitaxel과 함께 투여하여 안전성과 약동학 등을 평가하는 1상 연구입니다. 21일 복용 후 7일 휴약하는 일정으로 진행됩니다. 목표 인원은 66명입니다. 초록에 효과 및 생존기간에 대한 결과는 명시되지 않았습니다.
+
+- 임상시험 단계: 1상 (Phase 1)
+- 목표 환자 수: 66명
+- 투여 방법: 21일 복용 후 7일 휴약 일정으로 Minnelide 캡슐 단독 또는 병용 투여
+- 효과 및 생존기간 수치: 초록에 명시되지 않음
+
+<small>[원문](https://clinicaltrials.gov/study/NCT03129139) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT03129139)</small>
+
+---
+<a id="pmid-43120876"></a>
+#### [폐암 및 췌장암 환자의 외래 완화의료 과정과 임종기 결과에 대한 탐색적 연구](https://pubmed.ncbi.nlm.nih.gov/43120876/)
+<small>An Exploratory Study of Outpatient Palliative Care Processes and End-of-Life Outcomes in Patients With Lung and Pancreatic Cancer</small>
+
+`논문` `관찰연구` `지지요법·삶의질` `치료 전반` · 2026-12-01 · PubMed · Am J Hosp Palliat Care · 중요도 0.69
+
+이 연구는 폐암 및 췌장암 환자(n=81)를 대상으로 외래 완화의료(outpatient palliative care, OPC)의 실행 과정을 이해하고, 권장 기준에 부합하는 완화의료 제공 정도가 임종기(end-of-life, EOL) 결과에 미치는 차이를 확인하고자 했습니다. 연구 결과 환자의 27%는 저용량(4회 미만), 73%는 표준용량(4회 이상)의 OPC를 받았습니다. 두 그룹 간 완화의료 영역 완수율은 높았으나, 임종기 결과나 치료 과정에서 통계적으로 유의미한 차이는 발견되지 않았습니다. 초록에 명시된 바와 같이, 실제 임상 현장에서 임종기 결과에 가장 큰 영향을 미치는 OPC의 요소를 파악하기 위해 추가적인 연구가 필요합니다.
+
+- 총 81명의 폐암 및 췌장암 환자가 연구에 포함되었습니다.
+- 환자의 27%는 저용량 OPC를, 73%는 표준용량 OPC를 받았습니다.
+- 표준용량 환자군은 삶의 마지막 30일 동안 급성기 및 입원 일수가 더 적었으나 통계적으로 유의하지 않았습니다.
+- 호스피스 등록 오즈비(odds ratio, OR)는 1.72 (95% 신뢰구간: 0.76-3.92, P = .20)였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43120876/) · [DOI](https://doi.org/10.1177/10499091261513598) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43120876)</small>
+
+---
+<a id="nct-nct07969260"></a>
+#### [중피종(MSLN) 항원 발현을 확인하기 위한 범암종 양전자 방출 단층촬영(PET) 영상 연구](https://clinicaltrials.gov/study/NCT07969260)
+<small>A Pan-Cancer PET Imaging Study of Mesothelin (MSLN) Antigen Expression</small>
+
+`임상시험` `기타` `진단·조기발견` `신약·치료제` `치료 전반` · 2026-12-02 · ClinicalTrials.gov · Huashan Hospital · 중요도 0.69
+
+**NCT07969260** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07969260.md)
+
+이 연구는 난소암, 췌장암, 위암 환자를 대상으로 [⁶⁸Ga]Ga-269-H4의 진단 성능과 안전성을 평가합니다. 원발 병변과 전이 병변을 발견하는 데 있어 [⁶⁸Ga]Ga-269-H4의 민감도와 특이도를 측정합니다. 이를 통해 비침습적이고 표적 특이적인 진단 방법을 제공하여 임상 진단과 치료를 지원하고자 합니다.
+
+- 대상 질환에는 난소암, 췌장암, 위암이 포함됩니다.
+- 중재 방법으로 [⁶⁸Ga]Ga-269-H4 PET/CT 촬영을 진행합니다.
+- 목표 등록 환자 수는 30명입니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT07969260) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07969260)</small>
+
+---
+<a id="pmid-43116971"></a>
+#### [췌장관선암에서 저산소증 주도 당당조절 재프로그래밍: 분자적 기전과 치료적 시사점](https://pubmed.ncbi.nlm.nih.gov/43116971/)
+<small>Hypoxia-Driven Glycolytic Reprogramming in Pancreatic Ductal Adenocarcinoma: Molecular Mechanisms and Therapeutic Implications</small>
+
+`논문` `종설` `기초연구` `치료 전반` · 2026-11-24 · PubMed · J Vis Exp · 중요도 0.68
+
+본 논문은 췌장관선암(PDAC)의 종양 미세환경에서 저산소증이 당당조절(glycolysis) 재프로그래밍에 미치는 영향과 분자적 기전을 정리한 문헌 고찰입니다. 저산소증 유도 인자-1알파(HIF-1알파)와 관련 효소들이 대사 적응과 전이에 관여함을 설명합니다. 또한 2-deoxy-D-glucose, shikonin, PX-478 등 전임상 단계의 치료 접근법과 임상적 한계를 논의합니다. 초록에 환자 대상 임상시험 결과는 명시되지 않았습니다.
+
+- 저산소증 유도 인자-1알파(HIF-1알파)가 hexokinase 2(HK2)와 lactate dehydrogenase A(LDHA) 같은 당당조절 유전자 발현을 조절합니다.
+- 종양 미세환경의 대사 적응에는 oncogenic KRAS 신호전달, p300, HuR 등이 관여합니다.
+- 전임상 연구에서는 2-deoxy-D-glucose, shikonin, PX-478 등이 PDAC 모델에서 연구되었습니다.
+- mTOR 억제제 등 일부 치료법은 진행성 PDAC에서 제한적인 활성을 보였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43116971/) · [DOI](https://doi.org/10.3791/74134) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43116971)</small>
+
+---
+<a id="pmid-43108260"></a>
+#### [췌장 선암종의 췌장 절제술 및 완화적 위장관 우회술 후 초기 지질-단백질 리모델링: 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43108260/)
+<small>Early lipid-protein remodeling after pancreatic resection and palliative gastrointestinal bypass in pancreatic adenocarcinoma: a retrospective cohort study</small>
+
+`논문` `관찰연구` `수술` `치료 전반` `지지요법·삶의질` · 2026-09-08 · PubMed · Lipids Health Dis · 중요도 0.67
+
+이 연구는 췌장 선암종(pancreatic adenocarcinoma) 환자 213명을 대상으로 췌장 절제술 또는 완화적 위장관 수술 후 초기 30일 동안의 지질 및 단백질 변화를 평가한 후향적 단일기관 코호트 연구입니다. 수술 후 30일에 알부민(albumin), 고밀도 지단백 콜레스테롤(HDL cholesterol), 총 단백질이 유의하게 감소한 반면, 중성지방(triglycerides)은 특히 췌장 절제술 후 증가했습니다. 알부민 저하 현상은 완화적 위장관 문합술 후 85.3%, 췌장십이지장절제술(pancreaticoduodenectomy) 후 67.7%에서 나타났습니다. 연구 결과는 수술 후 대사 및 영양 상태 변화를 파악하기 위해 지질 수치를 활용할 수 있음을 시사합니다.
+
+- 수술 후 30일에 알부민은 8.65 g/L 감소했고, HDL 콜레스테롤은 9.0 mg/dL 감소했습니다.
+- 중성지방은 34.5 mg/dL 증가했으며, 주로 췌장 절제술 후 두드러진 변화를 보였습니다.
+- 저알부민혈증은 완화적 위장관문합술 환자의 85.3%와 췌장십이지장절제술 환자의 67.7%에서 발생했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43108260/) · [DOI](https://doi.org/10.1186/s12944-026-03040-y) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13818184/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43108260)</small>
+
+---
+<a id="pmid-43120335"></a>
+#### [췌장십이지장절제술을 받는 췌장 및 주유두부 악성종양 환자에서의 근감소증 유병률: 전향적 예비 연구](https://pubmed.ncbi.nlm.nih.gov/43120335/)
+<small>Prevalence of sarcopenia in patients with pancreatic and periampullary malignancies undergoing pancreaticoduodenectomy: a prospective pilot study</small>
+
+`논문` `관찰연구` `수술` `지지요법·삶의질` `치료 전반` · 2026-09-10 · PubMed · World J Surg Oncol · 중요도 0.67
+
+이 전향적 예비 연구는 췌장 및 주유두부 악성종양으로 췌장십이지장절제술(pancreaticoduodenectomy)을 받는 환자를 대상으로 근감소증(sarcopenia)의 유병률을 조사했습니다. 근육량, 근력, 신체 수행능력을 다차원적으로 평가하여 환자 50명을 분석했습니다. 연구 결과 전체 환자의 66%가 근감소증으로 확인되었으며, 32%는 중증 근감소증이었습니다. 근감소증이 있는 환자는 중환자실 재원 기간과 수술 후 입원 기간이 더 길었습니다.
+
+- 총 50명의 환자 중 33명(66%)이 연구 정의에 따른 근감소증을 보였습니다.
+- 중증 근감소증 환자는 16명(32%)이었습니다.
+- 근감소증이 있는 환자는 그렇지 않은 환자보다 중환자실 재원 기간이 더 길었습니다(6.15일 대 2.41일, p<0.001).
+- 수술 후 입원 기간도 근감소증 환자에서 더 길었습니다(16.63일 대 11.23일, p=0.006).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43120335/) · [DOI](https://doi.org/10.1186/s12957-026-04544-8) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43120335)</small>
+
+---
+<a id="pmid-43114431"></a>
+#### [소아에서 발생한 췌장 고형 가유두상 종양](https://pubmed.ncbi.nlm.nih.gov/43114431/)
+<small>Solid pseudopapillary neoplasm of the pancreas in children</small>
+
+`논문` `관찰연구` `수술` `치료 전반` `지지요법·삶의질` `진단·조기발견` · 2026-09-09 · PubMed · World J Surg Oncol · 중요도 0.67
+
+이 연구는 소아 췌장 고형 가유두상 종양(SPN) 환자 5명을 대상으로 임상적 특징과 수술 치료 결과를 후향적으로 분석했습니다. 9세에서 13세 사이의 소아 환자 5명 중 3명은 우연히 발견되었고 2명은 복통과 구토 증상을 보였습니다. 환자들은 종양 위치에 따라 종양 적출술, 췌장 비장 보존 절제술 등을 받았으며 모두 수술 후 양호하게 회복되었습니다. 결론적으로 소아 SPN은 예후가 좋은 저등급 악성 종양이며 췌장 기능을 보존하는 보존적 수술 전략이 좋은 결과를 나타냅니다.
+
+- 환자 5명(여아 3명, 남아 2명, 연령 9~13세)의 임상 데이터를 분석했습니다.
+- 종양의 위치는 췌장头부 2명, 췌장 경부 1명, 체미부 2명이었습니다.
+- 모든 환자가 수술 후 만족스럽게 회복되었으며 추적 관찰 기간 동안 증상이 없었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43114431/) · [DOI](https://doi.org/10.1186/s12957-026-04573-3) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13818411/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43114431)</small>
+
+---
+<a id="pmid-43115846"></a>
+#### [췌장암의 세포외 소포체 연관 마이크로RNA: 치료 저항성 및 중개 전망](https://pubmed.ncbi.nlm.nih.gov/43115846/)
+<small>Extracellular vesicle-associated microRNAs in pancreatic cancer: therapeutic resistance and translational prospects</small>
+
+`논문` `종설` `기초연구` `치료 전반` `진단·조기발견` · 2026-11-16 · PubMed · Front Oncol · 중요도 0.66
+
+이 문헌은 췌관선암(PDAC)에서 세포외 소포체(EV) 연관 마이크로RNA(miRNA)의 역할과 치료 저항성 및 중개 전망을 검토한 리뷰 논문입니다. 세포외 소포체 연관 miRNA가 세포 간 소통과 종양 미세환경에 관여하는 기전을 분석했습니다. 혈장, 혈청, 타액의 세포외 소포체 miRNA 서명이 액체 생검(liquid biopsy) 분야에서 연구되고 있음을 다루었습니다. 또한, 세포외 소포체를 이용한 간섭 RNA(siRNA) 전달이 초기 임상 평가 단계에 도달했음을 설명합니다.
+
+- 세포외 소포체 연관 miRNA는 췌관선암(PDAC) 세포와 기질 또는 면역 세포 간의 소통에 관여합니다.
+- 기전 연구에서는 miR-21, miR-106b, miR-155, miR-210, miR-301a, miR-30b-5p, miR-212-3p 등이 종양 미세환경 상호작용과 연관되어 있음을 시사합니다.
+- 혈장, 혈청, 타액의 세포외 소포체 miRNA 서명은 액체 생검으로 연구 중이나 전향적 검증이 필요합니다.
+- 세포외 소포체를 매개로 한 siRNA 전달은 초기 임상 평가에 도달했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43115846/) · [DOI](https://doi.org/10.3389/fonc.2026.1969651) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13817676/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43115846)</small>
+
+---
+<a id="nct-nct06263088"></a>
+#### [EQUITY GI: 흑인 위장관암 환자의 치료 품질, 포용성 및 임상시험 참여를 향상하기 위한 전향적 연구](https://clinicaltrials.gov/study/NCT06263088)
+<small>EQUITY GI: A Prospective Study to Enhance Quality, Inclusivity, and Trial Participation in Black Patients With Gastrointestinal Cancer.</small>
+
+`임상시험` `기타` `지지요법·삶의질` `치료 전반` `진단·조기발견` `신경내분비종양` · 2024-02-16 · ClinicalTrials.gov · Case Comprehensive Cancer Center · 중요도 0.63
+
+**NCT06263088** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT06263088.md)
+
+본 연구는 위장관암(췌장암 포함) 진단을 받은 흑인 환자를 대상으로 치료 품질을 개선하고 건강 격차를 해소하기 위해 진행됩니다. 환자들은 표준 치료를 받으며 실험적인 치료는 받지 않습니다. 연구진은 적절한 바이오마커(biomarker) 검사, 분자 종양 위원회(molecular tumor board) 운영, 임상시험 등록 지원, 그리고 건강 정보 제공을 통해 치료를 돕습니다. 이를 통해 흑인 환자들의 진료 격차를 줄이고 바이오마커 기반 치료 접근성을 높이는 것을 목표로 합니다.
+
+- 목표 연구 대상자는 췌장암을 포함한 위장관암 진단을 받은 18세 이상의 흑인 환자 200명입니다.
+- 참여 환자들은 실험적 치료 없이 표준 치료(standard-of-care treatment)를 받습니다.
+- 연구는 적절한 바이오마커 검사 및 증거 기반 치료, 임상시험 등록 지원, 건강 리터러시 향상의 3가지 구성 요소로 이루어집니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT06263088) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06263088)</small>
+
+---
+<a id="pmid-43121046"></a>
+#### [수술 가능한 췌장암에서 다모달 치료 후 병리학적 반응 및 무재발 생존율을 예측하는 조영증강 조화 EUS에 대한 논평](https://pubmed.ncbi.nlm.nih.gov/43121046/)
+<small>Comment on &quot;Pretreatment Contrast-Enhanced Harmonic EUS Predicts Pathological Response and Recurrence-Free Survival After Multimodal Treatment in Resectable Pancreatic Cancer&quot;</small>
+
+`논문` `종설` `진단·조기발견` `치료 전반` `수술` · 2026-12-01 · PubMed · J Hepatobiliary Pancreat Sci · 중요도 0.62
+
+본 문헌은 수술 가능한 췌장암(resectable pancreatic cancer) 환자에서 다모달 치료(multimodal treatment) 후 조영증강 조화 내시경 초음파(contrast-enhanced harmonic EUS)의 예측 가치에 대한 논평입니다. 초록에 명시되지 않은 환자 수, 수치, 그리고 결과는 초록에 명시되지 않았습니다. 구체적인 연구 결과나 효과는 본 초록에 언급되지 않았습니다.
+
+- 수술 가능한 췌장암 환자를 대상으로 한 조영증강 조화 EUS의 예측 가치에 관한 논평입니다.
+- 구체적인 생존기간, 반응률, 위험비 등의 핵심 수치는 초록에 명시되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43121046/) · [DOI](https://doi.org/10.1002/jhbp.70241) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43121046)</small>
+
+---
+<a id="doi-10.21203-rs.3.rs-10830975-v1"></a>
+#### [진행성 췌장암 환자의 겨우살이 추출물 위장 대조 임상시험 참여 경험에 관한 질적 연구](https://europepmc.org/article/PPR/PPR1382463)
+<small>Patients’ experiences of participation in a randomized placebo controlled clinical trial with mistletoe extract in the context of pancreatic cancer: a qualitative study</small>
+
+`프리프린트` `관찰연구` `지지요법·삶의질` `치료 전반` `임상시험` · 2026-12-01 · Europe PMC (preprint) · Research Square · 중요도 0.61
+
+본 연구는 진행성 췌장암 환자를 대상으로 표준 항암 치료에 겨우살이(mistletoe) 추출물을 추가하는 무작위 위장 대조 임상시험(MISTRAL)에 참여한 환자들의 경험과 동기를 분석한 질적 연구입니다. 임상시험에 등록된 290명 중 31명의 참가자를 대상으로 반구조화된 인터뷰를 진행했습니다. 분석 결과 참가자들의 결정은 이타적 동기와 개인적 이점 등 다양한 개인적, 시스템적 요인의 영향을 받은 것으로 나타났습니다. 약물의 식물성 특성은 대부분의 참가자에게 중심적 요인은 아니었으나, 일부 환자에게는 의미 있는 동기 부여가 되었습니다.
+
+- 임상시험(MISTRAL)에 참여한 290명 중 31명의 환자를 대상으로 질적 인터뷰를 진행했습니다.
+- 참가자들은 이타적 목표와 개인적 이점 등 다양한 개인적 동기로 임상시험에 참여했습니다.
+- 겨우살이 추출물이라는 식물성 치료제의 특성은 일부 환자에게 의미 있는 참여 동기로 작용했습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1382463) · [DOI](https://doi.org/10.21203/rs.3.rs-10830975/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-10830975/v1)</small>
+
+---
+<a id="pmid-43121118"></a>
+#### [휴면 상태에서 폭발로: 항암화학요법이 노화-중성구 세포외 트랩-CCDC25 축을 활성화하여 간 내 휴면 췌장암 세포를 다시 깨웁니다](https://pubmed.ncbi.nlm.nih.gov/43121118/)
+<small>From Dormancy to Detonation: Chemotherapy Ignites a Senescence-Neutrophil Extracellular Trap-CCDC25 Axis to Reawaken Dormant Pancreatic Cancer Cells in the Liver</small>
+
+`논문` `전임상` `기초연구` `치료 전반` `수술` · 2026-12-02 · PubMed · Cancer Res · 중요도 0.60
+
+이 논문은 항암화학요법이 간의 미세환경을 변화시켜 간 내에 잠들어 있는 휴면 전이 종양 세포(DTC)를 다시 활성화하는 기전을 규명했습니다. 수술 전후 보조항암요법으로 사용되는 gemcitabine/nab-paclitaxel(AG) 치료가 역설적으로 간 전이 성장을 촉진할 수 있음을 동물 모델을 통해 확인했습니다. 구체적으로 항암제는 간세포 노화를 유도하고, 이로 인해 분비된 TGFβ가 중성구 세포외 트랩(NET) 방출을 유도하여 휴면 상태의 암세포를 깨우는 것으로 나타났습니다. 이 경로(세포 노화-TGFβ-NET-CCDC25 축)를 유전자 또는 약물로 차단하면 암세포의 재활성화와 전이 진행을 강력하게 억제할 수 있습니다.
+
+- 초기 췌관선암(PDAC) 환자의 약 3분의 2가 수술 후 주로 간에 전이성 재발을 경험합니다.
+- 동물 모델 실험에서 수술 전후 gemcitabine/nab-paclitaxel(AG) 치료는 역설적으로 간 전이 성장을 촉진했습니다.
+- 항암제로 인한 간세포 노화는 TGFβ 분비와 중성구 세포외 트랩(NET) 형성을 유발하여 CCDC25 수용체를 통해 휴면 중인 암세포를 깨웁니다.
+- 이 경로를 차단하면 항암 치료의 이점을 유지하면서 휴면 췌장암 세포의 재발을 막는 전략이 될 수 있습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43121118/) · [DOI](https://doi.org/10.1158/0008-5472.CAN-26-4218) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43121118)</small>
+
+---
+<a id="pmid-43121459"></a>
+#### [다양한 복합 치료 실패 후 국소 진행성 절제 불가능 췌장관선암에 대한 구제 국소 지역 치료로서의 히스토트립시: 증례 보고](https://pubmed.ncbi.nlm.nih.gov/43121459/)
+<small>Histotripsy as salvage locoregional therapy for locally advanced, previously unresectable pancreatic adenocarcinoma following multi-modality treatment failure: case report</small>
+
+`논문` `증례` `치료 전반` `수술` `신약·치료제` · 2026-11-17 · PubMed · Front Oncol · 중요도 0.57
+
+본 연구는 여러 치료에 실패한 국소 진행성 췌장관선암(pancreatic ductal adenocarcinoma) 환자에게 히스토트립시(histotripsy)를 구제 치료(salvage therapy)로 적용하여 지속적인 질병 조절을 얻은 증례를 보고합니다. 환자는 전신 항암치료와 방사선 치료 등이 진행된 49세 남성이며, 비침습적 집속초음파(focused-ultrasound) 기술인 히스토트립시로 치료받았습니다. 치료 후 외래에서 항응고 요법과 전신 항암치료를 재개했으며, 16개월 동안 치료 부위에 새로운 종괴 없이 지속적인 국소 조절을 보였습니다. 이는 다중 치료 실패 후 췌장암에 대한 구제 치료로서 히스토트립시의 가능성과 내인성을 보여줍니다.
+
+- 49세 남성 국소 진행성 췌장관선암 환자가 여러 치료 실패 후 히스토트립시(histotripsy) 구제 치료를 받았습니다.
+- 히스토트립시는 열이나 방사선 없이 음향 캐비테이션(acoustic cavitation)을 이용해 기계적으로 조직을 파괴하는 비침습적 초음파 기술입니다.
+- 치료 후 연속 영상 검사에서 대사 활동 감소와 치료 구역의 퇴축이 확인되었으며 16개월 동안 지속적인 국소 조절을 보였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43121459/) · [DOI](https://doi.org/10.3389/fonc.2026.1994649) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13820349/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43121459)</small>
+
+---
+<a id="pmid-43119950"></a>
+#### [종양 세포 사멸이 P2X7 의존성 iCAF 형성 및 IL-6 생성을 유도합니다](https://pubmed.ncbi.nlm.nih.gov/43119950/)
+<small>Tumor cell death drives P2X7-dependent iCAF formation and IL-6 production</small>
+
+`논문` `전임상` `기초연구` `신약·치료제` `치료 전반` · 2026-12-01 · PubMed · Cell Death Dis · 중요도 0.54
+
+췌관선암(PDAC)에서 화학항암치료로 인한 종양 세포 사멸이 췌장 성상세포(PSC)를 염증성 암 관련 섬유아세포(iCAF) 표현형으로 유도하는 기전을 밝혔습니다. 사멸하는 종양 세포에서 방출된 세포 외 ATP가 P2X7 수용체와 MEK/ERK 신호전달을 통해 PSC를 활성화하고 인터루킨-6(IL-6) 생성을 촉진함을 확인했습니다. 쥐 모델 실험에서 P2X7을 약리학적으로 억제하자 치료로 인한 IL-6 발현이 감소하고 gemcitabine의 효능이 유의하게 향상되었습니다. 본 연구는 항암 치료로 인한 ATP/P2X7/IL-6 경로가 종양 성장을 촉진할 수 있음을 보여줍니다.
+
+- 항암 치료로 죽어가는 췌관선암(PDAC) 세포에서 방출된 세포 외 ATP가 췌장 성상세포(PSC) 활성화의 핵심 매개체로 작용했습니다.
+- P2X7 수용체 차단은 ATP로 인한 PSC 활성화와 MEK/ERK 신호전달을 매개하는 것으로 나타났습니다.
+- P2X7의 약리적 억제는 생체 내(in vivo)에서 치료 유발성 IL-6 발현을 줄이고 gemcitabine의 항암 효과를 유의하게 높였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43119950/) · [DOI](https://doi.org/10.1038/s41419-026-09457-8) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43119950)</small>
+
+---
+<a id="pmid-43119543"></a>
+#### [방사선 치료 연구를 위한 췌장암 동소이식 모델](https://pubmed.ncbi.nlm.nih.gov/43119543/)
+<small>An orthotopic model of pancreatic cancer for radiotherapy research</small>
+
+`논문` `전임상` `기초연구` `치료 전반` · 2026-10-09 · PubMed · Methods Cell Biol · 중요도 0.50
+
+췌장암은 높은 치명률과 증가하는 유병률로 인해 주요 전 세계적 건강 문제로 대부각되고 있습니다. 치료법의 최근 발전에도 불구하고 췌장암 환자의 전체 생존율은 크게 향상되지 않았습니다. 따라서 방사선 치료와 면역치료를 포함한 새로운 치료 전략의 개발이 절실히 필요합니다. 본 논문에서는 인간 췌장암의 조직학적 및 생리학적 측면을 재현하기 위한 정확한 접근법인 동소이식 마우스 모델을 제안합니다.
+
+- 췌장암은 높은 치명률과 증가하는 유병률을 보이지만 전체 생존율은 크게 향상되지 않았습니다.
+- 방사선 치료와 면역치료를 포함한 새로운 치료 전략의 개발이 절실히 필요합니다.
+- 동소이식 마우스 모델은 인간 췌장암의 조직학적 및 생리학적 측면을 정확하게 재현합니다.
+- 본 논문은 방사선 치료와 면역치료를 포함한 다양한 치료 전략의 효과를 테스트하는 데 사용할 수 있는 모델을 제안합니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43119543/) · [DOI](https://doi.org/10.1016/bs.mcb.2026.09.001) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43119543)</small>
 
 ---
 <a id="pmid-43106688"></a>
@@ -193,23 +738,6 @@ search:
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43106688/) · [DOI](https://doi.org/10.1002/cnr2.70777) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13816339/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43106688)</small>
 
 ---
-<a id="nct-nct07261631"></a>
-#### [고형암 환자 대상 [177Lu]Lu-DFC413의 1상 임상시험](https://clinicaltrials.gov/study/NCT07261631)
-<small>Phase I Study of [177Lu]Lu-DFC413 in Patients With Solid Tumors</small>
-
-`임상시험` `1상` `신약·치료제` `치료 전반` · 2025-12-03 · ClinicalTrials.gov · Novartis Pharmaceuticals · 중요도 0.73
-
-**NCT07261631** · 1상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07261631.md)
-
-본 연구는 고형암 환자를 대상으로 [177Lu]Lu-DFC413의 안전성, 내인성, 선량 측정 및 예비 유효성을 평가하는 최초 인체 적용(first-in-human) 1상 임상시험입니다. 대상 질환에는 췌장암(PDAC) 등이 포함되며, 용량 단계적 증량(dose escalation)과 확장(expansion) 코호트로 구성됩니다. 환자들은 먼저 [68Ga]Ga-NNS309 양전자 방출 단층촬영(PET)을 통해 영상 검사를 거친 후 치료 적격성을 평가받습니다. 목표 인원은 총 180명이며, 국내 기관은 0곳입니다.
-
-- 목표 인원은 총 180명입니다.
-- 국내 기관은 0곳입니다.
-- 초록에 명시되지 않음(생존기간, 반응률, 위험비 결과는 아직 초록에 명시되지 않음).
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07261631) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07261631)</small>
-
----
 <a id="pmid-43111544"></a>
 #### [췌장 가성종양의 영상 소견: 암을 모방하는 염증성 및 비염증성 병변에 대한 고찰](https://pubmed.ncbi.nlm.nih.gov/43111544/)
 <small>Imaging characteristics of pancreatic pseudotumors: a review of inflammatory and non-inflammatory mimics of cancer</small>
@@ -225,19 +753,19 @@ search:
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43111544/) · [DOI](https://doi.org/10.1007/s00261-026-05900-8) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43111544)</small>
 
 ---
-<a id="pmid-43112077"></a>
-#### [화학요법을 받은 절제 불가능한 췌장관선암 환자의 생존 예측을 위한 CT 라디오믹스: 후향적 연구](https://pubmed.ncbi.nlm.nih.gov/43112077/)
-<small>CT radiomics for predicting survival in patients with unresectable pancreatic ductal adenocarcinoma after chemotherapy: A retrospective study</small>
+<a id="pmid-43108331"></a>
+#### [췌장암 수술 환자에서 로봇 수술 접근법과 수술까지의 시간 및 전체 생존율의 연관성](https://pubmed.ncbi.nlm.nih.gov/43108331/)
+<small>Association of Robotic Surgical Approach With Time to Surgery and Overall Survival Among Patients Undergoing Pancreatic Cancer Surgery</small>
 
-`논문` `관찰연구` `진단·조기발견` `치료 전반` `수술` · 2026-11-30 · PubMed · Medicine (Baltimore) · 중요도 0.71
+`논문` `관찰연구` `수술` `치료 전반` · 2026-11-29 · PubMed · J Surg Oncol · 중요도 0.71
 
-이 연구는 화학요법을 받은 절제 불가능한 췌장관선암(pancreatic ductal adenocarcinoma) 환자 146명의 임상·방사선 자료와 CT 라디오믹스(radiomics) 특징을 후향적으로 분석했습니다. 855개의 라디오믹스 특징 중 15개를 선정하여 생존 예측 모델을 개발하고 검증했습니다. 라디오믹스 위험 점수와 임상 지표를 결합한 모델은 검증 세트에서 0.949의 C-지수(C-index)를 기록하며 전체 생존기간(overall survival)을 우수하게 예측했습니다. 결론적으로 라디오믹스 서명은 환자의 전체 생존을 예측하는 강력한 지표입니다.
+국가 암 데이터베이스(National Cancer Database)의 2010년부터 2019년까지 데이터를 바탕으로, 췌장관선암(pancreatic ductal adenocarcinoma) 환자 24,392명을 대상으로 수술 접근법이 수술까지의 시간(TTS)과 생존에 미치는 영향을 분석했습니다. 연구 결과 로봇 수술은 개복 수술에 비해 수술까지의 시간(TTS)이 15~42일 또는 43~120일 길어질 가능성이 더 높았습니다. 그러나 수술까지의 시간이 길어졌다고 해서 사망 위험이 더 높아지지는 않았습니다. 따라서 수술 일정이 다소 지연되더라도 적절한 로봇 수술 접근법을 배제할 필요는 없을 수 있습니다.
 
-- 총 146명의 환자(훈련 코호트 102명, 테스트 코호트 44명)의 데이터가 분석되었습니다.
-- 결합 모델은 검증 세트에서 0.949(95% 신뢰구간 0.889-1.000)의 C-지수를 기록했습니다.
-- 라디오믹스 모델 단독의 C-지수는 0.901이었습니다.
+- 총 24,392명의 환자 중 6,932명(28.4%), 13,486명(55.3%), 3,974명(16.3%)이 각각 수술까지의 시간(TTS) 1~14일, 15~42일, 43~120일 내에 수술을 받았습니다.
+- 로봇 수술은 개복 수술에 비해 TTS가 15~42일(수정 오즈비[aOR] 1.30, 95% 신뢰구간 1.11-1.51, p=0.003) 및 43~120일(aOR 1.45, 95% 신뢰구간 1.20-1.74, p<0.001)일 오즈가 더 높았습니다.
+- 로봇 수술 그룹 내에서 수술까지의 시간이 길어진 것은 더 높은 사망률과 연관이 없었습니다(p=0.476).
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43112077/) · [DOI](https://doi.org/10.1097/MD.0000000000051628) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43112077)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43108331/) · [DOI](https://doi.org/10.1002/jso.70468) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43108331)</small>
 
 ---
 <a id="pmid-43111558"></a>
@@ -255,19 +783,19 @@ search:
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43111558/) · [DOI](https://doi.org/10.1007/s00066-026-02624-y) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43111558)</small>
 
 ---
-<a id="pmid-43108331"></a>
-#### [췌장암 수술 환자에서 로봇 수술 접근법과 수술까지의 시간 및 전체 생존율의 연관성](https://pubmed.ncbi.nlm.nih.gov/43108331/)
-<small>Association of Robotic Surgical Approach With Time to Surgery and Overall Survival Among Patients Undergoing Pancreatic Cancer Surgery</small>
+<a id="pmid-43112077"></a>
+#### [화학요법을 받은 절제 불가능한 췌장관선암 환자의 생존 예측을 위한 CT 라디오믹스: 후향적 연구](https://pubmed.ncbi.nlm.nih.gov/43112077/)
+<small>CT radiomics for predicting survival in patients with unresectable pancreatic ductal adenocarcinoma after chemotherapy: A retrospective study</small>
 
-`논문` `관찰연구` `수술` `치료 전반` · 2026-11-29 · PubMed · J Surg Oncol · 중요도 0.71
+`논문` `관찰연구` `진단·조기발견` `치료 전반` `수술` · 2026-11-30 · PubMed · Medicine (Baltimore) · 중요도 0.71
 
-국가 암 데이터베이스(National Cancer Database)의 2010년부터 2019년까지 데이터를 바탕으로, 췌장관선암(pancreatic ductal adenocarcinoma) 환자 24,392명을 대상으로 수술 접근법이 수술까지의 시간(TTS)과 생존에 미치는 영향을 분석했습니다. 연구 결과 로봇 수술은 개복 수술에 비해 수술까지의 시간(TTS)이 15~42일 또는 43~120일 길어질 가능성이 더 높았습니다. 그러나 수술까지의 시간이 길어졌다고 해서 사망 위험이 더 높아지지는 않았습니다. 따라서 수술 일정이 다소 지연되더라도 적절한 로봇 수술 접근법을 배제할 필요는 없을 수 있습니다.
+이 연구는 화학요법을 받은 절제 불가능한 췌장관선암(pancreatic ductal adenocarcinoma) 환자 146명의 임상·방사선 자료와 CT 라디오믹스(radiomics) 특징을 후향적으로 분석했습니다. 855개의 라디오믹스 특징 중 15개를 선정하여 생존 예측 모델을 개발하고 검증했습니다. 라디오믹스 위험 점수와 임상 지표를 결합한 모델은 검증 세트에서 0.949의 C-지수(C-index)를 기록하며 전체 생존기간(overall survival)을 우수하게 예측했습니다. 결론적으로 라디오믹스 서명은 환자의 전체 생존을 예측하는 강력한 지표입니다.
 
-- 총 24,392명의 환자 중 6,932명(28.4%), 13,486명(55.3%), 3,974명(16.3%)이 각각 수술까지의 시간(TTS) 1~14일, 15~42일, 43~120일 내에 수술을 받았습니다.
-- 로봇 수술은 개복 수술에 비해 TTS가 15~42일(수정 오즈비[aOR] 1.30, 95% 신뢰구간 1.11-1.51, p=0.003) 및 43~120일(aOR 1.45, 95% 신뢰구간 1.20-1.74, p<0.001)일 오즈가 더 높았습니다.
-- 로봇 수술 그룹 내에서 수술까지의 시간이 길어진 것은 더 높은 사망률과 연관이 없었습니다(p=0.476).
+- 총 146명의 환자(훈련 코호트 102명, 테스트 코호트 44명)의 데이터가 분석되었습니다.
+- 결합 모델은 검증 세트에서 0.949(95% 신뢰구간 0.889-1.000)의 C-지수를 기록했습니다.
+- 라디오믹스 모델 단독의 C-지수는 0.901이었습니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43108331/) · [DOI](https://doi.org/10.1002/jso.70468) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43108331)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43112077/) · [DOI](https://doi.org/10.1097/MD.0000000000051628) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43112077)</small>
 
 ---
 <a id="pmid-43112334"></a>
@@ -299,21 +827,6 @@ search:
 - 췌장암에서 인간 백혈구 항원(HLA)의 역할을 다루고 있습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43112848/) · [DOI](https://doi.org/10.1016/S1470-2045(26)00438-9) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43112848)</small>
-
----
-<a id="pmid-43108260"></a>
-#### [췌장 선암종의 췌장 절제술 및 완화적 위장관 우회술 후 초기 지질-단백질 리모델링: 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43108260/)
-<small>Early lipid-protein remodeling after pancreatic resection and palliative gastrointestinal bypass in pancreatic adenocarcinoma: a retrospective cohort study</small>
-
-`논문` `관찰연구` `수술` `치료 전반` `지지요법·삶의질` · 2026-09-08 · PubMed · Lipids Health Dis · 중요도 0.67
-
-이 연구는 췌장 선암종(pancreatic adenocarcinoma) 환자 213명을 대상으로 췌장 절제술 또는 완화적 위장관 수술 후 초기 30일 동안의 지질 및 단백질 변화를 평가한 후향적 단일기관 코호트 연구입니다. 수술 후 30일에 알부민(albumin), 고밀도 지단백 콜레스테롤(HDL cholesterol), 총 단백질이 유의하게 감소한 반면, 중성지방(triglycerides)은 특히 췌장 절제술 후 증가했습니다. 알부민 저하 현상은 완화적 위장관 문합술 후 85.3%, 췌장십이지장절제술(pancreaticoduodenectomy) 후 67.7%에서 나타났습니다. 연구 결과는 수술 후 대사 및 영양 상태 변화를 파악하기 위해 지질 수치를 활용할 수 있음을 시사합니다.
-
-- 수술 후 30일에 알부민은 8.65 g/L 감소했고, HDL 콜레스테롤은 9.0 mg/dL 감소했습니다.
-- 중성지방은 34.5 mg/dL 증가했으며, 주로 췌장 절제술 후 두드러진 변화를 보였습니다.
-- 저알부민혈증은 완화적 위장관문합술 환자의 85.3%와 췌장십이지장절제술 환자의 67.7%에서 발생했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43108260/) · [DOI](https://doi.org/10.1186/s12944-026-03040-y) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43108260)</small>
 
 ---
 <a id="pmid-43106247"></a>
@@ -361,23 +874,6 @@ search:
 - 초록에 구체적인 환자 수나 생존기간 등의 수치는 명시되지 않았습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43113361/) · [DOI](https://doi.org/10.1136/bmjopen-2026-123568) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43113361)</small>
-
----
-<a id="nct-nct07963059"></a>
-#### [새롭게 진단된 전이성 췌관선암 환자를 대상으로 VS-7375의 효과를 평가하는 3상 임상시험](https://clinicaltrials.gov/study/NCT07963059)
-<small>A Phase 3 Study to Evaluate VS-7375 in Participants With Newly Diagnosed Metastatic Pancreatic Ductal Adenocarcinoma</small>
-
-`임상시험` `3상` `신약·치료제` `치료 전반` · 2026-11-27 · ClinicalTrials.gov · Verastem, Inc. · 중요도 0.96
-
-**NCT07963059** · 3상 · 모집 예정 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07963059.md)
-
-이 임상시험은 KRAS G12D 변이가 확인된 전이성 췌관선암(PDAC) 환자를 대상으로 구강 복용 KRAS G12D 억제제인 VS-7375의 효과와 안전성을 평가하는 3상 연구입니다. 이전에 전이성 췌장암 치료를 받지 않은 환자를 대상으로 VS-7375 병용요법과 표준 항암화학요법을 비교합니다. 참가자는 VS-7375와 항EGFR 항체 병용군, VS-7375와 젬시타빈+나브-팩리탁셀 병용군, 또는 표준 화학요법(젬시타빈+나브-팩리탁셀 또는 mFOLFIRINOX) 군으로 무작위 배정됩니다. 표준 치료군에서 암이 진행된 경우 VS-7375 단독요법으로 치료를 전환할 수 있습니다.
-
-- 전이성 단계에서 항암 치료를 받지 않은 KRAS G12D 변이 췌장암 환자 354명을 대상으로 합니다.
-- 경구용 KRAS G12D 표적 치료제 VS-7375와 항EGFR 항체(세툭시맙 또는 파니투무맙) 또는 화학요법의 병용 효과를 평가합니다.
-- 표준 화학요법군에서 암이 진행되는 경우 VS-7375 단독요법으로 전환 치료 기회가 제공됩니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07963059) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07963059)</small>
 
 ---
 <a id="nct-nct07961447"></a>
@@ -689,23 +1185,6 @@ search:
 - 이전 항암 치료 전력이 없는 환자를 대상으로 진행합니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07616362) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07616362)</small>
-
----
-<a id="nct-nct04858334"></a>
-#### [APOLLO: 수술적 절제를 받은 BRCA1, BRCA2 또는 PALB2 변이 췌장암 환자에서 근치적 치료 후 올라파립 유지요법 대 위약을 비교하는 무작위 배정 2상 임상시험](https://clinicaltrials.gov/study/NCT04858334)
-<small>APOLLO: A Randomized Phase II Double-Blind Study of Olaparib Versus Placebo Following Curative Intent Therapy in Patients With Resected Pancreatic Cancer and a Pathogenic BRCA1, BRCA2 or PALB2 Mutation</small>
-
-`임상시험` `2상` `신약·치료제` `치료 전반` `수술` · 2021-04-26 · ClinicalTrials.gov · National Cancer Institute (NCI) · 중요도 0.90
-
-**NCT04858334** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04858334.md)
-
-본 2상 임상시험은 수술 및 수술 전후 항암 화학요법을 마친 BRCA1, BRCA2 또는 PALB2 유전자 변이 췌장암 환자를 대상으로 olaparib(올라파립) 유지요법의 재발 예방 효과를 평가합니다. 환자들은 올라파립 투여군과 위약 투여군으로 무작위 배정되어 28일 주기로 최대 12주기 동안 약물을 복용합니다. PARP 억제제인 올라파립이 암세포의 손상된 DNA 복구를 막아 재발 위험을 낮출 수 있는지 확인하는 것을 목표로 합니다.
-
-- 총 152명의 절제 수술을 받은 췌장암 환자를 대상으로 진행되는 2상 무작위 배정 임상시험입니다.
-- 주요 평가 지표는 올라파립 유지요법을 통한 무재발 생존기간(RFS)의 개선 효과입니다.
-- BRCA1, BRCA2 또는 PALB2 유전자의 생식세포 또는 체성분 변이를 가진 환자가 참여 대상입니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT04858334) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04858334)</small>
 
 ---
 <a id="nct-nct02465060"></a>
@@ -1949,442 +2428,5 @@ search:
 - 확산강조 MRI와 MRI 탄성영상을 활용하여 종양 아형과 치료 반응을 예측합니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07952334) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07952334)</small>
-
----
-<a id="pmid-43084717"></a>
-#### [국소 진행성 췌장암에서 CCR2/5 길항제, 방사선 및 면역치료 병용 시 수술 가능성 및 종양 내 CD8+CD137+ T 세포 증가](https://pubmed.ncbi.nlm.nih.gov/43084717/)
-<small>CCR2/5 antagonist with radiation and immunotherapy shows higher resectability for locally advanced pancreatic cancer and increased intratumoral CD8+CD137+ T cells</small>
-
-`논문` `1상` `신약·치료제` `임상시험` `치료 전반` · 2026-11-25 · PubMed · Cancer Immunol Res · 중요도 0.71
-
-국소 진행성 췌장암(LAPC) 환자를 대상으로 nivolumab(니볼루맙), BMS-813160(CCR2/5 억제제), GVAX, 항암화학요법 및 정위체부방사선치료(SBRT)를 병용하는 1/2상 임상시험을 진행했습니다. 총 22명의 환자가 치료를 받았으며, 1차 평가변수인 안전성과 종양 내 CD137+CD8+ T 세포의 변화를 평가했습니다. 치료받은 환자의 64%인 14명이 R0/R1 절제술을 받았습니다. 연구진은 해당 병용 치료가 안전하며 우수한 면역학적 및 임상적 결과와 연관이 있다고 결론지었습니다.
-
-- 치료받은 환자 22명 중 14명(64%)이 R0/R1 절제술을 받았습니다.
-- 치료를 받은 14명 중 13명에서 종양 내 CD137+CD8+ T 세포가 80% 이상 증가했습니다.
-- BMS-813160 용량 결정 과정에서 용량 제한 독성(DLT)은 관찰되지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43084717/) · [DOI](https://doi.org/10.1158/2326-6066.CIR-26-0643) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43084717)</small>
-
----
-<a id="nct-nct06586515"></a>
-#### [MOONRAY-01: KRAS G12D 변이 진행성 고형암 환자를 대상으로 한 LY3962673 연구](https://clinicaltrials.gov/study/NCT06586515)
-<small>MOONRAY-01, A Study of LY3962673 in Participants With KRAS G12D-Mutant Solid Tumors</small>
-
-`임상시험` `1상` `신약·치료제` `치료 전반` · 2024-09-19 · ClinicalTrials.gov · Eli Lilly and Company · 중요도 0.70
-
-**NCT06586515** · 1상 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT06586515.md)
-
-이 임상시험은 KRAS G12D 변이가 있는 진행성 고형암 환자를 대상으로 신약 LY3962673 단독 요법 및 항암화학요법 병용 요법의 안전성과 내약성, 그리고 항종양 활성을 평가하기 위해 진행됩니다. 대상 질환에는 췌장관선암(Pancreatic Ductal Adenocarcinoma)이 포함됩니다. 연구 기간은 약 5년입니다.
-
-- KRAS G12D 변이가 확인된 진행성 고형암 환자 630명을 목표로 합니다.
-- LY3962673 단독 또는 cetuximab, gemcitabine, nab-paclitaxel, oxaliplatin, leucovorin, irinotecan, 5-fluorouracil 등과의 병용 투여를 평가합니다.
-- 진행성 또는 전이성 질환에 대해 1가지 이상의 이전 전신 항암화학요법을 받은 환자가 참여 대상입니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT06586515) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06586515)</small>
-
----
-<a id="pmid-43073307"></a>
-#### [위암 및 췌장암에서 염증조절복합체 관련 사이토카인 IL-1β 및 IL-18의 의의](https://pubmed.ncbi.nlm.nih.gov/43073307/)
-<small>The significance of inflammasome-associated cytokines IL-1β and IL-18 in gastric and pancreatic cancers</small>
-
-`논문` `종설` `기초연구` `치료 전반` · 2026-11-23 · PubMed · Commun Biol · 중요도 0.67
-
-본 논문은 위암 및 췌장암 등 상부 소화기 암에서 염증조절복합체(inflammasome)와 관련된 사이토카인인 인터루킨-1β(IL-1β) 및 인터루킨-18(IL-18)의 복합적인 역할을 정리한 고찰 연구입니다. 췌장암에서 IL-1β는 종양 진행을 전반적으로 촉진하며, IL-18은 면역 자극 능력을 유지하면서 종양 대사 및 상피 종양 유전자 신호전달과 관련되어 있습니다. 연구진은 생체 활성 사이토카인 측정의 어려움과 임상 바이오마커 및 치료 표적 개발의 시사점을 다루었습니다. 상부 소화기 암 치료를 위해서는 질환 단계와 세포 환경에 맞춘 표적 치료 전략이 필요합니다.
-
-- 췌장암에서 IL-1β는 종양의 진행을 광범위하게 촉진하는 것으로 나타났습니다.
-- IL-18은 면역 자극 능력과 함께 췌장암 종양 대사 및 상피 세포 신호전달에 관여합니다.
-- 염증조절복합체 관련 사이토카인을 바이오마커 및 치료 표적으로 활용하기 위한 연구 과제를 제시했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43073307/) · [DOI](https://doi.org/10.1038/s42003-026-11416-0) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13793621/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43073307)</small>
-
----
-<a id="pmid-43080281"></a>
-#### [수술을 받지 않은 비전이성 췌장선암 환자에서 항암화학방사선치료, 방사선 선량 및 분할 방식과 전체생존기간](https://pubmed.ncbi.nlm.nih.gov/43080281/)
-<small>Chemotherapy plus radiation, radiation dose and fractionation, and overall survival in patients with nonmetastatic pancreatic adenocarcinoma managed without surgery</small>
-
-`논문` `관찰연구` `치료 전반` `수술` · 2026-11-10 · PubMed · Front Oncol · 중요도 0.66
-
-이 연구는 2004년부터 2023년까지 수술을 받지 않은 비전이성 췌장선암(pancreatic adenocarcinoma) 환자 63,261명을 대상으로 항암화학요법(CT)과 방사선치료(RT) 병용, 총 방사선 선량(TD) 및 분할 방식이 전체생존기간(OS)에 미치는 영향을 분석했습니다. 분석 결과, 항암화학요법 단독에 비해 항암화학방사선치료를 받은 환자들에서 전체생존기간이 향상되었습니다. 또한 50~80 Gy의 총 선량을 사용한 5회 분할 정위체부방사선치료(SBRT)와 더 높은 생물학적 등가선량(BED10)이 더 나은 생존 결과와 연관이 있었습니다. 다만 방사선치료의 생존 이점은 추적 관찰 기간에 따라 달라졌습니다.
-
-- 총 63,261명의 환자 중 45,838명은 항암화학요법을, 17,423명은 항암화학방사선치료를 받았습니다.
-- 항암화학방사선치료는 항암화학요법 단독에 비해 전체생존기간 개선과 관련이 있었습니다 (위험비 HR 0.71, 95% 신뢰구간 0.69-0.72, p<0.001).
-- 50~80 Gy의 총 선량을 적용한 5회 분할 정위체부방사선치료(SBRT)는 30~49 Gy를 적용한 경우보다 전체생존기간이 더 우수했습니다 (위험비 HR 0.86, 95% 신뢰구간 0.76-0.97, p=0.01).
-- 항암화학방사선치료의 생존 이점은 2014~2023년 진단 군에서 2004~2013년 진단 군보다 더 컸습니다 (위험비 HR 0.65 대 HR 0.77).
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43080281/) · [DOI](https://doi.org/10.3389/fonc.2026.1998444) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13792908/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43080281)</small>
-
----
-<a id="pmid-43084210"></a>
-#### [문맥 종양 혈전을 동반한 췌장 미분화암](https://pubmed.ncbi.nlm.nih.gov/43084210/)
-<small>Undifferentiated carcinoma of the pancreas with portal vein tumor thrombus</small>
-
-`논문` `증례` `치료 전반` `기초연구` `수술` `제약사·규제` · 2026-11-25 · PubMed · Clin J Gastroenterol · 중요도 0.64
-
-이 논문은 문맥 종양 혈전(PVTT)을 동반한 희귀한 췌장 미분화암(UC) 환자 1명의 증례를 보고합니다. 72세 여성 환자가 근치적 목적의 절제술을 받았으나, 수술 후 1개월 만에 다발성 간 전이가 발생했습니다. 전신 항암 치료에도 불구하고 병은 진행되었고, 환자는 수술 후 6개월 만에 사망했습니다. 저자들은 수술 단독으로는 지속적인 질병 조달이 불충분할 수 있음을 시사했습니다.
-
-- 72세 여성 환자가 췌장 체미부에 86mm 크기의 종양과 문맥계로 확장된 종양 혈전을 진단받았습니다.
-- 절제면 음성(R0)으로 근치적 절제술을 시행했으나, 수술 후 1개월 만에 다발성 간 전이가 발생했습니다.
-- 포괄적 유전체 프로파일링에서 임상적으로 적용 가능한 변이는 발견되지 않았습니다.
-- 환자는 수술 후 6개월 만에 사망했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43084210/) · [DOI](https://doi.org/10.1007/s12328-026-02494-y) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43084210)</small>
-
----
-<a id="pmid-43078737"></a>
-#### [글로벌 외과 대담: 췌장암 절제술 후 수술 후 감시 - 변화하는 환경 속에서 해결되지 않은 딜레마](https://pubmed.ncbi.nlm.nih.gov/43078737/)
-<small>Global surgical dialogue: postoperative surveillance after pancreatic cancer resection - an unresolved dilemma in a changing landscape</small>
-
-`논문` `종설` `수술` `치료 전반` `진단·조기발견` · 2026-11-24 · PubMed · J Gastrointest Surg · 중요도 0.62
-
-이 논문은 췌장암 절제술(pancreatic cancer resection) 후 수술 후 감시(postoperative surveillance)에 대한 글로벌 외과 대담을 다룬 사설(Editorial)입니다. 변화하는 의료 환경 속에서 수술 후 감시가 여전히 해결되지 않은 딜레마로 남아 있음을 논의했습니다. 구체적인 환자 수나 생존기간 수치는 초록에 명시되지 않았습니다.
-
-- 췌장암 절제술 후 수술 후 감시의 필요성과 방법에 대한 논의를 담은 사설입니다.
-- 변화하는 의료 환경 속에서 여전히 해결되지 않은 임상적 딜레마임을 다루었습니다.
-- 구체적인 수치나 연구 결과는 초록에 명시되지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43078737/) · [DOI](https://doi.org/10.1016/j.gassur.2026.102544) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43078737)</small>
-
----
-<a id="pmid-43079154"></a>
-#### [ASO 저자 소고: 국소 진행성 췌장암에서 국소 치료 파트너로서의 냉동 ablaiton (Cryoablation)](https://pubmed.ncbi.nlm.nih.gov/43079154/)
-<small>ASO Author Reflections: Cryoablation as a Local Therapeutic Partner in Locally Advanced Pancreatic Cancer</small>
-
-`논문` `종설` `치료 전반` `수술` · 2026-11-24 · PubMed · Ann Surg Oncol · 중요도 0.62
-
-이 논문은 국소 진행성 췌장암(locally advanced pancreatic cancer) 환자에서 국소 치료 파트너로서 냉동소변술(cryoablation)의 역할에 대한 저자의 생각을 담고 있습니다. 초록에 세부 환자 수, 생존기간, 반응률 등의 구체적인 수치는 명시되지 않았습니다. 초록에 명시되지 않음.
-
-- 초록에 명시되지 않음
-- 초록에 명시되지 않음
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43079154/) · [DOI](https://doi.org/10.1245/s10434-026-20951-3) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43079154)</small>
-
----
-<a id="pmid-43078646"></a>
-#### [STOP-DM이 췌장암 연구를 안내할 수 있는 시점 정의](https://pubmed.ncbi.nlm.nih.gov/43078646/)
-<small>Defining when STOP-DM can guide pancreatic cancer investigation</small>
-
-`논문` `기타` `진단·조기발견` `기초연구` `치료 전반` · 2026-11-24 · PubMed · Gut · 중요도 0.60
-
-이 논문은 Gut 저널에 발표된 서한(Letter)입니다. 췌장암 조기 발견 및 진단과 관련된 STOP-DM 지표의 활용 시점을 정의하고 있습니다. 초록에 구체적인 환자 수나 연구 결과는 명시되지 않았습니다.
-
-- 초록에 명시되지 않음
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43078646/) · [DOI](https://doi.org/10.1136/gutjnl-2026-340987) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43078646)</small>
-
----
-<a id="pmid-43078706"></a>
-#### [교토 가이드라인과 분자 분석의 통합을 통한 췌관 내 유두상 점액 종양의 수술적 절제 결정 최적화](https://pubmed.ncbi.nlm.nih.gov/43078706/)
-<small>Integration of molecular analysis with Kyoto guidelines optimizes surgical selection of intraductal papillary mucinous neoplasms</small>
-
-`논문` `관찰연구` `진단·조기발견` `수술` `치료 전반` · 2026-11-06 · PubMed · Pancreatology · 중요도 0.58
-
-췌관 내 유두상 점액 종양(IPMN) 환자를 대상으로 수술 전 낭종 액체 유전자 검사와 교토 가이드라인(Kyoto guidelines)을 함께 적용할 때 고도 이형성증 및 침윤성 암(HGD/IC)의 예측 정확도를 평가한 단일 기관 회고적 코호트 연구입니다. 연구에 포함된 IPMN 수술 환자 262명 중 101명이 수술 전 낭종 액체 유전자 검사를 받았으며, 전체의 51.1%인 134명이 최종 병리에서 HGD/IC로 진단되었습니다. 기존 가이드라인에 낭종 액체 유전자 검사를 결합한 예측 모델은 진단 정확도(AUC)가 0.65에서 0.74로 유의미하게 향상되었습니다. 연구진은 낭종 액체 분석을 결합하는 것이 IPMN 환자의 수술 결정 및 위험도 분류를 최적화하는 데 도움을 준다고 결론지었습니다.
-
-- 낭종 액체 유전자 분석에서 고위험 변이(HRM)가 발견된 경우 저위험 변이에 비해 고도 이형성증 또는 침윤성 암(HGD/IC) 위험이 2.66배 높았습니다 (OR 2.66, 95% CI 1.04-7.56).
-- 교토 가이드라인 단독 모델의 진단 정확도(AUC 0.65)에 비해 낭종 액체 분석을 통합한 모델의 진단 정확도(AUC 0.74)가 더 높았습니다.
-- 우려 징후(Worrisome features)의 개수(OR 1.75)와 고위험 징후(HRS, OR 2.63) 역시 악성 위험도 증가와 독립적으로 연관되어 있었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43078706/) · [DOI](https://doi.org/10.1016/j.pan.2026.11.002) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43078706)</small>
-
----
-<a id="pmid-43079481"></a>
-#### [실험적 췌장암에서 꿀의 항종양 효과 조사](https://pubmed.ncbi.nlm.nih.gov/43079481/)
-<small>Investigation of the anti-tumoral effect of honey in experimental pancreatic cancer</small>
-
-`논문` `전임상` `기초연구` `치료 전반` · 2026-09-01 · PubMed · BMC Complement Med Ther · 중요도 0.52
-
-이 연구는 Quercus pyrenaica 꿀이 췌장암에 미치는 예방적 및 치료적 효과를 조사했습니다. azaserine으로 췌장암을 유도한 쥐 모델을 사용하여 대조군, 꿀 단독 투여군, azaserine 투여군, 치료군, 예방군 등 5개 그룹으로 나누어 실험했습니다. 11주의 추적 관찰 후 췌장 조직을 검사하여 암 전구 병변인 비정형 선세포 병소(AACF), 암항원 19-9(cancer antigen 19-9), C-반응성 단백질(C-reactive protein) 수치를 측정했습니다. 꿀을 함께 투여한 예방군과 azaserine 투여 3주 후 꿀을 투여한 치료군 모두에서 AACF의 정량적 측정값이 azaserine 단독 투여군에 비해 유의하게 낮았습니다.
-
-- 예방군과 치료군 모두에서 비정형 선세포 병소(AACF)의 정량적 데이터가 azaserine군에 비해 유의하게 낮았습니다(p<0.05).
-- 측정된 지표에는 단위 면적당 병소 교차 수, 전체 췌장 크기 대비 AACF 크기의 비율, 단위 부피당 추정 병소 수가 포함되었습니다.
-- Quercus pyrenaica 꿀은 예방적 및 치료적 효과를 모두 나타냈습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43079481/) · [DOI](https://doi.org/10.1186/s12906-026-05565-2) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13794806/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43079481)</small>
-
----
-<a id="pmid-43079469"></a>
-#### [박테리아 막 유래 이중 표적 나노플랫폼을 통한 췌장암 치료의 구리사멸 유도 및 면역 활성화](https://pubmed.ncbi.nlm.nih.gov/43079469/)
-<small>Bacterial membrane-derived dual-targeted nanoplatform enables synergistic cuproptosis induction and immune activation for pancreatic cancer therapy</small>
-
-`논문` `전임상` `신약·치료제` `기초연구` `치료 전반` · 2026-09-01 · PubMed · J Nanobiotechnology · 중요도 0.50
-
-본 연구는 구리사멸(cuproptosis) 유도와 면역 활성화를 결합한 췌장암 치료용 나노시스템(IMPD-L1nb/KAA@ES-Cu NPs)을 개발했습니다. 이 플랫폼은 박테리아 세포막에 췌장 조직 귀환 펩타이드(KAA)와 PD-L1 나노바디를 탑재하여 구리의 종양 특이적 축적을 높입니다. 이를 통해 구리사멸을 통한 종양 억제와 항원 방출을 강화하고 면역 회피를 차단합니다. 결과적으로 면역억제성 미세환경을 재조정하고 T 세포 매개 종양 사멸을 강화했습니다.
-
-- 구리사멸 경로의 핵심 단백질인 DLAT는 췌장암에서 높게 발현되며 PD-L1 수준과 양의 상관관계를 보였습니다.
-- 개발된 나노시스템(IMPD-L1nb/KAA@ES-Cu NPs)은 elesclomol-copper 복합체를 종양에 특이적으로 전달합니다.
-- 나노입자는 수지상세포 성숙 촉진, M1 대식세포 분극화 유도 등을 통해 면역 미세환경을 재조정합니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43079469/) · [DOI](https://doi.org/10.1186/s12951-026-04998-8) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13794343/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43079469)</small>
-
----
-<a id="pmid-43077636"></a>
-#### [자체면역성 췌장염에서의 암 위험: SEER 인구 기반 데이터를 이용한 비교 코호트 분석](https://pubmed.ncbi.nlm.nih.gov/43077636/)
-<small>Risk of Cancer in Autoimmune Pancreatitis: A Comparative Cohort Analysis Using SEER Population-Based Data</small>
-
-`논문` `관찰연구` `기초연구` `진단·조기발견` `치료 전반` · 2026-11-24 · PubMed · Clin Transl Gastroenterol · 중요도 0.77
-
-본 연구는 자가면역성 췌장염(AIP) 환자들을 대상으로 췌관선암(PDAC) 및 췌장 외 암의 발생 위험을 평가하기 위해 수행되었습니다. 2000년부터 2023년 사이 자가면역성 췌장염으로 진단된 성인 282명을 대상으로 SEER 데이터베이스와 비교 분석을 진행했습니다. 분석 결과, 전체 암 위험은 통계적으로 유의하게 증가하지 않았으나, 췌관선암(PDAC) 위험은 제1형 자가면역성 췌장염을 중심으로 유의하게 증가했습니다. 제1형 자가면역성 췌장염 환자들은 더 고령이고 남성 비율이 높았으며 흡연율과 재발 빈도가 높았습니다.
-
-- 총 282명의 자가면역성 췌장염(199명 제1형, 64명 제2형, 19명 AIP-NOS) 환자가 분석에 포함되었습니다.
-- 암 발생률은 제1형 자가면역성 췌장염에서 1000인년당 23.7명으로 가장 높았습니다.
-- 전체 암 위험은 증가하지 않았으나(위험비 1.30), 췌관선암(PDAC) 위험은 유의하게 높았습니다(위험비 3.67).
-- 췌관선암 위험의 표출은 주로 제1형 자가면역성 췌장염 환자에서 나타났습니다(위험비 4.24).
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43077636/) · [DOI](https://doi.org/10.14309/ctg.0000000000001131) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43077636)</small>
-
----
-<a id="pmid-43073256"></a>
-#### [췌장관선암에서 KRAS 표적 치료: 발굴부터 RAS(ON) 억제제까지](https://pubmed.ncbi.nlm.nih.gov/43073256/)
-<small>Targeting KRAS in pancreatic ductal adenocarcinoma: From discovery to RAS(ON) inhibition</small>
-
-`논문` `종설` `신약·치료제` `치료 전반` `기초연구` · 2026-11-24 · PubMed · J Chin Med Assoc · 중요도 0.71
-
-췌장관선암(PDAC)은 종양의 약 90%에서 활성화 KRAS 변이가 발견되는 악성 종양입니다. 비활성 상태의 KRAS G12C를 표적하는 억제제가 개발되었으나 췌장암의 일부 환자에게만 혜택이 있었습니다. 활성 상태를 표적하는 RAS(ON) 억제제의 등장으로 치료 범위가 넓어졌으나 약물 저항성이 여전히 과제로 남아 있습니다. 본 종설 논문은 KRAS 표적 치료의 발전 과정과 저항성 기전, 그리고 면역치료 및 분해제 등 향후 치료 전략을 조명합니다.
-
-- 췌장관선암 종양의 약 90%에서 활성화 KRAS 변이가 관찰됩니다.
-- KRAS G12C 억제제는 임상적 가능성을 입증했으나 췌장암 환자 중 매우 소수에게만 적용 가능했습니다.
-- 활성 상태인 RAS(ON) 억제제는 시클로필린 A(cyclophilin A) 매개 억제 기전 발표 후 3상 검증까지 약 3년이 걸렸습니다.
-- 저항성 극복을 위해 조기 개입, KRAS 표적 분해제, PRMT5 억제제 병용요법, 면역치료 등이 연구되고 있습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43073256/) · [DOI](https://doi.org/10.1097/JCMA.0000000000001449) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43073256)</small>
-
----
-<a id="pmid-43076183"></a>
-#### [췌장암에서 종양 관련 대식세포를 표적으로 하는 면역치료 및 대사적 접근법](https://pubmed.ncbi.nlm.nih.gov/43076183/)
-<small>Immunotherapeutic and Metabolic Approaches to Tumor-Associated Macrophages in Pancreatic Cancer</small>
-
-`논문` `종설` `신약·치료제` `치료 전반` `기초연구` · 2026-11-01 · PubMed · J Cell Biochem · 중요도 0.66
-
-췌장암(PDAC)의 종양 미세환경에서 종양 관련 대식세포(TAM)는 면역 억제, 종양 진행 및 항암제 저항성을 유도하는 주요 요인입니다. 본 종설 논문은 TAM을 제거하거나 재프로그래밍하는 면역치료 전략(CSF-1R 억제, CCR2 차단, CD40 작용제 등)과 대사적 접근법(뉴클레오타이드 및 지질 대사 표적)을 종합적으로 분석했습니다. CCR2 억제제와 FOLFIRINOX(폴피리녹스) 병용 요법 등 일부 초기 임상 연구에서 긍정적인 반응률이 관찰되었으나 치료적 한계도 존재합니다. 향후 면역 및 대사 조절제의 합리적 병용과 바이오마커 기반 환자 선별이 중요할 것으로 예상됩니다.
-
-- 췌장암의 5년 생존율은 약 13% 수준으로, 종양 관련 대식세포(TAM)가 면역 억제와 항암제 저항성을 유도하는 것으로 파악되었습니다.
-- CCR2 억제제와 FOLFIRINOX 병용 요법, CD40 작용제와 항암 치료의 병용은 초기 임상시험에서 고무적인 반응률을 나타냈습니다.
-- 대사 표적 치료는 T세포의 면역 억제를 해제하고 gemcitabine(젬시타빈) 감수성을 회복시키는 것을 목표로 하나 현재는 대부분 전임상 단계입니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43076183/) · [DOI](https://doi.org/10.1002/jcb.70143) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43076183)</small>
-
----
-<a id="doi-10.20944-preprints202611.2284.v1"></a>
-#### [췌장암의 영양 및 운동 중재: 기전, 임상적 근거 및 치료적 시사점](https://europepmc.org/article/PPR/PPR1375793)
-<small>Nutritional and Exercise Interventions in Pancreatic Cancer: Mechanisms, Clinical Evidence, and Therapeutic Implications</small>
-
-`프리프린트` `종설` `지지요법·삶의질` `치료 전반` · 2026-11-23 · Europe PMC (preprint) · Preprints.org · 중요도 0.65
-
-본 연구는 췌장암 환자에서 영양 및 운동 치료의 임상적 근거와 효과를 정리한 서술적 문헌고찰입니다. 췌장암 환자는 영양불량, 췌장 외분비 기능부전(PEI), 근감소증, 암 악액질을 흔히 겪어 치료 내약성이 저하됩니다. 조기 영양 평가, 췌장 효소 대체 요법(PERT), 신체 운동은 환자의 신체 기능과 치료 내약성을 개선하는 유용한 전략입니다. 영양과 운동, 심리적 지원을 결합한 다중모드 사전재활(prehabilitation)은 단일 중재보다 더 큰 이점을 제공할 수 있습니다.
-
-- 췌장 외분비 기능부전 환자에 대한 췌장 효소 대체 요법(PERT)과 맞춤형 영양 상담은 필수적인 지지요법입니다.
-- 오메가-3 보충제는 환자의 체중, 골격근량, 삶의 질 유지에 도움을 줄 수 있으나 생존율 향상 여부는 아직 불확실합니다.
-- 선행보조항암치료 및 전신 항암 치료 중 수행하는 운동은 우수한 안전성과 함께 신체 기능 및 치료 내약성을 높여줍니다.
-- 영양 최적화, 운동, 심리 지원을 통합한 다중모드 사전재활 접근법이 유망한 치료 전략으로 제시됩니다.
-
-<small>[원문](https://europepmc.org/article/PPR/PPR1375793) · [DOI](https://doi.org/10.20944/preprints202611.2284.v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.20944/preprints202611.2284.v1)</small>
-
----
-<a id="pmid-43068982"></a>
-#### [설포라판에 의한 TCF7L1-TLE3 복합체 억제로 TFRC 전사 해제 및 페롭토시스를 통한 췌장암 항암제 내성 극복](https://pubmed.ncbi.nlm.nih.gov/43068982/)
-<small>Disruption of the TCF7L1-TLE3 Complex by Sulforaphane De-Represses TFRC Transcription to Overcome Chemoresistance Through Ferroptosis in Pancreatic Cancer</small>
-
-`논문` `전임상` `신약·치료제` `기초연구` `치료 전반` · 2026-11-22 · PubMed · Adv Sci (Weinh) · 중요도 0.64
-
-본 연구는 췌장암 세포 및 환자 유래 오가노이드(PDO), 세포외이식(PDX) 모델에서 세포사멸의 일종인 페롭토시스(Ferroptosis) 조절 기전을 규명한 전임상 연구입니다. 연구진은 TCF7L1 단백질이 철분 수용체 유전자인 TFRC의 전사를 억제하는 핵심 인자임을 발견했습니다. 십자화과 채소 성분인 설포라판(sulforaphane, SFN)이 TCF7L1에 직접 결합하여 전사 억제를 해제하고 세포 내 철분 과부하를 일으켜 페롭토시스를 유도함을 확인했습니다. 또한 설포라판 치료는 gemcitabine(젬시타빈)에 대한 감수성을 높이고 획득 내성을 극복하는 데 기여했습니다.
-
-- TCF7L1 단백질이 췌장암 세포에서 페롭토시스를 억제하는 TFRC 유전자의 전사 억제자임을 최초로 규명했습니다.
-- 설포라판(SFN)이 TCF7L1 복합체를 교란하여 TFRC 발현을 늘리고 췌장암 세포의 페롭토시스를 유발했습니다.
-- 설포라판과 젬시타빈을 함께 사용했을 때 항암제 내성을 극복하고 종양 억제 효과가 증대되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43068982/) · [DOI](https://doi.org/10.1002/advs.78876) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13789740/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43068982)</small>
-
----
-<a id="pmid-43076698"></a>
-#### [메트포르민 유래 탄소점을 활용한 췌장관선암 치료용 젬시타빈 전달 효율 개선](https://pubmed.ncbi.nlm.nih.gov/43076698/)
-<small>Enhanced gemcitabine delivery via metformin-derived carbon dots for pancreatic ductal adenocarcinoma therapy</small>
-
-`논문` `전임상` `신약·치료제` `치료 전반` `기초연구` · 2026-11-24 · PubMed · Biomater Sci · 중요도 0.64
-
-본 연구는 췌장관선암(PDAC) 치료를 위해 당뇨병 약제인 메트포르민(MET) 기반의 탄소점(MetCDs)을 전달체로 활용하여 젬시타빈(GEM)의 항암 효과를 극대화하는 전임상 연구입니다. MetCDs는 암세포 성장선호 물질과 유사한 구조와 표면 전위를 가져 정상 췌장 세포보다 췌장암 세포에 선택적으로 높게 축적됩니다. 세포 실험 분석 결과, MetCDs에 젬시타빈을 결합한 전달체는 정상 세포에 대한 오프타겟 독성을 줄이면서 암세포에 대한 치료 효과를 대폭 개선했습니다. 이는 젬시타빈의 치료 범위를 넓히고 항암제 내성을 극복할 수 있는 새로운 나노 플랫폼 가능성을 보여줍니다.
-
-- 메트포르민 유래 탄소점(MetCDs)을 개발하여 젬시타빈(GEM)의 전달 효율성을 높였습니다.
-- 정상 췌장관 세포 대비 췌장암 세포에 약물이 선택적이고 훨씬 높게 축적됨을 세포 수준에서 확인했습니다.
-- 젬시타빈의 부작용을 줄이고 치료 효과(치료 지수)를 대폭 향상시키는 전임상 연구 결과입니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43076698/) · [DOI](https://doi.org/10.1039/d6bm01301e) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43076698)</small>
-
----
-<a id="pmid-43073365"></a>
-#### [조기 췌장암 진단을 목표로 하는 다중 분석 혈액 검사](https://pubmed.ncbi.nlm.nih.gov/43073365/)
-<small>A multi-analyte blood test takes aim at early pancreatic cancer</small>
-
-`논문` `종설` `진단·조기발견` `치료 전반` · 2026-11-23 · PubMed · Nat Rev Clin Oncol · 중요도 0.62
-
-본 보고는 조기 췌장암 진단을 목표로 하는 다중 분석 혈액 검사에 대해 소개합니다. 상세한 혈액 검사 수치 및 진단 성과는 제공된 텍스트에 제시되지 않았습니다. 구체적인 연구 결과는 초록에 명시되지 않았습니다.
-
-- 조기 췌장암 진단을 목적으로 하는 다중 분석 혈액 검사에 관한 논문입니다.
-- 구체적인 진단 정확도 및 환자 연구 수치는 초록에 명시되지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43073365/) · [DOI](https://doi.org/10.1038/s41571-026-01235-x) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43073365)</small>
-
----
-<a id="pmid-43074610"></a>
-#### [대식세포 재교육과 종양 세포외 기질의 기계적 리모델링 결합을 통한 췌장암 면역치료 효과 향상](https://pubmed.ncbi.nlm.nih.gov/43074610/)
-<small>Coupling Macrophage Reeducation With Mechanical Remodeling of the Tumor Extracellular Matrix to Enhance Pancreatic Cancer Immunotherapy</small>
-
-`논문` `전임상` `신약·치료제` `치료 전반` `기초연구` · 2026-11-23 · PubMed · Adv Mater · 중요도 0.60
-
-췌장암의 면역 장벽과 물리적 장벽을 동시에 극복하기 위해 resiquimod(레시퀴모드) 기반 중합체 결합체(mPDPC-RS)를 개발한 전임상 연구입니다. mPDPC-RS는 종양 관련 대식세포(TAM)에 선택적으로 작용하여 항종양 특성으로 재교육합니다. 또한 종양 내부의 간질액 압력과 강도를 낮추어 CD8+ T 세포의 침윤을 촉진합니다. 생쥐 췌장암 모델에서 종양 성장을 크게 억제하고 생존 기간을 늘렸습니다.
-
-- mPDPC-RS는 종양 관련 대식세포(TAM)에 우선 축적되어 항종양 표현형으로 재교육합니다.
-- 종양 내 간질액 압력과 강도를 감소시켜 CD8+ T 세포 침윤을 촉진합니다.
-- 생쥐 췌장암 모델에서 현저한 종양 억제 및 생존 기간 연장 효과를 확인했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43074610/) · [DOI](https://doi.org/10.1002/adma.75802) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43074610)</small>
-
----
-<a id="pmid-43071008"></a>
-#### [췌장암 환자에서 C-반응성 단백질/알부민 비율(CAR)의 동적 분석](https://pubmed.ncbi.nlm.nih.gov/43071008/)
-<small>Dynamic analysis of C-reactive protein/albumin ratio in pancreatic cancer</small>
-
-`논문` `관찰연구` `치료 전반` `진단·조기발견` · 2026-11-23 · PubMed · Med Oncol · 중요도 0.73
-
-절제 불가능 또는 재발성 췌장암 환자를 대상으로 나노리포좀 이리노테칸+플루오로유라실+폴리닉산(NFF) 치료 중 C-반응성 단백질/알부민 비율(CAR)의 변화가 예후 예측에 미치는 영향을 관찰했습니다. NAPOLEON-2 관찰 연구에 참여한 환자 150명의 데이터를 바탕으로 치료 시작 시점 및 치료 중 최소 CAR 수치를 분석했습니다. 연구 결과, 치료 중 CAR 수치가 치료 시작 시점 대비 절반 미만으로 감소한 환자군이 그렇지 않은 환자군에 비해 전체 생존기간(OS)이 유의하게 길었습니다. 이는 치료 과정 중 CAR 수치의 동적 변화 모니터링이 췌장암 치료 반응과 예후를 예측하는 임상적 바이오마커로 활용될 수 있음을 보여줍니다.
-
-- NFF 치료를 받은 절제 불가능 또는 재발성 췌장암 환자 150명의 CAR 수치 변화를 분석했습니다.
-- 치료 시작 시점 수치인 CAR(1)과 치료 중 최소 수치인 CAR(min)이 모두 0.54 미만인 그룹이 0.54 이상인 그룹보다 전체 생존기간이 유의하게 우수했습니다.
-- 치료 중 최소 CAR 비율(CAR(min)/CAR(1))이 0.5 미만으로 감소한 환자군이 0.5 이상인 환자군보다 전체 생존기간이 유의하게 우수했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43071008/) · [DOI](https://doi.org/10.1007/s12032-026-03558-2) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43071008)</small>
-
----
-<a id="pmid-43072574"></a>
-#### [췌장성 지방층염의 임상적 특징 및 병태생리](https://pubmed.ncbi.nlm.nih.gov/43072574/)
-<small>Pancreatic Panniculitis</small>
-
-`논문` `종설` `진단·조기발견` `치료 전반` `기초연구` · 2026-11-23 · PubMed · Clin Dermatol · 중요도 0.72
-
-췌장성 지방층염(Pancreatic Panniculitis, PP)은 췌장 질환과 연관되어 피하 지방 괴사를 일으키는 희귀 염증성 질환입니다. 환자의 약 절반은 급성 또는 만성 췌장염을 동반하며, 나머지 절반은 췌장 종양 등과 연관된 부종양 증후군(paraneoplastic phenomenon)으로 나타납니다. 주로 하부 다리에 경계가 불분명한 홍반성 결절이 생기며 궤양을 형성하여 기름진 물질이 배출되기도 합니다. 치료는 원인이 되는 췌장 질환을 교정하는 데 집중되며 octreotide(옥트레오타이드)나 tetracycline(테트라사이클린) 등이 사용될 수 있습니다.
-
-- 췌장성 지방층염은 췌장염 및 췌장 종양 환자에게서 발병할 수 있으며, 피부 증상이 췌장 질환의 첫 번째 징후일 수 있습니다.
-- 병인 원인으로 췌장 효소가 혈관 외로 누출되어 피하 지방을 손상시키는 기전이 제시되고 있습니다.
-- 원인 질환이 췌장 종양인 경우 췌장염인 경우에 비해 예후가 더 나쁜 경향이 있습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43072574/) · [DOI](https://doi.org/10.1016/j.clindermatol.2026.11.041) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43072574)</small>
-
----
-<a id="pmid-43071207"></a>
-#### [췌장관선암종에서 파이롭토시스의 분자 기전, 이중적 효과 및 치료적 적용](https://pubmed.ncbi.nlm.nih.gov/43071207/)
-<small>Molecular mechanisms, dual effects, and therapeutic translation of pyroptosis in pancreatic ductal adenocarcinoma</small>
-
-`논문` `종설` `기초연구` `치료 전반` · 2026-11-23 · PubMed · Apoptosis · 중요도 0.69
-
-췌장관선암종(PDAC)에서 세포사멸의 일종인 파이롭토시스(pyroptosis)의 분자 기전과 치료적 가능성을 종합적으로 분석한 종설 연구입니다. 파이롭토시스는 세포막 구멍 형성으로 발생하는 세포사멸 형태로, 종양 미세환경(TME) 및 가스더민(GSDM) 경로에 따라 종양 억제와 종양 촉진이라는 이중적 효과를 나타냅니다. 본 연구는 항암제 재프로그래밍, 천연 생활성 화합물, 나노 전달 시스템, 에너지 기반 치료 등 파이롭토시스를 조절하는 다양한 치료적 접근법을 논의합니다. 이러한 기전 분석은 췌장암 치료 반응을 개선하기 위한 새로운 정밀 치료 전략 수립에 기여할 수 있습니다.
-
-- 파이롭토시스는 가스더민(GSDM) 단백질에 의한 세포막 용해성 조절 세포사멸 기전입니다.
-- 세포 환경 및 관련 경로에 따라 종양 억제 또는 종양 촉진 효과의 이중성을 가집니다.
-- 항암제 재프로그래밍, 나노 전달 체계, 바이오마커 기반 전략 등 임상적 적용 방안을 제시했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43071207/) · [DOI](https://doi.org/10.1007/s10495-026-02468-y) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43071207)</small>
-
----
-<a id="pmid-43072832"></a>
-#### [선별되지 않은 이스라엘 췌장관선암 환자 군에서의 생식세포 ATM 병원성 변이 유병률](https://pubmed.ncbi.nlm.nih.gov/43072832/)
-<small>Prevalence of germline ATM pathogenic variants in an unselected Israeli pancreatic ductal adenocarcinoma patient cohort</small>
-
-`논문` `관찰연구` `진단·조기발견` `기초연구` `치료 전반` · 2026-11-23 · PubMed · J Med Genet · 중요도 0.67
-
-본 연구는 이스라엘의 선별되지 않은 췌장관선암(PDAC) 환자군을 대상으로 생식세포 ATM(Ataxia Telangiectasia Mutated) 유전자 병원성 변이의 유병률을 평가했습니다. 구체적인 환자 수 및 유병률 수치는 초록 전문이 제공되지 않아 초록에 명시되지 않았습니다. 췌장암 환자의 유전적 원인 파악 및 유전자 검사 범위를 이해하는 데 기초 자료를 제공합니다.
-
-- 이스라엘 췌장관선암 환자군에서 생식세포 ATM 유전자 병원성 변이 유병률을 확인하고자 했습니다.
-- 상세 수치 및 연구 결과는 논문 초록 전문에 명시되지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43072832/) · [DOI](https://doi.org/10.1136/jmg-2026-111807) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43072832)</small>
-
----
-<a id="pmid-43068592"></a>
-#### [광역학 치료가 췌장암 세포의 세포사멸을 유도하고 면역관문 전사체 발현을 감소시킴](https://pubmed.ncbi.nlm.nih.gov/43068592/)
-<small>Photodynamic therapy induces apoptosis and downregulates immune checkpoint transcripts in pancreatic cancer cells</small>
-
-`논문` `전임상` `기초연구` `치료 전반` `신약·치료제` `수술` · 2026-11-20 · PubMed · Biochem Biophys Res Commun · 중요도 0.64
-
-췌장암 세포주에서 아연 프탈로시아닌(ZnPc)을 활용한 광역학 치료(PDT)의 효과를 평가한 기초 전임상 연구입니다. ZnPc-PDT는 빛 조사 조건에서 췌장암 세포의 아포토시스(apoptosis, 세포사멸)를 효과적으로 유도했습니다. 또한 주요 면역관문(immune checkpoint) 유전자인 CD47, CTLA-4, PD-L1의 전사체 발현을 유의미하게 줄였습니다. 본 연구는 향후 광역학 치료와 면역항암제 병용 치료법의 가능성을 세포 수준에서 제시합니다.
-
-- ZnPc-PDT는 췌장암 세포주 MIA PaCa-2와 PANC-1에서 각각 IC50 0.784 μg/mL 및 0.09 μg/mL의 세포 독성을 보였습니다.
-- 치료 후 두 세포주 모두에서 세포사멸 촉진 유전자(BAX) 전사체는 증가하고 억제 유전자(BCL2) 전사체는 감소했습니다.
-- ZnPc-PDT 치료는 두 췌장암 세포주 모두에서 CD47, CTLA-4, PD-L1 면역관문 유전자의 전사체 수준을 유의미하게 하향 조절했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43068592/) · [DOI](https://doi.org/10.1016/j.bbrc.2026.154926) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43068592)</small>
-
----
-<a id="pmid-43070308"></a>
-#### [췌장관선암에서 KCa3.1 채널 표적화를 통한 질환 진행 억제](https://pubmed.ncbi.nlm.nih.gov/43070308/)
-<small>Targeting KCa3.1 channels in pancreatic ductal adenocarcinoma impairs disease progression</small>
-
-`논문` `전임상` `기초연구` `신약·치료제` `치료 전반` · 2026-11-23 · PubMed · JCI Insight · 중요도 0.64
-
-췌장관선암(PDAC)에서 칼슘 활성화 칼륨 채널인 KCa3.1의 발현 증가가 환자의 낮은 생존율과 연관됨을 확인했습니다. 연구진은 마우스 모델 및 세포 실험을 통해 KCa3.1 억제제인 TRAM-34 및 maurotoxin의 단독 또는 gemcitabine(젬시타빈)과의 병용 치료 효과를 평가했습니다. 연구 결과 KCa3.1 억제는 종양 성장을 줄이고 gemcitabine으로 유발된 섬유화를 완화시켰으며 암세포 사멸을 유도했습니다.
-
-- KCa3.1 채널 발현 증가가 췌장관선암 환자의 불량한 전체 생존기간(OS)과 관련이 있었습니다.
-- 동물 실험에서 KCa3.1 억제와 gemcitabine 병용 투여 시 종양 성장이 감소하고 섬유화가 완화되었습니다.
-- maurotoxin이 TRAM-34에 비해 종양 세포 사멸 유도 및 침습 억제 효과에서 더 우수한 성능을 보였습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43070308/) · [DOI](https://doi.org/10.1172/jci.insight.196385) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43070308)</small>
-
----
-<a id="pmid-43072872"></a>
-#### [췌장암 환자의 수술 전 담도 배액술: 플라스틱 스텐트와 금속 스텐트 모두 적절합니다](https://pubmed.ncbi.nlm.nih.gov/43072872/)
-<small>Preoperative biliary drainage in pancreatic cancer: either plastic or metal stent will do</small>
-
-`논문` `종설` `수술` `치료 전반` `지지요법·삶의질` · 2026-12-01 · PubMed · Gastrointest Endosc · 중요도 0.62
-
-본 논문은 췌장암 환자의 수술 전 담도 배액술(preoperative biliary drainage) 시 플라스틱 스텐트(plastic stent)와 금속 스텐트(metal stent)의 활용을 다룬 사설(Editorial)입니다. 수술 전 황달 완화를 위한 담도 감압 시 두 스텐트 모두 선택 가능하다는 점을 언급하고 있습니다. 세부적인 환자 수치나 구체적인 연구 결과는 초록에 명시되지 않았습니다.
-
-- 췌장암 수술 전 담도 배액술에서 플라스틱 스텐트와 금속 스텐트가 모두 적절한 선택지임을 다룬 사설입니다.
-- 세부 환자 수치 및 구체적인 연구 결과는 원문 초록에 명시되지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43072872/) · [DOI](https://doi.org/10.1016/j.gie.2026.06.072) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43072872)</small>
-
----
-<a id="pmid-43071648"></a>
-#### [전이성 췌장암을 치료하는 새로운 약물군](https://pubmed.ncbi.nlm.nih.gov/43071648/)
-<small>New drug class treats metastatic pancreatic cancer</small>
-
-`논문` `기타` `신약·치료제` `치료 전반` · 2026-11-19 · PubMed · Am J Nurs · 중요도 0.60
-
-본 문헌은 전이성 췌장암 치료를 위한 새로운 약물군에 관한 저널 기사입니다. 해당 약물의 구체적인 작용 기전 및 임상 효과 수치는 제공된 텍스트에 명시되지 않았습니다. 세부 연구 결과 및 대상 환자 정보는 초록에 명시되지 않았습니다.
-
-- 전이성 췌장암 치료 분야의 새로운 약물군에 관한 보고입니다.
-- 구체적인 약물명, 반응률 및 생존기간 등의 수치는 초록에 명시되지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43071648/) · [DOI](https://doi.org/10.1097/AJN.0000000000000415) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43071648)</small>
-
----
-<a id="pmid-43069727"></a>
-#### [췌장 신경내분비종양에 대한 내시경 초음파 유도하 고주파 절제술](https://pubmed.ncbi.nlm.nih.gov/43069727/)
-<small>[Endoscopic ultrasound-guided radiofrequency ablation for pancreatic neuroendocrine tumors]</small>
-
-`논문` `증례` `치료 전반` `수술` `진단·조기발견` `지지요법·삶의질` `신경내분비종양` · 2026-11-23 · PubMed · Lakartidningen · 중요도 0.56
-
-이 논문은 췌장 신경내분비종양(pancreatic neuroendocrine tumors), 특히 인슐린종(insulinoma) 환자를 대상으로 한 내시경 초음파 유도하 고주파 절제술(EUS-RFA)의 초기 임상 경험을 보고합니다. 스웨덴의 3차 병원에서 증상이 있는 인슐린종 환자 3명을 대상으로 시술을 진행했습니다. 모든 환자에서 시술이 성공적이었고 주요 합병증 없이 저혈당 증상이 소실되었습니다. 추적 검사에서 잔존 종양 활성도는 관찰되지 않았습니다.
-
-- 증상이 있는 인슐린종 환자 3명을 대상으로 EUS-RFA를 성공적으로 시행했습니다.
-- 모든 환자에서 시술 시간이 짧았고 최소한의 수술 후 관리만 필요했으며 주요 합병증은 없었습니다.
-- 모든 사례에서 저혈당 증상이 소실되었고 추적 영상 검사에서 잔존 종양 활성도가 보이지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43069727/) · [DOI](https://doi.org/10.65868/IKFA2132) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43069727)</small>
-
----
-<a id="nct-nct07277413"></a>
-#### [MTAP 결손 진행성 고형암 환자를 대상으로 한 IDE892 단독 및 병용 요법 임상 1상 연구](https://clinicaltrials.gov/study/NCT07277413)
-<small>A Study of IDE892 as Monotherapy and Combination in MTAP-deleted Advanced Solid Tumors</small>
-
-`임상시험` `1상` `신약·치료제` `치료 전반` `진단·조기발견` · 2025-12-11 · ClinicalTrials.gov · IDEAYA Biosciences · 중요도 0.89
-
-**NCT07277413** · 1상 · 모집 중 · 국내 3곳 · [참여 조건·기관 보기](../../_generated/trials/NCT07277413.md)
-
-이 연구는 메틸티오아데노신 포스포릴라아제(MTAP) 결손이 있는 진행성 고형암(췌장암 포함) 환자를 대상으로 IDE892 단독 요법 및 IDE397과의 병용 요법의 안전성, 약동학(PK) 및 유효성을 평가하는 1상 임상시험입니다. 이전 표준 치료 후 암이 진행된 환자들을 대상으로 치료 효과를 확인합니다. 병용 치료에 사용되는 IDE397은 메티오닌 아데노실트랜스퍼라아제 2A(MAT2A) 저해제로, MTAP 결손 암세포의 특이적 취약점을 공격하도록 설계되었습니다. 본 임상시험은 총 570명의 환자를 목표로 하며 국내 3개 기관에서도 진료 및 참여가 가능합니다.
-
-- MTAP 결손이 확인된 진행성 또는 전이성 췌장암 등 고형암 환자 570명을 대상으로 진행됩니다.
-- 표적 치료제인 IDE892 단독 투여 및 MAT2A 저해제 IDE397과의 병용 투여 안전성과 반응을 평가합니다.
-- 진행성/전이성 단계에서 1~3차 이전 항암 치료를 받은 경험이 있는 환자가 대상입니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07277413) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07277413)</small>
 
 ---

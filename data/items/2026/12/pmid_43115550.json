@@ -1,0 +1,60 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is associated with high incidence thrombosis, but biomarkers linking tumor hypercoagulability remain incompletely defined. Here, we investigated an extracellular vesicle (EV)-based hypoxia-coagulation signature and a candidate EV pathway associated with thrombogenic PDAC. Using prospectively characterized PDAC cohorts, we integrated circulating EV cargo profiling with tissue factor activity, coagulation indices, and immune-platelet activation phenotypes. Hypercoagulable PDAC was characterized by increased circulating EV miR-378h, elevated tissue factor activity and D-dimer, and enhanced myeloid-platelet activation compared with normocoagulable disease. Hypoxia-reoxygenation increased miR-378h abundance in PDAC cells and their EVs. EV-associated miR-378h suppressed ZBTB40 and ING5, increased tissue factor expression, and enhanced factor Xa generation and procoagulant activity. In PDAC mouse models with thrombosis provocation, miR-378h silencing reduced tumoral and circulating tissue factor activity, attenuated immunothrombotic activation, and improved survival. These findings define an EV miR-378h-high/ZBTB40-ING5-low/TF-high signature associated with hypercoagulability in PDAC and identify the miR-378h-ZBTB40/ING5-TF pathway as a candidate therapeutic axis. Further prospective validation is warranted to determine its utility for predicting venous thromboembolism and guiding thromboprophylaxis in PDAC patients.",
+ "authors": [
+  "Ma R",
+  "Cui D",
+  "Wang C",
+  "Tan X",
+  "Hu Y"
+ ],
+ "categories": [
+  "basic",
+  "drug",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-02",
+ "history": [
+  {
+   "date": "2026-12-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43115550",
+ "importance": 0.64,
+ "key_points_ko": [
+  "과응고 상태의 췌관선암은 순환하는 EV miR-378h 증가와 높은 조직 인자(tissue factor) 활성을 보였습니다.",
+  "EV 연관 miR-378h는 ZBTB40과 ING5를 억제하여 조직 인자 발현과 응고 촉진 활성을 증가시켰습니다.",
+  "혈전 유발 췌관선암 마우스 모델에서 miR-378h 억제는 면역혈전 활성을 완화하고 생존율을 개선했습니다."
+ ],
+ "last_updated": "2026-12-02",
+ "links": {
+  "doi": "10.1002/btm2.70200",
+  "nct": [],
+  "pmcid": "PMC13817254",
+  "pmid": "43115550"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-29",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Bioeng Transl Med",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43115550/"
+ },
+ "summary_ko": "췌관선암(PDAC) 환자를 대상으로 세포외 소포체(EV) 기반의 저산소-응고 시그니처와 혈전 발생 위험의 연관성을 조사했습니다. 연구 결과, 과응고 상태의 췌관선암은 순환하는 EV miR-378h 증가, 조직 인자(tissue factor) 활성 및 D-dimer 상승 등을 특징으로 보였습니다. 저산소 상태는 암세포와 EV에서 miR-378h의 양을 증가시켰으며, 이는 조직 인자 발현을 높이고 응고 활성을 강화했습니다. 쥐 모델 실험에서 miR-378h를 억제했을 때 조직 인자 활성이 줄어들고 생존 기간이 향상되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Extracellular vesicle hypoxia-coagulation signature is associated with thrombotic risk in pancreatic ductal adenocarcinoma",
+ "title_ko": "췌관선암에서 세포외 소포체 저산소-응고 시그니처와 혈전 위험의 연관성",
+ "trial": null,
+ "type": "paper"
+}

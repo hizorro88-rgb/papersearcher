@@ -1,0 +1,60 @@
+{
+ "abstract": "We present a case of locally advanced pancreatic ductal adenocarcinoma following multi-modality treatment failure, where histotripsy was used as a salvage therapy that was followed by durable disease control. Locally advanced pancreatic ductal adenocarcinoma that progresses despite systemic chemotherapy and radiation carries a poor prognosis and few locoregional treatment options, particularly once cumulative radiation dose to adjacent structures inhibits further irradiation. Histotripsy is a non-thermal, non-ionizing focused-ultrasound technique that mechanically ablates tissue through acoustic cavitation, without ionizing dose, heat, or surgical access. In this case, the patient is a 49-year-old male with locally advanced, unresectable pancreatic ductal adenocarcinoma whose disease progressed through multiple lines of systemic therapy, two courses of radiation including ablative SBRT, and irreversible electroporation which was complicated by life-threatening hemorrhage. He underwent histotripsy as a salvage locoregional therapy, performed in an outpatient setting with prompt resumption of anticoagulation and systemic therapy. Following histotripsy and resumption of chemotherapy, serial imaging showed declining metabolic activity and regression of the histotripsy treatment zone with no new mass at the treated site, and durable local control at 16 months. This case illustrates the feasibility and tolerability of histotripsy as a salvage therapy in multi-modality treatment failure and supports further prospective investigation. To our knowledge, this is one of the first reported uses of histotripsy as a salvage therapy for pancreatic ductal adenocarcinoma after multi-modality treatment failure.",
+ "authors": [
+  "Burns K",
+  "Rudnick P"
+ ],
+ "categories": [
+  "treatment",
+  "surgery",
+  "drug"
+ ],
+ "entities": [
+  "sbrt"
+ ],
+ "evidence": "case",
+ "first_seen": "2026-12-02",
+ "history": [
+  {
+   "date": "2026-12-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43121459",
+ "importance": 0.57,
+ "key_points_ko": [
+  "49세 남성 국소 진행성 췌장관선암 환자가 여러 치료 실패 후 히스토트립시(histotripsy) 구제 치료를 받았습니다.",
+  "히스토트립시는 열이나 방사선 없이 음향 캐비테이션(acoustic cavitation)을 이용해 기계적으로 조직을 파괴하는 비침습적 초음파 기술입니다.",
+  "치료 후 연속 영상 검사에서 대사 활동 감소와 치료 구역의 퇴축이 확인되었으며 16개월 동안 지속적인 국소 조절을 보였습니다."
+ ],
+ "last_updated": "2026-12-02",
+ "links": {
+  "doi": "10.3389/fonc.2026.1994649",
+  "nct": [],
+  "pmcid": "PMC13820349",
+  "pmid": "43121459"
+ },
+ "pub_types": [
+  "Case Reports",
+  "Journal Article"
+ ],
+ "published_at": "2026-11-17",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43121459/"
+ },
+ "summary_ko": "본 연구는 여러 치료에 실패한 국소 진행성 췌장관선암(pancreatic ductal adenocarcinoma) 환자에게 히스토트립시(histotripsy)를 구제 치료(salvage therapy)로 적용하여 지속적인 질병 조절을 얻은 증례를 보고합니다. 환자는 전신 항암치료와 방사선 치료 등이 진행된 49세 남성이며, 비침습적 집속초음파(focused-ultrasound) 기술인 히스토트립시로 치료받았습니다. 치료 후 외래에서 항응고 요법과 전신 항암치료를 재개했으며, 16개월 동안 치료 부위에 새로운 종괴 없이 지속적인 국소 조절을 보였습니다. 이는 다중 치료 실패 후 췌장암에 대한 구제 치료로서 히스토트립시의 가능성과 내인성을 보여줍니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Histotripsy as salvage locoregional therapy for locally advanced, previously unresectable pancreatic adenocarcinoma following multi-modality treatment failure: case report",
+ "title_ko": "다양한 복합 치료 실패 후 국소 진행성 절제 불가능 췌장관선암에 대한 구제 국소 지역 치료로서의 히스토트립시: 증례 보고",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,63 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) remains difficult to treat because of late diagnosis, desmoplasia, and multiple mechanisms of therapeutic resistance. Extracellular vesicle (EV)-associated microRNAs (miRNAs) have been implicated in communication between PDAC cells and stromal or immune populations. This mini review critically distinguishes three levels of evidence: functional delivery of EV-associated miRNAs to recipient cells, associations between vesicle-associated miRNAs and clinical phenotypes, and non-vesicular or intracellular miRNA observations that provide contextual but not direct evidence of EV-mediated effects. Mechanistic studies implicate stromal miR-21 and miR-106b, tumour-associated miR-155 and miR-210, hypoxia-associated miR-301a and miR-30b-5p, and miR-212-3p in tumour-microenvironment interactions or treatment-related phenotypes, although the strength of causal transfer evidence varies. Plasma, serum and salivary EV-miRNA signatures are being explored for liquid biopsy, but they require prospective validation. Engineered EV-mediated siRNA delivery has reached early clinical evaluation in PDAC; this must not be conflated with clinical validation of EV-based miRNA therapeutics. We integrate mechanistic, biomarker and delivery evidence, emphasizing EV nomenclature, functional-transfer controls, and translational limitations.",
+ "authors": [
+  "Ang KP",
+  "Ngu ICC",
+  "Lai HIAM",
+  "Burgess K",
+  "Wong WF",
+  "Looi CY"
+ ],
+ "categories": [
+  "basic",
+  "treatment",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-02",
+ "history": [
+  {
+   "date": "2026-12-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43115846",
+ "importance": 0.66,
+ "key_points_ko": [
+  "세포외 소포체 연관 miRNA는 췌관선암(PDAC) 세포와 기질 또는 면역 세포 간의 소통에 관여합니다.",
+  "기전 연구에서는 miR-21, miR-106b, miR-155, miR-210, miR-301a, miR-30b-5p, miR-212-3p 등이 종양 미세환경 상호작용과 연관되어 있음을 시사합니다.",
+  "혈장, 혈청, 타액의 세포외 소포체 miRNA 서명은 액체 생검으로 연구 중이나 전향적 검증이 필요합니다.",
+  "세포외 소포체를 매개로 한 siRNA 전달은 초기 임상 평가에 도달했습니다."
+ ],
+ "last_updated": "2026-12-02",
+ "links": {
+  "doi": "10.3389/fonc.2026.1969651",
+  "nct": [],
+  "pmcid": "PMC13817676",
+  "pmid": "43115846"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-11-16",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43115846/"
+ },
+ "summary_ko": "이 문헌은 췌관선암(PDAC)에서 세포외 소포체(EV) 연관 마이크로RNA(miRNA)의 역할과 치료 저항성 및 중개 전망을 검토한 리뷰 논문입니다. 세포외 소포체 연관 miRNA가 세포 간 소통과 종양 미세환경에 관여하는 기전을 분석했습니다. 혈장, 혈청, 타액의 세포외 소포체 miRNA 서명이 액체 생검(liquid biopsy) 분야에서 연구되고 있음을 다루었습니다. 또한, 세포외 소포체를 이용한 간섭 RNA(siRNA) 전달이 초기 임상 평가 단계에 도달했음을 설명합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Extracellular vesicle-associated microRNAs in pancreatic cancer: therapeutic resistance and translational prospects",
+ "title_ko": "췌장암의 세포외 소포체 연관 마이크로RNA: 치료 저항성 및 중개 전망",
+ "trial": null,
+ "type": "paper"
+}

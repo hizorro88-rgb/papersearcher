@@ -5,29 +5,6 @@
    "llm": {
     "attempted": 120,
     "cache_read_tokens": 0,
-    "errors": [
-     "nct:NCT07490301: ReadTimeout: The read operation timed out"
-    ],
-    "failed": 1,
-    "input_tokens": 210059,
-    "model": "gemini-3.5-flash-lite",
-    "models_used": {
-     "gemini-3.5-flash-lite": 118,
-     "gemini-3.8-flash": 1
-    },
-    "output_tokens": 83996,
-    "provider": "gemini",
-    "succeeded": 119
-   },
-   "new": 0,
-   "total": 434,
-   "updated": 0
-  },
-  {
-   "date": "2026-10-07",
-   "llm": {
-    "attempted": 120,
-    "cache_read_tokens": 0,
     "errors": [],
     "failed": 0,
     "input_tokens": 212502,
@@ -1547,24 +1524,44 @@
    "new": 20,
    "total": 1576,
    "updated": 4
+  },
+  {
+   "date": "2026-12-02",
+   "llm": {
+    "attempted": 58,
+    "cache_read_tokens": 0,
+    "errors": [],
+    "failed": 0,
+    "input_tokens": 128094,
+    "model": "gemini-3.5-flash-lite",
+    "models_used": {
+     "gemini-3.5-flash-lite": 58
+    },
+    "output_tokens": 41645,
+    "provider": "gemini",
+    "succeeded": 58
+   },
+   "new": 37,
+   "total": 1613,
+   "updated": 4
   }
  ],
  "sources": {
   "clinicaltrials": {
-   "at": "2026-12-01T09:39:27+00:00",
-   "count": 13,
+   "at": "2026-12-02T16:31:29+00:00",
+   "count": 39,
    "error": null,
    "ok": true
   },
   "europepmc": {
-   "at": "2026-12-01T09:39:28+00:00",
-   "count": 1,
+   "at": "2026-12-02T16:31:49+00:00",
+   "count": 3,
    "error": null,
    "ok": true
   },
   "pubmed": {
-   "at": "2026-12-01T09:39:27+00:00",
-   "count": 43,
+   "at": "2026-12-02T16:31:29+00:00",
+   "count": 54,
    "error": null,
    "ok": true
   }

@@ -1,0 +1,60 @@
+{
+ "abstract": "BACKGROUND: To characterize the clinical features of solid pseudopapillary neoplasm of the pancreas (SPN) in pediatric patients.\nMETHODS: Clinical data from five pediatric patients diagnosed with pancreatic SPN and treated at Shanxi Children's Hospital between January 1, 2018, and July 1, 2025, were retrospectively reviewed. Data included clinical presentation, imaging findings, surgical management, postoperative complications, and outcomes. Relevant literature was also reviewed.\nRESULTS: Of the five patients, three were female and two were male (age range: 9-13 years). Three were identified incidentally, two presented with a 2-day history of abdominal pain and vomiting. No patient had jaundice. Preoperative neuron-specific enolase was elevated in two patients; all other markers were normal. Tumors were located in the pancreatic head (n = 2), pancreatic neck (n = 1), and body and tail (n = 2). Contrast-enhanced computed tomography demonstrated the \"floating cloud sign\" in two cases and calcification in two cases. Magnetic resonance imaging (MRI) was performed in three patients and showed heterogeneous mixed-signal mass lesions in all, without bile duct or main pancreatic duct involvement. One patient had MRI findings of portal hypertension. Tumor enucleation was performed in the patient with a pancreatic head SPN and in the patient with a pancreatic neck SPN. The pancreatic neck enucleation patient developed a postoperative pancreatic fistula refractory to conservative management and required internal drainage of a pancreatic pseudocyst into the jejunum. The two patients with body and tail SPNs underwent spleen-preserving distal pancreatectomy; the patient with a pancreatic head SPN underwent tumor enucleation combined with pancreatoenterostomy. All patients recovered satisfactorily following surgery and remained asymptomatic at follow-up.\nCONCLUSION: Pediatric SPN is a low-grade malignant neoplasm predominantly affecting young females but occurring in males as well. A conservative surgical strategy prioritizing pancreatic function preservation yields favorable outcomes in children.",
+ "authors": [
+  "Zhao Z",
+  "Xi HW"
+ ],
+ "categories": [
+  "surgery",
+  "treatment",
+  "supportive",
+  "diagnosis"
+ ],
+ "entities": [
+  "distal-pancreatectomy"
+ ],
+ "evidence": "observational",
+ "first_seen": "2026-12-02",
+ "history": [
+  {
+   "date": "2026-12-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43114431",
+ "importance": 0.67,
+ "key_points_ko": [
+  "환자 5명(여아 3명, 남아 2명, 연령 9~13세)의 임상 데이터를 분석했습니다.",
+  "종양의 위치는 췌장头부 2명, 췌장 경부 1명, 체미부 2명이었습니다.",
+  "모든 환자가 수술 후 만족스럽게 회복되었으며 추적 관찰 기간 동안 증상이 없었습니다."
+ ],
+ "last_updated": "2026-12-02",
+ "links": {
+  "doi": "10.1186/s12957-026-04573-3",
+  "nct": [],
+  "pmcid": "PMC13818411",
+  "pmid": "43114431"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-09-09",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "World J Surg Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43114431/"
+ },
+ "summary_ko": "이 연구는 소아 췌장 고형 가유두상 종양(SPN) 환자 5명을 대상으로 임상적 특징과 수술 치료 결과를 후향적으로 분석했습니다. 9세에서 13세 사이의 소아 환자 5명 중 3명은 우연히 발견되었고 2명은 복통과 구토 증상을 보였습니다. 환자들은 종양 위치에 따라 종양 적출술, 췌장 비장 보존 절제술 등을 받았으며 모두 수술 후 양호하게 회복되었습니다. 결론적으로 소아 SPN은 예후가 좋은 저등급 악성 종양이며 췌장 기능을 보존하는 보존적 수술 전략이 좋은 결과를 나타냅니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Solid pseudopapillary neoplasm of the pancreas in children",
+ "title_ko": "소아에서 발생한 췌장 고형 가유두상 종양",
+ "trial": null,
+ "type": "paper"
+}
