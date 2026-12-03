@@ -1,0 +1,66 @@
+{
+ "abstract": "Primary pancreatic and peripancreatic lymphomas are rare and may mimic pancreatic adenocarcinoma. We report rapidly progressive triple-hit high-grade B-cell lymphoma presenting with simultaneous gastric outlet and biliary obstruction. A 4.2 cm peripancreatic mass enlarged to nearly 15 cm within 6 weeks. Endoscopic retrograde cholangiopancreatography failed because of complete duodenal stenosis, and Endoscopic ultrasound-guided core biopsy established the diagnosis. Endoscopic ultrasound -guided gastrojejunostomy with a lumen-apposing metal stent restored enteral access and enabled chemotherapy initiation. Cytogenetics confirmed MYC, BCL2, and BCL6 rearrangements. Follow-up imaging demonstrated near-complete radiographic and complete metabolic response, highlighting the role of advanced endoscopy in aggressive pancreatic-region lymphoma.",
+ "authors": [
+  "Prado R",
+  "Liu L",
+  "Chatterjee A",
+  "Vikash F",
+  "Mohiuddin S",
+  "Stevens T",
+  "Siddiki H",
+  "A Syed K"
+ ],
+ "categories": [
+  "diagnosis",
+  "treatment",
+  "supportive",
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "case",
+ "first_seen": "2026-12-03",
+ "history": [
+  {
+   "date": "2026-12-03",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43128327",
+ "importance": 0.64,
+ "key_points_ko": [
+  "췌장 주위 종괴가 6주 만에 4.2cm에서 거의 15cm까지 급격히 자란 고등급 B세포 림프종 사례입니다.",
+  "완전한 십이지장 협착(duodenal stenosis)으로 인해 내시경역행담췌관조영술(ERCP)은 실패했으나 초음파내시경 유도하 중심 생검으로 진단했습니다.",
+  "내시경 초음파 유도하 위공장문합술과 관상 금속 스텐트(lumen-apposing metal stent)를 통해 장 경로를 복원하고 항암 치료를 시작했습니다.",
+  "세포유전학 검사에서 MYC, BCL2, BCL6 재배열이 확인되었으며, 추적 영상 검사에서 거의 완전한 방사선학적 반응과 완전한 대사적 반응을 보였습니다."
+ ],
+ "last_updated": "2026-12-03",
+ "links": {
+  "doi": "10.14309/crj.0000000000002428",
+  "nct": [],
+  "pmcid": "PMC13823234",
+  "pmid": "43128327"
+ },
+ "pub_types": [
+  "Case Reports",
+  "Journal Article"
+ ],
+ "published_at": "2026-12-02",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "ACG Case Rep J",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43128327/"
+ },
+ "summary_ko": "이 논문은 췌장선암과 유사하게 나타난 희귀한 원발성 췌장 및 췌장 주위 림프종 사례를 보고했습니다. 6주 만에 4.2cm에서 약 15cm로 급격히 커진 고등급 B세포 림프종(high-grade B-cell lymphoma) 환자를 대상으로 했습니다. 초음파내시경 유도하 중심 생검(Endoscopic ultrasound-guided core biopsy)으로 진단하고, 내시경 초음파 유도하 위공장문합술(Endoscopic ultrasound-guided gastrojejunostomy)을 시행했습니다. 그 결과 영양 통로를 회복하고 항암 치료를 시작할 수 있었으며, 추적 검사에서 방사선학적 거의 완전한 관해와 대사적 완전 관해를 확인했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Rapidly Enlarging Lymphoma Mimicking Pancreatic Adenocarcinoma: Endoscopic Diagnosis and Minimally Invasive Management of Concurrent Gastric Outlet and Biliary Obstructions",
+ "title_ko": "췌장선암으로 오인된 급성 비대림프종: 내시경적 진단 및 동시성 위출구 및 담도 폐쇄의 최소침습적 관리",
+ "trial": null,
+ "type": "paper"
+}

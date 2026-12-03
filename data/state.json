@@ -7,28 +7,6 @@
     "cache_read_tokens": 0,
     "errors": [],
     "failed": 0,
-    "input_tokens": 212502,
-    "model": "gemini-3.5-flash-lite",
-    "models_used": {
-     "gemini-3.5-flash-lite": 118,
-     "gemini-3.6-flash": 1,
-     "gemini-3.7-flash": 1
-    },
-    "output_tokens": 89154,
-    "provider": "gemini",
-    "succeeded": 120
-   },
-   "new": 0,
-   "total": 434,
-   "updated": 0
-  },
-  {
-   "date": "2026-10-07",
-   "llm": {
-    "attempted": 120,
-    "cache_read_tokens": 0,
-    "errors": [],
-    "failed": 0,
     "input_tokens": 214754,
     "model": "gemini-3.5-flash-lite",
     "models_used": {
@@ -1544,24 +1522,49 @@
    "new": 37,
    "total": 1613,
    "updated": 4
+  },
+  {
+   "date": "2026-12-03",
+   "llm": {
+    "attempted": 69,
+    "cache_read_tokens": 1502,
+    "errors": [
+     "nct:NCT07973394: ReadTimeout: The read operation timed out"
+    ],
+    "failed": 1,
+    "input_tokens": 154867,
+    "model": "gemini-3.5-flash-lite",
+    "models_used": {
+     "gemini-3.5-flash": 1,
+     "gemini-3.5-flash-lite": 65,
+     "gemini-3.6-flash": 1,
+     "gemini-3.7-flash": 1
+    },
+    "output_tokens": 51560,
+    "provider": "gemini",
+    "succeeded": 68
+   },
+   "new": 28,
+   "total": 1641,
+   "updated": 2
   }
  ],
  "sources": {
   "clinicaltrials": {
-   "at": "2026-12-02T16:31:29+00:00",
-   "count": 39,
+   "at": "2026-12-03T20:48:31+00:00",
+   "count": 52,
    "error": null,
    "ok": true
   },
   "europepmc": {
-   "at": "2026-12-02T16:31:49+00:00",
-   "count": 3,
+   "at": "2026-12-03T20:48:36+00:00",
+   "count": 5,
    "error": null,
    "ok": true
   },
   "pubmed": {
-   "at": "2026-12-02T16:31:29+00:00",
-   "count": 54,
+   "at": "2026-12-03T20:48:30+00:00",
+   "count": 80,
    "error": null,
    "ok": true
   }

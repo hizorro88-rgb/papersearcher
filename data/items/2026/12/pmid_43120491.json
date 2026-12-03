@@ -31,11 +31,11 @@
   "DF 처리 후 Annexin V 양성 세포 증가와 caspase-3 절단 현상이 관찰되어 세포 사멸 유도가 확인되었습니다.",
   "네트워크 약리학 분석을 통해 AKT1, STAT3, EGFR, CASP3가 중심 허브 단백질로 확인되었으며, PI3K-AKT 신호전달 경로 등이 예측되었습니다."
  ],
- "last_updated": "2026-12-02",
+ "last_updated": "2026-12-03",
  "links": {
   "doi": "10.1186/s12906-026-05684-w",
   "nct": [],
-  "pmcid": null,
+  "pmcid": "PMC13825551",
   "pmid": "43120491"
  },
  "pub_types": [

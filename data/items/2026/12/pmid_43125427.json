@@ -1,0 +1,60 @@
+{
+ "abstract": "Mesothelin (MSLN) is an attractive antibody target in pancreatic ductal adenocarcinoma (PDAC), yet its therapeutic utility is constrained by expression on normal ductal epithelium. Using single-cell RNA sequencing across three independent, treatment-naive PDAC cohorts, we demonstrate that MSLN is confined to the ductal lineage and is expressed by both malignant and adjacent normal ductal cells at comparable per-cell frequencies (tumour ductal 46-68%; normal ductal 29-58%). Apparent tumour enrichment in bulk data reflects ductal-compartment expansion rather than cell-intrinsic tumour specificity, defining an inherent on-target/off-tumour liability for conventional anti-MSLN antibodies. To decouple tumour engagement from normal-tissue binding, we engineered a conditionally activatable, polyethylene glycol (PEG)-masked anti-MSLN single-domain antibody (VHH) via structure-guided, site-specific conjugation of a 30 kDa maleimide-PEG to a paratope-proximal cysteine. Surface plasmon resonance confirmed that masking attenuates target binding ∼9-fold (KD 5.12 nM vs 0.568 nM for the de-masked VHH), predominantly through a reduced association rate. The masked conjugate exhibits attenuated binding in plasma-mimicking conditions and is preferentially de-masked by the glutathione-rich tumour interstitial fluid (TIF; 340.0 ± 65.0 μM versus plasma 3.58 ± 2.95 μM). After systemic administration to tumour-bearing mice, Ni-NTA-enriched antibody recovered from tumour displayed a de-masked fraction of 64.1 ± 13.2% versus 12.1 ± 5.9% in matched plasma. These findings provide proof of concept for a single-cell-informed, microenvironment-activated design paradigm for lineage-restricted tumour antigens.",
+ "authors": [
+  "Chen T",
+  "Zhang Y",
+  "Wang X",
+  "Zhao Y",
+  "Quan M"
+ ],
+ "categories": [
+  "drug",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-03",
+ "history": [
+  {
+   "date": "2026-12-03",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43125427",
+ "importance": 0.55,
+ "key_points_ko": [
+  "MSLN은 종양 도관(46-68%)과 정상 도관(29-58%) 모두에서 유사한 빈도로 발현되어 기존 항체의 정상 조직 독성 우려가 있습니다.",
+  "제작된 차폐형 항MSLN VHH는 표적 결합력이 약 5.12 nM로 미차폐 항체(0.568 nM) 대비 약 9배 감소했습니다.",
+  "종양 간질액(TIF)의 높은 글루타치온 농도(340.0 μM)를 통해 선택적으로 탈차폐가 일어났습니다.",
+  "종양에 도달한 항체의 탈차폐 분율은 64.1%로 혈장 내의 12.1%보다 현저히 높았습니다."
+ ],
+ "last_updated": "2026-12-03",
+ "links": {
+  "doi": "10.1021/acs.molpharmaceut.6c01054",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43125427"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-24",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Mol Pharm",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43125427/"
+ },
+ "summary_ko": "본 연구는 메소텔린(MSLN)이 정상 도관 세포와 악성 종양 세포 모두에 발현되어 기존 항체 치료의 한계가 있음을 단일세포 RNA 시퀀싱으로 밝혔습니다. 이를 극복하기 위해 종양 미세환경에서 활성화되는 폴리에틸렌글리콜(PEG) 차폐형 항MSLN 단일도메인 항체(VHH)를 제작했습니다. 표면 plasmon 공명 분석 결과, 차폐된 항체는 표적 결합력이 약 9배 감소했습니다. 또한, 글루타치온이 풍부한 종양 간질액(TIF)에서 선택적으로 탈차폐되어 종양 조직 내에서 활성화됨을 확인했습니다. 이번 결과는 계통 제한적 종양 항원을 위한 미세환경 활성화 설계의 개념 증명을 제공합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "A TME-Selective PEGylated Anti-Mesothelin Nanobody Unmasked by Single-Cell Antigen-Specificity Profiling in Pancreatic Ductal Adenocarcinoma",
+ "title_ko": "췌장관선암종에서 단일세포 항원 특이성 프로파일링으로 발굴한 종양 미세환경(TME) 선택적 폴리에틸렌글리콜화(PEGylated) 항메소텔린 나노바디",
+ "trial": null,
+ "type": "paper"
+}

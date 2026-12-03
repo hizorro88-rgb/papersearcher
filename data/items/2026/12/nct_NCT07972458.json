@@ -1,0 +1,139 @@
+{
+ "abstract": "This is a Phase 1/2 open-label, multi-center dose escalation and dose optimization study, designed to evaluate the safety, tolerability, pharmacokinetics, and efficacy of IAM217 as a monotherapy in adult participants with advanced/metastatic solid tumors.\n\nThis is a Phase 1/2 open-label, multi-center study, designed to evaluate safety, tolerability, pharmacokinetics, and efficacy of IAM217 as a monotherapy in participants with advanced/metastatic solid tumors, including, but not limited to platinum-resistant high grade serous ovarian cancer (HGSOC) and triple negative breast cancer (TNBC).\n\nThis study consists of the following parts:\n\n* Part 1: Monotherapy Dose Escalation (Phase 1)\n* Part 2: Monotherapy Dose Optimization (Phase 1)\n* Part 3: Monotherapy Dose Expansion (Phase 2)\n\nPart 1 Monotherapy Dose Escalation (Phase 1) will enroll participants with advanced/metastatic solid tumors to assess safety, tolerability, and preliminary efficacy, and to determine a maximum tolerated dose/maximum administered dose.\n\nPart 2 Monotherapy Dose Optimization (Phase 1) will enroll participants with platinum-refractory/resistant HGSOC and metastatic/advanced TNBC to determine a recommended Phase 2 dose (RP2D) and to further assess the safety, tolerability, and preliminary efficacy of IAM217.\n\nPart 3 Monotherapy Dose Expansion (Phase 2) will enroll participants in tumor-specific cohorts, including platinum-resistant/refractory HGSOC, metastatic/advanced TNBC, metastatic/advanced cancers with chromosomal instability (CIN), and a biomarker cohort.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "drug",
+  "treatment",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "phase2",
+ "first_seen": "2026-12-03",
+ "history": [
+  {
+   "date": "2026-12-03",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT07972458",
+ "importance": 0.77,
+ "key_points_ko": [
+  "대상 질환: 진행성 및 전이성 고형암 (초록에 명시되지 않은 구체적 반응률 및 생존기간 제외).",
+  "연구 단계: 1/2상 (용량 증량, 최적화, 확장 단계로 구성).",
+  "목표 인원: 총 206명 (국내 기관 참여 없음)."
+ ],
+ "last_updated": "2026-12-03",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT07972458"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:PHASE1/PHASE2"
+ ],
+ "published_at": "2026-12-03",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Iambic Therapeutics, Inc",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT07972458"
+ },
+ "summary_ko": "본 임상시험은 진행성 및 전이성 고형암 성인 환자를 대상으로 신약 IAM217 단독요법의 안전성, 내약성, 약동학 및 유효성을 평가하는 1/2상 공개, 다기관 연구입니다. 연구는 1상의 용량 증량(Dose Escalation) 및 용량 최적화(Dose Optimization) 단계와 2상의 용량 확장(Dose Expansion) 단계로 구성되어 있습니다. 목표 환자 수는 총 206명이며, 다양한 고형암 코호트를 대상으로 진행됩니다. 초록에 세부적인 유효성 및 생존기간 수치는 명시되지 않았습니다.",
+ "summary_source": "llm",
+ "tags": [
+  "neoplasms",
+  "drug therapy",
+  "p16 positive",
+  "tumor suppressor protein",
+  "chromosomal instability (CIN)",
+  "KIF18A inhibitor",
+  "kinesin family member 18A (KIF18A)",
+  "molecular targeted therapy"
+ ],
+ "title": "A Phase 1/2 Study of IAM217 in Advanced/Metastatic Cancers",
+ "title_ko": "진행성/전이성 암 환자를 대상으로 한 IAM217의 1/2상 임상시험",
+ "trial": {
+  "conditions": [
+   "Advanced and/or Metastatic Solid Cancers",
+   "Triple Negative Breast Cancer (TNBC)",
+   "Uterine Carcinosarcoma",
+   "HPV-negative Head and Neck Squamous Cell Carcinoma",
+   "Gastroesophageal Adenocarcinoma",
+   "Gastric Adenocarcinoma",
+   "Pancreatic Adenocarcinoma",
+   "Small Cell Lung Cancer",
+   "Bladder Urothelial Carcinoma",
+   "Sarcoma",
+   "Cervical Squamous Cell Carcinoma",
+   "Anal Squamous Cell Carcinoma",
+   "Endometrial Serous Carcinoma",
+   "Non-Small Cell Lung Cancer",
+   "Gastroesophageal Squamous Cell Carcinoma",
+   "High-Grade Serous Ovarian Cancer (HGSOC)"
+  ],
+  "contacts": [
+   {
+    "email": "ClinicalTrials@iambic.ai",
+    "name": "Ryo Shohara Medical Director",
+    "phone": "619-330-5499"
+   }
+  ],
+  "eligibility_ko": "선정 기준:\n- 만 18세 이상 성인.\n- 조직학적으로 확진된 진행성/전이성 고형암.\n- 진행성/전이성 단계에서 임상적으로 의미 있는 이점이 기대되는 모든 이전 치료를 받았고 질병이 진행된 환자.\n- RECIST v1.1 및/또는 RANO-BM에 따른 방사선학적으로 측정 가능한 병변 보유.\n- ECOG 수행능력 점수 0~1.\n\n제외 기준:\n- 원발성 중추신경계(CNS) 암.\n- dMMR, MSI-H, 또는 POLE 핫스팟 변이가 있는 암.\n- 이전에 KIF18A 억제제를 투여받은 이력이 있는 경우.\n- 6개월 이내의 심근경색, 불안정성 협심증 등 심장 질환 병력.\n- 활동성 전신 감염(HIV, B형 간염, C형 간염 등).",
+  "eligibility_text": "Key Inclusion Criteria:\n\n* Age ≥ 18 years\n* Have histologically confirmed advanced/metastatic solid cancers (including but not limited to high-grade serous ovarian cancer that must be platinum-resistant or platinum refractory; triple negative breast cancer that must be ER/PR negative and not HER2-positive)\n* Have progression of disease and have received all prior therapy expected to provide clinically meaningful benefit in the advanced/metastatic setting\n* Have radiographically measurable disease by RECIST v1.1 and/or RANO-BM\n* Have a clinically feasible site for biopsy and be willing and able to undergo on-study biopsy\n* Brain metastases not requiring immediate local therapy are allowed\n* Eastern Cooperative Oncology Group (ECOG) performance score 0-1\n* Life expectancy ≥ 3 months\n* Have adequate baseline hematologic, liver and renal function\n* Able to swallow oral medication\n\nKey Exclusion Criteria\n\n* Primary CNS cancer\n* Cancers with dMMR by IHC, MSI-high by NGS or PCR, or POLE hotspot mutations by NGS, as determined by a CLIA-approved laboratory\n* Prior use of a KIF18A inhibitor\n* History of unstable angina, myocardial infarction, or congestive heart failure present within six months of C1D1 or clinically significant cardiac arrhythmia (other than stable atrial fibrillation) requiring antiarrhythmic therapy\n* Ongoing systemic infection including HIV, hepatitis B, hepatitis C, requiring treatment with antibiotic, antiviral, or antifungal treatment\n* History of Grade 2 or higher pneumonitis/interstitial lung disease (ILD) or history of pneumonitis/ILD that was treated with systemic corticosteroids (Participants with prior grade 1 ILD that has completely resolved are eligible)\n* Current active liver disease including hepatitis A, hepatitis B , or hepatitis C\n* Refractory nausea and vomiting, malabsorption, external biliary drain, significant bowel resection or other GI conditions that would preclude adequate absorption\n* Prior history of clinically significant GI bleeding, intestinal obstruction, or GI perforation within 6 months of enrollment\n* Uncontrolled diabetes\n* History of solid organ transplantation\n* Uncontrolled ascites or pleural effusions requiring an indwelling catheter",
+  "enrollment": 206,
+  "has_results": false,
+  "interventions": [
+   "IAM217"
+  ],
+  "last_update_posted": "2026-12-03",
+  "location_countries": [
+   "United States"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [
+    "MSI_H"
+   ],
+   "biomarkers_required": [],
+   "ecog_max": 1,
+   "key_exclusions_ko": [
+    "원발성 중추신경계(CNS) 암",
+    "6개월 이내 심장 질환 병력",
+    "활동성 전신 감염(HIV, B형 및 C형 간염)",
+    "조절되지 않는 당뇨병"
+   ],
+   "max_prior_lines": null,
+   "measurable_required": true,
+   "min_prior_lines": 1,
+   "notes_ko": "이전 표준 치료 이후 진행된 진행성 및 전이성 고형암 환자를 위한 임상시험입니다.",
+   "prior_excluded": [],
+   "prior_required": [],
+   "setting": [
+    "metastatic",
+    "locally_advanced"
+   ],
+   "source": "llm"
+  },
+  "max_age": null,
+  "min_age": "18 Years",
+  "n_locations": 2,
+  "nct_id": "NCT07972458",
+  "phase": "PHASE1/PHASE2",
+  "primary_completion_date": "2029-12",
+  "sex": "ALL",
+  "sponsor": "Iambic Therapeutics, Inc",
+  "start_date": "2026-12",
+  "status": "NOT_YET_RECRUITING",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

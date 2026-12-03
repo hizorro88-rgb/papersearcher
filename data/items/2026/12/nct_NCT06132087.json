@@ -23,11 +23,11 @@
  "id": "nct:NCT06132087",
  "importance": 0.71,
  "key_points_ko": [
-  "1차 목표는 선행화학요법과 수술을 받은 국소 진행성 췌장암 환자의 R0 절제율 평가입니다.",
-  "2차 및 탐색적 목표에는 전체 생존기간(OS), 무병 생존기간(DFS), 객관적 반응률(ORR), 부작용 프로파일 평가가 포함됩니다.",
-  "대상 환자는 NCCN 지침상 절제 불가능한 3기 국소 진행성 췌장암 환자 2명입니다."
+  "연구 대상은 NCCN 가이드라인 기준 수술이 불가능한 국소 진행성(Stage III) 췌장암 환자입니다.",
+  "환자들은 gemcitabine/nab-paclitaxel 또는 FOLFIRINOX 등의 선행화학요법을 최소 4주기 이상 받고 질병 진행 소견이 없어야 합니다.",
+  "주요 평가지표는 R0 절제율이며, 전체 생존기간(OS)과 무병 생존기간(DFS) 등을 함께 평가합니다."
  ],
- "last_updated": "2026-12-02",
+ "last_updated": "2026-12-03",
  "links": {
   "doi": null,
   "nct": [
@@ -50,11 +50,11 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT06132087"
  },
- "summary_ko": "이 연구는 선행화학요법(neoadjuvant chemotherapy)을 받은 국소 진행성(locally advanced) 및 절제 불가능한(unresectable) 췌장암(pancreatic adenocarcinoma) 환자를 대상으로 수술적 절제의 안전성과 효과를 평가합니다. 주요 목적은 완전 절제인 R0 절제율(R0 resection)을 평가하는 것이며, 전체 생존기간(OS), 무병 생존기간(DFS), 객관적 반응률(ORR) 등을 부수적 또는 탐색적 목적으로 측정합니다. 환자들은 표준 선행화학요법 완료 후 복강경검사 및 췌십이지장절제술(pancreaticoduodenectomy), 원위부 췌장절제술(distal pancreatectomy) 또는 전 췌장절제술(total pancreatectomy)을 받습니다.",
+ "summary_ko": "본 임상시험은 수술이 불가능한 국소 진행성 췌장선암(locally advanced pancreatic adenocarcinoma) 환자들을 대상으로 선행화학요법(neoadjuvant chemotherapy) 후 수술적 절제의 안전성과 유효성을 평가합니다. 환자들은 표준 선행화학요법을 4주기 이상 마친 후 복강경 검사와 함께 췌십이지장절제술(pancreaticoduodenectomy), 원위부 췌장절제술(distal pancreatectomy) 등의 수술을 받습니다. 주요 연구 목적은 완전 절제율(R0 resection)을 평가하는 것이며, 전체 생존기간(OS), 무병 생존기간(DFS) 등도 부가적으로 측정합니다.",
  "summary_source": "llm",
  "tags": [],
  "title": "PROACTIVE: Surgical Resection Outcomes in Locally Advanced and Unresectable Pancreatic Cancer After Neoadjuvant Chemotherapy",
- "title_ko": "국소 진행성 및 절제 불가능한 췌장암에서 선행화학요법 후 수술적 절제 결과를 평가하는 임상시험",
+ "title_ko": "PROACTIVE: 국소 진행성 및 수술 불가 췌장암에서 선행화학요법 후 수술적 절제 결과",
  "trial": {
   "conditions": [
    "Locally Advanced Pancreatic Adenocarcinoma",
@@ -62,7 +62,7 @@
    "Unresectable Pancreatic Adenocarcinoma"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n- 췌장 선암(pancreatic adenocarcinoma)의 조직학적 또는 세포학적 증거\n- 주변 치료 전 NCCN 지침 기준 국소 진행성, 3기(T4NxM0) 및 절제 불가능한 췌장암\n- RECIST 1.1 기준 진단 시 측정 가능한 병변 보유\n- RECIST 1.1 기준 재병기 평가에서 진행 소견 없이 최소 4주기의 선행화학요법(gemcitabine/nab-paclitaxel 또는 FOLFIRINOX)을 받은 환자\n- 연령 18세 이상\n- 동유럽종양협력그룹(ECOG) 수행능력 상태 0-1\n\n제외 기준:\n- 알려진 원격 전이 환자\n- 4주 이전에 투여된 항암제의 부작용에서 회복되지 않은 환자\n- 2가지 이상의 이전 전신 항암화학요법 치료 후 진행되었거나 췌장암에 대한 이전 방사선 치료를 받은 환자\n- 다른 임상시험용 약물을 투여받고 있는 환자\n- 조절되지 않는 동반 질환(활동성 감염, 증상성 울혈성 심부전, 불안정형 협심증, 심부정맥, 정신 질환 등)이 있는 환자\n- 임신 중이거나 수유 중인 환자",
+  "eligibility_ko": "선정 기준:\n- 췌장선암의 조직학적 또는 세포학적 확진\n- 주변 조직으로 진행되어 주변 혈관 침범 등으로 수술이 불가능한 3기(국소 진행성) 췌장암\n- RECIST 1.1 기준 측정 가능한 병변 존재\n- gemcitabine/nab-paclitaxel 또는 FOLFIRINOX 요법을 최소 4주기 이상 받았으며 재촬영 검사에서 질병 진행이 없는 경우\n- 18세 이상 연령\n- ECOG 수행능력 0-1\n\n제외 기준:\n- 원격 전이가 확인된 환자\n- 이전 2가지 이상의 전신 항암화학요법 치료 후 진행되었거나 췌장암에 대한 방사선 치료를 받은 이력이 있는 환자\n- 조절되지 않는 동반 질환(진행 중인 활동성 감염, 증상성 울혈성 심부전, 불안정형 협심증 등)\n- 임신 중이거나 수유 중인 환자",
   "eligibility_text": "Inclusion Criteria:\n\n* Histologic or cytologic proof of pancreatic adenocarcinoma\n* Locally advanced, stage III (T4NxM0) and unresectable by National Comprehensive Cancer Network (NCCN) Guidelines prior to perioperative chemotherapy\n* Patients must have measurable disease at diagnosis per Response Evaluation Criteria In Solid Tumors (RECIST) 1.1\n* At least 4 cycles of perioperative chemotherapy (gemcitabine \\[Gem\\]/nab-paclitaxel or fluorouracil, irinotecan, leucovorin and oxaliplatin \\[FOLFIRINOX\\]) received with no evidence of progression on restaging scans per RECIST 1.1\n* Age ≥ 18 years\n* Performance status Eastern Cooperative Oncology Group (ECOG) 0-1\n* Absolute neutrophil count ≥ 1,500/mcL\n* Platelets ≥ 100,000/mcl\n* Total bilirubin ≤ 1.5 x institutional upper limit of normal (ULN) if no biliary stenting has been done or 2.0 x ULN if patient is status post (s/p) biliary stenting or two down trending values\n* Aspartate aminotransferase (AST)(serum glutamic-oxaloacetic transaminase \\[SGOT\\])/alanine aminotransferase (ALT)(serum glutamic-pyruvic transaminase \\[SPGT\\]) ≤ 2.5 X ULN\n* Creatinine (Cr) ≤ 1.5 mg/dL or Cr clearance ≥ 30 mL/min (as estimated by Cockcroft Gault)\n* Women of child-bearing potential and men must agree to use adequate contraception (hormonal or barrier method of birth control; abstinence) prior to study entry, for the duration of study participation, and for 90 days following completion of therapy. Should a woman become pregnant or suspect she is pregnant while participating in this study, she should inform her treating physician immediately\n* A female of child-bearing potential is any woman (regardless of sexual orientation, having undergone a tubal ligation, or remaining celibate by choice) who meets the following criteria: Has not undergone a hysterectomy or bilateral oophorectomy; or has not been naturally postmenopausal for at least 12 consecutive months (i.e., has had menses at any time in the preceding 12 consecutive months)\n* Ability to understand and the willingness to sign a written informed consent\n\nExclusion Criteria:\n\n* Patient with known distant metastases\n* Patients who have not recovered from adverse events of chemotherapy due to agents administered more than 4 weeks earlier\n* Patients who have progressed on 2 prior systemic chemotherapy lines or received prior radiotherapy for pancreatic cancer\n* Patients may not be receiving any other investigational agents\n* Uncontrolled intercurrent illness including, but not limited to, ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements\n* Patients must not be pregnant or nursing due to the potential for congenital abnormalities and the potential of this regimen to harm nursing infants",
   "enrollment": 2,
   "has_results": false,
@@ -87,21 +87,25 @@
    "biomarkers_required": [],
    "ecog_max": 1,
    "key_exclusions_ko": [
-    "원격 전이가 있는 경우",
-    "2차 이상의 전신 항암 치료 후 진행된 경우",
-    "이전에 췌장암 방사선 치료를 받은 경우",
-    "조절되지 않는 활동성 감염이나 심장 질환이 있는 경우"
+    "원격 전이 존재",
+    "이전 방사선 치료 이력",
+    "조절되지 않는 동반 질환 또는 활동성 감염",
+    "임신 또는 수유 중인 환자"
    ],
    "max_prior_lines": 1,
    "measurable_required": true,
-   "min_prior_lines": 0,
-   "notes_ko": "선행화학요법을 4주기 이상 받고 진행이 없는 국소 진행성 절제 불가능 췌장암 환자",
+   "min_prior_lines": 1,
+   "notes_ko": "선행화학요법 후 수술을 고려하는 국소 진행성 수술 불가 췌장암 환자",
    "prior_excluded": [
     "radiotherapy"
    ],
    "prior_required": [
     "gemcitabine",
-    "FOLFIRINOX"
+    "FOLFIRINOX",
+    "platinum",
+    "fluoropyrimidine",
+    "irinotecan",
+    "taxane"
    ],
    "setting": [
     "locally_advanced"

@@ -1,0 +1,62 @@
+{
+ "abstract": "PURPOSE: Adjuvant chemotherapy (AC) for pancreatic ductal adenocarcinoma (PDAC) following pancreaticoduodenectomy (PD) is essential yet often difficult to tolerate. This study aimed to elucidate the patterns and determinants associated with AC omission or completion after minimally invasive PD (MI-PD) and to investigate the impact of home enteral nutrition (HEN) on AC tolerance.\nMETHODS: Patients who underwent laparoscopic or robotic PD with PDAC between March 2020 and January 2023 at Zhejiang Provincial People's Hospital were enrolled. HEN was routinely recommended for all patients and consisted of 780 kcal/day (600 mL) of an oral nutritional supplement (TPF-T, Fresenius Kabi) administered for 3 months after surgery. Patients were divided into HEN group and non-HEN group based on whether they received HEN. The AC omission and completion after MI-PD were analyzed by univariate and multivariate analysis, and the impacts of HEN on AC tolerance after MI-PD were analyzed.\nRESULTS: A total of 95 patients met the inclusion criteria and 42 patients received the HEN. The primary reasons for HEN non-adherence were perceived burden on caregivers or patients (n = 28, 52.8%), insurance-related costs (n = 15, 28.3%), and personal refusal (n = 10, 18.9%). Only 4 patients (9.5%) experienced diarrhea after HEN, which resolved with anti-diarrheal medication. All patients tolerated the HEN well. AC was initiated in 77 patients (81.1%), while 18 patients (18.9%) never received any chemotherapy; only 26 patients (27.4%) completed all planned courses. The median chemotherapy initiation interval was 45 days after MI-PD. Propensity score matching (PSM) analysis confirmed that HEN remained significantly associated with AC completion in the matched cohort. Uni-variate analysis identified preoperative malnutrition (OR = 5.06; 95%CI: 1.48-17.37), postoperative complications (OR = 3.50; 95%CI: 1.18-10.35) were the main risk factors for AC omission. HEN served as the only protective factor for AC omission (OR = 0.29; 95%CI: 0.09-0.97). Preoperative nutritional support (OR = 3.87; 95%CI: 1.16-10.91) and HEN (OR = 20.18; 95%CI: 5.42-75.07) were the main protective factors for AC completion. However, on the multi-variate analysis the preoperative malnutrition and postoperative complications were independently associated with AC omission (OR = 4.35; 95%CI: 1.19-16.00; OR = 3.56; 95%CI: 1.11-11.39). HEN remained the only factor independently associated with the AC completion (OR = 18.54; 95%CI: 4.94-69.59).\nCONCLUSIONS: Among PDAC patients who underwent upfront MI-PD, 18.9% failed to receive AC mainly due to postoperative complications, while 27.4% successfully completed all planned AC cycles. HEN for 3 months after MI-PD was convenient and safe in practice, and was associated with improved tolerance of AC.",
+ "authors": [
+  "Lu C",
+  "Jiang Q",
+  "Mou Y",
+  "Hong M",
+  "Zhou Y"
+ ],
+ "categories": [
+  "surgery",
+  "treatment",
+  "supportive"
+ ],
+ "entities": [
+  "whipple"
+ ],
+ "evidence": "observational",
+ "first_seen": "2026-12-03",
+ "history": [
+  {
+   "date": "2026-12-03",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43126982",
+ "importance": 0.67,
+ "key_points_ko": [
+  "총 95명의 환자 중 81.1%(77명)가 보조항암화학요법을 시작했고, 27.4%(26명)만 계획된 과정을 모두 완료했습니다.",
+  "수술 전 영양실조(OR=4.35)와 수술 후 합병증(OR=3.56)은 보조항암화학요법 생략과 독립적으로 연관되었습니다.",
+  "수술 후 3개월간의 가정 경장 영양(HEN)은 보조항암화학요법 완료와 독립적으로 연관된 유일한 보호 요인(OR=18.54)이었습니다."
+ ],
+ "last_updated": "2026-12-03",
+ "links": {
+  "doi": "10.1007/s00423-026-04241-w",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43126982"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-09-14",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Langenbecks Arch Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43126982/"
+ },
+ "summary_ko": "이 연구는 최소침습 췌십이지장절제술(MI-PD)을 받은 췌장관선암(PDAC) 환자들을 대상으로 보조항암화학요법(AC)의 시행 및 완료에 영향을 미치는 요인과 가정 경장 영양(HEN)이 항암 내성에 미치는 영향을 조사했습니다. 총 95명의 환자가 등록되었으며, 이 중 42명이 3개월 동안 가정 경장 영양(HEN)을 받았습니다. 연구 결과, 77명(81.1%)의 환자가 보조항암화학요법을 시작했으나 전 과정을 완료한 환자는 27.4%에 불과했습니다. 다변량 분석에서 수술 전 영양실조와 수술 후 합병증은 보조항암화학요법 생략의 독립적인 위험 요인으로 나타났으며, 가정 경장 영양(HEN)은 보조항암화학요법 완료와 독립적으로 연관된 유일한 보호 요인으로 확인되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Factors associated with adjuvant chemotherapy tolerance in pancreatic adenocarcinoma following pancreaticoduodenectomy: insights from minimally invasive surgery and home enteral nutrition",
+ "title_ko": "췌십이지장절제술을 받은 췌장관선암 환자에서 보조항암화학요법 내성에 연관된 요인: 최소침습 수술과 가정 경장 영양의 시사점",
+ "trial": null,
+ "type": "paper"
+}

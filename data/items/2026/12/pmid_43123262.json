@@ -1,0 +1,64 @@
+{
+ "abstract": "INTRODUCTION: Surgical case volume is widely used as a quality marker for pancreatoduodenectomy (PD), yet in-hospital mortality alone is now too rare to discriminate quality across institutions. Benchmarking against internationally validated cut-offs offers a case-mix-independent alternative. We tested whether a medium-volume Italian hepato-pancreato-biliary (HPB) unit could meet the Sánchez-Velázquez benchmark criteria for PD, hypothesizing that structural safeguards, rather than volume per se, allow smaller-volume centres to match high-volume international standards.\nMETHODS: This retrospective single-centre cohort study included all consecutive PDs performed at AOU Maggiore della Carità di Novara between July 2013 and July 2023. A low-risk benchmark subgroup (n = 60) was identified from the overall PD cohort (n = 130) applying the Sánchez-Velázquez criteria; a PDAC oncological subgroup (n = 45) was further selected. Outcomes were compared against published benchmark cut-offs, with results reported as 95% confidence intervals.\nRESULTS: No intraoperative transfusions occurred (0% vs. ≤23%); median hospital stay was 13 days (≤ 15-day benchmark). Clavien-Dindo I-II and ≥ III complication rates fell within benchmark; grade IV complications (6.6% vs. ≤5%) and median CCI (21 vs. ≤20.9) were marginally above threshold. Pancreatic fistula occurred in 25% (vs. ≤19%). In-hospital mortality was 1.7% (vs. ≤1.6%), entirely non-surgical, while failure-to-rescue (7.7%) remained within benchmark. Among PDAC patients, R1 rate, lymph node yield, and 1- and 3-year disease-free survival exceeded oncological cut-offs.\nCONCLUSION: Despite a medium annual caseload, this HPB unit met most international benchmarks for PD; structured rescue capacity, rather than raw volume alone, may contribute to surgical quality; larger multicentre studies are needed to confirm this.",
+ "authors": [
+  "Romito R",
+  "Calì M",
+  "Morricone F",
+  "Bonitta G",
+  "Novia M",
+  "Nicolosi FM",
+  "Soresini O",
+  "Maroso F"
+ ],
+ "categories": [
+  "surgery",
+  "treatment"
+ ],
+ "entities": [
+  "whipple"
+ ],
+ "evidence": "observational",
+ "first_seen": "2026-12-03",
+ "history": [
+  {
+   "date": "2026-12-03",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43123262",
+ "importance": 0.77,
+ "key_points_ko": [
+  "저위험 벤치마크 환자군에서 입원 사망률은 1.7%로 국제 기준(≤1.6%)과 유사했습니다.",
+  "합병증 발생 후 사망으로 이어지는 비율인 실패 구조화(failure-to-rescue)는 7.7%였습니다.",
+  "췌장관선암 환자의 1년 및 3년 무병 생존율은 종양학적 벤치마크 기준을 초과했습니다."
+ ],
+ "last_updated": "2026-12-03",
+ "links": {
+  "doi": "10.1007/s13304-026-02982-3",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43123262"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-02",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Updates Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43123262/"
+ },
+ "summary_ko": "이탈리아의 한 중증도 간담췌(HPB) 센터에서 2013년 7월부터 2023년 7월까지 시행된 췌십이지장절제술(PD) 코호트를 대상으로 국제적 벤치마크 기준 충족 여부를 후향적으로 분석했습니다. 전체 130명 중 저위험 벤치마크 하위그룹 60명과 췌장관선암(PDAC) 하위그룹 45명이 선정되었습니다. 연구 결과, 수술 건수가 많지 않음에도 불구하고 입원 사망률은 1.7%, 실패 구조화(failure-to-rescue)는 7.7%로 국제적 기준을 충족했습니다. 또한 췌장관선암 환자의 절제면 음성률(R1), 림프절 획득 수, 1년 및 3년 무병 생존율(disease-free survival)은 종양학적 기준을 상회했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Benchmarking pancreatoduodenectomy outcomes in a medium-volume centre: the role of failure-to-rescue beyond caseload",
+ "title_ko": "중증도 병원에서의 췌십이지장절제술 결과 벤치마킹: 수술 건수를 넘어선 실패 구조화의 역할",
+ "trial": null,
+ "type": "paper"
+}

@@ -32,11 +32,11 @@
   "P2X7 수용체 차단은 ATP로 인한 PSC 활성화와 MEK/ERK 신호전달을 매개하는 것으로 나타났습니다.",
   "P2X7의 약리적 억제는 생체 내(in vivo)에서 치료 유발성 IL-6 발현을 줄이고 gemcitabine의 항암 효과를 유의하게 높였습니다."
  ],
- "last_updated": "2026-12-02",
+ "last_updated": "2026-12-03",
  "links": {
   "doi": "10.1038/s41419-026-09457-8",
   "nct": [],
-  "pmcid": null,
+  "pmcid": "PMC13823773",
   "pmid": "43119950"
  },
  "pub_types": [

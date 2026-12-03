@@ -1,0 +1,64 @@
+{
+ "abstract": "PURPOSE: Neoadjuvant therapy (NAT) is standard care for borderline resectable and locally advanced pancreatic cancer (PC). While minimally invasive surgery (MIS) is increasingly utilized post-NAT, surgical decision-making and technical feasibility remain debated. This review evaluates current evidence on patient selection, surgical timing, and technical strategies for MIS following NAT.\nMETHODS: A structured search was conducted in PubMed/MEDLINE and OpenAlex, supplemented by a manual search of landmark trials, consensus guidelines, and technical studies focusing on MIS following NAT for PC. Data on oncological radicality, perioperative outcomes, and vascular reconstruction were synthesized.\nRESULTS: Patient selection requires multidisciplinary evaluation integrating radiographic response and CA19-9 normalization. Post-NAT laparoscopic and robotic pancreatic resections achieve R0 resection rates, lymph node yields, and overall survival comparable to open surgery, with added benefits of reduced overall morbidity and shorter hospital stays in selected cohorts. Key technical approaches facilitating MIS in this setting include selective staging laparoscopy, artery-first dissection to establish resectability, arterial divestment preserving main vessels, standardized portal/superior mesenteric vein reconstruction, and adaptive anastomotic techniques tailored to therapy-induced fibrotic pancreatic parenchyma.\nCONCLUSION: MIS following NAT is safe, feasible, and oncologically sound when performed by experienced surgical teams in high-volume centers. Prospective studies and molecular response markers are warranted to further refine patient selection.",
+ "authors": [
+  "Zhong Z",
+  "Miao Z",
+  "Zhang D",
+  "Wang Z",
+  "Guan Y",
+  "Bai R",
+  "Wu J",
+  "Bai K"
+ ],
+ "categories": [
+  "surgery",
+  "treatment",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-03",
+ "history": [
+  {
+   "date": "2026-12-03",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43127077",
+ "importance": 0.59,
+ "key_points_ko": [
+  "선행치료 후 최소침습수술은 개복수술과 유사한 R0 절제율과 전체 생존기간을 달성했습니다.",
+  "선별된 환자군에서 최소침습수술은 전체 합병증을 줄이고 입원 기간을 단축했습니다.",
+  "환자 선택에는 영상학적 반응과 CA19-9 수치 정상화를 통합한 다학제적 평가가 필요합니다."
+ ],
+ "last_updated": "2026-12-03",
+ "links": {
+  "doi": "10.1007/s00423-026-04240-x",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43127077"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-09-14",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Langenbecks Arch Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43127077/"
+ },
+ "summary_ko": "이 연구는 경계성 절제 가능 및 국소 진행성 췌장암(pancreatic cancer, PC) 환자를 위한 선행치료(neoadjuvant therapy, NAT) 후 최소침습수술(minimally invasive surgery, MIS)의 현재 근거를 평가합니다. 연구진은 환자 선택, 수술 시기, 기술적 전략에 관한 문헌을 검토했습니다. 분석 결과, 선행치료 후 복강경 및 로봇 췌장 절제술은 개복수술과 유사한 R0 절제율, 림프절 채취 수, 전체 생존기간을 보였습니다. 또한 선별된 환자군에서 합병증 감소와 입원 기간 단축의 추가적인 이점이 확인되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Neoadjuvant therapy and minimally invasive surgery for pancreatic cancer: current evidence and surgical decision-making",
+ "title_ko": "췌장암에 대한 선행치료 및 최소침습수술: 현재 근거와 수술적 의사결정",
+ "trial": null,
+ "type": "paper"
+}

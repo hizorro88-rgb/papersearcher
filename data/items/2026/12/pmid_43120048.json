@@ -31,11 +31,11 @@
   "가상 스크리닝을 통해 montelukast가 IGF2BP2를 억제하여 SGMS2 매개 지질 래프트 리모델링과 막 PD-L1 농축을 억제함을 확인했습니다.",
   "montelukast는 CD8+ T세포의 세포독성을 회복시키고 염증성 사이토카인 분비를 증가시켰으며, PD-L1 항체와 시너지 효과를 보였습니다."
  ],
- "last_updated": "2026-12-02",
+ "last_updated": "2026-12-03",
  "links": {
   "doi": "10.1038/s41698-026-01665-x",
   "nct": [],
-  "pmcid": null,
+  "pmcid": "PMC13823772",
   "pmid": "43120048"
  },
  "pub_types": [

@@ -1,0 +1,62 @@
+{
+ "abstract": "Coronary artery aneurysms and ectasia are uncommon coronary abnormalities associated with disturbed coronary flow and an increased risk of thrombosis. Their management becomes particularly challenging in patients with active malignancy, in whom both thrombotic and bleeding risks are substantially increased. We report a 55-year-old male patient with metastatic pancreatic ductal adenocarcinoma admitted with NSTEMI. Coronary angiography revealed a giant LMCA aneurysm, significant LMCA/LAD disease, and chronic total occlusion of the RCA. Given the advanced malignancy and initial clinical stabilization, a multidisciplinary Heart Team selected a conservative strategy. Two months later, the patient was readmitted with chest pain and dyspnea and was diagnosed with segmental pulmonary embolism. Three hours later, an anterior STEMI developed due to thrombosis of the LMCA aneurysm and thrombotic LAD occlusion, requiring urgent LMCA/LAD PCI with two drug-eluting stents. On day 5, subacute LAD stent thrombosis required repeat PCI with balloon angioplasty. This case illustrates the challenges of balancing ischemic, thrombotic, and bleeding risks in patients with coronary artery aneurysms and active malignancy and highlights the importance of individualized multidisciplinary decision-making.",
+ "authors": [
+  "Południewski M",
+  "Amielan M",
+  "Kruszewska I",
+  "Jabłoński R",
+  "Dubicki A",
+  "Dobrzycki S"
+ ],
+ "categories": [
+  "supportive",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "case",
+ "first_seen": "2026-12-03",
+ "history": [
+  {
+   "date": "2026-12-03",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43128777",
+ "importance": 0.51,
+ "key_points_ko": [
+  "55세 남성 전이성 췌관선암 환자가 비ST절 상승 심근경색(NSTEMI)으로 내원했습니다.",
+  "관상동맥 조영술에서 거대 좌주관부 관상동맥 동맥류(giant LMCA aneurysm)가 확인되었습니다.",
+  "이후 분절성 폐색전증과 좌주관부(LMCA) 동맥류 혈전증으로 인한 전방 ST절 상승 심근경색(STEMI)이 발생하여 응급 경피적 관상동맥 중재술(PCI)을 시행했습니다.",
+  "시술 5일 후 아급성 좌전하행지(LAD) 스텐트 혈전증이 발생하여 풍선 혈관성형술을 통한 재시술을 받았습니다."
+ ],
+ "last_updated": "2026-12-03",
+ "links": {
+  "doi": "10.3389/fcvm.2026.1981876",
+  "nct": [],
+  "pmcid": "PMC13823704",
+  "pmid": "43128777"
+ },
+ "pub_types": [
+  "Case Reports",
+  "Journal Article"
+ ],
+ "published_at": "2026-11-18",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Cardiovasc Med",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43128777/"
+ },
+ "summary_ko": "이 논문은 전이성 췌관선암(metastatic pancreatic ductal adenocarcinoma)을 앓고 있는 55세 남성 환자에게 발생한 거대 좌주관부 관상동맥 동맥류(giant LMCA aneurysm)와 재발성 관상동맥 혈전증 증례를 보고합니다. 환자는 비ST절 상승 심근경색(NSTEMI)으로 입원하여 관상동맥 조영술을 받았으며, 이후 폐색전증 및 ST절 상승 심근경색(STEMI)이 발생하여 응급 경피적 관상동맥 중재술(PCI)과 약물 방출 스텐트 삽입술을 시행받았습니다. 이 증례는 관상동맥 동맥류와 활성 악성 종양이 있는 환자에서 허혈성, 혈전성, 출혈성 위험을 균형 있게 다루는 것의 어려움을 보여줍니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Case Report: Giant left main coronary artery aneurysm complicated by recurrent coronary thrombosis in a patient with metastatic pancreatic adenocarcinoma",
+ "title_ko": "증례 보고: 전이성 췌관선암 환자에서 재발성 관상동맥 혈전증을 동반한 거대 좌주관부 관상동맥 동맥류",
+ "trial": null,
+ "type": "paper"
+}

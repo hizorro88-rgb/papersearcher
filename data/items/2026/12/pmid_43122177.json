@@ -1,0 +1,64 @@
+{
+ "abstract": "Pancreatic cancer remains largely unresponsive to immune checkpoint blockade, yet the tumor-intrinsic transcriptional mechanisms that sustain immune evasion are not fully understood. Here, we performed an in vivo CRISPR/Cas9 screen targeting transcription factors in an orthotopic murine PDAC model and identified FOXP1 as a tumor-intrinsic mediator of immune evasion. FOXP1 deficiency markedly inhibited tumor growth in immunocompetent hosts, but not immunodeficient mice, accompanied by enhanced CD8⁺ T cell infiltration, activation, and cytotoxic function, rendering tumors more susceptible to antigen-specific T-cell killing and sensitizing PDAC to immune checkpoint blockade. Mechanistically, FOXP1 directly transcriptionally activates CMTM6, a post-translational regulator of PD-L1, thereby maintaining PD-L1 stability and promoting an immunosuppressive tumor microenvironment. Restoration of CMTM6 expression in FOXP1-deficient tumors rescued PD-L1 levels and largely reversed the enhanced antitumor immunity and tumor suppression induced by FOXP1 loss. Clinically, analyses of immunotherapy-treated patient cohorts, human PDAC specimens, and humanized patient-derived xenograft models consistently demonstrated that elevated FOXP1 expression is associated with reduced CD8⁺ T-cell infiltration and diminished responsiveness to immune checkpoint blockade. Collectively, these findings identify a transcriptional-post-translational pathway by which tumor-intrinsic FOXP1 sustains immune evasion in PDAC and provide a strong rationale for combining FOXP1-targeted strategies with PD-1/PD-L1 blockade to overcome resistance to immunotherapy.",
+ "authors": [
+  "Yingying B",
+  "Yini L",
+  "Yang Z",
+  "Ting L",
+  "Junming H",
+  "Ze Y",
+  "Xiangyang L",
+  "Yixiao Y"
+ ],
+ "categories": [
+  "basic",
+  "drug",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-03",
+ "history": [
+  {
+   "date": "2026-12-03",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43122177",
+ "importance": 0.64,
+ "key_points_ko": [
+  "FOXP1 결핍은 면역 능력이 있는 동물 모델에서 종양 성장을 현저히 억제했습니다.",
+  "FOXP1 결핍은 CD8⁺ T 세포의 침투, 활성화, 세포 독성 기능을 강화했습니다.",
+  "FOXP1은 CMTM6를 전사적으로 활성화하여 PD-L1의 안정성을 유지하고 면역 회피를 매개합니다.",
+  "높은 FOXP1 발현은 환자 샘플에서 CD8⁺ T 세포 침투 감소 및 면역관문억제제 반응 저하와 연관되었습니다."
+ ],
+ "last_updated": "2026-12-03",
+ "links": {
+  "doi": "10.7150/ijbs.135841",
+  "nct": [],
+  "pmcid": "PMC13822326",
+  "pmid": "43122177"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2027-01-01",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Int J Biol Sci",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43122177/"
+ },
+ "summary_ko": "연구진은 생체 내 CRISPR/Cas9 스크리닝을 통해 전이성 췌관선암(PDAC) 모델에서 FOXP1이 면역 회피를 유발하는 핵심 전사 인자임을 확인했습니다. FOXP1 결핍은 면역 체계가 정상적인 숙주에서 종양 성장을 크게 억제하고 CD8⁺ T 세포의 침투와 활성화를 증가시켰습니다. 기전적으로 FOXP1은 PD-L1의 안정성을 유지하는 CMTM6를 직접 활성화하여 면역 억제적 종양 미세환경을 조성했습니다. 임상 분석 결과, 높은 FOXP1 발현은 CD8⁺ T 세포 침투 감소 및 면역관문억제제(immune checkpoint blockade) 치료에 대한 낮은 반응성과 연관되어 있었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Functional Genomic Screening Identifies FOXP1 as a Tumor-Intrinsic Mediator of Immune Evasion in Pancreatic Cancer",
+ "title_ko": "기능 유전체 스크리닝을 통해 췌장암에서 면역 회피의 종양 고유 매개체로 FOXP1 발굴",
+ "trial": null,
+ "type": "paper"
+}

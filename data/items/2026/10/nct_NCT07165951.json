@@ -14,17 +14,22 @@
    "date": "2026-10-06",
    "detail": null,
    "event": "created"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "모집 중 → 진행 중(모집 종료)",
+   "event": "trial_status_changed"
   }
  ],
  "id": "nct:NCT07165951",
- "importance": 0.89,
+ "importance": 1.0,
  "key_points_ko": [
-  "대상 질환: 전이성 췌장관선암(metastatic pancreatic ductal adenocarcinoma)",
-  "주요 평가변수: 전체 생존기간(OS)",
-  "목표 인원: 566명",
-  "임상 단계: 3상(PHASE3)"
+  "목표 인원은 566명입니다.",
+  "1차 평가지표는 전체생존기간(OS)입니다.",
+  "환자들은 1:1 비율로 무작위 배정되었습니다.",
+  "국내 기관은 0곳입니다."
  ],
- "last_updated": "2026-10-06",
+ "last_updated": "2026-12-03",
  "links": {
   "doi": null,
   "nct": [
@@ -47,23 +52,17 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT07165951"
  },
- "summary_ko": "본 연구는 전이성 췌장관선암(metastatic pancreatic ductal adenocarcinoma, mPDAC) 환자의 1차 치료로서 TQB2868 주사 및 anlotinib hydrochloride(안로티닙) 캡슐과 화학요법을 병용하는 치료를 위약 및 화학요법 병용과 비교합니다. 연구는 무작위배정, 공개, 위약 대조, 다기관 3상 임상시험으로 진행됩니다. 전체 생존기간(OS)이 주요 평가변수이며, 환자들은 1:1 비율로 무작위 배정됩니다. 총 목표 환자 수는 566명입니다.",
+ "summary_ko": "본 연구는 전이성 췌관선암(metastatic pancreatic ductal adenocarcinoma) 환자를 대상으로 TQB2868 주사 및 anlotinib hydrochloride 캡슐과 화학요법 병용요법을 위약과 화학요법 병용요법과 비교하는 무작위, 공개, 위약 대조, 다기관 3상 임상시험입니다. 1차 평가지표는 전체생존기간(OS)이며, 적격한 피험자들은 1:1 비율로 무작위 배정되었습니다. 총 목표 인원은 566명입니다. 초록에 명시되지 않음.",
  "summary_source": "llm",
  "tags": [],
  "title": "Clinical Trial Comparing TQB2868 Injection Combined With Anlotinib Hydrochloride Capsules With Placebo Combined With Chemotherapy as First-line Treatment for Metastatic Pancreatic Ductal Adenocarcinoma (mPDAC)",
- "title_ko": "전이성 췌장관선암(mPDAC) 1차 치료로서 TQB2868 주사 및 anlotinib 염산염 캡슐과 화학요법을 위약 및 화학요법과 비교하는 임상시험",
+ "title_ko": "전이성 췌장암 1차 치료로서 TQB2868 주사 및 anlotinib hydrochloride 캡슐과 화학요법을 위약 및 화학요법과 비교하는 임상시험",
  "trial": {
   "conditions": [
    "Metastatic Pancreatic Ductal Adenocarcinoma"
   ],
-  "contacts": [
-   {
-    "email": "yxj@163.com",
-    "name": "Xianjun Yu, Doctor",
-    "phone": "13801669875"
-   }
-  ],
-  "eligibility_ko": "선정 기준:\n- 동의서를 자발적으로 제출하고 순응도가 좋은 자\n- 만 18세 이상 75세 이하\n- 조직학 또는 세포학적으로 진단된 췌장관선암(PDAC)\n- AJCC 제8판 TNM 병기 기준 4기 전이성 췌장암\n- 이전에 전신 항암 치료나 임상시험용 약물 치료를 받은 적이 없는 자 (단, 보조/선행보조 치료의 경우 마지막 투여 후 재발/진행까지의 기간이 6개월 이상이고 독성이 회복된 경우는 허용)\n- RECIST v1.1 기준 최소 1개의 측정 가능한 병변 존재\n- ECOG 수행능력 점수 0~1점\n\n제외 기준:\n- 첫 투여 전 5년 이내에 다른 악성 종양이 있었거나 현재 있는 자\n- 정맥 주사, 혈채 채취 또는 경구 투약에 영향을 미치는 질환이 있는 자\n- 이전 치료의 부작용이 NCI CTCAE v5.0 기준 1등급 이하로 회복되지 않은 자\n- 첫 투여 전 4주 이내에 주요 수술을 받았거나 임상 기간 내 받을 예정인 자\n- 첫 투여 전 4주 이내에 NCI CTCAE v5.0 기준 3등급 이상의 출혈 사건이 있었던 자\n- 첫 투여 전 6개월 이내에 동맥/정맥 혈전증 병력이 있는 자",
+  "contacts": [],
+  "eligibility_ko": "선정 기준:\n- 자발적으로 동의서를 작성하고 준수도가 좋은 18세에서 75세 사이의 환자\n- 조직 또는 세포학적으로 진단된 췌관선암(PDAC) 및 AJCC 8판 기준 4기 전이성 췌장암\n- 이전 전신 항암 치료 또는 임상시험 약물 치료를 받지 않은 환자 (수술 전후 보조치료의 경우 마지막 투여 후 재발/진행까지의 기간이 6개월 이상이어야 함)\n- RECIST v1.1 기준 최소 1개의 측정 가능한 병변 존재\n- ECOG 수행능력 점수 0~1점 및 예상 생존 기간 12주 초과\n\n제외 기준:\n- 첫 투약 전 5년 이내에 다른 악성 종양의 병력이 있거나 현재 있는 경우\n- 정맥 주사, 채혈, 경구 투약에 영향을 미치는 다양한 요인이 있는 경우\n- 이전 치료의 부작용이 NCI CTCAE v5.0 기준 1등급 이하로 회복되지 않은 경우\n- 첫 투약 전 4주 이내에 주요 수술을 받았거나 임상 기간 동안 받을 예정인 경우\n- 첫 투약 전 4주 이내에 3등급 이상의 출혈 사건이 있었던 환자",
   "eligibility_text": "Inclusion Criteria:\n\n1. The subjects voluntarily joined this study, signed the Informed Consent Form (ICF), and showed good compliance;\n2. On the date of signing the ICF, aged between 18 and 75 years old (inclusive);\n3. Pancreatic ductal adenocarcinoma (PDAC) diagnosed by tissue or cytology;\n4. According to the American Joint Commission on Cancer (AJCC) 8th Edition Tumor, Node, Metastasis (TNM) staging system for pancreatic cancer, patients with stage IV metastatic pancreatic cancer;\n5. Have not received any systemic anti-tumor treatment or investigational drug therapy; If receiving neoadjuvant/adjuvant therapy, the time interval between the last administration and recurrence/progression must be ≥ 6 months, and the toxicity related to anti-tumor therapy has recovered to ≤ level 1 or the toxicity level specified in the inclusion criteria (excluding hair loss); According to RECIST v1.1, there is at least one measurable lesion. If the lesion has undergone local treatment (radiotherapy, ablation, interventional therapy, etc.) in the past, it must be clearly proven to have progressed in accordance with RECIST v1.1 before it can be considered a measurable lesion;\n\n7\\. Eastern Cooperative Oncology Group (ECOG) score from 0 to 1; Expected survival is greater than 12 weeks; 9. The laboratory inspection meets the protocol standards; 10. Women of childbearing age should agree to use effective contraceptive measures during the study period and within 6 months after the end of the study, and have a negative serum test within 7 days before enrollment in the study; Men should agree to use effective contraceptive measures during the study period and within 6 months after the end of the study period;\n\nExclusion Criteria:\n\n1. Have had or currently have other malignant tumors within the past 5 years prior to the first use of medication;\n2. There are various factors that affect intravenous injection, venous blood collection diseases, or oral medication (such as inability to swallow, chronic diarrhea, and intestinal obstruction);\n3. Adverse reactions from previous treatments have not recovered to NCI CTCAE v5.0 score ≤ 1, except for toxicity that has been determined by researchers to have no safety risks, such as grade 2 hair loss, grade 2 peripheral neurotoxicity, non clinically significant, and asymptomatic laboratory abnormalities;\n4. Those who have received major surgical treatment, significant traumatic injury, or are expected to undergo major surgery during the expected study treatment period within 4 weeks before the first medication, or have long-term untreated wounds or fractures;\n5. Subjects who experience any bleeding or bleeding events ≥ NCI CTCAE v5.0 grade 3 within 4 weeks prior to the first administration;\n6. Individuals who have experienced arterial/venous thrombotic events within 6 months prior to the first administration, such as cerebrovascular accidents (including transient ischemic attacks), deep vein thrombosis, pulmonary embolism, or any other history of severe thromboembolism (implantable venous infusion port or catheter-related thrombosis, or superficial vein thrombosis is not considered \"severe\" thromboembolism);\n7. hepatitis B virus (HBV) infected individuals cannot receive regular antiviral treatment throughout the entire process; HCV infected individuals (HCV Ab or HCV RNA positive): Researchers determine that they are in an unstable state or need to continue antiviral treatment. Regular antiviral treatment cannot be accepted during the study;\n8. Active syphilis infected individuals who require treatment;\n9. History of active pulmonary tuberculosis, idiopathic pulmonary fibrosis, organizing pneumonia, drug-induced pneumonia, radiation pneumonitis requiring treatment, or clinically symptomatic active pneumonia;\n10. Individuals with a history of abuse of psychotropic drugs who are unable to quit or have mental disorders;\n11. Individuals who are preparing for or have previously undergone allogeneic bone marrow transplantation or solid organ transplantation;\n12. Subjects with any severe and/or uncontrolled illnesses;\n13. Subjects who require immunosuppressive therapy, systemic or absorbable local hormone therapy to achieve immunosuppression and continue to use it within 7 days prior to the first dose (excluding corticosteroids with a daily dose of\\<10 mg prednisone or other therapeutic hormones);\n14. Tumor related symptoms are difficult to control;\n15. Known to be allergic to the components of research drug excipients;\n16. Those who have participated in and used other anti-tumor clinical trial drugs within 4 weeks before the first medication;\n17. Pregnant or breastfeeding subjects; According to the judgment of the researchers, there are serious situations that pose a threat to the safety of the subjects or affect their ability to complete the study.",
   "enrollment": 566,
   "has_results": false,
@@ -74,7 +73,7 @@
    "Paclitaxel for Injection",
    "TQB2868 Placebo"
   ],
-  "last_update_posted": "2026-05-29",
+  "last_update_posted": "2026-12-03",
   "location_countries": [
    "China"
   ],
@@ -84,15 +83,14 @@
    "biomarkers_required": [],
    "ecog_max": 1,
    "key_exclusions_ko": [
-    "최근 5년 이내 다른 악성 종양 병력",
-    "첫 투여 전 4주 이내 주요 수술 이력",
-    "최근 6개월 이내 동맥 또는 정맥 혈전증 병력",
-    "활동성 B형 및 C형 간염 또는 조절되지 않는 감염 질환"
+    "5년 이내 다른 악성 종양 병력",
+    "조절되지 않는 심각한 질병",
+    "임신 또는 수유 중인 자"
    ],
    "max_prior_lines": 0,
    "measurable_required": true,
    "min_prior_lines": 0,
-   "notes_ko": "이전 전신 항암 치료력이 없는 18~75세의 전이성 췌장관선암 환자",
+   "notes_ko": "이전 치료를 받지 않은 전이성 췌장암 환자를 위한 3상 임상시험",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [
@@ -109,7 +107,7 @@
   "sex": "ALL",
   "sponsor": "Shanghai Chia Tai Tianqing Pharmaceutical Technology Development Co., Ltd.",
   "start_date": "2025-12-02",
-  "status": "RECRUITING",
+  "status": "ACTIVE_NOT_RECRUITING",
   "study_type": "INTERVENTIONAL"
  },
  "type": "trial"

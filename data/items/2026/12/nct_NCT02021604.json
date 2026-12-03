@@ -1,0 +1,119 @@
+{
+ "abstract": "Low blood sugars are known to cause brain damage in newborn babies. One of the most common causes of low blood sugars persisting beyond the new born period is a condition called congenital hyperinsulinism (HI). This is a disease whereby the pancreas secretes too much insulin and causes low blood sugars. Twenty to forty percent of these babies will have brain damage. There are two forms of this disease. In one form only a small part of the pancreas makes too much insulin (focal HI) and in the other, the whole pancreas make too much insulin (diffuse HI). Another very similar disease is insulinoma which occurs after birth, but also causes hyperinsulinism. If a surgeon could know which part of the pancreas has the focal lesion he could remove it and cure the patient.\n\nThe purpose of this study is to investigate whether a new investigational drug called Fluorodopa F 18, when used with a PET scan, can find the focal lesion and guide the surgeon to remove it, thus curing the patient and preventing further brain damage.\n\nCongenital Hyperinsulinism (HI) is a disorder of insulin secretion that causes profound hypoglycemia leading to significant morbidity. It is the most common form of persistent neonatal hypoglycemia, and the most dangerous. Inappropriate insulin secretion causes not only hypoglycemia but also inability to release free fatty acids from adipose tissue and inability to release glycogen from the liver. Hence the brain is deprived of all the major fuel sources (glucose, beta-hydroxybutyrate and lactate) for energy thus leading to the high incidence of brain damage. In up to 50% of cases of congenital hyperinsulinism, medical therapy fails and surgical resection of the pancreas is necessary. Previous techniques developed to differentiate those patients with focal HI in whom surgery could result in a cure are very invasive and put the infants at risk for hypoglycemic brain damage or arterial thrombosis.\n\nIt is known that the beta cells in the pancreatic islets, similar to other neuroendocrine tissues, contain amino acid decarboxylase (AADC). Beta cells take up L-Dopa and convert it into dopamine by AADC. It was proposed that as other neuroendocrine tumors such as phaeochromocytoma and carcinoid tumors express AADC and can be very easily visualized using Fluorodopa F 18 PET then so also would the pancreas be easily and accurately visualized. After initial reports demonstrated the effectiveness, safety and accuracy, there have been now over 200 patients with HI reported in the literature who have had Fluorodopa F 18 PET scans with suggestions that referral to major HI centers for Fluorodopa F 18 PET CT is now an integral part of standard of care management of patients with HI that require surgery. Fluorodopa F 18 PET scanning for patients with Hyperinsulinism is now established in Europe and Australia, and has close to 95% sensitivity. When linked to Computed Tomography (CT) image of the pancreas, Fluorodopa F 18 PET allows the surgeon to image the pancreas in three dimensions, to even more accurately identify the site of the focal lesion, increasing the chance of a sufficient partial pancreatectomy to cure the patient.\n\nSimilarly, insulinomas are neuroendocrine cell tumors that are typically benign (90%) and very rare occurring in 1-4 per million of the population with \\> 50% occurring in adults \\>age 25 years. Biochemical differentiation of insulinomas from congenital hyperinsulinism may be aided by the use of the pro-insulin:insulin ratio, by the age of presentation and by the history. The standard of care for insulinoma is to remove them once identified, rather than long term medical treatment. Current imaging techniques include CT scan pancreas, endoscopic ultrasound of the pancreas and MRI pancreas however despite using these modalities in some patients the insulinoma may not be found. 18F-DOPA has been shown to be superior than MIBG scanning for neuroendocrine tumors such as phaeochromocytoma, but there is very little data in patients with insulinoma. Moreover, patients with MEN 1 and insulinoma may have more than one tumor, which if missed with conventional imaging could result in failure to cure with surgery.\n\nThe objectives of this study are:\n\n1. To determine, using Positron Emission Tomography, whether or not the uptake of a radiopharmaceutical agent, Fluorodopa 18F (18F-DOPA) produced in a cyclotron located at a distance far from the imaging center will produce qualitatively adequate pancreatic images in patients with congenital hyperinsulinism\n2. To determine, using direct comparisons, whether or not Fluorodopa 18F Positron Emission Tomography (18F-DOPA PET) combined with Computed Tomography (CT) will produce pancreatic images matching the gold-standard of histopathological findings at surgery for partial or complete pancreatectomy in the treatment of patients with congenital hyperinsulinism\n3. To determine, using direct comparisons, whether or not Fluorodopa 18F Positron Emission Tomography (18F-DOPA PET) combined with Computed Tomography (CT) will produce pancreatic images matching the gold-standard of histopathological findings at surgery for insulinomas\n4. To determine the best way to interpret the 18F-DOPA PET scans comparing SUV max:SUV sub max at a ratio of the current 1.5, a suggested 1.3 and by using visual inspection of the images.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "diagnosis",
+  "supportive",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "phase1",
+ "first_seen": "2026-12-03",
+ "history": [
+  {
+   "date": "2026-12-03",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT02021604",
+ "importance": 0.73,
+ "key_points_ko": [
+  "18세 이하의 선천성 고인슐린혈증 및 인슐린종 환자 250명을 대상으로 진행하는 1상 임상시험입니다.",
+  "Fluorodopa F 18 PET-CT를 사용하여 췌장 내 국소 병변의 위치를 정밀하게 진단할 수 있는지 평가합니다.",
+  "약물 치료에 반응하지 않는 환자에서 수술적 완치 가능성을 높이고 저혈당으로 인한 뇌 손상을 예방하고자 합니다."
+ ],
+ "last_updated": "2026-12-03",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT02021604"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:PHASE1"
+ ],
+ "published_at": "2013-12-27",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cook Children's Health Care System",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT02021604"
+ },
+ "summary_ko": "이 임상시험은 선천성 고인슐린혈증과 인슐린종 환자를 대상으로 Fluorodopa F 18(플루오로도파 F 18) PET-CT 검사의 병변 진단 정확도를 평가하는 1상 연구입니다. 신생아 및 소아에서 심각한 저혈당을 유발하는 췌장 내 국소 병변의 위치를 명확히 파악하여 수술적 절제를 돕는 것을 목표로 합니다. 약물 치료에 실패했거나 완치를 위한 수술을 희망하는 최대 250명의 환자를 대상으로 진행됩니다. PET-CT 영상 결과를 수술 후 조직병리 결과와 비교 검증합니다.",
+ "summary_source": "llm",
+ "tags": [
+  "Congenital Hyperinsulinism",
+  "HI",
+  "Hypoglycemia",
+  "FDOPA",
+  "18F-DOPA",
+  "Hyperinsulinism",
+  "Insulinoma"
+ ],
+ "title": "Fluorodopa F 18 in Congenital Hyperinsulinism and Insulinoma",
+ "title_ko": "선천성 고인슐린혈증 및 인슐린종 환자에서 Fluorodopa F 18 PET 검사의 유용성 평가 1상 임상시험",
+ "trial": {
+  "conditions": [
+   "Congenital Hyperinsulinism",
+   "Insulinoma"
+  ],
+  "contacts": [
+   {
+    "email": "Deborah.Rafferty@cookchildrens.org",
+    "name": "Deborah Rafferty, PhD",
+    "phone": "682-303-1363"
+   }
+  ],
+  "eligibility_ko": "선정 기준:\n• 생후 1일 이상 18세 이하의 선천성 고인슐린혈증(HI) 또는 인슐린종 환자\n• 표준 약물 치료에 실패하여 심각한 저혈당 예방 및 뇌 기능 보존을 위해 수술이 권장되는 환자\n• 약물 치료에도 불구하고 혈당이 70 mg/dL 미만으로 떨어지거나 연령별 기준 시간을 공복으로 유지하지 못하는 환자\n• 유전자 검사상 미만성(diffuse) 질환으로 확정되지 않았거나 국소 병변이 의심되는 환자\n• 임상적 평가를 바탕으로 병변 절제 수술을 희망하는 환자 및 보호자\n\n제외 기준:\n• 선천성 고인슐린혈증 진단이 없는 환자\n• 유전자 검사를 통해 미만성 고인슐린혈증으로 확인된 환자\n• 임신 중인 환자\n• Fluorodopa F 18 투여 후 48시간 동안 모유 수유를 중단할 수 없는 수유부\n• Fluorodopa F 18 약물에 알레르기가 있는 환자",
+  "eligibility_text": "Inclusion Criteria:\n\n* Patients with HI, age 1 day and older, attending the Cook Children's Congenital Hyperinsulinism Center and being treated by an Endocrinologist which may be the PI or a partner of this clinician.\n* The patient's Endocrinologist has determined that the patient cannot be safely managed with standard medical therapy (failed) and surgery is recommended to prevent future episodes of severe hypoglycemia and preserve brain function. Failure of medical therapy is defined as both:\n\n  * Hypoglycemia (blood glucose \\<70 mg/dL) on a single measure despite the use of anti-hypoglycemic medications, if applicable to the individual patient, including, but not limited to diazoxide or octreotide\n  * Inability to fast, defined as the inability to maintain a blood glucose \\>50 mg/dL for: 1) more than 12 hours for infants \\< 1 year of age; 2) more than 15 hours 1-3 years of age; 3) more than 18 hours over 3 years of age\n* Patients in whom the genetic testing (if available and informative) does not prove diffuse HI disease. Such children might be considered if they have one or more of the following situations:\n\n  * no genetic testing results (e.g., due to insurance denial or parental refusal)\n  * negative genetic testing (note: only 75% of mutations may be found with existing technology)\n  * no autosomal recessive mutations in ABCC8 or KCNJ11 on the maternal allele\n  * no autosomal dominant mutations in ABCC8 or KCNJ11\n* Patients thought to have focal HI disease based on genetic testing, or insulinoma based on clinical evaluation and have well-controlled blood glucose levels with any degree of dietary or medical management, BUT the patient and their parent(s) or LAR wishes to proceed with surgery for a possible cure of disease.\n\nExclusion Criteria\n\n* Patients who do not have a diagnosis of HI\n* Patients with genetic evidence of diffuse HI\n* Patients who are pregnant\n* Nursing mothers who are unwilling to discontinue breastfeeding their infant for 48 hours after 18F-DOPA injection\n* Patients with a known allergy to 18F-DOPA agent",
+  "enrollment": 250,
+  "has_results": false,
+  "interventions": [
+   "Fluorodopa F 18"
+  ],
+  "last_update_posted": "2026-12-03",
+  "location_countries": [
+   "United States"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [],
+   "ecog_max": null,
+   "key_exclusions_ko": [
+    "임신 중인 환자",
+    "Fluorodopa F 18 주사 후 48시간 이내 수유 중단 불가 환자",
+    "Fluorodopa F 18 성분 알레르기 환자",
+    "유전자 검사상 미만성 고인슐린혈증으로 확인된 환자"
+   ],
+   "max_prior_lines": null,
+   "measurable_required": null,
+   "min_prior_lines": null,
+   "notes_ko": "선천성 고인슐린혈증 또는 인슐린종이 있는 18세 이하 소아·청소년 환자를 위한 진단 임상시험입니다.",
+   "prior_excluded": [],
+   "prior_required": [],
+   "setting": [],
+   "source": "llm"
+  },
+  "max_age": "18 Years",
+  "min_age": null,
+  "n_locations": 1,
+  "nct_id": "NCT02021604",
+  "phase": "PHASE1",
+  "primary_completion_date": "2028-01",
+  "sex": "ALL",
+  "sponsor": "Cook Children's Health Care System",
+  "start_date": "2013-10-09",
+  "status": "RECRUITING",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

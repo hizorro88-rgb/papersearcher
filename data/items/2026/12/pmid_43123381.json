@@ -1,0 +1,68 @@
+{
+ "abstract": "OBJECTIVES: Surgical resection is the standard treatment for non-functioning pancreatic neuroendocrine neoplasms (NF-PanNENs). However, it is unclear whether resection or active surveillance is the recommended treatment for small- and low-grade NF-PanNENs. Therefore, in this study, we aimed to clarify the appropriate treatment strategy for these NF-PanNENs.\nMETHODS: We analyzed the data of 119 patients who were pathologically and clinically diagnosed with NF-PanNENs. We evaluated the associations between treatment methods and oncological outcomes, as well as the details of surgery-related complications and morphological changes during follow-up.\nRESULTS: A total of 74 patients had neuroendocrine tumor (NET) G1 with tumor diameter ≤ 20 mm. Of these, 23 (31%) and 51 (69%) patients underwent active surveillance and surgical resection, respectively. There were no significant differences in the 5-year disease-specific and overall survival rates between the two groups (P = not available and 0.78, respectively). In the active surveillance group, no cases of radiological evidence of lymph node or distant metastasis were detected during the observation period. Eight patients (35%) showed tumor growth, with a mean tumor growth diameter of 0.65 mm per year and a maximum increase in tumor size of 4 mm. In the surgical resection group, no recurrence was observed, and the rates of postoperative complications (Clavien-Dindo grade ≥ Ⅲ), new-onset diabetes mellitus, pancreatic enzyme intake, and readmission owing to surgery-related complications were 29%, 18%, 12%, and 14%, respectively.\nCONCLUSIONS: Considering both prognosis and surgery-related complications, active surveillance may be a tolerable treatment strategy for NF-PanNET G1 with a tumor diameter ≤ 20 mm.",
+ "authors": [
+  "Izumo W",
+  "Saito R",
+  "Amemiya H",
+  "Kuratomi N",
+  "Kawakami S",
+  "Takano S",
+  "Maruyama S",
+  "Takiguchi K"
+ ],
+ "categories": [
+  "surgery",
+  "treatment",
+  "diagnosis",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-03",
+ "history": [
+  {
+   "date": "2026-12-03",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43123381",
+ "importance": 0.55,
+ "key_points_ko": [
+  "종양 크기 20mm 이하의 NET G1 환자 74명 중 23명(31%)은 적극적 관찰, 51명(69%)은 수술적 절제술을 받았습니다.",
+  "두 그룹 간 5년 전체 생존율에서 유의미한 차이가 없었습니다(P=0.78).",
+  "적극적 관찰 그룹에서는 림프절이나 원격 전이가 관찰되지 않았으며, 8명(35%)에서 연간 평균 0.65mm의 종양 성장이 관찰되었습니다.",
+  "수술 절제 그룹에서는 재발이 없었으나, 3등급 이상의 수술 후 합병증 발생률은 29%였습니다."
+ ],
+ "last_updated": "2026-12-03",
+ "links": {
+  "doi": "10.1007/s00423-026-04271-4",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43123381"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Comparative Study"
+ ],
+ "published_at": "2026-09-12",
+ "relevance": 0.42,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Langenbecks Arch Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43123381/"
+ },
+ "summary_ko": "이 연구는 20mm 이하의 소형 비기능성 췌장 신경내분비종양(NF-PanNEN) G1 환자들을 대상으로 수술적 절제술과 적극적 관찰(active surveillance)의 치료 성과를 비교했습니다. 총 74명의 환자 중 23명은 적극적 관찰을, 51명은 수술적 절제술을 받았습니다. 두 그룹 간 5년 전체 생존율에는 유의미한 차이가 없었습니다. 연구진은 예후와 수술 관련 합병증을 고려할 때 20mm 이하의 NF-PanNET G1 환자에게 적극적 관찰이 감내할 만한 치료 전략일 수 있다고 결론지었습니다.",
+ "summary_source": "llm",
+ "tags": [
+  "신경내분비종양"
+ ],
+ "title": "Evaluation of the treatment strategy for small non-functioning pancreatic neuroendocrine tumors G1: resection versus active surveillance at a retrospective single-center study",
+ "title_ko": "소형 비기능성 췌장 신경내분비종양 G1의 치료 전략 평가: 후향적 단일 기관 연구에서의 절제술 대 적극적 관찰",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,62 @@
+{
+ "abstract": "Gemcitabine-resistant pancreatic ductal adenocarcinoma (PDAC) can acquire an oxidative phosphorylation (OXPHOS)-high phenotype, creating a therapeutically exploitable vulnerability. Here, we developed compound 17, a triphenylphosphonium-conjugated CPI-613 derivative that suppresses pyruvate dehydrogenase complex (PDC) activity and mitochondrial respiration. By perturbing oxidative metabolism and redox homeostasis, 17 induced mitochondrial dysfunction and ferroptotic cell death, with PANC-1-GemR cells displaying greater sensitivity than parental PANC-1 cells. This selectivity translated in vivo: 17 outperformed gemcitabine in resistant xenografts and dose-dependently suppressed syngeneic Panc02 tumors. Compound 17 also attenuated EMT-associated phenotypes and hepatic metastatic burden without overt toxicity. These findings identify OXPHOS dependence as an actionable vulnerability in drug-resistant PDAC and position 17 as a promising mitochondria-targeted candidate for treating PDAC and limiting hepatic metastasis.",
+ "authors": [
+  "Yang M",
+  "Ou J",
+  "Yang H",
+  "Xu M",
+  "Dai Z",
+  "Yan H",
+  "Gan L",
+  "He Y"
+ ],
+ "categories": [
+  "drug",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-03",
+ "history": [
+  {
+   "date": "2026-12-03",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43125378",
+ "importance": 0.57,
+ "key_points_ko": [
+  "화합물 17은 피루브산 탈수소효소 복합체(PDC) 활성과 미토콘드리아 호흡을 억제합니다.",
+  "산화적 인산화(OXPHOS) 의존성을 타겟으로 하여 젬시타빈 내성 췌장암 세포에 세포사멸을 유도합니다.",
+  "동물 실험에서 젬시타빈 내성 이식편 대비 우수한 효과를 보였으며 간 전이를 감소시켰습니다."
+ ],
+ "last_updated": "2026-12-03",
+ "links": {
+  "doi": "10.1021/acs.jmedchem.6c02810",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43125378"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-20",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Med Chem",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43125378/"
+ },
+ "summary_ko": "연구진은 젬시타빈 내성 췌관선암(PDAC)의 취약점을 공략하기 위해 미토콘드리아를 표적하는 화합물 17을 개발했습니다. 이 약물은 피루브산 탈수소효소 복합체(PDC) 활성과 미토콘드리아 호흡을 억제하여 미토콘드리아 기능 장애와 철포생성 세포사멸(ferroptotic cell death)을 유도합니다. 젬시타빈 내성 세포주가 부모 세포주보다 더 큰 민감성을 보였으며 동물 실험에서도 내성 종양을 억제했습니다. 또한 상피간엽이행(EMT) 관련 표현형을 완화하고 명백한 독성 없이 간 전이 부담을 줄였습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "A Mitochondria-Targeted CPI-613 Derivative Overcomes Gemcitabine Resistance and Reduces Hepatic Metastasis in Pancreatic Cancer",
+ "title_ko": "미토콘드리아 표적 CPI-613 유도체는 췌장암에서 젬시타빈 내성을 극복하고 간 전이를 감소시킵니다",
+ "trial": null,
+ "type": "paper"
+}

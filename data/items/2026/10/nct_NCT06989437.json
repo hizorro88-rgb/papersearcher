@@ -23,12 +23,11 @@
  "id": "nct:NCT06989437",
  "importance": 1.0,
  "key_points_ko": [
-  "대상 질환은 악액질을 동반한 전이성 췌관선암(mPDAC)입니다.",
-  "시험 치료는 폰세그로맙(ponsegromab)과 전신 항암화학요법의 병용 치료입니다.",
-  "대조군은 위약(placebo)과 전신 항암화학요법의 병용 치료입니다.",
-  "목표 참여 인원은 총 982명이며, 국내 10개 기관이 참여합니다."
+  "목표 인원은 총 982명이며, 국내 10개 기관이 참여합니다.",
+  "1차 전신 항암 치료(nab-paclitaxel plus gemcitabine 또는 FOLFIRINOX)와 병용하여 ponsegromab 또는 위약을 평가합니다.",
+  "초기 등록은 2b상으로 진행되며, 이후 3상으로 확대됩니다."
  ],
- "last_updated": "2026-12-02",
+ "last_updated": "2026-12-03",
  "links": {
   "doi": null,
   "nct": [
@@ -51,7 +50,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT06989437"
  },
- "summary_ko": "본 임상시험은 전이성 췌관선암(metastatic pancreatic ductal adenocarcinoma, mPDAC)과 악액질(cachexia)을 동반한 성인 환자의 1차 치료로서 전신 항암화학요법에 폰세그로맙(ponsegromab) 또는 위약(placebo)을 병용하여 효과, 안전성, 내인성을 평가합니다. 1차 항암화학요법(nab-paclitaxel(납-파클리탁셀) plus gemcitabine(젬시타빈) 또는 FOLFIRINOX(폴피리녹스))을 일정 기간 완료한 환자들을 대상으로 진행됩니다. 연구는 2b상과 3상 단계로 나누어 진행되며, 무작위 배정 및 이중맹검 방식으로 수행됩니다. 목표 인원은 982명이며, 국내 기관 10곳이 포함됩니다.",
+ "summary_ko": "이 연구는 체중 감소와 피로를 동반한 전이성 췌관선암(metastatic pancreatic ductal adenocarcinoma, mPDAC) 및 악액질(cachexia) 성인 환자를 대상으로 1차 전신 항암 치료(nab-paclitaxel plus gemcitabine 또는 FOLFIRINOX)와 병용하여 ponsegromab(폰세그로맙) 또는 위약(placebo)을 투여했을 때의 효능, 안전성, 내인성을 평가하기 위한 임상 2b/3상 시험입니다. 환자들은 무작위 배정되어 ponsegromab 또는 위약을 투여받으며, 약물 투여는 Q4W SC(4주 간격 피하 주사)로 진행됩니다. 이 연구는 2b상에서 최적의 용량을 선정하고 3상을 통해 전체 생존 기간 등을 평가하며, 국내 10개 기관을 포함하여 환자를 모집하고 있습니다.",
  "summary_source": "llm",
  "tags": [
   "pancreatic cancer",
@@ -64,7 +63,7 @@
   "fatigue"
  ],
  "title": "A Study to Learn About the Medicine Ponsegromab in Adults With Cancer of the Pancreas Which Has Spread and Caused Significant Body Weight Loss and Fatigue",
- "title_ko": "전이성 췌장암 및 악액질 성인 환자를 위한 폰세그로맙(ponsegromab) 연구",
+ "title_ko": "전이성 췌장암 및 악액질 환자 대상 폰세그로맙(ponsegromab)의 효과와 안전성을 평가하는 임상시험",
  "trial": {
   "conditions": [
    "Cachexia",
@@ -77,7 +76,7 @@
     "phone": "1-800-718-1021"
    }
   ],
-  "eligibility_ko": "선정 기준: - 서면 동의서 서명 완료 - 전이성 췌관선암(metastatic pancreatic ductal adenocarcinoma)으로 확진된 환자 - 피어론(Fearon) 체중 감소 기준에 따른 악액질 진단 - 1차 전신 항암화학요법(nab-paclitaxel plus gemcitabine 1주기 또는 FOLFIRINOX 2주기) 완료 - ECOG 수행능력(PS) 0~1 및 예상 생존 기간 4개월 이상. 제외 기준: - 음식 섭취 감소에 대한 현재 활성 상태의 가역적 원인 존재 - 다른 이유로 인한 악액질 - 심부전의 과거력 또는 현재 진단 - 좌심실 구혈률(LVEF) 50 미만 - 스크리닝 또는 무작위 배정 시점에 경관 영양(tube feeding) 또는 비경구 영양(parenteral nutrition)을 받는 경우 - 신경내분비종양, 선방세포 췌장암, 증상성 뇌전이 등 중추신경계 전이.",
+  "eligibility_ko": "선정 기준:\n- 서면 동의서 작성 가능\n- 전이성 췌관선암(metastatic pancreatic ductal adenocarcinoma)의 확진 기록\n- Fearon 기준에 따른 체중 감소로 정의된 악액질(cachexia)\n- 1차 전신 항암 치료(nab-paclitaxel과 gemcitabine 28일 주기 1회 또는 FOLFIRINOX 14일 주기 2회) 완료 및 2주기 항암 치료 전\n- ECOG 수행능력(PS) 0~1 및 예상 여명 4개월 이상\n\n제외 기준:\n- 음식 섭취 감소의 현재 활성 및 가역적 원인 존재\n- 다른 원인에 의한 악액질\n- 심부전의 과거력 또는 현재 진단 (좌심실 박출률 또는 뉴욕심장협회 분류 무관)\n- 좌심실 박출률 < 50%\n- 스크리닝 또는 무작위 배정 시점에 튜브 영양이나 비경구 영양을 받고 있는 경우\n- 단일클론항체 제제에 대한 알레르기 또는 아나필락시스 반응력\n- 신경내분비암 또는 아세포 췌장암, 증상이 있는 뇌전이 등 중추신경계 전이\n- 신장 질환으로 투석이 필요하거나 eGFR < 30 mL/min/1.73m2인 경우",
   "eligibility_text": "Key inclusion Criteria:\n\n* Signed Informed Consent Document\n* Documented active diagnosis of metastatic pancreatic ductal adenocarcinoma\n* Cachexia defined by Fearon criteria of weight loss\n* Completed 1 x 28-day cycle of first-line systemic nab-paclitaxel and gemcitabine chemotherapy or 2 x 14-day cycles of FOLFIRINOX chemotherapy and prior to receiving Cycle 2 chemotherapy\n* ECOG PS ≤1 with life expectancy of at least 4 months\n\nKey Exclusion Criteria:\n\n* Current active reversible causes of decreased food intake\n* Cachexia caused by other reasons\n* Any prior or current clinical diagnosis of heart failure, irrespective of left ventricular ejection fraction or New York Heart Association classification\n* Left ventricular ejection fraction \\<50%\n* Receiving tube feedings or parenteral nutrition at the time of Screening or Randomization\n* History of allergic or anaphylactic reaction to any therapeutic or diagnostic monoclonal antibody\n* History of allergy or hypersensitivity to any of the chemotherapeutics or any of their excipients\n* Neuroendocrine (carcinoid, islet cell) or acinar pancreatic carcinoma, symptomatic brain metastasis, leptomeningeal disease or other active CNS metastases\n* Inadequate liver function\n* Renal disease requiring dialysis or eGFR \\<30 mL/min/1.73m2",
   "enrollment": 982,
   "has_results": false,
@@ -176,20 +175,19 @@
    "biomarkers_required": [],
    "ecog_max": 1,
    "key_exclusions_ko": [
-    "심부전 병력 또는 좌심실 구혈률 50 미만",
-    "경관 영양 또는 비경구 영양 투여 중인 환자",
-    "증상성 뇌전이 또는 중추신경계 전이",
-    "신경내분비종양 또는 선방세포 췌장암"
+    "심부전 병력 또는 좌심실 박출률 < 50%",
+    "증상이 있는 뇌전이 또는 중추신경계 전이",
+    "투석이 필요한 신장 질환",
+    "단일클론항체 알레르기 병력"
    ],
    "max_prior_lines": 0,
    "measurable_required": null,
    "min_prior_lines": 0,
-   "notes_ko": "1차 전신 항암화학요법을 일부 진행한 악액질 동반 전이성 췌장암 환자",
+   "notes_ko": "1차 항암 치료(nab-paclitaxel+gemcitabine 또는 FOLFIRINOX)를 막 시작하여 완료한 악액질 동반 전이성 췌장암 환자",
    "prior_excluded": [],
    "prior_required": [
     "gemcitabine",
-    "FOLFIRINOX",
-    "taxane"
+    "FOLFIRINOX"
    ],
    "setting": [
     "metastatic"

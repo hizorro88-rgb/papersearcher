@@ -1,0 +1,66 @@
+{
+ "abstract": "BACKGROUND: Pancreatic cancer (PC) remains one of the most aggressive malignancies, with poor outcomes driven by late diagnosis, metastatic progression, and resistance to systemic therapies. Non-coding RNAs (ncRNAs), including microRNAs (miRNAs), long non-coding RNAs (lncRNAs), circular RNAs (circRNAs), and PIWI-interacting RNAs (piRNAs), have emerged as important regulators of pancreatic cancer biology and therapeutic response. This review summarizes current evidence on the biological and clinical roles of ncRNAs in pancreatic cancer, including their molecular targets, involvement in tumor progression and drug resistance, and potential as biomarkers and therapeutic targets. It also considers associations between inherited genetic variants and treatment outcomes, as well as the relationship between epigenetic regulation, ncRNA activity, and therapeutic resistance.\nRECENT FINDINGS: Dysregulated miRNAs modulate oncogenic and tumor-suppressive pathways through post-transcriptional regulation of target genes, including signaling networks such as PI3K/AKT, MAPK, JAK/STAT, NF-κB, and TGF-β. In precursor lesions such as intraductal papillary mucinous neoplasms (IPMNs), altered miRNA profiles may contribute to neoplastic progression and malignant transformation through regulation of genes involved in proliferation, apoptosis, and epigenetic control. miRNAs such as miR-221/222 have also been implicated in gemcitabine resistance, including through modulation of PTEN-associated survival signaling. lncRNAs regulate pancreatic cancer through diverse mechanisms involving chromatin remodeling, transcriptional regulation, competing endogenous RNA networks, protein interactions, and signaling pathways, with HOTAIR, HOTTIP, MALAT1, PVT1, and other lncRNAs implicated in tumor progression and therapeutic resistance. circRNAs, owing to their structural stability and ability to regulate miRNA availability, signaling pathways, and tumor-microenvironment interactions, have emerged as potential regulators of metastasis, chemoresistance, and liquid-biopsy biomarkers. piRNAs and PIWI proteins represent an emerging ncRNA axis that may influence pancreatic carcinogenesis through epigenetic and post-transcriptional mechanisms, although mechanistic and clinical evidence remains comparatively limited. In an observational study of locally advanced pancreatic cancer, inherited variants in genes involved in gemcitabine metabolism and transport were associated with treatment response and severe neutropenia. Separately, preclinical findings link epigenetic regulation of the lncRNA PVT1 to gemcitabine resistance in pancreatic cancer models.\nCONCLUSION: Collectively, ncRNAs constitute a multilayered regulatory network connecting epigenetic control, post-transcriptional regulation, oncogenic signaling, tumor-microenvironment interactions, and therapeutic response in pancreatic cancer. Despite promising diagnostic, prognostic, and therapeutic implications, most evidence remains preclinical or derived from relatively limited clinical cohorts. The reported associations between inherited variants and outcomes of gemcitabine-based treatment require further validation before they can inform treatment selection. Standardized detection methods, mechanistic validation, prospective multicenter studies, and evaluation of clinically applicable delivery and targeting strategies are required before ncRNA-based approaches can be incorporated into routine pancreatic cancer management.",
+ "authors": [
+  "Hasani F",
+  "Hokmabadi M",
+  "Gandomkar H",
+  "Bozorgi R",
+  "Kaviandost P",
+  "Namazee M",
+  "Ghoodjani E",
+  "Soroush MZ"
+ ],
+ "categories": [
+  "basic",
+  "treatment",
+  "diagnosis",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-03",
+ "history": [
+  {
+   "date": "2026-12-03",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43126677",
+ "importance": 0.72,
+ "key_points_ko": [
+  "miRNA, lncRNA, circRNA, piRNA 등의 비코드 RNA(ncRNAs)는 췌장암의 종양 진행, 전이, 약물 저항성을 조절합니다.",
+  "miR-221/222는 PTEN 연관 생존 신호전달 조절을 통해 gemcitabine 저항성과 연관되어 있습니다.",
+  "국소진행성 췌장암 환자의 관찰 연구에서 gemcitabine 대사 및 수송 유전자의 유전적 변이가 치료 반응 및 중증 호중구감소증과 연관을 보였습니다.",
+  "대부분의 증거는 전임상 단계이거나 제한된 임상 코호트에서 유래하여 표준 치료에 도입하기 전 추가 검증이 필요합니다."
+ ],
+ "last_updated": "2026-12-03",
+ "links": {
+  "doi": "10.1002/cnr2.70787",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43126677"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Rep (Hoboken)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43126677/"
+ },
+ "summary_ko": "이 논문은 췌장암(pancreatic cancer) 생물학 및 치료 반응에서 비코드 RNA(ncRNA)의 역할에 관한 최신 문헌을 검토한 리뷰 논문입니다. 마이크로RNA(miRNAs), 긴 비코드 RNA(lncRNAs), 원형 RNA(circRNAs) 등이 종양 진행, 전이, 그리고 gemcitabine(젬시타빈) 등의 약물 저항성에 관여함을 요약합니다. 또한, 유전적 변이가 치료 결과에 미치는 영향과 후성유전학적 조절의 관계를 다룹니다. 초록에 따르면 대부분의 근거는 전임상 연구이거나 제한된 임상 코호트에서 도출되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Pancreatic Cancer and Non-Coding RNAs: Insights Into Epigenetic and Pharmacogenetic Implications",
+ "title_ko": "췌장암과 비코드 RNA: 후성유전학적 및 약물유전학적 영향에 대한 통찰",
+ "trial": null,
+ "type": "paper"
+}

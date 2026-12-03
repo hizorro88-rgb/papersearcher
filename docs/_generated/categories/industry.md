@@ -16,27 +16,58 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 60건 · 최근 30일 32건
+전체 62건 · 최근 30일 34건
 
 월별 보기: [2026-12](industry/2026-12.md) · [2026-11](industry/2026-11.md) · [2026-10](industry/2026-10.md)
 
 ## 최근 30일
 
 <a id="nct-nct03816163"></a>
-#### [전이성 췌장암 성인 환자를 대상으로 한 zolbetuximab(이미아브362) 연구](https://clinicaltrials.gov/study/NCT03816163)
+#### [전이성 췌장암 성인 환자를 대상으로 한 졸베툭시맙(zolbetuximab) 연구](https://clinicaltrials.gov/study/NCT03816163)
 <small>A Study of Zolbetuximab (IMAB362) in Adults With Pancreatic Cancer</small>
 
-`임상시험` `2상` `신약·치료제` `제약사·규제` `치료 전반` · 2019-01-25 · ClinicalTrials.gov · Astellas Pharma Global Development, Inc. · 중요도 1.00
+`임상시험` `2상` `신약·치료제` `치료 전반` `제약사·규제` · 2019-01-25 · ClinicalTrials.gov · Astellas Pharma Global Development, Inc. · 중요도 1.00
 
 **NCT03816163** · 2상 · 완료 · 국내 10곳 · [참여 조건·기관 보기](../../_generated/trials/NCT03816163.md)
 
-이 연구는 CLDN18.2 단백질이 발현된 전이성 췌장암 성인 환자를 대상으로 zolbetuximab(조베툭시맙)과 화학요법 병용요법의 안전성과 유효성을 평가하기 위한 임상시험입니다. 환자들은 zolbetuximab과 화학요법 또는 화학요법 단독 치료를 받게 됩니다. 초록에 따르면 아스텔라스(Astellas)사는 2025년 10월 최종 전체생존기간(OS) 분석 이후 2025년 12월부터 zolbetuximab의 췌장암 개발 프로그램을 중단하기로 했습니다.
+이 임상시험은 전이성 췌장암 성인 환자를 대상으로 zolbetuximab과 화학요법(chemotherapy) 병용 투여의 안전성과 유효성을 평가했습니다. 종양 세포에 Claudin 18.2(CLDN18.2) 단백질이 발현된 전이성 췌장암 환자를 대상으로 zolbetuximab 용량을 결정하고 생존율 개선 여부를 확인하고자 했습니다. 스폰서인 아스텔라스(Astellas)사는 2025년 10월 최종 전체 생존기간(OS) 분석 이후 2025년 12부로 zolbetuximab 췌장암 개발 프로그램을 종료할 예정입니다. 초록에 구체적인 생존기간, 반응률, 위험비 등의 수치는 명시되지 않았습니다.
 
-- 목표 인원은 393명이며 국내 10곳의 기관이 참여했습니다.
-- 이전 화학요법 치료를 받지 않은 전이성 췌장암 환자 중 종양 세포의 75% 이상에서 CLDN18.2 발현이 확인된 환자가 대상입니다.
-- 아스텔라스사는 최종 전체생존기간 분석에 따라 2025년 12월부터 본 췌장암 개발 프로그램을 종료할 예정입니다.
+- 목표 인원은 393명이며 전 세계적으로 진행되었습니다.
+- 참여 환자는 zolbetuximab과 화학요법 병용 또는 화학요법 단독 치료를 받았습니다.
+- 아스텔라스사는 2025년 10월 최종 전체 생존기간 분석 후 2025년 12월부터 췌장암 개발 프로그램을 종료합니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT03816163) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT03816163)</small>
+
+---
+<a id="pmid-43127391"></a>
+#### [경구 피임약 및 폐경 후 호르몬 요법 사용과 췌장암 위험: 체계적 문헌고찰, 메타분석 및 용량-반응 분석](https://pubmed.ncbi.nlm.nih.gov/43127391/)
+<small>Oral contraceptive and menopausal hormone therapy use and risk of pancreatic cancer: a systematic review, meta-analysis, and dose-response analysis</small>
+
+`논문` `메타분석` `치료 전반` `기초연구` `제약사·규제` · 2026-09-12 · PubMed · BMC Cancer · 중요도 0.85
+
+여성 호르몬제 사용이 췌장암 발병 위험에 미치는 영향을 평가하기 위해 27개 연구를 분석한 메타분석 결과입니다. 분석 결과, 경구 피임약(OCPs), 폐경 후 호르몬 요법(MHT), 에스트로겐 단독 요법(ET) 사용은 췌장암 위험과 통계적으로 유의미한 연관성을 보이지 않았습니다. 반면 에스트로겐-프로게스틴 병용 요법(EPT)은 췌장암 위험이 소폭 낮아지는 결과(위험비 0.85)를 보였으나 근거의 확신도는 낮았습니다.
+
+- 경구 피임약(OCPs) 사용은 췌장암 위험에 유의미한 영향이 없었습니다(위험비 0.99, 95% 신뢰구간 0.86-1.14).
+- 폐경 후 호르몬 요법(MHT) 전체 사용(위험비 0.92) 및 에스트로겐 단독 요법(ET)(위험비 0.82) 또한 췌장암 위험과 유의미한 연관성이 없었습니다.
+- 에스트로겐-프로게스틴 병용 요법(EPT) 사용 시 췌장암 위험이 소폭 감소하는 연관성이 관찰되었습니다(위험비 0.85, 95% 신뢰구간 0.78-0.93).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43127391/) · [DOI](https://doi.org/10.1186/s12885-026-16902-6) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43127391)</small>
+
+---
+<a id="pmid-43127588"></a>
+#### [단백질 잔여 세포외기질 N-당사슬화는 췌관선암에서 조성 분석을 거친 근섬유아세포형 암섬유아세포(myCAF)가 풍부한 기질 상태를 규명합니다](https://pubmed.ncbi.nlm.nih.gov/43127588/)
+<small>Protein-residual ECM N-glycosylation delineates a composition-resolved myCAF-enriched stromal state in pancreatic ductal adenocarcinoma</small>
+
+`논문` `전임상` `기초연구` `제약사·규제` · 2026-09-11 · PubMed · J Transl Med · 중요도 0.54
+
+이 연구는 췌관선암(PDAC)의 단백질 양을 넘어선 세포외기질(ECM) N-당사슬화(N-glycosylation)가 근섬유아세포형 암섬유아세포(myCAF)와 관련된 기질 생물학을 반영하는지 확인했습니다. 135개의 PDAC 종양에서 얻은 CPTAC-PDAC N-당단백질체학 데이터를 단백질 발현량과 통합하여 단백질 잔여 ECM N-당사슬화 점수를 산출했습니다. 분석 결과, 잔여 ECM N-당단백질 점수는 단백질체 기질 점수와 기질 분획을 보정한 후에도 전통적인 myCAF 및 기질 표현형과 유의한 연관성을 보였습니다. 특히 고만노스(high-mannose) 당형태가 가장 강한 myCAF 관련 효과를 나타냈으며, 해당 후보 프로그램은 공간 전사체 분석에서 myCAF가 풍부한 부위에 국한되었습니다.
+
+- 135개의 PDAC 종양 데이터를 활용하여 단백질 잔여 ECM N-당사슬화 점수를 도출했습니다.
+- 잔여 ECM N-당단백질 점수는 단백질 발현량을 보정한 후에도 myCAF 표현형과 양의 상관관계(조정된 베타=0.426 및 0.425)를 보였습니다.
+- 조성으로 정의된 고만노스 당형태는 가장 강한 myCAF 관련 효과(베타=0.552 및 0.549)를 나타냈습니다.
+- 후보 유전자 프로그램은 20명의 환자 모두에서 상피 영역보다 GeoMx CAF 영역에서 더 높게 나타났습니다 (평균 쌍별 차이=1.234, p=9.57×10-5).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43127588/) · [DOI](https://doi.org/10.1186/s12967-026-08974-6) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43127588)</small>
 
 ---
 <a id="pmid-43113975"></a>

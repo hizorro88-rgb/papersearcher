@@ -1,0 +1,126 @@
+{
+ "abstract": "Patients with advanced colorectal cancer, pancreatic cancer, cholangiocarcinoma, or neuroendocrine carcinoma (NEC) who are receiving oxaliplatin-based chemotherapy will be included. The research participants in this study will consume probiotics along with safety and anti-cancer agent side effect-related questionnaires, blood, and fecal sample collection for up to 12 weeks from the date of registration. The total duration of participation for research subjects is 12 weeks.\n\nChemotherapy is one of the cancer treatment methods, but some anticancer agents appear to influence the occurrence and progression of cachexia. Chemotherapy-Induced Cachexia refers to symptoms such as appetite loss, weight loss, muscle mass reduction, and fatigue caused by chemotherapy. While anticancer agents are used to eliminate or suppress tumor cells, most are administered intravenously, potentially causing damage not only to tumor cells but also to healthy cells and tissues. Cyclophosphamide, 5-fluorouracil (5-FU), and cisplatin induce negative nitrogen balance leading to weight loss, while cisplatin, irinotecan, adriamycin, and etoposide can cause muscle wasting through NF-κB activation. Additionally, muscle loss due to combination chemotherapy like FOLFIRI (5-fluorouracil, irinotecan, cisplatin) is associated with extracellular signal-regulated kinase 1/2 (ERK1/2) and p38 mitogen-activated protein kinase activation. Furthermore, research approached from a metabolic perspective has shown clear differences between cancer-induced cachexia and chemotherapy-induced cachexia, highlighting the need to differentiate and study cachexia induced by anticancer agents separately from cancer cachexia. In conclusion, while anticancer agents are essential for the demise of cancer cells and the inhibition of tumor growth, the occurrence of cachexia due to chemotherapy-induced damage to normal cells through prolonged administration poses a challenge that needs to be addressed to maintain the overall health of patients.\n\nOn the other hand, the microbiome refers to the total sum of all microorganisms present in a specific environment, and the human microbiome specifically refers to the collection of commensal, symbiotic, and pathogenic microorganisms coexisting with the human body. Approximately 95% of all microbes reside in the gastrointestinal tract, including the colon, and they are also widely distributed in the respiratory, reproductive, oral, and skin systems. The gut microbiome is known to play a crucial role in nutrient absorption, immune system regulation, and prevention of infectious diseases within the body.\n\nSeveral studies suggest that changes in the composition and function of the gut microbiome may contribute to the development and progression of cachexia in cancer patients undergoing chemotherapy. In experiments where gut microbiota from mice treated with chemotherapy were transplanted into germ-free mice, an increase in inflammation-related C-X-C motif chemokine ligand 1 (CXCL1) was observed in the germ-free mice, accompanied by a significant decrease in their movement and physical activity. This result indicates that chemotherapy induces changes in the gut microbiota, which in turn can impact the entire body.\n\nChemotherapy can induce dysbiosis, an imbalance in the microbial community structure, leading to a reduction in beneficial bacteria and overgrowth of harmful bacteria, which can trigger inflammation and impair intestinal barrier function. Ultimately, this can promote inflammatory responses, exacerbating muscle loss and weight loss in cancer patients. Moreover, it can also affect nutrient absorption and metabolism, leading to malnutrition and energy imbalance.\n\nAdditionally, gut microbial communities produce various metabolites, such as short-chain fatty acids (SCFAs), which play important roles in host metabolism and immune function regulation. Dysbiosis may affect intestinal protein synthesis and energy metabolism. Overall, the profound involvement of the gut microbiome and metabolites in chemotherapy-induced cachexia symptoms suggests that microbiome-based therapies could be an interesting development target for alleviating or treating chemotherapy-induced cachexia.\n\nProbiotics are generally known to improve gastrointestinal conditions such as constipation and diarrhea, inhibit harmful bacteria in the gut, and prevent diseases through their regulatory effects on intestinal function. They are also known to have effects such as immune enhancement, improvement of vaginal health, and alleviation of allergies. In particular, there is ongoing global research aimed at developing probiotics as therapeutic agents for the microbiome, which constitutes the total microorganisms in the gut. Recently, with the FDA approval of microbiome therapy for clostridiosis difficile infection, research in this area has been increasing.\n\nThe test strain of Lactobacillus reuteri ATG-F4 used in this study has been confirmed to be safe based on preclinical research results. When administered to mice transplanted with tumors and then treated with anticancer agents, it was observed to improve weight loss, muscle mass reduction, and muscle strength decline. Additionally, it helped alleviate diarrhea symptoms and normalize gut microbiota. These effects were found to be associated with the suppression of inflammatory responses induced by anticancer agents. Based on previous studies, this trial was planned to analyze the impact of the investigational product LT-002 (Lactobacillus reuteri ATG-F4) on the safety and improvement of anticancer agent side effects in cancer patients.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "drug",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "phase2",
+ "first_seen": "2026-12-03",
+ "history": [
+  {
+   "date": "2026-12-03",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT06436976",
+ "importance": 0.79,
+ "key_points_ko": [
+  "연구 대상 질환은 진행성 췌장암, 대장암, 담관암, 신경내분비암입니다.",
+  "중재 치료로 프로바이오틱스인 LT-002(Lactobacillus reuteri ATG-F4)를 최대 12주간 복용합니다.",
+  "목표 인원은 21명이며, 충남대학교병원에서 진행되었습니다.",
+  "구체적인 임상 결과나 유효성 수치는 초록에 명시되지 않음."
+ ],
+ "last_updated": "2026-12-03",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT06436976"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:PHASE2"
+ ],
+ "published_at": "2024-05-31",
+ "relevance": 0.36,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Chungnam National University Hospital",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT06436976"
+ },
+ "summary_ko": "이 연구는 옥스니플라틴(oxaliplatin) 기반 항암화학요법을 받는 진행성 췌장암, 대장암, 담관암, 신경내분비암 환자를 대상으로 프로바이오틱스 LT-002(Lactobacillus reuteri ATG-F4)의 안전성과 항암제 부작용 완화 효과를 평가하기 위한 2상 임상시험입니다. 연구 참가자들은 등록일부터 최대 12주 동안 프로바이오틱스를 복용하며, 안전성 및 항암제 부작용 관련 설문지와 혈액 및 대변 샘플을 제공합니다. 목표 인원은 21명이며 충남대학교병원에서 진행되었습니다. 초록에 명시된 구체적인 유효성 및 안전성 수치는 초록에 명시되지 않음.",
+ "summary_source": "llm",
+ "tags": [
+  "probiotics",
+  "pancreatic cancer",
+  "colon cancer",
+  "cholangiocarcinoma",
+  "neuroendocrine carcinoma",
+  "신경내분비종양"
+ ],
+ "title": "The Effect of Probiotics ATG-F4 in Cancer Patients",
+ "title_ko": "암 환자에서 프로바이오틱스 ATG-F4의 효과",
+ "trial": {
+  "conditions": [
+   "Pancreatic Cancer",
+   "Colon Cancer",
+   "Cholangiocarcinoma",
+   "Neuroendocrine Carcinoma"
+  ],
+  "contacts": [],
+  "eligibility_ko": "선정 기준:\n- 19세 이상 성인.\n- 충남대학교병원에서 옥살리플라틴(Oxaliplatin) 기반 항암화학요법을 받는 진행성 대장암, 췌장암, 담관암 또는 신경내분비암(NEC) 진단 환자(신규 진단 및 재발성 모두 포함).\n- 동유럽종양학협력그룹(ECOG) 수행능력 평가 점수 0~2점.\n- 기대 여명이 최소 3개월 이상인 환자.\n- 임상시험의 요구사항을 이해하고 동의서 서면에 자발적으로 동의한 환자.\n\n제외 기준:\n- 알려진 뇌 전이(brain metastases)가 있는 환자.\n- 수술적 처치가 필요한 악성 장폐색(malignant bowel obstruction).\n- 조절되지 않는 활동성 감염, 증상이 있는 울혈성 심부전, 불안정성 협심증, 심장 부정맥 또는 순응도를 저하시킬 수 있는 정신적/사회적 상태.\n- 부분적 또는 완전한 장폐색(intestinal obstruction).\n- 임산부 또는 수유부.\n- 지난 한 달 동안 항생제, 항진균제, 항바이러스제를 1회 초과하여 사용한 환자.\n- 지난 한 달 동안 프로바이오틱스 제품이나 발효유를 2회 초과하여 섭취한 환자.\n- 신경계 또는 정신 장애가 있는 환자.",
+  "eligibility_text": "Inclusion Criteria:\n\n* Patients diagnosed with advanced colorectal cancer, pancreatic cancer, cholangiocarcinoma, or neuroendocrine carcinoma (NEC) who are undergoing treatment with Oxaliplatin-based chemotherapy at Chungnam National University Hospital, including both newly diagnosed and recurrent cases.\n* Aged 19 years or older.\n* Eastern Cooperative Oncology Group (ECOG) performance status score of 0-2 points.\n* Expected life expectancy of at least 3 months.\n* Ability to understand the requirements of the clinical trial and willingness to sign the informed consent form.\n\nExclusion Criteria:\n\n* Presence of known brain metastases.\n* Malignant bowel obstruction requiring surgical intervention.\n* Uncontrolled, active infections, symptomatic congestive heart failure, unstable angina, cardiac arrhythmias, or any psychiatric/social conditions that may limit compliance with the study requirements.\n* Partial or complete intestinal obstruction.\n* Pregnant or lactating women.\n* Use of antibiotics, antifungals, or antiviral agents on more than one occasion within the past month.\n* Consumption of probiotics products or fermented milk more than twice within the past month.\n* Patients with neurological or psychiatric disorders.",
+  "enrollment": 21,
+  "has_results": false,
+  "interventions": [
+   "LT-002 (Lactobacillus reuteri ATG-F4)"
+  ],
+  "last_update_posted": "2026-12-03",
+  "location_countries": [
+   "South Korea"
+  ],
+  "locations_kr": [
+   {
+    "city": "Daejeon",
+    "country": "South Korea",
+    "facility": "Chungnam National University Hospital",
+    "status": null
+   }
+  ],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [],
+   "ecog_max": 2,
+   "key_exclusions_ko": [
+    "뇌전이",
+    "활동성 감염, 심장질환 등 조절되지 않는 동반 질환",
+    "임산부 또는 수유부",
+    "최근 항생제나 프로바이오틱스를 과다 복용한 경우"
+   ],
+   "max_prior_lines": null,
+   "measurable_required": null,
+   "min_prior_lines": null,
+   "notes_ko": "옥살리플라틴 기반 항암화학요법을 받는 진행성 췌장암 등 고형암 환자를 위한 시험",
+   "prior_excluded": [],
+   "prior_required": [
+    "platinum"
+   ],
+   "setting": [
+    "metastatic",
+    "locally_advanced"
+   ],
+   "source": "llm"
+  },
+  "max_age": null,
+  "min_age": "19 Years",
+  "n_locations": 1,
+  "nct_id": "NCT06436976",
+  "phase": "PHASE2",
+  "primary_completion_date": "2024-12-31",
+  "sex": "ALL",
+  "sponsor": "Chungnam National University Hospital",
+  "start_date": "2024-03-01",
+  "status": "TERMINATED",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

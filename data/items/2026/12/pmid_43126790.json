@@ -1,0 +1,63 @@
+{
+ "abstract": "BACKGROUND AND OBJECTIVES: Surveillance of individuals at increased risk for pancreatic ductal adenocarcinoma due to an inherited predisposition (HRI) can lead to early detection of cancer and improved survival. We developed artificial intelligence models that integrate clinical features with pre-diagnostic endoscopic ultrasound (EUS) and magnetic resonance imaging (MRI) texture features to detect high-grade dysplasia (HGD) or cancer.\nMETHODS: We studied HRI enrolled in prospective Cancer of the Pancreas Screening studies (1998-2025) who underwent pancreatic resection or biopsy. We analyzed clinical risk factors and manually segmented EUS and MRI images obtained within 19 months of resection/biopsy. We extracted radiomic texture features and used them as inputs to Adaptive Boosting models to predict final pathology. We ascertained final pathology from resection or biopsy and long-term follow-up. We used cross-validation to compare the performance of clinical-only, imaging-only (EUS or MRI), and combined imaging and clinical models. We assessed model performance based on the correct classification of HGD/cancer.\nRESULTS: We studied 56 HRI with histologically-proven low-grade neoplasia (55.4%) or HGD/pancreatic cancer (44.6%). The clinical feature model had limited discrimination (area under the curve [AUC] 0.7). The MRI-based texture model demonstrated moderate discrimination (AUC 0.78). The EUS-based texture model showed good discriminatory performance (AUC 0.82). Integration of EUS and MRI features with clinical data provided the best model for neoplasia detection (sensitivity 86%, specificity 89%, AUC 0.92), significantly outperforming a clinical-only model (AUC 0.70)(p = 0.007).\nCONCLUSIONS: A multimodal machine learning model showed promise for detection HGD or cancer in pre-diagnostic imaging of HRI undergoing surveillance.",
+ "authors": [
+  "Akshintala VS",
+  "Yan Y",
+  "Vedula SS",
+  "Dbouk M",
+  "Chu L",
+  "Brookmeyer C",
+  "Zandieh G",
+  "Husain KA"
+ ],
+ "categories": [
+  "diagnosis",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-03",
+ "history": [
+  {
+   "date": "2026-12-03",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43126790",
+ "importance": 0.75,
+ "key_points_ko": [
+  "총 56명의 고위험군 환자(저등급 신생물 55.4%, 고도 이형성증/췌장암 44.6%)를 대상으로 연구를 진행했습니다.",
+  "임상 데이터 단독 모델의 곡선 아래 면적(AUC)은 0.7이었습니다.",
+  "EUS와 MRI 특징 및 임상 데이터를 통합한 모델은 AUC 0.92, 민감도 86%, 특이도 89%를 기록했습니다.",
+  "다중 모달 모델은 임상 단독 모델에 비해 유의하게 우수한 성능을 보였습니다(p = 0.007)."
+ ],
+ "last_updated": "2026-12-03",
+ "links": {
+  "doi": "10.1016/j.pan.2026.11.010",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43126790"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-27",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Pancreatology",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43126790/"
+ },
+ "summary_ko": "유전적 소인으로 췌관선암(pancreatic ductal adenocarcinoma) 위험이 증가한 고위험군 환자들을 대상으로 고도 이형성증(HGD) 또는 암을 조기에 검출하기 위한 인공지능 모델을 개발했습니다. 연구진은 임상적 위험 요인과 내시경 초음파(EUS), 자기공명영상(MRI)의 질감 특성을 결합한 적응형 부스팅(Adaptive Boosting) 모델을 분석했습니다. 총 56명의 환자를 분석한 결과, EUS와 MRI 특징 및 임상 데이터를 통합한 다중 모달 모델이 곡선 아래 면적(AUC) 0.92, 민감도 86%, 특이도 89%로 가장 우수한 성능을 보였습니다. 이는 임상 데이터 단독 모델에 비해 통계적으로 유의하게 향상된 결과입니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Multimodal artificial intelligence for detection of high-grade dysplasia or pancreatic cancer in prediagnostic imaging of high-risk individuals",
+ "title_ko": "고위험군 사전 진단 영상에서 고도 이형성증 또는 췌장암 검출을 위한 다중 모달 인공지능",
+ "trial": null,
+ "type": "paper"
+}

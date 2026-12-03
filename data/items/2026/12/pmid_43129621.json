@@ -1,0 +1,60 @@
+{
+ "abstract": "Pancreatic cancer is associated with a pronounced prothrombotic state, with Trousseau syndrome affecting venous, splanchnic, and arterial circulations and complicating management when bleeding risk coexists. We report a 61-year-old woman with advanced pancreatic cancer, presenting with epigastric pain, weight loss, weakness, anorexia, vomiting, and bilateral leg oedema. Her history included obstructive jaundice, bypass surgery, and recent haematochezia requiring blood transfusion. Investigations revealed anaemia, hypoalbuminaemia, elevated tumour markers and D-dimer, and prolonged prothrombin time. Computed tomography and Doppler ultrasonography demonstrated metastatic disease, portal vein thrombosis, and extensive iliofemoral thrombosis extending into the inferior vena cava. Despite anticoagulation, she developed multifocal cerebral infarctions, progressive neurological deterioration, and hypoxaemia, dying on hospital day 24. This case highlights extensive multisite thrombosis in advanced pancreatic cancer amid competing haemorrhagic risks.",
+ "authors": [
+  "Osundina MA",
+  "Alimi HA",
+  "Ijikoyejo MK",
+  "Olanrewaju AM",
+  "Oke TO",
+  "Akande OK",
+  "Otegbayo JA"
+ ],
+ "categories": [
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "case",
+ "first_seen": "2026-12-03",
+ "history": [
+  {
+   "date": "2026-12-03",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43129621",
+ "importance": 0.55,
+ "key_points_ko": [
+  "61세 여성 진행성 췌장암 환자에서 문맥 및 하대정맥까지 확장된 광범위한 다발성 혈전증이 발생했습니다.",
+  "환자는 혈변 및 빈혈 등 출혈 위험이 공존하는 상태였습니다.",
+  "항응고 치료를 시행했으나 다발성 뇌경색과 저산소증이 진행되어 입원 24일 만에 사망했습니다."
+ ],
+ "last_updated": "2026-12-03",
+ "links": {
+  "doi": "10.71480/nmj.v67i6.1652",
+  "nct": [],
+  "pmcid": "PMC13825277",
+  "pmid": "43129621"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-19",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Niger Med J",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43129621/"
+ },
+ "summary_ko": "이 논문은 진행성 췌장암(advanced pancreatic cancer) 환자에게 발생한 심각한 트루소 증후군(Trousseau syndrome) 증례를 보고합니다. 61세 여성 환자는 전이성 췌장암과 함께 문맥 혈전증(portal vein thrombosis), 장골대퇴 혈전증(iliofemoral thrombosis) 등 광범위한 다발성 혈전증을 보였습니다. 항응고 치료에도 불구하고 다발성 뇌경색과 신경학적 악화로 입원 24일 만에 사망했습니다. 출혈 위험이 공존하는 진행성 췌장암에서 광범위한 혈전증 관리의 어려움을 보여줍니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Catastrophic Cancer-Associated Thrombosis in Advanced Pancreatic Cancer: A Case Report",
+ "title_ko": "진행성 췌장암 환자에서 발생한 치명적인 암 연관 혈전증: 증례 보고",
+ "trial": null,
+ "type": "paper"
+}

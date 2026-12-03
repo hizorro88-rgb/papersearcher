@@ -22,11 +22,11 @@
  "id": "nct:NCT04151277",
  "importance": 0.87,
  "key_points_ko": [
-  "전이성 췌장암 환자 411명을 목표로 한 2상 임상시험입니다.",
-  "FOLFOX-A 치료군과 Gemcitabine and Abraxane(AG) 치료군의 효과를 무작위로 비교했습니다.",
-  "1차 목적은 무진행 생존기간(PFS)을 바탕으로 두 치료법의 효능을 평가하는 것입니다."
+  "목표 인원은 411명입니다.",
+  "FOLFOX-A 요법과 AG(Gemcitabine and Abraxane) 요법의 효과를 비교했습니다.",
+  "일차 평가지표는 무진행 생존기간(PFS)입니다."
  ],
- "last_updated": "2026-12-02",
+ "last_updated": "2026-12-03",
  "links": {
   "doi": null,
   "nct": [
@@ -49,17 +49,17 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT04151277"
  },
- "summary_ko": "이 연구는 전이성 췌장암(metastatic pancreatic cancer) 환자를 대상으로 두 가지 항암화학요법 병용인 FOLFOX-A와 Gemcitabine and Abraxane(AG)의 효과를 비교했습니다. 총 411명의 환자를 목표로 진행된 다기관, 무작위배정, 공개, 2상(phase II) 임상시험입니다. 1차 평가지표는 무진행 생존기간(PFS)을 이용해 전체 환자군과 바이오마커 양성군에서 FOLFOX-A와 AG의 유효성을 평가하는 것입니다. 치료는 질병이 진행되거나, 환자나 주치의의 결정이 있거나, 견딜 수 없는 독성이 나타날 때까지 지속되었습니다.",
+ "summary_ko": "이 연구는 전이성 췌장암(metastatic pancreatic cancer) 환자를 대상으로 FOLFOX-A 요법과 젬시타빈(Gemcitabine)+아브락산(Abraxane, AG) 요법의 효과를 비교하는 임상시험입니다. 환자들은 무작위로 두 그룹으로 나뉘어 질병이 진행되거나 참을 수 없는 독성이 발생할 때까지 치료를 받았습니다. 주요 목적은 전체 환자군과 바이오마커 양성 그룹에서 무진행 생존기간(PFS)을 기준으로 FOLFOX-A의 효능을 AG와 비교하는 것입니다. 연구는 완료(COMPLETED) 상태입니다.",
  "summary_source": "llm",
  "tags": [],
  "title": "PRIMUS 001: A Study Looking at Two Different Chemotherapy Regimens in Patients With Metastatic Pancreatic Cancer",
- "title_ko": "PRIMUS 001: 전이성 췌장암 환자를 대상으로 두 가지 항암화학요법 병용요법을 비교하는 연구",
+ "title_ko": "PRIMUS 001: 전이성 췌장암 환자를 대상으로 두 가지 항암화학요법 요법을 비교하는 연구",
  "trial": {
   "conditions": [
    "Neoplasms Pancreatic"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n- Precision-Panc 마스터 프로토콜에 등록되고 PRIMUS 001 연구에 동의한 환자\n- 16세 이상\n- 조직학적으로 확인된 췌관선암(pancreatic ductal adenocarcinoma) 및 그 변종\n- RECIST V1.1에 따른 측정 가능한 전이성 질환\n- ECOG 수행능력 0-1이며 예상 여명이 12주 이상인 환자\n- 전이성 질환에 대해 이전 항암화학요법이나 임상시험 치료를 받지 않은 환자 (단, 보조치료 목적의 플루오로피리미딘 또는 젬시타빈은 마지막 투여 후 6개월 이상 경과하고 지속되는 독성이 없는 경우 허용)\n- 적절한 간, 골수, 신장 기능 유지\n\n제외 기준:\n- 납-파클리탁셀(nab-paclitaxel) 또는 옥살리플라틴(oxaliplatin) 사전 치료력\n- 전이성 췌장암에 대한 이전 항암화학요법\n- 연구 약물 성분에 대한 과민반응\n- 대상포진 및 수두를 포함한 활동성 감염\n- 현재 2등급 이상의 말초신경병증\n- 조절되지 않는 뇌전이\n- 최근 6개월 이내의 심근경색, 불안정형 협심증, 뇌졸중 등 심혈관 질환\n- 지난 5년 이내의 다른 악성 종양 병력",
+  "eligibility_ko": "선정 기준:\n- 정밀 췌장암 마스터 프로토콜(Precision-Panc Master Protocol)에 등록된 환자\n- PRIMUS 001 연구에 대한 서면 동의서 제공\n- 16세 이상\n- 조직학적으로 확진된 췌관선암(pancreatic ductal adenocarcinoma) 및 그 변이형\n- RECIST V1.1 기준에 따른 측정 가능한 전이성 질환\n- 기대 여명이 12주 이상이며 ECOG 수행능력 0-1\n- 전이성 질환에 대한 이전 화학요법이나 임상시험 치료를 받지 않은 환자 (수술 후 보조요법으로 플루오로피리미딘 및/또는 젬시타빈 투여는 마지막 투여 완료 후 최소 6개월이 경과하고 지속되는 독성이 없는 경우 허용됨)\n- 적절한 간 및 골수 기능 유지\n\n제외 기준:\n- nab-paclitaxel 또는 oxaliplatin 사전 치료 이력\n- 전이성 췌장암에 대한 이전 화학요법\n- 연구 약물의 성분에 대한 과민반응 병력\n- 대상포진 및 수두를 포함한 활동성 감염\n- 현재 2등급 이상의 말초 신경병증\n- 조절되지 않는 뇌전이\n- 조절되지 않는 울혈성 심부전 또는 최근 6개월 이내의 심근허혈, 심근경색, 불안정형 협심증, 뇌졸중 병력\n- DPD(dihydropyrimidine dehydrogenase) 결핍증이 알려졌거나 의심되는 경우\n- 임신 중이거나 수유 중인 여성\n- 지난 5년 이내의 다른 악성 종양 병력",
   "eligibility_text": "Inclusion Criteria:\n\n1. Patient has been enrolled in the Precision-Panc Master Protocol\n2. Patient has provided signed information consent for the PRIMUS 001 study\n3. Age ≥ 16 years\n4. Histologically-confirmed pancreatic ductal adenocarcinoma and its varients\n5. Measurable metastatic disease according to RECIST V1.1\n6. Eastern Cooperative Oncology Group (ECOG) 0-1 with life expectation of no less than 12 weeks\n7. Patients must have received no previous chemotherapy or investigational therapy for the treatment of metastatic disease. Prior treatment with a fluoropyrimidine and/or gemcitabine administered in the adjuvant setting is allowed, provided at least 6 months have elapsed since completion of the last dose and no ongoing toxicities are present\n8. Adequate liver/bone marrow function as defined by:\n\n   1. Neutrophils (ANC) ≥ 1.5 x 109/l\n   2. Platelets ≥ 100 x 109/l\n   3. Haemoglobin ≥ 9.0 g/dL\n   4. White Blood Cells (WBC) ≥ 3 x 109/l\n   5. Total bilirubin ≤ 1.5 x institutional ULN unless bilirubin rise is due to Gilbert's syndrome\n   6. Aspartate transaminase (AST) and alanine aminotransferase (ALT) ≤ 2.5 x ULN ( \\<5 ULN in the presence of liver metastases)\n   7. Estimated creatinine clearance ≥ 60 mL/min (as calculated by Cockcroft and Gault or Wright formula or measured by EDTA clearance) 9. Negative serum or urine Human Chorionic Gonadotropin (HCG) test for females with child bearing potential. Postmenopausal women must have been amenorrhoeic for at least 12 months to be considered of non-childbearing potential 10. Woman of child bearing potential, and men with female partners of child bearing potential, must agree to use adequate contraceptive measures (see s section 8.1.8.1) for the duration of the study and for up to 6 months after the completion of study treatment. 11. Compliant, and can be followed up regularly\n\nThe following additional inclusion criteria is ONLY required if recommended by the independent Data Monitoring Committee after interim review of study data (sites will have been informed by the Cancer Research UK (CRUK) Clinical Trials Unit (CTU) if this is the case) 12. Patient must be biomarker positive as fed back after central Precision-Panc diagnostic testing\n\nExclusion Criteria:\n\n1. Prior treatment with nab-paclitaxel or oxaliplatin\n2. Prior chemotherapy for metastatic pancreatic cancer\n3. Known hypersensitivity for any component of any study drug\n4. Active infection including Herpes Zoster and chickenpox\n5. Current neuropathy ≥ grade 2\n6. Uncontrolled brain metastasis\n7. Uncontrolled congestive heart failure (CHF), or history of myocardial ischemia (MI), unstable angina, stroke, or transient ischemia within previous 6 months\n8. Uncontrolled serious contraindicated medical condition or illness\n9. Known or suspected dihydropyrimidine dehydrogenase (DPD) deficiency\n10. Pregnant or breastfeeding\n11. History of physical or psychiatric disorder that would prevent informed consent and compliance with protocol\n12. Administration of any investigational drug within 28 days or 5 half-lives, whichever is longer, of receiving the first dose of trial treatment\n13. Any systemic anti-cancer therapy or major surgery within 28 days of randomisation\n14. Any minor surgery or radiotherapy within 7 days of randomisation\n15. Any psychological, familial, sociological or geographical consideration potentially hampering compliance with the trial protocol and follow up schedule\n16. Any patients receiving treatment with brivudin, sorivudin and analogues\n17. History of another malignancy in the last 5 years (other than treated squamous/basal cell skin cancer, treated early-stage cervical cancer or treated/biochemically-stable organ-confined prostate cancer)\n18. Any patient with severe diarrhoea (defined as ≥grade 3 diarrhoea despite maximum supportive measures and exclusion of underlying infection)",
   "enrollment": 411,
   "has_results": false,
@@ -78,16 +78,16 @@
    "biomarkers_required": [],
    "ecog_max": 1,
    "key_exclusions_ko": [
-    "이전 납-파클리탁셀 또는 옥살리플라틴 치료력",
     "조절되지 않는 뇌전이",
+    "활동성 감염",
     "현재 2등급 이상의 신경병증",
-    "최근 6개월 이내의 심혈관 질환",
+    "최근 6개월 이내의 심장질환 또는 뇌졸중 병력",
     "지난 5년 이내의 다른 암 병력"
    ],
    "max_prior_lines": 0,
    "measurable_required": true,
    "min_prior_lines": 0,
-   "notes_ko": "이전 전이성 항암 치료 경험이 없고 ECOG 0-1인 전이성 췌장암 환자",
+   "notes_ko": "전이성 췌장암으로 전신 항암 치료 이력이 없는 환자를 위한 임상시험입니다.",
    "prior_excluded": [
     "platinum",
     "taxane"

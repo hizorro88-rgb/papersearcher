@@ -1,0 +1,62 @@
+{
+ "abstract": "BACKGROUND: Pancreatic ductal adenocarcinoma (PDAC) is embedded in a dense stromal microenvironment, but total extracellular matrix abundance alone does not define its molecular state. We tested whether extracellular matrix (ECM) N-glycosylation provides a post-translational readout of CAF-associated stromal biology beyond matched protein abundance.\nMETHODS: We integrated peptide-level and site-level CPTAC-PDAC N-glycoproteomics from 135 PDAC tumors with matched proteomics, RNA expression, clinical covariates, external transcriptomic cohorts, and spatial transcriptomics; five adenosquamous tumors were retained for sensitivity analysis. ECM glycopeptide and glycosite features were residualized against matched protein abundance to generate protein-residual ECM N-glycosylation scores. Robustness analyses evaluated nonlinear residualization, detection-probability weighting, feature coverage, acquisition plex, and feature resampling, with additional analyses of CAF subtypes, glycan composition, spatial localization, and clinical context.\nRESULTS: Residual ECM N-glycoprotein scores were associated with conventional myCAF (adjusted beta = 0.426 and 0.425) and CAF/stroma phenotypes (beta = 0.304 and 0.312) after adjustment for proteome matrisome score, stromal fraction, and neoplastic cellularity. The signal was distributed across a candidate ECM glycoprotein program and remained stable under nonlinear residualization, detection-probability weighting, observation thresholds from 40 to 110 tumors, and random feature splitting; the corresponding candidate-gene RNA program localized to CAF-rich spatial niches. Composition-defined high-mannose glycoforms showed the strongest myCAF effects (beta = 0.552 and 0.549), and the candidate program was higher in GeoMx CAF than epithelial segments in all 20 patients (mean paired difference = 1.234, 95% bootstrap CI 1.054-1.389; p = 9.57 × 10-5).\nCONCLUSIONS: Protein-residual ECM N-glycosylation identifies a measurable, composition-resolved myCAF-associated stromal layer in PDAC and nominates high-mannose ECM glycoforms and recurrent ECM glycoproteins as potential translational candidates for glycosite-resolved experimental validation.",
+ "authors": [
+  "Feng Y",
+  "Li Z",
+  "Wang H",
+  "Peng Z",
+  "Tang Y",
+  "Wei Q",
+  "Liu H"
+ ],
+ "categories": [
+  "basic",
+  "industry"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-03",
+ "history": [
+  {
+   "date": "2026-12-03",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43127588",
+ "importance": 0.54,
+ "key_points_ko": [
+  "135개의 PDAC 종양 데이터를 활용하여 단백질 잔여 ECM N-당사슬화 점수를 도출했습니다.",
+  "잔여 ECM N-당단백질 점수는 단백질 발현량을 보정한 후에도 myCAF 표현형과 양의 상관관계(조정된 베타=0.426 및 0.425)를 보였습니다.",
+  "조성으로 정의된 고만노스 당형태는 가장 강한 myCAF 관련 효과(베타=0.552 및 0.549)를 나타냈습니다.",
+  "후보 유전자 프로그램은 20명의 환자 모두에서 상피 영역보다 GeoMx CAF 영역에서 더 높게 나타났습니다 (평균 쌍별 차이=1.234, p=9.57×10-5)."
+ ],
+ "last_updated": "2026-12-03",
+ "links": {
+  "doi": "10.1186/s12967-026-08974-6",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43127588"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-09-11",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Transl Med",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43127588/"
+ },
+ "summary_ko": "이 연구는 췌관선암(PDAC)의 단백질 양을 넘어선 세포외기질(ECM) N-당사슬화(N-glycosylation)가 근섬유아세포형 암섬유아세포(myCAF)와 관련된 기질 생물학을 반영하는지 확인했습니다. 135개의 PDAC 종양에서 얻은 CPTAC-PDAC N-당단백질체학 데이터를 단백질 발현량과 통합하여 단백질 잔여 ECM N-당사슬화 점수를 산출했습니다. 분석 결과, 잔여 ECM N-당단백질 점수는 단백질체 기질 점수와 기질 분획을 보정한 후에도 전통적인 myCAF 및 기질 표현형과 유의한 연관성을 보였습니다. 특히 고만노스(high-mannose) 당형태가 가장 강한 myCAF 관련 효과를 나타냈으며, 해당 후보 프로그램은 공간 전사체 분석에서 myCAF가 풍부한 부위에 국한되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Protein-residual ECM N-glycosylation delineates a composition-resolved myCAF-enriched stromal state in pancreatic ductal adenocarcinoma",
+ "title_ko": "단백질 잔여 세포외기질 N-당사슬화는 췌관선암에서 조성 분석을 거친 근섬유아세포형 암섬유아세포(myCAF)가 풍부한 기질 상태를 규명합니다",
+ "trial": null,
+ "type": "paper"
+}

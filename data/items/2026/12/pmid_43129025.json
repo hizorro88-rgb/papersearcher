@@ -1,0 +1,60 @@
+{
+ "abstract": "There is a strong bidirectional tripartite link between the three main pancreatic diseases; diabetes mellitus (DM), pancreatitis and pancreatic cancer. The mechanisms driving these links are numerous and complex. However, a central nexus is metabolism and the control of low resting cytosolic Ca2+ concentration ([Ca2+]i) in pancreatic cancer cells and pancreatic acinar cells. Specifically, in pancreatic cancer cells the upregulation of key glycolytic enzymes provides a privileged glycolytic ATP supply to the plasma membrane Ca2+ ATPase (PMCA), or Ca2+ pump, resulting in resistance to cell death, a key cancer hallmark response. Furthermore, insulin has a protective effect on pancreatic acinar cells during acute pancreatitis (AP), which occurs through a similar mechanism. Notably insulin drives glycolysis and thus ATP supply to the PMCA in pancreatic acinar cells, thereby preventing cytotoxic Ca2+ overload and necrotic cell death, even in the face of impaired mitochondria. This mechanism offers a number of therapeutic intervention opportunities, albeit with diametrically opposite outcomes, for the treatment of pancreatic cancer and acute pancreatitis. In pancreatic cancer cells, strategies that block the PMCA or cut off the privileged ATP supply to the PMCA, using selective glycolytic inhibitors, have the potential to selectively kill pancreatic cancer cells, while sparing non-cancer cells that rely on mitochondria as a source of ATP. During AP, activation of similar downstream signalling pathways to insulin (using insulin-mimetics) would have the desired effect of boosting glycolytic ATP supply to the PMCA to prevent cytotoxic Ca2+ overload and necrotic cell death, hallmarks of acute pancreatitis.",
+ "authors": [
+  "Bruce JIE",
+  "Dunkley L",
+  "Connors E"
+ ],
+ "categories": [
+  "basic",
+  "treatment",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-03",
+ "history": [
+  {
+   "date": "2026-12-03",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43129025",
+ "importance": 0.68,
+ "key_points_ko": [
+  "당뇨병, 췌장염, 췌장암 사이에는 복잡한 삼자 연관성이 존재합니다.",
+  "췌장암 세포는 해당 작용을 통해 얻은 ATP를 세포막 칼슘 펌프(PMCA)에 공급하여 세포 사멸에 저항합니다.",
+  "인슐린은 해당 작용을 유도하여 PMCA에 ATP를 공급함으로써 급성 췌장염 시 세포의 괴사성 사멸을 방지합니다.",
+  "PMCA나 해당 과정을 차단하는 것은 췌장암 치료에 응용될 수 있으며, 인슐린 유사체는 급성 췌장염 치료에 응용될 수 있습니다."
+ ],
+ "last_updated": "2026-12-03",
+ "links": {
+  "doi": "10.3389/fphys.2026.1970430",
+  "nct": [],
+  "pmcid": "PMC13824979",
+  "pmid": "43129025"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-11-18",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Physiol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43129025/"
+ },
+ "summary_ko": "이 논문은 당뇨병, 췌장염, 췌장암이라는 세 가지 주요 췌장 질환 사이의 양방향 삼자 연관성을 검토했습니다. 대사와 세포질 내 칼슘 농도 조절이 이 질환들을 연결하는 핵심 고리임을 밝혔습니다. 췌장암 세포는 해당 효소를 상향 조절하여 세포막 칼슘 아데노신삼인산효소(PMCA)에 ATP를 공급하고 세포 사멸을 회피합니다. 반면 인슐린은 급성 췌장염에서 유사한 기전을 통해 췌장 선방 세포를 보호합니다. 이러한 기전은 췌장암과 급성 췌장염 치료를 위한 서로 다른 치료적 개입 기회를 제공합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Fuelling the calcium pumps in pancreatic diseases; the tripartite interaction between diabetes, pancreatitis and pancreatic cancer",
+ "title_ko": "췌장 질환에서 칼슘 펌프 활성화: 당뇨병, 췌장염, 췌장암 간의 삼자 상호작용",
+ "trial": null,
+ "type": "paper"
+}

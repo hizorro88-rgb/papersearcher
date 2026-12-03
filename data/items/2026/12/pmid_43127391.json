@@ -1,0 +1,63 @@
+{
+ "abstract": "BACKGROUND: Pancreatic cancer has a poor prognosis, and hormonal factors have been proposed as potential modifiers of risk. However, the association between exogenous female hormone use and pancreatic cancer remains uncertain. We conducted a comprehensive systematic review and meta-analysis to evaluate the relationship between menopausal hormone therapy (MHT), estrogen therapy (ET), estrogen-progestin therapy (EPT), and oral contraceptive pills (OCPs) use and pancreatic cancer risk.\nMETHODS: We systematically searched PubMed, Scopus, and Embase for observational studies up to July 2026. Random-effects meta-analyses of adjusted and crude effect estimates were performed to estimate pooled relative risks (RRs) for adjusted analyses and ORs for crude analyses. Linear and non-linear dose-response meta-analyses were performed. Heterogeneity was assessed using the I2 statistic, and publication bias was evaluated using Egger's and Begg's tests. Study quality was assessed using the Newcastle-Ottawa Scale, and certainty of evidence was evaluated using GRADE.\nRESULTS: Twenty-seven reports were included in the review. In the adjusted analyses, neither OCPs use (20 studies; RR = 0.99, 95% CI: 0.86-1.14; 95% prediction interval (PI): 0.62-1.59; I2 = 61.4%; very-low-certainty evidence) nor MHT use (18 studies; RR = 0.92, 95% CI: 0.79-1.06; 95% PI: 0.54-1.56; I2 = 75.9%; very-low-certainty evidence) was significantly associated with pancreatic cancer risk. ET use was also not significantly associated with risk (6 studies; RR = 0.82, 95% CI: 0.63-1.07; 95% PI: 0.54-1.26; I2 = 41.9%; very-low-certainty evidence). In contrast, EPT use was associated with a modest inverse association (5 studies; RR = 0.85, 95% CI: 0.78-0.93; 95% PI: 0.77-0.94; I2 = 0%; low-certainty evidence). In secondary crude analyses, lower odds of pancreatic cancer were observed for OCP use (OR = 0.70, 95% CI: 0.61-0.81; 95% PI: 0.42-1.17) and EPT use (OR = 0.55, 95% CI: 0.34-0.91; 95% PI: 0.16-1.97); however, both analyses showed substantial heterogeneity. Dose-response analyses showed no significant association per 5-year increase in OCP use (RR = 1.07, 95% CI: 0.98-1.17; p = 0.158) or MHT use (RR = 0.84, 95% CI: 0.67-1.05; p = 0.128), and no significant non-linear associations were identified.\nCONCLUSIONS: Adjusted evidence did not show a consistent association between OCP, MHT, or ET use and pancreatic cancer risk. Although EPT use was associated with a modest inverse association, this finding was based on low-certainty observational evidence. Wide prediction intervals for OCP and MHT indicate that associations may vary across populations and settings. Further large prospective studies are warranted to clarify long-term hormonal effects on pancreatic carcinogenesis.",
+ "authors": [
+  "Amouzadeh-Lichahi M",
+  "Jafari M",
+  "Sattari N",
+  "Zamani S",
+  "Letafatkar N",
+  "Ghodous S"
+ ],
+ "categories": [
+  "treatment",
+  "basic",
+  "industry"
+ ],
+ "entities": [],
+ "evidence": "meta",
+ "first_seen": "2026-12-03",
+ "history": [
+  {
+   "date": "2026-12-03",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43127391",
+ "importance": 0.85,
+ "key_points_ko": [
+  "경구 피임약(OCPs) 사용은 췌장암 위험에 유의미한 영향이 없었습니다(위험비 0.99, 95% 신뢰구간 0.86-1.14).",
+  "폐경 후 호르몬 요법(MHT) 전체 사용(위험비 0.92) 및 에스트로겐 단독 요법(ET)(위험비 0.82) 또한 췌장암 위험과 유의미한 연관성이 없었습니다.",
+  "에스트로겐-프로게스틴 병용 요법(EPT) 사용 시 췌장암 위험이 소폭 감소하는 연관성이 관찰되었습니다(위험비 0.85, 95% 신뢰구간 0.78-0.93)."
+ ],
+ "last_updated": "2026-12-03",
+ "links": {
+  "doi": "10.1186/s12885-026-16902-6",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43127391"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Systematic Review",
+  "Meta-Analysis"
+ ],
+ "published_at": "2026-09-12",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "BMC Cancer",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43127391/"
+ },
+ "summary_ko": "여성 호르몬제 사용이 췌장암 발병 위험에 미치는 영향을 평가하기 위해 27개 연구를 분석한 메타분석 결과입니다. 분석 결과, 경구 피임약(OCPs), 폐경 후 호르몬 요법(MHT), 에스트로겐 단독 요법(ET) 사용은 췌장암 위험과 통계적으로 유의미한 연관성을 보이지 않았습니다. 반면 에스트로겐-프로게스틴 병용 요법(EPT)은 췌장암 위험이 소폭 낮아지는 결과(위험비 0.85)를 보였으나 근거의 확신도는 낮았습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Oral contraceptive and menopausal hormone therapy use and risk of pancreatic cancer: a systematic review, meta-analysis, and dose-response analysis",
+ "title_ko": "경구 피임약 및 폐경 후 호르몬 요법 사용과 췌장암 위험: 체계적 문헌고찰, 메타분석 및 용량-반응 분석",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,56 @@
+{
+ "abstract": null,
+ "authors": [
+  "Zhang Y"
+ ],
+ "categories": [
+  "diagnosis",
+  "treatment",
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-03",
+ "history": [
+  {
+   "date": "2026-12-03",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43127715",
+ "importance": 0.62,
+ "key_points_ko": [
+  "수술 가능한 췌장암 환자를 대상으로 한 다모달 치료 후 결과를 예측하는 방법에 대한 논평입니다.",
+  "치료 전 조영증강 조화 초음파의 유용성을 다루고 있습니다.",
+  "구체적인 수치나 환자 결과는 초록에 명시되지 않았습니다."
+ ],
+ "last_updated": "2026-12-03",
+ "links": {
+  "doi": "10.1002/jhbp.70239",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43127715"
+ },
+ "pub_types": [
+  "Letter"
+ ],
+ "published_at": "2026-12-02",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Hepatobiliary Pancreat Sci",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43127715/"
+ },
+ "summary_ko": "본 문헌은 수술 가능한 췌장암 환자에서 다모달 치료(multimodal treatment) 후의 병리학적 반응(pathological response)과 무재발 생존기간(recurrence-free survival)을 예측하는 치료 전 조영증강 조화 초음파(contrast-enhanced harmonic EUS)에 관한 논평입니다. 초록에 명시된 구체적인 환자 수나 수치는 없습니다. 초록에 명시되지 않은 결과나 효과는 초록에 명시되지 않았습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Comment on \"Pretreatment Contrast-Enhanced Harmonic EUS Predicts Pathological Response and Recurrence-Free Survival After Multimodal Treatment in Resectable Pancreatic Cancer\"",
+ "title_ko": "수술 가능한 췌장암에서 다모달 치료 후 병리학적 반응 및 무재발 생존기간을 예측하는 치료 전 조영증강 조화 초음파에 대한 논평",
+ "trial": null,
+ "type": "paper"
+}

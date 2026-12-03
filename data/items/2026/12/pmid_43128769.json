@@ -1,0 +1,63 @@
+{
+ "abstract": "BACKGROUND: Adjuvant chemotherapy improves survival after resection of pancreatic ductal adenocarcinoma (PDAC), but the comparative outcomes of gemcitabine monotherapy (G) and gemcitabine plus S-1 (GS) in routine practice remain uncertain. This study aimed to analyze the associations of chemotherapy regimen and treatment completion with survival.\nMETHODS: We retrospectively evaluated patients undergoing curative-intent resection for PDAC at Peking University First Hospital between January 2010 and April 2022. Overall survival (OS) and disease-free survival (DFS) were assessed using Kaplan-Meier analysis and multivariable Cox proportional hazards models. Sensitivity analyses included modeling chemotherapy initiation as a time-dependent exposure and comparing restricted mean survival time (RMST) between the G and GS groups over a 36-month horizon.\nRESULTS: The cohort included 245 patients, of whom 173 received postoperative chemotherapy; 46 received G and 90 received GS. Date-derived survival analyses included 242 evaluable patients. Median OS was 30.00 months (95% CI, 19.88-36.07) and median DFS was 15.93 months (95% CI, 12.52-24.57). For GS versus G, adjusted HRs were 1.28 (95% CI, 0.72-2.28) for OS and 1.36 (95% CI, 0.78-2.37) for DFS.\nCONCLUSIONS: No significant differences in OS or DFS were observed between G and GS in this cohort. The exploratory associations between chemotherapy completion and survival need confirmation in studies that account for treatment timing and potential confounding.",
+ "authors": [
+  "Yang J",
+  "Zhang F",
+  "Sun X",
+  "Chen Y",
+  "Liu W",
+  "Yang Y",
+  "Ma Y",
+  "Tian X"
+ ],
+ "categories": [
+  "treatment",
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-03",
+ "history": [
+  {
+   "date": "2026-12-03",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43128769",
+ "importance": 0.68,
+ "key_points_ko": [
+  "전체 환자 코호트의 중앙값 전체 생존기간(OS)은 30.00개월입니다.",
+  "전체 환자 코호트의 중앙값 무병 생존기간(DFS)은 15.93개월입니다.",
+  "gemcitabine plus S-1(GS) 요법과 gemcitabine 단독요법(G) 간의 OS 보정 위험비(HR)는 1.28입니다.",
+  "GS 요법과 G 요법 간의 DFS 보정 위험비(HR)는 1.36입니다."
+ ],
+ "last_updated": "2026-12-03",
+ "links": {
+  "doi": "10.3389/fonc.2026.1969731",
+  "nct": [],
+  "pmcid": "PMC13823709",
+  "pmid": "43128769"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-18",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43128769/"
+ },
+ "summary_ko": "이 연구는 절제 가능한 췌관선암(PDAC) 환자를 대상으로 gemcitabine 단독요법(G)과 gemcitabine 및 S-1 병용요법(GS)의 수술 후 보조 항암화학요법 효과를 비교했습니다. 베이징대학교 제1병원에서 2010년 1월부터 2022년 4월까지 근치적 절제술을 받은 환자 245명을 후향적으로 평가했습니다. 전체 생존기간(OS) 중앙값은 30.00개월이었고 무병 생존기간(DFS) 중앙값은 15.93개월이었습니다. GS 요법과 G 요법 간의 전체 생존기간 및 무병 생존기간에서 유의미한 차이는 관찰되지 않았습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Adjuvant chemotherapy for resectable pancreatic ductal adenocarcinoma: a single-center retrospective study",
+ "title_ko": "절제 가능한 췌관선암 환자의 수술 후 보조 항암화학요법: 단일 기관 후향적 연구",
+ "trial": null,
+ "type": "paper"
+}

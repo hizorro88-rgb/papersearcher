@@ -4,8 +4,8 @@
  "categories": [
   "trial",
   "drug",
-  "surgery",
-  "treatment"
+  "treatment",
+  "surgery"
  ],
  "entities": [
   "folfirinox",
@@ -23,11 +23,11 @@
  "id": "nct:NCT04161755",
  "importance": 0.81,
  "key_points_ko": [
-  "대상 질환: 수술 가능한 췌장암(pancreatic cancer)",
-  "평가 항목: 안전성 및 치료 효과(초록에 명시되지 않음)",
-  "목표 인원: 29명"
+  "목표 인원은 29명이며, 국내 기관은 0곳입니다.",
+  "수술 가능한 췌관선암(pancreatic ductal adenocarcinoma) 환자를 대상으로 합니다.",
+  "수술 후 atezolizumab, 맞춤형 백신(PCV), 화학요법을 차례로 시행합니다."
  ],
- "last_updated": "2026-12-02",
+ "last_updated": "2026-12-03",
  "links": {
   "doi": null,
   "nct": [
@@ -50,7 +50,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT04161755"
  },
- "summary_ko": "이 연구는 수술이 가능한 췌장암(pancreatic cancer) 환자를 대상으로 수술 후 atezolizumab(아테졸리주맙), 맞춤형 암 백신(PCV, RO7198457), 그리고 화학요법(mFOLFIRINOX)을 투여하여 안전성과 치료 효과를 평가하는 1상(phase1) 임상시험입니다. Memorial Sloan Kettering Cancer Center에서 진행되었으며, 목표 인원은 29명입니다. 초록에 명시되지 않음.",
+ "summary_ko": "이 연구는 수술이 가능한 췌장암 환자를 대상으로 수술 후 atezolizumab(아테졸리주맙), 개인 맞춤형 암 백신(PCV, Personalized Cancer Vaccine), 그리고 mFOLFIRINOX(엠폴피리녹스) 화학요법을 순서대로 투여하는 임상시험입니다. Memorial Sloan Kektering Cancer Center에서 진행하는 1상 임상시험으로, 목표 인원은 29명입니다. 치료의 안전성과 효과를 평가하는 것을 목적으로 합니다.",
  "summary_source": "llm",
  "tags": [
   "personalized tumor vaccines",
@@ -60,13 +60,13 @@
   "19-039"
  ],
  "title": "Study of Personalized Tumor Vaccines (PCVs) and a PD-L1 Blocker in Patients With Pancreatic Cancer That Can be Treated With Surgery",
- "title_ko": "수술 가능한 췌장암 환자에서 맞춤형 종양 백신(PCV)과 PD-L1 억제제 연구",
+ "title_ko": "수술 가능한 췌장암 환자를 위한 맞춤형 종양 백신(PCV) 및 PD-L1 억제제 연구",
  "trial": {
   "conditions": [
    "Pancreatic Cancer"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n- 만 18세 이상\n- 방사선학적으로 절제 가능한 원발성 췌장 선암(adenocarcinoma)\n- 조직학적으로 확인된 절제된 췌관선암(PDAC) 및 육안적 완전 절제(R0 및 R1)\n- 동유럽종양학그룹(ECOG) 수행능력 상태 0 또는 1\n- 이전 항암화학요법, 방사선치료, 면역치료 이력이 없는 환자\n\n제외 기준:\n- 이전 선행(neoadjuvant) 치료 또는 방사선 치료 이력\n- PD-1 항체 또는 기타 면역 치료 이력\n- 경계성 절제 가능, 국소 진행성 또는 전이성 PDAC\n- 췌장 종양 조직학이 PDAC가 아닌 경우\n- 임신 중이거나 수유 중인 환자",
+  "eligibility_ko": "선정 기준:\n* 만 18세 이상 성인\n* 영상학적으로 절제 가능한 원발성 췌장 종양 및 선암종 진단\n* 조직학적으로 확인된 절제된 췌관선암(R0 또는 R1 완전 절제)\n* 미국동양종합암네트워크(ECOG) 수행능력 상태 0 또는 1\n* 췌장암에 대한 이전 항암화학요법, 방사선 치료, 면역요법 병력 없음\n\n제외 기준:\n* 경계성 절제 가능, 국소 진행성 또는 전이성 췌장암\n* 췌관선암 외의 췌장 종양 조직학\n* 이전 선행치료 또는 방사선 치료 병력\n* 조절되지 않는 활동성 감염 또는 심각한 동반 질환\n* 자가면역 질환 또는 활동성 다른 악성 종양 병력",
   "eligibility_text": "Inclusion Criteria:\n\n* Subjects must be \\>/= 18 years of age at time of informed consent\n* Able to comply with the study protocol, in the investigator's judgment\n* Subjective with radiographically resectable primary pancreatic tumors with radiographic features consistent with adenocarcinoma will be evaluated for surgical resection\n* Tumors must be radiographically resectable, defined as:\n\n  * A clear fat plane around the celiac and superior mesenteric arteries\n  * patent superior mesenteric and portal veins without primary tumor involvement\n  * No encasement of the superior mesenteric vein or portal veins\n  * No encasement of the superior mesenteric or hepatic arteries\n  * No metastatic disease\n  * No extra-regional nodal disease\n* Subjects with histologically confirmed resected ductal pancreatic adenocarcinoma with macroscopic complete resection (R0 and R1) will be selected for neoantigen vaccine creation. Subjects with neuroendocrine (and mixed type) tumors are excluded\n* Pancreatic cancer surgical staging: T 1-3, N0-2, M0\n\n  ° Per AJCC 8th edition staging\n* Performance status of 0 or 1 on Eastern Cooperative Oncology Group (ECOG) Scale of Performance Status (Section 20.0 APPENDICES, Appendix1)\n* Subjects must not have had prior chemotherapy, radiation therapy, or immunotherapy for PDAC\n* Subjects must be able to read, understand, and sign informed consent\n* Women of childbearing potential must have a negative serum or urine pregnancy test within 14 days prior to study initiation\n* For women of childbearing potential: agreement to remain abstinent (refrain from heterosexual intercourse) or use contraceptive measures that result in a failure rate of less than (\\<) 1% per year during the treatment period and for at least 5 months after the last dose of atezolizumab and for at least 90 days after the last dose of RO7198457. A woman is considered to be of childbearing potential if she is postmenarcheal, has not reached a postmenopausal state (\\>/= 12 continuous months of amenorrhea with no identified cause other than menopause), and has not undergone surgical sterilization (removal of ovaries and/or uterus)\n* For men: agreement to remain abstinent (refrain from heterosexual intercourse) or use a condom during the entire study period and up to 90 days after last administration of RO7198457. Male participants should not donate sperm for 90 days after the last dose of RO7198457\n* Examples of contraceptive methods with a failure rate of \\<1% per year include bilateral tubal ligation, male sterilization and established proper use of hormonal contraceptives that inhibit ovulation, hormone-releasing intrauterine devices and copper intrauterine devices\n* Hormonal contraceptive methods must be supplemented by a barrier method plus spermicide\n* The reliability of sexual abstinence should be evaluated in relation to the duration of the clinical trial and the preferred and usual lifestyle of the patient. Periodic abstinence (e.g., calendar, ovulation, symptothermal, or postovulation methods) and withdrawal are not acceptable methods of contraception\n\nExclusion Criteria:\n\nA subject will not be eligible for inclusion in this study if any of the following criteria apply:\n\n* Prior neoadjuvant treatment or radiation therapy for PDAC\n* Prior therapy with uPD-1 antibody or any other immune therapy\n* Borderline resectable, locally unresectable or metastatic PDAC\n* Pancreas tumor histology other than PDAC\n* Pregnancy, breastfeeding, or intending to become pregnant during the study or within 90 days after the last dose of study treatment\n* Life expectancy less than 12 weeks\n* Inability to comply with study and/or follow-up procedures\n* Any other malignancy for which the patient is undergoing active treatment which will be concurrent with the investigational agent in this study.\n* Patients with unresolved Clavien-Dindo \\>/= Grade 3 (Section 20.0 APPENDICES ,Appendix 2) postoperative complications\n* Actie, uncontrolled bacterial, viral, or fungal infection(s) requiring systemic therapy, defined as ongoing signs/symptoms related to the infection without improvement despite appropriate antibiotics, antiviral therapy, and/or other treatment\n* Active tuberculosis\n* Known infection with hepatitis B or C, or history of human immunodeficiency virus (HIV) infection or subjects receiving immunosuppressive or myelosuppressive medications that would, in the opinion of the investigator, increase the risk of serious neutropenic complications\n* Known hypersensitivity or allergy to the active substance or to any of the excipients of RO7198457, atezolizumab, oxaliplatin, leucovorin, irinotecan, or fluorouracil\n* Serious medical risk factors involving any of the major organ systems, or serious psychiatric disorders, which could compromise the subject's safety or the study data integrity. These include, but are not limited to:\n\n  * History of connective tissue disorders (e.g., lupus, scleroderma, arteritis nodosa)\n  * History of interstitial lung disease, slowly progressive dyspnea and unproductive cough, sarcoidosis, silicosis, idiopathic pulmonary fibrosis, pulmonary hypersensitivity pneumonitis, or multiple allergies\n  * History of the following within 6 months prior to RO7198457 administration: a myocardial infarction, severe/unstable angina pectoris, coronary/peripheral artery bypass graft, New York Heart Association (NYHA) Class III-IV heart failure, uncontrolled hypertension, clinically significant cardiac dysthythmia, or electrocardiogram (ECG) abnormality (exceptions: atrial fibrillation, paroxysmal supraventricular tachycardia), cerebrovascular accident, transient ischemic attack,, or seizure disorder\n* History or autoimmune disease, including but not limited to systemic lupus erythematosus, rheumatoid arthritis, inflammatory bowel disease, vascular thrombosis associated with antiphospholipid syndrome Wegener's granulomatosis, Sjogren's syndrome, Bell's palsy, Guillain-Barre syndrome, multiple sclerosis, vasculitis, or glomerulonephritis with the following caveats:\n\n  * Patients with a history of autoimmune hypothyroidism on a stable dose of thyroid replacement hormone may be eligible\n  * Patient with controlled type 1 diabetes mellitus on a stable insulin regimen may be eligible\n* Patients type 2 diabetes mellitus may be eligible\n\n  ° Patients with eczema, psoriasis, lichen simplex chronicus, or vitiligo with dermatologic manifestations only (e.g., no psoriatic arthritis) may be eligible provided that they meet the following conditions:\n* Rash must cover less than 10% of the body surface area (BSA)\n* Disease is well controlled at baseline and only requires low potency topical steroids\n* No acute exacerbations of underlying condition within the last 12 months (e.g., not requiring psorlen and ultraviolet A (PUVA) radiation, methotrexate retinoids, biologic agents, oral calcineurin inhibitors, high potency, or oral steroids)\n* Treatment with systemic immunosuppressive medication (including but not limited to prednisone \\>10mg/day, cyclophosphamide, azathioprine, methotrexate, thalidomide, and TNF-x antagonists) within 2 weeks prior to RO7198457 administration. Patients who have received acute, low-dose, systemic immunosuppressant medication (e.g., a one-time dose of dexamethasone for nausea) may be enrolled in the study after discussion with and approval by the PI and Co-PI. The use of inhaled corticosteroids (e.g., fluticasone for chronic obstructive pulmonary disease) is allowed. The use of oral mineralocorticoids (e.g., flurocortisone for patients with orthostatic hypotension) is allowed. Physiologic doses of corticosteroids for adrenal insufficiency are allowed.\n* Subjects with allergies to IV contrast agents requiring pretreatment with corticosteroids will be excluded. Corticosteroids are immunosuppressive and may interfere with RO7198457 tolerability and efficacy. Given that there are serial contrast agent-dependent follow-up imaging studies built into the study which will overlap with vaccination, subjects who require pretreatment with corticosteroids prior to IV contrast administration will be excluded\n* History of idiopathic pulmonary fibrosis, pneumonitis (including drug induced), organizing pneumonia (i.e., bronchioloitis obliterans, cryptogenic organizing pneumonia, etc.), or evidence of active pneumonitis on screening chest CT scan. History of radiation pneumonitis in the radiation field (fibrosis) is permitted\n* Known primary immunodeficiencies, either cellular (e.g., DiGeorge syndrome, T-negative severe combined immunodeficiency \\[SCID\\]) or combined T- and B-cell immunodeficiencies (e.g., T- and B-negative SCID, Wiskott-Aldrich syndrome, ataxia telangiectasia, common variable immunodeficiency)\n* Prior allogeneic bone marrow transplantation or prior solid organ transplantation\n* Any other disease, metabolic dysfunction, physical examination finding, or clinical laboratory finding giving reasonable suspicion of a disease or condition that would contraindicate the use of an investigational drug\n* Known clinically significant liver disease, including active viral, alcoholic, or other hepatitis, cirrhosis, and inherited liver disease or current alcohol abuse\n* Previous splenectomy\n* Administration of a live, attenuated vaccine within 4 weeks before RO7198457 administration or anticipation that such a live attenuated vaccine will be required during the study. Influenza vaccination should be given during influenza season only. Patients must not receive live, attenuated influenza vaccine (e.g., FluMist) within 4 weeks prior to RO7198457 administration or at any time during the study, and for 90 days following the last study treatment",
   "enrollment": 29,
   "has_results": false,
@@ -85,15 +85,15 @@
    "biomarkers_required": [],
    "ecog_max": 1,
    "key_exclusions_ko": [
-    "임신 또는 수유 중",
-    "이전 선행 치료 또는 방사선 치료 이력",
     "전이성 또는 국소 진행성 췌장암",
-    "다른 활성 악성 종양"
+    "임신 또는 수유 중인 환자",
+    "활동성 감염 질환",
+    "자가면역 질환 병력"
    ],
    "max_prior_lines": 0,
    "measurable_required": null,
    "min_prior_lines": 0,
-   "notes_ko": "이전 치료력이 없는 수술 가능한 절제 대상 췌장암 환자",
+   "notes_ko": "이전 치료력이 없는 수술 가능한 췌관선암 환자",
    "prior_excluded": [
     "gemcitabine",
     "FOLFIRINOX",

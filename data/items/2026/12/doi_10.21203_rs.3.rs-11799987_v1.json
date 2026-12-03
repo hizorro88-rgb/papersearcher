@@ -1,0 +1,61 @@
+{
+ "abstract": "<title>Abstract</title>  <p>  Objective  Early detection and accurate diagnosis are critical for improving the prognosis of patients with pancreatic ductal adenocarcinoma (PDAC). This study aimed to develop a novel Claudin 18.2-targeted immunoPET probe, [  <sup>89</sup>  Zr]Zr-DFO-CRSM24006-1, and to evaluate its feasibility for detecting Claudin 18.2 expression in murine models of PDAC. Methods  A GMP-grade anti-Claudin18.2 recombinant humanized monoclonal antibody (CRSM24006-1) was conjugated with desferrioxamine and subsequently radiolabeled with  <sup>89</sup>  Zr. The physicochemical properties and binding affinity of the probe were evaluated by  <italic>in vitro</italic>  stability assays and surface plasmon resonance, respectively. The  <italic>in vivo</italic>  targeting performance, specificity, and pharmacokinetic behavior of [  <sup>89</sup>  Zr]Zr-DFO-CRSM24006-1 were systematically investigated in Claudin18.2-positive B-hCLDN18.2BxPC-3 and Claudin18.2- negative (PC-3) tumor-bearing mouse models using dynamic microPET/CT imaging, biodistribution, and pharmacokinetic studies. In addition, Claudin 18.2 expression in tumor models and clinical specimens was assessed by immunohistochemistry. Results  [  <sup>89</sup>  Zr]Zr-DFO-CRSM24006-1 exhibited high radiochemical purity (99%), excellent serum stability (92% at 72 h), and strong binding affinity (K  <sub>D</sub>  =1.50 nM). MicroPET/CT imaging demonstrated rapid and prominent accumulation of the probe in B-hCLDN18.2 BxPC-3 tumors, reaching a peak uptake at 24 h post-injection 8.92 ± 2.10%ID/g. The tumor- to-muscle ratio increased significantly over time, whereas tracer uptake in Claudin18.2-negative tumors remained consistently low. Pharmacokinetic analysis revealed a prolonged blood circulation half-life (64.15 h) and limited nonspecific distribution. Human dosimetry estimation indicated that the radiation dose of [  <sup>89</sup>  Zr]Zr-DFO-CRSM24006-1 was within acceptable limits. Conclusion  In this study, a Claudin18.2-specific immunoPET probe, [  <sup>89</sup>  Zr]Zr-DFO-CRSM24006-1, was successfully developed and preliminarily validated for the detection of Claudin 18.2 expression in PDAC mouse models. These findings preliminarily support the feasibility of [  <sup>89</sup>  Zr]Zr-DFO-CRSM24006-1 for noninvasive evaluation of Claudin 18.2 expression in PDAC models and suggest its potential for further preclinical optimization and translational investigation.  </p>",
+ "authors": [
+  "Li X",
+  "Tian B",
+  "Zhou W",
+  "Wu D",
+  "Bai X."
+ ],
+ "categories": [
+  "diagnosis",
+  "basic",
+  "drug",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-03",
+ "history": [
+  {
+   "date": "2026-12-03",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.21203/rs.3.rs-11799987/v1",
+ "importance": 0.56,
+ "key_points_ko": [
+  "탐침의 방사화학적 순도는 99%, 혈청 안정성은 72시간 시점에서 92%, 결합 친화도(K_D)는 1.50 nM이었습니다.",
+  "B-hCLDN18.2 BxPC-3 종양에서 주사 후 24시간에 최고 8.92±2.10 %ID/g의 섭취율을 기록했습니다.",
+  "혈중 순환 반감기는 64.15시간으로 연장된 형태를 보였습니다."
+ ],
+ "last_updated": "2026-12-03",
+ "links": {
+  "doi": "10.21203/rs.3.rs-11799987/v1",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-02",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Research Square",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1383220"
+ },
+ "summary_ko": "이 연구는 췌장관선암(PDAC)의 진단을 위해 클라우딘 18.2(Claudin 18.2)를 표적 하는 새로운 면역PET(immunoPET) 탐침인 [89Zr]Zr-DFO-CRSM24006-1을 개발하고 마우스 모델에서 그 타당성을 평가했습니다. 연구 결과, 해당 탐침은 높은 방사화학적 순도, 우수한 혈청 안정성 및 강한 결합 친화도를 보였습니다. 마우스 모델을 이용한 미크로PET/CT(microPET/CT) 영상 촬영에서 탐침은 클라우딘 18.2 양성 종양에 빠르게 축적되었으며, 주사 후 24시간 시점에서 최고 8.92±2.10 %ID/g의섭취율을 기록했습니다. 저자들은 이 탐침이 췌장관선암에서 클라우딘 18.2 발현을 비침습적으로 평가할 수 있는 가능성을 예비적으로 확인했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Preliminary study on a novel PET probe targeting Claudin 18.2 for pancreatic ductal adenocarcinoma",
+ "title_ko": "클라우딘 18.2(Claudin 18.2) 표적 신규 PET 탐침을 이용한 췌장관선암 예비 연구",
+ "trial": null,
+ "type": "preprint"
+}

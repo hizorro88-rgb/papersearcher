@@ -1,0 +1,62 @@
+{
+ "abstract": "Pancreatic cancer is a highly refractory malignancy with a poor prognosis, and the efficacy of current treatments is often limited. It comprises molecular subtypes, including classical and basal-like tumors, which differ in prognosis and chemotherapy responsiveness. Characterizing subtype-specific molecular profiles may help identify diagnostic markers and therapeutic targets. Here, we analyzed gene expression and m6A-modified RNA in 26 pancreatic cancer specimens to investigate N6-methyladenosine (m6A) patterns across molecular subtypes. Transcriptomic analysis classified the tumors into three subtypes: basal, classical, and neutral, each displaying distinct Hallmark pathway profiles. Subtype-specific m6A enrichment patterns were also observed, with both unique and shared RNA molecules showing high m6A enrichment across subtypes. In addition, the associations between m6A modification and Hallmark pathway-related transcriptomic profiles appeared to differ among subtypes. These data provide a resource for exploring subtype-dependent m6A patterns and suggest that m6A-associated regulation of gene expression may be related to the molecular heterogeneity of pancreatic cancer.",
+ "authors": [
+  "Meng S",
+  "Hara T",
+  "Seto H",
+  "Yamamoto M",
+  "Saito Y",
+  "Inoue K",
+  "Watanabe Y",
+  "Nagai A"
+ ],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-03",
+ "history": [
+  {
+   "date": "2026-12-03",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.64898/2026.11.30.770128",
+ "importance": 0.52,
+ "key_points_ko": [
+  "26개의 췌장암 검체를 분석하여 m6A 패턴과 분자적 아형을 조사했습니다.",
+  "전사체 분석 결과 종양은 기저형, 고전형, 중립형의 세 가지 아형으로 분류되었습니다.",
+  "아형에 따라 고유하거나 공유된 RNA 분자에서 아형 특이적 m6A 농축 양상이 관찰되었습니다."
+ ],
+ "last_updated": "2026-12-03",
+ "links": {
+  "doi": "10.64898/2026.11.30.770128",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-02",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "bioRxiv",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1384160"
+ },
+ "summary_ko": "이 연구는 26개의 췌장암 조직 검체를 분석하여 분자적 아형에 따른 N6-메틸아데노신(m6A) 패턴을 조사했습니다. 전사체 분석을 통해 종양은 기저형(basal), 고전형(classical), 중립형(neutral)의 세 가지 아형으로 분류되었으며 각각 뚜렷한 특징을 보였습니다. 아형 특이적인 m6A 농축 양상도 관찰되었으며 m6AModification과 전사체 프로파일 간의 연관성도 아형에 따라 다르게 나타났습니다. 이러한 데이터는 m6A 조절이 췌장암의 분자적 이질성과 관련이 있음을 시사합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Subtype-Specific m⁶A Landscapes Reveal Molecular Heterogeneity in Pancreatic Cancer",
+ "title_ko": "아형 특이적 m⁶A 양상은 췌장암의 분자적 이질성을 드러냅니다",
+ "trial": null,
+ "type": "preprint"
+}
