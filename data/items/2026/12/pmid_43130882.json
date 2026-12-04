@@ -1,0 +1,63 @@
+{
+ "abstract": "BACKGROUND: Our group has shown that the preoperative fecal organic acid profile is associated with postoperative infectious complications after major gastrointestinal cancer surgery. Whether this profile is associated with long-term oncological outcome after pancreatectomy for pancreatic cancer has not been examined.\nMETHODS: We evaluated the association between the preoperative fecal organic acid profile and long-term outcome in a prospective cohort of 120 patients undergoing pancreatectomy for pancreatic ductal adenocarcinoma at a single institution, adjusting for established prognostic factors.\nRESULTS: Among the nine organic acids, fecal pH, and three composite indices examined, only valeric acid was associated with recurrence-free survival (RFS) after correction for multiple testing (FDR q = 0.025). A higher valeric acid concentration was associated with shorter RFS independently of age, stage, margin status, adjuvant chemotherapy, and CA19-9 levels (adjusted hazard ratio per 1-SD, 1.60; P < 0.001). This association appeared stronger in men, an exploratory finding. For overall survival, the association with valeric acid did not survive correction for multiple testing (q = 0.29), although the adjusted hazard ratio was 1.55 (P = 0.009).\nCONCLUSIONS: A single preoperative measurement of fecal valeric acid identified patients at higher risk of recurrence after pancreatectomy, independently of established prognostic factors. The association appeared stronger in men, an exploratory finding, and requires external validation.",
+ "authors": [
+  "Okuno M",
+  "Yokoyama Y",
+  "Date R",
+  "Ishizuka T",
+  "Asahara T",
+  "Yamaguchi J",
+  "Abe T"
+ ],
+ "categories": [
+  "surgery",
+  "diagnosis",
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-04",
+ "history": [
+  {
+   "date": "2026-12-04",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43130882",
+ "importance": 0.77,
+ "key_points_ko": [
+  "췌장절제술을 받은 췌장암 환자 120명을 대상으로 한 전향적 연구 결과입니다.",
+  "수술 전 분변 발레르산 농도가 1 표준편차 증가할 때마다 수술 후 재발 위험비(hazard ratio)가 1.60배 증가했습니다(P < 0.001).",
+  "발레르산 농도와 재발 간의 연관성은 남성 환자에서 더 강하게 관찰되었습니다."
+ ],
+ "last_updated": "2026-12-04",
+ "links": {
+  "doi": "10.1245/s10434-026-20889-6",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43130882"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-03",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Ann Surg Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43130882/"
+ },
+ "summary_ko": "췌선암(pancreatic ductal adenocarcinoma)으로 췌장절제술(pancreatectomy)을 받은 환자 120명을 대상으로 수술 전 분변 유기산 농도와 장기 예후의 연관성을 분석했습니다. 연구 결과 수술 전 분변 내 발레르산(valeric acid) 농도가 높을수록 무재발 생존기간(RFS)이 유의하게 짧아졌습니다. 이 연관성은 환자의 연령, 병기, 절제면 상태, 보조 항암치료 여부, CA19-9 수치와 독립적으로 유효했습니다. 분변 발레르산 측정은 수술 후 재발 고위험군 환자를 선별하는 데 도움이 될 수 있습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Preoperative Fecal Valeric Acid Concentration Predicts Recurrence After Pancreatectomy for Pancreatic Cancer",
+ "title_ko": "췌장암 수술 전 분변 발레르산 농도를 통한 수술 후 재발 예측",
+ "trial": null,
+ "type": "paper"
+}

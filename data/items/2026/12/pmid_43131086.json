@@ -1,0 +1,64 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) frequently metastasizes to the liver, which drives patient mortality. CA19-9 is elevated in most PDAC tumors and is widely used as a clinical biomarker. Elevated serum levels are associated with poor outcomes. However, whether CA19-9 functionally contributes to metastatic progression has not been fully defined, in part because mice lack endogenous CA19-9 expression. Here, using syngeneic murine PDAC cells engineered to express CA19-9, we investigated its functional role in liver metastasis. In splenic injection models, CA19-9 expression markedly increased liver metastatic burden by promoting both metastatic seeding and subsequent metastatic outgrowth. In vitro, CA19-9 enhanced tumor cell adhesion to endothelial cells through interaction with E-selectin. Metastatic seeding of CA19-9-expressing cells was reduced by genetic deletion of E-selectin or antibody neutralization of either CA19-9 or E-selectin in vivo. Therapeutic targeting of CA19-9 with a neutralizing antibody markedly reduced liver metastatic burden after metastatic seeding. CA19-9 expression increased AKT signaling in PDAC cells and liver metastases, and CA19-9 levels correlated with AKT activation in human PDAC tissues. These findings show that CA19-9 promotes PDAC liver metastasis through E-selectin-dependent metastatic seeding and AKT-associated metastatic outgrowth, highlighting CA19-9 as a functional mediator of PDAC metastasis and a potential therapeutic target.",
+ "authors": [
+  "Ogawa S",
+  "Song H",
+  "Hsu J",
+  "Pantazopoulou V",
+  "Osorio-Vasquez V",
+  "Kubota CS",
+  "Tremblay JR",
+  "Bottomley CR"
+ ],
+ "categories": [
+  "basic",
+  "drug",
+  "diagnosis",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-04",
+ "history": [
+  {
+   "date": "2026-12-04",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43131086",
+ "importance": 0.64,
+ "key_points_ko": [
+  "CA19-9 발현은 E-세렉틴(E-selectin) 매개 내피세포 부착을 촉진하여 마우스 췌장암 모델에서 간 전이 착상 및 성장을 유의하게 증가시켰습니다.",
+  "CA19-9 또는 E-세렉틴 중화 항체를 투여하거나 E-세렉틴을 유전자 결손시킨 경우 암세포의 전이 착상과 간 전이 부담이 감소했습니다.",
+  "CA19-9는 췌장암 세포 및 간 전이 부위에서 AKT 신호 전달 경로 활성화를 유도하는 것으로 나타났습니다."
+ ],
+ "last_updated": "2026-12-04",
+ "links": {
+  "doi": "10.1172/JCI207067",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43131086"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-10",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Clin Invest",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43131086/"
+ },
+ "summary_ko": "본 연구는 췌관선암(PDAC)의 주요 혈액 종양표지자인 CA19-9가 췌장암의 간 전이를 직접적으로 촉진하는 원인을 분석했습니다. 마우스 모델 실험 결과, CA19-9는 E-세렉틴(E-selectin)과의 상호작용을 통해 혈관 내피세포 부착을 증대시키고 간 전이 세포의 착상과 증식을 촉진했습니다. 또한 CA19-9 중화 항체 치료 시 전이 후 간 전이 부담이 유의하게 감소하는 것을 확인했습니다. 연구진은 CA19-9가 단순한 바이오마커를 넘어 췌장암 전이의 기능적 매개체이자 치료 타깃이 될 수 있음을 제시했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "CA19-9 promotes liver metastasis in pancreatic cancer models through E-selectin-mediated endothelial adhesion",
+ "title_ko": "CA19-9의 E-세렉틴 매개 내피세포 부착을 통한 췌장암 모델에서의 간 전이 촉진 작용",
+ "trial": null,
+ "type": "paper"
+}

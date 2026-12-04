@@ -19,12 +19,12 @@
  "id": "nct:NCT03129139",
  "importance": 0.7,
  "key_points_ko": [
-  "임상시험 단계는 1상(Phase 1)입니다.",
-  "목표 환자 수는 66명입니다.",
-  "중재 약물은 Minnelide™ 캡슐입니다.",
-  "초록에 구체적인 생존기간이나 반응률 수치는 명시되지 않았습니다."
+  "임상시험 단계: 제1상(Phase 1)",
+  "목표 환자 수: 66명",
+  "중재 방법: Minnelide™ 캡슐 단독 또는 단백결합 파클리탁셀 병용 투여",
+  "효과 및 생존 기간 수치: 초록에 명시되지 않음"
  ],
- "last_updated": "2026-12-03",
+ "last_updated": "2026-12-04",
  "links": {
   "doi": null,
   "nct": [
@@ -47,13 +47,13 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT03129139"
  },
- "summary_ko": "본 임상시험은 진행성 고형암 환자를 대상으로 Minnelide™ 캡슐을 단독으로 투여하거나 protein-bound paclitaxel과 병용 투여하여 안전성과 약동학 등을 평가하는 제1상 임상시험입니다. 췌장암을 포함한 진행성 암 환자를 대상으로 21일 복용 후 7일 휴약하는 일정으로 진행되었습니다. 총 66명의 환자를 목표로 하였습니다. 초록에 유효성 결과는 명시되지 않았습니다.",
+ "summary_ko": "이 연구는 진행성 고형암, 유방암, 췌장암, 위암 환자를 대상으로 Minnelide™ 캡슐 단독 요법 또는 단백결합 파클리탁셀과의 병용 요법의 안전성과 약동학적 특성을 평가하기 위한 제1상 임상시험입니다. 21일 복용 후 7일 휴약하는 일정으로 약물을 투여하며, 용량 증량을 통해 안전성과 내반성을 확인합니다. 목표 환자 수는 66명이며, 초록에 구체적인 효능 및 생존기간 결과는 명시되지 않았습니다. 완료된 임상시험입니다.",
  "summary_source": "llm",
  "tags": [
   "Metastatic"
  ],
  "title": "A Phase 1, Multi-Center, Open-Label, Dose-Escalation, Safety, Pharmacokinetic, and Pharmacodynamic Study of Minnelide™ Capsules Given Alone or in Combination With Protein-Bound Paclitaxel in Patients With Advanced Solid Tumors",
- "title_ko": "진행성 고형암 환자를 대상으로 Minnelide™ 캡슐의 단독 투여 또는 protein-bound paclitaxel(단백 결합 파클리탁셀)과의 병용 투여에 대한 제1상, 다기관, 공개, 용량 증량, 안전성, 약동학 및 약력학 연구",
+ "title_ko": "진행성 고형암 환자를 대상으로 Minnelide™ 캡슐을 단독 또는 단백결합 파클리탁셀(protein-bound paclitaxel)과 병용 투여하는 제1상, 다기관, 공개, 용량 증량, 안전성, 약동학 및 약력학 연구",
  "trial": {
   "conditions": [
    "Advanced Cancer",
@@ -68,7 +68,7 @@
    "Cancer of Stomach"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n* 조직학적으로 확인된 진행성 고형암, 유방암, 췌장암 또는 위암 환자\n* 표준/승인된 항암화학요법 후 종양이 진행되었거나 승인된 치료법이 없는 경우\n* RECIST v1.1 기준에 따라 측정 가능한 전이성 종양이 1개 이상인 경우\n* 카노프스키(Karnofsky) 수행능력 70% 이상\n* 기대여명 3개월 이상\n* 18세 이상\n\n제외 기준:\n* 뉴욕심장협회(NYHA) 클래스 III 또는 IV의 심장질환, 최근 6개월 이내 심근경색, 불안정형 부정맥\n* 조절되지 않는 활동성 세균, 바이러스, 진균 감염증\n* 임신 또는 수유 중인 여성\n* 연구 참여 전 한 달 이내의 방사선치료, 수술, 항암화학요법 또는 임상시험용 의약품 치료\n* HIV, B형 간염 또는 C형 간염 감염 사실이 있는 경우",
+  "eligibility_ko": "선정 기준:\n* 조직학적으로 확진된 진행성 고형암(요법 A), 유방암 또는 췌장암(요법 B), 위암(요법 C) 환자\n* 표준/승인된 항암화학요법 후 종양 진행이 있었거나 승인된 치료법이 없는 경우\n* 측정 가능한 전이성 병변이 1개 이상 존재\n* Karnofsky 수행능력 70% 이상\n* 기대여명 3개월 이상\n\n제외 기준:\n* 뉴욕심장협회(NYHA) 클래스 III 또는 IV 심장 질환, 최근 6개월 이내 심근경색, 불안정형 부정맥\n* 전신 치료가 필요한 활동성 및 조절되지 않는 감염\n* 임신부 또는 수유부\n* 연구 참여 전 한 달 이내 방사선치료, 수술, 항암화학요법, 임상시험용 약물 치료를 받은 경우\n* HIV, B형 간염 또는 C형 간염 감염 환자",
   "eligibility_text": "Inclusion:\n\n* Patients with histologically confirmed advanced solid tumors (regimen A), breast or pancreas (regimen B), or gastric cancer (regimen C)\n* Tumor progression after receiving standard/approved chemotherapy or where there is no approved therapy\n* Prior treatment with protein-bound paclitaxel allowed if it has been six months since received or progressed on protein-bound paclitaxel and plan to continue to receive protein-bound paclitaxel with MinnelideTM Capsules\n* One or more metastatic tumors measurable per RECIST v1.1 Criteria\n* Karnofsky performance ≥ 70%\n* Life expectancy of at least 3 months\n* Age ≥ 18 years\n* Signed, written IRB-approved informed consent\n* A negative pregnancy test (if female)\n* Acceptable liver function:\n\n  * Bilirubin ≤ 1.5 times upper limit of normal\n  * AST (SGOT), ALT (SGPT) and Alkaline phosphatase ≤ 2.5 times upper limit of normal (if liver metastases are present, then ≤ 5 x ULN is allowed)\n  * Albumin ≥ 3.0 g/dL\n* Acceptable renal function:\n\n  o Serum creatinine within normal limits, OR calculated creatinine clearance ≥ 60 mL/min/1.73 m2 for patients with creatinine levels above institutional normal.\n* Acceptable hematologic status:\n\n  * Granulocyte ≥ 1500 cells/mm3\n  * Platelet count ≥ 100,000 (plt/mm3)\n  * Hemoglobin ≥ 9 g/dL\n* Urinalysis:\n\n  o No clinically significant abnormalities\n* Acceptable coagulation status:\n\n  * PT ≤ 1.5 times institutional ULN\n  * PTT ≤ 1.5 times institutional ULN\n* For men and women of child-producing potential, the use of effective contraceptive methods during the study\n\nExclusion Criteria:\n\n* New York Heart Association Class III or IV, cardiac disease, myocardial infarction within the past 6 months, unstable arrhythmia, or evidence of ischemia on ECG\n* Baseline QTc exceeding 470 msec (using the Bazett's formula) and/or patients receiving class 1A or class III antiarrhythmic agents.\n* Active, uncontrolled bacterial, viral, or fungal infections, requiring systemic therapy\n* Pregnant or nursing women. NOTE: Women of child-bearing potential and men must agree to use adequate contraception (hormonal or barrier method of birth control; or abstinence) prior to study entry and for the duration of study participation. Should a woman become pregnant or suspect she is pregnant while participating in this study, she should inform her treating physician immediately.\n* Treatment with radiation therapy, surgery, chemotherapy, or investigational therapy within one month prior to study entry (6 weeks for nitrosoureas or Mitomycin C).\n* Unwillingness or inability to comply with procedures required in this protocol\n* Known infection with HIV, hepatitis B, or hepatitis C\n* Serious nonmalignant disease (e.g., hydronephrosis, liver failure, or other conditions) that could compromise protocol objectives in the opinion of the investigator and/or the sponsor\n* Patients who are currently receiving any other investigational agent\n* Patients who are on a prohibited medication (section 4.4.2).\n* Patients with biliary obstruction and/or biliary stent (Regimen B only)",
   "enrollment": 66,
   "has_results": false,
@@ -85,21 +85,20 @@
    "biomarkers_required": [],
    "ecog_max": null,
    "key_exclusions_ko": [
-    "심각한 심장질환 또는 부정맥",
-    "조절되지 않는 활동성 감염증",
-    "임신 또는 수유부",
-    "최근 1개월 이내의 방사선치료, 수술, 항암화학요법",
-    "HIV, B형 간염, C형 간염 감염"
+    "심장 질환 또는 심근경색 병력",
+    "활동성 감염",
+    "임신 또는 수유 중인 여성",
+    "최근 한 달 이내 다른 항암 치료나 수술을 받은 경우",
+    "HIV, B형 또는 C형 간염 감염"
    ],
    "max_prior_lines": null,
    "measurable_required": true,
    "min_prior_lines": 1,
-   "notes_ko": "표준 치료 후 진행된 췌장암을 포함한 진행성 고형암 환자를 위한 1상 임상시험",
+   "notes_ko": "표준 치료 후 진행된 진행성 췌장암 환자",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [
-    "metastatic",
-    "locally_advanced"
+    "metastatic"
    ],
    "source": "llm"
   },

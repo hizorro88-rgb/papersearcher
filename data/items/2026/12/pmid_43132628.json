@@ -1,0 +1,57 @@
+{
+ "abstract": "BACKGROUND: Familial pancreatic cancer (PC) is associated with a broader aggregation of extrapancreatic malignancies (EMs) in affected families, but their spectrum, lineage distribution, and age at onset remain incompletely characterized.\nMETHODS: We analyzed family history data from 1350 index subjects with familial PC enrolled in the IRFARPC registry (4977 relatives). EMs were evaluated at the family level; lineage-specific analyses used a maternal-to-paternal (M/P) ratio among second-degree relatives. Early-onset proportions (<50 years) were compared with Italian population-based incidence data (AIRTUM, years 2013-2017).\nRESULTS: Overall, 51.3% of index subjects had at least one EM in their families, and 25.6% showed clustering of two or more distinct sites. Breast (n = 459, 23.3% of index subjects), colorectal (n = 258, 14.2%), lung (n = 198, 11.5%), and prostate (n = 153, 9.4%) cancers were the most frequent EMs. Breast cancer was the most common PC-associated EM in both maternal (7.1%) and paternal (6.3%) lineages with a symmetric M/P ratio (1.13), consistent with an autosomal mechanism. Lung cancer showed paternal predominance (M/P 0.64), whereas uterine-ovarian (M/P 2.14) and hematologic malignancies (M/P 1.47) showed maternal predominance. PC remained predominantly late-onset (6.3% before age 50), consistent with AIRTUM data (3.9%). Early-onset proportions exceeded population benchmarks for colorectal cancer (+7.5 pp, the largest absolute deviation), uterine-ovarian cancer (+6.2 pp), and hematologic malignancies (+6.7 pp).\nCONCLUSIONS: Familial PC is embedded within a structured spectrum of EMs segregating along parental lineages. Breast cancer symmetry supports an autosomal mechanism, while maternal predominance of uterine-ovarian and hematologic malignancies and paternal predominance of lung cancer reflect site-specific hereditary and environmental contributions.",
+ "authors": [
+  "Secchettin E",
+  "Carrara S",
+  "Capurso G",
+  "Dall'Olio T",
+  "Terrin M",
+  "Poletti V",
+  "Bonifacio C",
+  "De Luca R"
+ ],
+ "categories": [
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-04",
+ "history": [
+  {
+   "date": "2026-12-04",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43132628",
+ "importance": 0.77,
+ "key_points_ko": [],
+ "last_updated": "2026-12-04",
+ "links": {
+  "doi": "10.1016/j.pan.2026.11.008",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43132628"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-03",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Pancreatology",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43132628/"
+ },
+ "summary_ko": "BACKGROUND: Familial pancreatic cancer (PC) is associated with a broader aggregation of extrapancreatic malignancies (EMs) in affected families, but their spectrum, lineage distribution, and age at onset remain incompletely characterized. METHODS: We analyzed family history data from 1350 index subjects with familial PC enrolled in the IRFARPC registry (4977 relatives).",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Extrapancreatic malignancies in familial pancreatic cancer families: lineage-specific patterns from a national registry",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

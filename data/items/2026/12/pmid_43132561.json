@@ -1,0 +1,59 @@
+{
+ "abstract": "BACKGROUND/AIM: Prognostic assessment during treatment is important in unresectable locally advanced pancreatic cancer (UR-LA PC), particularly when considering conversion surgery (CS). This study aimed to identify prognostic factors by integrating pretreatment nutritional status and early treatment response and to develop a simple prognostic score.\nPATIENTS AND METHODS: We retrospectively analyzed 49 patients with radiologically defined UR-LA PC, including six patients with pretreatment positive peritoneal lavage cytology (CY1), who received chemotherapy or chemoradiotherapy. The actual date of the early carbohydrate antigen 19-9 (CA19-9) assessment (approximately 3 months after treatment initiation) was used as time zero for 18-month time-dependent receiver operating characteristic (ROC), Cox regression, and survival analyses. A two-factor score was derived using baseline geriatric nutritional risk index (GNRI) and early CA19-9 reduction. Subsequent progressive disease (PD) and CS were assessed using competing-risk methods.\nRESULTS: Multivariable analysis identified baseline GNRI <94.72 [hazard ratio (HR)=3.09, 95% confidence interval (CI)=1.48-6.47; p=0.003] and early CA19-9 reduction <55.88% (HR=2.52, 95%CI=1.02-6.25; p=0.046) as independent factors associated with poor overall survival (OS). One point was assigned for each factor, classifying patients as Score 0 (n=21), Score 1 (n=20), or Score 2 (n=8). Median OS from the early assessment was 29.7, 21.3, and 6.3 months, respectively (p<0.001). The cumulative incidence of PD differed significantly among score groups (p=0.017), whereas that of CS did not (p=0.286).\nCONCLUSION: In this retrospective cohort of patients evaluable at the early treatment assessment, a score combining baseline GNRI with early CA19-9 reduction was associated with subsequent overall survival. Validation is needed before clinical use.",
+ "authors": [
+  "Matsumoto M",
+  "Yanagaki M",
+  "Tsunematsu M",
+  "Okui N",
+  "Aida T",
+  "Horiuchi T",
+  "Nakanishi H",
+  "Iida K"
+ ],
+ "categories": [
+  "treatment",
+  "diagnosis",
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-04",
+ "history": [
+  {
+   "date": "2026-12-04",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43132561",
+ "importance": 0.69,
+ "key_points_ko": [],
+ "last_updated": "2026-12-04",
+ "links": {
+  "doi": "10.21873/anticanres.18507",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43132561"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Anticancer Res",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43132561/"
+ },
+ "summary_ko": "BACKGROUND/AIM: Prognostic assessment during treatment is important in unresectable locally advanced pancreatic cancer (UR-LA PC), particularly when considering conversion surgery (CS). This study aimed to identify prognostic factors by integrating pretreatment nutritional status and early treatment response and to develop a simple prognostic score.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Early Prognostic Stratification Using Baseline GNRI and Three-month CA19-9 Reduction in UR-LA Pancreatic Cancer",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

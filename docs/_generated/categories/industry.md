@@ -22,23 +22,6 @@ search:
 
 ## 최근 30일
 
-<a id="nct-nct03816163"></a>
-#### [전이성 췌장암 성인 환자를 대상으로 한 졸베툭시맙(zolbetuximab) 연구](https://clinicaltrials.gov/study/NCT03816163)
-<small>A Study of Zolbetuximab (IMAB362) in Adults With Pancreatic Cancer</small>
-
-`임상시험` `2상` `신약·치료제` `치료 전반` `제약사·규제` · 2019-01-25 · ClinicalTrials.gov · Astellas Pharma Global Development, Inc. · 중요도 1.00
-
-**NCT03816163** · 2상 · 완료 · 국내 10곳 · [참여 조건·기관 보기](../../_generated/trials/NCT03816163.md)
-
-이 임상시험은 전이성 췌장암 성인 환자를 대상으로 zolbetuximab과 화학요법(chemotherapy) 병용 투여의 안전성과 유효성을 평가했습니다. 종양 세포에 Claudin 18.2(CLDN18.2) 단백질이 발현된 전이성 췌장암 환자를 대상으로 zolbetuximab 용량을 결정하고 생존율 개선 여부를 확인하고자 했습니다. 스폰서인 아스텔라스(Astellas)사는 2025년 10월 최종 전체 생존기간(OS) 분석 이후 2025년 12부로 zolbetuximab 췌장암 개발 프로그램을 종료할 예정입니다. 초록에 구체적인 생존기간, 반응률, 위험비 등의 수치는 명시되지 않았습니다.
-
-- 목표 인원은 393명이며 전 세계적으로 진행되었습니다.
-- 참여 환자는 zolbetuximab과 화학요법 병용 또는 화학요법 단독 치료를 받았습니다.
-- 아스텔라스사는 2025년 10월 최종 전체 생존기간 분석 후 2025년 12월부터 췌장암 개발 프로그램을 종료합니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT03816163) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT03816163)</small>
-
----
 <a id="pmid-43127391"></a>
 #### [경구 피임약 및 폐경 후 호르몬 요법 사용과 췌장암 위험: 체계적 문헌고찰, 메타분석 및 용량-반응 분석](https://pubmed.ncbi.nlm.nih.gov/43127391/)
 <small>Oral contraceptive and menopausal hormone therapy use and risk of pancreatic cancer: a systematic review, meta-analysis, and dose-response analysis</small>
@@ -51,7 +34,7 @@ search:
 - 폐경 후 호르몬 요법(MHT) 전체 사용(위험비 0.92) 및 에스트로겐 단독 요법(ET)(위험비 0.82) 또한 췌장암 위험과 유의미한 연관성이 없었습니다.
 - 에스트로겐-프로게스틴 병용 요법(EPT) 사용 시 췌장암 위험이 소폭 감소하는 연관성이 관찰되었습니다(위험비 0.85, 95% 신뢰구간 0.78-0.93).
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43127391/) · [DOI](https://doi.org/10.1186/s12885-026-16902-6) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43127391)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43127391/) · [DOI](https://doi.org/10.1186/s12885-026-16902-6) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13825670/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43127391)</small>
 
 ---
 <a id="pmid-43127588"></a>
@@ -67,7 +50,24 @@ search:
 - 조성으로 정의된 고만노스 당형태는 가장 강한 myCAF 관련 효과(베타=0.552 및 0.549)를 나타냈습니다.
 - 후보 유전자 프로그램은 20명의 환자 모두에서 상피 영역보다 GeoMx CAF 영역에서 더 높게 나타났습니다 (평균 쌍별 차이=1.234, p=9.57×10-5).
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43127588/) · [DOI](https://doi.org/10.1186/s12967-026-08974-6) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43127588)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43127588/) · [DOI](https://doi.org/10.1186/s12967-026-08974-6) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13825820/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43127588)</small>
+
+---
+<a id="nct-nct03816163"></a>
+#### [전이성 췌장암 성인 환자를 대상으로 한 졸베툭시맙(zolbetuximab) 연구](https://clinicaltrials.gov/study/NCT03816163)
+<small>A Study of Zolbetuximab (IMAB362) in Adults With Pancreatic Cancer</small>
+
+`임상시험` `2상` `신약·치료제` `치료 전반` `제약사·규제` · 2019-01-25 · ClinicalTrials.gov · Astellas Pharma Global Development, Inc. · 중요도 1.00
+
+**NCT03816163** · 2상 · 완료 · 국내 10곳 · [참여 조건·기관 보기](../../_generated/trials/NCT03816163.md)
+
+이 임상시험은 전이성 췌장암 성인 환자를 대상으로 zolbetuximab과 화학요법(chemotherapy) 병용 투여의 안전성과 유효성을 평가했습니다. 종양 세포에 Claudin 18.2(CLDN18.2) 단백질이 발현된 전이성 췌장암 환자를 대상으로 zolbetuximab 용량을 결정하고 생존율 개선 여부를 확인하고자 했습니다. 스폰서인 아스텔라스(Astellas)사는 2025년 10월 최종 전체 생존기간(OS) 분석 이후 2025년 12부로 zolbetuximab 췌장암 개발 프로그램을 종료할 예정입니다. 초록에 구체적인 생존기간, 반응률, 위험비 등의 수치는 명시되지 않았습니다.
+
+- 목표 인원은 393명이며 전 세계적으로 진행되었습니다.
+- 참여 환자는 zolbetuximab과 화학요법 병용 또는 화학요법 단독 치료를 받았습니다.
+- 아스텔라스사는 2025년 10월 최종 전체 생존기간 분석 후 2025년 12월부터 췌장암 개발 프로그램을 종료합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT03816163) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT03816163)</small>
 
 ---
 <a id="pmid-43113975"></a>

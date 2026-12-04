@@ -24,11 +24,11 @@
  "id": "nct:NCT04361708",
  "importance": 0.8,
  "key_points_ko": [
-  "임상시험 단계는 1상(PHASE1)입니다.",
-  "목표 연구 대상 환자 수는 총 54명입니다.",
-  "irinotecan과 5-FU, leucovorin, oxaliplatin, docetaxel의 병용 요법 안전성을 평가합니다."
+  "대상 질환에는 췌관선암(pancreatic adenocarcinoma) 등이 포함됩니다.",
+  "목표 인원은 54명입니다.",
+  "생존기간, 반응률 등의 효능 수치는 초록에 명시되지 않았습니다."
  ],
- "last_updated": "2026-12-03",
+ "last_updated": "2026-12-04",
  "links": {
   "doi": null,
   "nct": [
@@ -51,11 +51,11 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT04361708"
  },
- "summary_ko": "이 연구는 국소 진행성 또는 전이성 췌장암 등 소화기 암 환자를 대상으로 irinotecan, 5-FU, 류코보린(leucovorin/folinic acid), oxaliplatin, docetaxel을 함께 투여하는 I-FLOAT(gFOLFOXIRITAX) 요법의 안전성을 평가하기 위한 1상 임상시험입니다. 목표 인원은 54명이며, 시카고 대학교(University of Chicago)에서 진행합니다.",
+ "summary_ko": "이 연구는 국소 진행성 또는 전이성 췌장암을 포함한 위장관 암 환자들을 대상으로 irinotecan, 5-fluorouracil(5-FU), leucovorin(류코보린), oxaliplatin(옥살리플라틴), docetaxel(도세탁셀)을 함께 투여하는 I-FLOAT(gFOLFOXIRITAX) 병용요법의 안전성을 확인하기 위한 1상 임상시험입니다. 목표 환자 수는 54명이며, 다양한 소화기암 환자에서 다중 항암제 병용 치료의 안전성을 평가합니다. 초록에 구체적인 효능이나 반응률 수치는 명시되지 않았습니다.",
  "summary_source": "llm",
  "tags": [],
  "title": "Safety of Combining Irinotecan With 5-FU, Leucovorin/Folinic Acid, Oxaliplatin, and Docetaxel Chemotherapies",
- "title_ko": "irinotecan, 5-FU, 류코보린(leucovorin), oxaliplatin, docetaxel 병용 화학요법의 안전성 연구",
+ "title_ko": "irinotecan, 5-FU, leucovorin, oxaliplatin, docetaxel 병용요법의 안전성 연구",
  "trial": {
   "conditions": [
    "Pancreatic Adenocarcinoma",
@@ -63,7 +63,7 @@
    "Adenocarcinoma"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n- 조직학적 또는 세포학적으로 확진된 국소 진행성 또는 전이성 췌장암 등.\n- 18세 이상 성인.\n- ECOG 수행능력 상태 1 이하.\n- 기대여명 3개월 초과.\n- 적절한 장기 기능 보유.\n\n제외 기준:\n- 이전 암 치료로 방사선 치료를 받은 경우.\n- 전이성 질환에 대해 이전에 항암 치료를 받은 경우.\n- 염증성 장질환(크론병, 궤양성 대장염)이 있는 경우.\n- 2등급 이상의 말초 신경병증이 있는 경우.\n- 뇌전이가 확인된 경우.",
+  "eligibility_ko": "선정 기준:\n- 조직학적 또는 세포학적으로 확진된 국소 진행성 또는 전이성 췌장암 등 주요 소화기암\n- 18세 이상 성인\n- ECOG 수행능력 상태 1 이하\n- 기대여명 3개월 초과\n- 적절한 장기 기능 유지\n- 측정 가능 또는 측정 불가능한 병변 허용\n\n제외 기준:\n- 이전 암 치료로 인한 방사선 치료력\n- 전이성 질환에 대한 이전 항암화학요법력 (수술 전후 보조항암치료 후 6개월 이내 재발한 경우는 허용)\n- 염증성 장질환\n- 1등급 이상의 설사 또는 2등급 이상의 말초신경병증\n- 뇌전이 병력\n- 조절되지 않는 활동성 출혈\n- 임신 중이거나 수유 중인 환자",
   "eligibility_text": "Inclusion Criteria:\n\n1. Histologically or cytologically confirmed locally advanced or metastatic pancreatic adenocarcinoma, gastroesophageal adenocarcinoma, cholangiocarcinoma, gallbladder adenocarcinoma, ampullary carcinoma, adenocarcinoma of unclear primary (with upper GI primary suspected), or other primary GI malignancy for which the treating physician feels that I-FLOAT is a reasonable therapeutic option.\n2. Patients with a history of obstructive jaundice due to the primary tumor must have resolved to \\<1.5 X upper limit of normal and a metal biliary stent in place\n3. Age greater than or equal to 18 years.\n4. Eastern Cooperative Oncology Group (ECOG) performance status =1\n5. Life expectancy \\> 3 months\n6. Adequate organ function, as defined by each of the following:\n\n   Absolute neutrophil count (ANC) = 1500/uL Hemoglobin \\> 9g/dL (transfusion permitted with stability for \\> 1 week) Platelets \\> 100,000/uL Total bilirubin = 1.5 mg/dL AST and ALT = 2.5 X upper limit of normal; alkaline phosphatase = 2.5 X upper limit of normal, unless bone metastasis is present in the absence of liver metastasis.\n\n   AST and ALT = 5 X upper limit of normal if hepatic metastases are present. Creatinine = 1.5 mg/dL\n7. Measurable or non-measurable disease will be allowed.\n8. Women of childbearing potential and sexually active males must use an effective contraception method during treatment and for three months after completing treatment.\n9. Negative serum or urine B-hCG pregnancy test at screening for patients of childbearing potential\n10. Patients taking substrates, inhibitors, or inducers of CYP3A4 should be encouraged to switch to alternative drugs whenever possible, given the potential for drug-drug interactions with irinotecan.\n\nExclusion Criteria:\n\n1. Prior radiation therapy for any cancer.\n2. Prior chemotherapy for metastatic disease Recurrence of disease within 6 months of perioperative chemotherapy are eligible if other eligibility criteria are met\n3. Inflammatory bowel disease (Crohn's disease, ulcerative colitis)\n4. Diarrhea, grade 1 or greater by the National Cancer Institute Common Terminology Criteria for Adverse Events (NCI-CTCAE, v. 4.0\\*). Pancreatic cancer patients with clinical evidence of pancreatic insufficiency must be taking pancreatic enzyme replacement.\n5. Neuropathy, grade 2 or greater by NCI-CTCAE, v. 4.0.\n6. Documented brain metastases\n7. Serious underlying medical or psychiatric illnesses that would, in the opinion of the treating physician, substantially increase the risk for complications related to treatment.\n8. Active uncontrolled bleeding.\n9. Pregnancy or breastfeeding.\n10. Major surgery within 4 weeks.\n11. Previous or concurrent malignancy, except for adequately treated basal cell or squamous cell skin cancer, in situ cervical cancer, or any other cancer for which the patient has been previously treated and the lifetime recurrence risk is less than 30%, and meets all other eligibility criteria.",
   "enrollment": 54,
   "has_results": false,
@@ -85,20 +85,21 @@
    "ecog_max": 1,
    "key_exclusions_ko": [
     "이전 방사선 치료력",
-    "전이성 질환에 대한 이전 항암 치료력",
+    "전이성 질환에 대한 이전 항암화학요법력",
     "염증성 장질환",
-    "2등급 이상의 신경병증",
-    "뇌전이"
+    "뇌전이",
+    "조절되지 않는 활동성 출혈"
    ],
    "max_prior_lines": 0,
    "measurable_required": false,
    "min_prior_lines": 0,
-   "notes_ko": "이전 전신 항암 치료를 받지 않은 국소 진행성 또는 전이성 췌장암 환자를 위한 시험입니다.",
+   "notes_ko": "이전 전이성 항암 치료력이 없는 국소 진행성 또는 전이성 췌장암 환자",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [
     "metastatic",
-    "locally_advanced"
+    "locally_advanced",
+    "adjuvant"
    ],
    "source": "llm"
   },

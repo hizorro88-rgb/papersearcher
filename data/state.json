@@ -3,26 +3,6 @@
   {
    "date": "2026-10-07",
    "llm": {
-    "attempted": 120,
-    "cache_read_tokens": 0,
-    "errors": [],
-    "failed": 0,
-    "input_tokens": 214754,
-    "model": "gemini-3.5-flash-lite",
-    "models_used": {
-     "gemini-3.5-flash-lite": 120
-    },
-    "output_tokens": 83845,
-    "provider": "gemini",
-    "succeeded": 120
-   },
-   "new": 0,
-   "total": 434,
-   "updated": 0
-  },
-  {
-   "date": "2026-10-07",
-   "llm": {
     "attempted": 72,
     "cache_read_tokens": 0,
     "errors": [],
@@ -1547,24 +1527,50 @@
    "new": 28,
    "total": 1641,
    "updated": 2
+  },
+  {
+   "date": "2026-12-04",
+   "llm": {
+    "attempted": 50,
+    "cache_read_tokens": 1499,
+    "errors": [
+     "pmid:43132628: ReadTimeout: The read operation timed out",
+     "pmid:43132672: ReadTimeout: The read operation timed out",
+     "pmid:43132561: ReadTimeout: The read operation timed out"
+    ],
+    "failed": 3,
+    "input_tokens": 108365,
+    "model": "gemini-3.5-flash-lite",
+    "models_used": {
+     "gemini-3.5-flash-lite": 28,
+     "gemini-3.6-flash": 18,
+     "gemini-3.7-flash": 1
+    },
+    "output_tokens": 35692,
+    "provider": "gemini",
+    "succeeded": 47
+   },
+   "new": 12,
+   "total": 1653,
+   "updated": 0
   }
  ],
  "sources": {
   "clinicaltrials": {
-   "at": "2026-12-03T20:48:31+00:00",
-   "count": 52,
+   "at": "2026-12-04T10:28:52+00:00",
+   "count": 40,
    "error": null,
    "ok": true
   },
   "europepmc": {
-   "at": "2026-12-03T20:48:36+00:00",
+   "at": "2026-12-04T10:29:05+00:00",
    "count": 5,
    "error": null,
    "ok": true
   },
   "pubmed": {
-   "at": "2026-12-03T20:48:30+00:00",
-   "count": 80,
+   "at": "2026-12-04T10:28:52+00:00",
+   "count": 72,
    "error": null,
    "ok": true
   }

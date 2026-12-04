@@ -1,0 +1,64 @@
+{
+ "abstract": "BACKGROUND/AIM: Pancreatic ductal adenocarcinoma (PDAC) and triple-negative breast cancer (TNBC) are lethal, chemoresistant malignancies with poor outcomes. This study evaluated the therapeutic potential and synergistic effects of a triple-modality treatment comprising gemcitabine (GEM), calcitriol (CAL), and hyperthermia (HT) in PDAC models in vitro and in vivo, and in in vitro breast cancer models.\nMATERIALS AND METHODS: In vitro experiments utilized three cell lines: human pancreatic ductal adenocarcinoma (PANC-1), murine pancreatic ductal adenocarcinoma (Panc02), and murine triple-negative breast cancer (4T1). Treatments included GEM (0-1 mM), CAL (100 nM), and HT (41°C), as well as combinations of these factors. In vivo, Panc02 tumors were orthotopically implanted in C57BL/6J mice and treated with GEM, CAL, and HT. Tumor growth was monitored by ultrasonography, and time to the predefined tumor-progression endpoint was evaluated using Cox proportional hazards regression.\nRESULTS: Triple therapy reduced cell viability and metabolic activity across all models, with the strongest cytotoxic effects in 4T1 cells. Synergistic effects occurred at low GEM concentrations in resistant PANC-1 cells. In vivo, triple therapy inhibited tumor growth, reduced the number of abdominal tumor foci, and increased the probability of remaining free from the predefined tumor-progression endpoint to approximately 85%, without overt body-weight toxicity.\nCONCLUSION: Treatment comprising gemcitabine, calcitriol, and hyperthermia improved outcomes in resistant preclinical tumor models, including PDAC. The findings support further investigation of this multimodal strategy in additional preclinical PDAC models.",
+ "authors": [
+  "Wiecheć-Cudak O",
+  "Murzyn A",
+  "Drwięga G",
+  "Bienia-Wrońska A",
+  "Kłóś A",
+  "Robak D",
+  "Urbańska K",
+  "Szczygieł M"
+ ],
+ "categories": [
+  "basic",
+  "drug",
+  "treatment",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-04",
+ "history": [
+  {
+   "date": "2026-12-04",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43132527",
+ "importance": 0.64,
+ "key_points_ko": [
+  "gemcitabine(젬시타빈), calcitriol(칼시트리올), 온열치료(HT) 삼중 요법은 내성 PANC-1 췌장암 세포주에서 시너지 효과를 보였습니다.",
+  "췌장암 마우스 모델에서 삼중 치료는 복부 종양 부위 수를 줄이고 종양 성장을 억제했습니다.",
+  "치료 마우스에서 체중 독성 없이 미리 정의된 종양 진행 기점 미도달 비율을 약 85%까지 높였습니다."
+ ],
+ "last_updated": "2026-12-04",
+ "links": {
+  "doi": "10.21873/anticanres.18482",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43132527"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Anticancer Res",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43132527/"
+ },
+ "summary_ko": "본 연구는 췌장암 및 유방암 전임상 모델에서 gemcitabine(젬시타빈), calcitriol(칼시트리올), 온열치료(HT) 삼중 병용요법의 효과를 평가했습니다. 젬시타빈 내성 세포주에서 저용량 젬시타빈과 칼시트리올, 온열치료 병용 시 세포 독성 시너지 효과가 나타났습니다. 췌장암 마우스 모델 실험에서도 명백한 체중 감소 독성 없이 종양 성장을 억제하고 종양 진행 미도달 비율을 약 85%로 높였습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Calcitriol and Hyperthermia Potentiate Gemcitabine Efficacy: Multifactorial Preclinical Evaluation in Pancreatic and Breast Cancer",
+ "title_ko": "칼시트리올과 온열치료의 젬시타빈 효능 강화: 췌장암 및 유방암 전임상 다각 평가",
+ "trial": null,
+ "type": "paper"
+}

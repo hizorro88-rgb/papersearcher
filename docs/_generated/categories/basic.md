@@ -16,7 +16,7 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 582건 · 최근 30일 315건
+전체 587건 · 최근 30일 317건
 
 월별 보기: [2026-12](basic/2026-12.md) · [2026-11](basic/2026-11.md) · [2026-10](basic/2026-10.md)
 
@@ -34,7 +34,114 @@ search:
 - 폐경 후 호르몬 요법(MHT) 전체 사용(위험비 0.92) 및 에스트로겐 단독 요법(ET)(위험비 0.82) 또한 췌장암 위험과 유의미한 연관성이 없었습니다.
 - 에스트로겐-프로게스틴 병용 요법(EPT) 사용 시 췌장암 위험이 소폭 감소하는 연관성이 관찰되었습니다(위험비 0.85, 95% 신뢰구간 0.78-0.93).
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43127391/) · [DOI](https://doi.org/10.1186/s12885-026-16902-6) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43127391)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43127391/) · [DOI](https://doi.org/10.1186/s12885-026-16902-6) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13825670/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43127391)</small>
+
+---
+<a id="pmid-43130882"></a>
+#### [췌장암 수술 전 분변 발레르산 농도를 통한 수술 후 재발 예측](https://pubmed.ncbi.nlm.nih.gov/43130882/)
+<small>Preoperative Fecal Valeric Acid Concentration Predicts Recurrence After Pancreatectomy for Pancreatic Cancer</small>
+
+`논문` `관찰연구` `수술` `진단·조기발견` `기초연구` `치료 전반` · 2026-12-03 · PubMed · Ann Surg Oncol · 중요도 0.77
+
+췌선암(pancreatic ductal adenocarcinoma)으로 췌장절제술(pancreatectomy)을 받은 환자 120명을 대상으로 수술 전 분변 유기산 농도와 장기 예후의 연관성을 분석했습니다. 연구 결과 수술 전 분변 내 발레르산(valeric acid) 농도가 높을수록 무재발 생존기간(RFS)이 유의하게 짧아졌습니다. 이 연관성은 환자의 연령, 병기, 절제면 상태, 보조 항암치료 여부, CA19-9 수치와 독립적으로 유효했습니다. 분변 발레르산 측정은 수술 후 재발 고위험군 환자를 선별하는 데 도움이 될 수 있습니다.
+
+- 췌장절제술을 받은 췌장암 환자 120명을 대상으로 한 전향적 연구 결과입니다.
+- 수술 전 분변 발레르산 농도가 1 표준편차 증가할 때마다 수술 후 재발 위험비(hazard ratio)가 1.60배 증가했습니다(P < 0.001).
+- 발레르산 농도와 재발 간의 연관성은 남성 환자에서 더 강하게 관찰되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43130882/) · [DOI](https://doi.org/10.1245/s10434-026-20889-6) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43130882)</small>
+
+---
+<a id="pmid-43126677"></a>
+#### [췌장암과 비코드 RNA: 후성유전학적 및 약물유전학적 영향에 대한 통찰](https://pubmed.ncbi.nlm.nih.gov/43126677/)
+<small>Pancreatic Cancer and Non-Coding RNAs: Insights Into Epigenetic and Pharmacogenetic Implications</small>
+
+`논문` `종설` `기초연구` `치료 전반` `진단·조기발견` `신약·치료제` · 2026-12-01 · PubMed · Cancer Rep (Hoboken) · 중요도 0.72
+
+이 논문은 췌장암(pancreatic cancer) 생물학 및 치료 반응에서 비코드 RNA(ncRNA)의 역할에 관한 최신 문헌을 검토한 리뷰 논문입니다. 마이크로RNA(miRNAs), 긴 비코드 RNA(lncRNAs), 원형 RNA(circRNAs) 등이 종양 진행, 전이, 그리고 gemcitabine(젬시타빈) 등의 약물 저항성에 관여함을 요약합니다. 또한, 유전적 변이가 치료 결과에 미치는 영향과 후성유전학적 조절의 관계를 다룹니다. 초록에 따르면 대부분의 근거는 전임상 연구이거나 제한된 임상 코호트에서 도출되었습니다.
+
+- miRNA, lncRNA, circRNA, piRNA 등의 비코드 RNA(ncRNAs)는 췌장암의 종양 진행, 전이, 약물 저항성을 조절합니다.
+- miR-221/222는 PTEN 연관 생존 신호전달 조절을 통해 gemcitabine 저항성과 연관되어 있습니다.
+- 국소진행성 췌장암 환자의 관찰 연구에서 gemcitabine 대사 및 수송 유전자의 유전적 변이가 치료 반응 및 중증 호중구감소증과 연관을 보였습니다.
+- 대부분의 증거는 전임상 단계이거나 제한된 임상 코호트에서 유래하여 표준 치료에 도입하기 전 추가 검증이 필요합니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43126677/) · [DOI](https://doi.org/10.1002/cnr2.70787) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13830015/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43126677)</small>
+
+---
+<a id="pmid-43132527"></a>
+#### [칼시트리올과 온열치료의 젬시타빈 효능 강화: 췌장암 및 유방암 전임상 다각 평가](https://pubmed.ncbi.nlm.nih.gov/43132527/)
+<small>Calcitriol and Hyperthermia Potentiate Gemcitabine Efficacy: Multifactorial Preclinical Evaluation in Pancreatic and Breast Cancer</small>
+
+`논문` `전임상` `기초연구` `신약·치료제` `치료 전반` `지지요법·삶의질` · 2026-12-01 · PubMed · Anticancer Res · 중요도 0.64
+
+본 연구는 췌장암 및 유방암 전임상 모델에서 gemcitabine(젬시타빈), calcitriol(칼시트리올), 온열치료(HT) 삼중 병용요법의 효과를 평가했습니다. 젬시타빈 내성 세포주에서 저용량 젬시타빈과 칼시트리올, 온열치료 병용 시 세포 독성 시너지 효과가 나타났습니다. 췌장암 마우스 모델 실험에서도 명백한 체중 감소 독성 없이 종양 성장을 억제하고 종양 진행 미도달 비율을 약 85%로 높였습니다.
+
+- gemcitabine(젬시타빈), calcitriol(칼시트리올), 온열치료(HT) 삼중 요법은 내성 PANC-1 췌장암 세포주에서 시너지 효과를 보였습니다.
+- 췌장암 마우스 모델에서 삼중 치료는 복부 종양 부위 수를 줄이고 종양 성장을 억제했습니다.
+- 치료 마우스에서 체중 독성 없이 미리 정의된 종양 진행 기점 미도달 비율을 약 85%까지 높였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43132527/) · [DOI](https://doi.org/10.21873/anticanres.18482) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43132527)</small>
+
+---
+<a id="pmid-43131086"></a>
+#### [CA19-9의 E-세렉틴 매개 내피세포 부착을 통한 췌장암 모델에서의 간 전이 촉진 작용](https://pubmed.ncbi.nlm.nih.gov/43131086/)
+<small>CA19-9 promotes liver metastasis in pancreatic cancer models through E-selectin-mediated endothelial adhesion</small>
+
+`논문` `전임상` `기초연구` `신약·치료제` `진단·조기발견` `치료 전반` · 2026-12-10 · PubMed · J Clin Invest · 중요도 0.64
+
+본 연구는 췌관선암(PDAC)의 주요 혈액 종양표지자인 CA19-9가 췌장암의 간 전이를 직접적으로 촉진하는 원인을 분석했습니다. 마우스 모델 실험 결과, CA19-9는 E-세렉틴(E-selectin)과의 상호작용을 통해 혈관 내피세포 부착을 증대시키고 간 전이 세포의 착상과 증식을 촉진했습니다. 또한 CA19-9 중화 항체 치료 시 전이 후 간 전이 부담이 유의하게 감소하는 것을 확인했습니다. 연구진은 CA19-9가 단순한 바이오마커를 넘어 췌장암 전이의 기능적 매개체이자 치료 타깃이 될 수 있음을 제시했습니다.
+
+- CA19-9 발현은 E-세렉틴(E-selectin) 매개 내피세포 부착을 촉진하여 마우스 췌장암 모델에서 간 전이 착상 및 성장을 유의하게 증가시켰습니다.
+- CA19-9 또는 E-세렉틴 중화 항체를 투여하거나 E-세렉틴을 유전자 결손시킨 경우 암세포의 전이 착상과 간 전이 부담이 감소했습니다.
+- CA19-9는 췌장암 세포 및 간 전이 부위에서 AKT 신호 전달 경로 활성화를 유도하는 것으로 나타났습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43131086/) · [DOI](https://doi.org/10.1172/JCI207067) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43131086)</small>
+
+---
+<a id="pmid-43131494"></a>
+#### [췌장암 치료를 위한 새로운 FAP 표적 및 효소 활성화 일체형 프로드러그의 설계, 합성 및 PET 평가](https://pubmed.ncbi.nlm.nih.gov/43131494/)
+<small>Design, Construction and PET Evaluation of a Novel FAP-Targeted, Enzyme-Activated All-in-One Prodrug for Pancreatic Cancer</small>
+
+`논문` `전임상` `신약·치료제` `기초연구` `진단·조기발견` · 2026-12-03 · PubMed · Mol Pharm · 중요도 0.61
+
+gemcitabine(젬시타빈) 항암제의 낮은 종양 표적성과 전신 독성 한계를 극복하기 위해 암연관 섬유아세포(CAF)에 과발현되는 섬유아세포 활성화 단백질(FAP)을 표적으로 하는 일체형 프로드러그 DOTA-GG-FAPI를 개발했습니다. 방사성 동위원소 68Ga을 표지한 [68Ga]DOTA-GG-FAPI는 FAP 과발현 세포 및 췌장암 환자 유래 이종이식(PDX) 동물 모델에서 우수한 종양 집적 및 체류 시간을 나타냈습니다. 본 전임상 연구는 섬유화가 심한 췌장암의 정밀 진단과 표적 화학요법을 결합한 새로운 치료 전략 가능성을 보여줍니다.
+
+- FAP 과발현 세포(HT-1080)에서 IC50 값 10.20 nM으로 높은 표적 특이성을 확인했습니다.
+- 섬유화 수준이 높은 췌장암 환자 유래 이종이식(PDX) 모델에서 기존 대조 물질([68Ga]DOTA-FAPI-04) 대비 높은 종양 축적과 긴 체류 시간을 보였습니다.
+- 섬유화 수준이 낮은 세포 유래 이종이식(CDX) 모델에서는 대조 물질과 종양 섭취율에 현저한 차이가 없었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43131494/) · [DOI](https://doi.org/10.1021/acs.molpharmaceut.6c01110) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43131494)</small>
+
+---
+<a id="doi-10.21203-rs.3.rs-11443400-v1"></a>
+#### [JAK1/STAT3 신호전달 경로 촉진을 통한 TRIM19의 췌관선암 증식 및 전이 촉진 작용](https://europepmc.org/article/PPR/PPR1384671)
+<small>TRIM19 Promotes Proliferation and Metastasis of Pancreatic Ductal Adenocarcinoma Progression by Promoting JAK1/STAT3 Signaling</small>
+
+`프리프린트` `전임상` `기초연구` `치료 전반` · 2026-12-03 · Europe PMC (preprint) · Research Square · 중요도 0.56
+
+이 연구는 췌관선암(PDAC)에서 TRIM19 단백질의 역할과 작용 기전을 규명한 연구입니다. 췌장암 조직에서 TRIM19가 정상 조직에 비해 과다 발현되어 있었으며, TRIM19 발현이 높은 환자는 예후가 좋지 않은 것으로 나타났습니다. 세포 및 동물 실험 결과, TRIM19는 JAK1/STAT3 신호전달 경로를 활성화하여 암세포의 증식과 전이를 촉진했습니다.
+
+- TRIM19 단백질은 정상 췌장 조직보다 췌관선암 조직에서 현저히 높게 발현되었습니다.
+- TRIM19의 높은 발현 수준은 췌장암 환자의 좋지 않은 예후와 유의한 연관성을 보였습니다.
+- TRIM19는 JAK1/STAT3 신호전달을 활성화하고 상피간엽전환(EMT) 과정을 조절하여 암세포의 증식과 전이 능력을 촉진했습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1384671) · [DOI](https://doi.org/10.21203/rs.3.rs-11443400/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-11443400/v1)</small>
+
+---
+<a id="pmid-43127588"></a>
+#### [단백질 잔여 세포외기질 N-당사슬화는 췌관선암에서 조성 분석을 거친 근섬유아세포형 암섬유아세포(myCAF)가 풍부한 기질 상태를 규명합니다](https://pubmed.ncbi.nlm.nih.gov/43127588/)
+<small>Protein-residual ECM N-glycosylation delineates a composition-resolved myCAF-enriched stromal state in pancreatic ductal adenocarcinoma</small>
+
+`논문` `전임상` `기초연구` `제약사·규제` · 2026-09-11 · PubMed · J Transl Med · 중요도 0.54
+
+이 연구는 췌관선암(PDAC)의 단백질 양을 넘어선 세포외기질(ECM) N-당사슬화(N-glycosylation)가 근섬유아세포형 암섬유아세포(myCAF)와 관련된 기질 생물학을 반영하는지 확인했습니다. 135개의 PDAC 종양에서 얻은 CPTAC-PDAC N-당단백질체학 데이터를 단백질 발현량과 통합하여 단백질 잔여 ECM N-당사슬화 점수를 산출했습니다. 분석 결과, 잔여 ECM N-당단백질 점수는 단백질체 기질 점수와 기질 분획을 보정한 후에도 전통적인 myCAF 및 기질 표현형과 유의한 연관성을 보였습니다. 특히 고만노스(high-mannose) 당형태가 가장 강한 myCAF 관련 효과를 나타냈으며, 해당 후보 프로그램은 공간 전사체 분석에서 myCAF가 풍부한 부위에 국한되었습니다.
+
+- 135개의 PDAC 종양 데이터를 활용하여 단백질 잔여 ECM N-당사슬화 점수를 도출했습니다.
+- 잔여 ECM N-당단백질 점수는 단백질 발현량을 보정한 후에도 myCAF 표현형과 양의 상관관계(조정된 베타=0.426 및 0.425)를 보였습니다.
+- 조성으로 정의된 고만노스 당형태는 가장 강한 myCAF 관련 효과(베타=0.552 및 0.549)를 나타냈습니다.
+- 후보 유전자 프로그램은 20명의 환자 모두에서 상피 영역보다 GeoMx CAF 영역에서 더 높게 나타났습니다 (평균 쌍별 차이=1.234, p=9.57×10-5).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43127588/) · [DOI](https://doi.org/10.1186/s12967-026-08974-6) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13825820/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43127588)</small>
 
 ---
 <a id="pmid-43126790"></a>
@@ -53,20 +160,20 @@ search:
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43126790/) · [DOI](https://doi.org/10.1016/j.pan.2026.11.010) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43126790)</small>
 
 ---
-<a id="pmid-43126677"></a>
-#### [췌장암과 비코드 RNA: 후성유전학적 및 약물유전학적 영향에 대한 통찰](https://pubmed.ncbi.nlm.nih.gov/43126677/)
-<small>Pancreatic Cancer and Non-Coding RNAs: Insights Into Epigenetic and Pharmacogenetic Implications</small>
+<a id="pmid-43129025"></a>
+#### [췌장 질환에서 칼슘 펌프 활성화: 당뇨병, 췌장염, 췌장암 간의 삼자 상호작용](https://pubmed.ncbi.nlm.nih.gov/43129025/)
+<small>Fuelling the calcium pumps in pancreatic diseases; the tripartite interaction between diabetes, pancreatitis and pancreatic cancer</small>
 
-`논문` `종설` `기초연구` `치료 전반` `진단·조기발견` `신약·치료제` · 2026-12-01 · PubMed · Cancer Rep (Hoboken) · 중요도 0.72
+`논문` `종설` `기초연구` `치료 전반` `지지요법·삶의질` · 2026-11-18 · PubMed · Front Physiol · 중요도 0.68
 
-이 논문은 췌장암(pancreatic cancer) 생물학 및 치료 반응에서 비코드 RNA(ncRNA)의 역할에 관한 최신 문헌을 검토한 리뷰 논문입니다. 마이크로RNA(miRNAs), 긴 비코드 RNA(lncRNAs), 원형 RNA(circRNAs) 등이 종양 진행, 전이, 그리고 gemcitabine(젬시타빈) 등의 약물 저항성에 관여함을 요약합니다. 또한, 유전적 변이가 치료 결과에 미치는 영향과 후성유전학적 조절의 관계를 다룹니다. 초록에 따르면 대부분의 근거는 전임상 연구이거나 제한된 임상 코호트에서 도출되었습니다.
+이 논문은 당뇨병, 췌장염, 췌장암이라는 세 가지 주요 췌장 질환 사이의 양방향 삼자 연관성을 검토했습니다. 대사와 세포질 내 칼슘 농도 조절이 이 질환들을 연결하는 핵심 고리임을 밝혔습니다. 췌장암 세포는 해당 효소를 상향 조절하여 세포막 칼슘 아데노신삼인산효소(PMCA)에 ATP를 공급하고 세포 사멸을 회피합니다. 반면 인슐린은 급성 췌장염에서 유사한 기전을 통해 췌장 선방 세포를 보호합니다. 이러한 기전은 췌장암과 급성 췌장염 치료를 위한 서로 다른 치료적 개입 기회를 제공합니다.
 
-- miRNA, lncRNA, circRNA, piRNA 등의 비코드 RNA(ncRNAs)는 췌장암의 종양 진행, 전이, 약물 저항성을 조절합니다.
-- miR-221/222는 PTEN 연관 생존 신호전달 조절을 통해 gemcitabine 저항성과 연관되어 있습니다.
-- 국소진행성 췌장암 환자의 관찰 연구에서 gemcitabine 대사 및 수송 유전자의 유전적 변이가 치료 반응 및 중증 호중구감소증과 연관을 보였습니다.
-- 대부분의 증거는 전임상 단계이거나 제한된 임상 코호트에서 유래하여 표준 치료에 도입하기 전 추가 검증이 필요합니다.
+- 당뇨병, 췌장염, 췌장암 사이에는 복잡한 삼자 연관성이 존재합니다.
+- 췌장암 세포는 해당 작용을 통해 얻은 ATP를 세포막 칼슘 펌프(PMCA)에 공급하여 세포 사멸에 저항합니다.
+- 인슐린은 해당 작용을 유도하여 PMCA에 ATP를 공급함으로써 급성 췌장염 시 세포의 괴사성 사멸을 방지합니다.
+- PMCA나 해당 과정을 차단하는 것은 췌장암 치료에 응용될 수 있으며, 인슐린 유사체는 급성 췌장염 치료에 응용될 수 있습니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43126677/) · [DOI](https://doi.org/10.1002/cnr2.70787) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43126677)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43129025/) · [DOI](https://doi.org/10.3389/fphys.2026.1970430) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13824979/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43129025)</small>
 
 ---
 <a id="pmid-43129364"></a>
@@ -83,22 +190,6 @@ search:
 - 새로운 치료 전략은 사이토카인 억제, 기질 재프로그래밍, 면역 체크포인트 조절을 통해 TME 관련 경로를 차단하는 것을 목표로 합니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43129364/) · [DOI](https://doi.org/10.3389/fmed.2026.1994644) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13824679/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43129364)</small>
-
----
-<a id="pmid-43129025"></a>
-#### [췌장 질환에서 칼슘 펌프 활성화: 당뇨병, 췌장염, 췌장암 간의 삼자 상호작용](https://pubmed.ncbi.nlm.nih.gov/43129025/)
-<small>Fuelling the calcium pumps in pancreatic diseases; the tripartite interaction between diabetes, pancreatitis and pancreatic cancer</small>
-
-`논문` `종설` `기초연구` `치료 전반` `지지요법·삶의질` · 2026-11-18 · PubMed · Front Physiol · 중요도 0.68
-
-이 논문은 당뇨병, 췌장염, 췌장암이라는 세 가지 주요 췌장 질환 사이의 양방향 삼자 연관성을 검토했습니다. 대사와 세포질 내 칼슘 농도 조절이 이 질환들을 연결하는 핵심 고리임을 밝혔습니다. 췌장암 세포는 해당 효소를 상향 조절하여 세포막 칼슘 아데노신삼인산효소(PMCA)에 ATP를 공급하고 세포 사멸을 회피합니다. 반면 인슐린은 급성 췌장염에서 유사한 기전을 통해 췌장 선방 세포를 보호합니다. 이러한 기전은 췌장암과 급성 췌장염 치료를 위한 서로 다른 치료적 개입 기회를 제공합니다.
-
-- 당뇨병, 췌장염, 췌장암 사이에는 복잡한 삼자 연관성이 존재합니다.
-- 췌장암 세포는 해당 작용을 통해 얻은 ATP를 세포막 칼슘 펌프(PMCA)에 공급하여 세포 사멸에 저항합니다.
-- 인슐린은 해당 작용을 유도하여 PMCA에 ATP를 공급함으로써 급성 췌장염 시 세포의 괴사성 사멸을 방지합니다.
-- PMCA나 해당 과정을 차단하는 것은 췌장암 치료에 응용될 수 있으며, 인슐린 유사체는 급성 췌장염 치료에 응용될 수 있습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43129025/) · [DOI](https://doi.org/10.3389/fphys.2026.1970430) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13824979/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43129025)</small>
 
 ---
 <a id="pmid-43120082"></a>
@@ -147,21 +238,6 @@ search:
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43122177/) · [DOI](https://doi.org/10.7150/ijbs.135841) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13822326/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43122177)</small>
 
 ---
-<a id="pmid-43125378"></a>
-#### [미토콘드리아 표적 CPI-613 유도체는 췌장암에서 젬시타빈 내성을 극복하고 간 전이를 감소시킵니다](https://pubmed.ncbi.nlm.nih.gov/43125378/)
-<small>A Mitochondria-Targeted CPI-613 Derivative Overcomes Gemcitabine Resistance and Reduces Hepatic Metastasis in Pancreatic Cancer</small>
-
-`논문` `전임상` `신약·치료제` `기초연구` · 2026-11-20 · PubMed · J Med Chem · 중요도 0.57
-
-연구진은 젬시타빈 내성 췌관선암(PDAC)의 취약점을 공략하기 위해 미토콘드리아를 표적하는 화합물 17을 개발했습니다. 이 약물은 피루브산 탈수소효소 복합체(PDC) 활성과 미토콘드리아 호흡을 억제하여 미토콘드리아 기능 장애와 철포생성 세포사멸(ferroptotic cell death)을 유도합니다. 젬시타빈 내성 세포주가 부모 세포주보다 더 큰 민감성을 보였으며 동물 실험에서도 내성 종양을 억제했습니다. 또한 상피간엽이행(EMT) 관련 표현형을 완화하고 명백한 독성 없이 간 전이 부담을 줄였습니다.
-
-- 화합물 17은 피루브산 탈수소효소 복합체(PDC) 활성과 미토콘드리아 호흡을 억제합니다.
-- 산화적 인산화(OXPHOS) 의존성을 타겟으로 하여 젬시타빈 내성 췌장암 세포에 세포사멸을 유도합니다.
-- 동물 실험에서 젬시타빈 내성 이식편 대비 우수한 효과를 보였으며 간 전이를 감소시켰습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43125378/) · [DOI](https://doi.org/10.1021/acs.jmedchem.6c02810) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43125378)</small>
-
----
 <a id="pmid-43124819"></a>
 #### [디미리스토일 젬시타빈을 탑재한 재조합 인간 혈청 알부민 나노입자는 섬유화된 미세환경을 재조형하여 췌장암에서 항암 면역치료를 강화합니다](https://pubmed.ncbi.nlm.nih.gov/43124819/)
 <small>A Recombinant Human Serum Albumin Nanoparticle Encapsulating Dimyristoyl Gemcitabine Remodels the Fibrotic Microenvironment to Potentiate Chemo-Immunotherapy in Pancreatic Cancer</small>
@@ -176,6 +252,21 @@ search:
 - 면역 환경 개선으로 수지상세포(DCs) 성숙이 22배, 세포독성 T세포(CTLs) 침윤이 45배 증가하고 조절 T세포(Tregs) 침윤은 3.9배 감소했습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43124819/) · [DOI](https://doi.org/10.1021/acs.molpharmaceut.6c00872) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43124819)</small>
+
+---
+<a id="pmid-43125378"></a>
+#### [미토콘드리아 표적 CPI-613 유도체는 췌장암에서 젬시타빈 내성을 극복하고 간 전이를 감소시킵니다](https://pubmed.ncbi.nlm.nih.gov/43125378/)
+<small>A Mitochondria-Targeted CPI-613 Derivative Overcomes Gemcitabine Resistance and Reduces Hepatic Metastasis in Pancreatic Cancer</small>
+
+`논문` `전임상` `신약·치료제` `기초연구` · 2026-11-20 · PubMed · J Med Chem · 중요도 0.57
+
+연구진은 젬시타빈 내성 췌관선암(PDAC)의 취약점을 공략하기 위해 미토콘드리아를 표적하는 화합물 17을 개발했습니다. 이 약물은 피루브산 탈수소효소 복합체(PDC) 활성과 미토콘드리아 호흡을 억제하여 미토콘드리아 기능 장애와 철포생성 세포사멸(ferroptotic cell death)을 유도합니다. 젬시타빈 내성 세포주가 부모 세포주보다 더 큰 민감성을 보였으며 동물 실험에서도 내성 종양을 억제했습니다. 또한 상피간엽이행(EMT) 관련 표현형을 완화하고 명백한 독성 없이 간 전이 부담을 줄였습니다.
+
+- 화합물 17은 피루브산 탈수소효소 복합체(PDC) 활성과 미토콘드리아 호흡을 억제합니다.
+- 산화적 인산화(OXPHOS) 의존성을 타겟으로 하여 젬시타빈 내성 췌장암 세포에 세포사멸을 유도합니다.
+- 동물 실험에서 젬시타빈 내성 이식편 대비 우수한 효과를 보였으며 간 전이를 감소시켰습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43125378/) · [DOI](https://doi.org/10.1021/acs.jmedchem.6c02810) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43125378)</small>
 
 ---
 <a id="doi-10.21203-rs.3.rs-11799987-v1"></a>
@@ -237,22 +328,6 @@ search:
 - montelukast는 CD8+ T세포의 세포독성을 회복시키고 염증성 사이토카인 분비를 증가시켰으며, PD-L1 항체와 시너지 효과를 보였습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43120048/) · [DOI](https://doi.org/10.1038/s41698-026-01665-x) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13823772/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43120048)</small>
-
----
-<a id="pmid-43127588"></a>
-#### [단백질 잔여 세포외기질 N-당사슬화는 췌관선암에서 조성 분석을 거친 근섬유아세포형 암섬유아세포(myCAF)가 풍부한 기질 상태를 규명합니다](https://pubmed.ncbi.nlm.nih.gov/43127588/)
-<small>Protein-residual ECM N-glycosylation delineates a composition-resolved myCAF-enriched stromal state in pancreatic ductal adenocarcinoma</small>
-
-`논문` `전임상` `기초연구` `제약사·규제` · 2026-09-11 · PubMed · J Transl Med · 중요도 0.54
-
-이 연구는 췌관선암(PDAC)의 단백질 양을 넘어선 세포외기질(ECM) N-당사슬화(N-glycosylation)가 근섬유아세포형 암섬유아세포(myCAF)와 관련된 기질 생물학을 반영하는지 확인했습니다. 135개의 PDAC 종양에서 얻은 CPTAC-PDAC N-당단백질체학 데이터를 단백질 발현량과 통합하여 단백질 잔여 ECM N-당사슬화 점수를 산출했습니다. 분석 결과, 잔여 ECM N-당단백질 점수는 단백질체 기질 점수와 기질 분획을 보정한 후에도 전통적인 myCAF 및 기질 표현형과 유의한 연관성을 보였습니다. 특히 고만노스(high-mannose) 당형태가 가장 강한 myCAF 관련 효과를 나타냈으며, 해당 후보 프로그램은 공간 전사체 분석에서 myCAF가 풍부한 부위에 국한되었습니다.
-
-- 135개의 PDAC 종양 데이터를 활용하여 단백질 잔여 ECM N-당사슬화 점수를 도출했습니다.
-- 잔여 ECM N-당단백질 점수는 단백질 발현량을 보정한 후에도 myCAF 표현형과 양의 상관관계(조정된 베타=0.426 및 0.425)를 보였습니다.
-- 조성으로 정의된 고만노스 당형태는 가장 강한 myCAF 관련 효과(베타=0.552 및 0.549)를 나타냈습니다.
-- 후보 유전자 프로그램은 20명의 환자 모두에서 상피 영역보다 GeoMx CAF 영역에서 더 높게 나타났습니다 (평균 쌍별 차이=1.234, p=9.57×10-5).
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43127588/) · [DOI](https://doi.org/10.1186/s12967-026-08974-6) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43127588)</small>
 
 ---
 <a id="doi-10.64898-2026.11.30.770128"></a>
@@ -2223,79 +2298,5 @@ Nat Commun에 발표된 PARP 저해제와 KRASG12D 저해제 병용 요법에 �
 - 스플라이싱 변이체를 표적으로 하는 바이오마커 및 새로운 치료 전략 개발 가능성이 제시되었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43060676/) · [DOI](https://doi.org/10.3389/fmmed.2026.2009133) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13782693/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43060676)</small>
-
----
-<a id="pmid-43057412"></a>
-#### [CENPT, RAF/MEK/ERK 신호전달 활성화 및 MIF 매개 면역억제를 통한 췌장암 진행 촉진](https://pubmed.ncbi.nlm.nih.gov/43057412/)
-<small>CENPT Promotes Pancreatic Cancer Progression by Activating the RAF/MEK/ERK Signaling Pathway and Triggering MIF-Mediated Immunosuppression</small>
-
-`논문` `전임상` `기초연구` `신약·치료제` · 2026-11-19 · PubMed · Cancer Lett · 중요도 0.64
-
-본 연구는 췌관선암(PDAC)의 진행을 유도하는 기전과 치료 표적을 발굴하기 위해 동원체 단백질(CENPs) 패밀리를 분석했습니다. 연구진은 세포 및 동물 실험을 통해 CENPT 단백질이 RAF/MEK/ERK 신호전달 경로를 활성화하여 췌장암 세포의 증식과 전이를 촉진함을 확인했습니다. 또한 CENPT가 MIF 분비를 늘려 조절 T 세포(Treg) 분화를 유도함으로써 종양 미세환경을 면역억제 상태로 만든다는 것을 밝혔습니다. 전임상 실험에서 MIF를 차단했을 때 면역관문억제제의 치료 효과가 향상되었습니다.
-
-- CENPT는 RAF/MEK/ERK 신호전달 경로를 활성화하여 췌장암 세포의 증식과 전이를 유도합니다.
-- CENPT는 MIF의 합성 및 분비를 높여 미접촉 CD4+ T 세포를 조절 T 세포(Treg)로 분화시켜 면역억제 환경을 조성합니다.
-- MIF 차단 시 췌장암에서 면역관문억제제(ICB)의 치료 효과가 증대되는 것으로 나타났습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43057412/) · [DOI](https://doi.org/10.1016/j.canlet.2026.218966) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43057412)</small>
-
----
-<a id="pmid-43059554"></a>
-#### ['CDC25C는 췌장관선암종의 예후 바이오마커이자 미토콘드리아 항상성과 관련이 있다' 논문에 대한 철회 성명서](https://pubmed.ncbi.nlm.nih.gov/43059554/)
-<small>Statement of Retraction: CDC25C is a prognostic biomarker and correlated with mitochondrial homeostasis in pancreatic adenocarcinoma</small>
-
-`논문` `기타` `기초연구` `치료 전반` `진단·조기발견` · 2026-11-20 · PubMed · Bioengineered · 중요도 0.60
-
-학술지 Bioengineered에 게재되었던 CDC25C 관련 췌장암 연구 논문에 대한 철회 성명입니다. 제공된 정보 외에 구체적인 철회 사유나 연구 데이터는 초록에 명시되지 않았습니다. 해당 논문의 기존 연구 결과 및 결론은 철회되었습니다.
-
-- 'Bioengineered' 학술지에 게재된 췌장암 관련 논문의 철회 공고입니다.
-- 구체적인 철회 사유 및 세부 데이터는 초록에 명시되지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43059554/) · [DOI](https://doi.org/10.1080/21655979.2026.2749375) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43059554)</small>
-
----
-<a id="pmid-43059975"></a>
-#### [보체 단백질 C1q에 의한 췌장암 골격근 소모 유발 기전 규명](https://pubmed.ncbi.nlm.nih.gov/43059975/)
-<small>Complement C1q drives skeletal muscle wasting in pancreatic cancer</small>
-
-`논문` `전임상` `기초연구` `지지요법·삶의질` `진단·조기발견` · 2026-11-09 · PubMed · Res Sq · 중요도 0.59
-
-췌장암(PDAC) 환자의 약 70%는 진단 시 근육이 감소하는 암 악액질(cancer cachexia)을 겪으며 이는 생존 기간을 단축시킵니다. 연구진은 보체 인자 1q(C1q)가 췌장암에 의한 골격근 소모와 종양 미세환경의 면역 억제를 유도하는 핵심 인자임을 발견했습니다. 췌장암 마우스 모델에서 C1qa 유전자를 결핍시키자 전신 염증과 근육 위축이 억제되고 근력과 활동성이 개선되었습니다. 또한 종양 내 혈관신생 및 면역 억제가 줄고 세포독성 T세포(CD8⁺ T cell) 침윤이 증가하여 C1q가 새로운 치료 표적이 될 가능성을 확인했습니다.
-
-- 췌관선암(PDAC) 환자의 약 70%가 진단 시 비자발적 골격근 손실을 겪으며 이는 독립적인 불량 예후 인자입니다.
-- 종양 조직 내 C1q 단백질 발현은 면역 억제 기전과 연관되어 환자의 불량한 생존율을 독립적으로 예측했습니다.
-- 마우스 모델에서 C1qa를 제거하자 근육 위축이 차단되고 악력이 개선되었으며 종양 내 CD8⁺ T세포 밀도 및 그랜자임 B(Granzyme B) 생성이 증가했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43059975/) · [DOI](https://doi.org/10.21203/rs.3.rs-11516792/v1) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13778993/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43059975)</small>
-
----
-<a id="pmid-43060558"></a>
-#### [MHC-II 발현 암 관련 섬유아세포(MHCII+ CAF)의 췌장암 항종양 면역 촉진 효과](https://pubmed.ncbi.nlm.nih.gov/43060558/)
-<small>MHCII + cancer-associated fibroblasts promote antitumor immunity in pancreatic cancer</small>
-
-`논문` `전임상` `기초연구` `치료 전반` · 2026-11-04 · PubMed · bioRxiv · 중요도 0.57
-
-췌장암 동소이식 동물 모델을 활용하여 주요 조직적합성 복합체 II형(MHCII)을 발현하는 암 관련 섬유아세포(CAF)의 면역학적 역할을 규명한 기초 연구입니다. 연구 결과, 통상적인 CD4+ T세포와 이들이 분비하는 인터페론 감마(IFNγ)가 종양 내 MHCII+ CAF의 형성을 증가시키는 것으로 나타났습니다. 또한 조절 T세포(Tregs)를 일시적으로 제거했을 때 섬유아세포의 MHCII 발현이 CD4+ T세포 매개 췌장암 진행 및 전이 억제에 필수적이었습니다. 이는 암 관련 섬유아세포를 활용해 췌장암에 대한 적응 면역을 유도할 수 있음을 보여줍니다.
-
-- CD4+ T세포와 인터페론 감마(IFNγ) 분비가 종양 내 MHCII+ 암 관련 섬유아세포(CAF)의 생성을 촉진합니다.
-- 조절 T세포(Tregs)는 CD4+ T세포 반응을 억제하여 종양 내 MHCII+ CAF의 수를 억제하는 것으로 나타났습니다.
-- 조절 T세포 제거 시 섬유아세포 표면의 MHCII 발현은 CD4+ T세포가 췌장암 진행을 억제하는 데 필수적이었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43060558/) · [DOI](https://doi.org/10.64898/2026.11.03.764075) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13780716/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43060558)</small>
-
----
-<a id="doi-10.64898-2026.11.18.767627"></a>
-#### [서비빈을 표적하는 지질 나노입자 전달 Cas13b 리보핵산단백질을 통한 췌장암의 젬시타빈 내성 극복](https://europepmc.org/article/PPR/PPR1372073)
-<small>Lipid nanoparticle-delivered Cas13b ribonucleoproteins targeting survivin overcome gemcitabine resistance in pancreatic cancer</small>
-
-`프리프린트` `전임상` `신약·치료제` `기초연구` · 2026-11-19 · Europe PMC (preprint) · bioRxiv · 중요도 0.56
-
-췌장관선암(PDAC)에서 과발현되어 세포 사멸을 막고 젬시타빈(gemcitabine) 내성을 유발하는 서비빈(survivin, BIRC5)을 표적하기 위해 지질 나노입자(LNP) 기반의 Cas13b 리보핵산단백질(RNP) 전달 플랫폼을 개발했습니다. 연구진은 약 80%의 캡슐화 효율을 달성하는 이온화 지질 제형을 개발하여 췌장암 세포주에서 BIRC5 발현을 억제하고 세포 사멸을 유도했습니다. 젬시타빈 내성 PANC-1 세포 및 동물 이종이식(xenograft) 모델에서 Cas13b RNP-LNP와 젬시타빈의 병용 투여는 전신 독성 없이 종양 성장을 유의하게 억제했습니다. 이번 연구는 Cas13b를 활용한 RNA 표적 치료와 항암화학요법의 병용이 췌장암 내성 극복의 새로운 전략이 될 수 있음을 보여줍니다.
-
-- 최적화된 지질 나노입자(LNP) 제형은 약 80%의 Cas13b RNP 캡슐화 효율을 나타냈으며, 4°C 보관 상태에서 7일간 유전자 침묵 활성을 유지했습니다.
-- 3개 췌장암 세포주에서 내인성 BIRC5 발현 억제 및 서비빈 단백질 감소를 통해 세포 사멸(apoptosis)을 유도했습니다.
-- 젬시타빈 내성 마우스 모델에서 BIRC5 표적 Cas13b RNP-LNP와 젬시타빈의 병용 투여 시에만 뚜렷한 전신 독성 없이 유의미한 종양 성장 억제 효과가 나타났습니다.
-
-<small>[원문](https://europepmc.org/article/PPR/PPR1372073) · [DOI](https://doi.org/10.64898/2026.11.18.767627) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.11.18.767627)</small>
 
 ---

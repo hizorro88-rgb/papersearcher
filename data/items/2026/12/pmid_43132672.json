@@ -1,0 +1,57 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) exhibits prominent metabolic plasticity and therapeutic resistance within a poorly perfused, desmoplastic microenvironment. This narrative review synthesises mechanistic, preclinical and clinical evidence on solute carrier (SLC) and ATP-binding cassette (ABC) transporters to assess their contributions to PDAC progression, chemoresistance and therapeutic vulnerability. SLC transporters regulate nutrient acquisition, lactate exchange, redox balance and pH homeostasis, supporting tumour growth, ferroptosis resistance and interactions with stromal and immune cells. ABC transporters contribute to drug resistance and regulate endogenous lipid transport and intracellular signalling. Emerging evidence implicates lysophosphatidylinositol export, myo-inositol uptake and transporter-dependent nutrient competition in tumour progression and microenvironmental remodelling. Nucleoside transporters determine gemcitabine uptake, whereas associations between ABC transporter expression and chemoresistance do not necessarily establish direct drug efflux. Human equilibrative nucleoside transporter 1 has shown potential predictive value in adjuvant gemcitabine-treated cohorts, but inconsistent findings across clinical settings limit its clinical application. Preclinical studies support strategies that inhibit metabolic transport, modulate transporter expression, restore drug uptake or bypass transporter dependence, including combinations with chemotherapy and immune checkpoint blockade. However, transporter redundancy, metabolic compensation, inhibitor selectivity and physiological expression in normal tissues constrain translation. Integrating transporter activity and localisation with tumour metabolism and microenvironmental composition may identify actionable dependencies and improve patient stratification. Prospective biomarker validation and clinical evaluation of rational combinations are required to establish therapeutic benefit.",
+ "authors": [
+  "Altarelli A",
+  "Cane F",
+  "Piccinini F",
+  "Vultaggio G",
+  "Falasca M"
+ ],
+ "categories": [
+  "drug",
+  "treatment",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-04",
+ "history": [
+  {
+   "date": "2026-12-04",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43132672",
+ "importance": 0.69,
+ "key_points_ko": [],
+ "last_updated": "2026-12-04",
+ "links": {
+  "doi": "10.1016/j.jbior.2026.101196",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43132672"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-11-27",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Adv Biol Regul",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43132672/"
+ },
+ "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) exhibits prominent metabolic plasticity and therapeutic resistance within a poorly perfused, desmoplastic microenvironment. This narrative review synthesises mechanistic, preclinical and clinical evidence on solute carrier (SLC) and ATP-binding cassette (ABC) transporters to assess their contributions to PDAC progression, chemoresistance and therapeutic vulnerability.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Transporters in pancreatic ductal adenocarcinoma: Metabolic adaptation, chemoresistance, and therapeutic opportunities",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,55 @@
+{
+ "abstract": "BACKGROUND Groove pancreatitis (GP) is a rare and poorly studied form of chronic pancreatitis involving inflammation of the area bounded by the head of the pancreas, the common bile duct, and the adjacent loop of the duodenum. There is significant symptomatic and diagnostic overlap between GP and pancreatic adenocarcinoma, which can complicate the diagnosis of both conditions. CASE REPORT A 65-year-old man with a history of alcohol dependence presented with 4 weeks of post-prandial nausea, bloating, and abdominal discomfort that was initially believed to be due to GP based on symptoms and imaging findings. The initial computed tomography (CT) scan showed loss of the fat plane between the pancreatic head and the duodenum, consistent with GP. The patient's clinical course continued to deteriorate despite conservative management. A subsequent CT scan showed a 1.9×1.5×1.6 cm pancreatic head mass, which was confirmed as adenocarcinoma on endoscopic ultrasound guided biopsy with IMP3 positivity and retained SMAD-4 expression on immunohistochemical staining, with T1N0M1 tumor staging (with metastatic disease due to peritoneal carcinomatosis) and markedly elevated tumor marker CA-19-9. His clinical course was complicated by malignant pyloric stenosis contributing to anorexia and malnutrition. He died 3 months after diagnosis. CONCLUSIONS This case illustrates how patients presenting with signs of chronic pancreatitis may instead have pancreatic adenocarcinoma. This case further illustrates how diagnostic re-evaluation is needed in patients with chronic pancreatitis who have progression of disease despite conservative management, with failure to thrive being a significant motivation for diagnostic re-evaluation in this example.",
+ "authors": [
+  "Shaja S"
+ ],
+ "categories": [
+  "diagnosis",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "case",
+ "first_seen": "2026-12-04",
+ "history": [
+  {
+   "date": "2026-12-04",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43131160",
+ "importance": 0.64,
+ "key_points_ko": [
+  "초기 컴퓨터단층촬영(CT) 상 구브 췌장염 소견이었으나, 증상 악화 후 재검사에서 1.9×1.5×1.6 cm 크기의 췌장선암이 발견되었습니다.",
+  "내시경 초음파(EUS) 유도 하 생검을 통해 복막 전이가 확인된 T1N0M1 병기의 췌장선암으로 최종 진단되었습니다.",
+  "환자는 종양 표지자 CA 19-9 수치가 현저히 상승했으며 악성 유문 협착이 동반되어 진단 3개월 후 사망했습니다."
+ ],
+ "last_updated": "2026-12-04",
+ "links": {
+  "doi": "10.12659/AJCR.953847",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43131160"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-03",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Am J Case Rep",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43131160/"
+ },
+ "summary_ko": "65세 남성 환자가 식후 구토, 복부 팽만감 등의 증상으로 내원하여 초기에 구브 췌장염(Groove pancreatitis)으로 진단받았습니다. 보존적 치료에도 불구하고 증상이 지속적으로 악화하여 재검사를 시행한 결과 1.9×1.5×1.6 cm 크기의 췌장 머리 부분 선암이 발견되었습니다. 환자는 복막 전이가 동반된 4기(T1N0M1) 췌장암으로 최종 진단되었으며 CA 19-9 수치가 크게 상승되어 있었습니다. 만성 췌장염 소견을 보이더라도 치료에 반응하지 않고 쇠약해지는 환자는 췌장암 가능성을 재평가해야 합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Pancreatic Head Adenocarcinoma Masquerading as Groove Pancreatitis: Diagnostic Pitfalls and the Importance of Re-Evaluation in Progressive Failure to Thrive",
+ "title_ko": "구브 췌장염으로 오인된 췌장 머리 부분 선암: 진단적 함정과 증상 악화 시 재평가의 중요성",
+ "trial": null,
+ "type": "paper"
+}

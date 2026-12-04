@@ -1,0 +1,62 @@
+{
+ "abstract": "BACKGROUND: Optimal chemoradiotherapy (CRT) strategies for locally advanced pancreatic cancer (LAPC) remain unclear. Proton therapy (PT) is considered promising because of its dosimetric advantages; however, validation in prospective studies is necessary.\nMETHODS: This prospective, single-arm, single-institution phase II study evaluated moderately hypofractionated PT with concurrent S-1 for patients with histologically confirmed T4 LAPC. The prescribed dose was 60 Gy (relative biological effectiveness) in 20 fractions. Induction chemotherapy was not permitted, and S-1 was administered as maintenance chemotherapy after PT. The primary endpoint was overall survival (OS).\nRESULTS: Between 2015 and 2018, 22 eligible patients were enrolled, all of whom received PT with concurrent S-1 and were included in the analysis. The median follow-up from initiation of concurrent chemo-PT (CCPT) was 18 months (range, 6-45 months). Median OS was 18 months (95% confidence interval [CI], 13-25 months). The 1- and 2-year OS rates were 77% (95% CI, 54%-90%) and 36% (17%-56%), respectively. Median progression-free survival (PFS) was 8.5 months (95% CI, 4-15 months). The 1-year PFS rate was 41% (95% CI, 21%-60%). No patients underwent surgery for the primary lesion. No grade ≥ 3 hematologic toxicity occurred during CCPT; however, grade 3 anemia and grade ≥ 3 gastrointestinal (GI) ulcer developed in seven patients (32%) and two patients (9%), respectively, after CCPT.\nCONCLUSIONS: This S-1-based CCPT strategy showed acceptable tolerability, although GI events after CCPT warrant caution. The overall treatment outcomes provide prospective data to inform individualized CRT strategies for LAPC.",
+ "authors": [
+  "Nakajima K",
+  "Iwata H",
+  "Hattori Y",
+  "Hayashi K",
+  "Toshito T",
+  "Sudo S",
+  "Ogino H"
+ ],
+ "categories": [
+  "trial",
+  "treatment",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "phase2",
+ "first_seen": "2026-12-04",
+ "history": [
+  {
+   "date": "2026-12-04",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43131080",
+ "importance": 0.78,
+ "key_points_ko": [
+  "중앙 전체생존기간(OS)은 18개월(95% CI: 13-25개월)이었으며, 1년 및 2년 OS 비율은 각각 77%와 36%였습니다.",
+  "중앙 무진행 생존기간(PFS)은 8.5개월(95% CI: 4-15개월)이었고 1년 PFS 비율은 41%였습니다.",
+  "동시 치료 중 3등급 이상의 혈액학적 독성은 관찰되지 않았으나 치료 후 32%에서 3등급 빈혈, 9%에서 3등급 이상의 위장관(GI) 궤양이 발생했습니다."
+ ],
+ "last_updated": "2026-12-04",
+ "links": {
+  "doi": "10.1093/jjco/hyag222",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43131080"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-03",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Jpn J Clin Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43131080/"
+ },
+ "summary_ko": "수술이 불가능한 국소진행성 췌장암(LAPC) 환자를 대상으로 S-1 항암제와 양전자치료(PT)를 동시에 시행한 전향적 2상 임상시험 결과입니다. 총 22명의 환자에게 20회에 걸쳐 60 Gy(RBE)의 양전자를 분할 조사하고 S-1 유지요법을 진행했습니다. 중앙 전체생존기간(OS)은 18개월이었으며 1년 생존율은 77%로 나타났습니다. 치료 중 중증 혈액학적 부작용은 없었으나 치료 후 위장관 궤양 등의 부작용이 발생하여 주의가 필요합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "S-1-concurrent moderately hypofractionated proton therapy for locally advanced pancreatic cancer: a single-institution prospective phase II clinical trial",
+ "title_ko": "국소진행성 췌장암 환자를 대상으로 한 S-1 동시 병용 중등도 분할 양전자치료: 단일 기관 전향적 2상 임상시험",
+ "trial": null,
+ "type": "paper"
+}

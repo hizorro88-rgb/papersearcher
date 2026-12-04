@@ -20,10 +20,10 @@ search:
 | [adagrasib](adagrasib.md) | 약물 | 2 | 2026-11-18 |
 | [olaparib](olaparib.md) | 약물 | 10 | 2026-11-27 |
 | [NALIRIFOX](nalirifox.md) | 요법 | 33 | 2026-11-28 |
-| [FOLFIRINOX](folfirinox.md) | 요법 | 107 | 2026-12-03 |
+| [FOLFIRINOX](folfirinox.md) | 요법 | 107 | 2026-12-04 |
 | [gemcitabine plus nab-paclitaxel](gem-nabp.md) | 요법 | 151 | 2026-12-03 |
-| [autogene cevumeran](autogene-cevumeran.md) | 약물 | 1 | 2026-12-03 |
+| [autogene cevumeran](autogene-cevumeran.md) | 약물 | 1 | 2026-12-04 |
 | [zolbetuximab](zolbetuximab.md) | 약물 | 3 | 2026-11-05 |
-| [Whipple](whipple.md) | 시술·수술 | 62 | 2026-12-03 |
+| [Whipple](whipple.md) | 시술·수술 | 63 | 2026-12-03 |
 | [distal pancreatectomy](distal-pancreatectomy.md) | 시술·수술 | 22 | 2026-11-18 |
 | [SBRT](sbrt.md) | 시술·수술 | 35 | 2026-11-26 |

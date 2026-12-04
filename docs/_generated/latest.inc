@@ -1,6 +1,6 @@
-<div class="ps-stats"><div class="ps-stat"><b>1,641</b><span>누적 수집<br><small>논문·소식 1,005 · 임상시험 636</small></span></div><div class="ps-stat"><b>+28</b><span>오늘 신규<br><small>갱신 47건</small></span></div><div class="ps-stat"><b>32</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
+<div class="ps-stats"><div class="ps-stat"><b>1,653</b><span>누적 수집<br><small>논문·소식 1,017 · 임상시험 636</small></span></div><div class="ps-stat"><b>+12</b><span>오늘 신규<br><small>갱신 44건</small></span></div><div class="ps-stat"><b>32</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
 
-최근 수집일: [2026-12-03](_generated/daily/2026/12/03.md)
+최근 수집일: [2026-12-04](_generated/daily/2026/12/04.md)
 
 <a id="pmid-43112852"></a>
 #### [생식세포 HLA 변이가 췌장암 위험 및 생존에 미치는 영향과 KRAS와의 상호작용: 다중 코호트 평가 및 메타분석](https://pubmed.ncbi.nlm.nih.gov/43112852/)
@@ -35,18 +35,18 @@
 
 ---
 <a id="nct-nct06989437"></a>
-#### [전이성 췌장암 및 악액질 환자 대상 폰세그로맙(ponsegromab)의 효과와 안전성을 평가하는 임상시험](https://clinicaltrials.gov/study/NCT06989437)
+#### [체중 감소 및 피로를 동반한 전이성 췌장암 환자를 대상으로 폰세그로맙(ponsegromab)을 평가하는 임상시험](https://clinicaltrials.gov/study/NCT06989437)
 <small>A Study to Learn About the Medicine Ponsegromab in Adults With Cancer of the Pancreas Which Has Spread and Caused Significant Body Weight Loss and Fatigue</small>
 
 `임상시험` `3상` `신약·치료제` `치료 전반` `지지요법·삶의질` · 2025-05-25 · ClinicalTrials.gov · Pfizer · 중요도 1.00
 
 **NCT06989437** · 2상/3상 · 모집 중 · 국내 10곳 · [참여 조건·기관 보기](_generated/trials/NCT06989437.md)
 
-이 연구는 체중 감소와 피로를 동반한 전이성 췌관선암(metastatic pancreatic ductal adenocarcinoma, mPDAC) 및 악액질(cachexia) 성인 환자를 대상으로 1차 전신 항암 치료(nab-paclitaxel plus gemcitabine 또는 FOLFIRINOX)와 병용하여 ponsegromab(폰세그로맙) 또는 위약(placebo)을 투여했을 때의 효능, 안전성, 내인성을 평가하기 위한 임상 2b/3상 시험입니다. 환자들은 무작위 배정되어 ponsegromab 또는 위약을 투여받으며, 약물 투여는 Q4W SC(4주 간격 피하 주사)로 진행됩니다. 이 연구는 2b상에서 최적의 용량을 선정하고 3상을 통해 전체 생존 기간 등을 평가하며, 국내 10개 기관을 포함하여 환자를 모집하고 있습니다.
+이 임상시험은 암악액질(체중 감소)을 동반한 전이성 췌관선암 환자를 대상으로 폰세그로맙(ponsegromab)과 1차 전신 항암화학요법 병용요법의 유효성과 안전성을 평가하는 2b/3상 연구입니다. 환자들은 1차 항암치료(nab-paclitaxel+gemcitabine 또는 FOLFIRINOX)를 1~2주기 완료한 후 참여하게 되며, 폰세그로맙 또는 위약을 4주 간격으로 피하주사 받습니다. 글로벌 목표 인원은 982명이며 한국에서도 10개 기관이 참여합니다.
 
-- 목표 인원은 총 982명이며, 국내 10개 기관이 참여합니다.
-- 1차 전신 항암 치료(nab-paclitaxel plus gemcitabine 또는 FOLFIRINOX)와 병용하여 ponsegromab 또는 위약을 평가합니다.
-- 초기 등록은 2b상으로 진행되며, 이후 3상으로 확대됩니다.
+- 1차 항암치료(FOLFIRINOX 2주기 또는 nab-paclitaxel+gemcitabine 1주기)를 마친 암악액질 동반 전이성 췌장암 환자 982명을 대상으로 진행됩니다.
+- 기존 항암화학요법에 폰세그로맙(ponsegromab) 또는 위약을 4주마다 1회 피하주사(SC)로 추가 투여하여 유효성을 비교합니다.
+- ECOG 수행능력 평가 점수가 0~1점이고 기대여명이 4개월 이상인 환자가 대상입니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT06989437) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06989437)</small>
 
@@ -78,6 +78,6 @@
 - 폐경 후 호르몬 요법(MHT) 전체 사용(위험비 0.92) 및 에스트로겐 단독 요법(ET)(위험비 0.82) 또한 췌장암 위험과 유의미한 연관성이 없었습니다.
 - 에스트로겐-프로게스틴 병용 요법(EPT) 사용 시 췌장암 위험이 소폭 감소하는 연관성이 관찰되었습니다(위험비 0.85, 95% 신뢰구간 0.78-0.93).
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43127391/) · [DOI](https://doi.org/10.1186/s12885-026-16902-6) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43127391)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43127391/) · [DOI](https://doi.org/10.1186/s12885-026-16902-6) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13825670/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43127391)</small>
 
 ---

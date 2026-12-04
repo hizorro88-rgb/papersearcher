@@ -22,11 +22,11 @@
  "id": "nct:NCT03910387",
  "importance": 0.87,
  "key_points_ko": [
-  "목표 인원은 23명이며 2개의 그룹으로 무작위 배정되었습니다.",
-  "그룹 1은 치료 전 10% 이상의 체중 감소를 보인 전이성 또는 재발성 췌장암 환자입니다.",
-  "주요 평가지표는 3개월간의 텔로트리스타트 에틸 치료 후 체중 안정화 평가 등입니다."
+  "목표 인원은 23명의 진행성 췌장암 환자입니다.",
+  "1그룹은 10% 이상의 체중 감소가 있는 환자에게 gemcitabine, nab-paclitaxel과 telotristat ethyl을 병용 투여합니다.",
+  "3개월간의 telotristat ethyl 치료 후 체중 안정성 및 세로토닌/5-HIAA 수치 변화를 평가합니다."
  ],
- "last_updated": "2026-12-03",
+ "last_updated": "2026-12-04",
  "links": {
   "doi": null,
   "nct": [
@@ -49,11 +49,11 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT03910387"
  },
- "summary_ko": "이 임상 2상은 진행성 췌장암(pancreatic adenocarcinoma) 환자를 대상으로 텔로트리스타트 에틸(telotristat ethyl)이 체중 안정화에 미치는 효과를 평가합니다. 10% 이상의 체중 감소가 있는 환자군(그룹 1)에게 젬시타빈(gemcitabine) 및 냅-파클리탁셀(nab-paclitaxel) 병용 요법과 함께 텔로트리스타트 에틸을 투여하여 체중 유지 및 항암 치료 내성을 돕는지 확인합니다. 초록에 명시되지 않은 최종 임상 결과는 초록에 명시되지 않음.",
+ "summary_ko": "이 2상 임상시험은 진행성 췌장암 환자에서 telotristat ethyl(텔로트리스타트 에틸)이 체중 안정을 촉진하는 효과를 평가합니다. 10% 이상의 유의한 체중 감소가 있는 환자군에게 gemcitabine(젬시타빈) 및 nab-paclitaxel(납-파클리탁셀) 병용 요법과 함께 telotristat ethyl을 투여합니다. 연구의 주요 목적은 3개월 치료 후 체중 안정화 여부와 세로토닌 대사물질 변화를 평가하는 것입니다. 이를 통해 항암 치료 내성을 높이고 생존 기간을 개선하는 데 도움을 주고자 합니다.",
  "summary_source": "llm",
  "tags": [],
  "title": "Telotristat Ethyl to Promote Weight Stability in Patients With Advanced Stage Pancreatic Cancer",
- "title_ko": "진행성 췌장암 환자의 체중 안정화를 위한 텔로트리스타트 에틸(Telotristat ethyl) 임상 2상",
+ "title_ko": "진행성 췌장암 환자의 체중 안정을 촉진하기 위한 텔로트리스타트 에틸 임상시험",
  "trial": {
   "conditions": [
    "Locally Advanced Unresectable Pancreatic Adenocarcinoma",
@@ -63,7 +63,7 @@
    "Stage IV Pancreatic Cancer AJCC v8"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n* 18세 이상이며 조직학적으로 진단된 진행성(재발성/전이성 또는 국소진행성) 췌관선암(PDAC) 환자\n* 그룹 1은 등록 전 10% 이상의 체중 감소가 있음\n* ECOG 수행능력 0~2\n* 그룹 1은 RECIST 1.1 기준에 따른 측정 가능한 병변이 있음\n* 장기 기능 및 혈액학적 기준 충족 (호중구 1,500/mm³ 이상, 혈소판 100,000/mm³ 이상 등)\n\n제외 기준:\n* 선암(adenocarcinoma) 이외의 췌장 종양 조직학적 유형 (신경내세포종, 선방세포암 등)\n* 진행 중이거나 활성 상태인 감염\n* 증상성 울혈성 심부전 또는 조절되지 않는 심장 질환\n* 급성 또는 아급성 장폐쇄\n* 복수\n* 뇌 전이 또는 연수막 전이",
+  "eligibility_ko": "선정 기준:\n* 조직학적 또는 세포학적으로 진단된 재발성 또는 전이성 췌관선암(PDAC) 환자\n* 1그룹의 경우 치료 전 10% 이상의 체중 감소가 확인된 환자\n* 등록 전 14일 이내의 ECOG 수행능력 0-2\n* RECIST 1.1 기준에 따른 측정 가능한 병변 존재 (1그룹)\n* 12주 이상의 예상 여명\n\n제외 기준:\n* 선암(adenocarcinoma) 외의 다른 조직학적 췌장암 (신경내비종양, 선포세포암 등)\n* 진행 중이거나 활동성인 감염\n* 증상성 울혈성 심부전, 불안정형 협심증 또는 조절되지 않는 심장 부정맥\n* 급성 또는 아급성 장폐쇄\n* 뇌 전이 또는 연수막 전이",
   "eligibility_text": "Inclusion Criteria:\n\n* GROUP 1 (Telotristat ethyl treatment group): Written informed consent and Health Insurance Portability and Accountability Act (HIPAA) authorization for release of personal health information. NOTE: HIPAA authorization may be included in the informed consent or obtained separately.\n* GROUP 1 (Telotristat ethyl treatment group): Weight loss of 10% or more.\n* GROUP 1 (Telotristat ethyl treatment group): Eastern Cooperative Oncology Group (ECOG) Performance Status of 0-2 within 14 days prior to registration.\n* GROUP 1 (Telotristat ethyl treatment group): Histologic or cytological diagnosis of recurrent or metastatic pancreas adenocarcinoma (PDAC) who present for first line chemotherapy treatment for metastatic disease.\n* GROUP 1 (Telotristat ethyl treatment group): Advanced stage pancreas cancer (recurrent/metastatic).\n* GROUP 1 (Telotristat ethyl treatment group): Measurable disease determined using guidelines of Response Evaluation Criteria in Solid Tumors (RECIST) 1.1. Baseline tumor assessment should be performed using high resolution computed tomography (CT) scans or magnetic resonance imaging (MRI).\n* GROUP 1 (Telotristat ethyl treatment group): Prior systemic therapy (adjuvant or neoadjuvant setting are acceptable) if disease progressed or recurred within at least 3 months after treatment.\n* GROUP 1 (Telotristat ethyl treatment group): Estimated life expectancy of \\> 12 weeks, as assessed by the site investigator.\n* GROUP 1 (Telotristat ethyl treatment group): If sexually active, must be postmenopausal, surgically sterile, or using effective contraception (hormonal or barrier methods) due to unknown risk of teratogenicity.\n* GROUP 1 (Telotristat ethyl treatment group): Hemoglobin ≥ 8 g/dL (obtained within 7 days prior to registration).\n* GROUP 1 (Telotristat ethyl treatment group): Absolute Neutrophil Count (ANC) ≥ 1,500/mm³ (obtained within 7 days prior to registration).\n* GROUP 1 (Telotristat ethyl treatment group): Platelet Count (PLT) ≥ 100,000/mm³ (obtained within 7 days prior to registration).\n* GROUP 1 (Telotristat ethyl treatment group): Creatinine ≤ 1.5 mg/dL (obtained within 7 days prior to registration).\n* GROUP 1 (Telotristat ethyl treatment group): Albumin ≥ 2 g/dL (obtained within 7 days prior to registration).\n* GROUP 1 (Telotristat ethyl treatment group): Bilirubin ≤ 1.5 mg/dL (obtained within 7 days prior to registration).\n* GROUP 1 (Telotristat ethyl treatment group): Aspartate aminotransferase (AST) ≤ 3 x upper limit of normal (ULN) or \\< 5 x ULN in the setting of liver metastases (obtained within 7 days prior to registration).\n* GROUP 1 (Telotristat ethyl treatment group): Alanine aminotransferase (ALT) ≤ 3 x ULN or \\< 5 x ULN in the setting of liver metastases (obtained within 7 days prior to registration).\n* GROUP 1 (Telotristat ethyl treatment group): Prior radiation is allowed if happened more than 2 weeks of enrollment.\n* GROUP 2 (Non-Telotristat ethyl group): Written informed consent and HIPAA authorization for release of personal health information. NOTE: HIPAA authorization may be included in the informed consent or obtained separately.\n* GROUP 2 (Non-Telotristat ethyl group): Stable weight or loss of \\< 10% by history.\n* GROUP 2 (Non-Telotristat ethyl group): ECOG Performance Status of 0-2 within 14 days prior to registration.\n* GROUP 2 (Non-Telotristat ethyl group): Histologic or cytological diagnosis of locally advanced unresectable, recurrent/metastatic PDAC who present for first line chemotherapy treatment for metastatic disease.\n* GROUP 2 (Non-Telotristat ethyl group): Advanced stage PDAC (locally advanced unresectable/recurrent/metastatic).\n* GROUP 2 (Non-Telotristat ethyl group): Prior systemic therapy (adjuvant or neoadjuvant setting are acceptable) if disease progressed or recurred within at least 3 months after treatment.\n* GROUP 2 (Non-Telotristat ethyl group): Estimated life expectancy of \\> 12 weeks, as assessed by the site investigator.\n* GROUP 2 (Non-Telotristat ethyl group): Prior radiation is allowed if happened more than 2 weeks of enrollment.\n\nExclusion Criteria:\n\n* GROUP 1 (Telotristat ethyl treatment group): Subjects with histology other than adenocarcinoma. Examples include: neuroendocrine tumors, acinar cell cancer, sarcoma or lymphoma of the pancreas.\n* GROUP 1 (Telotristat ethyl treatment group): Ongoing or active infection.\n* GROUP 1 (Telotristat ethyl treatment group): Symptomatic congestive heart failure, unstable angina pectoris, symptomatic or poorly controlled cardiac arrhythmia. Symptomatic heart failure (New York Heart Association \\[NYHA\\] Class II-IV).\n* GROUP 1 (Telotristat ethyl treatment group): Acute or sub-acute intestinal obstruction.\n* GROUP 1 (Telotristat ethyl treatment group): Ascites.\n* GROUP 1 (Telotristat ethyl treatment group): Documented and/or symptomatic or known brain or leptomeningeal metastases.\n* GROUP 1 (Telotristat ethyl treatment group): Severely immune-compromised (other than being on steroids) including known human immunodeficiency virus (HIV) infection.\n* GROUP 1 (Telotristat ethyl treatment group): Concurrent active malignancy, other than adequately treated non-melanoma skin cancer, other noninvasive carcinoma, or in situ neoplasm. A subject with previous history of malignancy is eligible if he/she has been disease-free for \\> 3 years.\n* GROUP 1 (Telotristat ethyl treatment group): Breast-feeding or pregnant. Serum pregnancy test for women of child-bearing potential must be performed within 7 days prior to first dose of study treatment.\n* GROUP 1 (Telotristat ethyl treatment group): Prior autologous or allogeneic organ or tissue transplantation.\n* GROUP 1 (Telotristat ethyl treatment group): Known allergy to any of the treatment components.\n* GROUP 1 (Telotristat ethyl treatment group): Have any condition that does not permit compliance with the study schedule including psychological, geographical, or medical.\n* GROUP 1 (Telotristat ethyl treatment group): Not able to swallow. Inability to take oral medications.\n* GROUP 1 (Telotristat ethyl treatment group): Patients with chronic constipation.\n* GROUP 2 (Non-Telotristat ethyl group): Subjects with histology other than adenocarcinoma. Examples include: neuroendocrine tumors, acinar cell cancer, sarcoma or lymphoma of the pancreas.\n* GROUP 2 (Non-Telotristat ethyl group): Ongoing or active infection.\n* GROUP 2 (Non-Telotristat ethyl group): Symptomatic congestive heart failure, unstable angina or arrhythmia. Symptomatic heart failure (NYHA Class II-IV).\n* GROUP 2 (Non-Telotristat ethyl group): Acute or sub-acute intestinal obstruction.\n* GROUP 2 (Non-Telotristat ethyl group): Severely immune-compromised (other than being on steroids) including known HIV infection.",
   "enrollment": 23,
   "has_results": true,
@@ -82,16 +82,16 @@
    "biomarkers_required": [],
    "ecog_max": 2,
    "key_exclusions_ko": [
-    "선암이 아닌 다른 췌장 종양",
+    "선암 외 다른 조직학적 췌장암",
     "활동성 감염",
-    "심장 질환",
-    "장폐쇄 또는 복수",
+    "심장 질환(심부전, 협심증 등)",
+    "장폐쇄",
     "뇌전이"
    ],
    "max_prior_lines": 0,
    "measurable_required": true,
    "min_prior_lines": 0,
-   "notes_ko": "이전 전신 항암 치료 경험이 없는(1차 치료) 진행성 췌장암 환자 대상",
+   "notes_ko": "이전 치료 경험이 없는 10% 이상 체중 감소가 있는 전이성/국소진행성 췌장암 환자",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [

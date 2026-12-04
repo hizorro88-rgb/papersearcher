@@ -19,12 +19,11 @@
  "id": "nct:NCT06436976",
  "importance": 0.79,
  "key_points_ko": [
-  "연구 대상 질환은 진행성 췌장암, 대장암, 담관암, 신경내분비암입니다.",
-  "중재 치료로 프로바이오틱스인 LT-002(Lactobacillus reuteri ATG-F4)를 최대 12주간 복용합니다.",
-  "목표 인원은 21명이며, 충남대학교병원에서 진행되었습니다.",
-  "구체적인 임상 결과나 유효성 수치는 초록에 명시되지 않음."
+  "목표 인원은 21명이며 충남대학교병원에서 진행되었습니다.",
+  "중재 방법으로 LT-002(Lactobacillus reuteri ATG-F4) 프로바이오틱스를 최대 12주간 투여했습니다.",
+  "항암화학요법으로 인한 체중 감소, 근육량 감소, 피로 등의 부작용과 안전성을 평가했습니다."
  ],
- "last_updated": "2026-12-03",
+ "last_updated": "2026-12-04",
  "links": {
   "doi": null,
   "nct": [
@@ -47,7 +46,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT06436976"
  },
- "summary_ko": "이 연구는 옥스니플라틴(oxaliplatin) 기반 항암화학요법을 받는 진행성 췌장암, 대장암, 담관암, 신경내분비암 환자를 대상으로 프로바이오틱스 LT-002(Lactobacillus reuteri ATG-F4)의 안전성과 항암제 부작용 완화 효과를 평가하기 위한 2상 임상시험입니다. 연구 참가자들은 등록일부터 최대 12주 동안 프로바이오틱스를 복용하며, 안전성 및 항암제 부작용 관련 설문지와 혈액 및 대변 샘플을 제공합니다. 목표 인원은 21명이며 충남대학교병원에서 진행되었습니다. 초록에 명시된 구체적인 유효성 및 안전성 수치는 초록에 명시되지 않음.",
+ "summary_ko": "이 임상시험은 옥살리플라틴(oxaliplatin) 기반 항암화학요법을 받는 진행성 대장암, 췌장암, 담관암, 신경내분비암 환자 21명을 대상으로 프로바이오틱스 LT-002(Lactobacillus reuteri ATG-F4)의 안전성과 항암제 부작용 완화 효과를 평가합니다. 초록에 명시된 바에 따르면, 연구 참가자들은 등록일로부터 최대 12주 동안 프로바이오틱스를 복용하며 설문조사 작성, 혈액 및 대변 샘플 채취에 참여했습니다. 현재 이 임상시험은 종료(TERMINATED) 상태입니다. 항암제로 인해 유발되는 악액질(cachexia)과 장내 미생물 불균형(dysbiosis)을 개선하기 위한 목적으로 진행되었습니다.",
  "summary_source": "llm",
  "tags": [
   "probiotics",
@@ -67,7 +66,7 @@
    "Neuroendocrine Carcinoma"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n- 19세 이상 성인.\n- 충남대학교병원에서 옥살리플라틴(Oxaliplatin) 기반 항암화학요법을 받는 진행성 대장암, 췌장암, 담관암 또는 신경내분비암(NEC) 진단 환자(신규 진단 및 재발성 모두 포함).\n- 동유럽종양학협력그룹(ECOG) 수행능력 평가 점수 0~2점.\n- 기대 여명이 최소 3개월 이상인 환자.\n- 임상시험의 요구사항을 이해하고 동의서 서면에 자발적으로 동의한 환자.\n\n제외 기준:\n- 알려진 뇌 전이(brain metastases)가 있는 환자.\n- 수술적 처치가 필요한 악성 장폐색(malignant bowel obstruction).\n- 조절되지 않는 활동성 감염, 증상이 있는 울혈성 심부전, 불안정성 협심증, 심장 부정맥 또는 순응도를 저하시킬 수 있는 정신적/사회적 상태.\n- 부분적 또는 완전한 장폐색(intestinal obstruction).\n- 임산부 또는 수유부.\n- 지난 한 달 동안 항생제, 항진균제, 항바이러스제를 1회 초과하여 사용한 환자.\n- 지난 한 달 동안 프로바이오틱스 제품이나 발효유를 2회 초과하여 섭취한 환자.\n- 신경계 또는 정신 장애가 있는 환자.",
+  "eligibility_ko": "선정 기준:\n- 충남대학교병원에서 옥살리플라틱(oxaliplatin) 기반 항암화학요법을 받는 진행성 대장암, 췌장암, 담관암, 신경내분비암 환자 (신규 진단 및 재발 환자 모두 포함)\n- 만 19세 이상\n- 동부종양학협력군(ECOG) 수행능력 점수 0~2점\n- 예상 기대여명이 3개월 이상\n- 임상시험 요구사항을 이해하고 동의서 서면에 자발적으로 동의한 자\n\n제외 기준:\n- 알려진 뇌전이(brain metastases)가 있는 경우\n- 수술적 치료가 필요한 악성 장폐쇄(malignant bowel obstruction)\n- 조절되지 않는 활동성 감염, 증상이 있는 울혈성 심부전, 불안정성 협심증, 심장 부정맥, 또는 순응도를 제한할 수 있는 정신적/사회적 상태\n- 부분적 또는 완전한 장폐쇄\n- 임신 또는 수유 중인 여성\n- 지난 1달 동안 항생제, 항진균제, 항바이러스제를 2회 이상 사용한 경우\n- 지난 1달 동안 프로바이오틱스 제품이나 발효유를 2회 이상 섭취한 경우\n- 신경학적 또는 정신 장애가 있는 환자",
   "eligibility_text": "Inclusion Criteria:\n\n* Patients diagnosed with advanced colorectal cancer, pancreatic cancer, cholangiocarcinoma, or neuroendocrine carcinoma (NEC) who are undergoing treatment with Oxaliplatin-based chemotherapy at Chungnam National University Hospital, including both newly diagnosed and recurrent cases.\n* Aged 19 years or older.\n* Eastern Cooperative Oncology Group (ECOG) performance status score of 0-2 points.\n* Expected life expectancy of at least 3 months.\n* Ability to understand the requirements of the clinical trial and willingness to sign the informed consent form.\n\nExclusion Criteria:\n\n* Presence of known brain metastases.\n* Malignant bowel obstruction requiring surgical intervention.\n* Uncontrolled, active infections, symptomatic congestive heart failure, unstable angina, cardiac arrhythmias, or any psychiatric/social conditions that may limit compliance with the study requirements.\n* Partial or complete intestinal obstruction.\n* Pregnant or lactating women.\n* Use of antibiotics, antifungals, or antiviral agents on more than one occasion within the past month.\n* Consumption of probiotics products or fermented milk more than twice within the past month.\n* Patients with neurological or psychiatric disorders.",
   "enrollment": 21,
   "has_results": false,
@@ -92,18 +91,16 @@
    "ecog_max": 2,
    "key_exclusions_ko": [
     "뇌전이",
-    "활동성 감염, 심장질환 등 조절되지 않는 동반 질환",
-    "임산부 또는 수유부",
-    "최근 항생제나 프로바이오틱스를 과다 복용한 경우"
+    "활동성 감염 및 심장 질환",
+    "임신 또는 수유부",
+    "최근 항생제나 프로바이오틱스 복용력"
    ],
    "max_prior_lines": null,
    "measurable_required": null,
    "min_prior_lines": null,
-   "notes_ko": "옥살리플라틴 기반 항암화학요법을 받는 진행성 췌장암 등 고형암 환자를 위한 시험",
+   "notes_ko": "옥살리플라틴 기반 항암치료를 받는 진행성 췌장암, 대장암, 담관암, 신경내분비암 환자",
    "prior_excluded": [],
-   "prior_required": [
-    "platinum"
-   ],
+   "prior_required": [],
    "setting": [
     "metastatic",
     "locally_advanced"

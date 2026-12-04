@@ -1,0 +1,63 @@
+{
+ "abstract": "Gemcitabine (GEM) chemotherapy exhibits limited therapeutic efficacy against pancreatic cancer, primarily due to insufficient tumor targeting and unavoidable systemic toxicity. In contrast, fibroblast activation protein (FAP) is markedly overexpressed in cancer-associated fibroblasts (CAFs) in pancreatic tumor tissues and harbors intrinsic endopeptidase activity. Guided by this biological characteristic, we designed and synthesized an all-in-one GEM prodrug, DOTA-GG-FAPI, and in vivo visualization evaluation was conducted after labeling with 68Ga. Experimental characterization validated that [68Ga]DOTA-GG-FAPI exhibits excellent in vitro stability, optimal hydrophilicity and qualified clinical injectability. [68Ga]DOTA-GG-FAPI demonstrates specific targeting and efficient accumulation in FAP-overexpressing HT-1080 cells, with an IC50 value of 10.20 nM. In highly fibrotic pancreatic cancer patient-derived xenograft (PDX) models, [68Ga]DOTA-GG-FAPI showed significantly enhanced tumor accumulation and prolonged intratumoral retention compared with the reference probe [68Ga]DOTA-FAPI-04. Of note, no remarkable differences in tumor uptake were detected between the two probes in low-fibrosis cell-derived xenograft (CDX) models. Collectively, this study offers a promising strategy for precise diagnosis and targeted chemotherapy of pancreatic cancer. Furthermore, it also highlights the impact of the tumor microenvironment on drug screening, and mitigating such effects represents a major bottleneck in translational medicine research.",
+ "authors": [
+  "Ye J",
+  "Wang J",
+  "Kang F",
+  "Zhang M",
+  "Xie Z",
+  "Wang Y",
+  "Zhu Z",
+  "Gao R"
+ ],
+ "categories": [
+  "drug",
+  "basic",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-04",
+ "history": [
+  {
+   "date": "2026-12-04",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43131494",
+ "importance": 0.61,
+ "key_points_ko": [
+  "FAP 과발현 세포(HT-1080)에서 IC50 값 10.20 nM으로 높은 표적 특이성을 확인했습니다.",
+  "섬유화 수준이 높은 췌장암 환자 유래 이종이식(PDX) 모델에서 기존 대조 물질([68Ga]DOTA-FAPI-04) 대비 높은 종양 축적과 긴 체류 시간을 보였습니다.",
+  "섬유화 수준이 낮은 세포 유래 이종이식(CDX) 모델에서는 대조 물질과 종양 섭취율에 현저한 차이가 없었습니다."
+ ],
+ "last_updated": "2026-12-04",
+ "links": {
+  "doi": "10.1021/acs.molpharmaceut.6c01110",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43131494"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-03",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Mol Pharm",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43131494/"
+ },
+ "summary_ko": "gemcitabine(젬시타빈) 항암제의 낮은 종양 표적성과 전신 독성 한계를 극복하기 위해 암연관 섬유아세포(CAF)에 과발현되는 섬유아세포 활성화 단백질(FAP)을 표적으로 하는 일체형 프로드러그 DOTA-GG-FAPI를 개발했습니다. 방사성 동위원소 68Ga을 표지한 [68Ga]DOTA-GG-FAPI는 FAP 과발현 세포 및 췌장암 환자 유래 이종이식(PDX) 동물 모델에서 우수한 종양 집적 및 체류 시간을 나타냈습니다. 본 전임상 연구는 섬유화가 심한 췌장암의 정밀 진단과 표적 화학요법을 결합한 새로운 치료 전략 가능성을 보여줍니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Design, Construction and PET Evaluation of a Novel FAP-Targeted, Enzyme-Activated All-in-One Prodrug for Pancreatic Cancer",
+ "title_ko": "췌장암 치료를 위한 새로운 FAP 표적 및 효소 활성화 일체형 프로드러그의 설계, 합성 및 PET 평가",
+ "trial": null,
+ "type": "paper"
+}

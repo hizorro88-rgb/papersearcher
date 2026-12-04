@@ -31,12 +31,12 @@ search:
 | [고령 환자 대상 주요 간절제술 및 췌십이지장절제술에서 포괄적 노인 관리가 이병률 및 삶의 질에 미치는 영향](../trials/NCT06999512.md) | 2상/3상 | 모집 예정 | - |
 | [Glubran2 조직 접착제를 이용한 췌장공장문합술 보강의 효과 평가 임상시험](../trials/NCT06756074.md) | 2상 | 모집 중 | - |
 | [췌십이지장절제술 후 통증 조절을 위한 리포소말 부피바카인을 이용한 복직근초 차단술과 흉부 경막외 진통법의 비교](../trials/NCT06411795.md) | 2상 | 모집 중 | - |
-| [PROACTIVE: 국소 진행성 및 수술 불가 췌장암에서 선행화학요법 후 수술적 절제 결과](../trials/NCT06132087.md) | 해당 없음 | 진행 중(모집 종료) | - |
+| [국소 진행성 절제 불능 췌장암에서 선행화학요법 후 수술적 절제 결과를 평가하는 임상시험](../trials/NCT06132087.md) | 해당 없음 | 진행 중(모집 종료) | - |
 | [주위암 및 췌장 누출 고위험 환자에서 췌장두부절제술 대 전체 췌장절제술 및 자가 도도세포 이식](../trials/NCT05843877.md) | 3상 | 모집 중 | - |
 | [수술 가능 췌장선암 환자에서 수술 전 mFOLFIRINOX와 경구 하이드록시클로로퀸 병용 임상시험](../trials/NCT04911816.md) | 1상/2상 | 모집 중 | - |
-| [췌담도 부위 암에 대한 최소침습적 췌십이지장절제술과 개복 췌십이지장절제술의 비교](../trials/NCT04763642.md) | 해당 없음 | 완료 | - |
+| [췌담도 부위 암 환자를 대상으로 한 최소침습 췌십이지장절제술과 개복 췌십이지장절제술의 비교](../trials/NCT04763642.md) | 해당 없음 | 완료 | - |
 
-## 타임라인 (48)
+## 타임라인 (49)
 
 <a id="pmid-43123262"></a>
 #### [중증도 병원에서의 췌십이지장절제술 결과 벤치마킹: 수술 건수를 넘어선 실패 구조화의 역할](https://pubmed.ncbi.nlm.nih.gov/43123262/)
@@ -51,6 +51,21 @@ search:
 - 췌장관선암 환자의 1년 및 3년 무병 생존율은 종양학적 벤치마크 기준을 초과했습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43123262/) · [DOI](https://doi.org/10.1007/s13304-026-02982-3) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43123262)</small>
+
+---
+<a id="pmid-43132712"></a>
+#### [악성 종양으로 인한 췌십이지장절제술 후 완화치료(편안함 위주 치료) 시작과 관련된 요인](https://pubmed.ncbi.nlm.nih.gov/43132712/)
+<small>Factors associated with initiation of comfort care following pancreaticoduodenectomy for malignancy</small>
+
+`논문` `관찰연구` `수술` `지지요법·삶의질` · 2026-11-30 · PubMed · Am J Surg · 중요도 0.75
+
+본 연구는 악성 종양으로 췌십이지장절제술을 받은 성인 환자 10,227명을 대상으로 수술 후 완화치료(ICC)를 시작하게 되는 관련 요인을 분석했습니다. 전체 환자 중 1.3%(131명)가 완화치료를 시작했으며, 이는 수술 후 30일 이내 사망자의 54.3%에 해당했습니다. 완화치료 시작에 영향을 미치는 요인은 수술 전이나 수술 중 요인보다 수술 후 발생한 주요 합병증이 81.3%로 대부분을 차지했습니다. 연구진은 중대한 수술 후 합병증이 발생했을 때 치료 목표를 재설정하고 환자 중심의 치료 결정을 논의하는 것이 중요하다고 결론지었습니다.
+
+- 악성 종양으로 췌십이지장절제술을 받은 환자 10,227명 중 131명(1.3%)이 완화치료를 시작했으며, 이는 30일 내 사망 환자의 54.3%를 차지했습니다.
+- 65세 이상(오즈비 2.79)과 저알부민혈증(오즈비 2.14) 등 수술 전 요인이 완화치료 시작과 관련이 있었습니다.
+- 수술 후 호흡부전(오즈비 6.38), 신부전(오즈비 7.00), 패혈성 쇼크(오즈비 8.93)와 같은 심각한 합병증이 완화치료 결정에 가장 큰 영향을 미쳤습니다(변량의 81.3%).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43132712/) · [DOI](https://doi.org/10.1016/j.amjsurg.2026.117412) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43132712)</small>
 
 ---
 <a id="pmid-43100239"></a>
@@ -642,7 +657,7 @@ search:
 - 수술 전 영양실조(OR=4.35)와 수술 후 합병증(OR=3.56)은 보조항암화학요법 생략과 독립적으로 연관되었습니다.
 - 수술 후 3개월간의 가정 경장 영양(HEN)은 보조항암화학요법 완료와 독립적으로 연관된 유일한 보호 요인(OR=18.54)이었습니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43126982/) · [DOI](https://doi.org/10.1007/s00423-026-04241-w) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43126982)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43126982/) · [DOI](https://doi.org/10.1007/s00423-026-04241-w) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13830369/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43126982)</small>
 
 ---
 <a id="pmid-43120335"></a>

@@ -1,0 +1,60 @@
+{
+ "abstract": "<title>Abstract</title>  <p>Pancreatic ductal adenocarcinoma (PDAC) is one of the most aggressive malignancies and is characterized by rapid progression, extensive local invasion, early metastasis, and poor therapeutic response. Identification of molecular determinants that drive PDAC progression remains an important unmet need. TRIM19 is a multifunctional protein involved in transcriptional regulation, cellular stress responses, protein modification, and tumor biology. Although TRIM19 has been reported performing significant role in some tumor types, its potential role in PDAC remains poorly understood. Here, we verified that TRIM19 was markedly overexpressed in human PDAC tissue compared with adjacent normal tissue. In addition, high expression of TRIM19 was correlated with the poor prognosis of PDAC patients. Overexpression of TRIM19 promoted proliferative and metastatic abilities of PDAC cells that is strongly related to epithelial-mesenchymal transition (EMT) process both in vitro and in vivo, whereas TRIM19 knockdown exhibited the opposite effect. Moreover, bioinformation analysis and mechanistic exploration unraveled that TRIM19 activated the JAK1/STAT3 signaling, which subsequently modulated the transcription of downstream genes associated with enhanced proliferation and metastasis capacity of PDAC cells. In summary, our study clarified that TRIM19 promoted PDAC progression and could be a prospective biomarker for PDAC prognosis.</p>",
+ "authors": [
+  "Wu M",
+  "Liu X",
+  "Liang P",
+  "Xue Y",
+  "Liu S",
+  "Liu H."
+ ],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-04",
+ "history": [
+  {
+   "date": "2026-12-04",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.21203/rs.3.rs-11443400/v1",
+ "importance": 0.56,
+ "key_points_ko": [
+  "TRIM19 단백질은 정상 췌장 조직보다 췌관선암 조직에서 현저히 높게 발현되었습니다.",
+  "TRIM19의 높은 발현 수준은 췌장암 환자의 좋지 않은 예후와 유의한 연관성을 보였습니다.",
+  "TRIM19는 JAK1/STAT3 신호전달을 활성화하고 상피간엽전환(EMT) 과정을 조절하여 암세포의 증식과 전이 능력을 촉진했습니다."
+ ],
+ "last_updated": "2026-12-04",
+ "links": {
+  "doi": "10.21203/rs.3.rs-11443400/v1",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-03",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Research Square",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1384671"
+ },
+ "summary_ko": "이 연구는 췌관선암(PDAC)에서 TRIM19 단백질의 역할과 작용 기전을 규명한 연구입니다. 췌장암 조직에서 TRIM19가 정상 조직에 비해 과다 발현되어 있었으며, TRIM19 발현이 높은 환자는 예후가 좋지 않은 것으로 나타났습니다. 세포 및 동물 실험 결과, TRIM19는 JAK1/STAT3 신호전달 경로를 활성화하여 암세포의 증식과 전이를 촉진했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "TRIM19 Promotes Proliferation and Metastasis of Pancreatic Ductal Adenocarcinoma Progression by Promoting JAK1/STAT3 Signaling",
+ "title_ko": "JAK1/STAT3 신호전달 경로 촉진을 통한 TRIM19의 췌관선암 증식 및 전이 촉진 작용",
+ "trial": null,
+ "type": "preprint"
+}
