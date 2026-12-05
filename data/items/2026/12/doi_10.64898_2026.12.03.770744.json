@@ -1,0 +1,66 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) exhibits extensive tumour-cell heterogeneity, yet its patient-specific configuration and therapeutic implications remain unclear. Using single-cell RNA sequencing of 41 patient-derived PDAC cultures, we developed PANCprofiler, a transcriptional framework identifying 28 recurrent tumour-cell programs and four tumour-cell macrostates: Classical, Squamoid, Squamous and EMT-like. These macrostates coexisted within individual tumours, varied between patients and were recovered across independent cohorts. They were associated with clinical outcomes, with Classical and Squamous defining a prognostic axis with the most favourable and adverse outcomes, respectively. Treatment was associated with reduced Squamoid and increased EMT-like tumour-cell proportions. Within individual macrostates, distinct transcriptional programs showed different drug responses. Analysis of treatment-induced pathways identified ATF3 as a candidate modulator of drug response. Pharmacological induction of ATF3 reduced cytotoxic responses to standard-of-care chemotherapies while enhancing cytotoxic responses to daraxonrasib.",
+ "authors": [
+  "Fraunhoffer N",
+  "Chocoloff V",
+  "Chanez B",
+  "Ariey-Bonnet J",
+  "Roques J",
+  "Radosevic-Robin N",
+  "Audebert S",
+  "Camoin L"
+ ],
+ "categories": [
+  "basic",
+  "drug",
+  "treatment"
+ ],
+ "entities": [
+  "daraxonrasib"
+ ],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-05",
+ "history": [
+  {
+   "date": "2026-12-05",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.64898/2026.12.03.770744",
+ "importance": 0.52,
+ "key_points_ko": [
+  "41개의 환자 체외유래 췌관선암(PDAC) 배양 세포를 단일세포 RNA 시퀀싱(single-cell RNA sequencing)하여 PANCprofiler를 개발했습니다.",
+  "Classical 상태는 가장 유리한 예후를, Squamous 상태는 가장 불리한 예후를 보였습니다.",
+  "치료 후 Squamoid 세포 비율은 감소하고 EMT-like 세포 비율은 증가했습니다.",
+  "ATF3의 약물학적 유도는 표준 치료 항암제의 세포독성 반응을 감소시키고 daraxonrasib(다락소나십)의 세포독성 반응은 강화했습니다."
+ ],
+ "last_updated": "2026-12-05",
+ "links": {
+  "doi": "10.64898/2026.12.03.770744",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-04",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "bioRxiv",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1385883"
+ },
+ "summary_ko": "연구진은 41개의 환자 체외유래 췌관선암(PDAC) 배양 세포에 대한 단일세포 RNA 시퀀싱(single-cell RNA sequencing)을 활용하여 PANCprofiler라는 전사적 프레임워크를 개발했습니다. 이 프레임워크는 28개의 반복적인 종양 세포 프로그램과 4가지 종양 세포 거시상태(Classical, Squamoid, Squamous, EMT-like)를 규명했습니다. 이 거시상태들은 환자마다 다르게 나타났으며 임상적 결과와 연관성을 보였습니다. 치료는 Squamoid 비율을 줄이고 EMT-like 비율을 높이는 것과 연관되었습니다. 약물 유도 경로 분석을 통해 ATF3가 약물 반응의 조절 후보 물질로 확인되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "PANCprofiler: a transcriptional framework for resolving tumour-cell heterogeneity and therapeutic vulnerabilities in pancreatic cancer",
+ "title_ko": "PANCprofiler: 췌장암의 종양 세포 이질성 및 치료 취약성 규명을 위한 전사적 프레임워크",
+ "trial": null,
+ "type": "preprint"
+}

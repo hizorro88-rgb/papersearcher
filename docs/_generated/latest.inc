@@ -1,6 +1,6 @@
-<div class="ps-stats"><div class="ps-stat"><b>1,653</b><span>누적 수집<br><small>논문·소식 1,017 · 임상시험 636</small></span></div><div class="ps-stat"><b>+12</b><span>오늘 신규<br><small>갱신 44건</small></span></div><div class="ps-stat"><b>32</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
+<div class="ps-stats"><div class="ps-stat"><b>1,680</b><span>누적 수집<br><small>논문·소식 1,037 · 임상시험 643</small></span></div><div class="ps-stat"><b>+27</b><span>오늘 신규<br><small>갱신 38건</small></span></div><div class="ps-stat"><b>32</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
 
-최근 수집일: [2026-12-04](_generated/daily/2026/12/04.md)
+최근 수집일: [2026-12-05](_generated/daily/2026/12/05.md)
 
 <a id="pmid-43112852"></a>
 #### [생식세포 HLA 변이가 췌장암 위험 및 생존에 미치는 영향과 KRAS와의 상호작용: 다중 코호트 평가 및 메타분석](https://pubmed.ncbi.nlm.nih.gov/43112852/)
@@ -35,35 +35,20 @@
 
 ---
 <a id="nct-nct06989437"></a>
-#### [체중 감소 및 피로를 동반한 전이성 췌장암 환자를 대상으로 폰세그로맙(ponsegromab)을 평가하는 임상시험](https://clinicaltrials.gov/study/NCT06989437)
+#### [전이성 췌장암 및 악액질 환자 대상 폰세그로맙(ponsegromab)의 효과와 안전성을 평가하는 2상/3상 임상시험](https://clinicaltrials.gov/study/NCT06989437)
 <small>A Study to Learn About the Medicine Ponsegromab in Adults With Cancer of the Pancreas Which Has Spread and Caused Significant Body Weight Loss and Fatigue</small>
 
 `임상시험` `3상` `신약·치료제` `치료 전반` `지지요법·삶의질` · 2025-05-25 · ClinicalTrials.gov · Pfizer · 중요도 1.00
 
 **NCT06989437** · 2상/3상 · 모집 중 · 국내 10곳 · [참여 조건·기관 보기](_generated/trials/NCT06989437.md)
 
-이 임상시험은 암악액질(체중 감소)을 동반한 전이성 췌관선암 환자를 대상으로 폰세그로맙(ponsegromab)과 1차 전신 항암화학요법 병용요법의 유효성과 안전성을 평가하는 2b/3상 연구입니다. 환자들은 1차 항암치료(nab-paclitaxel+gemcitabine 또는 FOLFIRINOX)를 1~2주기 완료한 후 참여하게 되며, 폰세그로맙 또는 위약을 4주 간격으로 피하주사 받습니다. 글로벌 목표 인원은 982명이며 한국에서도 10개 기관이 참여합니다.
+이 임상시험은 악액질(cachexia)을 동반한 전이성 췌관선암(mPDAC) 성인 환자 982명을 대상으로 1차 전신 항암 치료(nab-paclitaxel plus gemcitabine 또는 FOLFIRINOX)와 함께 폰세그로맙(ponsegromab) 또는 위약(placebo)을 병용 투여하여 유효성, 안전성, 내인성을 평가합니다. 초기 등록은 2상(Phase 2b)으로 진행되며, 이후 3상으로 확대되어 최적의 폰세그로맙 용량을 결정하고 비교합니다. 환자들은 피하주사(SC) 형태로 4주마다(Q4W) 시험 약물을 투여받게 됩니다.
 
-- 1차 항암치료(FOLFIRINOX 2주기 또는 nab-paclitaxel+gemcitabine 1주기)를 마친 암악액질 동반 전이성 췌장암 환자 982명을 대상으로 진행됩니다.
-- 기존 항암화학요법에 폰세그로맙(ponsegromab) 또는 위약을 4주마다 1회 피하주사(SC)로 추가 투여하여 유효성을 비교합니다.
-- ECOG 수행능력 평가 점수가 0~1점이고 기대여명이 4개월 이상인 환자가 대상입니다.
+- 목표 환자 수는 총 982명이며, 국내 10곳의 기관이 참여합니다.
+- 1차 항암 치료(nab-paclitaxel+gemcitabine 또는 FOLFIRINOX)를 정해진 주기에 따라 마친 환자들을 대상으로 합니다.
+- 폰세그로맙 또는 위약이 1차 전신 항암 치료와 함께 병용 투여됩니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT06989437) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06989437)</small>
-
----
-<a id="pmid-43091440"></a>
-#### [수술로 절제된 췌장암 환자의 전체 생존기간에 대한 순환, 유전적 및 조직 기반 예후 바이오마커: 체계적 문헌고찰 및 메타분석](https://pubmed.ncbi.nlm.nih.gov/43091440/)
-<small>Circulating, Genetic, and Tissue-Based Prognostic Biomarkers for Overall Survival in Surgically Resected Pancreatic Cancer: A Systematic Review and Meta-Analysis</small>
-
-`논문` `메타분석` `진단·조기발견` `수술` `치료 전반` `제약사·규제` · 2026-11-20 · PubMed · Med Sci (Basel) · 중요도 0.86
-
-수술적 절제를 받은 췌관선암(PDAC) 환자의 전체 생존기간(OS)과 예후 바이오마커 간의 연관성을 분석한 연구입니다. 49개 연구에서 도출된 62개의 위험비(HR) 추정치를 바탕으로 메타분석을 진행했습니다. 분석된 8개 바이오마커 카테고리 중 6개에서 통계적으로 유의미한 연관성이 확인되었습니다. 다만 이 결과가 임상적 이점을 직접 증명하지는 않으므로 전향적 검증이 필요하다고 밝혔습니다.
-
-- CA19-9 상승은 수술 후 전체 생존기간 악화와 유의미하게 연관되었습니다(위험비 1.79, 95% 신뢰구간 1.38-2.32).
-- CEA 상승 또한 생존기간 악화와 연관성을 보였습니다(위험비 1.69, 95% 신뢰구간 1.30-2.21).
-- 염증성 마커(Inflammatory markers)도 유의미한 위험비 상승을 나타냈습니다(위험비 1.75, 95% 신뢰구간 1.45-2.12).
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43091440/) · [DOI](https://doi.org/10.3390/medsci14070802) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13806029/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43091440)</small>
 
 ---
 <a id="pmid-43127391"></a>
@@ -79,5 +64,20 @@
 - 에스트로겐-프로게스틴 병용 요법(EPT) 사용 시 췌장암 위험이 소폭 감소하는 연관성이 관찰되었습니다(위험비 0.85, 95% 신뢰구간 0.78-0.93).
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43127391/) · [DOI](https://doi.org/10.1186/s12885-026-16902-6) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13825670/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43127391)</small>
+
+---
+<a id="pmid-43131080"></a>
+#### [국소진행성 췌장암 환자를 대상으로 한 S-1 동시 병용 중등도 분할 양전자치료: 단일 기관 전향적 2상 임상시험](https://pubmed.ncbi.nlm.nih.gov/43131080/)
+<small>S-1-concurrent moderately hypofractionated proton therapy for locally advanced pancreatic cancer: a single-institution prospective phase II clinical trial</small>
+
+`논문` `2상` `임상시험` `치료 전반` `신약·치료제` · 2026-12-03 · PubMed · Jpn J Clin Oncol · 중요도 0.78
+
+수술이 불가능한 국소진행성 췌장암(LAPC) 환자를 대상으로 S-1 항암제와 양전자치료(PT)를 동시에 시행한 전향적 2상 임상시험 결과입니다. 총 22명의 환자에게 20회에 걸쳐 60 Gy(RBE)의 양전자를 분할 조사하고 S-1 유지요법을 진행했습니다. 중앙 전체생존기간(OS)은 18개월이었으며 1년 생존율은 77%로 나타났습니다. 치료 중 중증 혈액학적 부작용은 없었으나 치료 후 위장관 궤양 등의 부작용이 발생하여 주의가 필요합니다.
+
+- 중앙 전체생존기간(OS)은 18개월(95% CI: 13-25개월)이었으며, 1년 및 2년 OS 비율은 각각 77%와 36%였습니다.
+- 중앙 무진행 생존기간(PFS)은 8.5개월(95% CI: 4-15개월)이었고 1년 PFS 비율은 41%였습니다.
+- 동시 치료 중 3등급 이상의 혈액학적 독성은 관찰되지 않았으나 치료 후 32%에서 3등급 빈혈, 9%에서 3등급 이상의 위장관(GI) 궤양이 발생했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43131080/) · [DOI](https://doi.org/10.1093/jjco/hyag222) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43131080)</small>
 
 ---

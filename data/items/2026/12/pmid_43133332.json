@@ -1,0 +1,61 @@
+{
+ "abstract": "BACKGROUND: Gemcitabine resistance remains a major obstacle to effective treatment of pancreatic ductal adenocarcinoma (PDAC). Ribonucleotide reductase regulatory subunit M2 (RRM2) maintains deoxyribonucleotide availability and DNA replication, but whether RRM2 coordinates lipid metabolic adaptation with gemcitabine resistance in PDAC remains unclear. This study investigated the clinical significance and functional role of RRM2 in linking nucleotide metabolism, lipid remodeling, and gemcitabine response.\nMETHODS: Bulk transcriptomic, clinical, single-cell RNA-sequencing, and tissue-level protein data were integrated to characterize RRM2 expression, cellular distribution, prognostic relevance, and associated biological programs in PDAC. Co-expression, functional enrichment, pathway activity, virtual perturbation, and pharmacogenomic analyses were performed. PANC-1 and SW1990 cells were exposed to palmitate-induced lipid stress and gemcitabine. Gemcitabine dose-response assays, RRM2 knockdown and re-expression, reciprocal RRM2/SREBF1 intervention, SREBF1 rescue, BODIPY 493/503 staining, TUNEL analysis, immunofluorescence, quantitative real-time PCR, and western blotting of total and nuclear SREBP1 were used to evaluate drug sensitivity, lipid accumulation, DNA damage, apoptosis, and lipogenic regulation. An HFD-associated xenograft model was used for supportive in vivo validation.\nRESULTS: RRM2 was upregulated in PDAC and associated with unfavorable clinical characteristics and shorter overall survival. RRM2 expression correlated with proliferative, hypoxic, epithelial-mesenchymal transition, and fatty-acid-metabolism-related programs, including FASN, ACSL4, PLIN2, and SCD. Palmitate exposure increased gemcitabine IC50 values and induced lipid-droplet accumulation together with an RRM2-high, TYMS-high, DCK-low, FASN-high, ACSL4-high, and PCNA-high phenotype. RRM2 depletion reduced the gemcitabine IC50, suppressed lipid accumulation and proliferative markers, restored DCK expression, and increased γ-H2AX accumulation, apoptosis, and gemcitabine-induced cytotoxicity. Re-expression of RRM2 partially reversed these effects. SREBF1 re-expression in RRM2-depleted cells partially restored lipid accumulation, FASN expression, nuclear SREBP1, and gemcitabine tolerance, supporting a functional contribution of SREBP1/FASN-associated lipogenic remodeling. In vivo, HFD attenuated the antitumor activity of gemcitabine, while addition of siRRM2 to HFD plus gemcitabine further reduced xenograft growth, FASN, TYMS, and Ki-67 expression and increased tumor necrosis and γ-H2AX accumulation.\nCONCLUSIONS: RRM2 is functionally associated with gemcitabine response in PDAC through coordinated changes in nucleotide metabolism and SREBP1/FASN-associated lipid remodeling. SREBF1 rescue experiments support a functional contribution of the lipogenic component to the RRM2-associated gemcitabine-tolerant phenotype. RRM2 depletion enhances chemotherapy-induced DNA damage and apoptosis in vitro, while the in vivo combination data provide supportive, but not definitive, evidence for therapeutic benefit under HFD conditions.",
+ "authors": [
+  "Song N",
+  "Wu Y",
+  "Wu Y",
+  "Huang X",
+  "Wang J"
+ ],
+ "categories": [
+  "basic",
+  "drug",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-05",
+ "history": [
+  {
+   "date": "2026-12-05",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43133332",
+ "importance": 0.54,
+ "key_points_ko": [
+  "RRM2는 췌장암에서 과발현되어 있으며 불리한 임상적 특징 및 짧은 전체 생존기간(overall survival)과 관련이 있습니다.",
+  "RRM2 억제는 젬시타빈(gemcitabine)의 반수 억제 농도(IC50)를 낮추고 젬시타빈에 의한 세포 독성과 세포 자멸사(apoptosis)를 증가시켰습니다.",
+  "SREBF1 재발현 실험을 통해 SREBP1/FASN 관련 지질 리모델링이 RRM2 연관 젬시타빈 내성 표현형에 기여함을 확인했습니다.",
+  "고지방 식단(HFD) 환경의 동물 모델에서 siRRM2와 젬시타빈 병용은 종자 성장을 줄이고 FASN, TYMS, Ki-67 발현을 감소시켰습니다."
+ ],
+ "last_updated": "2026-12-05",
+ "links": {
+  "doi": "10.1186/s12885-026-16948-6",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43133332"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-09-15",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "BMC Cancer",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43133332/"
+ },
+ "summary_ko": "이 연구는 췌관선암(PDAC)에서 젬시타빈(gemcitabine) 저항성과 뉴클레오티드 대사, 지질 리모델링을 연결하는 RRM2의 임상적 유의성과 기능적 역할을 조사했습니다. 대규모 전사체, 단일세포 RNA 시퀀싱, 세포 및 동물 실험을 통합하여 분석을 수행했습니다. 연구 결과, RRM2는 췌장암에서 과발현되어 있으며 불리한 예후와 짧은 전체 생존기간(overall survival)과 연관되었습니다. RRM2의 고갈은 젬시타빈 반수 억제 농도(IC50)를 낮추고, 지질 축적을 억제하며, DNA 손상과 세포 자멸사(apoptosis)를 증가시켰습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Integrated bioinformatics identifies RRM2 as a lipid remodeling- and gemcitabine response-related gene in pancreatic cancer",
+ "title_ko": "통합 생물정보학을 통한 췌장암 내 지질 리모델링 및 젬시타빈 반응 관련 유전자로서의 RRM2 규명",
+ "trial": null,
+ "type": "paper"
+}

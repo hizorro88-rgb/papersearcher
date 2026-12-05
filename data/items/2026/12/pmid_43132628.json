@@ -11,6 +11,7 @@
   "De Luca R"
  ],
  "categories": [
+  "basic",
   "treatment"
  ],
  "entities": [],
@@ -25,7 +26,12 @@
  ],
  "id": "pmid:43132628",
  "importance": 0.77,
- "key_points_ko": [],
+ "key_points_ko": [
+  "가족성 췌장암 환자 가계의 51.3%에서 최소 한 가지 이상의 췌장 외 악성종양이 확인되었습니다.",
+  "가장 흔한 췌장 외 암은 유방암(23.3%), 대장암(14.2%), 폐암(11.5%), 전립선암(9.4%)이었습니다.",
+  "유방암은 모계(7.1%)와 부계(6.3%)에서 대칭적인 양상을 보였습니다.",
+  "대장암(+7.5 pp), 자궁-난소암(+6.2 pp), 혈액암(+6.7 pp)은 일반 인구 기준보다 조기 발병(<50세) 비율이 높았습니다."
+ ],
  "last_updated": "2026-12-04",
  "links": {
   "doi": "10.1016/j.pan.2026.11.008",
@@ -47,11 +53,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43132628/"
  },
- "summary_ko": "BACKGROUND: Familial pancreatic cancer (PC) is associated with a broader aggregation of extrapancreatic malignancies (EMs) in affected families, but their spectrum, lineage distribution, and age at onset remain incompletely characterized. METHODS: We analyzed family history data from 1350 index subjects with familial PC enrolled in the IRFARPC registry (4977 relatives).",
- "summary_source": "excerpt",
+ "summary_ko": "이 연구는 가족성 췌장암(familial pancreatic cancer, PC) 환자 1350명의 가계 데이터를 분석하여 췌장 외 악성종양(extrapancreatic malignancies, EMs)의 스펙트럼과 계통별 분포를 조사했습니다. 전체 환자의 51.3%의 가계에서 최소 한 가지 이상의 췌장 외 암이 발생했으며, 유방암, 대장암, 폐암, 전립선암이 가장 흔했습니다. 유방암은 부계와 모계에서 대칭적으로 나타났고, 자궁-난소암 및 혈액암은 모계 우세를, 폐암은 부계 우세를 보였습니다. 또한 대장암, 자궁-난소암, 혈액암 등은 일반 인구 기준보다 조기 발병 비율이 더 높았습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Extrapancreatic malignancies in familial pancreatic cancer families: lineage-specific patterns from a national registry",
- "title_ko": null,
+ "title_ko": "가족성 췌장암 가계에서의 췌장 외 악성종양: 전국 등록 데이터를 통한 계통별 양상",
  "trial": null,
  "type": "paper"
 }

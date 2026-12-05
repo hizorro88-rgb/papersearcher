@@ -1,0 +1,61 @@
+{
+ "abstract": "BACKGROUND: The role of adjuvant chemotherapy in stage IA (T1N0M0) pancreatic cancer remains unclear. We aimed to evaluate the association between adjuvant chemotherapy and survival in resected stage IA pancreatic cancer, and to determine whether any patient subgroup derives meaningful benefit.\nMETHODS: We conducted a retrospective cohort study using data from the Surveillance, Epidemiology, and End Results (SEER) database to identify patients diagnosed with resected stage IA (T1N0M0) pancreatic adenocarcinoma between 2010 and 2022. Patients who died within 6 months of surgery were excluded. The association between adjuvant chemotherapy and survival was evaluated using multivariable Cox regression, propensity score matching (PSM), and subgroup analyses stratified by age, tumor grade, and T stage. Additionally, a causal forest machine learning model was applied to estimate individual-level treatment effects and to explore potential heterogeneity in treatment benefit.\nRESULTS: Among 727 patients with resected stage IA disease, receipt of adjuvant chemotherapy was not independently associated with cancer-specific survival (CSS) [hazard ratio (HR) 1.09, 95% confidence interval (CI): 0.82-1.44, P=0.55] or overall survival (OS) (HR 1.00, 95% CI: 0.78-1.27, P=0.97). PSM generated 267 well-balanced pairs. Chemotherapy was associated with worse OS (log rank P=0.01) and CSS (P=0.01) after PSM. Subgroup analyses stratified by age, T stage, and tumor grade did not demonstrate a significant survival benefit from adjuvant chemotherapy. A causal forest model revealed a median individual treatment effect of -2.96 months [interquartile range (IQR): -4.05 to 2.33 months], indicating no clinically meaningful benefit for most patients. Cross validation failed to confirm reliable predictive performance.\nCONCLUSIONS: In this cohort, adjuvant chemotherapy was not associated with improved survival in patients with resected stage IA pancreatic cancer. These findings highlight the need for a more individualized approach for patients.",
+ "authors": [
+  "Shi J",
+  "Ni Z",
+  "Huang S",
+  "Li X",
+  "Huang H"
+ ],
+ "categories": [
+  "treatment",
+  "surgery",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-05",
+ "history": [
+  {
+   "date": "2026-12-05",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43135896",
+ "importance": 0.65,
+ "key_points_ko": [
+  "보조항암화학요법은 암특이생존(CSS)과 연관이 없었습니다 (위험비 1.09, P=0.55).",
+  "보조항암화학요법은 전체생존(OS)과도 유의한 연관이 없었습니다 (위험비 1.00, P=0.97).",
+  "성향점수 매칭 후 분석에서는 오히려 항암화학요법을 받은 군에서 전체생존(log rank P=0.01)과 암특이생존(P=0.01)이 더 나쁘게 나타났습니다.",
+  "인과 포레스트 모델의 중간 개인별 치료 효과는 -2.96개월로 나타나 대부분의 환자에게 의미 있는 혜택이 없음을 시사했습니다."
+ ],
+ "last_updated": "2026-12-05",
+ "links": {
+  "doi": "10.21037/gs-2026-0403",
+  "nct": [],
+  "pmcid": "PMC13833298",
+  "pmid": "43135896"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-10-29",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Gland Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43135896/"
+ },
+ "summary_ko": "연구진은 1A기(T1N0M0) 췌관선암(pancreatic ductal adenocarcinoma)으로 수술받은 환자들을 대상으로 보조항암화학요법(adjuvant chemotherapy)과 생존율의 연관성을 평가했습니다. 2010년부터 2022년까지의 SEER 데이터베이스를 이용한 후향적 코호트 연구입니다. 총 727명의 환자 분석 결과, 보조항암화학요법은 암특이생존(CSS)이나 전체생존(OS) 향상과 독립적인 연관성을 보이지 않았습니다. 성향점수 매칭(PSM)과 인과 포레스트(causal forest) 머신러닝 분석에서도 대부분의 환자에게 임상적으로 의미 있는 혜택은 확인되지 않았습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Adjuvant chemotherapy and survival in patients with resected stage IA pancreatic ductal adenocarcinoma: a Surveillance, Epidemiology, and End Results-based retrospective cohort study",
+ "title_ko": "절제된 1A기 췌관선암 환자에서 보조항암화학요법과 생존율: SEER 기반 후향적 코호트 연구",
+ "trial": null,
+ "type": "paper"
+}

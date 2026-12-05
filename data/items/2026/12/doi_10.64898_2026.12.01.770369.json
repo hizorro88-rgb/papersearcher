@@ -1,0 +1,59 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) comprises basal-like and classical tumor subtypes and tumor-promoting (proCAF) and tumor-restraining (restCAF) subtypes of cancer-associated fibroblasts, both of them being prognostic. Each subtype gene list was derived from a single dataset, and its transferability across datasets is compromised by differences in experimental and analysis protocols. Here we curate 15 single-cell and single-nucleus RNA-seq datasets of primary PDAC, comprising 786,736 cells from 174 samples, and analyze each dataset with one workflow. We call tumor and fibroblast subtypes in every dataset, identify the genes that distinguish them, and integrate the per-dataset gene lists into master lists of the 25 most recurrent genes per subtype. In leave-one-out tests, the fibroblast master list is detected more widely and separates proCAF from restCAF better than lists derived from a single dataset, and the tumor master list improves the detection of basal-like cells and the separation of classical cells. Across 151 patients, basal-like tumors are coupled with proCAF-rich stroma, a relationship that the master lists capture and the single-dataset lists do not. This integrated atlas provides a reference for malignant and stromal subtype heterogeneity in PDAC, and the master lists are reusable for scoring tumor and fibroblast subtypes in new single-cell datasets.",
+ "authors": [
+  "Yang YE",
+  "Cui Q",
+  "Luan C",
+  "Joisa C",
+  "Hariharan A",
+  "Peng XL."
+ ],
+ "categories": [
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-05",
+ "history": [
+  {
+   "date": "2026-12-05",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.64898/2026.12.01.770369",
+ "importance": 0.54,
+ "key_points_ko": [
+  "총 174개 샘플의 786,736개 세포를 포함하는 15개의 췌장관선암(PDAC) 단일세포 RNA 시퀀싱 데이터셋을 통합 분석했습니다.",
+  "각 종양 및 섬유아세포 아형별로 가장 재발 빈도가 높은 25개의 마스터 유전자 목록을 도출했습니다.",
+  "바잘형(basal-like) 종양은 종양 촉진성 섬유아세포(proCAF)가 풍부한 기질과 밀접하게 연관되어 있음이 확인되었습니다."
+ ],
+ "last_updated": "2026-12-05",
+ "links": {
+  "doi": "10.64898/2026.12.01.770369",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-04",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "bioRxiv",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1385862"
+ },
+ "summary_ko": "본 연구는 174개의 샘플에서 유래한 786,736개의 세포를 포함하는 15개의 췌장관선암(PDAC) 단일세포 및 단핵구 RNA 시퀀싱(scRNA-seq/snRNA-seq) 데이터를 통합 분석했습니다. 종양 및 암 연관 섬유아세포(cancer-associated fibroblasts, CAFs) 아형을 일관된 작업 흐름으로 분석하여 각 아형별로 가장 반복적으로 나타나는 25개의 마스터 유전자 목록을 도출했습니다. 통합된 마스터 유전자 목록은 단일 데이터셋 기반 목록보다 기질 및 종양 아형을 더 잘 구별하며, 바잘형(basal-like) 종양이 종양 촉진성 섬유아세포(proCAF)가 풍부한 기질과 연관되어 있음을 포착했습니다. 본 연구의 통합 아틀라스는 췌장관선암의 아형 이질성에 대한 표준 참고 자료를 제공합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "An integrated single-cell atlas resolves malignant and stromal subtype heterogeneity in pancreatic ductal adenocarcinoma",
+ "title_ko": "통합 단일세포 아틀라스로 규명한 췌장관선암의 악성 종양 및 기질 아형의 이질성",
+ "trial": null,
+ "type": "preprint"
+}

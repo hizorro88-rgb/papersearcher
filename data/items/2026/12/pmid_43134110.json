@@ -1,0 +1,60 @@
+{
+ "abstract": "Pancreatic cancer is a lethal malignancy with limited therapeutic options and poor prognosis. Although RBBP4, a chromatin-associated scaffold protein, has been implicated in tumorigenesis across multiple cancer types, its function in pancreatic cancer remains unclear. Here, we show that RBBP4 is up-regulated in pancreatic cancer tissues and is associated with poor overall survival. Genetic silencing of RBBP4 suppressed cell proliferation, induced G2 accumulation with impaired G2-to-M transition and a senescence-associated phenotype, and reduced colony formation in multiple pancreatic cancer cell lines. In vivo, RBBP4 knockdown markedly reduced tumor growth in a xenograft mouse model. Transcriptome profiling revealed that RBBP4 regulates a subset of cell cycle-related genes, among which CDC25C, a mitotic phosphatase, was prominently down-regulated. RBBP4 depletion reduced CDC25C expression at both the mRNA and protein levels, and restoration of CDC25C notably rescued the proliferation and cell-cycle defects caused by RBBP4 silencing. These findings define a RBBP4-CDC25C regulatory axis that contributes to the proliferative capacity of pancreatic cancer cells and may inform future therapeutic strategies for this highly lethal malignancy.",
+ "authors": [
+  "Chen Z",
+  "Mai M",
+  "He C",
+  "Wang D",
+  "Li S",
+  "Ouyang J",
+  "Rao J"
+ ],
+ "categories": [
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-05",
+ "history": [
+  {
+   "date": "2026-12-05",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43134110",
+ "importance": 0.64,
+ "key_points_ko": [
+  "RBBP4의 고발현은 췌장암 환자의 불량한 전체 생존기간(OS)과 연관이 있습니다.",
+  "RBBP4 억제 시 세포 증식이 억제되고 G2-M기 세포주기 전이가 차단되었습니다.",
+  "동물 이식 모델(Xenograft)에서 RBBP4 억제가 종양 성장을 크게 감소시켰습니다."
+ ],
+ "last_updated": "2026-12-05",
+ "links": {
+  "doi": "10.1002/cam4.72565",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43134110"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Med",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43134110/"
+ },
+ "summary_ko": "본 연구는 염색질 관련 스캐폴드 단백질인 RBBP4가 췌장암에 미치는 영향을 조사했습니다. RBBP4는 췌장암 조직에서 발현이 증가되어 있으며 불량한 전체 생존기간(OS)과 연관되어 있었습니다. 췌장암 세포 및 동물 이식 모델(Xenograft)에서 RBBP4 발현을 억제한 결과 종양 성장이 현저히 감소했습니다. 이러한 성장은 세포주기 phosphatase인 CDC25C의 발현을 낮춤으로써 G2-M기 세포주기 전이를 저해하는 기전으로 확인되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "RBBP4 Knockdown Impairs Pancreatic Cancer Growth by Inhibiting CDC25C-Mediated G2-to-M Transition",
+ "title_ko": "RBBP4 억제를 통한 CDC25C 매개 G2-M기 전이 저해 및 췌장암 성장 억제",
+ "trial": null,
+ "type": "paper"
+}

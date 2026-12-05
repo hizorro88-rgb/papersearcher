@@ -1,0 +1,61 @@
+{
+ "abstract": "BACKGROUND: As oncologic outcomes after resection of pancreatic ductal adenocarcinoma (PDAC) slowly improve with modern multi-agent adjuvant therapy, deaths unrelated to cancer are claiming a growing share of postoperative mortality. However, no study has separated second-primary malignancy deaths from genuinely non-cancer causes in this population under a competing-risk framework. We decomposed mortality after PDAC resection into pancreatic cancer, second-primary cancer, and non-cancer deaths and examined their determinants across treatment eras.\nMETHODS: We conducted a retrospective cohort study using the Surveillance, Epidemiology, and End Results (SEER) database (2010-2022). We identified 17,672 patients with resected, microscopically confirmed, first-primary PDAC and a documented cause of death. Demographic, tumor and treatment variables were extracted, and follow-up was calculated in months from diagnosis to death or last follow-up. The three mortality outcomes were classified from the SEER cause-specific death recode. Cumulative incidence functions (CIFs) were compared with Gray's test, and Fine-Gray subdistribution hazard models were fitted for the three competing events across treatment eras (2010-2015, 2016-2020, 2021-2022). As an exploratory analysis, a nomogram for non-cancer death was internally validated by 70/30 split sampling with inverse-probability-of-censoring-weighted time-dependent area under the curve (AUC).\nRESULTS: The median age was 67.5 years, 51.4% of patients were male, and 72.6% underwent pancreaticoduodenectomy. During follow-up, 13,153 of 17,672 patients died. Non-cancer causes accounted for 1,162 deaths, representing 8.8% of all deaths. Pancreatic cancer accounted for 11,582 deaths and second primary cancers for 409. The cumulative incidence of non-cancer death was 2.5%, 4.7%, 6.0%, and 8.5% at 1, 3, 5, and 10 years, respectively; the 1-year cumulative incidence was 2.5%, 2.6% and 2.3% across the 2010-2015, 2016-2020 and 2021-2022 eras. Heart disease (22.9%), septicemia (7.9%) and cerebrovascular disease (5.9%) were the leading specific causes. The CIF of pancreatic cancer death fell across eras (5-year, 72.5% to 66.9%; P<0.001), whereas that of non-cancer death rose (5-year, 5.4% to 6.6%; P=0.01). Age ≥80 years [subdistribution hazard ratio (SHR) 2.21, 95% confidence interval (CI): 1.77-2.75; P<0.001], male sex (SHR 1.26, 95% CI: 1.12-1.43; P<0.001), non-Hispanic Black race (SHR 1.36, 95% CI: 1.13-1.65; P=0.001) and low area income (SHR 1.38, 95% CI: 1.12-1.69; P=0.003) independently predicted non-cancer death; tumor-aggressiveness features showed inverse associations (stage IV SHR 0.71; ≥4 positive nodes SHR 0.62). Findings were consistent across 90-day landmark, cause-of-death reclassification, all-histology, complete-case and pandemic-exclusion sensitivity analyses, and when calendar year was modelled continuously.\nCONCLUSIONS: Nearly one in eleven deaths after PDAC resection is now unrelated to cancer, and this fraction is increasing in the modern treatment era. These findings may inform survivorship care after pancreatic surgery, by highlighting cardiovascular risk and infection prevention in older and socioeconomically disadvantaged patients, but they require prospective validation before any change in surveillance or treatment can be recommended.",
+ "authors": [
+  "Hou J",
+  "Wang C"
+ ],
+ "categories": [
+  "surgery",
+  "treatment",
+  "diagnosis",
+  "supportive"
+ ],
+ "entities": [
+  "whipple"
+ ],
+ "evidence": "observational",
+ "first_seen": "2026-12-05",
+ "history": [
+  {
+   "date": "2026-12-05",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43135879",
+ "importance": 0.72,
+ "key_points_ko": [
+  "췌장암 절제 수술을 받은 환자 17,672명 중 전체 사망의 8.8%(1,162명)가 비암성 원인으로 사망했습니다.",
+  "비암성 사망의 누적 발생률은 1년 2.5%, 3년 4.7%, 5년 6.0%, 10년 8.5%였습니다.",
+  "최근 치료 시대로 오면서 췌장암에 의한 5년 사망률은 72.5%에서 66.9%로 감소한 반면, 비암성 사망률은 5.4%에서 6.6%로 증가했습니다.",
+  "가장 흔한 비암성 사망 원인은 심장 질환(22.9%), 패혈증(7.9%), 뇌혈관 질환(5.9%)순이었습니다."
+ ],
+ "last_updated": "2026-12-05",
+ "links": {
+  "doi": "10.21037/gs-2026-0420",
+  "nct": [],
+  "pmcid": "PMC13833288",
+  "pmid": "43135879"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-18",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Gland Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43135879/"
+ },
+ "summary_ko": "2010년부터 2022년까지 췌장관선암(PDAC) 수술을 받은 환자 17,672명을 대상으로 암 이외의 원인으로 인한 사망률과 관련 요인을 분석한 후향적 연구입니다. 전체 사망 환자 13,153명 중 비암성 원인에 의한 사망은 1,162명으로 전체 사망의 8.8%를 차지했습니다. 비암성 사망의 가장 주요한 원인은 심장 질환(22.9%), 패혈증(7.9%), 뇌혈관 질환(5.9%)이었습니다. 80세 이상 고령, 남성, 비히스패닉 흑인, 낮은 지역 소득 수준이 비암성 사망 위험을 높이는 주요 요인으로 확인되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Non-cancer mortality and its associated factors after resection of pancreatic ductal adenocarcinoma: a retrospective cohort study based on the SEER database (2010-2022)",
+ "title_ko": "췌장관선암 수술 후 비암성 사망률 및 관련 요인: SEER 데이터베이스 기반 후향적 코호트 연구(2010-2022)",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,58 @@
+{
+ "abstract": "Pancreatic cancer contains diverse cancer-cell states that complicate treatment selection. We asked whether targeted transcriptomics of glycan-defined PDAC cells would reveal novel and clinically informative subtypes. Spatial profiling of CA19-9-positive regions from 3 tumors with divergent clinical outcomes identified four transcriptional programs: inflammation and tissue remodeling (Cluster 1), proliferation (Cluster 2), antigen presentation and differentiation (Cluster 3), and protein synthesis (Cluster 4). These programs were recovered across 108 Visium sections from 39 patients, 161 patients from The Cancer Genome Atlas, and 37 cell lines with drug-response data. Among 31 tumors with broadly elevated program expression, eight Cluster 1- dominant tumors had poorer survival than the remaining 23. Exploratory drug-response analyses identified cluster-associated sensitivity and resistance patterns, including greater moexipril sensitivity with higher Cluster 1 activity. These findings demonstrate targeted profiling of glycan-defined PDAC populations to uncover cancer-cell-intrinsic therapeutic vulnerabilities, and they reveal CA19-9-associated molecular diversity with program-specific therapeutic candidates.",
+ "authors": [
+  "Goralski T",
+  "Klamer Z",
+  "Gao C",
+  "Fletcher A",
+  "Turner L",
+  "Avequin T",
+  "Becker K",
+  "Shi C"
+ ],
+ "categories": [
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-05",
+ "history": [
+  {
+   "date": "2026-12-05",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43134464",
+ "importance": 0.61,
+ "key_points_ko": [],
+ "last_updated": "2026-12-05",
+ "links": {
+  "doi": "10.64898/2026.11.20.767879",
+  "nct": [],
+  "pmcid": "PMC13826423",
+  "pmid": "43134464"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Preprint"
+ ],
+ "published_at": "2026-11-24",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "bioRxiv",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43134464/"
+ },
+ "summary_ko": "Pancreatic cancer contains diverse cancer-cell states that complicate treatment selection. We asked whether targeted transcriptomics of glycan-defined PDAC cells would reveal novel and clinically informative subtypes.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "CA19-9-associated transcriptional programs in pancreatic ductal adenocarcinoma are linked to survival and drug sensitivity",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

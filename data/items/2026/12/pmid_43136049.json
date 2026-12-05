@@ -1,0 +1,63 @@
+{
+ "abstract": "Following the publication of this paper, an interested reader drew the authors' attention to the fact that it was unexpected that they would have identified the expression of p16 in the PANC‑1 cell line, as shown in Fig. 6 on p. 1947, since it has been shown that this cell line is known to have a homozygous deletion in the CDKN2a gene that encodes the protein [for example, see the paper by Carlos Caldas and colleagues entitled 'Frequent somatic mutations and homozygous deletions of the p16 (MTS1) gene in pancreatic adenocarcinoma'. Nat. Genet. vol. 8.1 (1994): p. 27‑32]. In addition, the DNMT1 blots in Fig. 6 were strikingly similar to data that had already been published in an article in the same journal (Oncology Reports) that featured several of the same authors. The authors have been contacted by the Editorial Office to offer an explanation for the unexpected expression of p16 in the PANC‑1 cell line and the apparent re‑use of the abovementioned western blot data in this paper, and we are awaiting their response. Owing to the fact that the Editorial Office has been made aware of potential issues surrounding the scientific integrity of this paper, we are issuing an Expression of Concern to notify readers of these potential problems while the Editorial Office continues to investigate this matter further. [Oncology Reports 35: 1941‑1949, 2016; DOI: 10.3892/or.2016.4554].",
+ "authors": [
+  "Pan FP",
+  "Zhou HK",
+  "Bu HQ",
+  "Chen ZQ",
+  "Zhang H",
+  "Xu LP",
+  "Tang J",
+  "Yu QJ"
+ ],
+ "categories": [
+  "basic",
+  "drug",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-05",
+ "history": [
+  {
+   "date": "2026-12-05",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43136049",
+ "importance": 0.62,
+ "key_points_ko": [
+  "PANC-1 세포주는 CDKN2a 유전자의 동형접합 결손으로 인해 p16을 발현하지 않는 것으로 알려져 있으나 논문에서는 발현되는 것으로 나타났습니다.",
+  "일부 DNMT1 웨스턴 블롯 데이터가 동일 저자의 이전 논문 데이터와 유사하다는 문제가 제기되었습니다.",
+  "편집실은 저자들에게 해명을 요청하고 조사를 진행하는 동안 우려 표명을 발행했습니다."
+ ],
+ "last_updated": "2026-12-05",
+ "links": {
+  "doi": "10.3892/or.2026.9229",
+  "nct": [],
+  "pmcid": "PMC13831758",
+  "pmid": "43136049"
+ },
+ "pub_types": [
+  "Expression of Concern"
+ ],
+ "published_at": "2026-12-04",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Oncol Rep",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43136049/"
+ },
+ "summary_ko": "본 논문은 에모딘(emodin)이 췌장암 세포주의 종양 억제 유전자 메틸화 해제에 미치는 영향을 다루었습니다. 한 독자가 PANC-1 세포주에서의 p16 발현 결과에 대해 오류 가능성을 제기했습니다. 또한 일부 웨스턴 블롯(Western blot) 데이터가 동일 저자의 이전 논문 데이터와 유사하다는 지적을 받았습니다. 편집실은 이에 대한 저자들의 해명을 기다리며 과학적 진실성에 대한 우려로 우려 표명(Expression of Concern)을 발행했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "[Expression of Concern] Emodin enhances the demethylation by 5‑Aza‑CdR of pancreatic cancer cell tumor‑suppressor genes P16, RASSF1A and ppENK",
+ "title_ko": "에모딘과 췌장암 세포주 억제 유전자 관련 논문에 대한 우려 표명",
+ "trial": null,
+ "type": "paper"
+}

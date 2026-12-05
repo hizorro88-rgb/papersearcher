@@ -13,17 +13,17 @@ search:
 
 | 주제 | 종류 | 항목 수 | 최근 갱신 |
 |---|---|---|---|
-| [daraxonrasib](daraxonrasib.md) | 약물 | 26 | 2026-11-29 |
+| [daraxonrasib](daraxonrasib.md) | 약물 | 28 | 2026-12-05 |
 | [zoldonrasib](zoldonrasib.md) | 약물 | 5 | 2026-11-07 |
 | [elironrasib](elironrasib.md) | 약물 | 1 | 2026-11-02 |
 | [sotorasib](sotorasib.md) | 약물 | 2 | 2026-11-18 |
 | [adagrasib](adagrasib.md) | 약물 | 2 | 2026-11-18 |
 | [olaparib](olaparib.md) | 약물 | 10 | 2026-11-27 |
 | [NALIRIFOX](nalirifox.md) | 요법 | 33 | 2026-11-28 |
-| [FOLFIRINOX](folfirinox.md) | 요법 | 107 | 2026-12-04 |
-| [gemcitabine plus nab-paclitaxel](gem-nabp.md) | 요법 | 151 | 2026-12-03 |
-| [autogene cevumeran](autogene-cevumeran.md) | 약물 | 1 | 2026-12-04 |
+| [FOLFIRINOX](folfirinox.md) | 요법 | 109 | 2026-12-05 |
+| [gemcitabine plus nab-paclitaxel](gem-nabp.md) | 요법 | 152 | 2026-12-05 |
+| [autogene cevumeran](autogene-cevumeran.md) | 약물 | 2 | 2026-12-05 |
 | [zolbetuximab](zolbetuximab.md) | 약물 | 3 | 2026-11-05 |
-| [Whipple](whipple.md) | 시술·수술 | 63 | 2026-12-03 |
+| [Whipple](whipple.md) | 시술·수술 | 65 | 2026-12-05 |
 | [distal pancreatectomy](distal-pancreatectomy.md) | 시술·수술 | 22 | 2026-11-18 |
 | [SBRT](sbrt.md) | 시술·수술 | 35 | 2026-11-26 |

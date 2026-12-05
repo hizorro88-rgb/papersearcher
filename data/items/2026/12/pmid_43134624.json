@@ -1,0 +1,64 @@
+{
+ "abstract": "BACKGROUND: Incidental detection of pancreatic cystic neoplasms (PCNs) is common, but to identify patients with malignant PCNs (high-grade dysplasia or carcinoma) who need invasive testing such as endoscopic ultrasound (EUS) or surgery is challenging. Plasma DNA fragmentomic analysis has recently shown promise for early detection of pancreatic ductal adenocarcinoma (PDAC).\nOBJECTIVE: To evaluate the ability of plasma DNA fragmentomic analysis to differentiate between patients with benign and malignant PCNs.\nDESIGN: We performed whole genome sequencing of pre-treatment plasma DNA from 121 patients with PDAC, 121 age and sex-matched healthy controls, and 99 patients with PCNs referred for EUS (total n=341). After training and validating a plasma DNA fragmentomics machine learning model for PDAC detection, we independently evaluated its performance for detection of malignant PCNs, and compared with circulating glycoproteins.\nRESULTS: Eleven of 99 patients (11%) were diagnosed with malignant PCNs during 24.6 months of clinical follow-up. For PDAC detection, plasma DNA analysis showed area under the receiver operating characteristic curve (AUROC) of 0.97. For malignant PCN detection, plasma DNA analysis showed AUROC of 0.67, while CA19-9, CA125 and CEA showed AUROCs of 0.78, 0.54, and 0.63, respectively. Combined analysis of plasma DNA with glycoproteins showed AUROC of 0.92, demonstrating 91% sensitivity, 99% negative predictive value, 88% specificity and 48% positive predictive value for malignant PCN detection.\nCONCLUSION: Plasma DNA fragmentomics and glycoprotein biomarkers showed complementary performance for detecting malignant PCNs in patients referred for EUS. This approach could improve patient selection for EUS, and warrants further evaluation.",
+ "authors": [
+  "Marcinak CT",
+  "Stephens MD",
+  "Chen J",
+  "Merali N",
+  "McDonald BR",
+  "Dietmann EC",
+  "Nawaz MT",
+  "McGregor SM"
+ ],
+ "categories": [
+  "diagnosis",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-05",
+ "history": [
+  {
+   "date": "2026-12-05",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43134624",
+ "importance": 0.72,
+ "key_points_ko": [
+  "췌관선암(PDAC) 탐지에서 혈장 DNA 분석은 0.97의 AUROC를 보였습니다.",
+  "악성 췌장 낭성 종양(PCN) 탐지에서 혈장 DNA 분석의 AUROC는 0.67이었습니다.",
+  "CA19-9, CA125, CEA의 악성 PCN 탐지 AUROC는 각각 0.78, 0.54, 0.63이었습니다.",
+  "혈장 DNA와 당단백질을 결합한 분석은 민감도 91%, 음성 예측도 99%를 기록했습니다."
+ ],
+ "last_updated": "2026-12-05",
+ "links": {
+  "doi": "10.1101/2024.12.13.24318579",
+  "nct": [],
+  "pmcid": "PMC13826636",
+  "pmid": "43134624"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Preprint"
+ ],
+ "published_at": "2026-11-23",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "medRxiv",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43134624/"
+ },
+ "summary_ko": "이 연구는 췌장 낭성 종양(PCN) 환자에서 악성 종양을 감별하기 위해 혈장 DNA 단편체학(fragmentomic) 분석의 유용성을 평가했습니다. 총 341명의 환자와 대조군을 대상으로 혈장 DNA 차세대 염기서열 분석과 기계학습 모델을 적용했습니다. 췌관선암(PDAC) 탐지에서는 우수한 성능을 보였으나, 악성 췌장 낭성 종양 단독 탐지에서는 수신자 작동 특성 곡선 아래 면적(AUROC)이 0.67이었습니다. 반면 혈장 DNA 분석과 당단백질(glycoprotein) 바이오마커를 결합했을 때는 AUROC 0.92를 기록하며 민감도 91%, 음성 예측도 99%, 특이도 88%, 양성 예측도 48%를 보였습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Plasma DNA fragmentomic analysis for evaluation of patients with pancreatic cystic neoplasms",
+ "title_ko": "췌장 낭성 종양 환자 평가를 위한 혈장 DNA 단편체학 분석",
+ "trial": null,
+ "type": "paper"
+}

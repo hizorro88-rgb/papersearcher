@@ -1,0 +1,63 @@
+{
+ "abstract": "Ferroptosis, an iron-dependent form of regulated cell death, has emerged as a promising therapeutic strategy for pancreatic cancer due to the elevated iron dependency and high oxidative stress of pancreatic cancer cells. However, the therapeutic efficacy of ferroptosis inducers remains limited by insufficient tumor selectivity, poor accumulation, and the intrinsic ferroptosis resistance of pancreatic cancer cells. In this study, we found that suppression of Dickkopf-related protein 1 (DKK1) increased the sensitivity of pancreatic cancer cells to ferroptosis, and further investigated the underlying mechanisms. Our results demonstrated that DKK1 inhibition activated the STAT3-NCOA4 axis to trigger ferritinophagy, raise intracellular free iron, thereby amplifying oxidative damage and facilitating ferroptotic cell death. Given the ferroptosis-sensitizing effect of the DKK1 inhibitor, combining this agent with a ferroptosis inducer yielded synergistically enhanced antitumor effects. To further improve therapeutic efficacy, we developed a fucoidan-modified liposome for the co-delivery of the DKK1 inhibitor Gallocyanine and ferroptosis inducer RSL3 (GR@FLip), which could target pancreatic cancer with high P-selectin expression. GR@FLip was verified to have enhanced tumor accumulation, and remarkably reinforced antitumor activity. Collectively, our findings identify DKK1 as a key regulator of ferroptosis resistance and provide a promising tumor-targeted ferroptosis-based therapeutic strategy for pancreatic cancer.",
+ "authors": [
+  "Yin Z",
+  "Wang D",
+  "Chen S",
+  "Dai P",
+  "Quan Z",
+  "Ji X",
+  "Zhang Z",
+  "Yu L"
+ ],
+ "categories": [
+  "drug",
+  "treatment",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-05",
+ "history": [
+  {
+   "date": "2026-12-05",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43137472",
+ "importance": 0.64,
+ "key_points_ko": [
+  "DKK1 억제는 STAT3-NCOA4 축을 활성화하여 췌장암 세포의 페롭토시스 감수성을 높입니다.",
+  "DKK1 억제제와 페롭토시스 유도제의 병용은 시너지 효과를 내어 강력한 항암 작용을 보였습니다.",
+  "P-셀렉틴(P-selectin)을 표적하는 리포좀 전달체(GR@FLip)를 통해 약물의 종양 축적과 항암 효능을 크게 강화했습니다."
+ ],
+ "last_updated": "2026-12-05",
+ "links": {
+  "doi": "10.1096/fj.202603984R",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43137472"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-15",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "FASEB J",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43137472/"
+ },
+ "summary_ko": "본 연구는 췌장암 세포의 페롭토시스(Ferroptosis, 철분 의존성 세포 사멸) 저항성을 극복하기 위해 DKK1(Dickkopf 관련 단백질 1) 억제의 효과를 분석했습니다. DKK1 억제는 STAT3-NCOA4 축을 활성화하여 세포 내 철분 농도를 높이고 산화 손상을 유발하여 세포 사멸을 촉진했습니다. 또한 DKK1 억제제인 Gallocyanine(갈로시아닌)과 페롭토시스 유도제 RSL3을 동시에 전달하는 표적 리포좀(GR@FLip)을 개발하여 종양 내 약물 축적과 항암 효과를 향상시켰습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Tumor-Targeted DKK1 Inhibition Sensitizes Pancreatic Cancer to Ferroptosis via the JAK2/STAT3/NCOA4 Axis",
+ "title_ko": "DKK1 억제를 통한 JAK2/STAT3/NCOA4 축 기반 췌장암 세포 사멸 민감화 및 표적 치료 전략 연구",
+ "trial": null,
+ "type": "paper"
+}

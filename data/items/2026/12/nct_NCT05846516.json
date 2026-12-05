@@ -20,12 +20,11 @@
  "id": "nct:NCT05846516",
  "importance": 0.81,
  "key_points_ko": [
-  "대상 질환은 췌관선암(Pancreatic Ductal Adenocarcinoma)이며 목표 인원은 59명입니다.",
-  "치료법은 단백질 치료제(ATP150/ATP152/ATP162), 바이러스(VSV-GP154), 그리고 ezabenlimab의 병용 요법입니다.",
-  "연구의 주요 목적은 내성 및 안전성을 확인하기 위한 최고 용량 탐색입니다.",
-  "현재 본 임상시험은 환자 모집이 중단되었습니다."
+  "목표 인원은 총 59명이며 현재 환자 모집이 중단되었습니다.",
+  "암세포를 공격하는 바이러스 및 단백질 치료제와 ezabenlimab의 병용 투여 시 안전성과 내용량을 평가합니다.",
+  "진행성 또는 전이성 췌장암 환자 및 수술 후 보조치료를 마친 환자가 대상에 포함되었습니다."
  ],
- "last_updated": "2026-12-04",
+ "last_updated": "2026-12-05",
  "links": {
   "doi": null,
   "nct": [
@@ -48,17 +47,17 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT05846516"
  },
- "summary_ko": "본 연구는 진행성 췌관선암(Pancreatic Ductal Adenocarcinoma) 성인 환자를 대상으로 면역요법을 테스트하는 임상시험입니다. 암세포를 사멸하고 면역계를 돕는 단백질 치료제(ATP150/ATP152/ATP162) 및 바이러스(VSV-GP154)를 면역관문억제제 계열의 ezabenlimab과 병용하여 투여합니다. 주요 목적은 단독 또는 병용 투여 시 환자가 견딜 수 있는 최고 용량을 찾는 것입니다. 현재 이 연구는 환자 모집이 중단된 상태입니다.",
+ "summary_ko": "이 연구는 진행성 췌장선암(pancreatic ductal adenocarcinoma) 성인 환자를 대상으로 면역요법을 평가하는 1상(phase1) 임상시험입니다. 암세포를 파괴하고 면역계를 돕는 바이러스(VSV-GP154) 및 단백질 치료제(ATP150/ATP152/ATP162)를 면역관문억제제 후보인 ezabenlimab과 병용하여 시험합니다. 연구의 목적은 단독 또는 병용 투여 시 환자가 견딜 수 있는 최고 용량을 찾는 것입니다. 현재 해당 임상시험은 환자 모집이 중단(stopped recruitment)된 상태입니다.",
  "summary_source": "llm",
  "tags": [],
  "title": "A Study to Evaluate ATP150/ATP152/ATP162, VSV-GP154 and Ezabenlimab in Patients With Pancreatic Ductal Adenocarcinoma",
- "title_ko": "진행성 췌장암 환자에서 ATP150/ATP152/ATP162, VSV-GP154 및 ezabenlimab을 평가하는 연구",
+ "title_ko": "진행성 췌장암 환자에서 ATP150/ATP152/ATP162, VSV-GP154 및 ezabenlimab을 평가하는 임상시험",
  "trial": {
   "conditions": [
    "Pancreatic Ductal Adenocarcinoma"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n* 조직학적 또는 세포학적으로 확진된 췌관선암(PDAC)\n* ECOG 수행능력 0 또는 1\n* 표준 전신 항암/방사선치료를 최소 16주간 마치고 부분반응(PR) 또는 안정병변(SD)을 달성한 진행성 또는 전이성 환자, 혹은 R0/R1 절제를 거치고 최소 3개월의 복합 보조항암화학요법을 마친 환자\n* 질병 진행이나 재발의 증거가 없음\n\n제외 기준:\n* 수술 후 회복되지 않은 환자\n* 위장관 폐쇄\n* 지난 3년 이내의 다른 악성 종양 병력\n* 면역치료제(체크포인트 억제제 또는 VSV 기반 제제 포함)의 이전 투여력\n* 면역결핍 진단 및/또는 동종 장기 이식 병력",
+  "eligibility_ko": "선정 기준:\n* 조직학적 또는 세포학적으로 확진된 췌장관선암(PDAC)\n* ECOG 수행능력(ECOG performance status) 0 또는 1\n* 표준 전신 항암화학요법/방사선화학요법을 최소 16주 이상 마치고 부분반응(PR) 또는 안정병변(SD)을 보인 진행성 또는 전이성 질환 환자\n* R0 또는 R1 절제술을 받고 적어도 3개월 이상의 수술 전후 보조 다제항암화학요법을 마친 환자\n* 질병 진행이나 재발의 증거가 없는 환자\n\n제외 기준:\n* 수술 후 회복되지 않은 환자(절제된 췌장암)\n* 위장관 폐쇄(Gastro-intestinal bowel obstruction)\n* 최근 3년 이내 다른 악성 종양 병력\n* 면역관문억제제나 VSV 기반 제제를 포함한 면역치료제 투여 전력이 있는 환자\n* 활동성 자가면역 질환이 있는 환자",
   "eligibility_text": "Key inclusion criteria\n\n* Histologically or cytologically confirmed pancreatic ductal adenocarcinoma (PDAC)\n* ECOG performance status of 0 or 1.\n* Patients with advanced or metastatic disease who completed at least 16 weeks of standard of care systemic chem-/chemoradiotherapy and achieved a partial response or stable disease.\n* Patients who underwent confirmed R0 or R1 resection and completed at least 3 months of combined peri-adjuvant multiagent chemotherapy.\n* No evidence of disease progression or recurrence.\n* Start of study treatment within 12 weeks from the last curative treatment (resected PDAC).\n* Patient must have completed 8-12 cycles of FOLFIRINOX or mFOLFIRINOX either as adjuvant, neoadjuvant, or perioperative (Part C)\n* Life expectancy at least 12 months (resected PDAC), or at least 6 months (advanced/metastatic PDAC).\n* Archival tumor tissue availability for central KRAS analysis and research.\n\nKey exclusion criteria\n\n* Not yet recovered from surgery (resected PDAC).\n* Gastro-intestinal bowel obstruction.\n* Other malignancy within the last 3 years.\n* Prior chemotherapy or targeted small molecule therapy within 14 (locally advanced/metastatic PDAC) or 28 (resected PDAC) days from initiation of study treatment.\n* Prior radiotherapy within 14 days (advanced/metastatic PDAC). No prior radiotherapy. in resected PDAC\n* Prior use of immunotherapeutic agents, including but not limited to checkpoint inhibitors or VSV-based agents.\n* Diagnosis of immunodeficiency, and/or history of allogeneic organ transplant\n* Chronic systemic treatment with steroids or other immunosuppressive medications.\n* Active autoimmune disease requiring systemic treatment within the last 2 years.\n* Chronic or concurrent active infectious disease requiring systemic antibodies, antifungal, or antiviral treatment\n* Major (according to the Investigator's judgment) surgery within 12 weeks from initiation of study treatment\n* Use of Tamoxifen within 1 month prior to start of study treatment",
   "enrollment": 59,
   "has_results": false,
@@ -82,15 +81,15 @@
    "biomarkers_required": [],
    "ecog_max": 1,
    "key_exclusions_ko": [
-    "위장관 폐쇄",
-    "지난 3년 이내의 다른 악성 종양",
-    "면역치료제 투여력",
-    "면역결핍 진단 또는 장기 이식 병력"
+    "최근 3년 이내 다른 암 병력",
+    "면역치료제 투여 전력",
+    "활동성 자가면역 질환",
+    "위장관 폐쇄"
    ],
    "max_prior_lines": null,
    "measurable_required": null,
    "min_prior_lines": null,
-   "notes_ko": "진행성 또는 수술 후 췌관선암 환자를 대상으로 하는 1상 임상시험입니다.",
+   "notes_ko": "진행성 또는 수술 후 절제된 췌장관선암 환자를 위한 1상 임상시험입니다.",
    "prior_excluded": [
     "immunotherapy",
     "radiotherapy"
@@ -99,7 +98,8 @@
    "setting": [
     "metastatic",
     "locally_advanced",
-    "adjuvant"
+    "adjuvant",
+    "neoadjuvant"
    ],
    "source": "llm"
   },

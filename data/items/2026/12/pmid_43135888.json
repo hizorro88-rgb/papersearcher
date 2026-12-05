@@ -1,0 +1,63 @@
+{
+ "abstract": "BACKGROUND: There is still a lack of sufficient prospective clinical evidence regarding whether locally advanced pancreatic cancer (LAPC) patients who gain access to surgery after neoadjuvant therapy (NAT) can achieve surgical safety and long-term oncological benefits comparable to those of borderline resectable pancreatic cancer (BRPC) patients. This study aimed to explore the safety, efficacy and prognostic influencing factors of surgical treatment for BRPC and LAPC patients after NAT.\nMETHODS: This prospective cohort study included consecutive patients with pancreatic ductal adenocarcinoma classified as LAPC or BRPC before NAT who underwent curative-intent surgery between July 9, 2018, and March 9, 2026. Perioperative outcomes, pathological findings, recurrence-free survival (RFS), and overall survival (OS) were compared. Cox proportional hazards regression was used to identify factors associated with post-surgical OS.\nRESULTS: There were 71 patients included, comprising 32 with LAPC and 39 with BRPC. Patients with LAPC received more neoadjuvant chemotherapy cycles (median 5 vs. 4, P=0.01). R0 resection was more frequent in LAPC than in BRPC (62.5% vs. 94.9%, P=0.002). Despite greater operative complexity, no significant differences were observed in major postoperative morbidity, clinically relevant postoperative pancreatic fistula, reoperation, or 90-day mortality. Median RFS was 10 months in both groups (P=0.53). Median OS from diagnosis was 34 months for LAPC and 28 months for BRPC (P=0.39), and median post-surgical OS was 27 and 22 months, respectively (P=0.37). Multivariable Cox analysis demonstrated that female sex [hazard ratio (HR), 0.456; 95% confidence interval (CI): 0.233-0.893; P=0.02] and completion of ≥6 cycles of total perioperative chemotherapy (HR, 0.113, 95% CI: 0.053-0.241; P<0.001) were associated with improved post-surgical OS in multivariable analysis; however, subgroup analyses by sex and chemotherapy cycles were exploratory and not adjusted for multiple comparisons.\nCONCLUSIONS: Carefully selected LAPC patients who undergo surgical resection after NAT can achieve survival outcomes comparable to those of BRPC patients, with acceptable postoperative safety. Sufficient perioperative chemotherapy (≥6 cycles) and female sex are associated with improved long-term survival in exploratory analyses and warrant validation in larger, prespecified studies.",
+ "authors": [
+  "Zhang J",
+  "Meng L",
+  "Cai H",
+  "Zhang M",
+  "Li Y",
+  "Xu J",
+  "Cai Y",
+  "Peng B"
+ ],
+ "categories": [
+  "treatment",
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-05",
+ "history": [
+  {
+   "date": "2026-12-05",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43135888",
+ "importance": 0.65,
+ "key_points_ko": [
+  "총 71명의 환자(국소진행성 췌장암 32명, 경계성 절제 가능 췌장암 39명)가 연구에 참여했습니다.",
+  "무진행 생존기간(RFS) 중앙값은 두 그룹 모두 10개월이었습니다 (P=0.53).",
+  "진단 후 전체 생존기간(OS) 중앙값은 국소진행성 췌장암 34개월, 경계성 절제 가능 췌장암 28개월이었습니다 (P=0.39).",
+  "총 6주기 이상의 주위 항암화학요법 완료(위험비 0.113)와 여성 성별(위험비 0.456)은 수술 후 전체 생존기간 향상과 관련이 있었습니다."
+ ],
+ "last_updated": "2026-12-05",
+ "links": {
+  "doi": "10.21037/gs-2026-0504",
+  "nct": [],
+  "pmcid": "PMC13833294",
+  "pmid": "43135888"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-10-30",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Gland Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43135888/"
+ },
+ "summary_ko": "이 전향적 코호트 연구는 선행치료(NAT) 후 근치적 수술을 받은 국소진행성 췌장암(LAPC) 환자와 경계성 절제 가능 췌장암(BRPC) 환자의 수술 안전성과 장기 생존율을 비교했습니다. 총 71명의 환자(LAPC 32명, BRPC 39명)가 포함되었습니다. 두 그룹 간 수술 후 합병증, 무재발 생존기간(RFS), 전체 생존기간(OS)에서 유의미한 차이가 없었습니다. 다변량 분석 결과, 여성 성별과 총 6주기 이상의 주위 항암화학요법 완료가 수술 후 전체 생존기간 향상과 연관이 있었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Perioperative outcomes and long-term survival of patients with borderline/locally advanced pancreatic cancer undergoing surgical treatment after neoadjuvant therapy: a prospective cohort study",
+ "title_ko": "선행치료 후 수술을 받은 경계성 및 국소진행성 췌장암 환자의 수술 후 결과 및 장기 생존: 전향적 코호트 연구",
+ "trial": null,
+ "type": "paper"
+}

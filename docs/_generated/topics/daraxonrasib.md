@@ -27,14 +27,45 @@ search:
 | [췌장암 환자에서 daraxonrasib(다락소나십) 유발 피부 독성에 대한 ivermectin(이베르멕틴) 병용 표준 예방…](../trials/NCT07895498.md) | 2상 | 모집 중 | - |
 | [전이성 KRAS G12D 변이 췌장암 1차 치료로서 zoldonrasib(RMC-9805) + daraxonrasib(RMC…](../trials/NCT07805954.md) | 3상 | 모집 중 | - |
 | [진행성 췌장암 환자를 위한 SNV1521과 RAS 억제제 병용요법의 최초 인체 대상 임상시험](../trials/NCT07756281.md) | 1상 | 모집 중 | - |
-| [전이성 췌장관선암 환자의 1차 치료로서 daraxonrasib 단독요법 및 GnP 병용요법에 대한 3상 임상시험](../trials/NCT07491445.md) | 3상 | 모집 중 | 6 |
+| [전이성 췌장암 환자의 1차 치료로서 daraxonrasib 단독요법 또는 daraxonrasib + GnP 병용요법 연구](../trials/NCT07491445.md) | 3상 | 모집 중 | 6 |
 | [진행성 KRAS G12V 변이 고형암 환자를 위한 RMC-5127 연구](../trials/NCT07349537.md) | 1상 | 모집 중 | - |
 | [수술을 받은 췌장관선암(PDAC) 환자를 대상으로 한 daraxonrasib(다락소나십, RMC-6236) 연구](../trials/NCT07252232.md) | 3상 | 모집 중 | 4 |
 | [췌장암 및 비소세포폐암 환자에서 TNG462 병용 투여의 안전성, 내인성, 약동학 및 유효성을 평가하기 위한 임상시험](../trials/NCT06922591.md) | 1상/2상 | 모집 중 | - |
 | [특정 RAS 변이가 있는 진행성 고형암 환자를 대상으로 한 RMC-6236 연구](../trials/NCT05379985.md) | 1상/2상 | 모집 중 | - |
 
-## 타임라인 (17)
+## 타임라인 (19)
 
+<a id="doi-10.64898-2026.12.02.770736"></a>
+#### [세포 형태는 췌장암 세포에서 RAS 억제 후 세포사멸 감수성을 예측합니다](https://europepmc.org/article/PPR/PPR1385957)
+<small>Cell morphology predicts sensitivity to apoptosis following RAS inhibition in pancreatic cancer cells</small>
+
+`프리프린트` `전임상` `기초연구` `신약·치료제` `치료 전반` · 2026-12-04 · Europe PMC (preprint) · bioRxiv · 중요도 0.54
+
+이 연구는 췌장관선암(PDAC) 세포에서 RAS 억제제 투여 후 세포운명 결정 메커니즘을 단일 세포 수준에서 분석했습니다. 연구진은 자동화된 형태학적 표현형 분석을 통해 돌연변이 특이적 KRAS 억제제나 범-RAS(pan-RAS) 타겟 약물인 daraxonrasib(다락소나십)에 반응하여 세포사멸(apoptosis)을 겪을 가능성이 높은 세포 하위 집단을 확인했습니다. 형태 조작 실험 결과 세포 형태와 수축성이 RAS 억제제 반응에 직접적인 영향을 미치는 것으로 나타났습니다. 이번 연구 결과는 세포 형태와 수축성 마커가 췌장암에서 RAS 억제제에 대한 내성을 예측할 잠재력이 있음을 보여줍니다.
+
+- 세포사멸에 민감한 세포는 더 둥근 모양을 보이며 낮은 부착성과 높은 액토미오신 수축성(acto-myosin contractility)을 나타냈습니다.
+- 수축성을 억제하고 세포 퍼짐을 촉진하면 RAS 억제 후 세포사멸이 감소했습니다.
+- 낮은 부착 조건이나 3D 환경에서 세포를 배양하여 둥근 형태를 유도하면 세포가 민감해졌습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1385957) · [DOI](https://doi.org/10.64898/2026.12.02.770736) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.02.770736)</small>
+
+---
+<a id="doi-10.64898-2026.12.03.770744"></a>
+#### [PANCprofiler: 췌장암의 종양 세포 이질성 및 치료 취약성 규명을 위한 전사적 프레임워크](https://europepmc.org/article/PPR/PPR1385883)
+<small>PANCprofiler: a transcriptional framework for resolving tumour-cell heterogeneity and therapeutic vulnerabilities in pancreatic cancer</small>
+
+`프리프린트` `전임상` `기초연구` `신약·치료제` `치료 전반` · 2026-12-04 · Europe PMC (preprint) · bioRxiv · 중요도 0.52
+
+연구진은 41개의 환자 체외유래 췌관선암(PDAC) 배양 세포에 대한 단일세포 RNA 시퀀싱(single-cell RNA sequencing)을 활용하여 PANCprofiler라는 전사적 프레임워크를 개발했습니다. 이 프레임워크는 28개의 반복적인 종양 세포 프로그램과 4가지 종양 세포 거시상태(Classical, Squamoid, Squamous, EMT-like)를 규명했습니다. 이 거시상태들은 환자마다 다르게 나타났으며 임상적 결과와 연관성을 보였습니다. 치료는 Squamoid 비율을 줄이고 EMT-like 비율을 높이는 것과 연관되었습니다. 약물 유도 경로 분석을 통해 ATF3가 약물 반응의 조절 후보 물질로 확인되었습니다.
+
+- 41개의 환자 체외유래 췌관선암(PDAC) 배양 세포를 단일세포 RNA 시퀀싱(single-cell RNA sequencing)하여 PANCprofiler를 개발했습니다.
+- Classical 상태는 가장 유리한 예후를, Squamous 상태는 가장 불리한 예후를 보였습니다.
+- 치료 후 Squamoid 세포 비율은 감소하고 EMT-like 세포 비율은 증가했습니다.
+- ATF3의 약물학적 유도는 표준 치료 항암제의 세포독성 반응을 감소시키고 daraxonrasib(다락소나십)의 세포독성 반응은 강화했습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1385883) · [DOI](https://doi.org/10.64898/2026.12.03.770744) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.03.770744)</small>
+
+---
 <a id="pmid-43103954"></a>
 #### [다락소나십(daraxonrasib, Rasonque): 췌장암을 위한 다중 선택적 RAS(ON) 억제제](https://pubmed.ncbi.nlm.nih.gov/43103954/)
 <small>Daraxonrasib (Rasonque): a multi-selective RAS(ON) inhibitor for pancreatic cancer</small>

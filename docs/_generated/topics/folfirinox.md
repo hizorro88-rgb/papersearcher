@@ -17,7 +17,7 @@ search:
 - 종류: 요법
 - 별칭: FOLFIRINOX, mFOLFIRINOX, 폴피리녹스
 
-## 관련 임상시험 (79)
+## 관련 임상시험 (80)
 
 | 시험 | 단계 | 상태 | 국내 |
 |---|---|---|---|
@@ -30,7 +30,7 @@ search:
 | [KRAS G12D 변이 진행성 또는 전이성 췌장암 및 대장암 환자에서 GDC-7035의 안전성과 활성을 평가하는 임상시험](../trials/NCT07859085.md) | 1상 | 모집 예정 | - |
 | [진행성 및 전이성 췌장암에서 변형 FOLFIRINOX와 펜타미딘 병용 임상 1상](../trials/NCT07829185.md) | 1상 | 모집 중 | - |
 | [전이성 및 국소 진행성 췌장암 환자를 위한 아부토메티닙/데파티닙 및 mFOLFIRINOX 병용 요법 제1/2상 임상시험](../trials/NCT07824960.md) | 1상/2상 | 모집 예정 | - |
-| [수술 가능 및 경계성 수술 가능 췌장암 환자를 위한 SMAD4 유전자 맞춤형 선행보조 항암치료 2상 임상시험(SMART-PA…](../trials/NCT07748611.md) | 2상 | 모집 중 | - |
+| [수술 가능 및 경계성 수술 가능 췌관선암 환자를 위한 SMAD4 맞춤형 선행 치료 임상시험 (SMART-PANC)](../trials/NCT07748611.md) | 2상 | 모집 중 | - |
 | [전이성 췌장관선암 2차 치료로서 serplulimab, bevacizumab, FOLFIRINOX 또는 NALIRIFOX 병…](../trials/NCT07733050.md) | 2상 | 모집 예정 | - |
 | [KRAS 변이 췌장암 환자를 대상으로 티스렐리주맙 병용 여부에 따른 ELI-002 7P 및 mFOLFIRINOX 치료의 안전…](../trials/NCT07671339.md) | 1상 | 모집 중 | - |
 | [경계성 수술 가능 췌관선암 환자를 위한 유전자 서명 기반 맞춤형 선행 항암화학요법 임상시험](../trials/NCT07616362.md) | 2상 | 모집 중 | - |
@@ -50,7 +50,7 @@ search:
 | [수술 가능 및 경계성 절제 가능 췌장암에서 mFOLFIRINOX 선행화학요법 후 종양 병기에 맞춘 위험도 적응 수술 후 보조…](../trials/NCT07044453.md) | 2상/3상 | 모집 중 | - |
 | [경계성 절제 가능 췌장암 환자에서 GnP와 mFOLFIRINOX 교대 선행화학요법 2상 임상시험](../trials/NCT07043270.md) | 2상 | 모집 중 | - |
 | [수술 전 ASP2138 투여 및 수술 후 보조 항암화학요법을 평가하는 췌관선암 환자 대상 1상 임상시험](../trials/NCT07024615.md) | 1상 | 모집 중 | - |
-| [체중 감소 및 피로를 동반한 전이성 췌장암 환자를 대상으로 폰세그로맙(ponsegromab)을 평가하는 임상시험](../trials/NCT06989437.md) | 2상/3상 | 모집 중 | 10 |
+| [전이성 췌장암 및 악액질 환자 대상 폰세그로맙(ponsegromab)의 효과와 안전성을 평가하는 2상/3상 임상시험](../trials/NCT06989437.md) | 2상/3상 | 모집 중 | 10 |
 | [치료 전이가 없는 전이성 췌장암 환자에서 NC410 및 FOLFIRINOX와 Nivolumab(± Ipilimumab) 병용…](../trials/NCT06941857.md) | 2상 | 모집 중 | - |
 | [췌장암 및 비소세포폐암 환자에서 TNG462 병용 투여의 안전성, 내인성, 약동학 및 유효성을 평가하기 위한 임상시험](../trials/NCT06922591.md) | 1상/2상 | 모집 중 | - |
 | [수술로 절제된 췌관선암 환자에서 mRNA 백신 AK154 단독 또는 AK104/AK112 병용 및 순차적 mFOLFIRINO…](../trials/NCT06913218.md) | 1상 | 모집 예정 | - |
@@ -76,6 +76,7 @@ search:
 | [PLATINUM 임상시험: BRCA1/2 또는 PALB2 변이 전이성 췌장암의 2차 치료를 위한 항암화학요법 최적화](../trials/NCT06115499.md) | 2상/3상 | 진행 중(모집 종료) | - |
 | [진행성 췌장암 환자에서 OT-101과 mFOLFIRINOX 병용요법을 평가하는 임상시험](../trials/NCT06079346.md) | 2상/3상 | 모집 중 | - |
 | [국소 췌장관선암 환자에서 수술 전 면역항암제와 방사선 치료 병용 임상시험](../trials/NCT06048484.md) | 2상 | 모집 중 | - |
+| [수술 후 췌장암 환자 대상 autogene cevumeran, 아테졸리주맙, mFOLFIRINOX 병용 보조요법 2상 임상시험](../trials/NCT05968326.md) | 2상 | 진행 중(모집 종료) | 5 |
 | [경계성 절제 가능 및 국소 진행성 췌장암 환자에서 화학요법과 병용한 zimberelimab 및 quemliclustat 임상…](../trials/NCT05688215.md) | 1상/2상 | 모집 중 | - |
 | [진행성 또는 전이성 고형암 환자에서 IMM-1-104의 제1/2a상 연구](../trials/NCT05585320.md) | 1상/2상 | 진행 중(모집 종료) | - |
 | [수술 가능 췌장암 환자에서 수술 전후 mFOLFIRINOX 치료 비교를 위한 3상 임상시험(NeoFOL-R)](../trials/NCT05529940.md) | 3상 | 모집 중 | 2 |
@@ -95,14 +96,29 @@ search:
 | [진행성 췌장암 1차 치료에서 펨브롤리주맙(pembrolizumab)과 항암화학요법 병용 임상시험](../trials/NCT04447092.md) | 2상 | 진행 중(모집 종료) | 1 |
 | [진행성 췌장암 환자에서 NaliCap(리포조말 리리노테칸/카페시타빈) 대 NAPOLI(리포조말 이리노테칸/5-FU/LV) 비…](../trials/NCT04371224.md) | 2상 | 진행 중(모집 종료) | 2 |
 | [위장관·췌장 및 원발부위 불명의 전이성 3등급 저분화 신경내분비암종 환자를 대상으로 한 항암화학요법 2상 임상시험](../trials/NCT04325425.md) | 2상 | 모집 중 | - |
-| [수술 가능한 췌장암 환자를 위한 개인 맞춤형 종양 백신(PCV)과 PD-L1 차단제 연구](../trials/NCT04161755.md) | 1상 | 진행 중(모집 종료) | - |
+| [수술 가능한 췌장암 환자에서 개인 맞춤형 종양 백신(PCV)과 PD-L1 억제제 연구](../trials/NCT04161755.md) | 1상 | 진행 중(모집 종료) | - |
 | [수술 가능한 췌장암 환자를 대상으로 한 FOLFIRINOX 병용 digoxin 임상 2상 시험](../trials/NCT04141995.md) | 2상 | 조기 종료 | - |
 | [중국 췌장암 환자에서 수술 후 보조 항암화학요법으로서의 mFOLFIRINOX](../trials/NCT04084496.md) | 2상 | 모집 중 | - |
 | [진행성 췌장선암 치료에서 항암화학요법과 비가역적 전기천공법(IRE)](../trials/NCT03484299.md) | 1상 | 모집 중 | - |
-| [경계성 절제 가능 췌장암에서 방사선치료 또는 화학방사선치료와 병용한 수술 전 선행치료용 CAN-2409](../trials/NCT02446093.md) | 2상 | 완료 | - |
+| [경계성 절제 가능 췌장암 환자에서 방사선치료와 병용한 수술 전 선행치료로서 CAN-2409의 2상 임상시험](../trials/NCT02446093.md) | 2상 | 완료 | - |
 
-## 타임라인 (28)
+## 타임라인 (29)
 
+<a id="pmid-43132861"></a>
+#### [수술 불가능한 췌장암에서 반응 깊이와 조기 종양 축소의 전체 생존기간 상관관계: 다기관 관찰 NAPOLEON-1/2 연구](https://pubmed.ncbi.nlm.nih.gov/43132861/)
+<small>Depth of response and early tumor shrinkage correlate with overall survival in unresectable pancreatic cancer: the multicenter observational NAPOLEON-1/2 study</small>
+
+`논문` `관찰연구` `치료 전반` `수술` · 2026-12-04 · PubMed · Br J Cancer · 중요도 0.69
+
+수술 불가능한 췌장암 환자를 대상으로 치료 후 반응 깊이(DpR)와 조기 종양 축소(ETS)가 전체 생존기간(OS)과 연관이 있는지 평가한 다기관 관찰 연구입니다. 1차 치료를 받은 환자 292명과 2차 치료를 받은 환자 88명의 데이터를 분석했습니다. 분석 결과 반응 깊이가 깊고 초기 종양 축소가 20% 이상 일어난 환자군에서 생존기간이 유의하게 길었습니다. 이는 반응 깊이와 조기 종양 축소가 수술 불가능한 췌장암의 예후를 예측하는 주요 지표가 될 수 있음을 보여줍니다.
+
+- 1차 치료 코호트에서 반응 깊이가 가장 높은 그룹 C의 중앙 전체 생존기간(mOS)은 17.2개월로, 가장 낮은 그룹 A(8.8개월) 대비 사망 위험이 유의하게 낮았습니다(위험비 0.31, p<0.01).
+- 1차 치료 시 20% 이상의 조기 종양 축소(ETS)를 달성한 환자군은 생존기간이 유의하게 연장되었습니다(위험비 0.47, p<0.01).
+- 2차 치료 코호트에서도 반응 깊이가 높은 그룹 C의 중앙 전체 생존기간은 10.9개월로 그룹 A(4.6개월)보다 길었습니다(위험비 0.33, p<0.01).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43132861/) · [DOI](https://doi.org/10.1038/s41416-026-03668-8) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43132861)</small>
+
+---
 <a id="pmid-43084910"></a>
 #### [쇠약한 진행성 췌장암 환자를 위한 긴급 통합 지지요법 프로그램: 전향적 GERCOR ARCAD 연구](https://pubmed.ncbi.nlm.nih.gov/43084910/)
 <small>Emergency Integrative Supportive Care Program for Frail Patients With Advanced Pancreatic Cancer: A Prospective GERCOR ARCAD Study</small>

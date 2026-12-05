@@ -1,0 +1,112 @@
+{
+ "abstract": "Pancreatic radiofrequency ablation (RFA) could therefore be an alternative to the monitoring of pancreatic neuroendocrine tumors (PNETs) and more particularly nonfunctioning PNETs (NF-PNETs), which is costly and anxiety-inducing for patients. To date, only a few small studies have evaluated this treatment and the results are encouraging. It appears necessary to consider a large-scale study to ensure the efficacy and low morbidity of pancreatic RFA applied to PNETs.\n\nThe primary objective of the study is to evaluate the efficacy of radiofrequency treatment of grade 1 NF-PNETS with a size less than or equal to 2cm.\n\nPatients meeting the selection criteria will be included in the study after signing the consent. They will benefit from a RFA treatment consisting of 1 to 3 sessions depending on their response to the treatment. Patients will then be followed for 5 years in order to evaluate their response to treatment, their clinical evolution, their quality of life and any complications.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "treatment",
+  "diagnosis",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-05",
+ "history": [
+  {
+   "date": "2026-12-05",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT04520932",
+ "importance": 0.64,
+ "key_points_ko": [
+  "목표 연구 대상 인원은 82명입니다.",
+  "1등급 비기능성 췌장 신경내분비종양(NF-PNET) 크기 2cm 이하인 환자가 대상입니다.",
+  "치료 후 5년 동안 반응, 임상 경과, 삶의 질, 합병증을 평가합니다."
+ ],
+ "last_updated": "2026-12-05",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT04520932"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:NA"
+ ],
+ "published_at": "2020-08-20",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Institut Paoli-Calmettes",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT04520932"
+ },
+ "summary_ko": "본 연구는 췌장 신경내분비종양(PNET) 환자를 대상으로 고주파 절제술(RFA)의 효능과 안전성을 평가하기 위한 임상시험입니다. 대상은 크기가 2cm 이하인 1등급 비기능성 췌장 신경내분비종양 환자 82명입니다. 환자들은 치료 반응에 따라 1회에서 3회의 고주파 절제술(RFA) 치료를 받게 됩니다. 이후 치료에 대한 반응, 임상적 경과, 삶의 질, 합병증을 평가하기 위해 5년 동안 추적 관찰을 진행합니다.",
+ "summary_source": "llm",
+ "tags": [
+  "Radio Frequency treatment",
+  "Echoendoscopy",
+  "Ablation",
+  "Efficacy",
+  "신경내분비종양"
+ ],
+ "title": "Pancreatic Radiofrequency Under High Echo-endoscopy in the Management of Pancreatic Neuroendocrine Tumors",
+ "title_ko": "고초음파 내시경을 이용한 췌장 고주파 절제술의 췌장 신경내분비종양 관리 효과 연구",
+ "trial": {
+  "conditions": [
+   "Neuroendocrine Tumor of Pancreas (Disorder)",
+   "Neuroendocrine Tumor Grade 1"
+  ],
+  "contacts": [],
+  "eligibility_ko": "선정 기준:\n- MRI 또는 MRI 금기 시 CT 스캔에서 확인된 2cm 미만의 췌장 종대\n- 고초음파 내시경(HEE) 하 생검을 통해 Ki67 < 3%로 진단된 신경내분비종양\n- 비분비성 병변\n- 균일한 고초음파 내시경(HEE) 조영 섭취\n- 췌장 종괴에 대한 양전자 방출 단층촬영(PET) FDG 결합 없음\n- 6개월 모니터링 시 전통적 영상에서 20mm 미만의 병변\n- 18세 이상 80세 이하의 연령\n- 세계보건기구(WHO) 수행능력 [0-1]의 양호한 전신 상태\n- 참여 동의서 서명\n- 건강보험 제도 가입자 또는 수급자\n\n제외 기준:\n- 임신 중이거나 임신 가능성이 있는 자(효과적인 피임법 없음) 또는 수유 중인 자\n- 응급 상황에 처한 자, 자유를 박탈당한 자, 후견인의 관리 하에 있는 자\n- 기대 여명 1년 미만\n- 심각한 지혈 장애\n- 췌관 및/또는 담관 확장\n- 췌관 및/또는 담관에 인접한 것으로 간주되는 병변\n- 림프절 전이 및/또는 전이성 질환\n- 진행 중이거나 치료 중인 다른 악성 병변으로 관리받고 있는 환자",
+  "eligibility_text": "Inclusion Criteria:\n\n* Pancreatic mass of less than 2cm on MRI, or CT scan if contraindicated by MRI;\n* Diagnosis of neuroendocrine tumor on biopsy under high echo-endoscopy (HEE) with Ki67\\<3%,\n* Non-secretory lesion.\n* Homogeneous HEE contrast taking;\n* No positron emission tomography (PET) FDG binding to the pancreatic mass;\n* Lesion \\<20mm on conventional imaging at 6 months monitoring;\n* Age 18 to 80 years inclusive;\n* Patient in good general condition, World Health Organization \\[0-1\\];\n* Signed consent to participate;\n* Affiliation to healthcare insurance system or beneficiary of this regimen.\n\nExclusion Criteria:\n\n* Pregnant or likely to become pregnant (without effective contraception) or breastfeeding ;\n* A person in an emergency situation or deprived of liberty or placed under the authority of a tutor.\n* Life expectancy \\< 1 year;\n* Severe hemostasis disorders;\n* Pancreatic and/or biliary ductal dilation;\n* Lesion considered to be adjacent to the pancreatic duct and/or bile duct;\n* Node extension and/or metastatic disease;\n* Patient being managed for another malignant lesion which is progressive or under treatment.",
+  "enrollment": 82,
+  "has_results": false,
+  "interventions": [
+   "Radiofrequency ablation"
+  ],
+  "last_update_posted": "2026-12-04",
+  "location_countries": [
+   "France"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [],
+   "ecog_max": 1,
+   "key_exclusions_ko": [
+    "임신 중이거나 수유 중인 환자",
+    "기대 여명 1년 미만",
+    "췌관 또는 담관 확장 및 인접 병변",
+    "림프절 전이 또는 전이성 질환",
+    "다른 진행성 악성 종양 치료 중인 환자"
+   ],
+   "max_prior_lines": null,
+   "measurable_required": true,
+   "min_prior_lines": null,
+   "notes_ko": "2cm 이하의 1등급 비기능성 췌장 신경내분비종양 환자",
+   "prior_excluded": [],
+   "prior_required": [],
+   "setting": [],
+   "source": "llm"
+  },
+  "max_age": "80 Years",
+  "min_age": "18 Years",
+  "n_locations": 1,
+  "nct_id": "NCT04520932",
+  "phase": "NA",
+  "primary_completion_date": "2027-04",
+  "sex": "ALL",
+  "sponsor": "Institut Paoli-Calmettes",
+  "start_date": "2021-03-30",
+  "status": "ACTIVE_NOT_RECRUITING",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

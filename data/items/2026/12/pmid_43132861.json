@@ -1,0 +1,65 @@
+{
+ "abstract": "BACKGROUND: Depth of response (DpR) and early tumour shrinkage (ETS) are established predictors of overall survival (OS) in patients with some types of cancer; however, data for unresectable pancreatic cancer (urPC) are limited.\nMETHODS: Patients with measurable urPC who received gemcitabine/nab-paclitaxel or FOLFIRINOX as first-line chemotherapy (cohort 1, n = 292) and nanoliposomal irinotecan, fluorouracil, and folinic acid as second-line chemotherapy (cohort 2, n = 88) were divided according to whether their DpR was in the lower tertile (group A, n = 29), middle tertile (group B, n = 29), or upper tertile (group C, n = 30). ETS was defined as a ≥20% reduction between the start of treatment and the first evaluation.\nRESULTS: In cohort 1, median OS was significantly longer in group C (n = 98, 17.2 months) and group B (n = 97, 11.5 months) than in group A (n = 97, 8.8 months) (hazard ratio [HR] 0.31, 95% confidence interval [CI] 0.22-0.44, p < 0.01 and HR 0.60, CI 0.44-0.82, p < 0.01, respectively). Median OS was also significantly longer in the group that achieved ETS (HR 0.47, 95% CI 0.36-0.62, p < 0.01). In cohort 2, median OS was significantly longer in group C than in group A (10.9 months vs. 4.6 months, HR 0.33, 95% CI 0.17-0.65, p <0.01).\nCONCLUSIONS: These findings suggest that DpR and ETS may be associated with OS in patients with urPC.",
+ "authors": [
+  "Nio K",
+  "Kuroki E",
+  "Shimokawa M",
+  "Otsuka T",
+  "Shimokawa H",
+  "Shibuki T",
+  "Nakazawa J",
+  "Arima S"
+ ],
+ "categories": [
+  "treatment",
+  "surgery"
+ ],
+ "entities": [
+  "folfirinox",
+  "gem-nabp"
+ ],
+ "evidence": "observational",
+ "first_seen": "2026-12-05",
+ "history": [
+  {
+   "date": "2026-12-05",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43132861",
+ "importance": 0.69,
+ "key_points_ko": [
+  "1차 치료 코호트에서 반응 깊이가 가장 높은 그룹 C의 중앙 전체 생존기간(mOS)은 17.2개월로, 가장 낮은 그룹 A(8.8개월) 대비 사망 위험이 유의하게 낮았습니다(위험비 0.31, p<0.01).",
+  "1차 치료 시 20% 이상의 조기 종양 축소(ETS)를 달성한 환자군은 생존기간이 유의하게 연장되었습니다(위험비 0.47, p<0.01).",
+  "2차 치료 코호트에서도 반응 깊이가 높은 그룹 C의 중앙 전체 생존기간은 10.9개월로 그룹 A(4.6개월)보다 길었습니다(위험비 0.33, p<0.01)."
+ ],
+ "last_updated": "2026-12-05",
+ "links": {
+  "doi": "10.1038/s41416-026-03668-8",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43132861"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-04",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Br J Cancer",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43132861/"
+ },
+ "summary_ko": "수술 불가능한 췌장암 환자를 대상으로 치료 후 반응 깊이(DpR)와 조기 종양 축소(ETS)가 전체 생존기간(OS)과 연관이 있는지 평가한 다기관 관찰 연구입니다. 1차 치료를 받은 환자 292명과 2차 치료를 받은 환자 88명의 데이터를 분석했습니다. 분석 결과 반응 깊이가 깊고 초기 종양 축소가 20% 이상 일어난 환자군에서 생존기간이 유의하게 길었습니다. 이는 반응 깊이와 조기 종양 축소가 수술 불가능한 췌장암의 예후를 예측하는 주요 지표가 될 수 있음을 보여줍니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Depth of response and early tumor shrinkage correlate with overall survival in unresectable pancreatic cancer: the multicenter observational NAPOLEON-1/2 study",
+ "title_ko": "수술 불가능한 췌장암에서 반응 깊이와 조기 종양 축소의 전체 생존기간 상관관계: 다기관 관찰 NAPOLEON-1/2 연구",
+ "trial": null,
+ "type": "paper"
+}

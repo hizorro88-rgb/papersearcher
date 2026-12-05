@@ -1,0 +1,58 @@
+{
+ "abstract": "A 69-year-old woman without significant history presented for subacute dysphagia, with initial workup suggesting type II achalasia. Despite peroral endoscopic myotomy and injection of botulinum toxin, her symptoms did not improve. Cross-sectional imaging confirmed a diagnosis of pseudoachalasia from an infiltrative pancreatic tail mass, compressing the posterior gastric wall. To our knowledge, this is the first report of extrinsic compression from a pancreatic tail mass leading to pseudoachalasia. While high-resolution esophageal manometry is the gold standard for diagnosing achalasia, it has limitations and our case reminds clinicians to consider pseudoachalasia as an explanation for manometric findings of achalasia.",
+ "authors": [
+  "Fansiwala K",
+  "Myint A",
+  "Patel DB"
+ ],
+ "categories": [
+  "diagnosis",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "case",
+ "first_seen": "2026-12-05",
+ "history": [
+  {
+   "date": "2026-12-05",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43135400",
+ "importance": 0.57,
+ "key_points_ko": [
+  "69세 여성 환자가 아칼라시아와 유사한 아급성 연하곤란 증상으로 내원했습니다.",
+  "내시경 치료와 보툴리눔 독소 주사에도 증상은 호전되지 않았습니다.",
+  "영상의학 검사 결과 췌장 꼬리 종괴에 의한 외인성 압박으로 인한 가성 아칼라시아로 밝혀졌습니다."
+ ],
+ "last_updated": "2026-12-05",
+ "links": {
+  "doi": "10.14309/crj.0000000000002415",
+  "nct": [],
+  "pmcid": "PMC13833174",
+  "pmid": "43135400"
+ },
+ "pub_types": [
+  "Case Reports",
+  "Journal Article"
+ ],
+ "published_at": "2026-12-03",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "ACG Case Rep J",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43135400/"
+ },
+ "summary_ko": "기저질환이 없는 69세 여성이 아칼라시아(achalasia) 의심 증상으로 내원했습니다. 경구 내시경 근절개술과 보툴리눔 독소 주사에도 증상이 호전되지 않았습니다. 단층촬영 영상에서 췌장 꼬리 종괴에 의한 가성 아칼라시아 진단이 확인되었습니다. 이 증례는 식도 내압 검사 결과가 아칼라시아를 가리킬 때 가성 아칼라시아의 가능성을 고려해야 함을 보여줍니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "When Esophageal Manometry Tells an Incomplete Story: Pancreatic Cancer Masquerading as Achalasia",
+ "title_ko": "식도 내압 검사가 전체 이야기를 말해주지 않을 때: 아칼라시아로 위장한 췌장암",
+ "trial": null,
+ "type": "paper"
+}

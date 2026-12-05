@@ -1,0 +1,54 @@
+{
+ "abstract": null,
+ "authors": [
+  "Strassheimer F",
+  "Burger MC"
+ ],
+ "categories": [
+  "basic",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-05",
+ "history": [
+  {
+   "date": "2026-12-05",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43135713",
+ "importance": 0.49,
+ "key_points_ko": [
+  "초록에 명시되지 않음"
+ ],
+ "last_updated": "2026-12-05",
+ "links": {
+  "doi": "10.1016/j.omton.2026.201384",
+  "nct": [],
+  "pmcid": "PMC13832417",
+  "pmid": "43135713"
+ },
+ "pub_types": [
+  "News"
+ ],
+ "published_at": "2026-11-24",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Mol Ther Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43135713/"
+ },
+ "summary_ko": "이 논문은 췌장암에서 이중 CAR-T 세포(dual CAR-T cell)의 활성에 공자극 구조(costimulatory architecture)가 미치는 영향을 다룹니다. 초록에 명시되지 않은 전임상 및 실험 결과에 대한 상세 내용은 초록에 명시되지 않았습니다. 관련 연구의 진척 상황을 다룬 뉴스 기사입니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Costimulatory architecture shapes dual CAR-T cell activity in pancreatic cancer",
+ "title_ko": "공자극 구조가 췌장암에서 이중 CAR-T 세포의 활성을 결정합니다",
+ "trial": null,
+ "type": "paper"
+}

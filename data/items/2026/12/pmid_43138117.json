@@ -1,0 +1,64 @@
+{
+ "abstract": "Peritoneal metastasis occurs frequently in advanced stages of pancreatic ductal adenocarcinoma (PDAC) and is associated with poor prognosis. In addition, the options for effective therapy remain limited. Hyperthermic intraperitoneal chemotherapy (HIPEC) has been established as a treatment modality for peritoneal metastases and carcinosis in several malignancies, especially ovarian and colon cancer. However, its role in PDAC remains largely experimental. Clinical investigation of peritoneal metastases in PDAC is challenging due to limitations in imaging and staging procedures, highlighting the need for suitable preclinical models. This study describes the first model for investigating HIPEC application in a PDAC-associated peritoneal carcinosis model. We successfully established a bioluminescent mouse model of PDAC peritoneal carcinosis and implemented an improved, reproducible, and cost-effective HIPEC procedure in these animals. Furthermore, we correlated bioluminescence imaging (BLI) findings with the Peritoneal Cancer Index (PCI), integrating noninvasive monitoring with established measures of peritoneal tumor burden. This model provides a valuable platform for future translational studies investigating the biology and treatment of PDAC-associated peritoneal metastases.",
+ "authors": [
+  "Jollet S",
+  "Peters I",
+  "Majchrzak-Stiller B",
+  "Skrzypczyk L",
+  "Hahn SA",
+  "Uhl W",
+  "Braumann C",
+  "Höhn P"
+ ],
+ "categories": [
+  "basic",
+  "treatment",
+  "supportive",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-05",
+ "history": [
+  {
+   "date": "2026-12-05",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43138117",
+ "importance": 0.64,
+ "key_points_ko": [
+  "췌장암 복막 전이 치료를 위한 최초의 생물발광 마우스 모델을 성공적으로 구축했습니다.",
+  "재현 가능하고 비용 효율적인 HIPEC 시술 절차를 동물 모델에 구현했습니다.",
+  "생물발광 영상(BLI) 결과와 복막암 지수(PCI)를 상관분석하여 비침습적 모니터링을 통합했습니다."
+ ],
+ "last_updated": "2026-12-05",
+ "links": {
+  "doi": "10.1159/esr/actag009",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43138117"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-04",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Eur Surg Res",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43138117/"
+ },
+ "summary_ko": "진행성 췌관선암(pancreatic ductal adenocarcinoma, PDAC)에서 빈발하는 복막 전이(peritoneal metastasis)는 예후가 나쁘고 치료 옵션이 제한적입니다. 연구진은 췌장암 복막 카르시노마토시스(peritoneal carcinosis)에 대한 온열 복강내 항암화학요법(hyperthermic intraperitoneal chemotherapy, HIPEC) 연구를 위해 생물발광 마우스 모델을 성공적으로 구축했습니다. 또한 재현 가능하고 비용 효율적인 HIPEC 시술을 구현하고 생물발광 영상(bioluminescence imaging, BLI)과 복막암 지수(Peritoneal Cancer Index, PCI)를 상관분석했습니다. 초록에 환자 대상 임상 결과나 생존기간 수치는 명시되지 않았습니다. 이 모델은 향후 췌장암 복막 전이의 생물학적 특성과 치료법을 연구하는 전임상 플랫폼을 제공합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Establishing and optimizing an in vivo model for the treatment of pancreatic peritoneal carcinosis with hyperthermic intraperitoneal chemotherapy (HIPEC)",
+ "title_ko": "고온 복강내 온열 항암화학요법(HIPEC)을 이용한 췌장암 복막 전이 치료용 생체 내 모델 구축 및 최적화",
+ "trial": null,
+ "type": "paper"
+}

@@ -17,16 +17,21 @@
    "date": "2026-10-14",
    "detail": null,
    "event": "created"
+  },
+  {
+   "date": "2026-12-05",
+   "detail": "진행 중(모집 종료) → 조기 종료",
+   "event": "trial_status_changed"
   }
  ],
  "id": "nct:NCT06447662",
- "importance": 0.81,
+ "importance": 0.91,
  "key_points_ko": [
-  "KRAS 유전자 변이가 있는 진행성 고형암 환자(비소세포폐암, 대장암, 췌장관선암 등)를 대상으로 합니다.",
-  "연구용 의약품 PF-07934040을 단독 투여하거나 기타 항암 치료제와 병용하여 안전성과 최적 용량을 평가합니다.",
-  "목표 인원은 총 64명이며, 환자들은 질병이 진행될 때까지 치료를 지속합니다."
+  "KRAS 유전자 변이가 있는 진행성 고형암(췌장관선암, 비소세포폐암, 대장암 등) 환자를 대상으로 했습니다.",
+  "연구 약물 PF-07934040을 단독 또는 다른 항암 치료와 병용하여 투여했습니다.",
+  "목표 인원은 63명이었으며, 임상시험은 종료(TERMINATED)되었습니다."
  ],
- "last_updated": "2026-10-16",
+ "last_updated": "2026-12-05",
  "links": {
   "doi": null,
   "nct": [
@@ -49,7 +54,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT06447662"
  },
- "summary_ko": "이 임상시험은 KRAS 유전자 변이가 있는 진행성 고형암(비소세포폐암, 대장암, 췌장관선암) 환자를 대상으로 연구용 의약품인 PF-07934040을 단독으로 또는 다른 항암 치료와 함께 투여하여 안전성과 효과를 평가하고 최적의 용량을 찾기 위해 진행됩니다. 환자들은 질병이 진행될 때까지 하루에 두 번 경구용 알약 형태로 PF-07934040을 복용하며, 필요시 정맥주사 항암제를 병용 투여받습니다. 연구에 참여하는 동안 환자들은 약 4년 동안 안전성과 효과 평가를 위해 주기적으로 병원에 방문하게 됩니다.",
+ "summary_ko": "본 임상시험은 KRAS 유전자 변이가 있는 진행성 고형암 환자를 대상으로 연구 약물 PF-07934040을 단독으로 또는 다른 항암 치료와 함께 투여하여 안전성과 효과를 평가하고 최적의 용량을 찾기 위해 진행되었습니다. 췌장관선암(PDAC), 비소세포폐암(NSCLC), 대장암(CRC) 등의 환자가 참여 대상에 포함되었습니다. 참여 환자들은 질병이 진행될 때까지 하루에 두 번 경구로 PF-07934040을 복용하거나 정맥 주사 항암제와 병용 투여를 받았습니다. 본 시험은 63명의 목표 인원을 두고 진행되었으나 현재 종료(TERMINATED)되었습니다.",
  "summary_source": "llm",
  "tags": [
   "Carcinoma, Pancreatic Ductal",
@@ -64,7 +69,7 @@
   "Colorectal Neoplasms"
  ],
  "title": "A Study to Learn About the Study Medicine PF-07934040 When Given Alone or With Other Anti-cancer Therapies in People With Advanced Solid Tumors That Have a Genetic Mutation.",
- "title_ko": "진행성 고형암 환자를 위한 단독 또는 병용 요법으로서의 연구용 의약품 PF-07934040에 대한 연구",
+ "title_ko": "진행성 고형암 환자를 위한 단독 또는 병용 요법으로서의 연구 약물 PF-07934040에 대한 연구",
  "trial": {
   "conditions": [
    "Carcinoma, Pancreatic Ductal",
@@ -72,9 +77,9 @@
    "Carcinoma, Non-Small-Cell Lung"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n- 진행성, 절제 불가능, 전이성 또는 재발성/난치성 고형암의 조직학적 또는 세포학적 진단\n- ECOG 수행능력(PS) 0 또는 1\n- 방사선 치료를 받은 적이 없는 RECIST v1.1 기준 측정 가능한 병변이 최소 1개 이상 존재\n- KRAS 유전자 변이 확인 (아형 무관)\n- 췌장관선암(PDAC)의 경우 표준 치료에 실패했거나(2-3차), 1차 치료(코호트 A2)의 경우 전이성 질환에 대한 이전 항암화학요법력이 없어야 함\n\n제외 기준:\n- 전신 스테로이드 치료가 필요한 활성 또는 과거력이 있는 폐렴/간질성폐질환(ILD) 또는 폐섬유증\n- 면역결핍 진단 또는 지난 2년 이내 만성 전신 스테로이드/면역억제제 치료가 필요한 활동성 자가면역질환\n- 2등급 이상의 감각성 말초신경병증\n- 임상적으로 유의미한 위장관 질환의 과거력 또는 활성 상태\n- 출혈 경향 또는 조절되지 않는 출혈 질환",
+  "eligibility_ko": "선정 기준:\n* 조직학적 또는 세포학적으로 진단된 진행성, 절제 불가능 및/또는 전이성 또는 재발성/난치성 고형암\n* ECOG 수행능력(PS) 0 또는 1\n* RECIST 버전 1.1에 따른 이전에 방사선 치료를 받지 않은 최소 1개의 측정 가능한 병변 존재\n* 확인된 KRAS 유전자 변이 (모든 변이형)\n* 표준 치료에 실패했거나 추가적인 효과적인 치료가 없는 경우 (임상 파트에 따라 1차 또는 2-3차 치료 환자)\n\n제외 기준:\n* 전신 스테로이드 치료가 필요한 활성 또는 과거력이 있는 폐렴/간질성폐질환(ILD) 또는 폐섬유증\n* 면역결핍 진단 또는 지난 2년 이내에 만성 전신 스테로이드 또는 기타 면역억제 치료가 필요한 활성 자가면역 질환\n* 2등급 이상의 감각성 말초 신경병증\n* 임상적으로 유의미한 위장관 질환의 활성 또는 과거력\n* 지난 6개월 이내의 토혈, 객혈, 흑색변 등 활성 출혈 장애",
   "eligibility_text": "Inclusion Criteria:\n\n* Histological or cytological diagnosis of advanced, unresectable, and/or metastatic or relapsed/refractory solid tumor.\n\nECOG PS 0 or 1\n\n* Presence of at least 1 measurable lesion based on RECIST version 1.1 that has not been previously irradiated.\n* Documentation of mutated KRAS gene\n\n  1. PDAC, CRC, Other tumor types: Confirmed KRAS mutation, any variant\n  2. NSCLC: Confirmed KRAS mutation, any variant except previously treated G12C. If driver mutation, must have failed precision medicine therapy \\[eg, inhibitors of epidermal growth factor receptor (EGFR), anaplastic lymphoma kinase (ALK), c-ros oncogene 1 (ROS1), and others\\].\n* Part 1 and Part 2a: Participant must have progressed on standard treatment(s) for which no additional, effective therapy is available.\n\n  1. PDAC (2-3L): Participants must have received and radiologically progressed on prior lines of systemic therapy for metastatic pancreatic adenocarcinoma. If participants received prior neoadjuvant or adjuvant chemotherapy and progressed within 6 months of the last dose, then this should be considered as a prior line of systemic therapy.\n  2. NSCLC (2-3L): Participants must have received prior lines of anti-cancer treatment and progressed on at least a platinum-containing chemotherapy regimen or ICI. Participants may have had only one or two prior lines of therapy in the advanced/metastatic setting. For participants with EGFR, ALK, or other genomic tumor alterations, participants must have progressed on approved therapy for these alterations.\n  3. CRC (2-3L): Participants must have had one or two prior lines of therapy for mCRC. For either one or two prior treatments, these regimens must have included a fluoropyrimidine, oxaliplatin, and/or irinotecan for one prior treatment, exposure to VEGF/VEGF receptor (VEGFR) inhibitor is optional;\n  4. Other tumors: Participants, in the judgment of the investigator, must have progressed or become intolerant to all available standard therapies, or have refused such therapy.\n* Part 2b:\n\n  1. PDAC (1L) Cohort A2: Participants must not have received prior chemotherapy for metastatic disease. Participant could have received neoadjuvant therapy, adjuvant therapy, or adjuvant chemo-radiotherapy. If relapse occurred within 6 months of last dose of adjuvant treatment or neoadjuvant therapy, the participant would be considered 2L, and not 1L.\n  2. CRC (2-3L) Cohort B2: Participants must have had one or two prior systemic treatment regimens for mCRC. For either one or two prior treatments, these regimens must have included a fluoropyrimidine, irinotecan, oxaliplatin; for one prior treatment, exposure to a VEGF/VEGF receptor (VEGFR) inhibitor is optional.\n  3. CRC (1L) Cohort B3/B4: Participants must not have received prior therapy for metastatic disease and not be a candidate for other targeted therapy or immunotherapy. Participant could have received neoadjuvant therapy, adjuvant therapy, or adjuvant chemo-radiotherapy. If relapse occurred within 6 months of last dose of adjuvant or neoadjuvant therapy, then the participant would be considered 2L, and not 1L.\n  4. NSCLC (1L) Cohort C2: Participants must have a TPS ≥50% and must not have received prior systemic treatment setting.\n  5. NSCLC (1L) Cohort C3: Participants with any TPS and must not have received prior systemic treatment setting.\n\nExclusion Criteria:\n\n* Active or history of pneumonitis/ILD or pulmonary fibrosis requiring treatment with systemic steroid therapy.\n* Diagnosis of immunodeficiency or an active autoimmune disease that require systemic treatment with chronic systemic steroid therapy (in dosing exceeding 10 mg daily of prednisone equivalent) or any other form of immunosuppressive therapy in the past 2 years.\n* Sensory peripheral neuropathy ≥Grade 2\n* Active or history of clinically significant gastrointestinal (GI) disease (including but not limited to inflammatory GI disease \\[eg, ulcerative colitis, Crohn's disease, inflammatory bowel disease\\], immune-mediated colitis, peptic ulcer disease, GI bleeding, chronic diarrhea) and other conditions that are unresolved and/or may increase the risk associated with study participation or study treatment administration.\n* Active bleeding disorder, including GI bleeding, as evidenced by hematemesis, significant hemoptysis or melena in the past 6 months.\n* Major surgery or completion of radiation therapy ≤4 weeks prior to enrollment/randomization or radiation therapy that included \\>30% of the bone marrow.\n* Known sensitivity or contraindication to any component of study intervention (PF 07934040, gemcitabine, nab-paclitaxel, cetuximab, bevacizumab, FOLFOX, 5-FU, pembrolizumab, cisplatin, carboplatin, pemetrexed, SHP2 inhibitor(s), cyclin-dependent kinase (CDK) inhibitor(s), antibody drug conjugates (ADCs) or EGFR inhibitor(s)).\n* Hematologic abnormalities.\n* Renal impairment.\n\n  * Hepatic abnormalities.",
-  "enrollment": 64,
+  "enrollment": 63,
   "has_results": false,
   "interventions": [
    "PF-07934040",
@@ -92,7 +97,7 @@
    "Carboplatin",
    "Sasanlimab"
   ],
-  "last_update_posted": "2026-10-13",
+  "last_update_posted": "2026-12-04",
   "location_countries": [
    "Puerto Rico",
    "United States"
@@ -106,14 +111,14 @@
    "ecog_max": 1,
    "key_exclusions_ko": [
     "폐렴, 간질성폐질환 또는 폐섬유증 병력",
-    "활동성 자가면역질환 또는 면역결핍",
-    "2등급 이상의 말초신경병증",
-    "위장관 질환 또는 출혈 질환"
+    "활동성 자가면역 질환",
+    "2등급 이상의 말초 신경병증",
+    "임상적으로 유의미한 위장관 질환"
    ],
    "max_prior_lines": null,
    "measurable_required": true,
    "min_prior_lines": 2,
-   "notes_ko": "KRAS 변이가 있는 진행성 췌장암 및 기타 고형암 환자를 위한 1상 임상시험입니다.",
+   "notes_ko": "KRAS 변이가 있는 진행성 췌장암을 포함한 고형암 환자 대상 1상 시험",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [
@@ -127,11 +132,11 @@
   "n_locations": 27,
   "nct_id": "NCT06447662",
   "phase": "PHASE1",
-  "primary_completion_date": "2026-10-09",
+  "primary_completion_date": "2026-10-12",
   "sex": "ALL",
   "sponsor": "Pfizer",
   "start_date": "2024-06-27",
-  "status": "ACTIVE_NOT_RECRUITING",
+  "status": "TERMINATED",
   "study_type": "INTERVENTIONAL"
  },
  "type": "trial"

@@ -1,0 +1,111 @@
+{
+ "abstract": "This trial investigates how well acupuncture works for the management of pain after surgery in patients having open colorectal or pancreatic surgery. Acupuncture may help to reduce postoperative symptoms including pain. This study may help researchers learn if acupuncture reduces after-surgery side effects and improves recovery.\n\nPRIMARY OBJECTIVE:\n\nI. Determine the feasibility of providing postoperative acupuncture for patients undergoing open colorectal or pancreatic surgery.\n\nSECONDARY OBJECTIVE:\n\nI. Compare postoperative opioid use for pain management, pain levels, and satisfaction of pain control between acupuncture and standard care groups.\n\nEXPLORATORY OBJECTIVE:\n\nI. Compare dietary recovery and postoperative length of stay between acupuncture and standard care groups.\n\nOUTLINE: Patients are randomized to 1 of 2 arms.\n\nARM I (ACUPUNCTURE): Beginning the day after surgery, patients undergo acupuncture sessions over 25 minutes once daily (QD) for up to 7 days. Patients also undergo usual care including preoperative visits to the primary surgical team, anesthesia preoperative evaluation, referrals to other specialties for perioperative evaluation and optimization of comorbid conditions if necessary, surgical operations, postoperative hospitalization, and post-discharge clinic visits.\n\nARM II (USUAL CARE): Patients undergo usual care including preoperative visits to the primary surgical team, anesthesia preoperative evaluation, referrals to other specialties for perioperative evaluation and optimization of comorbid conditions if necessary, surgical operations, postoperative hospitalization, and post-discharge clinic visits.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "supportive",
+  "treatment",
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-05",
+ "history": [
+  {
+   "date": "2026-12-05",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT04560712",
+ "importance": 0.71,
+ "key_points_ko": [
+  "췌장암 및 대장암 개복 수술 환자 총 70명을 대상으로 진행되는 연구입니다.",
+  "수술 후 1일 차부터 최대 7일 동안 하루 1회 25분씩 침술 치료를 진행합니다.",
+  "표준 치료군과 비교하여 수술 후 오피오이드 진통제 사용량, 통증 조절 만족도, 입원 기간을 비교 분석합니다."
+ ],
+ "last_updated": "2026-12-05",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT04560712"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:NA"
+ ],
+ "published_at": "2020-09-23",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "M.D. Anderson Cancer Center",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT04560712"
+ },
+ "summary_ko": "이 임상시험은 개복 수술을 받는 췌장암 및 대장암 환자를 대상으로 수술 후 침술(Acupuncture) 치료의 통증 완화 효과와 실행 가능성을 평가합니다. 환자들은 수술 다음 날부터 하루 1회 25분간 침술 치료를 받는 군과 표준 관리만을 받는 군으로 무작위 배정됩니다. 수술 후 오피오이드(Opioid) 진통제 사용량, 통증 수치, 병원 체류 기간, 식이 회복 등을 비교 평가합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Acupuncture for the Management of Postoperative Pain in Patients With Pancreatic or Colorectal Cancer Undergoing Surgery",
+ "title_ko": "췌장암 또는 대장암 수술 환자의 수술 후 통증 관리를 위한 침술 치료 임상시험",
+ "trial": {
+  "conditions": [
+   "Resectable Colorectal Carcinoma",
+   "Resectable Digestive System Carcinoma",
+   "Resectable Pancreatic Carcinoma"
+  ],
+  "contacts": [],
+  "eligibility_ko": "선정 기준:\n* 췌장암 또는 대장암으로 개복 위장관 암 절제술을 받는 환자\n* 영어를 이해하고 읽을 수 있는 환자\n* 임상시험 동의서에 서명하고 프로토콜을 준수할 수 있는 환자\n\n제외 기준:\n* 7일 이상 일일 90mg MME(모르핀 밀리그램 상당량) 초과의 만성 오피오이드 사용 이력이 있는 환자\n* 기계적 장폐색 환자\n* 입원 후 활동성 발작 증상이 있는 환자\n* 인지 기능 장애가 있거나 침술 시술에 협조할 수 없는 환자\n* 수술 직후 중환자실(ICU)로 이송되는 환자\n* 최근 6개월 이내에 복강 내 수술을 받은 이력이 있는 환자\n* 감염 등 침술 시술에 금기사항이 있거나 침술 부위에 접근이 불가능한 환자",
+  "eligibility_text": "Inclusion Criteria:\n\n* Undergoing open gastrointestinal cancer resection (pancreatic or colorectal)\n* Must understand and read English\n* Sign a written informed consent and willing to follow protocol requirements\n* Able to consent to treatment\n\nExclusion Criteria:\n\n* Chronic opioid use \\> 90 mg MME (morphine milligram equivalents) for more than 7 days\n* Mechanical bowel obstruction\n* Active seizure activity after admission\n* Compromised cognitive function per referring physician and/or inability to cooperate with acupuncture procedure\n* Direct admission to intensive care unit after operation will result in removal from protocol\n* Prior intra-abdominal operation in the past 6 months\n* Any contraindications to acupuncture including infections or inability to access acupoint sites",
+  "enrollment": 70,
+  "has_results": false,
+  "interventions": [
+   "Acupuncture Therapy",
+   "Best Practice",
+   "Questionnaire Administration"
+  ],
+  "last_update_posted": "2026-12-04",
+  "location_countries": [
+   "United States"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [],
+   "ecog_max": null,
+   "key_exclusions_ko": [
+    "만성 고용량 오피오이드 사용 이력",
+    "기계적 장폐색",
+    "활동성 발작",
+    "최근 6개월 이내 복강 내 수술 이력",
+    "수술 후 중환자실 직행 환자"
+   ],
+   "max_prior_lines": null,
+   "measurable_required": null,
+   "min_prior_lines": null,
+   "notes_ko": "개복 절제 수술을 받는 췌장암 또는 대장암 환자",
+   "prior_excluded": [],
+   "prior_required": [],
+   "setting": [
+    "resectable"
+   ],
+   "source": "llm"
+  },
+  "max_age": null,
+  "min_age": "18 Years",
+  "n_locations": 1,
+  "nct_id": "NCT04560712",
+  "phase": "NA",
+  "primary_completion_date": "2027-12-31",
+  "sex": "ALL",
+  "sponsor": "M.D. Anderson Cancer Center",
+  "start_date": "2020-08-12",
+  "status": "ACTIVE_NOT_RECRUITING",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

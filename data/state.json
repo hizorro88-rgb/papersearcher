@@ -1,26 +1,6 @@
 {
  "runs": [
   {
-   "date": "2026-10-07",
-   "llm": {
-    "attempted": 72,
-    "cache_read_tokens": 0,
-    "errors": [],
-    "failed": 0,
-    "input_tokens": 110279,
-    "model": "gemini-3.5-flash-lite",
-    "models_used": {
-     "gemini-3.5-flash-lite": 72
-    },
-    "output_tokens": 42920,
-    "provider": "gemini",
-    "succeeded": 72
-   },
-   "new": 0,
-   "total": 434,
-   "updated": 0
-  },
-  {
    "date": "2026-10-08",
    "llm": {
     "attempted": 13,
@@ -1553,24 +1533,50 @@
    "new": 12,
    "total": 1653,
    "updated": 0
+  },
+  {
+   "date": "2026-12-05",
+   "llm": {
+    "attempted": 68,
+    "cache_read_tokens": 0,
+    "errors": [
+     "pmid:43134464: RuntimeError: gemini-3.5-flash-lite: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later / gemi",
+     "pmid:43132561: RuntimeError: gemini-3.5-flash-lite: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later"
+    ],
+    "failed": 2,
+    "input_tokens": 142126,
+    "model": "gemini-3.5-flash-lite",
+    "models_used": {
+     "gemini-3.5-flash-lite": 54,
+     "gemini-3.6-flash": 7,
+     "gemini-3.7-flash": 1,
+     "gemini-3.8-flash": 4
+    },
+    "output_tokens": 49187,
+    "provider": "gemini",
+    "succeeded": 66
+   },
+   "new": 27,
+   "total": 1680,
+   "updated": 6
   }
  ],
  "sources": {
   "clinicaltrials": {
-   "at": "2026-12-04T10:28:52+00:00",
-   "count": 40,
+   "at": "2026-12-05T02:43:48+00:00",
+   "count": 47,
    "error": null,
    "ok": true
   },
   "europepmc": {
-   "at": "2026-12-04T10:29:05+00:00",
-   "count": 5,
+   "at": "2026-12-05T02:44:04+00:00",
+   "count": 6,
    "error": null,
    "ok": true
   },
   "pubmed": {
-   "at": "2026-12-04T10:28:52+00:00",
-   "count": 72,
+   "at": "2026-12-05T02:43:48+00:00",
+   "count": 77,
    "error": null,
    "ok": true
   }

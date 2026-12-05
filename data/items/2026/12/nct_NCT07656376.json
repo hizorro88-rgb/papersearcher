@@ -1,0 +1,120 @@
+{
+ "abstract": "This study investigates the first-line treatment of advanced pancreatic cancer with KRAS G12D mutation.The study consists of two stages , Stage I ：explores the combination dose and the second phase; Stage II ：patients were randomized 1:1 to receive either the experimental regimen DN022150 plus AG or the control regimen AG alone.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "drug",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "phase1",
+ "first_seen": "2026-12-05",
+ "history": [
+  {
+   "date": "2026-12-05",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT07656376",
+ "importance": 0.84,
+ "key_points_ko": [
+  "KRAS G12D 변이가 확인된 진행성 또는 전이성 췌장암 환자를 위한 1차 치료 1상 임상시험입니다.",
+  "DN022150과 AG 병용요법의 용량을 탐색한 뒤, AG 병용요법과 위약 대조군을 비교합니다.",
+  "목표 시험 대상자 수는 총 465명입니다."
+ ],
+ "last_updated": "2026-12-05",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT07656376"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:PHASE1"
+ ],
+ "published_at": "2026-06-18",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Jiangxi Kvvit Pharmaceutical Co., Ltd.",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT07656376"
+ },
+ "summary_ko": "이 연구는 KRAS G12D 변이가 있는 진행성 또는 전이성 췌장암 환자를 대상으로 한 1차 치료 임상시험입니다. 연구는 두 단계로 나뉘며, 1단계에서는 DN022150과 AG(아브락산+젬시타빈)의 병용 용량을 확인합니다. 2단계에서는 환자들을 1:1로 무작위 배정하여 DN022150 및 AG 병용 투여군과 위약 및 AG 단독 투여군을 비교 평가합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Clinical Trial of DN022150 Combined With AG Chemotherapy as First-line Treatment for Locally Advanced or Metastatic Pancreatic Cancer With KRAS G12D Mutation",
+ "title_ko": "KRAS G12D 변이 국소 진행성 또는 전이성 췌장암 1차 치료로서 DN022150과 AG 병용요법 임상시험",
+ "trial": {
+  "conditions": [
+   "Pancreatic Cancer",
+   "Pancreatic Carcinoma"
+  ],
+  "contacts": [
+   {
+    "email": "xuman@kvvit.com",
+    "name": "Man Xu",
+    "phone": "+86 19979703650"
+   }
+  ],
+  "eligibility_ko": "선정 기준:\n- 만 18세 이상 75세 이하 성인\n- KRAS G12D 변이가 확인되고, 진행성 또는 전이성 상태에서 전신 항암 치료를 받은 적이 없는 환자\n- ECOG 수행능력 평가 점수 0~1점\n- RECIST v1.1 기준 최소 1개 이상의 측정 가능한 병변이 있는 환자\n- 예상 기대 여명이 12주 이상이며 적절한 장기 기능을 가진 환자\n\n제외 기준:\n- 중추신경계(뇌) 전이가 있는 환자\n- 이전에 KRAS G12D 표적 치료를 받은 병력이 있는 환자\n- 등록 전 5년 이내에 진행되었거나 치료가 필요했던 다른 악성 종양 병력이 있는 환자\n- 조절되지 않는 체액 저류(복수, 흉수 등)가 있는 환자\n- 임상적으로 유의한 심혈관 질환 또는 주요 급·만성 감염 질환이 있는 환자\n- 최근 주요 수술을 받았거나 연구 중 주요 수술이 예정된 환자",
+  "eligibility_text": "Inclusion Criteria:\n\n1. Voluntarily signed informed consent form\n2. Age 18-75 years (inclusive), male or female, at the time of signing informed consent\n3. Life expectancy ≥ 12 weeks\n4. Subjects with confirmed KRAS G12D who have not received prior systemic antineoplastic therapy for advanced or metastatic pancreatic cancer\n5. ECOG score of performance status 0 \\~ 1\n6. At least one measurable lesion by RECIST v1.1 criteria\n7. Adequate organ function\n8. Effective methods of contraception during the study\n\nExclusion Criteria:\n\n1. Progression or other malignancy requiring treatment within 5 years prior to enrollment\n2. Prior targeted therapy for KRAS G12D\n3. With central nervous system metastasis\n4. Uncontrolled fluid accumulation\n5. Other anticancer therapy within 4 or 5 half-lives (whichever is shorter) before treatment\n6. Concomitant clinically significant cardiovascular disease\n7. Concurrent major acute or chronic infectious disease\n8. 4\\. Subjects who have undergone other major surgery other than diagnostic or biopsy, or are expected to undergo major surgery during the study;\n9. History of severe mental or psychological illness or drug abuse or a history of severe alcohol abuse\n10. Other situations not suitable for the study judged by the investigator",
+  "enrollment": 465,
+  "has_results": false,
+  "interventions": [
+   "DN022150+AG( Stage I ）",
+   "DN022150+AG（Stage II）",
+   "placebo+AG（Stage II）"
+  ],
+  "last_update_posted": "2026-12-04",
+  "location_countries": [
+   "China"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [
+    "KRAS_G12D"
+   ],
+   "ecog_max": 1,
+   "key_exclusions_ko": [
+    "뇌전이 병력",
+    "이전 KRAS G12D 표적 치료 경험",
+    "5년 이내 다른 암 병력",
+    "조절되지 않는 복수나 흉수 등 체액 저류",
+    "유의한 심혈관 질환 또는 주요 감염 질환"
+   ],
+   "max_prior_lines": 0,
+   "measurable_required": true,
+   "min_prior_lines": 0,
+   "notes_ko": "이전 전신 항암 치료 경험이 없는 KRAS G12D 변이 국소 진행성 또는 전이성 췌장암 1차 치료 환자",
+   "prior_excluded": [
+    "KRAS_inhibitor"
+   ],
+   "prior_required": [],
+   "setting": [
+    "metastatic",
+    "locally_advanced"
+   ],
+   "source": "llm"
+  },
+  "max_age": "75 Years",
+  "min_age": "18 Years",
+  "n_locations": 1,
+  "nct_id": "NCT07656376",
+  "phase": "PHASE1",
+  "primary_completion_date": "2029-02-07",
+  "sex": "ALL",
+  "sponsor": "Jiangxi Kvvit Pharmaceutical Co., Ltd.",
+  "start_date": "2027-06-06",
+  "status": "RECRUITING",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

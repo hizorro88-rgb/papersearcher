@@ -34,10 +34,26 @@ search:
 | [국소 진행성 절제 불능 췌장암에서 선행화학요법 후 수술적 절제 결과를 평가하는 임상시험](../trials/NCT06132087.md) | 해당 없음 | 진행 중(모집 종료) | - |
 | [주위암 및 췌장 누출 고위험 환자에서 췌장두부절제술 대 전체 췌장절제술 및 자가 도도세포 이식](../trials/NCT05843877.md) | 3상 | 모집 중 | - |
 | [수술 가능 췌장선암 환자에서 수술 전 mFOLFIRINOX와 경구 하이드록시클로로퀸 병용 임상시험](../trials/NCT04911816.md) | 1상/2상 | 모집 중 | - |
-| [췌담도 부위 암 환자를 대상으로 한 최소침습 췌십이지장절제술과 개복 췌십이지장절제술의 비교](../trials/NCT04763642.md) | 해당 없음 | 완료 | - |
+| [췌담도 부위 암 환자에서의 최소침습 췌십이지장절제술과 개복 췌십이지장절제술의 비교](../trials/NCT04763642.md) | 해당 없음 | 완료 | - |
 
-## 타임라인 (49)
+## 타임라인 (51)
 
+<a id="pmid-43137789"></a>
+#### [유럽 17개국 최소침습 췌십이지장절제술 후 이상적 치료 결과 분석](https://pubmed.ncbi.nlm.nih.gov/43137789/)
+<small>Ideal outcome following minimally invasive pancreatoduodenectomy across 17 European countries</small>
+
+`논문` `관찰연구` `수술` `치료 전반` · 2026-12-04 · PubMed · Surg Endosc · 중요도 0.77
+
+유럽 17개국 74개 병원에서 로봇 또는 복강경으로 최소침습 췌십이지장절제술(MIPD)을 받은 환자 1944명의 치료 결과를 분석했습니다. 연구진은 사망, 중증 합병증, 췌장루(누출), 재수술, 입원 장기화, 재입원이 모두 발생하지 않은 상태를 '이상적 결과(IO)'로 정의했습니다. 전체 환자 중 56.1%가 이 이상적 결과를 달성했으며, 로봇 수술과 복강경 수술 간 결과 차이는 없었습니다. 또한 췌관선암(PDAC) 환자가 다른 질환으로 수술받은 환자보다 이상적 결과를 달성할 확률이 더 높았습니다.
+
+- 최소침습 췌십이지장절제술 환자 1944명 중 56.1%(1091명)가 주요 합병증이 없는 '이상적 결과'를 달성했습니다.
+- 로봇 수술(55.9%)과 복강경 수술(56.8%) 간의 이상적 결과 달성률에는 통계적으로 유의미한 차이가 없었습니다.
+- 췌관선암 환자의 이상적 결과 달성률은 66.8%로 비췌관선암 환자(50.7%)에 비해 유의하게 높았습니다.
+- 비만(체질량지수 30 이상)과 고령은 이상적 결과 달성 실패의 주요 위험 요인으로 확인되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43137789/) · [DOI](https://doi.org/10.1007/s00464-026-13542-6) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43137789)</small>
+
+---
 <a id="pmid-43123262"></a>
 #### [중증도 병원에서의 췌십이지장절제술 결과 벤치마킹: 수술 건수를 넘어선 실패 구조화의 역할](https://pubmed.ncbi.nlm.nih.gov/43123262/)
 <small>Benchmarking pancreatoduodenectomy outcomes in a medium-volume centre: the role of failure-to-rescue beyond caseload</small>
@@ -141,6 +157,22 @@ search:
 - 대부분의 연구가 소규모 단면 연구이고 근거의 확실성이 낮아, 수술 전 기준선과 반복 측정을 포함한 전향적 연구가 필요합니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43088243/) · [DOI](https://doi.org/10.3390/cancers18223714) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13800798/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43088243)</small>
+
+---
+<a id="pmid-43135879"></a>
+#### [췌장관선암 수술 후 비암성 사망률 및 관련 요인: SEER 데이터베이스 기반 후향적 코호트 연구(2010-2022)](https://pubmed.ncbi.nlm.nih.gov/43135879/)
+<small>Non-cancer mortality and its associated factors after resection of pancreatic ductal adenocarcinoma: a retrospective cohort study based on the SEER database (2010-2022)</small>
+
+`논문` `관찰연구` `수술` `치료 전반` `진단·조기발견` `지지요법·삶의질` · 2026-11-18 · PubMed · Gland Surg · 중요도 0.72
+
+2010년부터 2022년까지 췌장관선암(PDAC) 수술을 받은 환자 17,672명을 대상으로 암 이외의 원인으로 인한 사망률과 관련 요인을 분석한 후향적 연구입니다. 전체 사망 환자 13,153명 중 비암성 원인에 의한 사망은 1,162명으로 전체 사망의 8.8%를 차지했습니다. 비암성 사망의 가장 주요한 원인은 심장 질환(22.9%), 패혈증(7.9%), 뇌혈관 질환(5.9%)이었습니다. 80세 이상 고령, 남성, 비히스패닉 흑인, 낮은 지역 소득 수준이 비암성 사망 위험을 높이는 주요 요인으로 확인되었습니다.
+
+- 췌장암 절제 수술을 받은 환자 17,672명 중 전체 사망의 8.8%(1,162명)가 비암성 원인으로 사망했습니다.
+- 비암성 사망의 누적 발생률은 1년 2.5%, 3년 4.7%, 5년 6.0%, 10년 8.5%였습니다.
+- 최근 치료 시대로 오면서 췌장암에 의한 5년 사망률은 72.5%에서 66.9%로 감소한 반면, 비암성 사망률은 5.4%에서 6.6%로 증가했습니다.
+- 가장 흔한 비암성 사망 원인은 심장 질환(22.9%), 패혈증(7.9%), 뇌혈관 질환(5.9%)순이었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43135879/) · [DOI](https://doi.org/10.21037/gs-2026-0420) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13833288/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43135879)</small>
 
 ---
 <a id="pmid-43040170"></a>

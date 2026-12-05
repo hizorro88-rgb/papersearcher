@@ -1,0 +1,59 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) exhibits metabolic reprogramming, but the relationship between circulating lipid alterations and tumor tissue metabolic activity remains unclear. We conducted retrospective multicohort analysis integrating public plasma and serum lipidomic/metabolomic data sets with pancreatic tissue transcriptomic cohorts. ST004066 (99 controls, 108 PDAC cases) was used for discovery, with validation in ST004073 Sets A and B and the Wolrab Phase III serum cohort. Exploratory cross-omics analysis nominated candidate pathways, which were further evaluated in tissue, survival, and tumor microenvironment data sets. ST004066 yielded 208 priority differential features. Among 95 strictly matched lipids in ST004073 Sets A and B, 71 showed concordant directions and 57 were significant at BH-FDR <0.05 in both sets. Sphingomyelins showed the most consistent decrease across circulating cohorts, whereas ceramides varied among species and cohorts. Exploratory integration nominated sphingolipid metabolism (hsa00600); tissue-level GSVA activity was elevated in GSE28735, GSE62452, and CPTAC. Higher hsa00600 activity was associated with poorer overall survival in selected cohorts and with myeloid- and stromal-enriched tumor-microenvironmental states. These findings indicate reproducible, subclass-specific circulating sphingolipid alterations and complementary tissue-level evidence of increased pathway activity. Further targeted lipidomic profiling and prospective studies are warranted to validate the identified sphingolipid pathway and clarify its clinical relevance.",
+ "authors": [
+  "Zang L",
+  "Gao W",
+  "Zhu H",
+  "Xiang W",
+  "Yan A"
+ ],
+ "categories": [
+  "basic",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-05",
+ "history": [
+  {
+   "date": "2026-12-05",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43138445",
+ "importance": 0.75,
+ "key_points_ko": [
+  "발굴 코호트(대조군 99명, 췌관선암 108명)와 검증 코호트를 비교한 결과, 95개 지질 중 57개가 유의한 차이(BH-FDR < 0.05)를 나타냈습니다.",
+  "혈액 내 지질 성분 중 스핑고마이엘린은 코호트 전반에 걸쳐 가장 일관된 감소를 나타냈습니다.",
+  "종양 조직 내 스핑고지질 대사 경로(hsa00600)의 활성화는 특정 코호트에서 불량한 전체 생존기간(OS) 및 특정 미세환경 상태와 연관되었습니다."
+ ],
+ "last_updated": "2026-12-05",
+ "links": {
+  "doi": "10.1021/acs.jproteome.6c00359",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43138445"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-04",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Proteome Res",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43138445/"
+ },
+ "summary_ko": "췌관선암 환자의 혈액과 종양 조직 데이터를 통합하여 지질 대사의 변화를 규명한 후향적 다중 코호트 연구입니다. 연구진은 공개된 혈장 및 혈청 지질체 데이터와 조직 전사체 코호트를 결합하여 스핑고지질 대사 경로를 심층 분석했습니다. 분석 결과 혈중 스핑고마이엘린(sphingomyelins) 수치는 환자 코호트 전반에서 일관되게 감소한 반면, 종양 조직 내 스핑고지질 대사 활성은 증가한 것으로 나타났습니다. 특히 조직 내 높은 스핑고지질 대사 활성은 불량한 전체 생존기간(OS) 및 기질과 골수계 세포가 풍부한 종양 미세환경과 관련이 있었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Multicohort Cross-Omics Characterization of Circulating Sphingolipid Remodeling and Tissue Sphingolipid Pathway Activity in Pancreatic Ductal Adenocarcinoma",
+ "title_ko": "췌관선암에서 혈중 스핑고지질 변화 및 조직 내 스핑고지질 대사 경로 활성에 대한 다중 코호트 교차 오믹스 분석",
+ "trial": null,
+ "type": "paper"
+}

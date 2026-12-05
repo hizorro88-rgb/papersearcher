@@ -1,0 +1,159 @@
+{
+ "abstract": "The purpose of this study is to evaluate the efficacy and safety of adjuvant autogene cevumeran plus atezolizumab and modified leucovorin, 5-fluorouracil (5-FU), irinotecan, and oxaliplatin (mFOLFIRINOX) versus mFOLFIRINOX alone in participants with resected pancreatic ductal adenocarcinoma (PDAC) who have not received prior systemic anti-cancer treatment for PDAC and have no evidence of disease after surgery.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "drug",
+  "treatment",
+  "diagnosis"
+ ],
+ "entities": [
+  "folfirinox",
+  "autogene-cevumeran"
+ ],
+ "evidence": "phase2",
+ "first_seen": "2026-12-05",
+ "history": [
+  {
+   "date": "2026-12-05",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT05968326",
+ "importance": 0.92,
+ "key_points_ko": [
+  "수술 후 완전 절제(R0 또는 R1)를 받은 췌관선암 환자 260명을 대상으로 진행하는 무작위 배정 2상 임상시험입니다.",
+  "표준 보조요법인 mFOLFIRINOX 단독 요법 대비 autogene cevumeran 백신과 atezolizumab을 추가 병용하는 요법의 효과와 안전성을 비교합니다.",
+  "수술 후 6~12주 이내이며 재발이나 잔류 질환의 증거가 없어야 참여가 가능합니다."
+ ],
+ "last_updated": "2026-12-05",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT05968326"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:PHASE2"
+ ],
+ "published_at": "2023-08-01",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Genentech, Inc.",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT05968326"
+ },
+ "summary_ko": "수술로 암을 완전 절제한 췌관선암(PDAC) 환자를 대상으로 맞춤형 암 백신 autogene cevumeran(오토진 세부메란), 면역항암제 atezolizumab(아테졸리주맙), 항암화학요법 mFOLFIRINOX 병용 치료의 유효성과 안전성을 평가하는 2상 임상시험입니다. 이전에 전신 항암 치료를 받은 적이 없고 수술 후 잔여 병변이 없는 환자 260명을 대상으로 mFOLFIRINOX 단독 치료군과 비교합니다. 맞춤형 신생항원 mRNA 백신과 면역관문억제제를 병용하여 수술 후 재발을 줄일 수 있는지 확인합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "A Study of the Efficacy and Safety of Adjuvant Autogene Cevumeran Plus Atezolizumab and mFOLFIRINOX Versus mFOLFIRINOX Alone in Participants With Resected PDAC",
+ "title_ko": "수술 후 췌장암 환자 대상 autogene cevumeran, 아테졸리주맙, mFOLFIRINOX 병용 보조요법 2상 임상시험",
+ "trial": {
+  "conditions": [
+   "Adenocarcinoma, Pancreatic Ductal"
+  ],
+  "contacts": [],
+  "eligibility_ko": "선정 기준:\n* 조직학적으로 확인된 췌관선암(PDAC) 환자\n* 수술 병기 T1-T3, N0-N2, M0 (원격전이 없음)\n* 육안상 완전 절제(R0 또는 R1)를 시행받은 환자\n* 수술 후 치료 시작 전 28일 이내에 잔류 질환이 명백히 없음이 확인된 환자\n* 수술 후 6~12주 사이의 시점인 환자\n* 수술에서 완전히 회복되었으며 적절한 장기 및 혈액 기능을 가진 성인\n\n제외 기준:\n* 췌장암으로 이전에 수술 전 항암(선행화학요법)이나 수술 후 보조항암 치료를 받은 이력\n* 비장 절제 상태(비장을 포함한 원위부 췌장 절제술을 받은 경우 제외)\n* 2등급 이상의 말초신경병증 또는 설사를 유발하는 대장·직장 질환\n* 활동성 또는 과거 자가면역 질환, 면역결핍증 병력\n* DPD(dihydropyrimidine dehydrogenase) 효소 결핍증\n* 임신 중이거나 모유 수유 중인 여성",
+  "eligibility_text": "Inclusion Criteria:\n\n* Histologically confirmed diagnosis of PDAC\n* Pancreatic cancer tumor, lymph node, metastasis (TNM) pathological staging values of T1-T3, N0-N2, and M0 per the American Joint Committee on Cancer (AJCC) Cancer Staging Manual\n* Macroscopically complete (R0 or R1) resection of PDAC\n* Unequivocal absence of disease after surgery as assessed by the investigator within 28 days prior to treatment initiation\n* CA19-9 level measured within 14 days prior to initiation of study treatment\n* Interval of between 6 and 12 weeks since resection of PDAC\n* Full recovery from surgery and ability to receive atezolizumab, autogene cevumeran, and mFOLFIRINOX in the investigator's judgment\n* Adequate hematologic and end-organ function\n* Female participants of childbearing potential must be willing to avoid pregnancy during the treatment period and for 28 days after the final dose of autogene cevumeran, for 9 months after the last dose of chemotherapy, and for 5 months after the final dose of atezolizumab. They must refrain from donating eggs for 9 months after the last dose of chemotherapy.\n* Male participants with a female partner of childbearing potential or pregnant female partner must remain abstinent or use specified contraceptive methods during the treatment period and for 28 days after the final dose of autogene cevumeran and for 6 months after the last dose of chemotherapy. Men must refrain from donating sperm during this same period.\n\nExclusion Criteria:\n\n* Prior adjuvant, neoadjuvant, or induction treatment for pancreatic cancer\n* Plan for further adjuvant anti-cancer therapy for PDAC (e.g., radiotherapy and/or chemotherapy), not mandated per protocol, to be initiated after completion of mFOLFIRINOX treatment\n* Absence of spleen; distal pancreatectomy with splenectomy is exclusionary\n* Preexisting Grade \\>/=2 neuropathy\n* Known complete dihydropyrimidine dehydrogenase (DPD) deficiency including homozygous or compound heterozygous mutations of DPYD genetic locus associated with DPD deficiency\n* Disorders of the colon or rectum, or postoperative complication leading to Grade \\>/=2 diarrhea\n* Pregnancy or breastfeeding\n* Active or history of autoimmune disease or immune deficiency\n* Treatment with brivudine, sorivudine, or their chemically-related analogues, which are inhibitors of DPD, within 4 weeks prior to initiation of study treatment\n* Current or planned treatment with strong inhibitors or inducers of cytochrome P450 3A4 (CYP3A4) and/or uridine diphosphate glucoronosyltransferase 1A1 (UGT1A1).",
+  "enrollment": 260,
+  "has_results": false,
+  "interventions": [
+   "Autogene cevumeran",
+   "Atezolizumab",
+   "mFOLFIRINOX"
+  ],
+  "last_update_posted": "2026-12-04",
+  "location_countries": [
+   "Belgium",
+   "Canada",
+   "France",
+   "Germany",
+   "Netherlands",
+   "South Korea",
+   "Spain",
+   "Sweden",
+   "United Kingdom",
+   "United States"
+  ],
+  "locations_kr": [
+   {
+    "city": "Goyang-si",
+    "country": "South Korea",
+    "facility": "National Cancer Center (NCC) Hospital - Center for Liver and Pancreatobiliary Cancer",
+    "status": null
+   },
+   {
+    "city": "Gyeonggi-do",
+    "country": "South Korea",
+    "facility": "CHA Bundang Medical Center",
+    "status": null
+   },
+   {
+    "city": "Seoul",
+    "country": "South Korea",
+    "facility": "Samsung Medical Center",
+    "status": null
+   },
+   {
+    "city": "Seoul",
+    "country": "South Korea",
+    "facility": "Severance Hospital - Yonsei Cancer Center",
+    "status": null
+   },
+   {
+    "city": "Songpa-gu",
+    "country": "South Korea",
+    "facility": "University of Ulsan College of Medicine - Asan Medical Center (AMC) - Asan Cancer Center (ACC)",
+    "status": null
+   }
+  ],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [],
+   "ecog_max": null,
+   "key_exclusions_ko": [
+    "비장 절제술을 받은 환자(원위부 췌장 절제술 시 비장 동반 절제 포함)",
+    "활동성 또는 과거 자가면역 질환이나 면역결핍 병력",
+    "2등급 이상의 기존 신경병증 또는 장 질환",
+    "수술 전/후 항암 치료를 이미 받은 병력"
+   ],
+   "max_prior_lines": 0,
+   "measurable_required": false,
+   "min_prior_lines": 0,
+   "notes_ko": "수술로 암을 완전 절제하고 잔류 병변이 없는 수술 후 보조요법 대상 췌장암 환자",
+   "prior_excluded": [
+    "gemcitabine",
+    "FOLFIRINOX",
+    "platinum",
+    "fluoropyrimidine",
+    "irinotecan",
+    "taxane",
+    "immunotherapy"
+   ],
+   "prior_required": [],
+   "setting": [
+    "adjuvant"
+   ],
+   "source": "llm"
+  },
+  "max_age": null,
+  "min_age": "18 Years",
+  "n_locations": 71,
+  "nct_id": "NCT05968326",
+  "phase": "PHASE2",
+  "primary_completion_date": "2030-08-13",
+  "sex": "ALL",
+  "sponsor": "Genentech, Inc.",
+  "start_date": "2023-10-18",
+  "status": "ACTIVE_NOT_RECRUITING",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

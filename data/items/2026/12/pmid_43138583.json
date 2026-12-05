@@ -1,0 +1,56 @@
+{
+ "abstract": null,
+ "authors": [
+  "Bery N",
+  "Buscail L",
+  "Cordelier P"
+ ],
+ "categories": [
+  "drug",
+  "treatment",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-05",
+ "history": [
+  {
+   "date": "2026-12-05",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43138583",
+ "importance": 0.62,
+ "key_points_ko": [
+  "초록에 명시되지 않음"
+ ],
+ "last_updated": "2026-12-05",
+ "links": {
+  "doi": "10.1051/medsci/2026188",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43138583"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-04",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Med Sci (Paris)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43138583/"
+ },
+ "summary_ko": "이 논문은 췌장암 치료에서 KRAS 억제제의 최신 연구 동향과 의의를 정리한 문헌입니다. 초록에 명시되지 않음. 초록에 명시되지 않음.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "[KRAS inhibitors in pancreatic cancer: a giant leap forward, one step at a time]",
+ "title_ko": "췌장암에서의 KRAS 억제제: 한 번에 한 걸음씩 내딛는 거대한 도약",
+ "trial": null,
+ "type": "paper"
+}

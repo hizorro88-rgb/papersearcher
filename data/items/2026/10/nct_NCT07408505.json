@@ -25,11 +25,11 @@
  "id": "nct:NCT07408505",
  "importance": 0.74,
  "key_points_ko": [
-  "목표 인원은 68명이며, 국소 진행성 또는 전이성 췌장암 환자를 대상으로 합니다.",
-  "나노 메게스트롤 아세테이트 625 mg/일 병용요법과 표준 치료 단독군을 비교합니다.",
-  "1차 평가지표는 12주 시점에서 기저치 대비 체중 5% 이상 증가 비율입니다."
+  "목표 환자 수는 총 68명이며, 국소 진행성 또는 전이성 췌장암을 진단받은 악액질 및 전악액질 환자를 대상으로 합니다.",
+  "중재 군은 표준 치료와 함께 나노결정질 메게스트롤 아세테이트 625 mg/day를 최대 12주 동안 경구 투여받습니다.",
+  "주요 평가지표는 12주 시점에 기저선 대비 체중이 5% 이상 증가한 환자의 비율입니다."
  ],
- "last_updated": "2026-12-04",
+ "last_updated": "2026-12-05",
  "links": {
   "doi": null,
   "nct": [
@@ -52,7 +52,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT07408505"
  },
- "summary_ko": "본 임상시험은 국소 진행성 또는 전이성 췌장암(pancreatic ductal adenocarcinoma) 환자 중 암 식욕부진-악액질 증후군(cancer anorexia-cachexia syndrome) 또는 전-악액질이 있는 환자를 대상으로 나노 결정질 메게스트롤 아세테이트(nanocrystalline megestrol acetate)와 표준 치료(Standard-of-Care, SoC) 병용요법의 유효성과 안전성을 평가합니다. 환자들은 표준 치료 단독군 또는 표준 치료와 나노 메게스트롤 아세테이트 625 mg/일 병용군에 무작위 배정됩니다. 연구의 1차 평가지표는 12주 차에 기저치 대비 체중이 5% 이상 증가한 환자의 비율입니다. 목표 인원은 68명이며, 산동성 암병원(Shandong Cancer Hospital and Institute)에서 진행 중입니다.",
+ "summary_ko": "이 연구는 국소 진행성 또는 전이성 췌장암 환자 중 암 식욕부진-악액질 증후군(Cancer Anorexia-Cachexia Syndrome)이 있거나 전악액질 상태인 환자를 대상으로 나노결정질 메게스트롤 아세테이트(nanocrystalline megestrol acetate)와 표준 치료(Standard-of-Care, SoC) 병용요법의 유효성과 안전성을 평가하는 무작위 대조 임상시험입니다. 총 68명의 환자를 목표로 하며, 12주 동안 나노 메게스트롤 아세테이트를 투여하여 체중 증가, 식욕 개선, 영양 상태 및 삶의 질 변화를 표준 치료 단독 군과 비교합니다. 주요 평가지표는 12주 차에 기저치 대비 체중이 5% 이상 증가한 환자의 비율이며, 생존 기간과 종반응률 등도 함께 추적 관찰합니다.",
  "summary_source": "llm",
  "tags": [
   "Pancreatic ductal adenocarcinoma",
@@ -62,7 +62,7 @@
   "Appetite improvement"
  ],
  "title": "Nano-Megestrol Acetate for Cancer Cachexia in Advanced Pancreatic Cancer",
- "title_ko": "진행성 췌장암 환자의 암 악액질에 대한 나노 메게스트롤 아세테이트 임상시험",
+ "title_ko": "진행성 췌장암 환자의 암 악액질에 대한 나노 메게스트롤 아세테이트의 임상시험",
  "trial": {
   "conditions": [
    "Advanced Pancreatic Ductal Adenocarcinoma",
@@ -75,7 +75,7 @@
     "phone": "0531-67626442"
    }
   ],
-  "eligibility_ko": "선정 기준: 1. AJCC 8판 기준 조직학적으로 확진된 국소 진행성 또는 전이성 췌장암 2. 재발성 또는 전이성 질환에 대한 이전 전신 항암 치료 이력이 없는 환자 3. 비전이성 질환에 대한 이전 보조/선행보조 치료 완료 후 6개월 이내 재발이 없는 경우 허용 4. RECIST v1.1 기준 측정 가능한 병변이 1개 이상 5. Fearon 기준에 따른 악액질 또는 전-악액질 충족 및 식욕 부진(FAACT-A/CS 12 점수 ≤ 37) 또는 전신 염증(CRP > 5 mg/L) 6. 연령 18~75세 및 ECOG 수행능력 0~2 7. 적절한 장기 기능 유지. 제외 기준: 1. 활성 또는 치료되지 않은 중추신경계(CNS) 전이 2. 조절되지 않는 종양 관련 통증 3. 최근 6개월 이내 복수 또는 하지 부종 병력 4. 췌장암 외에 5년 이내 다른 악성 종양 병력 5. 이전 항암 치료로 인한 회복되지 않은 독성 6. 임신 또는 수유 중이거나 B형/C형 간염, HIV 감염 등 중대한 합병증 보유.",
+  "eligibility_ko": "선정 기준:\n• AJCC 8판 기준에 따른 조직학적 또는 세포학적으로 확진된 국소 진행성 또는 전이성 췌장암(Pancreatic Ductal Adenocarcinoma)\n• 재발성 또는 전이성 질환에 대한 이전 전신 항암 치료 이력이 없는 환자(단, 비전이성 질환에 대한 완치 목적의 치료 후 6개월 이상 재발이 없는 경우는 허용)\n• RECIST v1.1 기준에 따라 적어도 1개의 측정 가능한 병변 보유\n• Fearon 기준에 따른 악액질 또는 전악액질에 해당하며 식욕 저하(FAACT-A/CS 12 점수 ≤ 37) 또는 전신 염증(CRP > 5 mg/L) 동반\n• 연령 18세~75세, ECOG 수행능력 0~2\n\n제외 기준:\n• 치료되지 않거나 활성 상태인 중추신경계(CNS) 전이\n• 조절되지 않는 종양 관련 통증\n• 최근 6개월 이내 복수 또는 하지 부종 병력\n• 췌장암 외에 5년 이내 다른 악성 종양 병력 (치료 완료된 초기암 제외)\n• 이전 항암 치료로 인한 미회복 독성 (NCI CTCAE v5.0 기준 Grade 0-1로 회복되지 않은 경우)",
   "eligibility_text": "Inclusion Criteria\n\nPatients must meet all of the following criteria to be eligible for enrollment:\n\n1\\. Pancreatic cancer-specific inclusion criteria:\n\n1. Histologically or cytologically confirmed locally advanced or metastatic pancreatic ductal adenocarcinoma according to the 8th edition of the American Joint Committee on Cancer (AJCC) staging system;\n2. No prior systemic antitumor treatment for recurrent or metastatic disease;\n3. Prior adjuvant or neoadjuvant chemotherapy, radiotherapy, chemoradiotherapy, immunotherapy, or other curative treatment for non-metastatic disease is permitted, provided that no disease recurrence occurred within 6 months after completion of the last treatment;\n4. At least one measurable lesion according to RECIST version 1.1 (previously irradiated lesions may be considered measurable only if there is clear evidence of disease progression after radiotherapy).\n\n2\\. Fulfillment of Fearon criteria for cachexia or pre-cachexia:\n\n(1) Cachexia stage according to Fearon criteria: fulfillment of any of the following criteria in combination with decreased appetite (FAACT-A/CS 12 score ≤ 37) or systemic inflammation (CRP \\> 5 mg/L):\n\n* Unintentional weight loss \\> 5% within the past 6 months;\n\n  ② Body weight loss \\> 2% in patients with a BMI \\< 20 kg/m².\n\n  (2) Pre-cachexia stage according to Fearon criteria: all of the following three conditions must be met:\n* Unintentional weight loss ≤ 5% within the past 6 months;\n\n  * Systemic inflammation (CRP \\> 5 mg/L);\n\n    * Decreased appetite (FAACT-A/CS 12 score ≤ 37).\n\n      3\\. General inclusion criteria:\n      1. Provision of written informed consent;\n      2. Age 18-75 years;\n      3. Eastern Cooperative Oncology Group (ECOG) performance status of 0-2;\n      4. Expected survival of at least 4 months;\n      5. Adequate organ function, defined as follows:\n\n         • Hematologic function: absolute neutrophil count ≥ 1.5 × 10⁹/L, hemoglobin ≥ 9 g/dL, platelet count ≥ 100 × 10⁹/L;\n\n         • Hepatic function: total bilirubin ≤ 1.5 × upper limit of normal (ULN) (patients with known Gilbert syndrome may be enrolled if serum bilirubin ≤ 3 × ULN), AST and ALT ≤ 2.5 × ULN (≤ 5 × ULN in the presence of liver metastases), and alkaline phosphatase ≤ 3 × ULN (≤ 5 × ULN in the presence of liver or bone metastases); serum albumin ≥ 3 g/dL;\n\n         • Coagulation function: international normalized ratio (INR), prothrombin time (PT), or activated partial thromboplastin time (aPTT) ≤ 1.5 × ULN;\n\n         • Renal function: creatinine clearance ≥ 60 mL/min as calculated by the Cockcroft-Gault formula;\n\n         • Urinary protein: urine protein ≤ 1+ on dipstick or 24-hour urine protein \\< 1.0 g;\n         * Cardiac function: left ventricular ejection fraction (LVEF) ≥ 50%.\n      6. Women of childbearing potential must have a negative urine or serum pregnancy test within 3 days before the first dose. Patients of reproductive potential must agree to use effective contraception from screening until 120 days after the last dose of study treatment.\n\n         Exclusion Criteria\n\n         Patients meeting any of the following criteria will be excluded from this study:\n\n      1\\. Cancer-specific exclusion criteria:\n\n      (1) Active or untreated CNS metastases (e.g., brain or leptomeningeal metastases) as determined by CT or magnetic resonance imaging (MRI) during screening or based on prior imaging assessments. Patients with previously treated brain or leptomeningeal metastases may be eligible if the disease has been stable for ≥ 2 months and systemic corticosteroid therapy (\\> 10 mg/day prednisone or equivalent) has been discontinued for \\> 4 weeks prior to randomization.\n\n      (2) Uncontrolled tumor-related pain;\n\n      (3) History of ascites or lower-extremity edema within the past 6 months;\n\n      (4) History of malignancy other than pancreatic cancer within 5 years prior to randomization, except for malignancies with negligible risk of metastasis or death (e.g., expected 5-year overall survival \\> 90%) and considered curable after appropriate treatment, such as adequately treated cervical carcinoma in situ, basal cell or squamous cell skin cancer, localized prostate cancer treated with curative surgery, and ductal carcinoma in situ treated with curative surgery;\n\n      (5) Unresolved toxicity from prior anticancer therapy, defined as failure to recover to NCI CTCAE version 5.0 grade 0 or 1 (except alopecia) or failure to recover to levels specified in the inclusion/exclusion criteria.\n\n      2\\. General medical exclusion criteria:\n      1. Women who are pregnant, breastfeeding, or planning to become pregnant during the study period;\n      2. Patients with hepatitis B or hepatitis C:\n* Patients with a history of hepatitis B virus (HBV) infection must undergo HBV DNA testing; only patients with negative HBV DNA (HBV DNA \\< 1000 copies/mL or \\< 200 IU/mL or below the upper limit of normal) are eligible for participation in this study;\n\n  * Among patients who are positive for hepatitis C virus (HCV) antibodies, only those with negative HCV RNA by polymerase chain reaction (PCR) testing are eligible to participate in this study;\n\n    (3) Patients with a positive test result for human immunodeficiency virus (HIV);\n\n    (4) Major surgery (excluding diagnostic procedures) within 28 days prior to randomization, or anticipated major surgery during the study period;\n\n    (5) Significant cardiovascular disease, such as heart disease defined as New York Heart Association (NYHA) class II or higher, myocardial infarction within 3 months prior to randomization, unstable arrhythmia, unstable angina, cerebrovascular accident, or transient ischemic attack. Patients with known coronary artery disease, congestive heart failure not meeting the above criteria, or left ventricular ejection fraction \\< 50% must be receiving stable optimal therapy as determined by the treating physician; consultation with a cardiologist may be obtained if necessary;\n\n    (6) Severe infection occurring within 4 weeks prior to the first dose, including but not limited to infection requiring hospitalization, sepsis, or severe pneumonia; or active infection requiring systemic anti-infective therapy within 2 weeks prior to the first dose (excluding antiviral therapy for hepatitis B or C).\n\n    3\\. Medication-related exclusion criteria:\n    1. Conditions affecting oral intake or gastrointestinal absorption, including dysphagia, malabsorption, uncontrolled vomiting, difficulty in food intake, requirement for tube feeding or parenteral nutritional support, anorexia nervosa, psychiatric disease-related anorexia, or pain-related difficulty eating;\n    2. Current or planned use of other medications intended to increase appetite or body weight, including systemic corticosteroids (except short-term dexamethasone administered during chemotherapy), androgens, progestational agents, thalidomide, olanzapine, anamorelin, or other appetite stimulants;\n    3. Cushing syndrome, adrenal or pituitary insufficiency, poorly controlled diabetes mellitus, or uncontrolled hypertension with systolic blood pressure ≥ 160 mmHg or diastolic blood pressure ≥ 100 mmHg despite oral antihypertensive therapy;\n    4. Esophageal or gastric varices, severe ulcer, gastrointestinal perforation and/or fistula, gastrointestinal obstruction (including partial obstruction requiring parenteral nutrition), intra-abdominal abscess, or acute gastrointestinal bleeding within 6 months before the first dose;\n    5. Known hypersensitivity to any component of the study drug;\n    6. Any other condition considered by the investigator to make the patient unsuitable for participation in the study.",
   "enrollment": 68,
   "has_results": false,
@@ -93,16 +93,16 @@
    "biomarkers_required": [],
    "ecog_max": 2,
    "key_exclusions_ko": [
-    "활동성 중추신경계(뇌) 전이",
+    "활동성 뇌전이",
     "조절되지 않는 종양 관련 통증",
-    "최근 6개월 이내 복수 또는 하지 부종 병력",
-    "췌장암 외 다른 악성 종양 병력",
-    "조절되지 않는 심혈관 질환"
+    "5년 이내 다른 암 병력",
+    "활동성 B형 또는 C형 간염",
+    "중증 심혈관 질환"
    ],
    "max_prior_lines": 0,
    "measurable_required": true,
    "min_prior_lines": 0,
-   "notes_ko": "이전 전신 항암 치료 경험이 없는 국소 진행성 또는 전이성 췌장암 및 악액질 환자",
+   "notes_ko": "이전 전신 항암 치료력이 없는 국소 진행성 또는 전이성 췌장암 환자 중 악액질 또는 전악액질이 동반된 환자를 위한 시험입니다.",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [

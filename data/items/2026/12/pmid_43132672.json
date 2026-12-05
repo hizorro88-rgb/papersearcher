@@ -8,8 +8,9 @@
   "Falasca M"
  ],
  "categories": [
-  "drug",
+  "basic",
   "treatment",
+  "drug",
   "diagnosis"
  ],
  "entities": [],
@@ -23,8 +24,13 @@
   }
  ],
  "id": "pmid:43132672",
- "importance": 0.69,
- "key_points_ko": [],
+ "importance": 0.64,
+ "key_points_ko": [
+  "SLC 수송체는 췌관선암(PDAC)의 영양분 획득, 젖산 교환, 산화환원 균형, pH 항상성을 조절합니다.",
+  "ABC 수송체는 약물 내성에 기여하고 내인성 지질 수송 및 세포내 신호 전달을 조절합니다.",
+  "인간 평형형 뉴클레오사이드 수송체 1(human equilibrative nucleoside transporter 1)은 보조 젬시타빈(gemcitabine) 치료 환자군에서 예측 잠재력을 보였으나 임상적 일관성이 부족합니다.",
+  "수송체 억제, 대사 보상, 억제제 선택성 등의 요인으로 인해 임상 적용에는 한계가 존재합니다."
+ ],
  "last_updated": "2026-12-04",
  "links": {
   "doi": "10.1016/j.jbior.2026.101196",
@@ -47,11 +53,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43132672/"
  },
- "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) exhibits prominent metabolic plasticity and therapeutic resistance within a poorly perfused, desmoplastic microenvironment. This narrative review synthesises mechanistic, preclinical and clinical evidence on solute carrier (SLC) and ATP-binding cassette (ABC) transporters to assess their contributions to PDAC progression, chemoresistance and therapeutic vulnerability.",
- "summary_source": "excerpt",
+ "summary_ko": "본 문헌은 췌관선암(PDAC)에서 용질 운반체(SLC)와 ATP-결합 카세트(ABC) 수송체의 역할을 검토한 서사적 문헌고찰(narrative review)입니다. SLC 수송체는 영양분 흡수, 젖산 교환, 산화환원 균형 및 pH 항상성을 조절하여 종양 성장과 철사멸(ferroptosis) 저항성을 지원합니다. ABC 수송체는 약물 내성에 기여하며 내인성 지질 수송과 세포내 신호 전달을 조절합니다. 전임상 및 임상 증거를 바탕으로 대사 수송 억제, 약물 흡수 회복, 면역관문 억제제 병용 등의 전략이 논의되었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Transporters in pancreatic ductal adenocarcinoma: Metabolic adaptation, chemoresistance, and therapeutic opportunities",
- "title_ko": null,
+ "title_ko": "췌관선암의 수송체: 대사 적응, 항암제 내성, 치료 기회",
  "trial": null,
  "type": "paper"
 }
