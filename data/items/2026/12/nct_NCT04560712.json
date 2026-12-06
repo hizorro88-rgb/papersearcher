@@ -20,11 +20,11 @@
  "id": "nct:NCT04560712",
  "importance": 0.71,
  "key_points_ko": [
-  "췌장암 및 대장암 개복 수술 환자 총 70명을 대상으로 진행되는 연구입니다.",
-  "수술 후 1일 차부터 최대 7일 동안 하루 1회 25분씩 침술 치료를 진행합니다.",
-  "표준 치료군과 비교하여 수술 후 오피오이드 진통제 사용량, 통증 조절 만족도, 입원 기간을 비교 분석합니다."
+  "개복 췌장암 또는 대장암 수술을 받는 환자 70명을 대상으로 진행되는 연구입니다.",
+  "수술 다음 날부터 최대 7일간 매일 25분간 침술치료를 시행합니다.",
+  "표준 케어군과 비교하여 수술 후 마약성 진통제 사용량, 통증 수치, 입원 기간 등을 비교 분석합니다."
  ],
- "last_updated": "2026-12-05",
+ "last_updated": "2026-12-06",
  "links": {
   "doi": null,
   "nct": [
@@ -47,11 +47,11 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT04560712"
  },
- "summary_ko": "이 임상시험은 개복 수술을 받는 췌장암 및 대장암 환자를 대상으로 수술 후 침술(Acupuncture) 치료의 통증 완화 효과와 실행 가능성을 평가합니다. 환자들은 수술 다음 날부터 하루 1회 25분간 침술 치료를 받는 군과 표준 관리만을 받는 군으로 무작위 배정됩니다. 수술 후 오피오이드(Opioid) 진통제 사용량, 통증 수치, 병원 체류 기간, 식이 회복 등을 비교 평가합니다.",
+ "summary_ko": "개복 대장암 또는 췌장암 수술을 받는 환자를 대상으로 수술 후 침술(Acupuncture Therapy) 치료의 통증 완화 효과 및 실행 가능성을 평가하는 임상시험입니다. 환자들은 수술 다음 날부터 최대 7일간 하루 25분씩 1회 침술치료를 받는 군과 표준 케어만 받는 군으로 무작위 배정됩니다. 연구진은 두 그룹 간의 수술 후 마약성 진통제(Opioid) 사용량, 통증 정도, 통증 조절 만족도 및 입원 기간 등을 비교 평가합니다.",
  "summary_source": "llm",
  "tags": [],
  "title": "Acupuncture for the Management of Postoperative Pain in Patients With Pancreatic or Colorectal Cancer Undergoing Surgery",
- "title_ko": "췌장암 또는 대장암 수술 환자의 수술 후 통증 관리를 위한 침술 치료 임상시험",
+ "title_ko": "췌장암 또는 대장암 수술 환자의 수술 후 통증 관리를 위한 침술치료 임상시험",
  "trial": {
   "conditions": [
    "Resectable Colorectal Carcinoma",
@@ -59,7 +59,7 @@
    "Resectable Pancreatic Carcinoma"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n* 췌장암 또는 대장암으로 개복 위장관 암 절제술을 받는 환자\n* 영어를 이해하고 읽을 수 있는 환자\n* 임상시험 동의서에 서명하고 프로토콜을 준수할 수 있는 환자\n\n제외 기준:\n* 7일 이상 일일 90mg MME(모르핀 밀리그램 상당량) 초과의 만성 오피오이드 사용 이력이 있는 환자\n* 기계적 장폐색 환자\n* 입원 후 활동성 발작 증상이 있는 환자\n* 인지 기능 장애가 있거나 침술 시술에 협조할 수 없는 환자\n* 수술 직후 중환자실(ICU)로 이송되는 환자\n* 최근 6개월 이내에 복강 내 수술을 받은 이력이 있는 환자\n* 감염 등 침술 시술에 금기사항이 있거나 침술 부위에 접근이 불가능한 환자",
+  "eligibility_ko": "선정 기준:\n• 개복 위장관 암(췌장암 또는 대장암) 절제 수술을 받는 환자\n• 영어 읽기 및 이해가 가능한 환자\n• 서면 동의서에 서명하고 프로토콜 요구사항을 준수할 수 있는 환자\n• 치료 동의가 가능한 환자\n\n제외 기준:\n• 7일 초과 기간 동안 90mg MME 초과의 장기 마약성 진통제 사용 이력이 있는 환자\n• 기계적 장폐색이 있는 환자\n• 입원 후 활동성 발작 증상이 있는 환자\n• 인지 기능 저하 또는 침술 시술에 협조할 수 없는 환자\n• 최근 6개월 이내 복강 내 수술 이력이 있는 환자\n• 감염 등 침술 금기증이 있거나 혈위 접근이 불가능한 환자",
   "eligibility_text": "Inclusion Criteria:\n\n* Undergoing open gastrointestinal cancer resection (pancreatic or colorectal)\n* Must understand and read English\n* Sign a written informed consent and willing to follow protocol requirements\n* Able to consent to treatment\n\nExclusion Criteria:\n\n* Chronic opioid use \\> 90 mg MME (morphine milligram equivalents) for more than 7 days\n* Mechanical bowel obstruction\n* Active seizure activity after admission\n* Compromised cognitive function per referring physician and/or inability to cooperate with acupuncture procedure\n* Direct admission to intensive care unit after operation will result in removal from protocol\n* Prior intra-abdominal operation in the past 6 months\n* Any contraindications to acupuncture including infections or inability to access acupoint sites",
   "enrollment": 70,
   "has_results": false,
@@ -78,16 +78,16 @@
    "biomarkers_required": [],
    "ecog_max": null,
    "key_exclusions_ko": [
-    "만성 고용량 오피오이드 사용 이력",
-    "기계적 장폐색",
-    "활동성 발작",
     "최근 6개월 이내 복강 내 수술 이력",
-    "수술 후 중환자실 직행 환자"
+    "고용량 마약성 진통제(90mg MME 초과) 7일 초과 장기 복용",
+    "기계적 장폐색 또는 입원 후 활동성 발작",
+    "침술 금기증(감염 등) 또는 시술 협조 불가",
+    "수술 후 중환자실(ICU) 직행 입원"
    ],
    "max_prior_lines": null,
    "measurable_required": null,
    "min_prior_lines": null,
-   "notes_ko": "개복 절제 수술을 받는 췌장암 또는 대장암 환자",
+   "notes_ko": "개복 절제 수술을 받는 췌장암 또는 대장암 환자 중 수술 후 침술 치료 연구 참여자",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [

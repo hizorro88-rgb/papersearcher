@@ -20,11 +20,11 @@
  "id": "nct:NCT07354919",
  "importance": 0.82,
  "key_points_ko": [
-  "목표 환자 수는 총 34명입니다.",
-  "1차 평가 시점은 6주(43일)째입니다.",
-  "환자들은 경구용 axelopran을 최대 1년 이상 매일 복용합니다."
+  "하루 평균 5mg OME 이상의 오피오이드를 복용 중인 진행성 고형암 환자 34명을 대상으로 합니다.",
+  "이전 표준 치료 후 진행된 국소진행성 또는 전이성 췌장암 환자가 참여 대상에 포함됩니다.",
+  "투여 후 6주(43일) 시점까지의 종양 진행 지연, 장 기능 개선, 염증 수치 변화를 주요하게 평가합니다."
  ],
- "last_updated": "2026-12-05",
+ "last_updated": "2026-12-06",
  "links": {
   "doi": null,
   "nct": [
@@ -47,7 +47,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT07354919"
  },
- "summary_ko": "본 2상 임상시험은 폐암, 유방암, 췌장암, 전립선암 및 기타 고형암 환자를 대상으로 axelopran(액셀로프란) 단독 요법이 암 통제에 미치는 영향을 평가합니다. 환자들은 표준 전신 치료 후 질병이 진행되었으며, 치료 지연 기간 동안 경구용 axelopran을 복용합니다. 연구의 주요 목적은 종양 진행 지연 효과, 장기 복용 시 안전성, 장 운동 및 삶의 질 개선, 그리고 전신 염증 감소 여부를 확인하는 것입니다. 목표 환자 수는 34명이며, 환자들은 최대 1년 이상 약물을 복용하며 추적 관찰을 받습니다.",
+ "summary_ko": "오피오이드(마약성 진통제)를 복용 중인 진행성 췌장암 및 기타 고형암 환자를 대상으로 axelopran(액셀로프란) 단일요법의 종양 진행 지연 효과와 안전성을 평가하는 2상 임상시험입니다. 이전 표준 항암치료 후 진행하거나 재발한 환자 34명을 대상으로 진행됩니다. 참여 환자는 매일 경구용 액셀로프란을 복용하며 장 기능, 삶의 질 및 염증 지표 변화를 평가받습니다.",
  "summary_source": "llm",
  "tags": [
   "cancer",
@@ -56,7 +56,7 @@
   "Metastatic"
  ],
  "title": "Axelopran for Advanced Cancer in Patients Receiving Opioids",
- "title_ko": "오피오이드를 투여받는 진행성 암 환자를 위한 axelopran 임상시험",
+ "title_ko": "오피오이드를 복용 중인 진행성 암 환자를 위한 axelopran(액셀로프란) 2상 임상시험",
  "trial": {
   "conditions": [
    "Breast Cancer",
@@ -84,7 +84,7 @@
     "phone": "952-993-6071"
    }
   ],
-  "eligibility_ko": "선정 기준:\n1. 18세 이상의 성인.\n2. 조직학적 또는 세포학적으로 확진된 췌장암 및 기타 고형암으로, 국소 진행성 또는 전이성 단계에서 세포독성 항암화학요법을 포함한 표준 전신 치료 후 재발 또는 진행된 환자 (단, 환자가 거부하거나 부적격한 경우는 예외).\n3. 치유 목적의 치료 계획이 없는 진행성 단계(국소 진행성 또는 전이성).\n4. 스크리닝 시점에서 예상 기대 수명 최소 2개월 이상.\n5. 최근 3일 동안 평균 5mg OME/day 이상의 오피오이드 약물을 현재 복용 중인 환자.\n6. RECIST v1.1 기준에 부합하는 최소 1개의 측정 가능한 병변.\n\n제외 기준:\n1. 문합술이 필요한 위장관 수술 병력.\n2. 위장관 직접 침습이나 확장을 유발하는 활성 악성 종양.\n3. 즉각적인 중추신경계 치료가 필요한 활성 및 미치료 뇌전이.\n4. 최근 3개월 이내의 임상적으로 유의미한 장 기능 장애 (장폐색, 분만폐쇄 등).",
+  "eligibility_ko": "선정 기준:\n• 18세 이상의 진행성(국소진행성 또는 전이성) 고형암(췌장암, 폐암, 유방암, 전립선암 등) 환자\n• 췌장암의 경우 국소진행성/전이성 단계에서 최소 1차 이상의 전신 세포독성 항암화학요법을 받은 후 재발 또는 진행한 환자 (부적합/거부 제외)\n• 최근 3일간 하루 평균 5mg OME 이상의 오피오이드(마약성 진통제)를 복용 중인 환자\n• RECIST v1.1 기준 최소 1개 이상의 측정 가능한 병변이 있는 환자\n• 예상 생존 기간이 최소 2개월 이상인 환자\n• 첫 43일간 종양 상태 재평가를 위해 다음 차수 항암치료를 연기하는 데 동의하는 환자\n\n제외 기준:\n• 장 문합술이 필요했던 위장관 수술 이력이 있는 환자\n• 암의 국소 전이 또는 원격 전이로 인해 위장관을 직접 침범한 환자\n• 즉각적인 치료(수술 또는 방사선)가 필요한 활성 뇌전이 환자 (치료 후 안정된 뇌전이는 가능)\n• 장폐색, 관장 치료가 필요한 분변 지림, 활성 성 장질환 등 최근 3개월 이내 임상적으로 유의미한 위장관 장애가 있는 환자",
   "eligibility_text": "Inclusion Criteria:\n\n1. Adults (aged 18 or more at enrollment).\n2. Histologically or cytologically proven cancer of the prostate (carcinoma), breast (carcinoma), pancreas (carcinoma), lung (non-small cell lung carcinoma (NSCLC)), and other solid tumors (melanoma, biliary tract cancers, bladder cancer, esophageal cancer, gastric cancer, GI stromal tumor, head and neck squamous cell cancer, hepatocellular carcinoma, renal cell cancer, mesothelioma, small cell lung cancer (or small cell carcinoma of other primary), cervical cancer, and uterine cancer) that has relapsed or progressed on or after a standard systemic treatment that has included cytotoxic chemotherapy (where applicable) in the locally advanced/metastatic setting, unless patient refused or is ineligible to receive cytotoxic chemotherapy.\n3. Advanced stage (locally advanced or metastatic) with no definitive plans for curative-intent therapy.\n4. A minimum life expectancy of at least 2 months at the time of the screening visit.\n5. Current use of an opioid medication with an average of 5mg OME/day over the past 3 days.\n6. At least one measurable lesion meeting RECIST v1.1 criteria.\n7. At least 2 weeks since last cancer-directed therapy:\n\n   1. NSCLC and pancreatic cancer must have received at least one line of systemic cytotoxic chemotherapy (+/- immune checkpoint inhibitor) in the locally advanced/metastatic setting, unless patient refuses or is ineligible to receive.\n   2. Breast cancer must be considered refractory to hormone therapy (i.e., progressed on standard estrogen blocking therapy) or hormone negative (i.e., estrogen and progesterone-receptor negative) and have received at least one line of systemic cytotoxic chemotherapy in the locally advanced/metastatic setting, unless patient refuses or is ineligible to receive.\n   3. Prostate cancer must be considered metastatic castrate-resistant prostate cancer (mCRPC) and have progressed on at least one androgen receptor pathway inhibitor (ARPI) and docetaxel, unless patient refuses or is ineligible to receive. Docetaxel could be given in the metastatic castrate-sensitive setting, and/or later in the mCRPC setting. Baseline testosterone level must be \\<50 ng/dL and surgical or ongoing medical castration must be maintained throughout the duration of the study.\n   4. Other solid tumors (melanoma, biliary tract cancers, bladder cancer, esophageal cancer, gastric cancer, GI stromal tumor, head and neck squamous cell cancer, hepatocellular carcinoma, renal cell cancer, mesothelioma, small cell lung cancer (or small cell carcinoma of other primary), cervical cancer, and uterine cancer) must have received at least one line of disease-specific standard systemic therapy (chemotherapy, targeted therapy, and/or immune checkpoint inhibitor in the locally advanced/metastatic setting, unless patient refuses or is ineligible to receive.\n8. Patients must a) have relapsed or progressed on or after all standard therapy, b) be intolerant to standard therapy, c) not have standard therapy available that confers a significant clinical benefit, d) decline other standard therapy or agree with treating oncologist that a period of active surveillance off therapy is reasonable.\n9. Clinician and patient are willing to attempt a delay in next line of systemic cancer therapy (if available) until day 43 to assess change in cancer status on repeat imaging. Clinician can move to next line of therapy at any time if a patient's clinical course changes and urgent new treatment is required. Patients will be allowed to remain on axelopran if that occurs.\n\n   a) Planned palliative radiation therapy should be completed prior to study enrollment. Palliative radiation done during the primary study period would be considered next line of cancer therapy.\n10. Must be willing to report baseline and required patient-reported outcomes and report daily bowel movement frequency for monitoring stool changes.\n11. For a female subject of childbearing potential, must have documentation of a negative serum pregnancy test at Screening and a negative urine pregnancy test on Day 1. All women are considered to be of childbearing potential unless they are postmenopausal (amenorrheic for at least 2 years) or documented to be surgically sterile (bilateral tubal ligation or hysterectomy).\n12. Sexually active subjects must use a highly effective method of contraception during the study and for at least 90 days after completion of study drug dosing.\n\n    1. A highly effective method of birth control is defined as one that results in a low failure rate (i.e., \\< 1% per year) when used consistently and correctly, such as condom + diaphragm, condom + spermicide, diaphragm + spermicide, or intrauterine device (IUD) with documented failure rate of \\< 1% per year, or oral/injectable/implanted hormonal contraceptives used in combination with an additional barrier method.\n    2. Males should refrain from donating sperm during the study and for 90 days after completion of study drug.\n\nExclusion Criteria:\n\n1. Any previous gastrointestinal surgery requiring anastomosis. Patients with history of uncomplicated appendectomy, cholecystectomy, and other simple gastrointestinal surgery that did not require anastomosis are eligible for the trial.\n2. Any of the included cancer cohorts where active malignancy causes direct extension/invasion of the GI tract from local spread or distant metastasis.\n3. Active, untreated brain metastases requiring immediate CNS-directed therapy (e.g., surgery or radiation). Patients with previously treated or clinically stable brain metastases that do not require immediate intervention are eligible.\n4. Current or recent (within 3 months) clinically significant bowel dysfunction, including bowel obstruction, fecal impaction requiring medical intervention, active inflammatory bowel disease, or other gastrointestinal or pelvic disorders that impair bowel transit or bowel function, in the opinion of the investigator. Stable chronic gastrointestinal conditions without active symptoms or recent complications are permitted.\n5. Subject is unable to eat, drink, take, or hold down oral medications.\n6. Use of alvimopan, naltrexone, methylnaltrexone, naloxone, lubiprostone, linaclotide, or tapentadol therapy within 14 days before enrollment and inability or unwillingness to discontinue use until the end of the study.\n7. Receipt of strong inhibitors of CYP3A4 (e.g., antifungal azoles) or strong inducers of CYP3A4 (e.g., rifampin or carbamazepine), including any herbal medications such as St. John's Wort, within the last 14 days or 5 half-lives, whichever is longer, prior to study drug administration. Dietary CYP3A4 inhibitors must not be taken within 7 days of study drug administration.\n8. Receipt of inhibitors of p-glycoprotein (P-gp) within the last 14 days prior to study drug administration.\n9. Receipt of anti-VEGF therapies (i.e. bevacizumab) within the last 14 days prior to study drug administration.\n10. Subjects with clinically significant abnormal ECG in the opinion of the investigator at screening or before axelopran initiation, or a QTc \\> 470 msec (per Fridericia's correction).\n11. Any other serious/unstable, inadequately controlled medical condition which, in the opinion of the investigator, could confound or interfere with evaluation of safety, efficacy, or tolerability of the investigational drug, or prevent compliance with the study protocol.\n12. Women who are pregnant, breastfeeding, or of childbearing potential without the use of birth control.",
   "enrollment": 34,
   "has_results": false,
@@ -101,14 +101,15 @@
    "biomarkers_required": [],
    "ecog_max": null,
    "key_exclusions_ko": [
-    "문합술이 필요한 위장관 수술 병력",
-    "즉각적인 치료가 필요한 활성 뇌전이",
-    "최근 3개월 이내의 임상적으로 유의미한 장 기능 장애"
+    "장 문합술 등 위장관 수술 이력",
+    "암의 위장관 직접 침범",
+    "치료가 필요한 활성 뇌전이",
+    "장폐색 등 최근 3개월 이내 중증 위장관 장애"
    ],
    "max_prior_lines": null,
    "measurable_required": true,
    "min_prior_lines": 1,
-   "notes_ko": "표준 전신 치료 후 재발 또는 진행된 오피오이드 복용 중인 국소 진행성 또는 전이성 췌장암 환자",
+   "notes_ko": "오피오이드 진통제를 복용 중이며 이전 항암치료 후 진행된 국소진행성 또는 전이성 췌장암 환자",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [

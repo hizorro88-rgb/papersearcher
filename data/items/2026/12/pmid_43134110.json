@@ -29,11 +29,11 @@
   "RBBP4 억제 시 세포 증식이 억제되고 G2-M기 세포주기 전이가 차단되었습니다.",
   "동물 이식 모델(Xenograft)에서 RBBP4 억제가 종양 성장을 크게 감소시켰습니다."
  ],
- "last_updated": "2026-12-05",
+ "last_updated": "2026-12-06",
  "links": {
   "doi": "10.1002/cam4.72565",
   "nct": [],
-  "pmcid": null,
+  "pmcid": "PMC13835121",
   "pmid": "43134110"
  },
  "pub_types": [

@@ -22,7 +22,7 @@ search:
 | [NALIRIFOX](nalirifox.md) | 요법 | 33 | 2026-11-28 |
 | [FOLFIRINOX](folfirinox.md) | 요법 | 109 | 2026-12-05 |
 | [gemcitabine plus nab-paclitaxel](gem-nabp.md) | 요법 | 152 | 2026-12-05 |
-| [autogene cevumeran](autogene-cevumeran.md) | 약물 | 2 | 2026-12-05 |
+| [autogene cevumeran](autogene-cevumeran.md) | 약물 | 2 | 2026-12-06 |
 | [zolbetuximab](zolbetuximab.md) | 약물 | 3 | 2026-11-05 |
 | [Whipple](whipple.md) | 시술·수술 | 65 | 2026-12-05 |
 | [distal pancreatectomy](distal-pancreatectomy.md) | 시술·수술 | 22 | 2026-11-18 |

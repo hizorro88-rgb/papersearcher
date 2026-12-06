@@ -1,29 +1,6 @@
 {
  "runs": [
   {
-   "date": "2026-10-08",
-   "llm": {
-    "attempted": 13,
-    "cache_read_tokens": 0,
-    "errors": [],
-    "failed": 0,
-    "input_tokens": 19162,
-    "model": "gemini-3.8-flash",
-    "models_used": {
-     "gemini-3.5-flash-lite": 1,
-     "gemini-3.6-flash": 1,
-     "gemini-3.7-flash": 4,
-     "gemini-3.8-flash": 7
-    },
-    "output_tokens": 7028,
-    "provider": "gemini",
-    "succeeded": 13
-   },
-   "new": 13,
-   "total": 447,
-   "updated": 0
-  },
-  {
    "date": "2026-10-09",
    "llm": {
     "attempted": 28,
@@ -1559,24 +1536,48 @@
    "new": 27,
    "total": 1680,
    "updated": 6
+  },
+  {
+   "date": "2026-12-06",
+   "llm": {
+    "attempted": 34,
+    "cache_read_tokens": 958,
+    "errors": [
+     "nct:NCT07066995: RemoteProtocolError: Server disconnected without sending a response."
+    ],
+    "failed": 1,
+    "input_tokens": 75701,
+    "model": "gemini-3.6-flash",
+    "models_used": {
+     "gemini-3.6-flash": 18,
+     "gemini-3.7-flash": 1,
+     "gemini-3.8-flash": 14
+    },
+    "output_tokens": 27217,
+    "provider": "gemini",
+    "succeeded": 33
+   },
+   "new": 2,
+   "total": 1682,
+   "updated": 0
   }
  ],
  "sources": {
   "clinicaltrials": {
-   "at": "2026-12-05T02:43:48+00:00",
-   "count": 47,
+   "at": "2026-12-06T01:58:24+00:00",
+   "count": 32,
    "error": null,
    "ok": true
   },
   "europepmc": {
-   "at": "2026-12-05T02:44:04+00:00",
-   "count": 6,
+   "at": "2026-12-06T01:58:25+00:00",
+   "count": 4,
    "error": null,
    "ok": true
   },
   "pubmed": {
-   "at": "2026-12-05T02:43:48+00:00",
-   "count": 77,
+   "at": "2026-12-06T01:58:24+00:00",
+   "count": 51,
    "error": null,
    "ok": true
   }

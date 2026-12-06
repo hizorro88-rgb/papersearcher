@@ -1,6 +1,6 @@
-<div class="ps-stats"><div class="ps-stat"><b>1,680</b><span>누적 수집<br><small>논문·소식 1,037 · 임상시험 643</small></span></div><div class="ps-stat"><b>+27</b><span>오늘 신규<br><small>갱신 38건</small></span></div><div class="ps-stat"><b>32</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
+<div class="ps-stats"><div class="ps-stat"><b>1,682</b><span>누적 수집<br><small>논문·소식 1,039 · 임상시험 643</small></span></div><div class="ps-stat"><b>+2</b><span>오늘 신규<br><small>갱신 33건</small></span></div><div class="ps-stat"><b>32</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
 
-최근 수집일: [2026-12-05](_generated/daily/2026/12/05.md)
+최근 수집일: [2026-12-06](_generated/daily/2026/12/06.md)
 
 <a id="pmid-43112852"></a>
 #### [생식세포 HLA 변이가 췌장암 위험 및 생존에 미치는 영향과 KRAS와의 상호작용: 다중 코호트 평가 및 메타분석](https://pubmed.ncbi.nlm.nih.gov/43112852/)

@@ -23,11 +23,11 @@
  "id": "nct:NCT05968326",
  "importance": 0.92,
  "key_points_ko": [
-  "수술 후 완전 절제(R0 또는 R1)를 받은 췌관선암 환자 260명을 대상으로 진행하는 무작위 배정 2상 임상시험입니다.",
-  "표준 보조요법인 mFOLFIRINOX 단독 요법 대비 autogene cevumeran 백신과 atezolizumab을 추가 병용하는 요법의 효과와 안전성을 비교합니다.",
-  "수술 후 6~12주 이내이며 재발이나 잔류 질환의 증거가 없어야 참여가 가능합니다."
+  "수술로 절제(R0 또는 R1)된 T1-T3, N0-N2, M0 병기의 췌관선암 환자 260명을 대상으로 하는 무작위 배정 2상 시험입니다.",
+  "수술 후 6~12주 시점에 맞춤형 암 백신 autogene cevumeran + atezolizumab + mFOLFIRINOX 병용군과 mFOLFIRINOX 단독군을 비교합니다.",
+  "이전에 선행화학요법이나 보조요법 등 전신 항암치료를 전혀 받지 않은 환자만 등록할 수 있습니다."
  ],
- "last_updated": "2026-12-05",
+ "last_updated": "2026-12-06",
  "links": {
   "doi": null,
   "nct": [
@@ -50,17 +50,17 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT05968326"
  },
- "summary_ko": "수술로 암을 완전 절제한 췌관선암(PDAC) 환자를 대상으로 맞춤형 암 백신 autogene cevumeran(오토진 세부메란), 면역항암제 atezolizumab(아테졸리주맙), 항암화학요법 mFOLFIRINOX 병용 치료의 유효성과 안전성을 평가하는 2상 임상시험입니다. 이전에 전신 항암 치료를 받은 적이 없고 수술 후 잔여 병변이 없는 환자 260명을 대상으로 mFOLFIRINOX 단독 치료군과 비교합니다. 맞춤형 신생항원 mRNA 백신과 면역관문억제제를 병용하여 수술 후 재발을 줄일 수 있는지 확인합니다.",
+ "summary_ko": "이 임상시험은 췌관선암(PDAC) 수술 후 암이 육안상 완전히 절제되고 잔존 질환이 없는 환자를 대상으로 합니다. 수술 후 보조요법(adjuvant)으로 맞춤형 mRNA 백신인 autogene cevumeran(오토진 세부메란)과 면역항암제 atezolizumab(아테졸리주맙), 복합항암화학요법 mFOLFIRINOX를 함께 투여하는 병용요법의 유효성과 안전성을 표준 mFOLFIRINOX 단독 투여와 비교 평가합니다. 이전에 췌장암으로 전신 항암치료를 받은 적이 없어야 참여할 수 있습니다. 목표 대상자 수는 총 260명입니다.",
  "summary_source": "llm",
  "tags": [],
  "title": "A Study of the Efficacy and Safety of Adjuvant Autogene Cevumeran Plus Atezolizumab and mFOLFIRINOX Versus mFOLFIRINOX Alone in Participants With Resected PDAC",
- "title_ko": "수술 후 췌장암 환자 대상 autogene cevumeran, 아테졸리주맙, mFOLFIRINOX 병용 보조요법 2상 임상시험",
+ "title_ko": "완전 절제된 췌관선암 환자 대상 보조요법으로서 오토진 세부메란, 아테졸리주맙, mFOLFIRINOX 병용요법과 mFOLFIRINOX 단독요법 비교 2상 임상시험",
  "trial": {
   "conditions": [
    "Adenocarcinoma, Pancreatic Ductal"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n* 조직학적으로 확인된 췌관선암(PDAC) 환자\n* 수술 병기 T1-T3, N0-N2, M0 (원격전이 없음)\n* 육안상 완전 절제(R0 또는 R1)를 시행받은 환자\n* 수술 후 치료 시작 전 28일 이내에 잔류 질환이 명백히 없음이 확인된 환자\n* 수술 후 6~12주 사이의 시점인 환자\n* 수술에서 완전히 회복되었으며 적절한 장기 및 혈액 기능을 가진 성인\n\n제외 기준:\n* 췌장암으로 이전에 수술 전 항암(선행화학요법)이나 수술 후 보조항암 치료를 받은 이력\n* 비장 절제 상태(비장을 포함한 원위부 췌장 절제술을 받은 경우 제외)\n* 2등급 이상의 말초신경병증 또는 설사를 유발하는 대장·직장 질환\n* 활동성 또는 과거 자가면역 질환, 면역결핍증 병력\n* DPD(dihydropyrimidine dehydrogenase) 효소 결핍증\n* 임신 중이거나 모유 수유 중인 여성",
+  "eligibility_ko": "선정 기준: • 조직학적으로 췌관선암(PDAC)으로 확진된 환자 • 병리학적 병기가 T1~T3, N0~N2, M0에 해당하는 환자 • 육안상 완전 절제(R0 또는 R1)가 이루어진 환자 • 치료 시작 전 28일 이내에 수술 후 잔여 질환이 없음이 명확히 확인된 환자 • 수술 후 6주에서 12주 사이에 도달하고 수술에서 완전히 회복된 환자 • 적절한 혈액 및 주요 장기 기능을 가진 환자 | 제외 기준: • 이전에 췌장암에 대해 선행항암, 보조항암, 유도항암 치료를 받은 환자 • 비장이 없거나 비장절제술을 동반한 원위부 췌장절제술을 받은 환자 • 2등급 이상의 기존 신경병증이 있는 환자 • 완전 DPD 결핍증 환자 • 활동성 또는 과거력의 자가면역질환이나 면역결핍증 환자 • 2등급 이상의 설사를 유발하는 장 질환 또는 수술 후 합병증이 있는 환자",
   "eligibility_text": "Inclusion Criteria:\n\n* Histologically confirmed diagnosis of PDAC\n* Pancreatic cancer tumor, lymph node, metastasis (TNM) pathological staging values of T1-T3, N0-N2, and M0 per the American Joint Committee on Cancer (AJCC) Cancer Staging Manual\n* Macroscopically complete (R0 or R1) resection of PDAC\n* Unequivocal absence of disease after surgery as assessed by the investigator within 28 days prior to treatment initiation\n* CA19-9 level measured within 14 days prior to initiation of study treatment\n* Interval of between 6 and 12 weeks since resection of PDAC\n* Full recovery from surgery and ability to receive atezolizumab, autogene cevumeran, and mFOLFIRINOX in the investigator's judgment\n* Adequate hematologic and end-organ function\n* Female participants of childbearing potential must be willing to avoid pregnancy during the treatment period and for 28 days after the final dose of autogene cevumeran, for 9 months after the last dose of chemotherapy, and for 5 months after the final dose of atezolizumab. They must refrain from donating eggs for 9 months after the last dose of chemotherapy.\n* Male participants with a female partner of childbearing potential or pregnant female partner must remain abstinent or use specified contraceptive methods during the treatment period and for 28 days after the final dose of autogene cevumeran and for 6 months after the last dose of chemotherapy. Men must refrain from donating sperm during this same period.\n\nExclusion Criteria:\n\n* Prior adjuvant, neoadjuvant, or induction treatment for pancreatic cancer\n* Plan for further adjuvant anti-cancer therapy for PDAC (e.g., radiotherapy and/or chemotherapy), not mandated per protocol, to be initiated after completion of mFOLFIRINOX treatment\n* Absence of spleen; distal pancreatectomy with splenectomy is exclusionary\n* Preexisting Grade \\>/=2 neuropathy\n* Known complete dihydropyrimidine dehydrogenase (DPD) deficiency including homozygous or compound heterozygous mutations of DPYD genetic locus associated with DPD deficiency\n* Disorders of the colon or rectum, or postoperative complication leading to Grade \\>/=2 diarrhea\n* Pregnancy or breastfeeding\n* Active or history of autoimmune disease or immune deficiency\n* Treatment with brivudine, sorivudine, or their chemically-related analogues, which are inhibitors of DPD, within 4 weeks prior to initiation of study treatment\n* Current or planned treatment with strong inhibitors or inducers of cytochrome P450 3A4 (CYP3A4) and/or uridine diphosphate glucoronosyltransferase 1A1 (UGT1A1).",
   "enrollment": 260,
   "has_results": false,
@@ -119,15 +119,15 @@
    "biomarkers_required": [],
    "ecog_max": null,
    "key_exclusions_ko": [
-    "비장 절제술을 받은 환자(원위부 췌장 절제술 시 비장 동반 절제 포함)",
-    "활동성 또는 과거 자가면역 질환이나 면역결핍 병력",
-    "2등급 이상의 기존 신경병증 또는 장 질환",
-    "수술 전/후 항암 치료를 이미 받은 병력"
+    "이전에 췌장암으로 항암치료(선행 또는 보조항암)를 받은 경우",
+    "비장이 없거나 비장절제술을 동반한 췌장절제술을 받은 경우",
+    "활동성 또는 과거의 자가면역질환이나 면역결핍증",
+    "2등급 이상의 신경병증 또는 만성 설사를 유발하는 질환"
    ],
    "max_prior_lines": 0,
    "measurable_required": false,
    "min_prior_lines": 0,
-   "notes_ko": "수술로 암을 완전 절제하고 잔류 병변이 없는 수술 후 보조요법 대상 췌장암 환자",
+   "notes_ko": "수술 후 잔여 질환이 없으며 이전 항암치료를 전혀 받지 않은 절제 후 췌관선암 환자",
    "prior_excluded": [
     "gemcitabine",
     "FOLFIRINOX",

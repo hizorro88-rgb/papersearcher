@@ -11,10 +11,12 @@
   "Shi C"
  ],
  "categories": [
+  "basic",
+  "drug",
   "diagnosis"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "preclinical",
  "first_seen": "2026-12-05",
  "history": [
   {
@@ -24,8 +26,12 @@
   }
  ],
  "id": "pmid:43134464",
- "importance": 0.61,
- "key_points_ko": [],
+ "importance": 0.55,
+ "key_points_ko": [
+  "CA19-9 양성 췌장암 세포 공간 분석을 통해 4가지 뚜렷한 전사 프로그램을 규명했습니다.",
+  "프로그램 발현이 전반적으로 높은 31개 종양 중 염증 관련 클러스터 1이 우세한 8개 종양은 나머지 23개에 비해 생존율이 더 낮았습니다.",
+  "암세포주 37개 분석에서 클러스터 1 활성이 높을수록 moexipril 약물에 대한 감수성이 더 높게 나타났습니다."
+ ],
  "last_updated": "2026-12-05",
  "links": {
   "doi": "10.64898/2026.11.20.767879",
@@ -48,11 +54,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43134464/"
  },
- "summary_ko": "Pancreatic cancer contains diverse cancer-cell states that complicate treatment selection. We asked whether targeted transcriptomics of glycan-defined PDAC cells would reveal novel and clinically informative subtypes.",
- "summary_source": "excerpt",
+ "summary_ko": "본 연구는 췌관선암(PDAC) 환자의 CA19-9 양성 종양 세포 부위를 정밀 분석하여 새로운 아형을 발굴하고자 진행되었습니다. 공간 전사체 분석을 통해 염증 및 조직 리모델링(클러스터 1), 증식(클러스터 2), 항원 제시 및 분화(클러스터 3), 단백질 합성(클러스터 4)의 4가지 유전자 발현 프로그램을 규명했습니다. 이 프로그램들은 환자 39명의 조직 검체 108개, 암 유전체 지도(TCGA) 데이터 161명, 암세포주 37개에서 일관되게 확인되었습니다. 특히 클러스터 1 발현이 두드러진 종양 환자는 다른 환자들에 비해 생존 기간이 더 짧은 것으로 나타났습니다. 약물 반응 분석에서는 클러스터 1 활성이 높을수록 moexipril(모엑시프릴)에 대한 감수성이 높아지는 등 아형별 치료 후보 약물과의 연관성이 관찰되었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "CA19-9-associated transcriptional programs in pancreatic ductal adenocarcinoma are linked to survival and drug sensitivity",
- "title_ko": null,
+ "title_ko": "췌관선암에서 CA19-9 관련 전사 프로그램과 생존율 및 약물 감수성의 연관성",
  "trial": null,
  "type": "paper"
 }

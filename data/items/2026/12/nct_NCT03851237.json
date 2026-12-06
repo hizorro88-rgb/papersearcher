@@ -4,8 +4,8 @@
  "categories": [
   "trial",
   "diagnosis",
-  "drug",
-  "surgery"
+  "treatment",
+  "drug"
  ],
  "entities": [],
  "evidence": "phase1",
@@ -20,11 +20,11 @@
  "id": "nct:NCT03851237",
  "importance": 0.81,
  "key_points_ko": [
-  "CCR2 표적 영상 조영제인 64Cu-DOTA-ECL1i를 투여하고 PET/CT 영상을 획득하는 임상 1상 시험입니다.",
-  "수술 전 조기 환자부터 항암치료 예정인 국소 진행성 및 전이성 췌장암 환자까지 다양한 병기를 대상으로 했습니다.",
-  "CCR2 표적 치료 등에 효과가 없을 환자를 사전에 선별하여 불필요한 부작용과 비용을 줄이는 것을 목표로 했습니다."
+  "총 69명의 췌관선암 환자를 대상으로 64Cu-DOTA-ECL1i PET/CT 영상 검사의 진단 및 예측 능력을 평가했습니다.",
+  "수술 전 초기 환자부터 국소진행성 및 전이성, 재발성 췌장암 환자까지 다양한 병기의 환자가 포함되었습니다.",
+  "CCR2 표적 치료 적합 환자를 미리 선별하는 영상 기반 진단 도구로서의 가능성을 검증했습니다."
  ],
- "last_updated": "2026-12-05",
+ "last_updated": "2026-12-06",
  "links": {
   "doi": null,
   "nct": [
@@ -47,17 +47,17 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT03851237"
  },
- "summary_ko": "본 임상 1상 시험은 췌관선암(PDAC) 환자를 대상으로 새로운 방사성의약품 조영제인 64Cu-DOTA-ECL1i를 이용한 양전자방출단층촬영(PET/CT)의 역할을 평가했습니다. 표준 항암화학요법이나 CCR2 표적 치료에 반응할 환자를 미리 선별하고 치료 반응을 관찰하기 위해 진행되었습니다. 수술을 앞둔 조기 췌장암 환자부터 국소 진행성, 전이성, 재발성 췌장암 환자까지 총 69명을 대상으로 시행되었습니다.",
+ "summary_ko": "이 임상시험은 췌관선암(PDAC) 환자를 대상으로 새로운 CCR2 영상 표적제인 64Cu-DOTA-ECL1i를 활용한 양전자 방출 단층촬영(PET/CT)의 유용성을 평가했습니다. CCR2 표적 치료에 반응할 환자를 치료 전에 미리 선별하고 치료 반응을 모니터링하기 위해 진행되었습니다. 절제 가능한 초기 환자부터 국소진행성, 전이성, 재발성 췌장암 환자 총 69명이 참여했습니다. 비효과적인 치료로 인한 부작용과 비용을 줄이고 췌장암 환자의 생존 및 삶의 질을 개선하는 것을 목표로 완료되었습니다.",
  "summary_source": "llm",
  "tags": [],
  "title": "CCR2 PET for Pancreatic Cancer Imaging and Prediction of Response to Standard and CCR2-Targeted Therapy",
- "title_ko": "췌장암 영상 진단 및 표준 치료와 CCR2 표적 치료 반응 예측을 위한 CCR2 PET 영상 임상 1상 시험",
+ "title_ko": "췌장암 영상 진단 및 표준·CCR2 표적 치료 반응 예측을 위한 CCR2 PET 1상 임상시험",
  "trial": {
   "conditions": [
    "Pancreatic Ductal Adenocarcinoma"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n• 만 18세 이상의 성인 췌관선암(PDAC) 환자\n• 휘플 수술 예정인 조기 국소 췌관선암 환자, 또는 선행항암화학요법 후 병기가 낮아져 수술이 가능해진 환자\n• 항암화학요법 예정인 경계성 절제 가능, 국소 진행성, 전이성 또는 재발성 췌관선암 환자\n• CCR2 표적 치료를 받을 수 있거나 동의한 경계성 절제 가능 또는 국소 진행성 췌관선암 환자\n• 1개 이상의 측정 가능한 병변(CT 또는 MRI 기준 최장 직경 10mm 이상, 재발 환자는 15mm 이상)이 있는 환자\n\n제외 기준:\n• 최근 5년 이내에 비흑색종 피부암을 제외한 다른 침습성 악성종양 병력이나 근거가 있는 환자\n• 회당 최대 90분간 진행되는 PET/CT 검사를 견딜 수 없는 환자\n• 임신 중이거나 수유 중인 환자",
+  "eligibility_ko": "선정 기준: • 만 18세 이상의 췌관선암(PDAC) 환자 • 휲플 수술 예정인 초기 환자 또는 선행보조항암요법 후 절제 가능해진 환자 (코호트 1a) • 항암화학요법 예정인 경계성 절제 가능, 국소진행성, 전이성 또는 재발성 환자 (코호트 1b) • CCR2 표적 치료 임상시험에 참여 가능한 경계성 절제 가능 또는 국소진행성 환자 (코호트 2) • CT 또는 MRI상 10mm 이상의 측정 가능한 병변이 1개 이상 존재하는 환자 (재발성 환자는 1.5cm 이상) • 임신 중이거나 수유 중이지 않은 여성\n\n제외 기준: • 최근 5년 이내 다른 침습성 악성 종양 병력이 있는 환자 (비멜라닌종 피부암 제외) • 세션당 최대 90분의 PET/CT 검사를 견딜 수 없는 환자",
   "eligibility_text": "Inclusion Criteria:\n\n* Adult patients 18 years of age or older with:\n\n  * newly diagnosed early-staged localized pancreatic ductal adenocarcinoma (PDAC) scheduled to undergo Whipple procedure (cohort 1a) or down-staged after neoadjuvant chemotherapy now eligible to undergo resection OR\n  * borderline resectable, locally advanced, metastatic, or recurrent PDAC (cohort 1b) scheduled to undergo chemotherapy OR\n  * borderline resectable, locally advanced PDAC (cohort 2) who is eligible and / or signed consent to undergo CCR2-targeted therapy example:\\[(phase 1/2 clinical trial combining an oral CCR2/5i (BMS-813160) with chemotherapy (gemcitabine plus nab-paclitaxel) and anti-PD-1 (nivolumab), PI, Dr. Kian Lim) HRPO #201806007 - closed to accrual March 2022\\] AND\n  * at least one measurable \\[defined as lesions that can be accurately measured in at least one dimension (longest diameter to be recorded) as ≥ 10 mm with CT scan or MRI\\] A cohort 1B subject who has been previously treated for PDAC with a diagnosis of recurrence and a lesion size of 1.5 cm or greater will be allowed to enroll before institution of therapy or within 20 days after starting a 2nd line or later (new therapy) for recurrent disease.\n* Able to give informed consent\n* Not currently pregnant or nursing: Subject must be surgically sterile (has had a documented bilateral oophorectomy and/or documented hysterectomy), post-menopausal (cessation of menses for more than 1 year), non-lactating, or of childbearing potential for whom a urine pregnancy test (with the test performed within the 24 hour period immediately prior to administration of 64Cu-DOTA-ECL1i) is negative\n\nExclusion Criteria:\n\n* Patients with other invasive malignancies, with the exception of non-melanoma skin cancer, who had (or have) any evidence of the other cancer present within the last 5 years\n* Unable to tolerate up to 90 min of PET/CT imaging per imaging session.",
   "enrollment": 69,
   "has_results": true,
@@ -75,20 +75,20 @@
    "biomarkers_required": [],
    "ecog_max": null,
    "key_exclusions_ko": [
-    "최근 5년 이내 다른 침습성 암 병력이 있는 경우 (비흑색종 피부암 제외)",
-    "최대 90분간의 PET/CT 촬영 자세를 유지하기 어려운 경우"
+    "최근 5년 이내에 다른 암 병력이 있는 경우 (비멜라닌종 피부암 제외)",
+    "최대 90분간 진행되는 PET/CT 촬영을 견디기 어려운 경우",
+    "임신 중이거나 수유 중인 여성"
    ],
    "max_prior_lines": null,
    "measurable_required": true,
    "min_prior_lines": null,
-   "notes_ko": "수술이나 항암치료, 또는 CCR2 표적 치료를 앞두고 영상 진단 평가를 받는 조기, 국소진행성, 전이성 췌장암 환자",
+   "notes_ko": "수술 예정이거나 항암 치료를 받는 국소진행성, 전이성, 재발성 췌장암 환자 중 CCR2 표적 영상 검사를 받는 환자 대상입니다.",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [
     "metastatic",
     "locally_advanced",
-    "resectable",
-    "neoadjuvant"
+    "resectable"
    ],
    "source": "llm"
   },

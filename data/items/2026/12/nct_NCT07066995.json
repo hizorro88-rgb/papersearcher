@@ -23,7 +23,7 @@
   "목표 환자 수는 60명이며 21세에서 90세 사이의 환자가 참여합니다.",
   "메소텔린(Mesothelin)과 클라우딘 18.2(Claudin 18.2)를 표적하는 CAR-T 세포를 순차 투여합니다."
  ],
- "last_updated": "2026-12-05",
+ "last_updated": "2026-12-06",
  "links": {
   "doi": null,
   "nct": [
@@ -46,8 +46,8 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT07066995"
  },
- "summary_ko": "이 임상시험은 수술이 불가능한 국소진행성 또는 전이성 췌관선암(PDAC) 환자를 대상으로 메소텔린(Mesothelin)과 클라우딘 18.2(Claudin 18.2)를 동시에 표적하는 자가 T세포 유전자 치료제(CAR-T 세포)를 평가합니다. 림프구 고갈 화학요법 후 두 가지 CAR-T 제품을 순차적으로 투여합니다. 이 연구는 항원 이질성을 해결하고 면역 회피를 줄여 종양 조절 효과를 높이는 것을 목표로 합니다.",
- "summary_source": "llm",
+ "summary_ko": "Autologous T-cells engineered to express CARs targeting Mesothelin and Claudin18.2, for Unresectable locally advanced or metastatic pancreatic adenocarcinoma (Pancreatic Ductal Adenocarcinoma, PDAC), administered as two separate sequential infusions following lymphodepleting chemotherapy\n\nPancreatic cancer is one of the most lethal malignancies, with a poor prognosis in advanced stages. Mesothelin (MSLN) and Claudin 18.2 (CLDN18.2) are tumor-associated antigens overexpressed in pancreatic adenoc…",
+ "summary_source": "excerpt",
  "tags": [
   "Pancreatic Cancer",
   "claudin 18.2",
@@ -85,27 +85,21 @@
   "locations_kr": [],
   "match": {
    "biomarkers_excluded": [],
-   "biomarkers_required": [
-    "other"
-   ],
+   "biomarkers_required": [],
    "ecog_max": 1,
-   "key_exclusions_ko": [
-    "심각한 심장 질환",
-    "활동성 감염",
-    "중추신경계 침범",
-    "이전 CAR-T 치료 경험"
-   ],
+   "key_exclusions_ko": [],
    "max_prior_lines": 1,
    "measurable_required": null,
    "min_prior_lines": 1,
-   "notes_ko": "이전 치료 경험이 있는 수술 불가 국소진행성 또는 전이성 췌관선암 환자",
+   "notes_ko": "",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [
     "metastatic",
-    "locally_advanced"
+    "locally_advanced",
+    "resectable"
    ],
-   "source": "llm"
+   "source": "rules"
   },
   "max_age": "90 Years",
   "min_age": "21 Years",

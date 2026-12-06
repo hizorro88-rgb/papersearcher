@@ -1,0 +1,63 @@
+{
+ "abstract": "INTRODUCTION: Pancreatic cancer is highly resistant to conventional therapies and poorly immunogenic, highlighting the need for approaches that combine effective tumor ablation with immune activation. Localized ablative immunotherapy (LAIT) combines targeted photothermal therapy (PTT) and immunotherapy for the treatment of metastatic cancers. Here, we developed a multifunctional nanoplatform that integrates the photothermal agent graphene oxide (GO) with the immunostimulant N-dihydrogalactochitosan (GC) for nano-enhanced LAIT.\nOBJECTIVES: This study aims to 1) evaluate the therapeutic efficacy of GO/GC combined with PTT in pancreatic cancer and 2) characterize the immune mechanisms underlying treatment responses, long-term survival, and protective immunity.\nMETHODS: Therapeutic efficacy and immunogenicity of GO/GC + PTT were evaluated in a mouse pancreatic cancer model using poorly immunogenic, highly aggressive Panc02-H7 cells. GO/GC was administered intratumorally, followed by non-invasive PTT. Tumor size changes, post-treatment survival, survival following tumor rechallenge, and immune responses were evaluated.\nRESULTS: Treatment with GO/GC + PTT eliminated primary tumors, with 85% of mice surviving tumor-free for 100 days. Nano-enhanced LAIT also yielded durable protection against cancer recurrence. Mechanistically, GO/GC enhanced innate antigen-presenting cell activation and promoted the release of inflammatory cytokines and danger-associated molecular patterns, supporting local and systemic antitumor immune responses.\nCONCLUSION: This study demonstrates that nano-enhanced LAIT is a promising therapeutic option for achieving durable antitumor immunity and long-term protection in an aggressive preclinical pancreatic tumor model. Our findings provide a foundation for future clinical translation toward cancer immunotherapy and vaccination against pancreatic cancer.",
+ "authors": [
+  "Furrer CL",
+  "Valerio TI",
+  "Patrock SX",
+  "Baharestani BA",
+  "Abousleiman G",
+  "Hoover AR",
+  "Williams AP",
+  "Wang L"
+ ],
+ "categories": [
+  "drug",
+  "treatment",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-06",
+ "history": [
+  {
+   "date": "2026-12-06",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43139321",
+ "importance": 0.54,
+ "key_points_ko": [
+  "그래핀 옥사이드(GO)와 면역자극제(GC)를 결합한 광열치료(PTT)로 마우스 췌장암 모델의 원발성 종양을 완전히 제거했습니다.",
+  "치료받은 마우스의 85%가 100일 동안 종양 없는 상태(tumor-free)로 장기 생존했습니다.",
+  "종양 재접종(rechallenge) 실험에서 암 재발을 억제하는 지속적인 전신 항종양 면역 반응을 유도했습니다."
+ ],
+ "last_updated": "2026-12-06",
+ "links": {
+  "doi": "10.1016/j.jare.2026.12.001",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43139321"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-04",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Adv Res",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43139321/"
+ },
+ "summary_ko": "췌장암 동물 모델에서 광열 치료제인 그래핀 옥사이드(GO)와 면역자극제인 N-디하이드로갈락토키토산(GC)을 결합한 나노플랫폼 기반의 국소 절제 면역치료(LAIT) 효과를 평가한 연구입니다. 공격성이 높고 면역반응이 유도되기 어려운 마우스 췌장암 모델을 대상으로 종양 내에 나노물질을 주입한 뒤 비침습적 광열치료를 시행했습니다. 복합 치료 결과 원발성 종양이 완전히 제거되었으며, 85%의 마우스가 100일 동안 종양 없이 생존했습니다. 또한 이 치료법은 항원제시세포 활성화 및 염증성 사이토카인 분비를 촉진하여 재발에 대한 지속적인 항종양 면역 보호 효과를 유도했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "A multifunctional photothermal nanoplatform enables tumor ablation and sustained antitumor immune protection",
+ "title_ko": "종양 절제 및 지속적인 항종양 면역 보호를 가능하게 하는 다기능성 광열 나노플랫폼",
+ "trial": null,
+ "type": "paper"
+}

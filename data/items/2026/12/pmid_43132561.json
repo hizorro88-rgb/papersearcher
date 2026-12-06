@@ -12,6 +12,7 @@
  ],
  "categories": [
   "treatment",
+  "supportive",
   "diagnosis",
   "surgery"
  ],
@@ -27,7 +28,11 @@
  ],
  "id": "pmid:43132561",
  "importance": 0.69,
- "key_points_ko": [],
+ "key_points_ko": [
+  "치료 전 GNRI 94.72 미만(위험비 3.09)과 3개월 시점 CA19-9 55.88% 미만 감소(위험비 2.52)는 불량한 생존율과 연관된 독립적 인자였습니다.",
+  "두 인자를 각각 1점씩 반영한 점수 체계에서 조기 평가 시점 기준 중앙 생존기간은 0점 29.7개월, 1점 21.3개월, 2점 6.3개월로 유의한 차이를 보였습니다(p<0.001).",
+  "질병 진행(PD) 누적 발생률은 점수군 간에 유의한 차이가 있었으나(p=0.017), 전환 수술(CS) 시행률은 통계적으로 유의한 차이를 보이지 않았습니다(p=0.286)."
+ ],
  "last_updated": "2026-12-04",
  "links": {
   "doi": "10.21873/anticanres.18507",
@@ -49,11 +54,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43132561/"
  },
- "summary_ko": "BACKGROUND/AIM: Prognostic assessment during treatment is important in unresectable locally advanced pancreatic cancer (UR-LA PC), particularly when considering conversion surgery (CS). This study aimed to identify prognostic factors by integrating pretreatment nutritional status and early treatment response and to develop a simple prognostic score.",
- "summary_source": "excerpt",
+ "summary_ko": "수술이 불가능한 국소진행성 췌관선암(UR-LA PC) 환자 49명을 대상으로 치료 전 영양 상태와 초기 치료 반응이 예후에 미치는 영향을 분석한 후향적 연구입니다. 연구진은 치료 전 노인 영양 위험 지수(GNRI)와 치료 시작 약 3개월 시점의 탄수화물 항원 19-9(CA19-9) 감소율을 결합하여 2가지 요인 기반의 예후 점수를 산출했습니다. 분석 결과, GNRI가 낮고 조기 CA19-9 감소폭이 작은 환자군은 전체 생존기간(OS)이 유의하게 짧은 것으로 나타났습니다. 저자들은 이 점수가 예후를 층화하는 데 도움이 될 수 있으나 실제 임상 적용을 위해서는 추가 검증이 필요하다고 결론지었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Early Prognostic Stratification Using Baseline GNRI and Three-month CA19-9 Reduction in UR-LA Pancreatic Cancer",
- "title_ko": null,
+ "title_ko": "수술 불가능한 국소진행형 췌장암에서 치료 전 영양 지표(GNRI)와 3개월 시점 CA19-9 감소율을 활용한 조기 예후 예측",
  "trial": null,
  "type": "paper"
 }

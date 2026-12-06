@@ -1,0 +1,61 @@
+{
+ "abstract": "Hepatocellular carcinoma (HCC), pancreatic ductal adenocarcinoma (PDAC), and squamous cell carcinomas (SCCs) contain therapeutically resistant subsets in which immune suppression or T-cell exclusion limits the benefit of checkpoint blockade. Despite distinct embryologic lineages, malignant transformation across all three converges on conserved differentiation, developmental, oncogenic, and stress-associated surface antigen programs. Chimeric antigen receptor (CAR) T-cell therapy and antibody-drug conjugates (ADCs) are the primary therapeutic modalities considered here because both require accessible cell-surface targets but differ in cellular persistence, tissue penetration, payload delivery, and toxicity. In this review, we focused on the suitability of shared surface tumor-associated antigens (TAAs) for CAR-T cells and ADCs across HCC, PDAC, and SCCs, integrating developmental context, tumor microenvironment biology, and clinical CAR-T and ADC experience to define a cross-histology framework for target selection. A core set of surface antigens (EpCAM, MUC1, B7-H3, EGFR, HER2, CD133, CD44, and CD44v6) demonstrates therapeutically relevant expression across all three malignancies, alongside context-dependent overlaps (CD147 in HCC and PDAC, and HER3 in PDAC and Head and Neck SCC) and disease-enriched anchors (GPC3 and DLK1 in HCC; CLDN18.2, MSLN, TROP2, CEA/CEACAM5, and PSCA in PDAC; and NECTIN4 in HNSCC) that offer context-specific therapeutic opportunities. This landscape is governed by four convergent processes: retention or reactivation of epithelial programs, oncogenic signaling, oncofetal reactivation, and tumor-state-dependent surface remodeling. Translational barriers including T-cell exclusion, antigen heterogeneity, and toxicity motivate investigation of logic-gated CARs, stromal targeting, CAR-NK/CAR-NKT platforms, monoclonal, bispecific, trispecific antibodies, and ADCs. Because shared tumor antigen expression reflects convergence of distinct tumor states rather than a common lineage, cross-histology development should prioritize rational antigen-tumor-platform matching rather than a simplified search for a universal target.",
+ "authors": [
+  "Alvarez VM",
+  "Tran NL",
+  "Pham VT",
+  "Zheng L",
+  "Huang G"
+ ],
+ "categories": [
+  "drug",
+  "treatment",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-06",
+ "history": [
+  {
+   "date": "2026-12-06",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43140176",
+ "importance": 0.62,
+ "key_points_ko": [
+  "간세포암, 췌관선암, 편평세포암 전반에서 EpCAM, MUC1, B7-H3, EGFR, HER2, CD133, CD44, CD44v6 등이 치료적으로 유의미하게 발현되는 공통 표적 항원으로 확인되었습니다.",
+  "췌관선암에서는 간암과의 공유 표적(CD147) 및 두경부암과의 공유 표적(HER3) 외에도 CLDN18.2, MSLN, TROP2, CEA/CEACAM5, PSCA 등이 질환 특이적 핵심 표적으로 제시되었습니다.",
+  "T세포 배제, 항원 발현의 이질성, 독성 등의 한계를 극복하기 위해 차세대 CAR-T(로직 게이트), 이중·삼중특이항체, 항체-약물 접합체(ADC)의 맞춤형 매칭 개발이 필요합니다."
+ ],
+ "last_updated": "2026-12-06",
+ "links": {
+  "doi": "10.1186/s40164-026-00860-7",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43140176"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-04",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Exp Hematol Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43140176/"
+ },
+ "summary_ko": "췌관선암(PDAC), 간세포암(HCC), 편평세포암(SCC)처럼 면역 반응이 낮고 기존 면역관문억제제 치료가 어려운 암종에서 표적 항체-약물 접합체(ADC) 및 키메라 항원 수용체 T세포(CAR-T) 치료의 가능성을 검토한 종설 논문입니다. 이들 암종은 기원이 다르지만 유사한 세포 분화, 종양 발생 신호 및 스트레스 반응 과정을 통해 공통된 세포 표면 종양관련항원(TAAs)을 공유합니다. 연구진은 췌장암을 포함한 이들 암종에서 EpCAM, MUC1, B7-H3, EGFR, HER2 등 공유되는 핵심 항원들과 췌장암에 특히 풍부한 CLDN18.2, MSLN, TROP2 등의 표적 프로파일을 정리했습니다. 향후 항원 이질성과 면역 배제 환경을 극복하기 위해 종양과 치료 플랫폼(ADC, CAR-T 등)을 합리적으로 조합하는 개발 전략이 중요함을 제시했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Shared surface antigens across immune-cold cancers: a framework for target selection in antigen-directed therapies",
+ "title_ko": "면역 반응이 낮은 암종 간 공유 표면 항원: 항원 표적 치료를 위한 표적 선정 체계",
+ "trial": null,
+ "type": "paper"
+}

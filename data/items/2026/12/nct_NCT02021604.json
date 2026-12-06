@@ -20,11 +20,11 @@
  "id": "nct:NCT02021604",
  "importance": 0.73,
  "key_points_ko": [
-  "목표 환자 수는 250명이며, 18세 이하의 선천성 고인슐린혈증 및 인슐린종 환자를 대상으로 합니다.",
-  "Fluorodopa F 18 PET/CT 스캔은 유럽과 호주에서 확립되어 있으며 약 95%의 민감도를 보입니다.",
-  "이 연구의 목적은 18F-DOPA PET/CT 영상이 수술 시의 조직병리학적 금본위(gold-standard) 결과와 일치하는지 확인하는 것입니다."
+  "Fluorodopa F 18(플루오로도파 F 18) PET/CT를 통해 췌장 내 국소 병변 위치를 정확히 확인하고 수술 절제를 안내하는 연구입니다.",
+  "기존 유럽 및 호주 연구에 따르면 Fluorodopa F 18 PET 검사는 고인슐린혈증 진단에 약 95%의 민감도를 보였습니다.",
+  "목표 대상 인원은 총 250명이며, 만 18세 이하 소아 및 영유아를 주요 대상으로 모집 중입니다."
  ],
- "last_updated": "2026-12-05",
+ "last_updated": "2026-12-06",
  "links": {
   "doi": null,
   "nct": [
@@ -47,7 +47,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT02021604"
  },
- "summary_ko": "이 연구는 선천성 고인슐린혈증(HI) 및 인슐린종(insulinoma) 환자를 대상으로 새로운 시험용 약물인 Fluorodopa F 18을 양전자 방출 단층촬영(PET)과 함께 사용하여 췌장의 병변 부위를 찾아내고 수술을 안내하는지 조사합니다. 약물 치료에 실패했거나 수술이 권장되는 선천성 고인슐린혈증 환자와 인슐린종 환자 250명을 목표로 합니다. 연구 목적은 18F-DOPA PET/CT가 췌장 이미지를 정확하게 생성하는지, 그리고 수술 후 병리 조직 검사 결과와 일치하는지 확인하는 것입니다.",
+ "summary_ko": "이 연구는 선천성 고인슐린혈증(HI) 및 인슐린종 환자를 대상으로 방사성 의약품인 Fluorodopa F 18(플루오로도파 F 18)을 이용한 양전자 방출 단층촬영(PET/CT)의 진단 정확도를 평가하는 1상 임상시험입니다. 약물 치료에 실패하여 췌장 절제 수술이 필요한 환자에서 췌장의 국소 병변 위치를 정확하게 찾기 위해 시행됩니다. PET/CT 영상 결과를 수술 후 조직병리 결과와 비교하여 진단 성능을 확인합니다.",
  "summary_source": "llm",
  "tags": [
   "Congenital Hyperinsulinism",
@@ -59,7 +59,7 @@
   "Insulinoma"
  ],
  "title": "Fluorodopa F 18 in Congenital Hyperinsulinism and Insulinoma",
- "title_ko": "선천성 고인슐린혈증 및 인슐린종 환자에서의 Fluorodopa F 18 PET/CT 연구",
+ "title_ko": "선천성 고인슐린혈증 및 인슐린종 환자에서 Fluorodopa F 18 PET/CT 진단 정확도 평가 1상 임상시험",
  "trial": {
   "conditions": [
    "Congenital Hyperinsulinism",
@@ -72,7 +72,7 @@
     "phone": "682-303-1363"
    }
   ],
-  "eligibility_ko": "선정 기준: \n- 1일 이상의 나이로 쿡 어린이 선천성 고인슐린혈증 센터에 내원한 환자 \n- 표준 약물 치료 실패 및 수술이 권장되는 환자 \n- 유전 검사에서 미만성 HI 질환이 증명되지 않은 환자 \n- 국소적 HI 또는 인슐린종으로 의심되며 수술을 원하는 환자\n\n제외 기준: \n- HI 진단이 없는 환자 \n- 미만성 HI의 유전적 증거가 있는 환자 \n- 임산부 \n- 18F-DOPA 주사 후 48시간 동안 모유 수유를 중단할 의사가 없는 수유부 \n- 18F-DOPA 약물에 알레르기가 있는 환자",
+  "eligibility_ko": "선정 기준:\n- 생후 1일 이상으로 선천성 고인슐린혈증(HI) 또는 인슐린종으로 진단받은 환자\n- 표준 약물 치료(diazoxide, octreotide 등)에 실패하고 중증 저혈당 예방을 위해 수술이 권장되는 환자\n- 유전자 검사상 광범위형(diffuse) 고인슐린혈증으로 확진되지 않은 환자\n- 국소형 고인슐린혈증 또는 인슐린종이 의심되어 수술적 완치를 희망하는 환자\n\n제외 기준:\n- 고인슐린혈증 진단을 받지 않은 환자\n- 유전자 검사상 광범위형 고인슐린혈증으로 확인된 환자\n- 임신 중인 환자\n- 18F-DOPA 주사 후 48시간 동안 모유 수유 중단을 거부하는 수유부\n- 18F-DOPA 약물에 알려진 알레르기가 있는 환자",
   "eligibility_text": "Inclusion Criteria:\n\n* Patients with HI, age 1 day and older, attending the Cook Children's Congenital Hyperinsulinism Center and being treated by an Endocrinologist which may be the PI or a partner of this clinician.\n* The patient's Endocrinologist has determined that the patient cannot be safely managed with standard medical therapy (failed) and surgery is recommended to prevent future episodes of severe hypoglycemia and preserve brain function. Failure of medical therapy is defined as both:\n\n  * Hypoglycemia (blood glucose \\<70 mg/dL) on a single measure despite the use of anti-hypoglycemic medications, if applicable to the individual patient, including, but not limited to diazoxide or octreotide\n  * Inability to fast, defined as the inability to maintain a blood glucose \\>50 mg/dL for: 1) more than 12 hours for infants \\< 1 year of age; 2) more than 15 hours 1-3 years of age; 3) more than 18 hours over 3 years of age\n* Patients in whom the genetic testing (if available and informative) does not prove diffuse HI disease. Such children might be considered if they have one or more of the following situations:\n\n  * no genetic testing results (e.g., due to insurance denial or parental refusal)\n  * negative genetic testing (note: only 75% of mutations may be found with existing technology)\n  * no autosomal recessive mutations in ABCC8 or KCNJ11 on the maternal allele\n  * no autosomal dominant mutations in ABCC8 or KCNJ11\n* Patients thought to have focal HI disease based on genetic testing, or insulinoma based on clinical evaluation and have well-controlled blood glucose levels with any degree of dietary or medical management, BUT the patient and their parent(s) or LAR wishes to proceed with surgery for a possible cure of disease.\n\nExclusion Criteria\n\n* Patients who do not have a diagnosis of HI\n* Patients with genetic evidence of diffuse HI\n* Patients who are pregnant\n* Nursing mothers who are unwilling to discontinue breastfeeding their infant for 48 hours after 18F-DOPA injection\n* Patients with a known allergy to 18F-DOPA agent",
   "enrollment": 250,
   "has_results": false,
@@ -89,13 +89,14 @@
    "biomarkers_required": [],
    "ecog_max": null,
    "key_exclusions_ko": [
-    "임산부",
-    "18F-DOPA 약물에 알레르기가 있는 환자"
+    "임신 중인 환자",
+    "18F-DOPA 약물 알레르기 환자",
+    "유전자 검사로 광범위형 고인슐린혈증이 확인된 환자"
    ],
    "max_prior_lines": null,
    "measurable_required": null,
    "min_prior_lines": null,
-   "notes_ko": "선천성 고인슐린혈증 또는 인슐린종 환자",
+   "notes_ko": "약물 치료에 반응하지 않거나 수술이 필요한 선천성 고인슐린혈증 및 인슐린종 환자 대상 연구입니다.",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [],

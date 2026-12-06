@@ -25,10 +25,11 @@
  "id": "nct:NCT07969260",
  "importance": 0.69,
  "key_points_ko": [
-  "목표 인원은 총 30명이며, 난소암, 췌장암, 위암 환자가 참여합니다.",
-  "[⁶⁸Ga]Ga-269-H4 PET/CT 영상의 진단적 성능과 안전성을 평가합니다."
+  "난소암, 췌장암, 위암 환자 30명을 대상으로 [68Ga]Ga-269-H4 PET 영상 검사의 진단 성능을 검증합니다.",
+  "메소텔린 표적 방사성 의약품을 활용하여 비침습적으로 원발 암 및 전이 병변을 감지합니다.",
+  "[68Ga]Ga-269-H4의 진단 정확도(민감도, 특이도)와 안전성을 다각도로 평가합니다."
  ],
- "last_updated": "2026-12-05",
+ "last_updated": "2026-12-06",
  "links": {
   "doi": null,
   "nct": [
@@ -51,11 +52,11 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT07969260"
  },
- "summary_ko": "이 연구는 난소암, 췌장암, 위암 환자를 대상으로 [⁶⁸Ga]Ga-269-H4 양전자 방출 단층촬영(PET)의 진단 성능과 안전성을 평가합니다. 원발 병소와 전이 병소를 발견하는 데 있어 [⁶⁸Ga]Ga-269-H4의 민감도와 특이도를 조사합니다. 비침습적이고 표적 특이적인 새로운 진단 방법을 제공하여 임상 진단과 치료를 지원하는 것을 목표로 합니다.",
+ "summary_ko": "이 연구는 난소암, 췌장암, 위암 환자를 대상으로 [68Ga]Ga-269-H4 양전자 방출 단층촬영(PET) 영상의 진단 성능과 안전성을 평가하는 임상시험입니다. [68Ga]Ga-269-H4를 사용하여 원발 부위 및 전이성 병변 감지의 민감도와 특이도를 측정합니다. 메소텔린(Mesothelin, MSLN) 표적 기반의 비침습적 영상 진단 기법을 통해 임상 진단 및 치료 결정을 지원하는 것을 목표로 합니다.",
  "summary_source": "llm",
  "tags": [],
  "title": "A Pan-Cancer PET Imaging Study of Mesothelin (MSLN) Antigen Expression",
- "title_ko": "메소텔린(Mesothelin, MSLN) 항원 발현을 확인하기 위한 범암종 PET 영상 연구",
+ "title_ko": "메소텔린(MSLN) 항원 발현 측정을 위한 암종 횡단 PET 영상 연구",
  "trial": {
   "conditions": [
    "Ovarian Cancer",
@@ -71,7 +72,7 @@
     "phone": "+86 13764308300"
    }
   ],
-  "eligibility_ko": "선정 기준:\n- 연령 18세에서 65세 사이, 성별 무관\n- 침습적 생검 또는 수술적 병리로 확진된 난소암, 췌장암, 위암\n- 본인 또는 법정 대리인의 서면 동의서 서명\n- 모든 연구 절차를 준수할 의지와 능력\n- 혈중 크레아티닌 수치가 정상 상한 이하\n- 빌리루빈, AST, ALT 수치가 정상 상한 이하\n\n제외 기준:\n- 심각한 간 또는 신장 기능 장애\n- PET/CT 스캔 전 방사선치료, 항암화학요법, 표적치료 받은 경우\n- 지난 1개월 이내 주요 수술 병력\n- 다른 임상시험에 동시 참여 중인 경우",
+  "eligibility_ko": "선정 기준:\n• 만 18세 이상 65세 이하의 환자 (성별 무관)\n• 바늘 생검 또는 수술 조직 병리 검사로 확진된 난소암, 췌장암 또는 위암 환자\n• 서면 동의서에 서명한 환자 또는 법적 대리인/보호자\n• 연구 절차를 준수할 의지와 능력이 있는 환자\n• 혈청 크레아티닌 수치가 정상 상한치 이하인 환자\n• 빌리루빈, AST, ALT 수치가 각각 정상 상한치 이하인 환자\n\n제외 기준:\n• 중증 간 기능 장애 또는 신 기능 장애가 있는 환자\n• PET/CT 촬영 전 방사선 치료, 항암화학요법 또는 표적치료를 받은 환자\n• 최근 1개월 이내에 주요 수술 이력이 있는 환자\n• 다른 임상시험에 동시에 참여 중인 환자",
   "eligibility_text": "Inclusion Criteria:\n\n* Age 18-65 years, regardless of sex.\n* Ovarian, pancreatic, or gastric cancer confirmed by needle biopsy or surgical pathology.\n* Written informed consent signed by the participant or their legal guardian or caregiver.\n* Willingness and ability to comply with all study procedures.\n* Serum creatinine level at or below the upper limit of normal.\n* Bilirubin, AST (SGOT), and ALT (SGPT) levels at or below their respective upper limits of normal.\n\nExclusion Criteria:\n\n* Severe hepatic or renal impairment.\n* Radiotherapy, chemotherapy, or targeted therapy before the PET/CT scan.\n* History of major surgery within the past month.\n* Concurrent participation in another clinical trial.",
   "enrollment": 30,
   "has_results": false,
@@ -88,30 +89,19 @@
    "biomarkers_required": [],
    "ecog_max": null,
    "key_exclusions_ko": [
-    "심각한 간 또는 신장 기능 장애",
-    "최근 1개월 이내 주요 수술 병력",
+    "중증 간 기능 장애 또는 신 기능 장애",
+    "PET/CT 검사 전 방사선 치료, 항암화학요법, 표적치료 이력",
+    "최근 1개월 이내 주요 수술 이력",
     "다른 임상시험 동시 참여"
    ],
    "max_prior_lines": 0,
    "measurable_required": null,
-   "min_prior_lines": 0,
-   "notes_ko": "이전 치료를 받지 않은 확진된 췌장암 환자",
-   "prior_excluded": [
-    "gemcitabine",
-    "FOLFIRINOX",
-    "platinum",
-    "fluoropyrimidine",
-    "irinotecan",
-    "taxane",
-    "immunotherapy",
-    "KRAS_inhibitor",
-    "radiotherapy"
-   ],
+   "min_prior_lines": null,
+   "notes_ko": "PET/CT 검사 전 항암치료 및 방사선 치료 이력이 없는 만 18~65세 췌장암, 난소암, 위암 환자 대상 메소텔린 표적 PET 진단 임상시험입니다.",
+   "prior_excluded": [],
    "prior_required": [],
    "setting": [
-    "metastatic",
-    "locally_advanced",
-    "resectable"
+    "metastatic"
    ],
    "source": "llm"
   },
