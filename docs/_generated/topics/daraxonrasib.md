@@ -33,8 +33,17 @@ search:
 | [췌장암 및 비소세포폐암 환자에서 TNG462 병용 투여의 안전성, 내인성, 약동학 및 유효성을 평가하기 위한 임상시험](../trials/NCT06922591.md) | 1상/2상 | 모집 중 | - |
 | [특정 RAS 변이가 있는 진행성 고형암 환자를 대상으로 한 RMC-6236 연구](../trials/NCT05379985.md) | 1상/2상 | 모집 중 | - |
 
-## 타임라인 (19)
+## 타임라인 (20)
 
+<a id="pmid-43142417"></a>
+#### [Emerging RNA therapeutics in pancreatic cancer: from mechanistic insights to clinical applications](https://pubmed.ncbi.nlm.nih.gov/43142417/)
+`논문` `종설` `신약·치료제` `치료 전반` `진단·조기발견` · 2026-12-05 · PubMed · Cancer Chemother Pharmacol · 중요도 0.72
+
+Pancreatic ductal adenocarcinoma (PDAC) is one of the most aggressive and lethal malignancies, with a dismal overall 5-year survival rate of approximately 12.8%. Despite advances in treatment, therapeutic options for PDAC remain limited.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43142417/) · [DOI](https://doi.org/10.1007/s00280-026-04998-3) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43142417)</small>
+
+---
 <a id="doi-10.64898-2026.12.02.770736"></a>
 #### [세포 형태는 췌장암 세포에서 RAS 억제 후 세포사멸 감수성을 예측합니다](https://europepmc.org/article/PPR/PPR1385957)
 <small>Cell morphology predicts sensitivity to apoptosis following RAS inhibition in pancreatic cancer cells</small>

@@ -16,27 +16,94 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 280건 · 최근 30일 140건
+전체 283건 · 최근 30일 137건
 
 월별 보기: [2026-12](supportive/2026-12.md) · [2026-11](supportive/2026-11.md) · [2026-10](supportive/2026-10.md)
 
 ## 최근 30일
 
 <a id="nct-nct05786716"></a>
-#### [DETERMINE 임상시험 치료군 04: HER2 증폭 또는 활성화 변이가 있는 소아·청소년 및 성인 암 환자를 대상으로 한 Trastuzumab과 Pertuzumab 병용요법](https://clinicaltrials.gov/study/NCT05786716)
+#### [HER2 증폭 또는 활성화 변이가 있는 암 환자 대상 trastuzumab(트라스투주맙) 및 pertuzumab(퍼투주맙) 병용요법 임상시험](https://clinicaltrials.gov/study/NCT05786716)
 <small>DETERMINE Trial Treatment Arm 04: Trastuzumab in Combination With Pertuzumab in Adult, Paediatric and Teenage/Young Adult Patients With Cancers With HER2 Amplification or Activating Mutations</small>
 
 `임상시험` `3상` `신약·치료제` `치료 전반` `지지요법·삶의질` · 2023-03-28 · ClinicalTrials.gov · Cancer Research UK · 중요도 0.89
 
 **NCT05786716** · 2상/3상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT05786716.md)
 
-이 임상시험은 HER2 유전자 증폭 또는 활성화 변이를 가진 희귀암 또는 드문 분자 이상을 동반한 암 환자를 대상으로 trastuzumab(트라스투주맙)과 pertuzumab(퍼투주맙) 병용요법의 효과를 평가하는 2/3상 바스켓 임상시험입니다. 유방암에서 표준치료로 허가된 두 약물의 표적 치료 효과를 다른 암종으로 확장할 수 있는지 확인하기 위해 진행됩니다. 분자종양위원회(MTB) 권고를 거쳐 등록된 환자는 질병 진행이나 허용할 수 없는 부작용이 발생할 때까지 두 약물을 투여받게 됩니다.
+이 임상시험은 HER2 유전자 증폭 또는 활성화 변이가 있는 희귀암 및 일부 고형암 환자를 대상으로 trastuzumab(트라스투주맙)과 pertuzumab(퍼투주맙) 병용요법의 효과를 평가하는 2/3상 연구입니다. 트라스투주맙과 퍼투주맙은 유방암의 표준 치료제로 승인된 약물입니다. 연구진은 유방암 외에 HER2 변이가 존재하는 다양한 암종에서도 이 약물 조합이 효과적인지 확인하고자 합니다. 질병 진행이나 부작용이 발생할 때까지 치료를 지속합니다.
 
-- 차세대 염기서열 분석(NGS)을 통해 확인된 HER2 증폭 또는 활성화 변이 보유 환자를 대상으로 합니다.
-- 목표 등록 환자 수는 평가 가능한 환자 30명이며, 하위 코호트에 따라 추가 확장이 가능합니다.
-- 대장암, 폐암, 그리고 단순 점돌연변이(SNV) 환자군은 현재 등록이 마감되었습니다.
+- 차세대 염기서열 분석(NGS)으로 HER2 증폭(유전자 복제수 5 이상) 또는 활성화 변이가 확인된 만 12세 이상 환자를 대상으로 합니다.
+- 목표 평가 가능 환자 수는 30명이며, 하위 코호트별로 확장될 수 있습니다.
+- 치료 완료 후 2년 동안 3개월 간격으로 추적 관찰을 진행합니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT05786716) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT05786716)</small>
+
+---
+<a id="pmid-43142169"></a>
+#### [Effect of adjunctive dronabinol on quality of life in advanced pancreatic cancer: a randomized, double-blind, placebo-controlled phase III trial](https://pubmed.ncbi.nlm.nih.gov/43142169/)
+`논문` `3상` `지지요법·삶의질` `임상시험` `치료 전반` · 2026-11-25 · PubMed · Lancet Reg Health Eur · 중요도 0.88
+
+BACKGROUND: Patients with advanced pancreatic cancer experience substantial symptom burden and impaired quality-of-life during their course of systemic chemotherapy. Cannabinoids have antiemetic, appetite-stimulating, analgesic, and anti-inflammatory properties, but evidence for improving quality of life remains limited.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43142169/) · [DOI](https://doi.org/10.1016/j.lanepe.2026.101940) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13838547/) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43142169)</small>
+
+---
+<a id="nct-nct04560712"></a>
+#### [췌장암 또는 대장암 수술 환자의 수술 후 통증 관리를 위한 침술 치료 임상시험](https://clinicaltrials.gov/study/NCT04560712)
+<small>Acupuncture for the Management of Postoperative Pain in Patients With Pancreatic or Colorectal Cancer Undergoing Surgery</small>
+
+`임상시험` `기타` `지지요법·삶의질` `수술` `치료 전반` · 2020-09-23 · ClinicalTrials.gov · M.D. Anderson Cancer Center · 중요도 0.71
+
+**NCT04560712** · 해당 없음 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04560712.md)
+
+이 임상시험은 개복 수술을 받는 췌장암 및 대장암 환자를 대상으로 수술 후 통증 관리에 있어 침술(Acupuncture) 치료의 효과와 실행 가능성을 평가합니다. 환자들은 수술 다음 날부터 하루 1회 25분간 최대 7일 동안 침술 치료를 받는 군과 표준 관리를 받는 군으로 무작위 배정됩니다. 연구진은 수술 후 마약성 진통제(오피오이드) 사용량, 통증 수치, 통증 조절 만족도, 식이 회복 및 입원 기간 등을 비교 평가합니다. 본 연구의 목표 연구 대상자 수는 총 70명입니다.
+
+- 개복 절제 수술을 받는 췌장암 또는 대장암 환자 70명을 대상으로 진행되는 임상시험입니다.
+- 수술 다음 날부터 최대 7일 동안 하루 1회 25분씩 침술 치료를 시행합니다.
+- 침술 치료군과 표준 관리군 간의 수술 후 오피오이드 사용량, 통증 수치, 입원 기간 등을 비교 분석합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT04560712) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04560712)</small>
+
+---
+<a id="pmid-43141135"></a>
+#### [Endoscopic ultrasound in pancreatic ductal adenocarcinoma and chronic pancreatitis: from diagnosis to intervention](https://pubmed.ncbi.nlm.nih.gov/43141135/)
+`논문` `종설` `진단·조기발견` `지지요법·삶의질` `제약사·규제` · 2026-11-20 · PubMed · Front Gastroenterol (Lausanne) · 중요도 0.68
+
+Pancreatic ductal adenocarcinoma (PDAC) remains one of the most lethal malignancies, with a five-year survival rate of only 12%, while chronic pancreatitis (CP) imposes significant long-term morbidity through pain, ductal obstruction, and exocrine insufficiency. Endoscopic ultrasound (EUS) and its expanding armamentarium of guided interventions have transformed the diagnostic and therapeutic landscape for both conditions.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43141135/) · [DOI](https://doi.org/10.3389/fgstr.2026.1924075) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13835231/) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43141135)</small>
+
+---
+<a id="nct-nct04520932"></a>
+#### [췌장 신경내분비종양 치료에서 고해상도 초음파 내시경 하 췌장 고주파 절제술의 효과 평가 임상시험](https://clinicaltrials.gov/study/NCT04520932)
+<small>Pancreatic Radiofrequency Under High Echo-endoscopy in the Management of Pancreatic Neuroendocrine Tumors</small>
+
+`임상시험` `기타` `치료 전반` `진단·조기발견` `지지요법·삶의질` `신경내분비종양` · 2020-08-20 · ClinicalTrials.gov · Institut Paoli-Calmettes · 중요도 0.64
+
+**NCT04520932** · 해당 없음 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04520932.md)
+
+이 임상시험은 크기 2cm 이하의 1등급 비기능성 췌장 신경내분비종양(NF-PNET) 환자를 대상으로 고해상도 초음파 내시경 하 췌장 고주파 절제술(RFA)의 효과와 안전성을 평가합니다. 참여 환자는 치료 반응에 따라 1회에서 3회의 고주파 절제술을 받게 됩니다. 시술 후 5년 동안 추적 관찰을 실시하여 치료 반응, 삶의 질, 부작용 발생 여부를 관찰합니다.
+
+- 크기 2cm 이하 및 Ki67 지수 3% 미만의 1등급 비기능성 췌장 신경내분비종양 환자 82명을 대상으로 합니다.
+- 고해상도 초음파 내시경을 이용하여 1회에서 3회의 고주파 절제술(RFA) 치료를 시행합니다.
+- 시술 후 5년 간 추적 관찰하며 치료 효과와 부작용, 삶의 질을 지속적으로 평가합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT04520932) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04520932)</small>
+
+---
+<a id="pmid-43141047"></a>
+#### [췌십이지장절제술 후 담즙 내 세균 검출과 수술 후 합병증 간의 연관성: 영국 다기관 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43141047/)
+<small>Association between bacteriobilia and post-operative complications following pancreaticoduodenectomy-a multi-centre UK cohort study</small>
+
+`논문` `관찰연구` `수술` `지지요법·삶의질` · 2026-02-26 · PubMed · Hepatobiliary Surg Nutr · 중요도 0.63
+
+영국 3개 3차 병원에서 췌십이지장절제술(PD)을 받은 환자 383명을 대상으로 담즙 내 세균(담즙세균증)과 수술 후 합병증 간의 관계를 분석한 연구입니다. 수술 전 담도 배액술 등의 시술을 받은 환자에서 담즙 내 세균이 검출될 확률이 유의하게 높았습니다. 수술 당시 투여된 항생제에 내성이 있는 균이 담즙에서 확인된 환자는 입원 기간이 길어졌습니다. 또한 수술 부위 감염(SSI)과 임상적으로 유의한 수술 후 췌장루(POPF) 발생 위험이 크게 증가했습니다.
+
+- 분석 대상 383명 중 136명(36%)의 담즙에서 세균이 검출되었으며, 이 중 70%(95명)는 수술 전 담도 시술을 받았습니다.
+- 수술 시 투여된 항생제에 감수성이 없는 세균을 보유한 환자는 그렇지 않은 환자에 비해 입원 기간이 유의하게 길었습니다(20일 대 11일, P<0.001).
+- 항생제 불감수성 세균 보유 시 수술 부위 감염 발생률(34% 대 10%, P<0.001)과 임상적 췌장루 발생률(32% 대 9%, P=0.002)이 유의하게 높았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43141047/) · [DOI](https://doi.org/10.21037/hbsn-2025-469) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13834580/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43141047)</small>
 
 ---
 <a id="nct-nct07354919"></a>
@@ -123,40 +190,6 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 목표 대상 인원은 총 250명이며, 만 18세 이하 소아 및 영유아를 주요 대상으로 모집 중입니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT02021604) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT02021604)</small>
-
----
-<a id="nct-nct04560712"></a>
-#### [췌장암 또는 대장암 수술 환자의 수술 후 통증 관리를 위한 침술치료 임상시험](https://clinicaltrials.gov/study/NCT04560712)
-<small>Acupuncture for the Management of Postoperative Pain in Patients With Pancreatic or Colorectal Cancer Undergoing Surgery</small>
-
-`임상시험` `기타` `지지요법·삶의질` `치료 전반` `수술` · 2020-09-23 · ClinicalTrials.gov · M.D. Anderson Cancer Center · 중요도 0.71
-
-**NCT04560712** · 해당 없음 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04560712.md)
-
-개복 대장암 또는 췌장암 수술을 받는 환자를 대상으로 수술 후 침술(Acupuncture Therapy) 치료의 통증 완화 효과 및 실행 가능성을 평가하는 임상시험입니다. 환자들은 수술 다음 날부터 최대 7일간 하루 25분씩 1회 침술치료를 받는 군과 표준 케어만 받는 군으로 무작위 배정됩니다. 연구진은 두 그룹 간의 수술 후 마약성 진통제(Opioid) 사용량, 통증 정도, 통증 조절 만족도 및 입원 기간 등을 비교 평가합니다.
-
-- 개복 췌장암 또는 대장암 수술을 받는 환자 70명을 대상으로 진행되는 연구입니다.
-- 수술 다음 날부터 최대 7일간 매일 25분간 침술치료를 시행합니다.
-- 표준 케어군과 비교하여 수술 후 마약성 진통제 사용량, 통증 수치, 입원 기간 등을 비교 분석합니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT04560712) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04560712)</small>
-
----
-<a id="nct-nct04520932"></a>
-#### [고음향 내시경 유도하 췌장 고주파 절제술을 이용한 췌장 신경내분비종양 치료 임상시험](https://clinicaltrials.gov/study/NCT04520932)
-<small>Pancreatic Radiofrequency Under High Echo-endoscopy in the Management of Pancreatic Neuroendocrine Tumors</small>
-
-`임상시험` `기타` `치료 전반` `진단·조기발견` `지지요법·삶의질` `신경내분비종양` · 2020-08-20 · ClinicalTrials.gov · Institut Paoli-Calmettes · 중요도 0.64
-
-**NCT04520932** · 해당 없음 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04520932.md)
-
-이 임상시험은 크기가 2cm 이하인 1등급 비기능성 췌장 신경내분비종양(NF-PNET) 환자를 대상으로 내시경 초음파 유도하 고주파 절제술(RFA)의 치료 효과와 안전성을 평가합니다. 환자는 치료 반응에 따라 1회에서 최대 3회의 고주파 절제술 시술을 받게 됩니다. 시술 후 5년 동안 환자의 종양 반응, 임상적 경과, 삶의 질 및 합병증 발생 여부를 추적 관찰합니다.
-
-- 2cm 이하, Ki67 3% 미만의 1등급 비기능성 췌장 신경내분비종양 환자 82명을 대상으로 진행됩니다.
-- 환자의 치료 반응에 따라 1~3회의 내시경 초음파 유도하 고주파 절제술(RFA)을 시행합니다.
-- 시술 후 5년간 추적 관찰을 통해 치료 효과, 안전성, 삶의 질 및 합병증을 평가합니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT04520932) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04520932)</small>
 
 ---
 <a id="nct-nct06989437"></a>
@@ -2130,100 +2163,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 종양 축소 후 2년 6개월 동안 항암 치료를 유지하였으며 이후 재폐색으로 스텐트 교체 시술을 받았습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/42987848/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42987848)</small>
-
----
-<a id="nct-nct07165132"></a>
-#### [소모성 수용체(SSTR)를 발현하는 고형암 환자를 대상으로 한 RYZ401 연구](https://clinicaltrials.gov/study/NCT07165132)
-<small>Study of RYZ401 in Subjects With Solid Tumors Expressing SSTRs.</small>
-
-`임상시험` `1상` `신약·치료제` `진단·조기발견` `지지요법·삶의질` `신경내분비종양` · 2025-09-10 · ClinicalTrials.gov · RayzeBio, Inc. · 중요도 0.76
-
-**NCT07165132** · 1상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07165132.md)
-
-본 임상시험은 SSTR을 발현하는 신경내분비종양(NET) 및 기타 고형암 환자를 대상으로 RYZ401의 2상 권장 용량(RP2D)과 최적의 치료나요법을 결정하고, 안전성과 내반성 및 예비 유효성을 평가하기 위해 진행됩니다. 대상 질환에는 위장관-췌장 신경내분비종양(GEP-NET) 등이 포함됩니다. 목표 인원은 104명입니다. 초록에 세부 생존기간이나 반응률 수치는 명시되지 않았습니다.
-
-- 목표 환자 수는 104명입니다.
-- 2상 권장 용량(RP2D), 안전성, 내반성, 예비 유효성을 평가합니다.
-- 초록에 생존기간이나 반응률 수치는 명시되지 않았습니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07165132) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07165132)</small>
-
----
-<a id="nct-nct05911243"></a>
-#### [2-4기 위암, 식도암, 췌장암 환자의 식욕과 체중을 위한 이지압(auricular acupressure)의 타당성 연구](https://clinicaltrials.gov/study/NCT05911243)
-<small>Feasibility of Auricular Acupressure for Appetite and Weight in Patients With Stage II-IV Gastric, Esophageal, and Pancreatic Cancer</small>
-
-`임상시험` `기타` `지지요법·삶의질` `진단·조기발견` · 2023-06-20 · ClinicalTrials.gov · University of Washington · 중요도 0.71
-
-**NCT05911243** · 해당 없음 · 조기 종료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT05911243.md)
-
-이 임상시험은 2-4기 위암, 식도암, 췌장암 환자를 대상으로 이지압(auricular acupressure)이 식욕 부진과 체중 감소에 미치는 타당성과 수용성을 평가합니다. 암 관련 식욕 부진은 영양실조, 열량 섭취 감소, 치료 부작용 등으로 인해 체중 감소(악액질)를 유발하며 치료 내성과 삶의 질을 떨어뜨립니다. 이지압은 귀의 특정 부위에 접착식 구슬을 붙여 중추신경계를 자극하는 미세 침술 요법입니다. 연구는 환자들을 이지압과 표준 치료를 병행하는 군과 표준 치료만 받는 군으로 무작위 배정하여 진행합니다.
-
-- 목표 인원은 3명이며, 18세에서 65세 사이의 2-4기 위암, 식도암, 췌장암 환자가 대상입니다.
-- 환자들은 이지압과 표준 치료를 병행하는 군 또는 표준 치료만 받는 군의 2개 군으로 무작위 배정됩니다.
-- 초록에 명시된 구체적인 유효성 및 생존기간 수치는 없습니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT05911243) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT05911243)</small>
-
----
-<a id="pmid-42985167"></a>
-#### [췌장절제술을 받는 췌장관선암 환자의 영역 중심 수술 전후 영양 관리](https://pubmed.ncbi.nlm.nih.gov/42985167/)
-<small>Beyond nutritional risk scores: domain-guided perioperative nutrition in patients with pancreatic ductal adenocarcinoma undergoing pancreaticoduodenectomy</small>
-
-`논문` `종설` `수술` `지지요법·삶의질` · 2026-10-21 · PubMed · Front Nutr · 중요도 0.68
-
-췌장두부절제술(pancreaticoduodenectomy)을 받는 췌장관선암(PDAC) 환자는 단순 영양 위험 점수만으로 복합적인 영양 문제를 평가하기 어렵습니다. 본 관점(Perspective) 논문은 근육 손실, 췌장 외분비 기능부전, 염증성 부하, 혈당 불안정의 4가지 영역을 기반으로 한 영역 중심 영양 관리 접근법을 제안합니다. 이 접근법은 선행보조요법(neoadjuvant treatment) 단계부터 수술 전후 및 초기 회복기까지 맞춤형 치료 및 재평가 체계를 제공합니다.
-
-- 영양 위험 평가 도구를 넘어 근감소, 소화 장애, 염증성 부하, 혈당 불안정의 4가지 영역으로 나눈 맞춤형 접근법을 제안합니다.
-- 임상적 평가 결과를 담당 의료진, 치료 행동, 반응 측정 및 재평가 일정과 직접 연결하여 체계적인 관리를 유도합니다.
-- 선행보조요법 기간부터 수술 후 회복기까지 환자의 신체 기능 개선 및 예정된 항암 치료 완수를 돕는 것을 목표로 합니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42985167/) · [DOI](https://doi.org/10.3389/fnut.2026.1955662) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13731360/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42985167)</small>
-
----
-<a id="pmid-42983991"></a>
-#### [췌장암 진단](https://pubmed.ncbi.nlm.nih.gov/42983991/)
-<small>[Diagnosing pancreatic cancer]</small>
-
-`논문` `종설` `진단·조기발견` `치료 전반` `지지요법·삶의질` · 2026-10-01 · PubMed · Rev Prat · 중요도 0.57
-
-췌장선암(pancreatic adenocarcinoma)은 주요 공중 보건 문제입니다. 증상은 종양의 위치에 따라 다르며, 다중기 췌장 프로토콜 컴퓨터 단층촬영(CT) 스캔이 기준 검사입니다. NCCN 분류는 혈관과의 관계에 따라 네 가지 범주로 나누어 치료 전략을 결정합니다. 생물학적 기준과 임상적 매개변수의 통합은 수술 대상자 선정에 도움을 줍니다.
-
-- 췌장두부 종양은 80~90%에서 통증 없는 황달(painless jaundice) 증상을 보입니다.
-- 다중기 췌장 프로토콜 컴퓨터 단층촬영(CT) 스캔은 기준 검사입니다.
-- NCCN 분류는 수술 가능(10%), 경계성(10%), 국소 진행성(30%), 전이성(50%)의 네 가지 범주로 나눕니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42983991/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42983991)</small>
-
----
-<a id="pmid-42983990"></a>
-#### [췌장암에서 지지요법의 중요성](https://pubmed.ncbi.nlm.nih.gov/42983990/)
-<small>[The importance of supportive care in pancreatic cancer]</small>
-
-`논문` `종설` `지지요법·삶의질` `치료 전반` · 2026-10-01 · PubMed · Rev Prat · 중요도 0.55
-
-췌장암은 비특이적 증상과 환자 전신 상태의 빠른 악화가 특징이므로 포괄적이고 시급한 지지요법이 필수적입니다. 주요 구성 요소에는 치료 관련 독성 관리, 동반 질환, 영양실조, 피로, 통증 관리와 함께 심리적 지원 및 보호자 참여가 포함됩니다. 지지요법을 치료 과정 전반에 통합하면 삶의 질이 향상되며 생존율에도 긍정적인 영향을 미칠 수 있습니다.
-
-- 췌장암은 비특이적 증상과 빠른 전신 상태 악화로 인해 포괄적인 지지요법이 필수적입니다.
-- 지지요법의 주요 내용에는 치료 독성 관리, 동반 질환, 영양실조, 피로, 통증 관리 및 심리적 지원이 포함됩니다.
-- 치료 과정 전반에 지지요법을 통합하면 삶의 질이 향상되고 생존율에 긍정적인 영향을 미칠 수 있습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42983990/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42983990)</small>
-
----
-<a id="pmid-42983994"></a>
-#### [췌장선암의 치료](https://pubmed.ncbi.nlm.nih.gov/42983994/)
-<small>[Treatments of the pancreatic adenocarcinoma]</small>
-
-`논문` `종설` `치료 전반` `수술` `지지요법·삶의질` · 2026-10-01 · PubMed · Rev Prat · 중요도 0.55
-
-이 논문은 췌장선암(pancreatic adenocarcinoma) 환자를 위한 종합적이고 다학제적인 관리 접근법을 다룹니다. 환자의 전신 상태를 최적화하기 위한 지지요법(supportive measure)과 조직학적 확진이 치료의 시작입니다. 치료 결정은 종양 병기, 환자 연령, 수행능력 상태(performance status), 영양 및 생물학적 지표에 따라 달라집니다. 수술은 유일한 완치 가능 치료이며, 항암화학요법(chemotherapy)은 중심적인 역할을 합니다.
-
-- 치료는 통증 조절, 영양 지원, 배액술 등의 필수적인 지지요법으로 시작합니다.
-- 수행능력이 좋은 환자에게는 FOLFIRINOX가 표준 요법이며, gemcitabine ± nab-paclitaxel이 대안으로 사용됩니다.
-- 수술은 유일한 잠재적 완치 치료이며 전문 센터에서 시행해야 합니다.
-- 수술 후에는 mFOLFIRINOX 요법을 수술 후 보조항암화학요법(adjuvant chemotherapy)의 표준 치료로 권장합니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42983994/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42983994)</small>
 
 ---

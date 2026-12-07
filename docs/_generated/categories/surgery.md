@@ -16,27 +16,132 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 449건 · 최근 30일 207건
+전체 455건 · 최근 30일 206건
 
 월별 보기: [2026-12](surgery/2026-12.md) · [2026-11](surgery/2026-11.md) · [2026-10](surgery/2026-10.md)
 
 ## 최근 30일
 
 <a id="nct-nct06447662"></a>
-#### [KRAS 변이가 있는 진행성 고형암 환자를 대상으로 PF-07934040 단독 또는 병용요법을 평가하는 1상 임상시험](https://clinicaltrials.gov/study/NCT06447662)
+#### [KRAS 유전자 변이가 있는 진행성 고형암 환자를 대상으로 PF-07934040 단독 또는 다른 항암제와의 병용 요법을 평가하는 1상 임상시험](https://clinicaltrials.gov/study/NCT06447662)
 <small>A Study to Learn About the Study Medicine PF-07934040 When Given Alone or With Other Anti-cancer Therapies in People With Advanced Solid Tumors That Have a Genetic Mutation.</small>
 
 `임상시험` `1상` `신약·치료제` `치료 전반` `수술` · 2024-06-07 · ClinicalTrials.gov · Pfizer · 중요도 0.91
 
 **NCT06447662** · 1상 · 조기 종료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT06447662.md)
 
-KRAS 유전자 변이를 동반한 진행성 또는 전이성 고형암(췌장선암, 대장암, 비소세포폐암) 환자를 대상으로 신약 PF-07934040의 단독 및 병용 투여 안전성과 유효성을 평가하고 적정 용량을 탐색하는 1상 임상시험입니다. 췌장암 환자의 경우 이전 치료 경험이 없는 1차 치료 코호트와 기존 표준 치료에 실패한 2~3차 치료 코호트가 모두 포함되었습니다. 환자들은 경구용 알약 형태의 PF-07934040을 21일 또는 28일 주기로 1일 2회 복용하며, 코호트에 따라 기존 항암제를 정맥으로 병용 투여받았습니다. 본 임상시험은 현재 조기 종료(TERMINATED)되었습니다.
+KRAS 유전자 변이가 있는 진행성 고형암 환자를 대상으로 경구용 항암 신약 PF-07934040 단독 또는 기존 항암제와의 병용 투여 시 안전성, 효과, 최적 용량을 확인하는 1상 임상시험입니다. 췌장암(PDAC), 대장암, 비소세포폐암 환자 등을 대상으로 진행되었습니다. 모든 참가자는 PF-07934040을 1일 2회 경구 복용하며, 병용 항암제는 정맥 주사로 투여받았습니다. 이 임상시험은 현재 조기 종료(TERMINATED)된 상태입니다.
 
-- KRAS 변이가 확인된 진행성 고형암 환자를 대상으로 PF-07934040 단독 및 기존 항암제 병용요법의 안전성과 권장 용량을 탐색하는 1상 시험입니다.
-- 췌장암 코호트는 변이 아형에 관계없이 KRAS 변이가 있어야 하며, 1차 치료 환자와 2~3차 치료 환자가 모두 포함되었습니다.
-- 본 임상시험은 조기 종료(TERMINATED)되었습니다.
+- KRAS 유전자 변이가 있는 진행성 췌장암, 대장암, 비소세포폐암 등 고형암 환자를 대상으로 시행된 1상 임상시험입니다.
+- 췌장암 환자의 경우 이전 치료 경험이 없는 1차 치료 대상자와 1~2회 이전 치료 경험이 있는 2-3차 치료 대상자가 포함되었습니다.
+- 해당 임상시험은 현재 진행이 중단 및 조기 종료되었습니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT06447662) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06447662)</small>
+
+---
+<a id="nct-nct07594067"></a>
+#### [KRAS G12V 변이 전이성 췌장암 환자를 대상으로 한 TCR1188-ABC 세포 치료의 1상 임상시험](https://clinicaltrials.gov/study/NCT07594067)
+<small>TCR1188-ABC Cells in KRAS-mutated Cancers</small>
+
+`임상시험` `1상` `신약·치료제` `치료 전반` `수술` · 2026-05-18 · ClinicalTrials.gov · University of Pennsylvania · 중요도 0.76
+
+**NCT07594067** · 1상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07594067.md)
+
+본 연구는 KRAS G12V 변이 및 HLA-A*11:01 양성인 전이성 췌관선암, 담도암, 대장암, 비소세포폐암 환자를 대상으로 TCR1188-ABC 세포 치료의 안전성, 제조 가능성 및 초기 유효성을 평가하는 1상 임상시험입니다. 용량 증량 설계를 통해 최대 4개 용량 단계를 평가하게 됩니다. 환자들은 세포 치료 전 림프구 고갈을 위해 플루다라빈(Fludarabine)과 시클로포스파미드(Cyclophosphamide) 병용요법 치료를 받습니다.
+
+- KRAS G12V 변이 및 HLA-A*11:01 양성인 전이성 췌장암 환자를 대상으로 TCR1188-ABC 세포 치료의 안전성과 초기 효과를 평가합니다.
+- 췌장암 환자는 전이성 단계에서 젬시타빈(gemcitabine) 또는 5-FU 기반 치료를 포함해 1가지 이상의 이전 치료를 받았어야 합니다.
+- 총 30명의 환자를 대상으로 3+3 용량 증량 방식을 통해 적정 용량을 탐색합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT07594067) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07594067)</small>
+
+---
+<a id="pmid-43142724"></a>
+#### [Prognostic Implications of Treatment Sequence in Pathologic Staging for Pancreatic Ductal Adenocarcinoma: A National Cancer Database Validation of a Novel Staging System](https://pubmed.ncbi.nlm.nih.gov/43142724/)
+`논문` `관찰연구` `치료 전반` `진단·조기발견` `수술` · 2026-12-03 · PubMed · J Am Coll Surg · 중요도 0.73
+
+BACKGROUND: The AJCC 8th edition staging system for pancreatic ductal adenocarcinoma was developed from patients undergoing upfront resection and does not account for neoadjuvant therapy. We sought to externally validate a recently proposed staging system incorporating therapy sequence in a national cohort.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43142724/) · [DOI](https://doi.org/10.1097/XCS.0000000000002322) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43142724)</small>
+
+---
+<a id="nct-nct04560712"></a>
+#### [췌장암 또는 대장암 수술 환자의 수술 후 통증 관리를 위한 침술 치료 임상시험](https://clinicaltrials.gov/study/NCT04560712)
+<small>Acupuncture for the Management of Postoperative Pain in Patients With Pancreatic or Colorectal Cancer Undergoing Surgery</small>
+
+`임상시험` `기타` `지지요법·삶의질` `수술` `치료 전반` · 2020-09-23 · ClinicalTrials.gov · M.D. Anderson Cancer Center · 중요도 0.71
+
+**NCT04560712** · 해당 없음 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04560712.md)
+
+이 임상시험은 개복 수술을 받는 췌장암 및 대장암 환자를 대상으로 수술 후 통증 관리에 있어 침술(Acupuncture) 치료의 효과와 실행 가능성을 평가합니다. 환자들은 수술 다음 날부터 하루 1회 25분간 최대 7일 동안 침술 치료를 받는 군과 표준 관리를 받는 군으로 무작위 배정됩니다. 연구진은 수술 후 마약성 진통제(오피오이드) 사용량, 통증 수치, 통증 조절 만족도, 식이 회복 및 입원 기간 등을 비교 평가합니다. 본 연구의 목표 연구 대상자 수는 총 70명입니다.
+
+- 개복 절제 수술을 받는 췌장암 또는 대장암 환자 70명을 대상으로 진행되는 임상시험입니다.
+- 수술 다음 날부터 최대 7일 동안 하루 1회 25분씩 침술 치료를 시행합니다.
+- 침술 치료군과 표준 관리군 간의 수술 후 오피오이드 사용량, 통증 수치, 입원 기간 등을 비교 분석합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT04560712) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04560712)</small>
+
+---
+<a id="pmid-43141681"></a>
+#### [치료 전 자기공명 탄성영상(MRE)으로 측정한 종양 경도를 통한 췌관선암의 생존율 예측](https://pubmed.ncbi.nlm.nih.gov/43141681/)
+<small>Baseline MR elastography tumor stiffness predicts survival in pancreatic ductal adenocarcinoma</small>
+
+`논문` `관찰연구` `진단·조기발견` `치료 전반` `수술` · 2026-10-09 · PubMed · Radiol Adv · 중요도 0.67
+
+새로 췌관선암(PDAC)으로 진단된 환자 55명을 대상으로 치료 전 3차원 자기공명 탄성영상(MRE)을 시행하여 종양의 단단한 정도(경도)가 생존율을 예측하는지 평가한 전향적 연구입니다. 분석 결과 종양 주변부가 단단한 '링 징후(ring sign)'가 있거나 종양 경도가 13.3 kPa을 초과하는 환자는 3년 사망 위험이 유의하게 높았습니다. 링 징후가 없고 종양 경도가 낮은 환자의 3년 생존율은 50%인 반면, 링 징후가 나타난 환자의 3년 생존율은 0%였습니다. 연구진은 진단 시점의 MRE 종양 경도 측정이 췌장암의 진행과 생존율을 비침습적으로 예측하는 유용한 바이오마커가 될 수 있다고 결론지었습니다.
+
+- MRE 링 징후가 있는 환자는 없는 환자에 비해 3년 사망 위험이 2.3배 높았습니다(위험비 2.3, P < 0.05).
+- 종양 경도가 13.3 kPa을 초과한 환자는 13.3 kPa 이하인 환자에 비해 3년 사망 위험이 2.6배 높았습니다(위험비 2.6, P < 0.05).
+- 3년 생존율은 링 징후가 없고 경도 13.3 kPa 이하인 환자에서 50%, 링 징후가 없고 경도 13.3 kPa 초과인 환자에서 29%, 링 징후가 있는 환자에서 0%로 나타났습니다(P < 0.001).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43141681/) · [DOI](https://doi.org/10.1093/radadv/umag045) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13838324/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43141681)</small>
+
+---
+<a id="pmid-43140409"></a>
+#### [Longitudinal blood multi-omics identifies immune-inflammatory trajectories associated with recurrence and response during immune checkpoint inhibitor-containing therapy in pancreatic ductal adenocarcinoma](https://pubmed.ncbi.nlm.nih.gov/43140409/)
+`논문` `관찰연구` `신약·치료제` `수술` · 2026-11-20 · PubMed · Front Immunol · 중요도 0.66
+
+BACKGROUND: Immune-inflammatory states in pancreatic ductal adenocarcinoma (PDAC) evolve across surgery, recurrence, systemic therapy, response, and progression, whereas most circulating biomarkers are measured at one time point. METHODS: This retrospective analysis of prospectively banked biospecimens included a discovery cohort of 240 patients treated from 2018 to 2020 and a temporally independent validation cohort of 160 patients treated from 2021 to 2022 at The Affiliated Huaian No.1 People'…
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43140409/) · [DOI](https://doi.org/10.3389/fimmu.2026.1990906) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13833565/) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43140409)</small>
+
+---
+<a id="pmid-43141047"></a>
+#### [췌십이지장절제술 후 담즙 내 세균 검출과 수술 후 합병증 간의 연관성: 영국 다기관 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43141047/)
+<small>Association between bacteriobilia and post-operative complications following pancreaticoduodenectomy-a multi-centre UK cohort study</small>
+
+`논문` `관찰연구` `수술` `지지요법·삶의질` · 2026-02-26 · PubMed · Hepatobiliary Surg Nutr · 중요도 0.63
+
+영국 3개 3차 병원에서 췌십이지장절제술(PD)을 받은 환자 383명을 대상으로 담즙 내 세균(담즙세균증)과 수술 후 합병증 간의 관계를 분석한 연구입니다. 수술 전 담도 배액술 등의 시술을 받은 환자에서 담즙 내 세균이 검출될 확률이 유의하게 높았습니다. 수술 당시 투여된 항생제에 내성이 있는 균이 담즙에서 확인된 환자는 입원 기간이 길어졌습니다. 또한 수술 부위 감염(SSI)과 임상적으로 유의한 수술 후 췌장루(POPF) 발생 위험이 크게 증가했습니다.
+
+- 분석 대상 383명 중 136명(36%)의 담즙에서 세균이 검출되었으며, 이 중 70%(95명)는 수술 전 담도 시술을 받았습니다.
+- 수술 시 투여된 항생제에 감수성이 없는 세균을 보유한 환자는 그렇지 않은 환자에 비해 입원 기간이 유의하게 길었습니다(20일 대 11일, P<0.001).
+- 항생제 불감수성 세균 보유 시 수술 부위 감염 발생률(34% 대 10%, P<0.001)과 임상적 췌장루 발생률(32% 대 9%, P=0.002)이 유의하게 높았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43141047/) · [DOI](https://doi.org/10.21037/hbsn-2025-469) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13834580/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43141047)</small>
+
+---
+<a id="pmid-43140783"></a>
+#### [적을수록 좋다: 최소 침습 원위 췌장 절제술의 역할](https://pubmed.ncbi.nlm.nih.gov/43140783/)
+<small>When less is more: the role of minimally invasive distal pancreatectomy</small>
+
+`논문` `종설` `수술` `치료 전반` · 2026-09-30 · PubMed · Hepatobiliary Surg Nutr · 중요도 0.53
+
+본 논문은 최소 침습 원위 췌장 절제술(minimally invasive distal pancreatectomy)의 역할에 대해 다룬 논평 논문입니다. 구체적인 세부 연구 데이터는 원문에 포함되어 있지 않아 초록에 명시되지 않았습니다. 췌장 몸통 및 꼬리 부위 절제 시 최소 침습 수술의 임상적 역할과 가치를 다루고 있습니다.
+
+- 상세한 연구 수치 및 임상 결과는 원문 초록에 명시되지 않았습니다.
+- 최소 침습 원위 췌장 절제술의 의학적 역할에 관한 논평(Comment) 문헌입니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43140783/) · [DOI](https://doi.org/10.21037/hbsn-2026-0433) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13834563/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43140783)</small>
+
+---
+<a id="pmid-43140869"></a>
+#### [Comparing neoadjuvant chemotherapy regimens in resected localized pancreatic cancer: lessons from a large international study](https://pubmed.ncbi.nlm.nih.gov/43140869/)
+`논문` `기타` `치료 전반` `수술` · 2026-09-29 · PubMed · Hepatobiliary Surg Nutr · 중요도 0.50
+
+원문을 확인하세요.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43140869/) · [DOI](https://doi.org/10.21037/hbsn-2026-0439) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13834645/) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43140869)</small>
 
 ---
 <a id="nct-nct02451982"></a>
@@ -56,23 +161,6 @@ KRAS 유전자 변이를 동반한 진행성 또는 전이성 고형암(췌장�
 <small>[원문](https://clinicaltrials.gov/study/NCT02451982) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT02451982)</small>
 
 ---
-<a id="nct-nct07594067"></a>
-#### [KRAS 변이 암 환자를 대상으로 한 TCR1188-ABC 세포 치료의 1상 임상시험](https://clinicaltrials.gov/study/NCT07594067)
-<small>TCR1188-ABC Cells in KRAS-mutated Cancers</small>
-
-`임상시험` `1상` `신약·치료제` `치료 전반` `수술` · 2026-05-18 · ClinicalTrials.gov · University of Pennsylvania · 중요도 0.76
-
-**NCT07594067** · 1상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07594067.md)
-
-이 임상시험은 KRAS G12V 변이를 가진 전이성 췌장암, 담도암, 대장암, 비소세포폐암 환자를 대상으로 TCR1188-ABC 세포 치료의 안전성, 제조 가능성 및 예비 유효성을 평가하는 1상 연구입니다. 췌장암 환자의 경우 젬시타빈(gemcitabine) 또는 5-플루오로우라실(5-FU) 기반의 표준 전신 항암 치료를 1가지 이상 받은 환자가 참여 대상입니다. 투여 전 림프구 고갈 항암요법(Fludarabine + Cyclophosphamide)을 시행한 후 세포 치료제를 투여받게 됩니다.
-
-- KRAS G12V 변이 및 HLA-A*11:01 양성 전이성 췌장암 환자를 대상으로 TCR1188-ABC 세포 치료의 용량과 안전성을 평가합니다.
-- 췌장암 환자는 젬시타빈 또는 5-FU 기반 항암 치료를 1가지 이상 받은 이력이 있어야 합니다.
-- 총 30명의 환자를 대상으로 3+3 설계 방식을 통해 최대 4단계의 용량을 평가할 예정입니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07594067) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07594067)</small>
-
----
 <a id="nct-nct07796906"></a>
 #### [췌장암 항암화학요법 환자의 심리적 고통 완화를 위한 자오류주 오행 음악 치료 임상시험](https://clinicaltrials.gov/study/NCT07796906)
 <small>Five-Element Music Therapy for Psychological Distress in Pancreatic Cancer Chemotherapy</small>
@@ -88,23 +176,6 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 일차 평가변수는 치료 시작 후 8주 시점의 병원 불안-우울 척도 불안 점수(HADS-Anxiety score) 변화량입니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07796906) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07796906)</small>
-
----
-<a id="nct-nct04560712"></a>
-#### [췌장암 또는 대장암 수술 환자의 수술 후 통증 관리를 위한 침술치료 임상시험](https://clinicaltrials.gov/study/NCT04560712)
-<small>Acupuncture for the Management of Postoperative Pain in Patients With Pancreatic or Colorectal Cancer Undergoing Surgery</small>
-
-`임상시험` `기타` `지지요법·삶의질` `치료 전반` `수술` · 2020-09-23 · ClinicalTrials.gov · M.D. Anderson Cancer Center · 중요도 0.71
-
-**NCT04560712** · 해당 없음 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04560712.md)
-
-개복 대장암 또는 췌장암 수술을 받는 환자를 대상으로 수술 후 침술(Acupuncture Therapy) 치료의 통증 완화 효과 및 실행 가능성을 평가하는 임상시험입니다. 환자들은 수술 다음 날부터 최대 7일간 하루 25분씩 1회 침술치료를 받는 군과 표준 케어만 받는 군으로 무작위 배정됩니다. 연구진은 두 그룹 간의 수술 후 마약성 진통제(Opioid) 사용량, 통증 정도, 통증 조절 만족도 및 입원 기간 등을 비교 평가합니다.
-
-- 개복 췌장암 또는 대장암 수술을 받는 환자 70명을 대상으로 진행되는 연구입니다.
-- 수술 다음 날부터 최대 7일간 매일 25분간 침술치료를 시행합니다.
-- 표준 케어군과 비교하여 수술 후 마약성 진통제 사용량, 통증 수치, 입원 기간 등을 비교 분석합니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT04560712) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04560712)</small>
 
 ---
 <a id="nct-nct06608927"></a>
@@ -2276,102 +2347,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 중앙 추적 13.8개월 기준 16명이 생존 중(중앙 OS 미도달)이었고, 중앙 무질병 생존기간(DFS) 및 간 전이 무재발 생존기간(LMFS)은 각각 20.5개월이었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43026127/) · [DOI](https://doi.org/10.1016/j.hpb.2026.10.013) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43026127)</small>
-
----
-<a id="pmid-43025191"></a>
-#### [췌장암의 단독 폐 전이에 대한 폐 전이절제술: 단일 기관 후향적 코호트의 환자 선별 및 예후](https://pubmed.ncbi.nlm.nih.gov/43025191/)
-<small>Pulmonary metastasectomy for isolated pulmonary metastases from pancreatic cancer: Patient selection and outcomes in a single-center retrospective cohort</small>
-
-`논문` `관찰연구` `수술` `치료 전반` · 2026-10-30 · PubMed · Eur J Surg Oncol · 중요도 0.72
-
-췌장암 근치 수술 후 다른 부위 재발 없이 폐에만 단독 전이가 발생하여 완전 절제술을 받은 18명의 환자를 후향적으로 분석한 연구입니다. 췌장암 수술 후 폐 전이 발생까지의 기간(무병 기간) 중앙값은 35개월이었습니다. 폐 전이절제술 후 3년 전체 생존율은 91.7%, 3년 무재발 생존율(RFS)은 63.4%로 양호한 결과를 보였습니다. 특히 초기 췌장암 수술 당시 림프절 전이가 없었던 환자에서 폐 절제 후 무재발 생존율이 유의하게 더 높았습니다.
-
-- 단독 폐 전이 절제술을 받은 18명의 환자에서 3년 전체 생존율은 91.7%, 3년 무재발 생존율(RFS)은 63.4%였습니다.
-- 췌장암 수술 후 폐 전이가 발견되기까지의 중앙 무병 기간은 35개월(범위 11~66개월)이었습니다.
-- 초기 원발 췌장암에서 림프절 전이가 없었던 환자의 3년 무재발 생존율(88.9%)은 림프절 전이가 있었던 환자(35.6%)에 비해 유의하게 높았습니다(p=0.043).
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43025191/) · [DOI](https://doi.org/10.1016/j.ejso.2026.112346) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43025191)</small>
-
----
-<a id="nct-nct05053555"></a>
-#### [원발성 및 전이성 절제 불가능한 간 악성 종양 치료를 위한 고선량률 근접치료](https://clinicaltrials.gov/study/NCT05053555)
-<small>High Dose-Rate Brachytherapy for the Treatment of Both Primary and Secondary Unresectable Liver Malignancies</small>
-
-`임상시험` `기타` `치료 전반` `수술` `지지요법·삶의질` · 2021-09-22 · ClinicalTrials.gov · M.D. Anderson Cancer Center · 중요도 0.67
-
-**NCT05053555** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT05053555.md)
-
-본 임상시험은 19세 이상의 원발성 또는 전이성 절제 불가능한 간 악성 종양(췌장암 전이 포함) 환자를 대상으로 경피적 고선량률 근접치료(high dose-rate brachytherapy, HDRBT)의 임상적 유효성을 평가합니다. 3cm 이상이거나 주요 혈관 및 민감한 구조물 근처에 있는 종양 등을 대상으로 합니다. 치료 후 6개월 시점의 국소 종양 조절률(local tumor control)을 역사적 코호트와 비교하여 평가합니다.
-
-- 목표 인원은 60명입니다.
-- 6개월 시점의 국소 종양 조절률(local tumor control)을 역사적 코호트와 비교합니다.
-- 이전 치료 경험이나 바이오마커에 따른 제한 사항은 초록에 명시되지 않았습니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT05053555) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT05053555)</small>
-
----
-<a id="pmid-43015764"></a>
-#### [수술 가능한 췌장암의 예후 인자: 체계적 문헌 고찰 및 메타분석](https://pubmed.ncbi.nlm.nih.gov/43015764/)
-<small>Prognostic factors for resectable pancreatic adenocarcinoma: a systematic review and meta-analysis</small>
-
-`논문` `메타분석` `수술` `치료 전반` `진단·조기발견` `제약사·규제` · 2026-08-17 · PubMed · BMC Surg · 중요도 0.85
-
-근치적 절제술을 받은 췌관선암(PDAC) 환자 79,446명을 대상으로 한 52개 연구를 분석하여 전체 생존기간(OS)에 영향을 주는 예후 인자를 확인했습니다. 다변량 메타분석 결과, 고령, 남성, 높은 CA19-9 수치, 호중구 대 림프구 비율(NLR) 및 CRP 대 알부민 비율(CRP/Alb) 상승, 혈관 침윤, 절제 단면 양성, 분화도 불량, 진행된 T 병기, 림프절 전이가 불량한 생존율과 연관되었습니다. 반면 수술 후 보조 항암치료는 생존율을 크게 개선하는 것으로 확인되었습니다.
-
-- 총 52개 연구 및 79,446명의 수술 받은 췌관선암 환자 데이터를 메타분석했습니다.
-- 수술 후 보조 항암치료는 사망 위험을 48% 감소시켜 생존율을 크게 개선했습니다(위험비[HR] 0.52).
-- 고령(HR 2.17), 높은 CRP/Alb 비율(HR 2.05), 췌십이지장절제술(PD) 대 원위부 췌절제술(DP)(HR 1.76), 절제 단면 양성(HR 1.73), 림프절 전이(HR 1.68) 등이 사망 위험을 높이는 주요 다변량 예후 인자로 나타났습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43015764/) · [DOI](https://doi.org/10.1186/s12893-026-04105-6) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13756980/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43015764)</small>
-
----
-<a id="pmid-43022477"></a>
-#### [좌측 췌장암에서 근치적 전방향 모듈식 췌장비장절제술(RAMPS)과 전통적 원위부 췌장비장절제술(cDPS)의 비교: 다기관 성향점수 매칭 분석](https://pubmed.ncbi.nlm.nih.gov/43022477/)
-<small>Radical antegrade modular pancreatosplenectomy versus conventional distal pancreatosplenectomy for left-sided pancreatic ductal adenocarcinoma: a multicenter propensity score-matched analysis</small>
-
-`논문` `관찰연구` `수술` `치료 전반` · 2026-11-02 · PubMed · Ann Surg Treat Res · 중요도 0.72
-
-이 연구는 좌측 췌장관선암(PDAC) 환자를 대상으로 근치적 전방향 모듈식 췌장비장절제술(RAMPS)과 전통적 원위부 췌장비장절제술(cDPS)의 수술 후 및 장기 종양학적 결과를 비교했습니다. 4개 3차 병원에서 2005년부터 2017년까지 수술받은 316명의 환자를 대상으로 성향점수 매칭을 시행하여 총 210명의 환자를 분석했습니다. 연구 결과 RAMPS 군은 cDPS 군에 비해 R0 절제율과 획득한 림프절 수가 유의하게 높았습니다. 그러나 전체 생존기간(OS)과 무병 생존기간(DFS)은 두 군 간에 차이가 없었습니다.
-
-- RAMPS 군은 cDPS 군보다 R0 절제율이 유의하게 높았습니다 (99.3% 대 88.6%, P = 0.007).
-- RAMPS 군은 획득한 림프절 수가 유의하게 더 많았습니다 (16.3개 대 10.3개, P < 0.001).
-- 전체 생존기간(OS)은 RAMPS 군 26개월, cDPS 군 31개월로 유의한 차이가 없었습니다 (P = 0.963).
-- 무병 생존기간(DFS)은 RAMPS 군 11개월, cDPS 군 9개월로 유의한 차이가 없었습니다 (P = 0.148).
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43022477/) · [DOI](https://doi.org/10.4174/astr.2026.111.5.270) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13755617/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43022477)</small>
-
----
-<a id="doi-10.21203-rs.3.rs-11488607-v1"></a>
-#### [동맥 절제에서 트라이앵글 수술까지: 췌장암에 대한 근치적 동맥 주위 수술의 서지학적 분석](https://europepmc.org/article/PPR/PPR1365340)
-<small>From arterial resection to the TRIANGLE operation: a bibliometric analysis of radical periarterial surgery for pancreatic cancer</small>
-
-`프리프린트` `종설` `수술` `치료 전반` `제약사·규제` · 2026-11-12 · Europe PMC (preprint) · Research Square · 중요도 0.59
-
-본 연구는 췌장암의 동맥 선행 접근법, 동맥 절제, 동맥 박리(divestment) 및 트라이앵글 수술(TRIANGLE operation) 등 근치적 동맥 주위 수술에 관한 문헌을 서지학적으로 분석했습니다. 2000년부터 2026년 사이 발표된 539편의 논문을 분석한 결과, 관련 연구는 연평균 14.4% 성장했습니다. 일본이 가장 많은 논문을 출판했으며 하이델베르크 대학교(Heidelberg University)가 가장 높은 피인용 수를 기록했습니다. 동맥 주위 수술은 광범위 일괄 절제에서 선행항암치료 기반의 동맥 보존적 절제로 발전했으나 완료된 무작위 대조 임상시험은 3건에 불과합니다.
-
-- 2000년부터 2026년까지 539편의 관련 문헌이 128개 저널에 게재되었으며 총 13,491회 인용되었습니다.
-- 2010년부터 2025년 사이 연간 연구 논문 수는 매년 14.4%씩 증가했습니다.
-- 국가별로는 일본이 161편으로 가장 많은 논문을 작성했고, 하이델베르크 대학교가 가장 생산적인 기관으로 나타났습니다.
-- 확인된 무작위 대조 임상시험(RCT)은 3건에 불과했으며 모두 동맥 선행 접근법을 검증한 연구였습니다.
-
-<small>[원문](https://europepmc.org/article/PPR/PPR1365340) · [DOI](https://doi.org/10.21203/rs.3.rs-11488607/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-11488607/v1)</small>
-
----
-<a id="nct-nct02584244"></a>
-#### [위장관 암 탐지를 위한 LUM 영상 시스템의 타당성 연구](https://clinicaltrials.gov/study/NCT02584244)
-<small>Feasibility of the LUM Imaging System for Detection of Gastrointestinal Cancers</small>
-
-`임상시험` `2상` `진단·조기발견` `신약·치료제` `수술` · 2015-10-22 · ClinicalTrials.gov · Lumicell, Inc. · 중요도 0.95
-
-**NCT02584244** · 1상/2상 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT02584244.md)
-
-이 연구는 대장암, 췌장암, 식도암 환자를 대상으로 정맥 투여하는 영상 탐색자 LUM015와 LUM 영상 시스템의 초기 안전성과 효능을 평가하기 위한 1상/2상 임상시험입니다. 수술이 예정된 원발성 선암 환자들에게 수술 전 LUM015를 투여하고, 절제된 조직을 대상으로 형광 영상을 촬영하여 종암 조직을 탐지하는지 평가합니다. 췌장암 환자의 경우 수술 시작 1시간 전에 약물이 투여됩니다. 총 목표 인원은 66명이며, 현재 모집이 완료된 상태입니다.
-
-- 대장암, 췌장암, 식도암 환자를 대상으로 LUM015와 LUM Imaging Device의 안전성과 효능을 평가합니다.
-- 췌장암 환자는 수술 시작 1시간 전에 LUM015를 정맥 주사로 투여받습니다.
-- 수술 후 절제된 조직을 병리과에서 영상화하여 고형암 부위의 형광 신호를 확인합니다.
-- 초록에 명시된 구체적인 유효성 및 생존기간 수치는 없습니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT02584244) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT02584244)</small>
 
 ---

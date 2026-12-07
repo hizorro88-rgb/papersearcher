@@ -1,0 +1,53 @@
+{
+ "abstract": "BACKGROUND: Pancreatic cancer is a lethal malignancy characterized by aggressive behaviour and a dismal prognosis. Emerging evidence underscores the critical role of glucose metabolism in regulating the function of tumour-infiltrating regulatory T-cells (Tregs) within the tumour microenvironment, a key mechanism contributing to the immunosuppressive phenotype of pancreatic cancer. To address this, machine learning approaches have been applied to systematically identify Treg-related glucose metabolism hub genes (TRGMGs), aiming to unravel their potential as prognostic biomarkers or therapeutic targets.\nMETHODS: We identified TRGMGs through weighted gene coexpression network analysis. Several machine learning algorithms, including support vector machine-recursive feature elimination (SVM-RFE), random survival forest (RSF), gradient boosting machine (GBM), extreme gradient boosting (XGBoost), categorical boosting (CatBoost), Boruta and least absolute shrinkage and selection operator (LASSO), were subsequently employed to establish a predictive risk score signature. From the available signatures, we selected the one with the highest C-index for further investigation. In addition, immune checkpoint genes, immune cell infiltration, the tumour microenvironment, and the somatic mutational landscape across various groups were analysed. To validate the findings and evaluate the function of a particular gene, PSAP (a TRGMG), we conducted Western blotting and quantitative reverse-transcription polymerase chain reaction (qRT-PCR) to investigate its messenger RNA (mRNA) and protein expression levels. Additionally, we carried out in vitro functional experiments to elucidate the impact and role of PSAP in pancreatic carcinoma.\nRESULTS: In this study, we identified a total of 185 TRGMGs. Among the seven machine learning algorithms assessed, SVM-RFE demonstrated the highest performance, with a C-index of 0.75. Notably, the low-risk group demonstrated a substantial increase in overall survival compared with the high-risk group. Further analysis revealed that the high-risk group presented higher programmed death-ligand 1 (PD-L1) expression and lower Tumour Immune Dysfunction and Exclusion (TIDE) scores, as well as greater infiltration of CD4+ and CD8+ central memory T-cells (Tcm), suggesting potential differences in immunotherapy response. The study also revealed that the mRNA and protein expression levels of PSAP were significantly greater in pancreatic carcinoma tissues than in adjacent tissues. Furthermore, PSAP was positively associated with the proliferation, viability, invasion, and migration of pancreatic cancer cells, suggesting its potential as a candidate for future research. Correlation analysis further showed that PSAP expression was positively associated with tumour-infiltrating Tregs (rho =0.65, P<0.001) and with several immune-checkpoint genes. Twenty hub TRGMGs were prioritised by module membership and gene significance. Notably, PSAP expression was not positively correlated with a core set of 26 glycolytic-flux genes (rho =-0.10, P=0.17).\nCONCLUSIONS: In general, this comprehensive method combines computational analysis, machine learning algorithms, and experimental validation to pinpoint key TRGMGs and formulate a predictive signature. The signature also stratified patients according to predicted immunotherapy response (76.4% vs. 52.8%, P=0.002), and PSAP was functionally validated as a determinant of pancreatic cancer cell proliferation, migration and invasion.",
+ "authors": [
+  "Jiang S",
+  "Wu Z",
+  "Chen Y"
+ ],
+ "categories": [
+  "drug",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-07",
+ "history": [
+  {
+   "date": "2026-12-07",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43141131",
+ "importance": 0.6,
+ "key_points_ko": [],
+ "last_updated": "2026-12-07",
+ "links": {
+  "doi": "10.21037/tcr-2026-2056",
+  "nct": [],
+  "pmcid": "PMC13834635",
+  "pmid": "43141131"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-10-29",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Transl Cancer Res",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43141131/"
+ },
+ "summary_ko": "BACKGROUND: Pancreatic cancer is a lethal malignancy characterized by aggressive behaviour and a dismal prognosis. Emerging evidence underscores the critical role of glucose metabolism in regulating the function of tumour-infiltrating regulatory T-cells (Tregs) within the tumour microenvironment, a key mechanism contributing to the immunosuppressive phenotype of pancreatic cancer.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Identification of tumour-infiltrating regulatory T-cell (Treg)-related glucose metabolism genes in pancreatic carcinoma and construction of a novel machine learning-based survival predictive signature",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

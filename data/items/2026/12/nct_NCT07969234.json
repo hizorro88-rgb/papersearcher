@@ -19,11 +19,11 @@
  "id": "nct:NCT07969234",
  "importance": 0.84,
  "key_points_ko": [
-  "췌장암, 난소암, 위암 환자 총 30명(암종별 10명)을 대상으로 MUC16 표적 PET 조영제의 안전성과 유효성을 평가합니다.",
-  "조영제 주사 60분 후 전신 PET/CT를 촬영하며, 이후 진행되는 수술 조직 검사 결과와 비교 대조합니다.",
-  "PET/CT 촬영 이전에 방사선 치료, 화학요법(항암치료), 표적치료를 받지 않은 환자를 대상으로 진행됩니다."
+  "췌장암, 난소암, 위암 환자 총 30명(암종별 10명)을 대상으로 진행하는 진단 목적의 초기 임상연구입니다.",
+  "정맥 주사 60분 후 PET/CT를 촬영하며, 수술로 제거한 암 조직의 pathologic 결과와 영상 결과를 직접 비교합니다.",
+  "PET/CT 촬영 전 항암 화학요법, 방사선 치료, 표적 치료를 받은 이력이 없어야 참여할 수 있습니다."
  ],
- "last_updated": "2026-12-06",
+ "last_updated": "2026-12-07",
  "links": {
   "doi": null,
   "nct": [
@@ -46,11 +46,11 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT07969234"
  },
- "summary_ko": "난소암, 췌장암, 위암 환자를 대상으로 MUC16 단백질을 표적하는 새로운 PET 영상 조영제인 [68Ga/18F]C03B의 안전성과 진단 성능을 평가하는 초기 1상 임상시험입니다. 연구에는 췌장암 환자 10명을 포함해 총 30명이 참여하며, 조영제를 1회 정맥 주사한 뒤 PET/CT 검사를 받게 됩니다. 검사 후 계획된 수술을 통해 절제한 종양 조직과 PET/CT 결과를 비교하여 원발암 및 전이 부위 탐지 능력을 분석합니다.",
+ "summary_ko": "난소암, 췌장암, 위암 환자를 대상으로 MUC16 항원을 표적으로 하는 새로운 PET 영상 진단제인 [68Ga/18F]C03B의 안전성과 암 발견 능력을 평가하는 초기 1상(Early Phase 1) 임상시험입니다. MUC16은 혈액검사 표지자인 CA125로 측정되는 단백질로, 암세포에서 과다 발현되는 특성이 있습니다. 참가자들은 약물 투여 후 PET/CT를 촬영하고 계획된 수술을 받은 뒤, 절제된 조직 검사 결과와 영상 결과를 비교하게 됩니다.",
  "summary_source": "llm",
  "tags": [],
  "title": "Study on PET Imaging of MUC16 Antigen Expression in Various Tumors",
- "title_ko": "다양한 암종에서 MUC16 항원 발현 확인을 위한 PET 영상 조영제 [68Ga/18F]C03B의 초기 1상 임상시험",
+ "title_ko": "다양한 암종에서 MUC16 항원 발현의 PET 영상화 연구",
  "trial": {
   "conditions": [
    "Cancer",
@@ -65,7 +65,7 @@
     "phone": "+86 13764308300"
    }
   ],
-  "eligibility_ko": "선정 기준:\n• 만 18세 이상 65세 이하의 남녀 환자\n• 침생검 또는 수술 병리 검사를 통해 확진된 난소암, 췌장암 또는 위암 환자\n• 연구 관련 절차를 성실히 준수할 수 있으며 서면 동의를 제공한 환자\n\n제외 기준:\n• PET/CT 검사 전에 방사선 치료, 화학요법(항암치료) 또는 표적치료를 받은 환자\n• 중증 간 기능 또는 신 기능 장애가 있는 환자\n• 최근 1개월 이내에 주요 수술을 받은 이력이 있는 환자\n• 다른 임상시험에 동시에 참여 중인 환자",
+  "eligibility_ko": "선정 기준:\n• 만 18세 이상 65세 이하의 남성 또는 여성\n• 바늘 생검 또는 수술 병리 조직 검사로 확진된 췌장암, 난소암 또는 위암 환자\n• 서면 동의서를 작성하고 연구 절차를 준수할 수 있는 환자\n\n제외 기준:\n• 중증 간 기능 또는 신 기능 장애 환자\n• PET/CT 촬영 전에 방사선 치료, 항암 화학요법, 표적 치료를 받은 환자\n• 최근 1개월 이내에 주요 수술을 받은 이력이 있는 환자\n• 다른 임상시험에 동시에 참여 중인 환자",
   "eligibility_text": "Inclusion Criteria:\n\n1. Age 18-65 years, either sex.\n2. Ovarian, pancreatic, or gastric cancer confirmed by needle biopsy or surgical pathology.\n3. Written informed consent signed by the participant or their legal guardian.\n4. Willingness and ability to comply with all study procedures.\n\nExclusion Criteria:\n\n1. Severe hepatic or renal impairment.\n2. Radiotherapy, chemotherapy, or targeted therapy before the PET/CT scan.\n3. Renal function: serum creatinine at or below the upper limit of normal. Hepatic function: bilirubin, AST (SGOT), and ALT (SGPT) at or below the upper limits of normal.\n4. History of major surgery within the past month.\n5. Concurrent participation in another clinical trial.",
   "enrollment": 30,
   "has_results": false,
@@ -82,16 +82,24 @@
    "biomarkers_required": [],
    "ecog_max": null,
    "key_exclusions_ko": [
-    "검사 전 항암치료, 방사선 치료, 표적치료를 받은 이력",
-    "최근 1개월 이내의 주요 수술 병력",
-    "중증 간 기능 또는 신 기능 장애",
-    "다른 임상시험 동시 참여"
+    "PET/CT 촬영 전 항암 치료, 방사선 치료, 표적 치료를 받은 경우",
+    "최근 1개월 이내에 주요 수술을 받은 경우",
+    "중증 간 기능 및 신장 기능 장애가 있는 경우",
+    "다른 임상시험에 동시에 참여 중인 경우"
    ],
    "max_prior_lines": 0,
    "measurable_required": null,
    "min_prior_lines": 0,
-   "notes_ko": "이전에 전신 항암치료나 방사선 치료를 받지 않고 수술이 예정된 만 18~65세 췌장암 환자",
+   "notes_ko": "수술이 예정되어 있고 이전에 항암 치료나 방사선 치료를 받지 않은 만 18~65세 췌장암 환자",
    "prior_excluded": [
+    "gemcitabine",
+    "FOLFIRINOX",
+    "platinum",
+    "fluoropyrimidine",
+    "irinotecan",
+    "taxane",
+    "immunotherapy",
+    "KRAS_inhibitor",
     "radiotherapy"
    ],
    "prior_required": [],

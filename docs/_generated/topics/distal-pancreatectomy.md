@@ -25,7 +25,7 @@ search:
 | [국소 진행성 절제 불능 췌장암에서 선행화학요법 후 수술적 절제 결과를 평가하는 임상시험](../trials/NCT06132087.md) | 해당 없음 | 진행 중(모집 종료) | - |
 | [췌장 수술 전 사전 재활(Prehabilitation) 임상시험](../trials/NCT06069297.md) | 해당 없음 | 진행 중(모집 종료) | - |
 
-## 타임라인 (19)
+## 타임라인 (20)
 
 <a id="pmid-43040170"></a>
 #### [국소 진행성 췌장암 수술 시 장간막문맥 단락술: 종양혈관 췌장 수술을 위한 표준화된 접근법의 결과](https://pubmed.ncbi.nlm.nih.gov/43040170/)
@@ -240,6 +240,20 @@ search:
 - 출혈량, 비장 보존율, 개복 전환율, 수술 후 췌장 누공(POPF) 및 전반적인 합병증 발생률은 두 군 간에 유의미한 차이 없이 비슷했습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/42886037/) · [DOI](https://doi.org/10.1002/rcs.70245) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42886037)</small>
+
+---
+<a id="pmid-43140783"></a>
+#### [적을수록 좋다: 최소 침습 원위 췌장 절제술의 역할](https://pubmed.ncbi.nlm.nih.gov/43140783/)
+<small>When less is more: the role of minimally invasive distal pancreatectomy</small>
+
+`논문` `종설` `수술` `치료 전반` · 2026-09-30 · PubMed · Hepatobiliary Surg Nutr · 중요도 0.53
+
+본 논문은 최소 침습 원위 췌장 절제술(minimally invasive distal pancreatectomy)의 역할에 대해 다룬 논평 논문입니다. 구체적인 세부 연구 데이터는 원문에 포함되어 있지 않아 초록에 명시되지 않았습니다. 췌장 몸통 및 꼬리 부위 절제 시 최소 침습 수술의 임상적 역할과 가치를 다루고 있습니다.
+
+- 상세한 연구 수치 및 임상 결과는 원문 초록에 명시되지 않았습니다.
+- 최소 침습 원위 췌장 절제술의 의학적 역할에 관한 논평(Comment) 문헌입니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43140783/) · [DOI](https://doi.org/10.21037/hbsn-2026-0433) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13834563/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43140783)</small>
 
 ---
 <a id="pmid-43114431"></a>

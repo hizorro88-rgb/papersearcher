@@ -1,0 +1,54 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) remains one of the most lethal malignancies, with a five-year survival rate of only 12%, while chronic pancreatitis (CP) imposes significant long-term morbidity through pain, ductal obstruction, and exocrine insufficiency. Endoscopic ultrasound (EUS) and its expanding armamentarium of guided interventions have transformed the diagnostic and therapeutic landscape for both conditions. This narrative review synthesizes contemporary evidence on (1) EUS-guided tissue acquisition, ablative therapies, including radiofrequency ablation (RFA) and photodynamic therapy, and intratumoral injection strategies in PDAC (2) the role of cholangiopancreatoscopy in biliary stricture diagnosis and ductal stone management; and (3) endoscopic approaches to CP-related complications, including pancreatic duct (PD) strictures, intraductal stones, pseudocysts, biliary strictures, and EUS-guided pancreatic duct drainage (EUS-PDD). A focused literature search was conducted in PubMed/MEDLINE, Embase, Scopus, and Web of Science from database inception to March 2026. The review also examines EUS-based assessment of CP, causes of diagnostic failure in pancreatic malignancy, and strategies to improve tissue acquisition and clinical decision-making. Established diagnostic and drainage applications are distinguished from investigational local therapies. Multidisciplinary integration and further prospective validation remain essential to define the clinical value of emerging techniques.",
+ "authors": [
+  "Mishra S",
+  "Shetty S"
+ ],
+ "categories": [
+  "diagnosis",
+  "supportive",
+  "industry"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-07",
+ "history": [
+  {
+   "date": "2026-12-07",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43141135",
+ "importance": 0.68,
+ "key_points_ko": [],
+ "last_updated": "2026-12-07",
+ "links": {
+  "doi": "10.3389/fgstr.2026.1924075",
+  "nct": [],
+  "pmcid": "PMC13835231",
+  "pmid": "43141135"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-11-20",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Gastroenterol (Lausanne)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43141135/"
+ },
+ "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) remains one of the most lethal malignancies, with a five-year survival rate of only 12%, while chronic pancreatitis (CP) imposes significant long-term morbidity through pain, ductal obstruction, and exocrine insufficiency. Endoscopic ultrasound (EUS) and its expanding armamentarium of guided interventions have transformed the diagnostic and therapeutic landscape for both conditions.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Endoscopic ultrasound in pancreatic ductal adenocarcinoma and chronic pancreatitis: from diagnosis to intervention",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

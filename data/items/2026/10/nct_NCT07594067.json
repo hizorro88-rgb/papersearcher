@@ -20,11 +20,11 @@
  "id": "nct:NCT07594067",
  "importance": 0.76,
  "key_points_ko": [
-  "KRAS G12V 변이 및 HLA-A*11:01 양성 전이성 췌장암 환자를 대상으로 TCR1188-ABC 세포 치료의 용량과 안전성을 평가합니다.",
-  "췌장암 환자는 젬시타빈 또는 5-FU 기반 항암 치료를 1가지 이상 받은 이력이 있어야 합니다.",
-  "총 30명의 환자를 대상으로 3+3 설계 방식을 통해 최대 4단계의 용량을 평가할 예정입니다."
+  "KRAS G12V 변이 및 HLA-A*11:01 양성인 전이성 췌장암 환자를 대상으로 TCR1188-ABC 세포 치료의 안전성과 초기 효과를 평가합니다.",
+  "췌장암 환자는 전이성 단계에서 젬시타빈(gemcitabine) 또는 5-FU 기반 치료를 포함해 1가지 이상의 이전 치료를 받았어야 합니다.",
+  "총 30명의 환자를 대상으로 3+3 용량 증량 방식을 통해 적정 용량을 탐색합니다."
  ],
- "last_updated": "2026-12-06",
+ "last_updated": "2026-12-07",
  "links": {
   "doi": null,
   "nct": [
@@ -47,11 +47,11 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT07594067"
  },
- "summary_ko": "이 임상시험은 KRAS G12V 변이를 가진 전이성 췌장암, 담도암, 대장암, 비소세포폐암 환자를 대상으로 TCR1188-ABC 세포 치료의 안전성, 제조 가능성 및 예비 유효성을 평가하는 1상 연구입니다. 췌장암 환자의 경우 젬시타빈(gemcitabine) 또는 5-플루오로우라실(5-FU) 기반의 표준 전신 항암 치료를 1가지 이상 받은 환자가 참여 대상입니다. 투여 전 림프구 고갈 항암요법(Fludarabine + Cyclophosphamide)을 시행한 후 세포 치료제를 투여받게 됩니다.",
+ "summary_ko": "본 연구는 KRAS G12V 변이 및 HLA-A*11:01 양성인 전이성 췌관선암, 담도암, 대장암, 비소세포폐암 환자를 대상으로 TCR1188-ABC 세포 치료의 안전성, 제조 가능성 및 초기 유효성을 평가하는 1상 임상시험입니다. 용량 증량 설계를 통해 최대 4개 용량 단계를 평가하게 됩니다. 환자들은 세포 치료 전 림프구 고갈을 위해 플루다라빈(Fludarabine)과 시클로포스파미드(Cyclophosphamide) 병용요법 치료를 받습니다.",
  "summary_source": "llm",
  "tags": [],
  "title": "TCR1188-ABC Cells in KRAS-mutated Cancers",
- "title_ko": "KRAS 변이 암 환자를 대상으로 한 TCR1188-ABC 세포 치료의 1상 임상시험",
+ "title_ko": "KRAS G12V 변이 전이성 췌장암 환자를 대상으로 한 TCR1188-ABC 세포 치료의 1상 임상시험",
  "trial": {
   "conditions": [
    "Cholangiocarcinoma",
@@ -66,7 +66,7 @@
     "phone": "215-349-8245"
    }
   ],
-  "eligibility_ko": "선정 기준:\n- 만 18세 이상 환자\n- KRAS G12V 변이 및 HLA-A*11:01 양성이 확인된 전이성 췌장암, 담도암, 대장암, 비소세포폐암 환자\n- 췌장암 환자의 경우 젬시타빈 또는 5-FU 기반 치료를 포함한 1가지 이상의 진행성 질환 대상 표준 항암 치료 병력\n- 8주 이내에 방사선학적으로 측정 가능한 병변 보유\n- ECOG 수행능력 평가 점수 0~1점\n- 적절한 장기 및 혈액학적 기능 보유\n\n제외 기준:\n- 활성 B형 또는 C형 간염, 기타 조절되지 않는 활성 감염 환자\n- 심각한 면역결핍증 또는 전신 스테로이드(프레드니손 10mg/일 초과) 및 면역억제제 장기 투여 환자\n- 활성 또는 치료되지 않은 뇌전이 환자(치료된 뇌전이 병력은 가능)\n- 6개월 이내 심근경색, 불안정 형협증 또는 중증 심장 장애 병력 환자\n- 임신 중이거나 수유 중인 환자",
+  "eligibility_ko": "선정 기준: • 만 18세 이상의 성인 환자 • 조직학적으로 확인된 전이성 췌관선암, 담도암, 대장암, 비소세포폐암 • CLIA 인증 검사기관에서 확인된 HLA-A*11:01 양성 • 조직, 혈액 또는 플라즈마 NGS 검사로 확인된 KRAS G12V 변이 양성 • 췌장암 환자의 경우 젬시타빈 또는 5-플루오로우라실(5-FU) 기반 치료를 포함해 진행성 질환에 대해 1가지 이상의 이전 표준 치료를 받은 경우 • 영상학적으로 측정 가능한 병변이 확인된 환자 • ECOG 수행능력 평가 점수 0점 또는 1점 제외 기준: • 활동성 B형 간염 또는 C형 간염 감염 환자 • CD4 수가 350 cells/μL 이하인 HIV 감염자 등 심각한 면역결핍증 환자 • 활동성/미치료 뇌전이 환자 (치료 완료된 뇌전이 병력은 가능) • 전신 스테로이드(프레드니손 10mg/일 초과) 또는 면역억제제의 지속적 투여가 필요한 환자 • NYHA Class III/IV 심장 장애, 6개월 이내의 심근경색, 불안정 협심증 또는 심근염 병력이 있는 환자 • 2년 이내에 치료된 다른 활동성 침습성 암 병력이 있는 환자",
   "eligibility_text": "Inclusion Criteria:\n\n1. Patients ≥ 18 years of age\n2. Patients with one of the following diagnoses:\n\n   1. Histologically confirmed metastatic pancreatic adenocarcinoma or cholangiocarcinoma\n   2. Histologically confirmed metastatic colorectal cancer\n   3. Histologically confirmed metastatic non-small cell lung cancer\n3. HLA-A\\*11:01 positive as confirmed by a CLIA certified laboratory.\n4. KRAS G12V mutation positive disease as confirmed on tissue, blood, or plasma by next generation sequencing by a CLIA certified laboratory.\n5. Received prior treatment for their primary malignancy as follows:\n\n   1. Pancreatic Cancer/Cholangiocarcinoma Patients: At least one prior line of standard of care therapy for advanced stage disease. For pancreatic cancer patients, this must include a gemcitabine or fluorouracil (5 FU)-based regimen.\n   2. Colorectal Cancer Patients: At least three prior lines of standard of care therapy for advanced stage disease. Prior treatment must include all of the following unless the patient was ineligible for a specific therapy type: i). a fluoropyrimidine-, oxaliplatin-, and irinotecan-based chemotherapy regimen, ii). an anti-vascular endothelial growth factor (VEGF) agent, and iii). regorafenib, trifluridine-tipiracil, or fruquintinib. Patients with microsatellite instability-high (MSI-H) disease must also have received, or be ineligible for, prior treatment with an immune checkpoint inhibitor.\n   3. Non-Small Cell Lung Cancer Patients: At least one prior line of standard of care therapy for advanced stage disease.\n6. Evidence of radiographically detectable disease within 8 weeks of physician-investigator confirmation of eligibility.\n7. Adequate organ function within 4 weeks of eligibility confirmation by a physician-investigator defined as:\n\n   1. Serum creatinine ≤ 1.5 mg/dl or creatinine clearance ≥ 50 cc/min per the Cockcroft-Gault Equation; Patient must not be on dialysis.\n   2. ALT/AST ≤ 5 x ULN (patients with liver metastases) or ALT/AST ≤ 2.5 x ULN (patients without liver metastases)\n   3. Total bilirubin ≤ 1.5 mg/dL x ULN, unless the subject has Gilbert's syndrome (if so, direct bilirubin must be ≤ 2.0 mg/dL x ULN)\n   4. Left Ventricle Ejection Fraction (LVEF) ≥ 50% confirmed by ECHO/MUGA\n   5. Must have a minimum level of pulmonary reserve defined as ≤ Grade 1 dyspnea and pulse oxygen \\> 92% on room air\n8. Patients must have adequate hematologic reserve within 4 weeks of eligibility confirmation by a physician-investigator and must not be dependent on transfusions to maintain these hematologic parameters. Adequate hematologic reserve is defined as:\n\n   1. Hemoglobin ≥ 8 g/dL\n   2. Absolute neutrophil count ≥ 1000/μL\n   3. Platelet count ≥ 100,000/μL\n9. ECOG Performance Status that is either 0 or 1.\n10. Signed, written informed consent\n\nExclusion Criteria:\n\n1. Active hepatitis B or hepatitis C infection\n2. Patients with a severe acquired or inherited immunodeficiency, including HIV positive patients with a CD4 count ≤ 350 cells/μL. In order to qualify, HIV positive patients must also be on an established antiretroviral therapy regimen with a viral load of \\<400 copies/mL.\n3. Any other active, uncontrolled infection.\n4. Class III/IV cardiovascular disability according to the New York Heart Association Classification (see Appendix 5).\n5. Severe, active co-morbidity that in the opinion of the physician-investigator would preclude participation in the study.\n6. Active invasive cancer, other than the proposed cancer included in the study, within 2 years prior to eligibility confirmation by a physician-investigator. \\[Note: non-invasive cancers treated with curative intent (e.g., non-melanoma skin cancer) may still be eligible\\].\n7. Pregnant or nursing (lactating) patients. Participants of reproductive potential must agree to use acceptable birth control methods, as described in protocol Section 4.3.\n8. Patients requiring chronic treatment with systemic steroids or immunosuppressant medications. Low-dose physiologic replacement therapy with corticosteroids equivalent to prednisone 10 mg/day or lower, topical steroids and inhaled steroids are acceptable. For additional details regarding use of steroid and immunosuppressant medications, please see Section 5.6.\n9. Active autoimmune disease requiring systemic immunosuppressive treatment equivalent to ≥ 10mg daily of prednisone. Patients with autoimmune neurologic diseases (such as MS) will be excluded.\n10. Patients with unstable angina, serious uncontrolled cardiac arrhythmia, and/or myocardial infarction within 6 months of physician-investigator confirmation of eligibility.\n11. Prior history of myocarditis.\n12. Patients with pneumonitis/interstitial lung disease requiring steroid treatment.\n13. Patients with active/untreated brain metastases. \\[Note: History of treated metastases may still be eligible.\\]\n14. History of allergy or hypersensitivity to study product excipients (human serum albumin, DMSO, and Dextran 40) or tocilizumab.",
   "enrollment": 30,
   "has_results": false,
@@ -87,18 +87,21 @@
    ],
    "ecog_max": 1,
    "key_exclusions_ko": [
-    "활성 또는 치료되지 않은 뇌전이 환자",
-    "전신 스테로이드 또는 면역억제제 장기 투여 환자",
-    "6개월 이내 심근경색, 불안정 형협증 등 중증 심장질환 환자",
-    "활성 B형/C형 간염 또는 조절되지 않는 감염 환자",
-    "활성 자가면역질환 또는 간질성 폐질환 환자"
+    "활동성 B형 또는 C형 간염 감염",
+    "치료되지 않은 활동성 뇌전이",
+    "전신 면역억제제 또는 스테로이드(프레드니손 10mg/일 초과) 지속 투여",
+    "6개월 이내 심근경색, 불안정 협심증, 심각한 부정맥 또는 심근염 병력",
+    "2년 이내의 다른 활동성 암 병력"
    ],
    "max_prior_lines": 1,
    "measurable_required": true,
    "min_prior_lines": 1,
-   "notes_ko": "이전 표준 항암 치료를 1가지 이상 받은 KRAS G12V 변이 및 HLA-A*11:01 양성 전이성 췌장암 환자",
+   "notes_ko": "이전 표준 치료(젬시타빈 또는 5-FU 기반)를 1가지 이상 받은 HLA-A*11:01 양성 및 KRAS G12V 변이 전이성 췌장암 환자",
    "prior_excluded": [],
-   "prior_required": [],
+   "prior_required": [
+    "gemcitabine",
+    "fluoropyrimidine"
+   ],
    "setting": [
     "metastatic"
    ],

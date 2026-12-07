@@ -1,0 +1,62 @@
+{
+ "abstract": "BACKGROUND: Patients with advanced pancreatic cancer experience substantial symptom burden and impaired quality-of-life during their course of systemic chemotherapy. Cannabinoids have antiemetic, appetite-stimulating, analgesic, and anti-inflammatory properties, but evidence for improving quality of life remains limited. We investigated whether adjunctive dronabinol improves quality of life in patients with advanced or metastatic pancreatic cancer receiving first-line chemotherapy.\nMETHODS: In this randomized, double-blind, placebo-controlled phase III trial conducted at eleven oncology centers in Austria and Germany, adults with locally pancreatic adenocarcinoma receiving first-line FOLFIRINOX or gemcitabine plus nab-paclitaxel were randomly assigned (1:1) to receive adjunctive oral dronabinol or placebo. The primary endpoint was the standardized area under the curve (sAUC) of the EORTC QLQ-C30 summary score over the on-treatment period (visits 1-9) in the predefined PRO-2 population, comprising patients who received study treatment and completed at least three EORTC QLQ-C30 questionnaires, including Visit 1.\nFINDINGS: Between October 1, 2019 and September 25, 2025, 109 patients were randomized,104 initiated treatment, and 70 patients in the PRO-2 population were evaluable for the primary endpoint. The primary endpoint showed no statistically significant difference between groups. The least-squares mean difference in sAUC of the EORTC QLQ-C30 summary score was -4.5 (95% CI -11.4 to 2.4; p = 0.196). Secondary quality-of-life analyses showed no significant differences. Adverse events were comparable between groups.\nINTERPRETATION: Adjunctive dronabinol with individualized dose titration did not statistically significantly improve the primary quality of life outcome in patients with advanced or metastatic pancreatic cancer receiving first-line chemotherapy.\nFUNDING: Arbeitsgemeinschaft Medikamentöse Tumortherapie (AGMT) Gemeinnützige GmbH.",
+ "authors": [
+  "Keil F",
+  "Riedl R",
+  "Schreil G",
+  "Weiss L",
+  "Schlick K",
+  "Sliwa T",
+  "Karthaus M",
+  "Seebacher A"
+ ],
+ "categories": [
+  "supportive",
+  "trial",
+  "treatment"
+ ],
+ "entities": [
+  "folfirinox",
+  "gem-nabp"
+ ],
+ "evidence": "phase3",
+ "first_seen": "2026-12-07",
+ "history": [
+  {
+   "date": "2026-12-07",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43142169",
+ "importance": 0.88,
+ "key_points_ko": [],
+ "last_updated": "2026-12-07",
+ "links": {
+  "doi": "10.1016/j.lanepe.2026.101940",
+  "nct": [],
+  "pmcid": "PMC13838547",
+  "pmid": "43142169"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-25",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Lancet Reg Health Eur",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43142169/"
+ },
+ "summary_ko": "BACKGROUND: Patients with advanced pancreatic cancer experience substantial symptom burden and impaired quality-of-life during their course of systemic chemotherapy. Cannabinoids have antiemetic, appetite-stimulating, analgesic, and anti-inflammatory properties, but evidence for improving quality of life remains limited.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Effect of adjunctive dronabinol on quality of life in advanced pancreatic cancer: a randomized, double-blind, placebo-controlled phase III trial",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

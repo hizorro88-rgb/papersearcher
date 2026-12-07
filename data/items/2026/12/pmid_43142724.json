@@ -1,0 +1,55 @@
+{
+ "abstract": "BACKGROUND: The AJCC 8th edition staging system for pancreatic ductal adenocarcinoma was developed from patients undergoing upfront resection and does not account for neoadjuvant therapy. We sought to externally validate a recently proposed staging system incorporating therapy sequence in a national cohort.\nSTUDY DESIGN: We conducted a retrospective cohort study using the National Cancer Database (2004-2021), including patients with nonmetastatic pancreatic ductal adenocarcinoma undergoing resection. The proposed therapy sequence-incorporating staging system was compared with AJCC 8th edition staging. Overall survival discrimination was assessed using Kaplan-Meier survival curves and concordance indices from Cox proportional hazards models.\nRESULTS: Among 28,522 patients, 6,987 (24.5%) received neoadjuvant therapy, with use increasing from 6.1% in 2006 to 45.9% in 2020. Median overall survival was 24.3 months, and 5-year overall survival was 22.9%. The therapy sequence-incorporating staging system demonstrated non-crossing survival curves and improved prognostic stratification across all stages (p<0.001). Patients achieving pathologic complete response (ypT0N0, New Stage IA) had a median overall survival of 109.5 months, compared with 43 months among patients classified as AJCC 8th edition stage IA.\nCONCLUSIONS: External validation in a large national cohort demonstrated improved survival stratification with therapy sequence-incorporating staging compared with AJCC 8th edition staging. These findings support incorporating treatment sequence into prognostic staging of resected pancreatic ductal adenocarcinoma to better reflect contemporary multimodal care.",
+ "authors": [
+  "Lizalek JM",
+  "Dougherty CE",
+  "Bajaj V",
+  "Reames BN"
+ ],
+ "categories": [
+  "treatment",
+  "diagnosis",
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-07",
+ "history": [
+  {
+   "date": "2026-12-07",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43142724",
+ "importance": 0.73,
+ "key_points_ko": [],
+ "last_updated": "2026-12-07",
+ "links": {
+  "doi": "10.1097/XCS.0000000000002322",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43142724"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-03",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Am Coll Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43142724/"
+ },
+ "summary_ko": "BACKGROUND: The AJCC 8th edition staging system for pancreatic ductal adenocarcinoma was developed from patients undergoing upfront resection and does not account for neoadjuvant therapy. We sought to externally validate a recently proposed staging system incorporating therapy sequence in a national cohort.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Prognostic Implications of Treatment Sequence in Pathologic Staging for Pancreatic Ductal Adenocarcinoma: A National Cancer Database Validation of a Novel Staging System",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

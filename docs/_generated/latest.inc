@@ -1,6 +1,6 @@
-<div class="ps-stats"><div class="ps-stat"><b>1,682</b><span>누적 수집<br><small>논문·소식 1,039 · 임상시험 643</small></span></div><div class="ps-stat"><b>+2</b><span>오늘 신규<br><small>갱신 33건</small></span></div><div class="ps-stat"><b>32</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
+<div class="ps-stats"><div class="ps-stat"><b>1,695</b><span>누적 수집<br><small>논문·소식 1,052 · 임상시험 643</small></span></div><div class="ps-stat"><b>+13</b><span>오늘 신규<br><small>갱신 19건</small></span></div><div class="ps-stat"><b>32</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
 
-최근 수집일: [2026-12-06](_generated/daily/2026/12/06.md)
+최근 수집일: [2026-12-07](_generated/daily/2026/12/07.md)
 
 <a id="pmid-43112852"></a>
 #### [생식세포 HLA 변이가 췌장암 위험 및 생존에 미치는 영향과 KRAS와의 상호작용: 다중 코호트 평가 및 메타분석](https://pubmed.ncbi.nlm.nih.gov/43112852/)
@@ -51,6 +51,15 @@
 <small>[원문](https://clinicaltrials.gov/study/NCT06989437) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06989437)</small>
 
 ---
+<a id="pmid-43142169"></a>
+#### [Effect of adjunctive dronabinol on quality of life in advanced pancreatic cancer: a randomized, double-blind, placebo-controlled phase III trial](https://pubmed.ncbi.nlm.nih.gov/43142169/)
+`논문` `3상` `지지요법·삶의질` `임상시험` `치료 전반` · 2026-11-25 · PubMed · Lancet Reg Health Eur · 중요도 0.88
+
+BACKGROUND: Patients with advanced pancreatic cancer experience substantial symptom burden and impaired quality-of-life during their course of systemic chemotherapy. Cannabinoids have antiemetic, appetite-stimulating, analgesic, and anti-inflammatory properties, but evidence for improving quality of life remains limited.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43142169/) · [DOI](https://doi.org/10.1016/j.lanepe.2026.101940) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13838547/) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43142169)</small>
+
+---
 <a id="pmid-43127391"></a>
 #### [경구 피임약 및 폐경 후 호르몬 요법 사용과 췌장암 위험: 체계적 문헌고찰, 메타분석 및 용량-반응 분석](https://pubmed.ncbi.nlm.nih.gov/43127391/)
 <small>Oral contraceptive and menopausal hormone therapy use and risk of pancreatic cancer: a systematic review, meta-analysis, and dose-response analysis</small>
@@ -64,20 +73,5 @@
 - 에스트로겐-프로게스틴 병용 요법(EPT) 사용 시 췌장암 위험이 소폭 감소하는 연관성이 관찰되었습니다(위험비 0.85, 95% 신뢰구간 0.78-0.93).
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43127391/) · [DOI](https://doi.org/10.1186/s12885-026-16902-6) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13825670/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43127391)</small>
-
----
-<a id="pmid-43131080"></a>
-#### [국소진행성 췌장암 환자를 대상으로 한 S-1 동시 병용 중등도 분할 양전자치료: 단일 기관 전향적 2상 임상시험](https://pubmed.ncbi.nlm.nih.gov/43131080/)
-<small>S-1-concurrent moderately hypofractionated proton therapy for locally advanced pancreatic cancer: a single-institution prospective phase II clinical trial</small>
-
-`논문` `2상` `임상시험` `치료 전반` `신약·치료제` · 2026-12-03 · PubMed · Jpn J Clin Oncol · 중요도 0.78
-
-수술이 불가능한 국소진행성 췌장암(LAPC) 환자를 대상으로 S-1 항암제와 양전자치료(PT)를 동시에 시행한 전향적 2상 임상시험 결과입니다. 총 22명의 환자에게 20회에 걸쳐 60 Gy(RBE)의 양전자를 분할 조사하고 S-1 유지요법을 진행했습니다. 중앙 전체생존기간(OS)은 18개월이었으며 1년 생존율은 77%로 나타났습니다. 치료 중 중증 혈액학적 부작용은 없었으나 치료 후 위장관 궤양 등의 부작용이 발생하여 주의가 필요합니다.
-
-- 중앙 전체생존기간(OS)은 18개월(95% CI: 13-25개월)이었으며, 1년 및 2년 OS 비율은 각각 77%와 36%였습니다.
-- 중앙 무진행 생존기간(PFS)은 8.5개월(95% CI: 4-15개월)이었고 1년 PFS 비율은 41%였습니다.
-- 동시 치료 중 3등급 이상의 혈액학적 독성은 관찰되지 않았으나 치료 후 32%에서 3등급 빈혈, 9%에서 3등급 이상의 위장관(GI) 궤양이 발생했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43131080/) · [DOI](https://doi.org/10.1093/jjco/hyag222) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43131080)</small>
 
 ---

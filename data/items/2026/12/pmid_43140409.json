@@ -1,0 +1,54 @@
+{
+ "abstract": "BACKGROUND: Immune-inflammatory states in pancreatic ductal adenocarcinoma (PDAC) evolve across surgery, recurrence, systemic therapy, response, and progression, whereas most circulating biomarkers are measured at one time point.\nMETHODS: This retrospective analysis of prospectively banked biospecimens included a discovery cohort of 240 patients treated from 2018 to 2020 and a temporally independent validation cohort of 160 patients treated from 2021 to 2022 at The Affiliated Huaian No.1 People's Hospital of Nanjing Medical University. Longitudinal whole-blood transcriptomics, plasma proximity-extension proteomics, and plasma liquid chromatography-mass spectrometry metabolomics were obtained before and after resection or immune checkpoint inhibitor (ICI)-containing therapy. The five-feature Multi-Omics Immune Trajectory Score (MITS) was defined before outcome modeling and scaled with locked discovery-baseline parameters. Postoperative analyses used a day-30 landmark, ICI progression analyses used a week-6 landmark, and orthogonal assay agreement was evaluated with patient-clustered repeated-measures methods.\nRESULTS: Immune-inflammatory factor 1 explained 66.6% of cross-omics variance, and MITS was strongly correlated with this factor (Spearman ρ = 0.97). After resection, mean MITS decreased from -0.19 to -0.66 SD units but rebounded in patients with recurrence. In day-30 landmark models, baseline MITS and postoperative change were independently associated with recurrence-free survival in discovery and validation. Adding both MITS measures to stage, CA19-9, and neutrophil-to-lymphocyte ratio increased 24-month recurrence-or-death AUC from 0.72 to 0.85 in discovery and from 0.68 to 0.85 in validation. During ICI-containing therapy, objective responders showed an early MITS decline; validation AUC increased from 0.72 to 0.97 after adding week-6 change. Blood MITS correlated with the spatial CD68+:CD8+ cell-density ratio in validation (ρ = 0.73; adjusted β = 0.66). Repeated-measures correlations between primary- and orthogonal-platform measurements ranged from 0.79 to 0.91. In the held-out set, the calibrated orthogonal proxy MITS correlated with primary MITS at 0.89.\nCONCLUSION: Longitudinal blood multi-omics identified an immune-inflammatory trajectory associated with recurrence, response during ICI-containing therapy, and CD68-enriched tissue immune architecture, with incremental discrimination beyond established clinical markers.",
+ "authors": [
+  "Xu C",
+  "Yuan Q",
+  "Zhu M",
+  "Zhou B"
+ ],
+ "categories": [
+  "drug",
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-07",
+ "history": [
+  {
+   "date": "2026-12-07",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43140409",
+ "importance": 0.66,
+ "key_points_ko": [],
+ "last_updated": "2026-12-07",
+ "links": {
+  "doi": "10.3389/fimmu.2026.1990906",
+  "nct": [],
+  "pmcid": "PMC13833565",
+  "pmid": "43140409"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-20",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Immunol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43140409/"
+ },
+ "summary_ko": "BACKGROUND: Immune-inflammatory states in pancreatic ductal adenocarcinoma (PDAC) evolve across surgery, recurrence, systemic therapy, response, and progression, whereas most circulating biomarkers are measured at one time point. METHODS: This retrospective analysis of prospectively banked biospecimens included a discovery cohort of 240 patients treated from 2018 to 2020 and a temporally independent validation cohort of 160 patients treated from 2021 to 2022 at The Affiliated Huaian No.1 People'…",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Longitudinal blood multi-omics identifies immune-inflammatory trajectories associated with recurrence and response during immune checkpoint inhibitor-containing therapy in pancreatic ductal adenocarcinoma",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

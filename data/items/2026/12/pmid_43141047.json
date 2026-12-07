@@ -1,0 +1,64 @@
+{
+ "abstract": "BACKGROUND: Pre-operative biliary drainage, either via the endoscopic or percutaneous radiological approach, is commonly required for patients with obstructive jaundice and periampullary disease. This disrupts the natural barrier between the gastrointestinal tract and the biliary system, leading to colonisation of the biliary tree with gastrointestinal microbiota (bacteriobilia). This alteration to the bile microbiome may lead to higher rates of surgical site infection (SSI), and post-operative pancreatic fistula (POPF). We aimed to describe microbiota observed in bile taken intra-operatively from pancreaticoduodenectomy (PD) patients with and without biliary instrumentation; to explore the effectiveness of peri-operative antibiotics; and to assess the effects of these factors upon post-operative complication rates, including the development of POPF.\nMETHODS: Data for all patients undergoing PD over a 5-year period were collated from three tertiary UK Hepatopancreatobiliary (HPB) surgery centres. All patients had a sample of bile taken intra-operatively and sent for microscopy, culture and sensitivity in local laboratories.\nRESULTS: A total of 383 patients were included in the study: 180 patients (47%) underwent pre-operative biliary intervention, while 203 (53%) went straight to surgery. Upon microbiological analysis, bile samples from 136 patients (36%) grew bacteria (bacteriobilia). Of these, 95 (70%) had undergone pre-operative biliary intervention. Patients with bacteriobilia not sensitive to antibiotics given at the time of surgery were more likely to have a longer hospital stay (20 vs. 11 days, P<0.001), an increased risk of SSI (34% vs. 10%; P<0.001), and a clinically relevant POPF (32% vs. 9%, P=0.002).\nCONCLUSIONS: Pre-operative biliary instrumentation is a significant risk factor for development of bacteriobilia, and use of non-sensitive antibiotics is associated with an increased risk of post-operative complications, including SSI and POPF. The tailoring of peri-operative antibiotics to local biliary microbiomes may be a crucial strategy for reducing morbidity after PD.",
+ "authors": [
+  "Taylor L",
+  "Sullivan T",
+  "Bishow K",
+  "Milind M",
+  "Merali N",
+  "Chouari T",
+  "van Laarhoven S",
+  "Abbadi R"
+ ],
+ "categories": [
+  "surgery",
+  "supportive"
+ ],
+ "entities": [
+  "whipple"
+ ],
+ "evidence": "observational",
+ "first_seen": "2026-12-07",
+ "history": [
+  {
+   "date": "2026-12-07",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43141047",
+ "importance": 0.63,
+ "key_points_ko": [
+  "분석 대상 383명 중 136명(36%)의 담즙에서 세균이 검출되었으며, 이 중 70%(95명)는 수술 전 담도 시술을 받았습니다.",
+  "수술 시 투여된 항생제에 감수성이 없는 세균을 보유한 환자는 그렇지 않은 환자에 비해 입원 기간이 유의하게 길었습니다(20일 대 11일, P<0.001).",
+  "항생제 불감수성 세균 보유 시 수술 부위 감염 발생률(34% 대 10%, P<0.001)과 임상적 췌장루 발생률(32% 대 9%, P=0.002)이 유의하게 높았습니다."
+ ],
+ "last_updated": "2026-12-07",
+ "links": {
+  "doi": "10.21037/hbsn-2025-469",
+  "nct": [],
+  "pmcid": "PMC13834580",
+  "pmid": "43141047"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-02-26",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Hepatobiliary Surg Nutr",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43141047/"
+ },
+ "summary_ko": "영국 3개 3차 병원에서 췌십이지장절제술(PD)을 받은 환자 383명을 대상으로 담즙 내 세균(담즙세균증)과 수술 후 합병증 간의 관계를 분석한 연구입니다. 수술 전 담도 배액술 등의 시술을 받은 환자에서 담즙 내 세균이 검출될 확률이 유의하게 높았습니다. 수술 당시 투여된 항생제에 내성이 있는 균이 담즙에서 확인된 환자는 입원 기간이 길어졌습니다. 또한 수술 부위 감염(SSI)과 임상적으로 유의한 수술 후 췌장루(POPF) 발생 위험이 크게 증가했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Association between bacteriobilia and post-operative complications following pancreaticoduodenectomy-a multi-centre UK cohort study",
+ "title_ko": "췌십이지장절제술 후 담즙 내 세균 검출과 수술 후 합병증 간의 연관성: 영국 다기관 코호트 연구",
+ "trial": null,
+ "type": "paper"
+}

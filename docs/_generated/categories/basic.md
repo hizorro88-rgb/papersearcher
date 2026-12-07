@@ -16,25 +16,27 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 605건 · 최근 30일 319건
+전체 606건 · 최근 30일 312건
 
 월별 보기: [2026-12](basic/2026-12.md) · [2026-11](basic/2026-11.md) · [2026-10](basic/2026-10.md)
 
 ## 최근 30일
 
-<a id="pmid-43134110"></a>
-#### [RBBP4 억제를 통한 CDC25C 매개 G2-M기 전이 저해 및 췌장암 성장 억제](https://pubmed.ncbi.nlm.nih.gov/43134110/)
-<small>RBBP4 Knockdown Impairs Pancreatic Cancer Growth by Inhibiting CDC25C-Mediated G2-to-M Transition</small>
+<a id="nct-nct06000553"></a>
+#### [췌장 관내 유두점액성 종양 환자를 대상으로 한 췌장암 조기 진단 연구](https://clinicaltrials.gov/study/NCT06000553)
+<small>Early Detection of Pancreatic Cancer in Patients With Papillary and Mucinous Intracanal Tumours of the Pancreas Papillary and Mucinous Tumours of the Pancreas</small>
 
-`논문` `전임상` `기초연구` · 2026-12-01 · PubMed · Cancer Med · 중요도 0.64
+`임상시험` `기타` `진단·조기발견` `기초연구` · 2023-08-21 · ClinicalTrials.gov · Institut Paoli-Calmettes · 중요도 0.74
 
-본 연구는 염색질 관련 스캐폴드 단백질인 RBBP4가 췌장암에 미치는 영향을 조사했습니다. RBBP4는 췌장암 조직에서 발현이 증가되어 있으며 불량한 전체 생존기간(OS)과 연관되어 있었습니다. 췌장암 세포 및 동물 이식 모델(Xenograft)에서 RBBP4 발현을 억제한 결과 종양 성장이 현저히 감소했습니다. 이러한 성장은 세포주기 phosphatase인 CDC25C의 발현을 낮춤으로써 G2-M기 세포주기 전이를 저해하는 기전으로 확인되었습니다.
+**NCT06000553** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT06000553.md)
 
-- RBBP4의 고발현은 췌장암 환자의 불량한 전체 생존기간(OS)과 연관이 있습니다.
-- RBBP4 억제 시 세포 증식이 억제되고 G2-M기 세포주기 전이가 차단되었습니다.
-- 동물 이식 모델(Xenograft)에서 RBBP4 억제가 종양 성장을 크게 감소시켰습니다.
+이 연구는 췌장 관내 유두점액성 종양(TIPMP) 환자를 대상으로 췌장암 조기 진단 바이오마커를 발굴하기 위한 전향적 탐색 연구입니다. 조절 T세포(Treg) 아군과 에피제네틱(epigenetic) 서명을 분석하여 병변이 췌관선암(ADPC)으로 악성화되는 생물학적 과정을 규명하고자 합니다. 참여 환자는 등록 시점, 6개월, 1년, 2년 차에 혈액 검사를 받으며, 추적 관찰 중 필요에 따라 종양 및 낭종 액체 검체를 수집합니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43134110/) · [DOI](https://doi.org/10.1002/cam4.72565) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13835121/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43134110)</small>
+- 중등도 또는 고위험 췌장 관내 유두점액성 종양(TIPMP) 환자 360명을 대상으로 합니다.
+- 등록 시, 6개월, 1년, 2년 시점에 혈액 채취를 진행하며 임상 진료 절차에 따라 종양 및 낭성 액체를 수집합니다.
+- 조절 T세포와 에피제네틱 서명을 분석하여 췌장암 조기 진단 바이오마커를 탐색합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT06000553) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06000553)</small>
 
 ---
 <a id="pmid-43140176"></a>
@@ -49,7 +51,22 @@ search:
 - 췌관선암에서는 간암과의 공유 표적(CD147) 및 두경부암과의 공유 표적(HER3) 외에도 CLDN18.2, MSLN, TROP2, CEA/CEACAM5, PSCA 등이 질환 특이적 핵심 표적으로 제시되었습니다.
 - T세포 배제, 항원 발현의 이질성, 독성 등의 한계를 극복하기 위해 차세대 CAR-T(로직 게이트), 이중·삼중특이항체, 항체-약물 접합체(ADC)의 맞춤형 매칭 개발이 필요합니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43140176/) · [DOI](https://doi.org/10.1186/s40164-026-00860-7) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43140176)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43140176/) · [DOI](https://doi.org/10.1186/s40164-026-00860-7) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13839812/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43140176)</small>
+
+---
+<a id="pmid-43134110"></a>
+#### [RBBP4 억제를 통한 CDC25C 매개 G2-M기 전이 저해 및 췌장암 성장 억제](https://pubmed.ncbi.nlm.nih.gov/43134110/)
+<small>RBBP4 Knockdown Impairs Pancreatic Cancer Growth by Inhibiting CDC25C-Mediated G2-to-M Transition</small>
+
+`논문` `전임상` `기초연구` · 2026-12-01 · PubMed · Cancer Med · 중요도 0.64
+
+본 연구는 염색질 관련 스캐폴드 단백질인 RBBP4가 췌장암에 미치는 영향을 조사했습니다. RBBP4는 췌장암 조직에서 발현이 증가되어 있으며 불량한 전체 생존기간(OS)과 연관되어 있었습니다. 췌장암 세포 및 동물 이식 모델(Xenograft)에서 RBBP4 발현을 억제한 결과 종양 성장이 현저히 감소했습니다. 이러한 성장은 세포주기 phosphatase인 CDC25C의 발현을 낮춤으로써 G2-M기 세포주기 전이를 저해하는 기전으로 확인되었습니다.
+
+- RBBP4의 고발현은 췌장암 환자의 불량한 전체 생존기간(OS)과 연관이 있습니다.
+- RBBP4 억제 시 세포 증식이 억제되고 G2-M기 세포주기 전이가 차단되었습니다.
+- 동물 이식 모델(Xenograft)에서 RBBP4 억제가 종양 성장을 크게 감소시켰습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43134110/) · [DOI](https://doi.org/10.1002/cam4.72565) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13835121/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43134110)</small>
 
 ---
 <a id="pmid-43137547"></a>
@@ -2281,20 +2298,5 @@ Nat Commun에 발표된 PARP 저해제와 KRASG12D 저해제 병용 요법에 �
 - 영상 획득 및 재구성 조건의 누락이 흔하여 연구 결과의 재현성과 신뢰성에 한계가 있음을 확인했습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43062619/) · [DOI](https://doi.org/10.1186/s41747-026-00837-5) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13788147/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43062619)</small>
-
----
-<a id="pmid-43066657"></a>
-#### [건선과 췌장암 위험 간의 연관성: 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43066657/)
-<small>Association Between Psoriasis and Pancreatic Cancer Risk: A Retrospective Cohort Study</small>
-
-`논문` `관찰연구` `진단·조기발견` `기초연구` `치료 전반` · 2026-11-21 · PubMed · Oncology · 중요도 0.77
-
-이 연구는 전신 염증성 질환인 건선이 췌장암 위험 증가와 관련이 있는지 평가했습니다. 40-84세의 건선 환자와 건선이 없는 대조군을 1:1 성향점수 매칭하여 분석했습니다. 9년의 추적 관찰 기간 동안 췌장암 발생률은 건선 군에서 0.135%, 대조군에서 0.049%로 나타났습니다. 건선은 대조군에 비해 췌장암 위험 증가와 연관이 있었습니다.
-
-- 최종 분석 대상은 건선 환자 381,032명과 대조군 381,278명이었습니다.
-- 9년의 추적 관찰 기간 동안 췌장암 발생 건수는 건선 군에서 516건, 대조군에서 186건이었습니다.
-- 건선은 대조군에 비해 췌장암 위험 증가와 연관이 있었습니다(위험비(HR) 2.82, 95% 신뢰구간 2.39-3.34).
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43066657/) · [DOI](https://doi.org/10.1159/ocl/aebag034) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43066657)</small>
 
 ---

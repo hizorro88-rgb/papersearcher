@@ -1,0 +1,57 @@
+{
+ "abstract": "INTRODUCTION: Pancreatic cancer responds poorly to immune checkpoint blockade. We investigated whether Panc02 cell membrane-coated nanoparticles co-delivering IR780 and R837 could enhance sonodynamic therapy (SDT) combined with PD-L1 blockade.\nMETHODS: IR780 and the immune adjuvant R837 were encapsulated in poly(lactic-co-glycolic acid) nanoparticles and coated with Panc02 cell membranes to obtain M-IRP. Physicochemical properties, cellular uptake, IR780-associated subcellular localization, reactive oxygen species (ROS)-probe responses, apoptosis, immunogenic cell death (ICD)-associated markers, and dendritic-cell costimulatory markers were assessed. Antitumor activity and immune-related endpoints were evaluated in an orthotopic Panc02-luci model over 15 days, with three mice per treatment group.\nRESULTS: Membrane coating supported greater uptake by Panc02 cells, while IR780-associated fluorescence colocalized with mitochondrial staining. Ultrasound-treated M-IRP increased intracellular oxidation-dependent probe fluorescence, apoptosis, extracellular ATP, calreticulin (CRT)-associated fluorescence, and high mobility group box 1 (HMGB1) redistribution. Increased CD80/CD86 expression was observed in mouse bone marrow-derived dendritic cells (BMDCs) gated on CD11c. Tumor-associated fluorescence was higher for M-IRP than IRP at 12 and 24 h (p < 0.05). M-IRP-mediated SDT combined with anti-PD-L1 inhibited short-term orthotopic tumor growth and increased intratumoral CD8⁺ T-cell staining.\nCONCLUSION: This study provided a new strategy for the precision treatment for pancreatic cancer and laid an experimental foundation for the combined application of sonodynamic therapy and immunotherapy, supporting further investigation of membrane-assisted sono-immunotherapy.",
+ "authors": [
+  "Cao J",
+  "Li J",
+  "Zheng Y",
+  "Song M",
+  "Wang L",
+  "Xu S",
+  "Li X",
+  "Zhu Q"
+ ],
+ "categories": [
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-07",
+ "history": [
+  {
+   "date": "2026-12-07",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43144185",
+ "importance": 0.64,
+ "key_points_ko": [],
+ "last_updated": "2026-12-07",
+ "links": {
+  "doi": "10.2147/IJN.S629083",
+  "nct": [],
+  "pmcid": "PMC13840174",
+  "pmid": "43144185"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Int J Nanomedicine",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43144185/"
+ },
+ "summary_ko": "INTRODUCTION: Pancreatic cancer responds poorly to immune checkpoint blockade. We investigated whether Panc02 cell membrane-coated nanoparticles co-delivering IR780 and R837 could enhance sonodynamic therapy (SDT) combined with PD-L1 blockade.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Cancer Cell Membrane-Modified Nanoparticles for Sono-Immunotherapy of Pancreatic Cancer",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

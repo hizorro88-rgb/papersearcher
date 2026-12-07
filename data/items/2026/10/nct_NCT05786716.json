@@ -25,11 +25,11 @@
  "id": "nct:NCT05786716",
  "importance": 0.89,
  "key_points_ko": [
-  "차세대 염기서열 분석(NGS)을 통해 확인된 HER2 증폭 또는 활성화 변이 보유 환자를 대상으로 합니다.",
-  "목표 등록 환자 수는 평가 가능한 환자 30명이며, 하위 코호트에 따라 추가 확장이 가능합니다.",
-  "대장암, 폐암, 그리고 단순 점돌연변이(SNV) 환자군은 현재 등록이 마감되었습니다."
+  "차세대 염기서열 분석(NGS)으로 HER2 증폭(유전자 복제수 5 이상) 또는 활성화 변이가 확인된 만 12세 이상 환자를 대상으로 합니다.",
+  "목표 평가 가능 환자 수는 30명이며, 하위 코호트별로 확장될 수 있습니다.",
+  "치료 완료 후 2년 동안 3개월 간격으로 추적 관찰을 진행합니다."
  ],
- "last_updated": "2026-12-06",
+ "last_updated": "2026-12-07",
  "links": {
   "doi": null,
   "nct": [
@@ -52,7 +52,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT05786716"
  },
- "summary_ko": "이 임상시험은 HER2 유전자 증폭 또는 활성화 변이를 가진 희귀암 또는 드문 분자 이상을 동반한 암 환자를 대상으로 trastuzumab(트라스투주맙)과 pertuzumab(퍼투주맙) 병용요법의 효과를 평가하는 2/3상 바스켓 임상시험입니다. 유방암에서 표준치료로 허가된 두 약물의 표적 치료 효과를 다른 암종으로 확장할 수 있는지 확인하기 위해 진행됩니다. 분자종양위원회(MTB) 권고를 거쳐 등록된 환자는 질병 진행이나 허용할 수 없는 부작용이 발생할 때까지 두 약물을 투여받게 됩니다.",
+ "summary_ko": "이 임상시험은 HER2 유전자 증폭 또는 활성화 변이가 있는 희귀암 및 일부 고형암 환자를 대상으로 trastuzumab(트라스투주맙)과 pertuzumab(퍼투주맙) 병용요법의 효과를 평가하는 2/3상 연구입니다. 트라스투주맙과 퍼투주맙은 유방암의 표준 치료제로 승인된 약물입니다. 연구진은 유방암 외에 HER2 변이가 존재하는 다양한 암종에서도 이 약물 조합이 효과적인지 확인하고자 합니다. 질병 진행이나 부작용이 발생할 때까지 치료를 지속합니다.",
  "summary_source": "llm",
  "tags": [
   "Adult",
@@ -67,7 +67,7 @@
   "Rare"
  ],
  "title": "DETERMINE Trial Treatment Arm 04: Trastuzumab in Combination With Pertuzumab in Adult, Paediatric and Teenage/Young Adult Patients With Cancers With HER2 Amplification or Activating Mutations",
- "title_ko": "DETERMINE 임상시험 치료군 04: HER2 증폭 또는 활성화 변이가 있는 소아·청소년 및 성인 암 환자를 대상으로 한 Trastuzumab과 Pertuzumab 병용요법",
+ "title_ko": "HER2 증폭 또는 활성화 변이가 있는 암 환자 대상 trastuzumab(트라스투주맙) 및 pertuzumab(퍼투주맙) 병용요법 임상시험",
  "trial": {
   "conditions": [
    "Haematological Malignancy",
@@ -89,7 +89,7 @@
     "phone": "+44 207 242 0200"
    }
   ],
-  "eligibility_ko": "선정 기준:\n• 차세대 염기서열 분석(NGS)을 통해 확인된 HER2 유전자 증폭 또는 분자종양위원회(MTB) 정의 활성화 변이\n• 만 12세 이상의 소아, 청소년 및 성인 환자\n• 연구 목적의 기저 시점 신선 종양 생검 및 혈액 검체 채취에 동의하고 시행 가능한 환자\n• 프로토콜에 규정된 적절한 주요 장기 기능(혈액학적 및 생화학적 수치)을 만족하는 환자\n\n제외 기준:\n• HER2 양성 조기 또는 전이성 유방암 진단 환자\n• 대장암 및 폐암 환자(해당 코호트 등록 마감됨)\n• 휴식 시 중증 호흡곤란이 있거나 산소 치료가 필요한 환자\n• 심각한 심장 질환(좌심실 구출률 55% 미만, NYHA 3-4등급 심부전, 3개월 이내 뇌졸중 또는 심근경색 등)\n• 동일 계열 약물(HER2 표적약) 치료 이력이 있는 환자(단, 내성 기전상 감수성이 인정되는 경우 제외)\n• 임신 또는 수유 중인 환자",
+  "eligibility_ko": "선정 기준: • 차세대 염기서열 분석(NGS)으로 HER2 증폭 또는 활성화 변이가 확인된 환자 • 연령 만 12세 이상 • 조직 검사 및 연구용 혈액 채취가 가능한 환자 • 적절한 장기 및 골수 기능을 가진 환자 제외 기준: • HER2 양성 조기 또는 전이성 유방암 환자 • 휴식 시 심한 호흡 곤란이 있거나 산소 치료가 필요한 환자 • 좌심실 박출률(LVEF) 55% 미만 등 임상적으로 유의한 심장 질환 환자 • 최근 28일 이내 생백신을 접종받았거나 접종 예정인 환자 • 동일 기전 약물 치료 이력이 있는 환자",
   "eligibility_text": "THE PATIENT MUST FULFIL THE ELIGIBILITY CRITERIA WITHIN THE DETERMINE MASTER PROTOCOL (NCT05722886) AND WITHIN THE TREATMENT ARM 04 (TRASTUZUMAB AND PERTUZUMAB) OUTLINED BELOW\\*\n\n\\*When trastuzumab- and pertuzumab-specific inclusion/exclusion criteria or precautions below differ from those specified in the Master Protocol, the trastuzumab- and pertuzumab-specific criteria will take precedence. Recruitment to a number of sub-cohorts has now completed or closed, in accordance with the trial design and recommendations from the DETERMINE Trial Steering Committee (TSC). Therefore, the following patient populations will no longer be eligible for Treatment Arm 4:\n\n* Patients with colorectal cancer (CRC);\n* Patients with lung cancer;\n* Patients with ERBB2 single nucleotide variant (SNV) - not including insertions/indels.\n\nInclusion Criteria:\n\nA. Confirmed diagnosis of a malignancy harbouring HER2 amplification, or an appropriate activating mutation as defined by the MTB, using an analytically validated next-generation sequencing method.\n\n• A HER2 amplification copy number between 5-9 will require an MTB discussion. A HER2 amplification copy number ≥10 will be fast-tracked for an MTB recommendation, unless there are any patient-specific individualities (such as multiple gene amplifications) that require MTB discussion.\n\nB. Age 12 years or above.\n\nC. Women of childbearing potential are eligible provided that they meet the following criteria:\n\n* Have a negative serum or urine pregnancy test before enrolment and;\n* Agree to use one form of effective birth control method such as:\n\nI. combined (oestrogen and progestogen containing) hormonal contraception associated with inhibition of ovulation (oral, intravaginal or transdermal):\n\nII. progestogen-only hormonal contraception associated with or without inhibition of ovulation (oral, injectable or implantable)\n\nIII. intrauterine device (IUD)\n\nIV. intrauterine hormone-releasing system (IUS)\n\nV. bilateral tubal occlusion\n\nVI. vasectomised partner\n\nVII. sexual abstinence\n\nVIII. male or female condom with or without spermicide\n\nIX. cap, diaphragm or sponge with spermicide\n\nEffective from the first administration of trastuzumab or pertuzumab (whichever is first), throughout the trial and for seven months after the last administration of trastuzumab or pertuzumab (whichever is later).\n\nD. Male patients with partners who are women of childbearing potential are eligible provided that they agree to the following, from the first administration of trastuzumab or pertuzumab (whichever is first), throughout the trial and for seven months after the last administration of trastuzumab or pertuzumab (whichever is later):\n\n* Agree to take measures not to father children by using a barrier method of contraception (condom plus spermicide) or to sexual abstinence.\n* Non-vasectomised male patients with partners who are women of childbearing potential must also be willing to ensure that their partner uses an effective method of contraception as in C, above.\n* Male patients with pregnant or lactating partners must be advised to use barrier method contraception (e.g. condom) to prevent drug exposure of the foetus or neonate.\n\nAll male patients must refrain from donating sperm for the same period.\n\nE. Patients must be able and willing to undergo a fresh tissue biopsy at baseline and blood samples for translational research. Note that for patients with haematological malignancies or neuroblastomas, blood, bone marrow aspiration and/or trephine, lymph node or lump biopsy samples may be taken. For patients with haematological malignancies, a skin punch biopsy may also be taken.\n\nF. ADULT PATIENTS (≥18 years): Adequate organ function as per haematological and biochemical indices within the ranges defined in the protocol. These measurements should be performed to confirm the patient's eligibility.\n\nG. PAEDIATRIC PATIENTS (12 to 18 years): Adequate organ function as per haematological and biochemical indices within the ranges defined in the protocol. These measurements should be performed to confirm the patient's eligibility.\n\nExclusion Criteria:\n\nA. Diagnosis of HER2-positive early or metastatic breast cancer.\n\nB. Female patients who are pregnant, breastfeeding or planning to become pregnant during the trial or within seven months following their last dose of trastuzumab or pertuzumab (whichever is later).\n\nC. Severe dyspnoea at rest due to complications of advanced malignancy or requiring supplementary oxygen therapy.\n\nD. Known hypersensitivity to trastuzumab or pertuzumab, murine proteins, or to any of the excipients.\n\nE. Patients who were administered a live, attenuated vaccine within 28 days prior to the initiation of trial treatment, or anticipation of need for such a vaccine during trastuzumab and pertuzumab treatment or within six months after the final dose of trastuzumab and pertuzumab.\n\nF. Patients with clinically significant pre-existing cardiac conditions, including uncontrolled or symptomatic angina, uncontrolled atrial or ventricular arrhythmias (within three months), New York Heart Association class III or IV congestive heart failure.\n\n* Left Ventricular Ejection Fraction \\<55%.\n* Patients with a cerebrovascular event (including stroke or transient ischaemic attack \\[TIA\\]) or cardiovascular event (including acute myocardial infarction \\[MI\\]) within three months before the first dose of trastuzumab and pertuzumab.\n\nG. Patients with primary central nervous system (CNS) tumours may be considered unless intra-tumoural bleeding has occurred within 2 weeks prior to the first dose of trastuzumab and pertuzumab, and patients with punctate CNS haemorrhages \\<3 mm may be considered.\n\nH. Prior treatment with the same class of drug unless genetic profile demonstrates a mechanism of resistance known to be potentially sensitive to trastuzumab or pertuzumab.\n\nI. Any clinically significant concomitant disease or condition (or its treatment) that could interfere with the conduct of the trial or absorption of oral medications or that would, in the opinion of the Investigator, pose an unacceptable risk to the patient in this trial.\n\nJ. Known active infections (bacterial, fungal or viral) that would interfere with the assessment of safety or efficacy of trastuzumab and pertuzumab, including human immunodeficiency virus (HIV) positivity. Patients with history of testing positive for HIV infection are eligible provided the each of the following conditions are met:\n\n* CD4 count ≥350/μL;\n* undetectable viral load;\n* receiving antiretroviral therapy (ART) that does not interact with trastuzumab and pertuzumab (patients should be on established ART for at least four weeks); and\n* no HIV/ acquired immune deficiency syndrome (AIDS)-associated opportunistic infection in the last 12 months.",
   "enrollment": 30,
   "has_results": false,
@@ -109,15 +109,15 @@
    ],
    "ecog_max": null,
    "key_exclusions_ko": [
-    "HER2 양성 유방암, 대장암, 폐암",
-    "좌심실 구출률 55% 미만 또는 최근 3개월 이내 심근경색·뇌졸중 병력 등 심각한 심혈관 질환",
-    "이전 동일 계열 HER2 표적치료제 치료 병력",
-    "휴식 시 중증 호흡곤란 또는 산소 치료 필요 상태"
+    "HER2 양성 유방암",
+    "좌심실 박출률 55% 미만 등 심장 질환",
+    "휴식 시 심한 호흡 곤란 또는 산소 치료 필요",
+    "최근 28일 이내 생백신 접종"
    ],
    "max_prior_lines": null,
    "measurable_required": null,
    "min_prior_lines": null,
-   "notes_ko": "차세대 염기서열 분석으로 HER2 증폭 또는 특정 활성화 변이가 확인된 12세 이상의 진행성 암 환자",
+   "notes_ko": "HER2 유전자 증폭 또는 활성화 변이가 확인된 진행성 또는 희귀 암 환자",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [

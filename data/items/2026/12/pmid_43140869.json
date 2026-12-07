@@ -1,0 +1,54 @@
+{
+ "abstract": null,
+ "authors": [
+  "Fatimi AS",
+  "Mahmud O",
+  "Javed AA"
+ ],
+ "categories": [
+  "treatment",
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-07",
+ "history": [
+  {
+   "date": "2026-12-07",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43140869",
+ "importance": 0.5,
+ "key_points_ko": [],
+ "last_updated": "2026-12-07",
+ "links": {
+  "doi": "10.21037/hbsn-2026-0439",
+  "nct": [],
+  "pmcid": "PMC13834645",
+  "pmid": "43140869"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Comment"
+ ],
+ "published_at": "2026-09-29",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Hepatobiliary Surg Nutr",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43140869/"
+ },
+ "summary_ko": "원문을 확인하세요.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Comparing neoadjuvant chemotherapy regimens in resected localized pancreatic cancer: lessons from a large international study",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

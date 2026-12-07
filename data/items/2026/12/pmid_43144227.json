@@ -1,0 +1,62 @@
+{
+ "abstract": "BACKGROUND: Endoscopic ultrasound-guided tissue acquisition (EUS-TA) is the principal method for obtaining pancreatic cancer tissue for pathological diagnosis and comprehensive genomic profiling (CGP). However, inadequate tissue volume and specimen preservation may limit histological diagnosis and genomic testing. We evaluated the impact of oil-blotting paper-assisted specimen handling on histological yield and pathologist-based preassessed CGP eligibility in clinical practice.\nMETHODS: This single-center retrospective study included 47 patients with pancreatic cancer who underwent EUS-TA between June 2022 and December 2023. The specimens were processed using either conventional direct formalin immersion (n = 23) or oil-blotting paper-assisted fixation (n = 24). The specimen containing the largest amount of tissue obtained from a single puncture was evaluated. Histological and cytological diagnostic yields, quantitative histological parameters, and the rate of pathologist-based preassessed CGP eligibility were compared between the groups.\nRESULTS: The cytological diagnostic yield was comparable between the conventional and oil-blotting paper groups (87.0% vs. 95.8%, P = 0.348), whereas the histological diagnostic yield was significantly greater in the oil-blotting paper group (56.5% vs. 87.5%, P = 0.024). The tissue and nuclear areas were significantly larger in the oil-blotting paper group. The rate of preassessed CGP eligibility was also higher with oil-blotting paper-assisted handling (8.7% vs. 37.5%, P = 0.036). The tissue and nuclear areas were significantly larger in the specimens judged eligible than in those judged ineligibles for CGP.\nCONCLUSIONS: Oil-blotting paper-assisted specimen handling was associated with increased histological diagnostic yield and a higher rate of pathologist-based preassessed CGP eligibility during EUS-TA for pancreatic cancer.",
+ "authors": [
+  "Yamai T",
+  "Doi K",
+  "Kawashima N",
+  "Omichi C",
+  "Hazu K",
+  "Tokuno T",
+  "Idota H",
+  "Watanabe A"
+ ],
+ "categories": [
+  "diagnosis",
+  "industry"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-07",
+ "history": [
+  {
+   "date": "2026-12-07",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43144227",
+ "importance": 0.68,
+ "key_points_ko": [
+  "기름종이 보조 검체 처리군은 기존 포르말린 침전군 대비 조직학적 진단율이 유의하게 높았습니다(87.5% vs 56.5%, P = 0.024).",
+  "세포학적 진단율은 두 군 간에 유의미한 차이가 없었습니다(95.8% vs 87.0%, P = 0.348).",
+  "유전자 검사를 위한 사전 적격률 역시 기름종이 보조군에서 37.5%로 기존 방식(8.7%)보다 유의하게 높았습니다(P = 0.036)."
+ ],
+ "last_updated": "2026-12-07",
+ "links": {
+  "doi": "10.14740/gr2192",
+  "nct": [],
+  "pmcid": "PMC13840223",
+  "pmid": "43144227"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-27",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Gastroenterology Res",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43144227/"
+ },
+ "summary_ko": "이 연구는 췌장암 의심 환자 47명을 대상으로 내시경 초음파 유도하 조직 획득(EUS-TA) 시 채취한 검체를 기름종이로 보조 고정하는 방법의 유용성을 평가했습니다. 기존의 포르말린 직접 침전법(23명)과 기름종이 보조 고정법(24명)을 후향적으로 비교 분석했습니다. 분석 결과, 기름종이를 활용했을 때 조직학적 진단율이 56.5%에서 87.5%로 유의미하게 상승했습니다. 또한 병리 전문의가 평가한 종합 유전체 프로파일링(CGP) 검사 적격률도 8.7%에서 37.5%로 크게 증가했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Oil-Blotting Paper-Assisted Specimen Handling and Histological Yield in Endoscopic Ultrasound-Guided Tissue Acquisition for Pancreatic Cancer",
+ "title_ko": "췌장암 내시경 초음파 유도하 조직 획득 시 기름종이 보조 검체 처리가 조직 진단율에 미치는 영향",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,62 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is one of the most aggressive and lethal malignancies, with a dismal overall 5-year survival rate of approximately 12.8%. Despite advances in treatment, therapeutic options for PDAC remain limited. Surgical resection is feasible in only a minority of patients at diagnosis, while standard chemotherapy regimens, including modified FOLFIRINOX and gemcitabine plus nab-paclitaxel, provide limited survival benefits and are associated with substantial toxicities. Recent advances in molecularly targeted therapies represent important progress. These include the approval of the RAS(ON) inhibitor daraxonrasib for eligible patients with metastatic pancreatic adenocarcinoma. However, tumor heterogeneity and therapeutic resistance remain major challenges. Together, these challenges underscore the need for complementary therapeutic strategies that expand actionable molecular targets, enhance anti-tumor immunity, and improve treatment selectivity. In recent decades, RNA-based therapeutics have emerged as a promising and highly adaptable platform in oncology. This review discusses recent preclinical and clinical advances in RNA-based therapeutics for PDAC, including messenger RNA (mRNA) vaccines and immunostimulants, self-amplifying RNAs (SAMs), antisense oligonucleotides (ASOs), small interfering RNAs (siRNAs), RNA aptamers, small activating RNAs (saRNAs), and CRISPR-Cas13-based RNA targeting and editing. We also examine delivery systems for pancreatic tumor targeting, including lipid nanoparticles (LNPs), polymeric carriers, conjugates, exosomes, and virus-like particles, with an emphasis on their advantages and limitations.",
+ "authors": [
+  "Rizaev J",
+  "Pulatova D",
+  "Toshev M",
+  "Akhmedova D",
+  "Burieva D",
+  "Jurayeva S"
+ ],
+ "categories": [
+  "drug",
+  "treatment",
+  "diagnosis"
+ ],
+ "entities": [
+  "daraxonrasib",
+  "folfirinox",
+  "gem-nabp"
+ ],
+ "evidence": "review",
+ "first_seen": "2026-12-07",
+ "history": [
+  {
+   "date": "2026-12-07",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43142417",
+ "importance": 0.72,
+ "key_points_ko": [],
+ "last_updated": "2026-12-07",
+ "links": {
+  "doi": "10.1007/s00280-026-04998-3",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43142417"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-05",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Chemother Pharmacol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43142417/"
+ },
+ "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) is one of the most aggressive and lethal malignancies, with a dismal overall 5-year survival rate of approximately 12.8%. Despite advances in treatment, therapeutic options for PDAC remain limited.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Emerging RNA therapeutics in pancreatic cancer: from mechanistic insights to clinical applications",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

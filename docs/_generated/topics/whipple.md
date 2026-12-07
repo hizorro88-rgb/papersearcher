@@ -36,7 +36,7 @@ search:
 | [수술 가능 췌장선암 환자에서 수술 전 mFOLFIRINOX와 경구 하이드록시클로로퀸 병용 임상시험](../trials/NCT04911816.md) | 1상/2상 | 모집 중 | - |
 | [췌담도 부위 암 환자에서의 최소침습 췌십이지장절제술과 개복 췌십이지장절제술의 비교](../trials/NCT04763642.md) | 해당 없음 | 완료 | - |
 
-## 타임라인 (51)
+## 타임라인 (52)
 
 <a id="pmid-43137789"></a>
 #### [유럽 17개국 최소침습 췌십이지장절제술 후 이상적 치료 결과 분석](https://pubmed.ncbi.nlm.nih.gov/43137789/)
@@ -812,5 +812,20 @@ search:
 - 수술 전 담즙 배액술 여부, 최소 침습 수술 여부, 췌관선암(PDAC) 여부에 따라 층화 무작위 배정이 이루어집니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/42958223/) · [DOI](https://doi.org/10.1186/s12893-026-04092-8) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13717995/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42958223)</small>
+
+---
+<a id="pmid-43141047"></a>
+#### [췌십이지장절제술 후 담즙 내 세균 검출과 수술 후 합병증 간의 연관성: 영국 다기관 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43141047/)
+<small>Association between bacteriobilia and post-operative complications following pancreaticoduodenectomy-a multi-centre UK cohort study</small>
+
+`논문` `관찰연구` `수술` `지지요법·삶의질` · 2026-02-26 · PubMed · Hepatobiliary Surg Nutr · 중요도 0.63
+
+영국 3개 3차 병원에서 췌십이지장절제술(PD)을 받은 환자 383명을 대상으로 담즙 내 세균(담즙세균증)과 수술 후 합병증 간의 관계를 분석한 연구입니다. 수술 전 담도 배액술 등의 시술을 받은 환자에서 담즙 내 세균이 검출될 확률이 유의하게 높았습니다. 수술 당시 투여된 항생제에 내성이 있는 균이 담즙에서 확인된 환자는 입원 기간이 길어졌습니다. 또한 수술 부위 감염(SSI)과 임상적으로 유의한 수술 후 췌장루(POPF) 발생 위험이 크게 증가했습니다.
+
+- 분석 대상 383명 중 136명(36%)의 담즙에서 세균이 검출되었으며, 이 중 70%(95명)는 수술 전 담도 시술을 받았습니다.
+- 수술 시 투여된 항생제에 감수성이 없는 세균을 보유한 환자는 그렇지 않은 환자에 비해 입원 기간이 유의하게 길었습니다(20일 대 11일, P<0.001).
+- 항생제 불감수성 세균 보유 시 수술 부위 감염 발생률(34% 대 10%, P<0.001)과 임상적 췌장루 발생률(32% 대 9%, P=0.002)이 유의하게 높았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43141047/) · [DOI](https://doi.org/10.21037/hbsn-2025-469) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13834580/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43141047)</small>
 
 ---
