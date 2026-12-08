@@ -1,0 +1,121 @@
+{
+ "abstract": "This exploratory study aims to evaluate the safety, tolerability, and preliminary efficacy of 177Lu-HGC254, a novel FAP-targeted radioligand therapy, in patients with advanced solid tumors. Approximately 10 participants with FAP-positive tumors will receive intravenous 177Lu-HGC254 every 6 weeks. The study will explore different dose levels (50, 100, and 200 mCi) to determine the optimal dosing regimen, while closely monitoring adverse events, radiation dosimetry, and tumor response to inform future clinical development.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "phase1",
+ "first_seen": "2026-12-08",
+ "history": [
+  {
+   "date": "2026-12-08",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT07977944",
+ "importance": 0.7,
+ "key_points_ko": [
+  "FAP 표적 방사성동위원소 치료제인 ¹⁷⁷Lu-HGC254를 6주 간격으로 투여하여 안전성과 초기 효능을 평가합니다.",
+  "FAP-PET/CT 영상 검사에서 단일 병변 SUVmax가 10 이상인 FAP 양성 진행성 고형암 환자 약 10명을 모집합니다.",
+  "췌장암 환자의 경우 최소 1회 이상의 세포독성 항암화학요법 후 질병이 진행했거나 내약성이 없는 국소 진행성 또는 전이성 췌관선암 환자가 대상입니다."
+ ],
+ "last_updated": "2026-12-08",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT07977944"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:EARLY_PHASE1"
+ ],
+ "published_at": "2026-12-07",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Sichuan University",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT07977944"
+ },
+ "summary_ko": "본 연구는 진행성 고형암(췌장암, 위암, 대장암 등) 환자를 대상으로 섬유아세포 활성화 단백질(FAP) 표적 방사성동위원소 치료제인 ¹⁷⁷Lu-HGC254의 안전성, 내약성 및 초기 효능을 평가하기 위한 조기 1상 임상시험입니다. FAP-PET 영상 검사에서 양성을 보인 환자 약 10명을 대상으로 6주 간격으로 ¹⁷⁷Lu-HGC254를 정맥 투여합니다. 연구진은 50, 100, 200 mCi 용량을 평가하여 최적의 투여 용량을 용량별 부작용 및 종양 반응과 함께 관찰할 예정입니다.",
+ "summary_source": "llm",
+ "tags": [
+  "Radiopharmaceutical"
+ ],
+ "title": "An Exploratory Study to Evaluate the Tolerability, Safety, and Efficacy of ¹⁷⁷Lu-HGC254 in Patients With Advanced Solid Tumors",
+ "title_ko": "진행성 고형암 환자를 대상으로 ¹⁷⁷Lu-HGC254의 내약성, 안전성 및 효능을 평가하기 위한 탐색적 연구",
+ "trial": {
+  "conditions": [
+   "Malignant Neoplasm of Pancreas",
+   "Malignant Neoplasm of Stomach",
+   "Malignant Neoplasms of Digestive Organs",
+   "Advanced Solid Tumors",
+   "Malignant Neoplasm of the Colon and Rectum"
+  ],
+  "contacts": [
+   {
+    "email": "rongtiannuclear@126.com",
+    "name": "Rong TIAN",
+    "phone": "+86 189 8060 1586"
+   },
+   {
+    "email": "allenfire511@163.com",
+    "name": "Xiao ao Wu",
+    "phone": "+86 189 8060 2715"
+   }
+  ],
+  "eligibility_ko": "선정 기준: • 만 18세 이상 75세 이하의 성인 환자 • 조직학적 또는 세포학적으로 확진된 수술 불가능한 국소 진행성 또는 전이성 췌장암(췌관선암), 위암, 대장암 환자 • 췌장암 환자의 경우 최소 1회 이상의 세포독성 화학요법 치료 후 질병이 진행했거나 부작용으로 내약성이 없는 환자 • FAP-PET/CT 검사에서 단일 병변 SUVmax 10 이상 및 모든 측정 가능 병변 SUVmax 3 이상인 FAP 양성 환자 • ECOG 수행능력 평가 점수 0점 또는 1점 • 예상 수명이 6개월 이상인 환자 • 적절한 장기 기능(골수, 간, 신장 등)을 유지한 환자 • RECIST v1.1 기준에 따른 측정 가능한 병변을 1개 이상 보유한 환자 제외 기준: • 등록 전 28일 이내 10% 초과의 현저한 체중 감소가 있는 환자",
+  "eligibility_text": "Inclusion Criteria:\n\n* Participants must fully understand the research purpose, methods, potential benefits, possible risks, and rights protection of this clinical trial, and voluntarily express their willingness to participate. They must also understand the research procedures and be able to sign the informed consent form in person. They must personally sign the Informed Consent Form, and the signing process must be witnessed by the researcher or an authorized researcher to ensure that the signing behavior reflects the true will of the participant. If the participant is a person without full civil capacity, their legal guardian must complete the informed consent process and signing procedures on their behalf, and provide legal guardianship relationship proof documents.\n* 18-75 years old (including 18 and 75 years old, with the date of the first signing of the informed consent form as the age calculation node), gender not limited.\n* This study enrolls participants with histologically or cytologically confirmed advanced (inoperable or metastatic) solid tumors. The main enrollment is for pancreatic cancer, gastric cancer, and colorectal cancer. Participants must meet any of the following conditions: standard treatment failure (disease progression or inability to tolerate), lack of effective treatment methods, unsuitability for standard treatment, or refusal to further treatment or as assessed by the researcher, the participant can benefit from participating in this drug clinical trial study.\n\n  1. Pancreatic cancer: locally advanced unresectable or metastatic pancreatic ductal adenocarcinoma (PDAC) diagnosed by histology or cytology, the participant must have experienced disease progression or inability to tolerate after at least one course of cytotoxic chemotherapy;\n  2. Gastric cancer/colorectal cancer: diagnosed by histology or cytology. The participant must be in the inoperable locally advanced or metastatic disease stage, have received at least one treatment regimen (including but not limited to chemotherapy, targeted therapy, immunotherapy, etc.), and have been confirmed by imaging assessment during or after treatment that the disease has progressed or is toxically intolerable.\n* Patients must have lesions showing FAP-PET uptake: must meet the condition that the single lesion uptake is significantly higher than the background, that is, the PET/CT imaging of the FAP target imaging agent has at least one lesion SUVmax \\>= 10, and all measurable lesions have SUVmax \\>= 3, and the multi-lesion meets the consistency requirements; patients with a history of front-line radionuclide therapy must meet the adjusted FAP-PET standards, morphological/disease survival evidence, and the qualitative determination and multi-lesion uptake pattern of the lesions are in line with the requirements. If a 68Ga-FAPI-PET detection report within 15 days can be provided, the 68Ga-FAPI-PET detection can be omitted during the screening period.\n* Physical condition: ECOG score 0 or 1.\n* Expected survival: expected survival \\>= 6 months.\n* The functional level of important organs meets the following requirements, which can be flexibly controlled by the researcher according to the participant's situation: (within 2 weeks before starting the treatment, no use of any blood components such as red blood cell, platelet transfusion, and cell growth factors such as granulocyte colony-stimulating factor, erythropoietin, etc.);\n\n  1. neutrophils \\>= 1.5 × 10\\^9/L;\n  2. platelets \\>= 100 × 10\\^9/L;\n  3. hemoglobin \\>= 90 g/L;\n  4. total bilirubin \\<= 1.5 × ULN; if there is biliary obstruction (confirmed by medical history and imaging), or Gilbert syndrome (confirmed by medical history and genetic testing), then total bilirubin \\<= 3 × ULN;\n  5. ALT and AST \\<= 3 × ULN; if there is liver metastasis (confirmed by medical history and imaging), then ALT and AST \\<= 5 × ULN;\n  6. serum albumin \\>= 30 g/L;\n  7. Blood creatinine \\<= 1.5 × ULN or creatinine clearance rate \\>= 60 ml/min (calculated using the Cockcroft-Gault formula: male creatinine clearance rate = (140 - age) × weight (kg) / (72 × blood creatinine (mg/dl), female creatinine clearance rate is calculated based on the male formula × 0.85);\n  8. INR \\<= 1.5 × ULN and APTT \\<= 1.5 × ULN (applicable to trial participants who do not receive anticoagulation treatment; for trial participants using anticoagulation treatment, a stable treatment dose should be used, INR and APTT should be controlled within the treatment window required for anticoagulation treatment, and provide anticoagulation treatment plans and coagulation function monitoring records).\n* Having measurable lesions (according to RECIST v1.1 criteria):\n\n  1. At least one measurable lesion: non-lymph node lesion with the longest diameter \\>= 10 mm; or lymph node short diameter \\>= 15 mm.\n  2. The lesion needs to be continuously evaluated by conventional CT or MRI.\n  3. Lesions that have received radiotherapy or local treatment (such as radiofrequency ablation) must show significant enlargement after treatment to be considered as target lesions.\n* Pregnant women of childbearing age (women who have not reached menopause and have no clear history of sterilization surgery (such as hysterectomy, bilateral oophorectomy), or women within 1 year after menopause) must undergo a blood pregnancy test 72 hours before the first administration, need to rule out pregnancy, and must be non-lactating (if breastfeeding, stop breastfeeding before the first administration and promise not to resume breastfeeding within 7 months after the end of the treatment), and are willing to use effective contraceptive methods during the trial and within 7 months after the end of the treatment. For men, they should agree to use effective contraceptive methods during the study and within 4 months after the end of the treatment or have undergone sterilization surgery.\n\nExclusion Criteria:\n\n* Known significant weight loss (\\>10%) within 28 days prior to signing the informed consent form.\n* Prior therapies:\n\n  1. Received any radionuclide therapy or radiotherapy within 6 months before enrollment. (Study participants with prior radionuclide therapy may be enrolled provided that the interval from the last radionuclide therapy to screening for enrollment is \\>=6 months). For participants receiving other radionuclide therapies, the interval from the last therapy date to the enrollment screening date must be \\>=6 months.\n  2. Received surgery (except diagnostic biopsy and serouscavity effusion drainage), chemotherapy, immunotherapy, monoclonal antibodies or other antitumor therapies within 4 weeks prior to enrollment; received antitumor endocrine drugs within 2 weeks prior to enrollment; received nitrosourea or mitomycinbased chemotherapy within 6 weeks prior to enrollment; oral targeted antitumor drugs with insufficient washout of either 5 halflives or 4 weeks (whichever is shorter).\n  3. Received any other investigational product of clinical studies (including IIT, Phase 0III clinical trials) within 4 weeks prior to enrollment. The interval shall be calculated from the last study drug administration date to the enrollment screening date. 8)For subjects in long term follow up who have discontinued investigational product for more than 4 weeks, discontinuation certificate and follow up records from the original study shall be provided, and enrollment is allowed only after investigator assessment confirms no relevant impact.\n  4. Planned to undergo any surgical procedure within 6 weeks after anticipated enrollment, including but not limited to procedures under general anesthesia and surgeries with significant incisions (e.g., tumor resection, organ transplantation, central venous access placement, percutaneous feeding tube placement). In case of emergency rescue surgery after enrollment, the subject shall discontinue the study prematurely, and relevant events shall be documented as adverse events.\n* Presence of any of the following comorbidities:\n\n  1. Subjects with leptomeningeal metastasis, diffuse central nervous system (CNS) metastatic lesions, or active CNS metastases who required radiotherapy, gamma knife, surgery or medical therapy (including steroids, anticonvulsants, etc.) within 1 month before screening to control metastaticrelated symptoms are excluded. Subjects with a limited number of stable CNS metastatic lesions (clinically stable for at least 4 weeks, ≤3 metastatic lesions) are eligible.\n  2. Severe urinary incontinence, hydronephrosis, or severe voiding dysfunction. Note: Participants with bladder outlet obstruction may be enrolled if adequately controlled by best standardofcare measures (including urinary pads, drainage, etc.).\n  3. Active hepatitis B (HBV DNA ≥2000 IU/mL or 10⁴ copies/mL); hepatitis C (positive antiHCV antibody with HCVRNA above the lower limit of quantification of the assay). Participants receiving antiviral therapy shall have been treated for \\>2 weeks prior to enrollment.\n  4. Known acquired immunodeficiency syndrome (AIDS) or confirmed HIVpositive status (positive by ELISA screening and confirmed by Western blot; other test results shall be assessed by the investigator).\n  5. Active syphilis infection, defined as positive Treponema pallidumspecific antibody (TPPA/TPHA) plus positive rapid plasma reagin (RPR) or toluidine red unheated serum test (TRUST). Subjects with previously cured infection may be enrolled (RPR/TRUST seroreversion or persistently fixed low titer for \\>1 year). Other diagnostic test results shall be assessed by the investigator.\n* Known hypersensitivity to components of the investigational product or its analogues. Documented evidence of allergy to its analogues or excipients is required (e.g., medical records of rash, pruritus, dyspnea, anaphylactic shock following prior administration of PET or SPECT tracers). For suspected allergy, further examinations such as skin test shall be performed; subjects with unexcludable allergy risk will be excluded.\n* Malignancies other than the target tumor diagnosed within 5 years prior to enrollment that are expected to alter life expectancy or confound disease assessment. Exceptions include cured malignancies with low risk of metastasis and death (5-year survival rate \\>90%), such as non-metastatic basal cell carcinoma or superficial squamous cell carcinoma of the skin.\n* Severe infection (CTCAE Grade \\>2) occurring within 4 weeks prior to enrollment, e.g., severe pneumonia requiring hospitalization, bacteremia, infectious complications; signs and symptoms of infection requiring intravenous antibiotic therapy within 2 weeks prior to enrollment (prophylactic antibiotic use is excluded).\n* Not recovered from adverse events of prior treatments prior to first study drug administration as judged by the investigator (NCI-CTCAE Version 6.0 Grade \\>1). Note: Subjects with Grade ≤2 peripheral neuropathy, alopecia or urinary frequency are exempted. For subjects who have undergone major surgery, toxicities and/or complications related to surgical intervention must be fully resolved before study treatment initiation.\n* Poorly-controlled cardiac clinical signs or diseases, including:\n\n  1. New York Heart Association (NYHA) Class ≥2 heart failure;\n  2. Unstable angina pectoris;\n  3. Myocardial infarction within the past 1 year;\n  4. Clinically significant supraventricular or ventricular arrhythmia requiring treatment or intervention;\n  5. Electrocardiogram: QTcF \\>450 ms for male subjects, QTcF \\>470 ms for female subjects.\n* History of physical or psychiatric disorders/conditions that may interfere with study objectives and assessments, including epilepsy (seizure within the past 1 year or requiring pharmacologic control), dementia (MiniMental State Examination \\[MMSE\\] score \\<24), severe anxiety or depression (requiring hospitalization or impairing daily living and treatment adherence), etc. Assistance from psychiatrists or relevant specialists shall be obtained for assessment; subjects with conditions deemed to interfere with the study will be excluded.\n* Any factors preventing successful completion of PET-CT and/or SPECT-CT scans or confounding image interpretation, including but not limited to: inability to lie supine for more than 30 minutes due to severe limb deformity or spinal disease; inability to remain still due to disturbance of consciousness or restlessness; intolerance to PET-CT/SPECT-CT scanning due to claustrophobia, severe trauma, unstable vital signs, etc.",
+  "enrollment": 10,
+  "has_results": false,
+  "interventions": [
+   "177Lu-HGC254"
+  ],
+  "last_update_posted": "2026-12-07",
+  "location_countries": [
+   "China"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [
+    "other"
+   ],
+   "ecog_max": 1,
+   "key_exclusions_ko": [
+    "최근 28일 이내 10% 초과의 현저한 체중 감소"
+   ],
+   "max_prior_lines": null,
+   "measurable_required": true,
+   "min_prior_lines": 1,
+   "notes_ko": "최소 1차 이상의 세포독성 화학요법 치료를 받았고 FAP-PET 양성을 보이는 국소 진행성 또는 전이성 췌장암 환자",
+   "prior_excluded": [],
+   "prior_required": [],
+   "setting": [
+    "metastatic",
+    "locally_advanced"
+   ],
+   "source": "llm"
+  },
+  "max_age": "75 Years",
+  "min_age": "18 Years",
+  "n_locations": 1,
+  "nct_id": "NCT07977944",
+  "phase": "EARLY_PHASE1",
+  "primary_completion_date": "2027-12-31",
+  "sex": "ALL",
+  "sponsor": "Sichuan University",
+  "start_date": "2026-12-01",
+  "status": "NOT_YET_RECRUITING",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

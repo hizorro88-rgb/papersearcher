@@ -1,0 +1,60 @@
+{
+ "abstract": "BACKGROUND: Radical antegrade modular pancreatosplenectomy (RAMPS) is an oncological procedure for left-sided pancreatic tumors that aims to optimize posterior margin clearance and lymphadenectomy. Robotic low anterior resection of the rectum (LARR) with total mesorectal excision (TME) is a well-established minimally invasive approach to treating rectal cancer. While both procedures have been well documented individually, the simultaneous robotic resection of synchronous pancreatic and rectal cancers has not previously been reported.\nPATIENTS AND METHODS: A 70-year-old woman with cT3N1 low rectal adenocarcinoma underwent neoadjuvant chemoradiation with the intention of total neoadjuvant therapy (TNT). In interim staging before consolidation chemotherapy, a previously identified cystic tumor in the pancreatic tail demonstrated progression in size; thus, malignancy was suspected. There were no signs of distant metastases. Therefore, the multidisciplinary tumor board recommended not to continue TNT but to resect both tumors simultaneously.\nRESULTS: A two-phase robotic workflow was performed using the daVinci Xi system. First, anterior RAMPS was performed, after which the robot was redocked for robotic LARR with TME and protective ileostomy. The accompanying surgical video illustrates key steps of both procedures. Postoperative recovery was uneventful. Final pathology confirmed that both tumors had been completely removed (rectum: ypT3a, ypN0 [0/23], L0, V0, Pn0, G2, R0, cM0; pancreas: pT1b, pN0 [0/24], L0, V0, Pn0, G2, R0, cM0). The patient underwent adjuvant chemotherapy for pancreatic adenocarcinoma and had successful ileostomy reversal after completion of adjuvant treatment.\nCONCLUSIONS: Simultaneous robotic anterior RAMPS and TME is feasible and oncologically safe for selected patients. This video illustrates technical considerations involved in multiquadrant robotic oncological surgery.",
+ "authors": [
+  "Eckhardt D",
+  "Photiadis I",
+  "Diener MK",
+  "Heger P",
+  "Hüttner FJ"
+ ],
+ "categories": [
+  "surgery",
+  "treatment",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "case",
+ "first_seen": "2026-12-08",
+ "history": [
+  {
+   "date": "2026-12-08",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43147414",
+ "importance": 0.54,
+ "key_points_ko": [
+  "동시성 췌장암과 직장암 환자에게 로봇 전방 RAMPS와 저위전방절제술(LARR)을 동시 시행하여 성공적인 절제 결과를 얻었습니다.",
+  "병리학적 검사 결과 직장암(ypT3aN0)과 췌장암(pT1bN0) 모두 암 세포 잔류 없이 완전 절제(R0)되었습니다.",
+  "환자는 수술 후 합병증 없이 회복하였으며 췌장암 보조 항암치료를 받은 뒤 장루 복원술까지 완료했습니다."
+ ],
+ "last_updated": "2026-12-08",
+ "links": {
+  "doi": "10.1245/s10434-026-21059-4",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43147414"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-07",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Ann Surg Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43147414/"
+ },
+ "summary_ko": "직장암과 췌장 미부(꼬리) 종양이 동시에 발견된 70세 여성 환자를 대상으로 로봇을 이용한 동시 절제 수술을 시행했습니다. 직장암 선행 화학방사선 치료 중 췌장 종양 크기가 증가하여 다학제 진료를 통해 두 종양을 동시에 절제하기로 결정했습니다. 다빈치 Xi 시스템을 활용해 전방 근위부 췌장비장절제술(RAMPS)과 전직장간막절제술(TME)을 동시 시행했습니다. 두 암종 모두 완전 절제(R0)되었으며 환자는 큰 합병증 없이 회복하여 췌장암 보조 항암치료를 완료했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Simultaneous Robotic Anterior RAMPS and Low Anterior Rectal Resection with TME",
+ "title_ko": "로봇을 이용한 전방 RAMPS 및 전직장간막절제술 동시 저위전방절제술",
+ "trial": null,
+ "type": "paper"
+}

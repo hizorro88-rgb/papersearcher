@@ -1,0 +1,55 @@
+{
+ "abstract": "BACKGROUNDS/AIMS: We evaluated whether hospital-volume associations differ between early and late readmission after pancreatic resection in patients with pancreatic cancer.\nMETHODS: We analyzed adults with an index-admission pancreatic malignancy code in the 2016-2022 Nationwide Readmissions Database. Annual hospital-volume quartiles were defined using all qualifying pancreatic resections. Survey-weighted logistic regression models evaluated the first nonelective readmission, an administrative proxy for unplanned readmission. A stacked model formally compared days 1-7 and days 8-30 after discharge.\nRESULTS: Among 30,842 index resections, 28,209 and 22,907 were eligible for 30- and 90-day follow-up. Weighted readmission rates were 18.3% and 28.7%, respectively. The highest versus lowest hospital-volume quartile was associated with lower odds of 30-day (adjusted odds ratio [OR], 0.63; 95% confidence interval [CI], 0.43-0.92), late (OR, 0.50; 95% CI, 0.32-0.76), and 90-day readmission (OR, 0.66; 95% CI, 0.45-0.96), but the early estimate was imprecise (OR, 1.16; 95% CI, 0.64-2.11). The global volume-by-window interaction was nonsignificant (p = 0.125); the focused highest-versus-lowest late/early ratio of ORs was 0.43 (95% CI, 0.20-0.93; nominal p = 0.033). Spline analysis showed no evidence of nonlinearity (p = 0.501). Leading diagnoses were complications of care (24.3%), postoperative digestive complications (10.7%), and septicemia (9.8%). Clinical diagnosis profiles differed between windows (p < 0.001).\nCONCLUSIONS: Higher hospital volume was associated with lower odds of 30- and 90-day readmission. Evidence for timing-specific heterogeneity was limited and did not establish a general between-window difference. These observational findings do not establish causal mechanisms or the effectiveness of specific postdischarge interventions.",
+ "authors": [
+  "Lee WJ",
+  "Won SH",
+  "Aziz S",
+  "Park R",
+  "Shimshak T",
+  "Yellu M"
+ ],
+ "categories": [
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-08",
+ "history": [
+  {
+   "date": "2026-12-08",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43149507",
+ "importance": 0.77,
+ "key_points_ko": [],
+ "last_updated": "2026-12-08",
+ "links": {
+  "doi": "10.14701/ahbps.26-222",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43149507"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-08",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Ann Hepatobiliary Pancreat Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43149507/"
+ },
+ "summary_ko": "BACKGROUNDS/AIMS: We evaluated whether hospital-volume associations differ between early and late readmission after pancreatic resection in patients with pancreatic cancer. METHODS: We analyzed adults with an index-admission pancreatic malignancy code in the 2016-2022 Nationwide Readmissions Database.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Hospital volume and timing-specific readmission after pancreatic resection in patients with pancreatic cancer: A nationwide retrospective cohort study, 2016-2022",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

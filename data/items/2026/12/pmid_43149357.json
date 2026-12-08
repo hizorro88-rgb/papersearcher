@@ -1,0 +1,62 @@
+{
+ "abstract": "BACKGROUND: The combined influence of the spatiotemporal heterogeneity of tumor recurrence and postoperative therapeutic strategies on survival in patients with pancreatic ductal adenocarcinoma (PDAC) remains unclear.\nMETHODS: This retrospective study analyzed patients with PDAC who underwent R0 resection (2014-2024). Survival endpoints analyzed included recurrence-free survival (RFS), post-recurrence survival (PRS), and overall survival (OS).\nRESULTS: Compared with late recurrence, early recurrence was associated with shorter PRS and OS (all P < 0.001). Compared with liver only/liver and local recurrence, local recurrence only (P = 0.031) and peritoneum/peritoneum and local recurrence (P = 0.001) were identified as independent factors for RFS, and local only (P = 0.001) and lung only/lung and local recurrence (P = 0.002) were independent protective factors for OS. Receiving only adjuvant therapy, only post-recurrence therapy, or neither therapy (vs. both) was an independent risk factor (P < 0.001; P = 0.009; P < 0.001, respectively).\nCONCLUSIONS: Both recurrence spatiotemporal heterogeneity and postoperative therapeutic strategies significantly affect survival outcomes in patients with PDAC.",
+ "authors": [
+  "Wang R",
+  "Kuang T",
+  "Ding J",
+  "Tian Y",
+  "Yan J",
+  "Sun Y",
+  "Bu J",
+  "Gao P"
+ ],
+ "categories": [
+  "surgery",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-08",
+ "history": [
+  {
+   "date": "2026-12-08",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43149357",
+ "importance": 0.75,
+ "key_points_ko": [
+  "조기 재발 환자는 만기 재발 환자보다 재발 후 생존기간(PRS) 및 전체 생존기간(OS)이 유의하게 짧았습니다(모두 P < 0.001).",
+  "간 재발에 비해 국소 재발만 있거나 폐 재발을 동반한 경우 전체 생존기간(OS)이 더 양호한 독립적 요인으로 분석되었습니다(각각 P = 0.001, P = 0.002).",
+  "수술 후 보조 치료와 재발 후 치료를 모두 받은 환자군이 한 가지만 받거나 전혀 받지 않은 환자군에 비해 위험비가 유의하게 낮았습니다(P < 0.001)."
+ ],
+ "last_updated": "2026-12-08",
+ "links": {
+  "doi": "10.1016/j.amjsurg.2026.117413",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43149357"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-07",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Am J Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43149357/"
+ },
+ "summary_ko": "2014년부터 2024년까지 췌장관선암(PDAC)으로 완전 절제술(R0 resection)을 받은 환자들을 대상으로 수술 후 재발 양상과 치료 전략이 생존에 미치는 영향을 분석했습니다. 조기 재발은 만기 재발에 비해 재발 후 생존기간(PRS)과 전체 생존기간(OS)이 유의하게 짧았습니다. 국소 재발만 발생했거나 폐 재발을 동반한 경우 간 재발에 비해 전체 생존기간의 독립적인 보호 요인으로 확인되었습니다. 보조 치료(adjuvant therapy)와 재발 후 치료를 모두 시행한 경우가 한 가지만 받거나 모두 받지 않은 경우보다 생존 결과가 우수했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Spatiotemporal heterogeneity of tumor recurrence and postoperative therapeutic strategies as critical determinants of long-term survival following radical pancreatic ductal adenocarcinoma resection: A retrospective observational study",
+ "title_ko": "췌장관선암 근치적 절제술 후 종양 재발의 시공간적 이형성과 수술 후 치료 전략이 장기 생존에 미치는 영향: 후향적 관찰 연구",
+ "trial": null,
+ "type": "paper"
+}

@@ -38,7 +38,7 @@ search:
 | [전이성 췌관선암 환자의 1차 치료로서 젬시타빈/나브-파클리탁셀(GnP)과 SHR-1701 및 아파티닙(Apatinib) 병용…](../trials/NCT07802184.md) | 1상/2상 | 모집 중 | - |
 | [췌장암 항암화학요법 환자의 심리적 고통 완화를 위한 자오류주 오행 음악 치료 임상시험](../trials/NCT07796906.md) | 해당 없음 | 모집 중 | - |
 | [진행성 췌장암 환자를 대상으로 하는 GKL-006 주사제에 대한 연구](../trials/NCT07777211.md) | 1상/2상 | 모집 중 | - |
-| [췌담도암 성인 환자를 대상으로 telisotuzumab adizutecan 병용 투여를 평가하는 임상시험](../trials/NCT07769502.md) | 2상 | 모집 중 | - |
+| [췌담도암 성인 환자에서 telisotuzumab adizutecan 병용 투여의 이상반응 및 질병 활성도 변화 평가 연구](../trials/NCT07769502.md) | 2상 | 모집 중 | - |
 | [수술 가능 및 경계성 수술 가능 췌관선암 환자를 위한 SMAD4 맞춤형 선행 치료 임상시험 (SMART-PANC)](../trials/NCT07748611.md) | 2상 | 모집 중 | - |
 | [경계성 절제 가능 췌장암 환자의 수술 전 치료 반응 평가를 위한 동적 조영증강 자기공명영상(DCE-MRI) 연구](../trials/NCT07705919.md) | 1상/2상 | 모집 중 | - |
 | [새로 진단된 전이성 췌장암 환자에서 표준 항암화학요법과 병용한 VCN-01의 빈번한 투여 요법 연구](../trials/NCT07701486.md) | 1상/2상 | 모집 중 | - |
@@ -50,7 +50,7 @@ search:
 | [경계성 수술 가능 췌관선암 환자를 위한 유전자 서명 기반 맞춤형 선행 항암화학요법 임상시험](../trials/NCT07616362.md) | 2상 | 모집 중 | - |
 | [이전 치료를 받지 않은 진행성 췌장암 환자를 위한 새로운 치료 전략 평가 임상시험](../trials/NCT07578337.md) | 2상 | 모집 예정 | - |
 | [ODM-212에 대한 제1/2상 공개 임상시험](../trials/NCT07563738.md) | 1상/2상 | 모집 중 | - |
-| [전이성 췌장암 환자의 1차 치료로서 atebimetinib 및 GnP 병용 요법](../trials/NCT07562152.md) | 3상 | 모집 중 | 1 |
+| [전이성 췌장암 환자의 1차 치료로서 Atebimetinib과 GnP 병용 요법 평가](../trials/NCT07562152.md) | 3상 | 모집 중 | 1 |
 | [경계성 절제 가능 또는 절제 불능 췌장암 환자를 위한 종양 내 MMR 백신 주사 임상시험](../trials/NCT07539155.md) | 1상/2상 | 모집 중 | - |
 | [전이성 췌장암 환자의 1차 치료로서 daraxonrasib 단독요법 또는 daraxonrasib + GnP 병용요법 연구](../trials/NCT07491445.md) | 3상 | 모집 중 | 6 |
 | [KRAS 변이가 있는 진행성 고형암 환자를 대상으로 한 KST-6051의 1상 용량 상승 및 확장 임상시험](../trials/NCT07458347.md) | 1상 | 모집 중 | - |
@@ -74,7 +74,7 @@ search:
 | [KRAS G12D 변이 고형암 환자를 대상으로 하는 VS-7375의 제1/2상 연구](../trials/NCT07020221.md) | 1상/2상 | 모집 중 | - |
 | [KRAS 야생형 절제 불가, 국소 진행성 또는 전이성 췌장암 환자에서 표준 항암화학요법에 panitumumab 병용 투여 여…](../trials/NCT06998940.md) | 3상 | 모집 중 | - |
 | [전이성 췌장암 환자에서 Ivonescimab, GnP, 그리고 정위체부방사선치료(SBRT)를 병용하는 제2상 임상시험](../trials/NCT06991491.md) | 2상 | 모집 예정 | - |
-| [전이성 췌장암 및 악액질 환자 대상 폰세그로맙(ponsegromab)의 효과와 안전성을 평가하는 2상/3상 임상시험](../trials/NCT06989437.md) | 2상/3상 | 모집 중 | 10 |
+| [전이성 췌장관선암 및 악액질 성인 환자를 대상으로 한 폰세그로맙(ponsegromab)과 전신 항암화학요법 병용요법 연구](../trials/NCT06989437.md) | 2상/3상 | 모집 중 | 10 |
 | [전이성 췌장암 1차 치료로서 QL1706 병용 요법에 대한 임상 2상 시험](../trials/NCT06951997.md) | 2상 | 모집 중 | - |
 | [복막 전이 췌장암 환자에서 온열 복강내 화학요법과 정맥 내 화학요법 병용의 안전성 및 유효성을 평가하는 2상 임상시험](../trials/NCT06946901.md) | 2상 | 모집 중 | - |
 | [경계성 절제 가능 췌장암 환자를 위한 선행치료로서 Ivonescimab 및 항암화학요법 병용 연구](../trials/NCT06944106.md) | 2상 | 모집 중 | - |
@@ -144,12 +144,18 @@ search:
 ## 타임라인 (35)
 
 <a id="pmid-43142417"></a>
-#### [Emerging RNA therapeutics in pancreatic cancer: from mechanistic insights to clinical applications](https://pubmed.ncbi.nlm.nih.gov/43142417/)
-`논문` `종설` `신약·치료제` `치료 전반` `진단·조기발견` · 2026-12-05 · PubMed · Cancer Chemother Pharmacol · 중요도 0.72
+#### [췌장암의 신흥 RNA 치료법: 기전적 통찰에서 임상적용까지](https://pubmed.ncbi.nlm.nih.gov/43142417/)
+<small>Emerging RNA therapeutics in pancreatic cancer: from mechanistic insights to clinical applications</small>
 
-Pancreatic ductal adenocarcinoma (PDAC) is one of the most aggressive and lethal malignancies, with a dismal overall 5-year survival rate of approximately 12.8%. Despite advances in treatment, therapeutic options for PDAC remain limited.
+`논문` `종설` `신약·치료제` `치료 전반` `기초연구` `진단·조기발견` · 2026-12-05 · PubMed · Cancer Chemother Pharmacol · 중요도 0.72
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43142417/) · [DOI](https://doi.org/10.1007/s00280-026-04998-3) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43142417)</small>
+이 논문은 췌관선암(PDAC) 치료를 위한 RNA 기반 치료제의 전임상 및 임상적 진전을 다룬 총설 논문입니다. 췌장암은 전체 5년 생존율이 약 12.8%로 매우 치명적이며 기존 치료법은 한계가 있습니다. 저자들은 mRNA 백신, 안티센스 올리고뉴클레오티드(ASO), 작은 간섭 RNA(siRNA), CRISPR-Cas13 등 다양한 RNA 치료 전략과 전달 시스템을 검토했습니다. 초록에 구체적인 임상시험 환자 수나 생존기간 수치는 명시되지 않았습니다.
+
+- 췌관선암(PDAC)의 전체 5년 생존율은 약 12.8%입니다.
+- RAS(ON) 저해제 daraxonrasib(다락소나십)이 적격한 전이성 췌장암 환자 치료용으로 승인되었습니다.
+- 논문은 mRNA 백신, ASO, siRNA, CRISPR-Cas13 등의 RNA 기반 치료 전략을 다룹니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43142417/) · [DOI](https://doi.org/10.1007/s00280-026-04998-3) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43142417)</small>
 
 ---
 <a id="pmid-43132861"></a>
@@ -215,12 +221,18 @@ Pancreatic ductal adenocarcinoma (PDAC) is one of the most aggressive and lethal
 
 ---
 <a id="pmid-43142169"></a>
-#### [Effect of adjunctive dronabinol on quality of life in advanced pancreatic cancer: a randomized, double-blind, placebo-controlled phase III trial](https://pubmed.ncbi.nlm.nih.gov/43142169/)
+#### [진행성 췌장암 환자에서 드로나비놀 보조 투여가 삶의 질에 미치는 영향: 무작위 배정, 이중맹검, 위약 대조 3상 임상시험](https://pubmed.ncbi.nlm.nih.gov/43142169/)
+<small>Effect of adjunctive dronabinol on quality of life in advanced pancreatic cancer: a randomized, double-blind, placebo-controlled phase III trial</small>
+
 `논문` `3상` `지지요법·삶의질` `임상시험` `치료 전반` · 2026-11-25 · PubMed · Lancet Reg Health Eur · 중요도 0.88
 
-BACKGROUND: Patients with advanced pancreatic cancer experience substantial symptom burden and impaired quality-of-life during their course of systemic chemotherapy. Cannabinoids have antiemetic, appetite-stimulating, analgesic, and anti-inflammatory properties, but evidence for improving quality of life remains limited.
+이 연구는 1차 항암화학요법을 받는 진행성 또는 전이성 췌장암 환자를 대상으로 dronabinol(드로나비놀) 보조 투여가 삶의 질을 개선하는지 평가한 3상 임상시험입니다. 환자들은 FOLFIRINOX(폴피리녹스) 또는 gemcitabine(젬시타빈) 및 nab-paclitaxel(나브-파클리탁셀) 병용요법과 함께 드로나비놀 또는 위약을 투여받았습니다. 연구 결과 드로나비놀 투여는 위약 대비 삶의 질을 통계적으로 유의미하게 개선하지 못했습니다. 부작용 발생은 두 그룹 간에 유사했습니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43142169/) · [DOI](https://doi.org/10.1016/j.lanepe.2026.101940) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13838547/) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43142169)</small>
+- 1차 평가변수인 EORTC QLQ-C30 요약 점수 sAUC의 최소제곱 평균 차이는 -4.5점(95% 신뢰구간 -11.4 ~ 2.4, p = 0.196)으로 유의미한 차이가 없었습니다.
+- 총 109명의 환자가 무작위 배정되었으며, 104명이 치료를 시작했고, 1차 평가변수 분석 대상인 PRO-2 인구는 70명이었습니다.
+- 이차 삶의 질 평가 항목에서도 유의미한 차이가 관찰되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43142169/) · [DOI](https://doi.org/10.1016/j.lanepe.2026.101940) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13838547/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43142169)</small>
 
 ---
 <a id="pmid-43084910"></a>

@@ -16,12 +16,42 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 64건 · 최근 30일 34건
+전체 65건 · 최근 30일 35건
 
 월별 보기: [2026-12](industry/2026-12.md) · [2026-11](industry/2026-11.md) · [2026-10](industry/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43147507"></a>
+#### [췌장 신경내분비종양을 모방하며 완만한 경과를 보인 SMARCB1 결핍 췌장 선암종: 내시경 초음파 하 조직 검사 시 진단적 고려사항](https://pubmed.ncbi.nlm.nih.gov/43147507/)
+<small>An indolent SMARCB1-deficient pancreatic adenocarcinoma mimicking pancreatic neuroendocrine tumor: diagnostic considerations in endoscopic ultrasound-guided tissue acquisition</small>
+
+`논문` `증례` `진단·조기발견` `기초연구` `제약사·규제` · 2026-12-07 · PubMed · Clin J Gastroenterol · 중요도 0.64
+
+췌장 신경내분비종양(pNEN)으로 오인되었으나 완만한 경과를 보인 SMARCB1 결핍 췌장 선암종 환자 사례 보고입니다. 83세 남성 환자가 췌장 미부 절제술을 통해 25mm 크기의 SMARCB1 결핍 췌장 선암종으로 최종 진단받았습니다. 환자는 수술 후 보조 항암 치료를 받지 않았으나, 4년 뒤 발생한 간 전이가 전신 치료 없이 추가로 4년 동안 안정적인 상태를 유지했습니다. 수술 전 시행한 내시경 초음파 하 조직 검사(EUS-TA) 표본 소급 분석에서도 SMARCB1 발현 손실이 확인되어 수술 전 사전 진단 가능성을 보여주었습니다.
+
+- 83세 환자의 25mm 크기 췌장 미부 종양에서 SMARCB1/INI1 발현 완전 손실 및 KRAS 변이 음성을 확인했습니다.
+- 수술 후 보조 항암 치료를 받지 않았으며, 4년 후 간 전이가 발생한 뒤 전신 치료 없이 추가로 4년간 병세가 안정적으로 유지되었습니다.
+- 수술 전 시행한 내시경 초음파 하 조직 검사(EUS-TA) 생검 표본 분석을 통해서도 SMARCB1 결핍을 사전에 확인할 수 있음을 관찰했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43147507/) · [DOI](https://doi.org/10.1007/s12328-026-02501-2) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43147507)</small>
+
+---
+<a id="pmid-43141135"></a>
+#### [췌관선암 및 만성 췌장염에서의 초음파 내시경: 진단부터 중재술까지](https://pubmed.ncbi.nlm.nih.gov/43141135/)
+<small>Endoscopic ultrasound in pancreatic ductal adenocarcinoma and chronic pancreatitis: from diagnosis to intervention</small>
+
+`논문` `종설` `진단·조기발견` `치료 전반` `지지요법·삶의질` `제약사·규제` · 2026-11-20 · PubMed · Front Gastroenterol (Lausanne) · 중요도 0.68
+
+이 문헌 고찰은 췌관선암(PDAC)과 만성 췌장염(CP)의 진단 및 치료에서 초음파 내시경(EUS)의 역할과 최신 지견을 종합했습니다. 췌관선암 환자를 위한 EUS 유도 조직 채취, 고주파 절제술(RFA) 등을 포함한 국소 치료 전략을 다룹니다. 또한 만성 췌장염 관련 합병증에 대한 내시경적 접근과 EUS 유도 췌관 배액술(EUS-PDD) 등을 검토했습니다. 본 논문은 확립된 진단 및 배액 적용과 연구 중인 국소 치료를 구분하여 설명합니다.
+
+- 췌관선암의 5년 생존율은 12%에 불과한 치명적인 악성 종양입니다.
+- 초음파 내시경(EUS)은 췌관선암과 만성 췌장염의 진단 및 치료 영역을 변화시켰습니다.
+- 이번 고찰에서는 EUS 유도 조직 채취, 절제술, 그리고 췌장염 합병증에 대한 내시경적 접근을 다루었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43141135/) · [DOI](https://doi.org/10.3389/fgstr.2026.1924075) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13835231/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43141135)</small>
+
+---
 <a id="pmid-43144227"></a>
 #### [췌장암 내시경 초음파 유도하 조직 획득 시 기름종이 보조 검체 처리가 조직 진단율에 미치는 영향](https://pubmed.ncbi.nlm.nih.gov/43144227/)
 <small>Oil-Blotting Paper-Assisted Specimen Handling and Histological Yield in Endoscopic Ultrasound-Guided Tissue Acquisition for Pancreatic Cancer</small>
@@ -35,15 +65,6 @@ search:
 - 유전자 검사를 위한 사전 적격률 역시 기름종이 보조군에서 37.5%로 기존 방식(8.7%)보다 유의하게 높았습니다(P = 0.036).
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43144227/) · [DOI](https://doi.org/10.14740/gr2192) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13840223/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43144227)</small>
-
----
-<a id="pmid-43141135"></a>
-#### [Endoscopic ultrasound in pancreatic ductal adenocarcinoma and chronic pancreatitis: from diagnosis to intervention](https://pubmed.ncbi.nlm.nih.gov/43141135/)
-`논문` `종설` `진단·조기발견` `지지요법·삶의질` `제약사·규제` · 2026-11-20 · PubMed · Front Gastroenterol (Lausanne) · 중요도 0.68
-
-Pancreatic ductal adenocarcinoma (PDAC) remains one of the most lethal malignancies, with a five-year survival rate of only 12%, while chronic pancreatitis (CP) imposes significant long-term morbidity through pain, ductal obstruction, and exocrine insufficiency. Endoscopic ultrasound (EUS) and its expanding armamentarium of guided interventions have transformed the diagnostic and therapeutic landscape for both conditions.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43141135/) · [DOI](https://doi.org/10.3389/fgstr.2026.1924075) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13835231/) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43141135)</small>
 
 ---
 <a id="pmid-43127391"></a>

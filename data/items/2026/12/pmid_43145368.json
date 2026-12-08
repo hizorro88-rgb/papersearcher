@@ -1,0 +1,63 @@
+{
+ "abstract": "Irreversible electroporation (IRE) efficacy in pancreatic cancer is limited by post-ablation stromal barriers and immune suppression. To address this, we engineered temporally staggered gas-releasing short fiber-microspheres (NOHSM) that spatiotemporally coordinate NO and H2S delivery. NOHSM sensitizes pancreatic cancer to IRE by sequentially dismantling the robust extracellular matrix barrier and reversing post-ablation immunosuppression. Mechanistically, the outer short fibers rapidly release NO in response to the glutathione-rich tumor microenvironment. This NO reacts with IRE-induced reactive oxygen species to form peroxynitrite, which activates matrix metalloproteinases to degrade the rigid stroma. Concurrently, the inner hydrogel microspheres continuously generate H2S via enzymatic catalysis by tumor-overexpressed cystathionine β-synthase, which inhibits STAT3 phosphorylation to reverse the IRE-induced surge in pro-tumorigenic Th17 cell differentiation. Furthermore, NOHSM triggers a robust antitumor immune cascade, promoting dendritic cell maturation, M1 macrophage polarization, and enhanced CD8+ T cell cytotoxicity. In murine orthotopic pancreatic tumor models, local administration of NOHSM following IRE demonstrated potent primary tumor suppression and elicited a systemic abscopal effect that inhibited distant liver and lung metastases. This work establishes NOHSM as an intelligent IRE-responsive platform to overcome stromal and immune barriers in pancreatic cancer ablation therapy.",
+ "authors": [
+  "Jiang Y",
+  "Wu Z",
+  "Xu X",
+  "Liu X",
+  "Shan Q",
+  "Li C",
+  "Ji B",
+  "Yang Z"
+ ],
+ "categories": [
+  "drug",
+  "treatment",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-08",
+ "history": [
+  {
+   "date": "2026-12-08",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43145368",
+ "importance": 0.52,
+ "key_points_ko": [
+  "마우스 췌장암 모델에서 비가역적 전기천공술(IRE)과 NOHSM 병용 치료 시 국소 종양 억제 효과가 확인되었습니다.",
+  "치료 후 전신 원격 효과가 유발되어 원격 간 및 폐 전이 형성이 억제되었습니다.",
+  "NOHSM은 암 기질을 해체하고 수지상세포 성숙, M1 대식세포 재분화, CD8+ T 세포의 세포독성을 촉진했습니다."
+ ],
+ "last_updated": "2026-12-08",
+ "links": {
+  "doi": "10.1186/s12951-026-05077-8",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43145368"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-09-15",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Nanobiotechnology",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43145368/"
+ },
+ "summary_ko": "본 연구는 췌장암 치료 시 비가역적 전기천공술(IRE)의 치료 한계를 극복하기 위해 일산화질소(NO)와 황화수소(H2S)를 순차적으로 방출하는 섬유-마이크로스피어(NOHSM) 플랫폼을 개발했습니다. NOHSM은 췌장암 세포 주변의 빽빽한 세포외 기질 장벽을 파괴하고 시술 후 유발되는 면역억제 환경을 개선했습니다. 마우스 췌장암 모델에서 IRE 시술 후 NOHSM을 국소 투여한 결과, 국소 종양 성장이 크게 억제되었습니다. 또한 원격 간 및 폐 전이까지 억제하는 전신 원격 효과(abscopal effect)가 나타났습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Temporal remodeling of the post-irreversible electroporation stromal-immune barrier in pancreatic cancer via dual-targeted microspheres",
+ "title_ko": "이중 표적 마이크로스피어를 통한 췌장암의 비가역적 전기천공술 후 기질-면역 장벽의 시공간적 재구성",
+ "trial": null,
+ "type": "paper"
+}

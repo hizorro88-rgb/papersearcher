@@ -1,0 +1,62 @@
+{
+ "abstract": "BACKGROUNDS: MetroPancreas criteria were developed to predict futility of up-front surgery in anatomically resectable pancreatic ductal adenocarcinoma (PDAC) but did not account for failure to receive adjuvant treatment.\nMETHODS: Data from all consecutive patients who underwent up-front surgery for PDAC at five high-volume centers between January 2010 and December 2021 were retrospectively analyzed. Failure to receive adjuvant treatment was categorized according to timing after surgery as \"starting failure\" (death or recurrence within 3 months) or \"additional failure\" (death or recurrence between 3 and 6 months). MetroPancreas criteria were enlarged or restricted according to receipt of adjuvant therapy while maintaining the futility threshold below 20%.\nRESULTS: Among 1,426 patients, 159 died or experienced recurrence within 3 months after surgery and were classified as having \"starting failure\". Among the remaining 1,267 patients eligible for adjuvant therapy, 110 experienced \"additional failure\". The enlarged criteria for avoiding futile up-front surgery included tumors < 5.5 cm with CA19-9 < 50 U/mL, < 4.5 cm with CA19-9 < 150 U/mL, < 3.5 cm with CA19-9 < 500 U/mL, or < 3.0 cm with CA19-9 < 1000 U/mL. Conversely, the restricted criteria were included tumors < 3.0 cm with CA19-9 < 50 U/mL, < 2.5 cm with CA19-9 < 150 U/mL, < 2.0 cm with CA19-9 < 500 U/mL, or < 1.0 cm with CA19-9 < 1000 U/mL.\nCONCLUSION: When failure to receive adjuvant treatment is taken into account due to high probability of post-operative impaired patient conditions, the MetroPancreas criteria identifying futile up-front surgery change, being wider in patients who receive adjuvant therapy and narrower in those who do not. Whether a different treatment sequence would be preferable for patients unlikely to receive postoperative treatment cannot be inferred from the present data.",
+ "authors": [
+  "Belfiori G",
+  "Crippa S",
+  "Malleo G",
+  "Langella S",
+  "Ricci C",
+  "Casciani F",
+  "Giuliani T",
+  "Lionetto G"
+ ],
+ "categories": [
+  "surgery",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-08",
+ "history": [
+  {
+   "date": "2026-12-08",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43147516",
+ "importance": 0.77,
+ "key_points_ko": [
+  "선행 수술을 받은 췌장암 환자 1,426명 중 159명이 수술 후 3개월 이내 사망 또는 재발하여 보조항암치료 시작에 실패했습니다.",
+  "보조항암치료 대상 환자 1,267명 중 110명은 수술 후 3~6개월 사이에 추가로 사망하거나 재발했습니다.",
+  "보조항암치료를 받은 환자군에서는 무익한 수술을 피하기 위한 MetroPancreas 기준이 확장되었고, 보조치료를 받지 못한 환자군에서는 기준이 엄격하게 축소되었습니다."
+ ],
+ "last_updated": "2026-12-08",
+ "links": {
+  "doi": "10.1007/s13304-026-02992-1",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43147516"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-07",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Updates Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43147516/"
+ },
+ "summary_ko": "본 연구는 해부학적으로 수술이 가능한 췌관선암(PDAC) 환자에서 선행 수술 후 보조항암치료(adjuvant treatment)를 받지 못하는 상황을 고려해 MetroPancreas 기준을 개정한 연구입니다. 2010년부터 2021년까지 5개 고용량 센터에서 선행 수술을 받은 환자 1,426명의 데이터를 후향적으로 분석했습니다. 수술 후 3개월 이내 사망 또는 재발하여 보조항암치료를 시작하지 못한 환자는 159명이었으며, 이후 3~6개월 사이에 사망 또는 재발한 환자는 110명이었습니다. 연구 결과 보조항암치료 시행 여부에 따라 무익한 수술을 피하기 위한 종양 크기 및 CA19-9 기준이 달라짐을 확인했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Failure to receive adjuvant treatment after up-front resection for anatomically resectable pancreatic cancer: a refinement of the metropancreas criteria",
+ "title_ko": "해부학적 수술 가능 췌장암에서 선행 수술 후 보조항암치료 미실시: MetroPancreas 기준의 개선",
+ "trial": null,
+ "type": "paper"
+}

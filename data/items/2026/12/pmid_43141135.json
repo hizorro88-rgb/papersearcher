@@ -6,6 +6,7 @@
  ],
  "categories": [
   "diagnosis",
+  "treatment",
   "supportive",
   "industry"
  ],
@@ -21,7 +22,11 @@
  ],
  "id": "pmid:43141135",
  "importance": 0.68,
- "key_points_ko": [],
+ "key_points_ko": [
+  "췌관선암의 5년 생존율은 12%에 불과한 치명적인 악성 종양입니다.",
+  "초음파 내시경(EUS)은 췌관선암과 만성 췌장염의 진단 및 치료 영역을 변화시켰습니다.",
+  "이번 고찰에서는 EUS 유도 조직 채취, 절제술, 그리고 췌장염 합병증에 대한 내시경적 접근을 다루었습니다."
+ ],
  "last_updated": "2026-12-07",
  "links": {
   "doi": "10.3389/fgstr.2026.1924075",
@@ -44,11 +49,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43141135/"
  },
- "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) remains one of the most lethal malignancies, with a five-year survival rate of only 12%, while chronic pancreatitis (CP) imposes significant long-term morbidity through pain, ductal obstruction, and exocrine insufficiency. Endoscopic ultrasound (EUS) and its expanding armamentarium of guided interventions have transformed the diagnostic and therapeutic landscape for both conditions.",
- "summary_source": "excerpt",
+ "summary_ko": "이 문헌 고찰은 췌관선암(PDAC)과 만성 췌장염(CP)의 진단 및 치료에서 초음파 내시경(EUS)의 역할과 최신 지견을 종합했습니다. 췌관선암 환자를 위한 EUS 유도 조직 채취, 고주파 절제술(RFA) 등을 포함한 국소 치료 전략을 다룹니다. 또한 만성 췌장염 관련 합병증에 대한 내시경적 접근과 EUS 유도 췌관 배액술(EUS-PDD) 등을 검토했습니다. 본 논문은 확립된 진단 및 배액 적용과 연구 중인 국소 치료를 구분하여 설명합니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Endoscopic ultrasound in pancreatic ductal adenocarcinoma and chronic pancreatitis: from diagnosis to intervention",
- "title_ko": null,
+ "title_ko": "췌관선암 및 만성 췌장염에서의 초음파 내시경: 진단부터 중재술까지",
  "trial": null,
  "type": "paper"
 }

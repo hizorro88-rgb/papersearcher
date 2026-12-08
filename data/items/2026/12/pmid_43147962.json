@@ -1,0 +1,57 @@
+{
+ "abstract": "INTRODUCTION: Signet-ring cells (SRCs) or SRC-like cells are a characteristic cytological feature observed in several malignancies. However, the diagnostic significance of SRC-like cells, including SRCs, in intraductal papillary mucinous neoplasms (IPMNs) remains unclear. Therefore, this study aimed to evaluate the diagnostic significance of SRC-like cells in pancreatic juice cytology (PJC) of patients with IPMN.\nMETHODS: We retrospectively analyzed the prevalence, quantity, and mucus coloration of SRC-like cells in PJC specimens from 63 patients with IPMN, categorized by the histological grade and subtype.\nRESULTS: SRC-like cells were observed in 5.0% (1/20) of low-grade dysplasia, 26.9% (7/26) of high-grade dysplasia (HGD), and 47.1% (8/17) of invasive carcinoma (IC) cases. Based on receiver operating characteristic curve analysis, the presence of ≥30 SRC-like cells (termed the \"SRC pattern\") was identified as the optimal threshold for diagnosing HGD/IC, demonstrating 100% specificity and positive predictive value. Among the 16 patients with SRC-like cells, the histological subtypes were gastric (n = 4) and intestinal (n = 12). Gastric-type IPMN cases showed <30 SRC-like cells with yellow to orange mucus, whereas intestinal-type IPMN cases showed ≥30 SRC-like cells with clear to pink mucus.\nCONCLUSIONS: SRC pattern, defined as the presence of ≥30 SRC-like cells in PJC, may be a supportive cytological finding for diagnosing IPMN with HGD/IC, particularly the intestinal subtype. Furthermore, the mucus coloration of SRC-like cells might reflect subtype-related morphological tendencies.",
+ "authors": [
+  "Obara Y",
+  "Tajika Y",
+  "Orita M",
+  "Ikeda K",
+  "Hashimoto A",
+  "Hagiwara A",
+  "Yoshida Y",
+  "Fujioka M"
+ ],
+ "categories": [
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-08",
+ "history": [
+  {
+   "date": "2026-12-08",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43147962",
+ "importance": 0.69,
+ "key_points_ko": [],
+ "last_updated": "2026-12-08",
+ "links": {
+  "doi": "10.1159/000551473",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43147962"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-02",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Acta Cytol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43147962/"
+ },
+ "summary_ko": "INTRODUCTION: Signet-ring cells (SRCs) or SRC-like cells are a characteristic cytological feature observed in several malignancies. However, the diagnostic significance of SRC-like cells, including SRCs, in intraductal papillary mucinous neoplasms (IPMNs) remains unclear.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Signet-Ring Cell Pattern in Pancreatic Juice Cytology Indicates Intestinal-Type Intraductal Papillary Mucinous Neoplasm with High-Grade Dysplasia or Invasive Carcinoma",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

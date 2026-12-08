@@ -6,11 +6,12 @@
   "Chen Y"
  ],
  "categories": [
-  "drug",
-  "diagnosis"
+  "basic",
+  "diagnosis",
+  "drug"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "preclinical",
  "first_seen": "2026-12-07",
  "history": [
   {
@@ -20,8 +21,13 @@
   }
  ],
  "id": "pmid:43141131",
- "importance": 0.6,
- "key_points_ko": [],
+ "importance": 0.54,
+ "key_points_ko": [
+  "총 185개의 종양 침윤 조절 T세포 관련 당대사 유전자(TRGMG)를 식별했습니다.",
+  "서포트 벡터 머신 재귀 특성 제거(SVM-RFE) 알고리즘이 C-index 0.75로 가장 높은 성능을 보였습니다.",
+  "저위험군은 고위험군에 비해 전체 생존율이 크게 증가했습니다.",
+  "예측된 면역치료 반응률은 그룹 간에 차이를 보였습니다 (76.4% 대 52.8%, P=0.002)."
+ ],
  "last_updated": "2026-12-07",
  "links": {
   "doi": "10.21037/tcr-2026-2056",
@@ -43,11 +49,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43141131/"
  },
- "summary_ko": "BACKGROUND: Pancreatic cancer is a lethal malignancy characterized by aggressive behaviour and a dismal prognosis. Emerging evidence underscores the critical role of glucose metabolism in regulating the function of tumour-infiltrating regulatory T-cells (Tregs) within the tumour microenvironment, a key mechanism contributing to the immunosuppressive phenotype of pancreatic cancer.",
- "summary_source": "excerpt",
+ "summary_ko": "이 연구는 췌장암의 면역 억제 미세환경과 관련된 조절 T세포(Treg)의 당대사 유전자(TRGMG)를 체계적으로 분석하기 위해 기계학습 접근법을 적용했습니다. 연구진은 가중 gene coexpression network analysis와 여러 기계학습 알고리즘을 활용하여 예후 예측 위험 점수 시그니처를 개발했습니다. 분석 결과, SVM-RFE 알고리즘이 가장 높은 C-index(0.75)를 보였으며, 저위험군이 고위험군에 비해 전체 생존율이 유의하게 높았습니다. 또한 PSAP 유전자가 췌장암 조직에서 과발현되며 세포 증식, 생존, 침윤, 이동을 촉진함을 실험적으로 확인했습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Identification of tumour-infiltrating regulatory T-cell (Treg)-related glucose metabolism genes in pancreatic carcinoma and construction of a novel machine learning-based survival predictive signature",
- "title_ko": null,
+ "title_ko": "췌장암에서 종양 침윤 조절 T세포 관련 당대사 유전자 규명 및 기계학습 기반 생존 예측 모델 구축",
  "trial": null,
  "type": "paper"
 }

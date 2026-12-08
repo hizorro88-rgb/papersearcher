@@ -1,0 +1,63 @@
+{
+ "abstract": "INTRODUCTION: Activating KRAS mutations occur in >90% of pancreatic ductal adenocarcinomas (PDAC), establishing this oncogene as a central driver of tumorigenesis and an attractive therapeutic target. KRAS dependence is not pharmacologically uniform as allele biochemistry, nucleotide state, wild-type RAS crosstalk, tumor context, and adaptive resistance all influence the therapeutic index of direct RAS targeting. After decades of unsuccessful efforts, advances in structural biology and drug development have transformed KRAS from an 'undruggable' target into a clinically actionable vulnerability.\nAREAS COVERED: We review and compare allele-specific KRAS inhibitors, GTP-state RAS(ON) inhibitors, broad RAS targeting, KRAS degradation, and KRAS-directed immunotherapy. A structured narrative search of PubMed/MEDLINE, primary publisher records, regulatory sources, and trial registries was conducted. We integrate efficacy, safety, delivery, resistance, tumor microenvironment, ctDNA, and treatment timing, while explicitly separating randomized, early clinical, and preclinical evidence.\nEXPERT OPINION: KRAS is no longer 'undruggable' in PDAC. Recent clinical advances underscore the therapeutic potential of targeting KRAS. The next phase should move beyond genotype matching toward dynamic management of RAS network dependence. Therapeutic choice should integrate allele-specific signaling topology, breadth of RAS engagement, exposure and tolerability, and molecular evolution under treatment. Resistance-informed combinations and earlier intervention are promising but require prospective validation.",
+ "authors": [
+  "Tan R",
+  "Bauden M",
+  "Awwad A",
+  "Shukeir M",
+  "Chen J",
+  "Andersson R",
+  "Ansari D"
+ ],
+ "categories": [
+  "drug",
+  "treatment",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-08",
+ "history": [
+  {
+   "date": "2026-12-08",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43149502",
+ "importance": 0.69,
+ "key_points_ko": [
+  "췌관선암 환자의 90% 이상에서 KRAS 암유전자 변이가 발견됩니다.",
+  "변이 아형 특이적 억제제, 활성형 RAS(ON) 억제제, 표적 분해제 등 다양한 신약 치료법이 연구되고 있습니다.",
+  "향후 치료는 단일 유전자 검사를 넘어 동적 내성 기전 대응과 병용 요법 개발에 집중될 것입니다."
+ ],
+ "last_updated": "2026-12-08",
+ "links": {
+  "doi": "10.1080/17474124.2026.2775579",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43149502"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-07",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Expert Rev Gastroenterol Hepatol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43149502/"
+ },
+ "summary_ko": "췌관선암(PDAC) 환자의 90% 이상에서 KRAS 유전자 변이가 관찰되며 주요 암 발생 원인으로 작용합니다. 수십 년간 약물 개발이 어려웠으나 최근 구조 생물학의 발전으로 알렐 특이적 KRAS 억제제 및 활성화 상태 RAS(ON) 억제제 등이 임상에 도입되었습니다. 본 검토 논문은 KRAS 표적 치료제의 효능, 안전성, 내성 기전 및 면역치료와의 연계 가능성을 종합적으로 분석했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Direct KRAS targeting in pancreatic ductal adenocarcinoma: from undruggable oncogene to clinically validated target",
+ "title_ko": "췌관선암에서 KRAS 직접 표적 치료: 표적 불가 유전자에서 임상적으로 검증된 표적으로의 전환",
+ "trial": null,
+ "type": "paper"
+}

@@ -25,8 +25,23 @@ search:
 | [국소 진행성 절제 불능 췌장암에서 선행화학요법 후 수술적 절제 결과를 평가하는 임상시험](../trials/NCT06132087.md) | 해당 없음 | 진행 중(모집 종료) | - |
 | [췌장 수술 전 사전 재활(Prehabilitation) 임상시험](../trials/NCT06069297.md) | 해당 없음 | 진행 중(모집 종료) | - |
 
-## 타임라인 (20)
+## 타임라인 (21)
 
+<a id="pmid-43147507"></a>
+#### [췌장 신경내분비종양을 모방하며 완만한 경과를 보인 SMARCB1 결핍 췌장 선암종: 내시경 초음파 하 조직 검사 시 진단적 고려사항](https://pubmed.ncbi.nlm.nih.gov/43147507/)
+<small>An indolent SMARCB1-deficient pancreatic adenocarcinoma mimicking pancreatic neuroendocrine tumor: diagnostic considerations in endoscopic ultrasound-guided tissue acquisition</small>
+
+`논문` `증례` `진단·조기발견` `기초연구` `제약사·규제` · 2026-12-07 · PubMed · Clin J Gastroenterol · 중요도 0.64
+
+췌장 신경내분비종양(pNEN)으로 오인되었으나 완만한 경과를 보인 SMARCB1 결핍 췌장 선암종 환자 사례 보고입니다. 83세 남성 환자가 췌장 미부 절제술을 통해 25mm 크기의 SMARCB1 결핍 췌장 선암종으로 최종 진단받았습니다. 환자는 수술 후 보조 항암 치료를 받지 않았으나, 4년 뒤 발생한 간 전이가 전신 치료 없이 추가로 4년 동안 안정적인 상태를 유지했습니다. 수술 전 시행한 내시경 초음파 하 조직 검사(EUS-TA) 표본 소급 분석에서도 SMARCB1 발현 손실이 확인되어 수술 전 사전 진단 가능성을 보여주었습니다.
+
+- 83세 환자의 25mm 크기 췌장 미부 종양에서 SMARCB1/INI1 발현 완전 손실 및 KRAS 변이 음성을 확인했습니다.
+- 수술 후 보조 항암 치료를 받지 않았으며, 4년 후 간 전이가 발생한 뒤 전신 치료 없이 추가로 4년간 병세가 안정적으로 유지되었습니다.
+- 수술 전 시행한 내시경 초음파 하 조직 검사(EUS-TA) 생검 표본 분석을 통해서도 SMARCB1 결핍을 사전에 확인할 수 있음을 관찰했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43147507/) · [DOI](https://doi.org/10.1007/s12328-026-02501-2) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43147507)</small>
+
+---
 <a id="pmid-43040170"></a>
 #### [국소 진행성 췌장암 수술 시 장간막문맥 단락술: 종양혈관 췌장 수술을 위한 표준화된 접근법의 결과](https://pubmed.ncbi.nlm.nih.gov/43040170/)
 <small>Mesentericoportal Venous Shunting in Surgery for Locally Advanced Pancreatic Tumors: Results of a Standardized Approach for Oncovascular Pancreatic Surgery</small>

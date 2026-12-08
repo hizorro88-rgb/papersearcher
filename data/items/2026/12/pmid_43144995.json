@@ -1,0 +1,58 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) readily develops chemoresistance, driven by cancer stem cell (CSC) programs and a dense fibrotic stroma. Through integrative analysis of cancer stemness- and gemcitabine (GEM) resistance-related transcriptomic datasets, we identified the actin-crosslinking scaffold protein filamin C (FLNC) as a key regulator of CSC maintenance and cancer-associated fibroblast (CAF) enrichment in PDAC. FLNC was highly expressed in PDAC, predicted poor prognosis, and correlated positively with stemness markers. FLNC knockdown reduced the CD133+ CSC population, inhibited tumoursphere and colony formation, and enhanced GEM sensitivity. Mechanistically, FLNC sustains nuclear YAP activity, driving its selective binding to TEAD3, which directly transactivates the stemness marker CD133 and the secreted glycoprotein MFGE8. Secreted MFGE8 engages integrins αVβ3 and αVβ5 on fibroblasts, activating JAK/STAT3 signalling and inducing myofibroblastic CAF accumulation. Structure-based drug screening identified the FDA-approved compound rifabutin, which stabilized FLNC protein in PDAC cells and, in combination with gemcitabine, markedly suppressed tumour growth in orthotopic models. These findings establish FLNC as a therapeutic target linking tumour stemness to stromal remodelling, providing a new strategy to reverse GEM resistance in PDAC.",
+ "authors": [
+  "Wang F",
+  "Yang X",
+  "Yan C",
+  "Sun T",
+  "Wei Y",
+  "Mei Y",
+  "Tu W",
+  "Wu Y"
+ ],
+ "categories": [
+  "drug",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-08",
+ "history": [
+  {
+   "date": "2026-12-08",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43144995",
+ "importance": 0.7,
+ "key_points_ko": [],
+ "last_updated": "2026-12-08",
+ "links": {
+  "doi": "10.1002/advs.79169",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43144995"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-06",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Adv Sci (Weinh)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43144995/"
+ },
+ "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) readily develops chemoresistance, driven by cancer stem cell (CSC) programs and a dense fibrotic stroma. Through integrative analysis of cancer stemness- and gemcitabine (GEM) resistance-related transcriptomic datasets, we identified the actin-crosslinking scaffold protein filamin C (FLNC) as a key regulator of CSC maintenance and cancer-associated fibroblast (CAF) enrichment in PDAC.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Filamin C Drives Cancer Stemness and Gemcitabine Resistance via the YAP-TEAD3-MFGE8 Axis in Pancreatic Cancer",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

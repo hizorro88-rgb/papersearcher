@@ -1,0 +1,52 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is among the most lethal malignancies and is driven predominantly by KRAS mutations. PDAC harbours substantial heterogeneity among KRAS mutants, with recurrent G12, G13 and Q61 variants producing distinct molecular profiles and clinical phenotypes. This distinction is particularly evident for KRAS G12R, which exhibits attenuated PI3K-AKT and RAF-MEK-ERK signalling. Accumulating evidence demonstrates that KRAS mutations represent distinct oncogenic states that drive divergent biological phenotypes and clinical outcomes rather than interchangeable genetic alterations. However, whether distinct KRAS variants establish distinct epigenomic landscapes remains poorly understood. Epigenomic regulators are dynamic and signalling-sensitive enzymes that are directly or indirectly regulated by oncogenic pathways. Here, we critically review the literature, examining KRAS variants represented across models and epigenomic studies. We highlight a strong bias towards KRAS G12D, with G12R particularly underrepresented. By integrating established links between epigenomic regulators and KRAS downstream pathways, we extrapolate how divergent signalling may drive mutation-specific epigenomic landscapes. Supporting this framework, TCGA-PAAD methylation and transcriptomic analyses identified distinct promoter methylation profiles and mutation-associated differences in epigenomic regulators across G12D, G12V and G12R tumours. Together, these findings highlight KRAS mutational heterogeneity as a potential determinant of the PDAC epigenomic landscape with implications for genotype-informed therapeutic development.",
+ "authors": [
+  "Pollin G",
+  "Oakey RJ"
+ ],
+ "categories": [
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-08",
+ "history": [
+  {
+   "date": "2026-12-08",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43147430",
+ "importance": 0.71,
+ "key_points_ko": [],
+ "last_updated": "2026-12-08",
+ "links": {
+  "doi": "10.1007/s10555-026-10404-4",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43147430"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-07",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Metastasis Rev",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43147430/"
+ },
+ "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) is among the most lethal malignancies and is driven predominantly by KRAS mutations. PDAC harbours substantial heterogeneity among KRAS mutants, with recurrent G12, G13 and Q61 variants producing distinct molecular profiles and clinical phenotypes.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "KRAS mutation heterogeneity and the epigenomic landscape of pancreatic ductal adenocarcinoma",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

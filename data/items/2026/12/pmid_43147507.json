@@ -1,0 +1,65 @@
+{
+ "abstract": "SMARCB1-deficient pancreatic carcinomas are rare aggressive neoplasms typically associated with undifferentiated and rhabdoid morphology. Recently, a small number of morphologically differentiated cases with relatively indolent clinical courses have been reported. An 83-year-old man was incidentally found to have a pancreatic tail tumor. Contrast-enhanced computed tomography demonstrated a hypervascular mass, and magnetic resonance imaging suggested pancreatic neuroendocrine tumor. Endoscopic ultrasound-guided tissue acquisition revealed adenocarcinoma without neuroendocrine differentiation. Distal pancreatectomy revealed a 25-mm solid tumor composed of tubular to nested cuboidal epithelial cells with papillary thyroid carcinoma-like nuclei and scant mucin, lacking undifferentiated and rhabdoid morphology. Focal tertiary lymphoid structures were observed. Immunohistochemistry showed CK7 negativity and complete loss of SMARCB1/INI1 expression, with retained SMARCA4 expression. No KRAS mutation was identified. The final diagnosis was SMARCB1-deficient pancreatic adenocarcinoma (pT3N0M0, Stage IIA). The patient declined adjuvant therapy. Liver metastasis developed four years later but remained stable for another four years without systemic treatment. Retrospective analysis demonstrated that the preoperative endoscopic ultrasound-guided tissue acquisition specimen also showed complete loss of SMARCB1 expression and CK7 negativity, indicating that this rare tumor could potentially be recognized before surgery in carefully selected cases. Although the current clinical significance of preoperative identification of SMARCB1 deficiency remains primarily diagnostic rather than therapeutic, recognition of this rare entity may facilitate accurate clinicopathologic classification and encourage recognition of comparable cases, thereby improving our understanding of the clinicopathologic spectrum of SMARCB1-deficient pancreatic neoplasms.",
+ "authors": [
+  "Kita E",
+  "Ohike N",
+  "Norose T",
+  "Takeuchi Y",
+  "Sudo K",
+  "Nakamura K",
+  "Araki A",
+  "Arimitsu H"
+ ],
+ "categories": [
+  "diagnosis",
+  "basic",
+  "industry"
+ ],
+ "entities": [
+  "distal-pancreatectomy"
+ ],
+ "evidence": "case",
+ "first_seen": "2026-12-08",
+ "history": [
+  {
+   "date": "2026-12-08",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43147507",
+ "importance": 0.64,
+ "key_points_ko": [
+  "83세 환자의 25mm 크기 췌장 미부 종양에서 SMARCB1/INI1 발현 완전 손실 및 KRAS 변이 음성을 확인했습니다.",
+  "수술 후 보조 항암 치료를 받지 않았으며, 4년 후 간 전이가 발생한 뒤 전신 치료 없이 추가로 4년간 병세가 안정적으로 유지되었습니다.",
+  "수술 전 시행한 내시경 초음파 하 조직 검사(EUS-TA) 생검 표본 분석을 통해서도 SMARCB1 결핍을 사전에 확인할 수 있음을 관찰했습니다."
+ ],
+ "last_updated": "2026-12-08",
+ "links": {
+  "doi": "10.1007/s12328-026-02501-2",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43147507"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-07",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Clin J Gastroenterol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43147507/"
+ },
+ "summary_ko": "췌장 신경내분비종양(pNEN)으로 오인되었으나 완만한 경과를 보인 SMARCB1 결핍 췌장 선암종 환자 사례 보고입니다. 83세 남성 환자가 췌장 미부 절제술을 통해 25mm 크기의 SMARCB1 결핍 췌장 선암종으로 최종 진단받았습니다. 환자는 수술 후 보조 항암 치료를 받지 않았으나, 4년 뒤 발생한 간 전이가 전신 치료 없이 추가로 4년 동안 안정적인 상태를 유지했습니다. 수술 전 시행한 내시경 초음파 하 조직 검사(EUS-TA) 표본 소급 분석에서도 SMARCB1 발현 손실이 확인되어 수술 전 사전 진단 가능성을 보여주었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "An indolent SMARCB1-deficient pancreatic adenocarcinoma mimicking pancreatic neuroendocrine tumor: diagnostic considerations in endoscopic ultrasound-guided tissue acquisition",
+ "title_ko": "췌장 신경내분비종양을 모방하며 완만한 경과를 보인 SMARCB1 결핍 췌장 선암종: 내시경 초음파 하 조직 검사 시 진단적 고려사항",
+ "trial": null,
+ "type": "paper"
+}

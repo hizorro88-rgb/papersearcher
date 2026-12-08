@@ -7,9 +7,9 @@
   "Reames BN"
  ],
  "categories": [
+  "surgery",
   "treatment",
-  "diagnosis",
-  "surgery"
+  "diagnosis"
  ],
  "entities": [],
  "evidence": "observational",
@@ -23,7 +23,11 @@
  ],
  "id": "pmid:43142724",
  "importance": 0.73,
- "key_points_ko": [],
+ "key_points_ko": [
+  "총 28,522명의 환자 중 6,987명(24.5%)이 선행치료를 받았으며, 선행치료 비율은 2006년 6.1%에서 2020년 45.9%로 증가했습니다.",
+  "전체 환자의 중앙 전체 생존기간(overall survival)은 24.3개월이었으며, 5년 전체 생존율은 22.9%였습니다.",
+  "병리학적 완전 관해(ypT0N0, 신규 병기 IA)를 달성한 환자의 중앙 전체 생존기간은 109.5개월로, 기존 AJCC 8판 병기 IA 환자의 43개월에 비해 높았습니다."
+ ],
  "last_updated": "2026-12-07",
  "links": {
   "doi": "10.1097/XCS.0000000000002322",
@@ -45,11 +49,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43142724/"
  },
- "summary_ko": "BACKGROUND: The AJCC 8th edition staging system for pancreatic ductal adenocarcinoma was developed from patients undergoing upfront resection and does not account for neoadjuvant therapy. We sought to externally validate a recently proposed staging system incorporating therapy sequence in a national cohort.",
- "summary_source": "excerpt",
+ "summary_ko": "미국 암 데이터베이스(National Cancer Database)를 활용하여 수술을 받은 비전이성 췌관선암(pancreatic ductal adenocarcinoma) 환자 28,522명을 대상으로 후향적 코호트 연구를 진행했습니다. 연구진은 선행치료(neoadjuvant therapy) 순서를 반영한 새로운 병기 시스템이 기존의 AJCC 8판 병기보다 예후를 더 정확하게 예측하는지 검증했습니다. 분석 결과, 치료 순서를 반영한 새로운 병기 시스템은 모든 병기에서 겹치지 않는 생존 곡선과 향상된 예후 층화 능력을 보였습니다. 병리학적 완전 관해(pathologic complete response)에 도달한 환자들의 중앙 전체 생존기간은 109.5개월이었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Prognostic Implications of Treatment Sequence in Pathologic Staging for Pancreatic Ductal Adenocarcinoma: A National Cancer Database Validation of a Novel Staging System",
- "title_ko": null,
+ "title_ko": "췌관선암 병리 병기에서 치료 순서가 예후에 미치는 영향: 새로운 병기 시스템의 미국 암 데이터베이스(NCDB) 검증",
  "trial": null,
  "type": "paper"
 }

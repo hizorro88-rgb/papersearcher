@@ -7,8 +7,10 @@
   "Zhou B"
  ],
  "categories": [
-  "drug",
-  "surgery"
+  "diagnosis",
+  "treatment",
+  "basic",
+  "drug"
  ],
  "entities": [],
  "evidence": "observational",
@@ -22,7 +24,12 @@
  ],
  "id": "pmid:43140409",
  "importance": 0.66,
- "key_points_ko": [],
+ "key_points_ko": [
+  "면역-염증 인자 1이 교차 오믹스 분산의 66.6%를 설명했으며, MITS와 강한 상관관계(Spearman ρ = 0.97)를 보였습니다.",
+  "수술 후 MITS는 평균 -0.19에서 -0.66 표준편차 단위로 감소했으나 재발 환자에서는 반등했습니다.",
+  "기존 지표에 MITS를 추가하자 24개월 재발-사망 예측 AUC가 발견 코호트에서 0.85, 검증 코호트에서 0.85로 향상되었습니다.",
+  "면역관문억제제 치료 중 반응을 보인 환자는 6주 차에 MITS가 감소했으며, 이를 포함한 검증 AUC는 0.97에 달했습니다."
+ ],
  "last_updated": "2026-12-07",
  "links": {
   "doi": "10.3389/fimmu.2026.1990906",
@@ -44,11 +51,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43140409/"
  },
- "summary_ko": "BACKGROUND: Immune-inflammatory states in pancreatic ductal adenocarcinoma (PDAC) evolve across surgery, recurrence, systemic therapy, response, and progression, whereas most circulating biomarkers are measured at one time point. METHODS: This retrospective analysis of prospectively banked biospecimens included a discovery cohort of 240 patients treated from 2018 to 2020 and a temporally independent validation cohort of 160 patients treated from 2021 to 2022 at The Affiliated Huaian No.1 People'…",
- "summary_source": "excerpt",
+ "summary_ko": "이 연구는 췌장관선암(PDAC) 환자 400명(발견 코호트 240명, 검증 코호트 160명)을 대상으로 수술 전후 및 면역관문억제제(ICI) 치료 전후의 혈액 다중오믹스 변화를 분석했습니다. 연구진은 5가지 특징으로 구성된 다중오믹스 면역 궤적 점수(MITS)를 개발하여 수술 후 재발 예측력과 ICI 치료 반응을 평가했습니다. MITS를 기존 임상 지표에 추가했을 때 24개월 재발 또는 사망 예측의 곡선 아래 면적(AUC)이 발견 코호트에서 0.72에서 0.85로, 검증 코호트에서 0.68에서 0.85로 향상되었습니다. 면역관문억제제(ICI) 치료 중 객관적 반응을 보인 환자들은 MITS의 초기 감소를 나타냈으며, 치료 6주 차 변화를 추가했을 때 검증 AUC가 0.97로 증가했습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Longitudinal blood multi-omics identifies immune-inflammatory trajectories associated with recurrence and response during immune checkpoint inhibitor-containing therapy in pancreatic ductal adenocarcinoma",
- "title_ko": null,
+ "title_ko": "종단 혈액 다중오믹스를 통한 췌장암의 면역관문억제제 치료 중 재발 및 반응 관련 면역-염증 궤적 규명",
  "trial": null,
  "type": "paper"
 }

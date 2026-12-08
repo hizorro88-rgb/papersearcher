@@ -1,0 +1,58 @@
+{
+ "abstract": "BACKGROUND: Serum CA19-9 and pathologic response are established biomarkers in pancreatic cancer. However, the prognostic value of discordant findings is poorly understood. This study aims to investigate the clinical implications of discordant biomarker results and impact on therapeutic decision-making.\nMETHODS: Resected pancreatic cancer patients between 2014 and 2025 were reviewed from our institutional database. College of American Pathologists (CAP) scores of 0 or 3 were included. Preoperative CA19-9 levels were grouped as normal or elevated. Patients were stratified based on concordance/discordance between these biomarkers.\nRESULTS: Of the 308 patients identified, there were 40 (13.0%) CAP 0 patients and 268 (87.0%) CAP 3 patients. For CAP 0 patients, median overall survival (OS) was favorable regardless of normal vs. elevated CA19-9 level (95 months vs. 60 months; P=0.91). Among the CAP 3 cohort, median OS was greater in those with normal CA19-9 (31 vs. 21 months; P=0.008). We assessed for an association between change in adjuvant chemotherapy for CAP 3 patients with elevated CA19-9, identifying improved median OS in patients that underwent a change in chemotherapy regimen compared to no change or no additional treatment (33 vs. 24 vs. 15 months; P<0.001).\nCONCLUSION: Whereas long-term survival was common in patients with complete pathological response, regardless of CA19-9 levels, discordant (normal) CA19-9 level in patients with absent pathologic responses was associated with improved median OS compared to those with elevated CA19-9. For CAP 3 patients with elevated CA19-9, our data suggests a survival benefit with adjuvant chemotherapy, particularly in those who switch regimens.",
+ "authors": [
+  "Patel SD",
+  "Nguyen V",
+  "McPhaul T",
+  "Cameron JL",
+  "Molin MD",
+  "Shubert CR",
+  "Burkhart RA",
+  "Lafaro KJ"
+ ],
+ "categories": [
+  "treatment",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-08",
+ "history": [
+  {
+   "date": "2026-12-08",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43148891",
+ "importance": 0.64,
+ "key_points_ko": [],
+ "last_updated": "2026-12-08",
+ "links": {
+  "doi": "10.1016/j.gassur.2026.102675",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43148891"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-07",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Gastrointest Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43148891/"
+ },
+ "summary_ko": "BACKGROUND: Serum CA19-9 and pathologic response are established biomarkers in pancreatic cancer. However, the prognostic value of discordant findings is poorly understood.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Concordance and Discordance Between CA19-9 and Pathologic Response in Pancreatic Cancer: Chemotherapy Regimen Matters",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}
