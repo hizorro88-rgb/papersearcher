@@ -1,0 +1,63 @@
+{
+ "abstract": "BACKGROUND: Endoplasmic reticulum oxidoreductase 1-like (ERO1L) plays an important role in oxidative protein folding and cellular adaptation to endoplasmic reticulum stress. Although increased ERO1L expression has been reported in various carcinomas, its clinicopathologic significance in pancreatic ductal adenocarcinoma (PDAC) remains incompletely characterized.\nMETHODS: We evaluated ERO1L expression in PDACs and analyzed its association with clinicopathologic features and survival. A tissue microarray constructed for 186 resected PDACs was used to assess ERO1L expression levels by immunohistochemistry (IHC). Cytoplasmic staining was semi-quantitatively graded using an H-score. A distinctive prominent perinuclear rim-like immunoreactivity (PPRI) pattern, defined as strong perinuclear rim-like positivity in >10% of tumor cells, was also evaluated. Kaplan-Meier methods and Cox proportional-hazard models were performed to estimate overall survival (OS) and recurrence-free survival (RFS).\nRESULTS: Overall ERO1L expression was low in 18.3%, medium in 48.4%, and high in 33.3% of cases. PPRI was present in 59% of PDACs and strongly associated with high ERO1L expression. Multivariable analysis revealed that PPRI (HR: 2.51; 95% CI: 1.52-4.17) and N stage (N2 vs N0: HR: 2.60; 95% CI: 1.46-4.64) were independent risk factors for OS. PPRI was also associated with worse RFS (HR: 2.76; 95% CI: 1.47-5.16). PPRI remained significantly associated with worse OS in both neoadjuvant-naïve and neoadjuvant-treated subgroups. The Cancer Genome Atlas (TCGA) data further supported associations of high ERO1L mRNA expression with shorter OS and higher tumor grade.\nCONCLUSION: ERO1L expression, particularly PPRI, is associated with aggressive clinicopathologic features and poor prognosis and may serve as a useful IHC-based biomarker in PDAC.",
+ "authors": [
+  "Lee G",
+  "McLeod MC",
+  "Rose JB",
+  "Al Diffalha S",
+  "Ghandour F",
+  "Dhall D",
+  "Varambally S",
+  "Manne U"
+ ],
+ "categories": [
+  "basic",
+  "diagnosis",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-09",
+ "history": [
+  {
+   "date": "2026-12-09",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43150993",
+ "importance": 0.72,
+ "key_points_ko": [
+  "수술로 절제된 췌장암 환자 186명 중 주위핵 테두리 모양 면역반응(PPRI)을 보인 환자는 전체 생존기간(OS 위험비: 2.51)과 무재발 생존기간(RFS 위험비: 2.76)이 모두 크게 단축되었습니다.",
+  "조직 면역조직화학 염색에서 ERO1L 단백질 발현 수준은 저발현 18.3%, 중등도 48.4%, 고발현 33.3%로 나타났습니다.",
+  "암 유전체 지도(TCGA) 데이터 분석에서도 높은 ERO1L mRNA 발현이 짧은 전체 생존기간 및 높은 병리적 병기와 연관됨을 확인했습니다."
+ ],
+ "last_updated": "2026-12-09",
+ "links": {
+  "doi": "10.3389/fonc.2026.1994854",
+  "nct": [],
+  "pmcid": "PMC13841424",
+  "pmid": "43150993"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-23",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43150993/"
+ },
+ "summary_ko": "본 연구는 췌관선암(PDAC) 환자에서 소포체 산화환원효소 1 유사체(ERO1L) 발현과 임상병리적 특징 및 예후의 연관성을 평가했습니다. 수술로 절제된 췌장암 환자 186명의 조직을 분석한 결과, 특징적인 주위핵 테두리 모양 면역반응(PPRI) 패턴이 높은 ERO1L 발현과 밀접하게 연관되어 있었습니다. 다변량 분석에서 PPRI 관찰군은 전체 생존기간(OS)과 무재발 생존기간(RFS)이 유의하게 짧은 독립적 위험 요인으로 확인되었습니다. 결론적으로 ERO1L 발현 및 PPRI 패턴은 췌장암 환자의 예후를 예측하는 면역조직화학 바이오마커로 활용될 수 있습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "ERO1L expression in pancreatic ductal adenocarcinoma is associated with aggressive clinicopathologic features and poor prognosis",
+ "title_ko": "췌관선암에서 ERO1L 발현과 공격적인 임상병리적 특성 및 불량한 예후의 연관성",
+ "trial": null,
+ "type": "paper"
+}

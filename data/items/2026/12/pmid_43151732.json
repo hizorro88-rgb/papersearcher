@@ -1,0 +1,63 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) remains poorly responsive to current therapies, and the efficacy of CAR-T cells in this disease is limited by rapid dysfunction within the tumor microenvironment. Here, we identify the B7H7-KIR3DL3 axis as an inhibitory pathway that restrains CAR-T activity in PDAC models. B7H7 expression on pancreatic cancer cells impaired CAR-T-mediated cytotoxicity, whereas KIR3DL3 was induced after CAR-T cell activation. To disrupt this pathway, we engineered CAR-T cells co-expressing a short hairpin RNA targeting KIR3DL3. KIR3DL3-silenced CAR-T cells are associated with reduced exhaustion, improved proliferation, enhanced cytokine secretion, and stronger cytotoxicity under chronic antigen exposure, together with preservation of a central memory-like phenotype. These effects were reproduced in both NKG2D- and mesothelin-directed CAR formats. Mechanistically, KIR3DL3 silencing reinforced IL-2/STAT5-associated transcriptional programs and consisted with restored ERK, AKT, and NF-κB signaling. In xenograft models of B7H7-positive pancreatic cancer, KIR3DL3-silenced CAR-T cells exhibited improved persistence and superior antitumor efficacy. These findings identify KIR3DL3 as a targetable checkpoint limiting CAR-T function in PDAC and support KIR3DL3 silencing as a potential strategy for next-generation CAR-T engineering in solid tumors.",
+ "authors": [
+  "Salisu MD",
+  "Saliu MA",
+  "Liu X",
+  "Xiao A",
+  "Xu Y",
+  "Suleiman RB",
+  "Liang W",
+  "Adeshakin AO"
+ ],
+ "categories": [
+  "drug",
+  "treatment",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-09",
+ "history": [
+  {
+   "date": "2026-12-09",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43151732",
+ "importance": 0.59,
+ "key_points_ko": [
+  "췌장암 세포의 B7H7과 CAR-T 세포의 KIR3DL3 결합이 CAR-T 세포의 세포독성을 저해하는 면역 관문 경로임을 발견했습니다.",
+  "KIR3DL3 발현을 억제한 CAR-T 세포는 만성 항원 노출 환경에서도 소진이 줄어들고 세포 증식 및 염증성 사이토카인 분비 능력이 향상되었습니다.",
+  "B7H7 양성 췌장암 마우스 모델에서 KIR3DL3 억제 CAR-T 세포는 생체 내 지속성이 개선되고 종양 억제 효과가 크게 향상되었습니다."
+ ],
+ "last_updated": "2026-12-09",
+ "links": {
+  "doi": "10.1016/j.omton.2026.201397",
+  "nct": [],
+  "pmcid": "PMC13843349",
+  "pmid": "43151732"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-18",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Mol Ther Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43151732/"
+ },
+ "summary_ko": "췌장암 모델에서 B7H7과 KIR3DL3의 결합 경로가 키메라 항원 수용체 T세포(CAR-T)의 기능을 저해하는 원인임을 확인했습니다. 연구진은 short hairpin RNA(shRNA)를 이용해 KIR3DL3 유전자 발현을 억제한 개량형 CAR-T 세포를 제작했습니다. 이 개량된 CAR-T 세포는 췌장암 동물이식 모델에서 면역 세포 소진이 감소하고 세포독성 및 장기 지속성이 강화되어 우수한 항암 효과를 보였습니다. 본 연구는 췌장암 등 고형암에 대한 차세대 CAR-T 치료 전략으로 KIR3DL3 억제의 가능성을 제시합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "KIR3DL3 silencing relieves B7H7-mediated suppression and enhances CAR-T cell therapy in pancreatic cancer",
+ "title_ko": "KIR3DL3 억제를 통한 B7H7 매개 면역 억제 완화 및 췌장암 CAR-T 세포 치료 효과 향상",
+ "trial": null,
+ "type": "paper"
+}

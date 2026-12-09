@@ -5,6 +5,7 @@
   "Oakey RJ"
  ],
  "categories": [
+  "basic",
   "drug"
  ],
  "entities": [],
@@ -19,7 +20,11 @@
  ],
  "id": "pmid:43147430",
  "importance": 0.71,
- "key_points_ko": [],
+ "key_points_ko": [
+  "KRAS 변이는 상호 교환 가능한 유전적 변화가 아니라 서로 다른 생물학적 표현형과 임상적 결과를 유발하는 별개의 종양원성 상태를 나타냅니다.",
+  "KRAS G12R 변이는 PI3K-AKT 및 RAF-MEK-ERK 신호 전달이 약화되는 특징을 보입니다.",
+  "TCGA-PAAD 메틸화 및 전사체 분석 결과, G12D, G12V, G12R 종양 간에 뚜렷한 프로모터 메틸화 프로파일과 후성유전체 조절인자 차이가 확인되었습니다."
+ ],
  "last_updated": "2026-12-08",
  "links": {
   "doi": "10.1007/s10555-026-10404-4",
@@ -42,11 +47,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43147430/"
  },
- "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) is among the most lethal malignancies and is driven predominantly by KRAS mutations. PDAC harbours substantial heterogeneity among KRAS mutants, with recurrent G12, G13 and Q61 variants producing distinct molecular profiles and clinical phenotypes.",
- "summary_source": "excerpt",
+ "summary_ko": "이 논문은 췌장관선암종(PDAC)의 주요 원인인 KRAS 유전자 변이의 이질성과 후성유전체적 특징을 검토한 리뷰 논문입니다. G12, G13, Q61 등 서로 다른 KRAS 변이는 뚜렷한 분자적 프로파일과 임상적 표현형을 나타냅니다. 특히 G12D, G12V, G12R 종양 간에는 프로모터 메틸화 프로파일과 후성유전체 조절인자에서 차이가 관찰되었습니다. 이는 KRAS 변이의 다양성이 췌장암의 후성유전체적 특징을 결정하는 요인임을 시사합니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "KRAS mutation heterogeneity and the epigenomic landscape of pancreatic ductal adenocarcinoma",
- "title_ko": null,
+ "title_ko": "췌장관선암종에서의 KRAS 유전자 변이 이질성과 후성유전체적 풍경",
  "trial": null,
  "type": "paper"
 }

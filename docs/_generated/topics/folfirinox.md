@@ -36,7 +36,7 @@ search:
 | [경계성 수술 가능 췌관선암 환자를 위한 유전자 서명 기반 맞춤형 선행 항암화학요법 임상시험](../trials/NCT07616362.md) | 2상 | 모집 중 | - |
 | [고위험 재발성 고형암 환자에서 수술 후 보조 치료로서 XH001 주사의 안전성, 내인성, 예비 효능을 평가하기 위한 임상시험](../trials/NCT07594964.md) | 1상 | 모집 중 | - |
 | [경계성 절제 가능 또는 절제 불능 췌장암 환자를 위한 종양 내 MMR 백신 주사 임상시험](../trials/NCT07539155.md) | 1상/2상 | 모집 중 | - |
-| [경계성 절제 가능 췌관선암 환자를 위한 선행치료 시 젬시타빈(gemcitabine)의 경동맥 미세관류(TAMP)를 평가하는…](../trials/NCT07477418.md) | 1상/2상 | 모집 예정 | - |
+| [경계성 절제 가능 췌관선암에서 선행요법 TAMP 젬시타빈의 안전성 및 타당성 평가(PRISM-TAMP)](../trials/NCT07477418.md) | 1상/2상 | 초대 모집 | - |
 | [CLDN18.2 양성 국소 진행성 절제 불가능 또는 전이성 췌장암 환자를 위한 화학요법과 병용한 ANO31905 1/2상 임…](../trials/NCT07444541.md) | 1상/2상 | 모집 중 | - |
 | [전이성 췌장암 환자에서 mFOLFIRINOX 또는 NALIRIFOX 화학요법과 병용한 setidegrasib의 효과와 안전성…](../trials/NCT07409272.md) | 3상 | 모집 중 | 8 |
 | [MTAP 결손 췌장암 환자를 대상으로 BMS-986504를 평가하는 2상 임상시험](../trials/NCT07283705.md) | 2상 | 모집 중 | - |
@@ -50,7 +50,7 @@ search:
 | [수술 가능 및 경계성 절제 가능 췌장암에서 mFOLFIRINOX 선행화학요법 후 종양 병기에 맞춘 위험도 적응 수술 후 보조…](../trials/NCT07044453.md) | 2상/3상 | 모집 중 | - |
 | [경계성 절제 가능 췌장암 환자에서 GnP와 mFOLFIRINOX 교대 선행화학요법 2상 임상시험](../trials/NCT07043270.md) | 2상 | 모집 중 | - |
 | [수술 전 ASP2138 투여 및 수술 후 보조 항암화학요법을 평가하는 췌관선암 환자 대상 1상 임상시험](../trials/NCT07024615.md) | 1상 | 모집 중 | - |
-| [전이성 췌장관선암 및 악액질 성인 환자를 대상으로 한 폰세그로맙(ponsegromab)과 전신 항암화학요법 병용요법 연구](../trials/NCT06989437.md) | 2상/3상 | 모집 중 | 10 |
+| [전이성 췌장암 및 악액질 환자를 대상으로 하는 폰세그로맙(ponsegromab)의 효과와 안전성을 평가하는 임상시험](../trials/NCT06989437.md) | 2상/3상 | 모집 중 | 10 |
 | [치료 전이가 없는 전이성 췌장암 환자에서 NC410 및 FOLFIRINOX와 Nivolumab(± Ipilimumab) 병용…](../trials/NCT06941857.md) | 2상 | 모집 중 | - |
 | [췌장암 및 비소세포폐암 환자에서 TNG462 병용 투여의 안전성, 내인성, 약동학 및 유효성을 평가하기 위한 임상시험](../trials/NCT06922591.md) | 1상/2상 | 모집 중 | - |
 | [수술로 절제된 췌관선암 환자에서 mRNA 백신 AK154 단독 또는 AK104/AK112 병용 및 순차적 mFOLFIRINO…](../trials/NCT06913218.md) | 1상 | 모집 예정 | - |
@@ -77,7 +77,7 @@ search:
 | [진행성 췌장암 환자에서 OT-101과 mFOLFIRINOX 병용요법을 평가하는 임상시험](../trials/NCT06079346.md) | 2상/3상 | 모집 중 | - |
 | [국소 췌장관선암 환자에서 수술 전 면역항암제와 방사선 치료 병용 임상시험](../trials/NCT06048484.md) | 2상 | 모집 중 | - |
 | [수술을 받은 췌장관선암 환자에서 보조요법으로서 autogene cevumeran, atezolizumab, mFOLFIRIN…](../trials/NCT05968326.md) | 2상 | 진행 중(모집 종료) | 5 |
-| [고형암 환자를 대상으로 한 푸티바티닙과 PD-1 항체 기반 표준 치료 병용요법의 2상 임상시험](../trials/NCT05945823.md) | 2상 | 완료 | - |
+| [진행성 고형암에서 Futibatinib과 PD-1 항체 기반 표준 치료 병용 요법에 대한 제2상 임상시험](../trials/NCT05945823.md) | 2상 | 완료 | - |
 | [경계성 절제 가능 및 국소 진행성 췌장암 환자에서 화학요법과 병용한 zimberelimab 및 quemliclustat 임상…](../trials/NCT05688215.md) | 1상/2상 | 모집 중 | - |
 | [진행성 또는 전이성 고형암 환자에서 IMM-1-104의 제1/2a상 연구](../trials/NCT05585320.md) | 1상/2상 | 진행 중(모집 종료) | - |
 | [수술 가능 췌장암 환자에서 수술 전후 mFOLFIRINOX 치료 비교를 위한 3상 임상시험(NeoFOL-R)](../trials/NCT05529940.md) | 3상 | 모집 중 | 2 |
@@ -103,8 +103,23 @@ search:
 | [진행성 췌장선암 치료에서 항암화학요법과 비가역적 전기천공법(IRE)](../trials/NCT03484299.md) | 1상 | 모집 중 | - |
 | [경계성 절제 가능 췌장암 환자에서 방사선치료와 병용한 수술 전 선행치료로서 CAN-2409의 2상 임상시험](../trials/NCT02446093.md) | 2상 | 완료 | - |
 
-## 타임라인 (31)
+## 타임라인 (32)
 
+<a id="pmid-43152637"></a>
+#### [이전 치료 경험이 있는 진행성 췌장 선편평세포암 환자를 대상으로 한 Minnelide 2상 임상시험](https://pubmed.ncbi.nlm.nih.gov/43152637/)
+<small>Phase II study of Minnelide in patients with advanced previously treated adenosquamous carcinoma of the pancreas</small>
+
+`논문` `2상` `신약·치료제` `치료 전반` `임상시험` · 2026-12-08 · PubMed · Oncologist · 중요도 0.80
+
+예후가 매우 불량한 희귀 췌장암 유형인 진행성 췌장 선편평세포암(ASCP) 환자를 대상으로 경구 표적치료제 Minnelide(미넬라이드)의 효과와 안전성을 평가한 2상 임상시험 결과입니다. 이전에 표준 항암치료를 받은 성인 환자 12명에게 Minnelide를 투여한 결과, 16주 이상 질병이 진행되지 않고 유지된 환자는 1명(임상적 이득률 8.3%)에 그쳤습니다. 주된 치료 관련 부작용으로는 메스꺼움, 구토, 빈혈, 혈소판 감소증이 보고되었습니다. 연구진은 Minnelide 단일 투여로는 충분한 효과를 보이지 못했으므로, 향후 다른 표적 치료제와의 병용 요법 연구가 필요하다고 결론지었습니다.
+
+- 이전 치료를 받은 진행성 췌장 선편평세포암 환자 12명 중 16주 이상 안정 병변을 보인 환자는 1명으로 임상적 이득률(CBR)은 8.3%였습니다.
+- 가장 흔하게 발생한 치료 관련 부작용은 메스꺼움, 구토, 빈혈, 혈소판 감소증이었습니다.
+- 자연사 연구 대조군 데이터에서 1차 치료 FOLFIRINOX(폴피리녹스)의 중앙 치료 기간은 23.5주, gemcitabine(젬시타빈)/nab-paclitaxel(납-파클리탁셀)은 14.5주였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43152637/) · [DOI](https://doi.org/10.1093/oncolo/oyag487) · [NCT03739827](https://clinicaltrials.gov/study/NCT03739827) · [NCT04896073](https://clinicaltrials.gov/study/NCT04896073) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43152637)</small>
+
+---
 <a id="pmid-43142417"></a>
 #### [췌장암의 신흥 RNA 치료법: 기전적 통찰에서 임상적용까지](https://pubmed.ncbi.nlm.nih.gov/43142417/)
 <small>Emerging RNA therapeutics in pancreatic cancer: from mechanistic insights to clinical applications</small>

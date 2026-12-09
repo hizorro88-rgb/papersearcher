@@ -1,0 +1,58 @@
+{
+ "abstract": "BACKGROUND: Spleen-preserving distal pancreatectomy (SPDP) is an established surgical approach for selected benign and low-grade malignant lesions of the pancreatic body and tail. Two principal techniques are used: the Warshaw procedure, which divides the splenic vessels while relying on collateral perfusion, and the Kimura technique, which preserves the splenic artery and vein.\nMETHODS: A narrative review of the historical development and current evidence regarding SPDP was conducted with particular focus on the conceptual differences between the Warshaw procedure and the Kimura technique.\nRESULTS: The Warshaw procedure represented a pivotal advance by demonstrating that splenic preservation was technically feasible during distal pancreatectomy. However, this technique alters splenic hemodynamics by relying on collateral circulation through the short gastric vessels, which may lead to complications such as splenic infarction or perigastric varices. The Kimura technique preserves both the splenic artery and vein and therefore aims to maintain physiological splenic perfusion and venous drainage. Comparative studies generally report fewer radiologic splenic ischemic and perigastric venous complications with vessel preservation, although postoperative splenic vein stenosis or occlusion may occur and direct evidence of superior long-term immunological or patient-reported outcomes remains limited. The Kimura technique represents an important conceptual step from anatomical organ preservation toward preservation of normal splenic hemodynamics; this physiological rationale should be distinguished from patient-important clinical outcomes that remain incompletely established.\nCONCLUSIONS: The development of SPDP reflects the broader evolution of pancreatic surgery toward organ and functional preservation. The Kimura technique refined this concept by attempting to maintain normal splenic circulation. In the modern minimally invasive era, vessel-preserving SPDP is increasingly achievable. We advocate a \"Kimura-first\" strategy in which splenic vessel preservation is the preferred initial approach when it can be performed safely and when durable vascular patency can reasonably be expected, while the Warshaw procedure remains an important alternative when vessel preservation is unsafe or technically unfavorable.",
+ "authors": [
+  "Kimura W"
+ ],
+ "categories": [
+  "surgery",
+  "treatment"
+ ],
+ "entities": [
+  "distal-pancreatectomy"
+ ],
+ "evidence": "review",
+ "first_seen": "2026-12-09",
+ "history": [
+  {
+   "date": "2026-12-09",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43149861",
+ "importance": 0.61,
+ "key_points_ko": [
+  "워쇼 수술법은 비장 혈관을 절단하고 곁순환에 의존하여 비장 경색이나 위주위 정맥류 합병증을 유발할 수 있습니다.",
+  "기무라 기법은 비장 동맥과 정맥을 모두 보존하여 정상적인 비장 혈류 및 정맥 환류를 유지합니다.",
+  "안전한 혈관 보존이 가능한 경우 기무라 기법을 우선 고려하고, 불가능한 경우 워쇼 수술법을 대안으로 사용하는 전략이 추천됩니다."
+ ],
+ "last_updated": "2026-12-09",
+ "links": {
+  "doi": "10.1007/s00423-026-04270-5",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43149861"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-09-12",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Langenbecks Arch Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43149861/"
+ },
+ "summary_ko": "췌장 체미부의 양성 및 저도 악성 종양 환자를 대상으로 시행되는 비장 보존 췌장 체미부 절제술(SPDP)의 주요 기법인 워쇼(Warshaw) 수술법과 기무라(Kimura) 기법을 비교 분석한 논문입니다. 워쇼 수술법은 비장 혈관을 절단하고 곁순환에 의존하지만, 기무라 기법은 비장 동맥과 정맥을 보존하여 생리학적 비장 혈류를 유지합니다. 기무라 기법은 워쇼 수술법에 비해 비장 경색이나 위주위 정맥류와 같은 허혈성 합병증 발생 위험이 낮습니다. 따라서 혈관 보존을 안전하게 시행할 수 있다면 기무라 기법을 우선 적용하는 전략이 권장됩니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "The evolution of spleen-preserving distal pancreatectomy: Warshaw's procedure and the Kimura technique-toward physiological preservation",
+ "title_ko": "비장 보존 췌장 체미부 절제술의 진화: 워쇼 수술법과 기무라 기법의 생리학적 보존을 향한 발전",
+ "trial": null,
+ "type": "paper"
+}

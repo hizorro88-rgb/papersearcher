@@ -1,0 +1,63 @@
+{
+ "abstract": "INTRODUCTION: The detection of bacterial colonization in postoperative pancreatic fistula (POPF) fluid has renewed interest in the role of bacterial translocation during pancreatic surgery. In this context, we hypothesized that peripancreatic lymph nodes (PLNs) might similarly harbor bacterial colonization. This study aimed to investigate the presence of bacteria in these lymph nodes, identify factors potentially contributing to their colonization, and assess the clinical significance of these findings.\nMETHODS: In this observational pilot study, PLNs (station 8a) resected during pancreatic surgery were analyzed for bacterial DNA using 16S rDNA-PCR, and the microbiological findings were correlated with detailed perioperative and postoperative clinical data.\nRESULTS: Between 2019 and 2026, lymph node station 8a was resected and analyzed in 37 patients undergoing pancreatic surgery. Bacterial colonization was found in 3 patients (8.1%). No significant association was observed between lymph node colonization and the type of surgical procedure, histopathological diagnosis, or the development of clinically relevant POPF or other major postoperative complications. All cases with bacterial colonization had undergone preoperative endoscopic retrograde cholangiopancreatography (ERCP; p = 0.230).\nCONCLUSION: In this pilot study, bacterial colonization of PLNs was uncommon and was observed only in patients with a history of ERCP. Although no association with POPF was identified, a potential relationship with overall postoperative morbidity cannot be ruled out. Further studies with larger patient cohorts are needed to better define the clinical relevance and underlying mechanisms of lymphatic bacterial translocation.",
+ "authors": [
+  "Coşkun Gürçınar S",
+  "Gürçınar IH",
+  "Rothe K",
+  "Muckenhuber A",
+  "Jäger C",
+  "Göß R",
+  "Pergolini I",
+  "Mota Reyes C"
+ ],
+ "categories": [
+  "surgery",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-09",
+ "history": [
+  {
+   "date": "2026-12-09",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43153459",
+ "importance": 0.72,
+ "key_points_ko": [
+  "췌장 수술 환자 37명 중 3명(8.1%)의 림프절(8a 스테이션)에서 세균 집락화가 확인되었습니다.",
+  "림프절 세균 집락화와 수술 후 임상적으로 의미 있는 췌장루(POPF) 또는 주요 합병증 발생 간에 유의미한 연관성은 없었습니다.",
+  "세균 집락화가 발견된 환자 3명은 모두 수술 전 내시경 역행 췌담관 조영술(ERCP)을 받았습니다(p = 0.230)."
+ ],
+ "last_updated": "2026-12-09",
+ "links": {
+  "doi": "10.1159/000552484",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43153459"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Observational Study"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Dig Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43153459/"
+ },
+ "summary_ko": "췌장 수술 중 절제된 림프절에서 세균 집락화가 발생하는지 확인하기 위해 37명의 환자를 대상으로 분석한 관찰 연구입니다. 분석 결과 총 3명(8.1%)의 환자 림프절에서 세균 DNA가 검출되었습니다. 세균 집락화 여부와 수술 후 췌장루(POPF) 발생이나 주요 합병증 사이에는 유의한 연관성이 관찰되지 않았습니다. 세균 집락화가 나타난 환자는 모두 수술 전 내시경 역행 췌담관 조영술(ERCP)을 받은 이력이 있었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Bacterial Colonization in Resected Lymph Nodes during Pancreatic Surgery: A Pilot Study",
+ "title_ko": "췌장 수술 중 절제된 림프절의 세균 집락화에 대한 예비 연구",
+ "trial": null,
+ "type": "paper"
+}

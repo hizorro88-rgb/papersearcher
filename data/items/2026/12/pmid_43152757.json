@@ -1,0 +1,63 @@
+{
+ "abstract": "Tumor mechanics play a critical role in cancer progression. However, further investigation is needed to elucidate how these mechanics shape cellular states in the architecturally complex patient tumor context. Here, we present SAM-T (spatial analysis of atomic force microscopy and transcriptomics) to couple local stiffness measurements with cellular states of malignant and non-malignant cells in human tumor ecosystems at single-cell resolution. SAM-T integrates atomic force microscopy, histology, spatial transcriptomics, and single-nucleus RNA sequencing from the same tumor and provided a benchmarked framework for data integration and analysis. Applying SAM-T to diverse patient samples, including primary non-small cell lung cancer (NSCLC), NSCLC brain metastasis, and primary pancreatic ductal adenocarcinoma (PDAC), revealed conserved upregulation of mechanosensitive programs enriched in malignant cells located in stiffer tumor regions. Cells in the non-malignant compartment responded in a tumor- and cell-type-dependent manner. In PDAC, fibroblasts in neighborhoods with higher local T/natural killer cell cytotoxic activity showed coordinated increases in local stiffness and interferon activity, defining a spatially coordinated mechanical-immune-stromal axis. In contrast, myeloid cells in NSCLC shifted from an inflammatory state in softer regions toward vasculature-development and Wnt-related programs in stiffer regions. By linking local tissue mechanics to spatially resolved cell states in intact human tumors, SAM-T offers a framework for probing how the mechanical microenvironment shapes tumor behavior.",
+ "authors": [
+  "Luthria K",
+  "Schultheiss PJ",
+  "Shah P",
+  "Stihler F",
+  "Tagore S",
+  "D'Souza EK",
+  "González-Tirado S",
+  "Sepp AL"
+ ],
+ "categories": [
+  "basic",
+  "diagnosis",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-09",
+ "history": [
+  {
+   "date": "2026-12-09",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43152757",
+ "importance": 0.49,
+ "key_points_ko": [
+  "원자힘 현미경(AFM), 조직학, 공간 전사체학(spatial transcriptomics), 단일핵 RNA 시퀀싱을 결합한 SAM-T 분석 플랫폼을 개발했습니다.",
+  "단단한 종양 영역에 있는 악성 암세포일수록 기계 반응성 유전자 프로그램 발현이 유의하게 증가했습니다.",
+  "췌장암 환자 검체 분석을 통해 섬유아세포의 국소 강도 상승과 면역 세포 활성이 연동되는 기계-면역-기질 축을 확인했습니다."
+ ],
+ "last_updated": "2026-12-09",
+ "links": {
+  "doi": "10.1158/0008-5472.CAN-25-1550",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43152757"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-08",
+ "relevance": 0.3,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Res",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43152757/"
+ },
+ "summary_ko": "본 연구진은 조직의 국소 강도(stiffness) 측정값과 세포 상태를 단일 세포 수준에서 결합하는 공간 분석 기술인 SAM-T를 개발했습니다. 이 기술을 췌장관선암(PDAC) 및 비소세포폐암(NSCLC) 환자 검체에 적용하여 조직이 단단한 부위에 위치한 암세포에서 기계 자극 감수성 프로그램이 공통적으로 상향 조절됨을 확인했습니다. 특히 췌장암 조직에서는 면역 세포 활성도가 높은 영역의 섬유아세포에서 국소 강도 증가와 인터페론 활성이 함께 상승하는 기계-면역-기질 축을 확인했습니다. 본 연구는 물리적 미세환경이 종양 행동에 미치는 영향을 규명할 수 있는 새로운 분석 틀을 제공합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Integrated Spatial Analysis of Atomic Force Microscopy and Transcriptomics Dissects Biophysical Properties of Tumor Ecosystems",
+ "title_ko": "원자힘 현미경과 공간 전사체학의 통합 공간 분석을 통한 종양 생태계의 생체물리학적 특성 규명",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,57 @@
+{
+ "abstract": "3D-printing, also known as additive manufacturing (AM), is increasingly being used in clinical medicine for modeling and educational simulation in a variety of disease states. Its role in clinical pancreatic disease, from pre-planning complex resection surgeries to providing realistic trainee education models, is contributing to the current revolution in precision medicine, although large-scale comparative clinical effectiveness trials are lacking. In this mini-review, 3D-printing as it pertains to pancreatic disease is discussed, with emphasis on clinical applications currently in use and those expected in the future. Bioprinting and bioengineered implants are beyond the scope of this review and will not be discussed. In addition, the review will focus on challenges and future opportunities for the application of 3D-printed technologies specific to modeling and simulation in pancreatic disease.",
+ "authors": [
+  "Gardner JT",
+  "Smith KD"
+ ],
+ "categories": [
+  "surgery",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-09",
+ "history": [
+  {
+   "date": "2026-12-09",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43151567",
+ "importance": 0.64,
+ "key_points_ko": [
+  "복잡한 췌장 절제 수술 전 수술 계획 수립 및 의료진 교육용 모델에 3D 프린팅 기술 활용이 확대되고 있습니다.",
+  "췌장 질환 분야에서 3D 프린팅의 대규모 비교 임상 유효성 시험 연구는 아직 부족한 상황입니다.",
+  "바이오프린팅 및 바이오공학 이식 기술은 이번 종설 연구 범위에서 제외되었습니다."
+ ],
+ "last_updated": "2026-12-09",
+ "links": {
+  "doi": "10.3389/fsurg.2026.1934131",
+  "nct": [],
+  "pmcid": "PMC13842321",
+  "pmid": "43151567"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-11-23",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43151567/"
+ },
+ "summary_ko": "본 리뷰 논문은 췌장 질환 분야에서 3D 프린팅(3D-printing, 적층 제조) 기술의 임상 적용과 교육적 시뮬레이션의 역할을 다룹니다. 3D 프린팅은 복잡한 췌장 절제 수술 전 계획 수립과 의료진 교육용 모델 제작 등에 활용되어 정밀 의학 발전에 기여하고 있습니다. 그러나 대규모 비교 임상 유효성 연구는 아직 부족한 실정입니다. 논문은 현재 사용 중인 3D 프린팅 기술의 임상 응용 사례와 향후 과제 및 발전 가능성을 조명합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "The expanding role for 3D-printed models and educational simulation in pancreatic disease",
+ "title_ko": "췌장 질환에서 3D 프린팅 모델 및 교육용 시뮬레이션의 확장되는 역할",
+ "trial": null,
+ "type": "paper"
+}

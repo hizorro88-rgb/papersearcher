@@ -1,0 +1,109 @@
+{
+ "abstract": "This study will evaluate the safety of c-Met-targeted PET/CT imaging and how well it detects cancer. c-Met is a protein found on the surface of some cancer cells. The study will enroll adults with suspected or newly diagnosed lung, stomach, colon, breast, pancreatic, or ovarian cancer, or osteosarcoma (a type of bone cancer).\n\nEach participant will have two PET/CT scans within one week. One scan targets c-Met, and the other is a standard cancer imaging scan. The research team will monitor participants for side effects and compare the two scans with each other and with tissue findings from biopsy or surgery. The goal is to learn how well c-Met-targeted imaging identifies tumors and shows how far the cancer has spread. Some participants will also be followed to explore whether their scan findings are related to treatment response or to whether the cancer returns or spreads.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "phase1",
+ "first_seen": "2026-12-09",
+ "history": [
+  {
+   "date": "2026-12-09",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT07981298",
+ "importance": 0.72,
+ "key_points_ko": [
+  "c-Met 표적 PET/CT를 통해 췌장암을 포함한 여러 암종에서 종양 검출 및 전이 범위 확인 성능을 평가합니다.",
+  "참여자는 1주일 이내에 표준 영상 검사와 c-Met 표적 PET/CT 검사를 각각 1회씩 진행합니다.",
+  "목표 등록 환자 수는 총 150명이며, 조기 1상(Early Phase 1) 진단 연구입니다."
+ ],
+ "last_updated": "2026-12-09",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT07981298"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:EARLY_PHASE1"
+ ],
+ "published_at": "2026-12-08",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Qiu Yongkang",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT07981298"
+ },
+ "summary_ko": "이 연구는 c-Met 단백질을 표적하는 PET/CT 영상 검사의 안전성과 암 진단 능력을 평가하기 위한 조기 1상 임상시험입니다. 췌장암, 폐암, 위암, 대장암, 유방암, 난소암 또는 골육종이 의심되거나 새로 진단된 성인 환자 약 150명을 대상으로 합니다. 참여자는 일주일 이내에 c-Met 표적 PET/CT와 표준 PET/CT 검사를 각각 받아 두 영상의 종양 발견 성능을 비교합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "A Clinical Study of a c-Met-Targeted PET Tracer for the Evaluation of Malignant Tumors",
+ "title_ko": "악성 종양 평가를 위한 c-Met 표적 PET 추적자의 임상 연구",
+ "trial": {
+  "conditions": [
+   "Lung Cancer (Diagnosis)",
+   "Gastric Cancer (Diagnosis)",
+   "Colon Cancer",
+   "Osteosarcoma",
+   "Breast Cancer",
+   "Pancreatic Cancer",
+   "Ovarian Cancer"
+  ],
+  "contacts": [],
+  "eligibility_ko": "선정 기준:\n* 만 18세 이상 성인\n* 췌장암, 폐암, 위암, 대장암, 유방암, 난소암, 골육종에 대해 이전 영상 검사에서 강력히 의심되거나 새로 확진된 환자\n* CT, MRI, 핵의학 영상, 초음파 중 최소 2가지 이상의 영상 검사 결과가 있는 환자\n* 연구 검사에 협조하고 검사를 완료할 수 있는 환자\n* 연구 설명을 이해하고 서면 동의를 제공한 환자\n\n제외 기준:\n* 현재 평가 중인 암 외에 다른 악성 종양의 병력이 있는 환자\n* 검사 절차를 이해하지 못하거나 검사에 협조하기 어려운 환자",
+  "eligibility_text": "Inclusion Criteria:\n\n* Adults aged 18 years or older undergoing initial evaluation for lung cancer, gastric cancer, colon cancer, breast cancer, pancreatic cancer, osteosarcoma, or ovarian cancer. The cancer must be either strongly suspected on prior imaging or already confirmed.\n* Results available from at least two other imaging modalities, such as CT, MRI, nuclear medicine imaging, or ultrasound.\n* Able to cooperate with and complete the study examinations.\n* Able to understand the study and willing to participate, with written informed consent.\n\nExclusion Criteria:\n\n* History of a malignancy other than the cancer under evaluation.\n* Unable to understand the examination procedures or cooperate with the examinations.",
+  "enrollment": 150,
+  "has_results": false,
+  "interventions": [
+   "c-Met-Targeted PET/CT"
+  ],
+  "last_update_posted": "2026-12-08",
+  "location_countries": [
+   "China"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [],
+   "ecog_max": null,
+   "key_exclusions_ko": [
+    "평가 대상 암 외의 다른 악성 종양 병력"
+   ],
+   "max_prior_lines": null,
+   "measurable_required": null,
+   "min_prior_lines": null,
+   "notes_ko": "췌장암이 의심되거나 새로 진단받아 초기 평가가 필요한 환자 대상 진단 영상 임상시험",
+   "prior_excluded": [],
+   "prior_required": [],
+   "setting": [
+    "metastatic",
+    "locally_advanced",
+    "resectable"
+   ],
+   "source": "llm"
+  },
+  "max_age": null,
+  "min_age": "18 Years",
+  "n_locations": 1,
+  "nct_id": "NCT07981298",
+  "phase": "EARLY_PHASE1",
+  "primary_completion_date": "2028-05-20",
+  "sex": "ALL",
+  "sponsor": "Qiu Yongkang",
+  "start_date": "2026-11-20",
+  "status": "ENROLLING_BY_INVITATION",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

@@ -1,0 +1,57 @@
+{
+ "abstract": null,
+ "authors": [
+  "Ramalingam B",
+  "Subramaniyan L",
+  "Mylai Ranganathan RD"
+ ],
+ "categories": [
+  "surgery",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-09",
+ "history": [
+  {
+   "date": "2026-12-09",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43153076",
+ "importance": 0.7,
+ "key_points_ko": [
+  "췌장암의 로봇 및 복강경 좌측 췌장절제술 비교 연구(IGoMIPS 등록 분석)에 대해 투고된 서한(Letter/Comment)입니다.",
+  "구체적인 분석 결과 및 임상 지표는 원문에 명시되지 않았습니다."
+ ],
+ "last_updated": "2026-12-09",
+ "links": {
+  "doi": "10.1007/s13304-026-02995-y",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43153076"
+ },
+ "pub_types": [
+  "Letter",
+  "Comment"
+ ],
+ "published_at": "2026-12-08",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Updates Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43153076/"
+ },
+ "summary_ko": "본 문헌은 췌장암 환자를 대상으로 시행된 로봇 수술과 복강경 좌측 췌장절제술을 비교한 다기관 IGoMIPS 등록 연구 논문에 대한 논평(Comment)입니다. 해당 수술 접근 방식들의 임상적 결과 및 연구 방법에 대한 학술적 고찰을 다루고 있습니다. 구체적인 환자 분석 수치나 세부 결론은 제공된 초록에 명시되지 않았습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Comment on \"Multicenter IGoMIPS registry-based analysis of robotic versus laparoscopic approach to left pancreatectomy for pancreatic cancer\"",
+ "title_ko": "췌장암에 대한 로봇 대 복강경 좌측 췌장절제술의 다기관 IGoMIPS 등록소 기반 분석에 대한 논평",
+ "trial": null,
+ "type": "paper"
+}

@@ -16,12 +16,42 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 65건 · 최근 30일 35건
+전체 67건 · 최근 30일 36건
 
 월별 보기: [2026-12](industry/2026-12.md) · [2026-11](industry/2026-11.md) · [2026-10](industry/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43149892"></a>
+#### [절제된 췌관선암에서 선행요법 후 병리학적 반응의 예후적 가치: 체계적 문헌고찰 및 메타분석](https://pubmed.ncbi.nlm.nih.gov/43149892/)
+<small>Prognostic Value of Pathologic Response After Neoadjuvant Therapy in Resected Pancreatic Ductal Adenocarcinoma: A Systematic Review and Meta-analysis</small>
+
+`논문` `메타분석` `수술` `치료 전반` `제약사·규제` · 2026-12-07 · PubMed · Ann Surg Oncol · 중요도 0.95
+
+췌관선암(PDAC) 환자가 수술 전 선행요법을 받은 후 나타난 병리학적 반응과 절제 수술 후 생존율의 연관성을 평가한 메타분석 연구입니다. 총 8건의 후향적 코호트 연구(2,364명)를 분석한 결과, 선행요법에 대한 병리학적 반응이 낮았던 환자는 반응이 높았던 환자에 비해 전체 생존기간(OS)과 무병 생존기간(DFS)이 유의하게 짧았습니다. 다만 연구들이 후향적이고 평가 기준이 다양하여, 수술 후 치료 결정을 독자적으로 이끌기 위해서는 향후 전향적 검증이 필요합니다.
+
+- 총 2,364명 중 수술 전 치료에 높은 병리학적 반응을 보인 환자는 21.3%(503명)였습니다.
+- 병리학적 반응이 낮은 환자는 높은 환자에 비해 전체 생존기간(OS)의 사망 위험비(HR)가 2.31로 예후가 유의하게 나빴습니다(HR 2.31, 95% CI 1.67-3.21).
+- 무병/무재발 생존기간(DFS/RFS) 분석에서도 반응이 낮을수록 질병 진행 및 재발 위험비가 2.28로 유의하게 높았습니다(HR 2.28, 95% CI 1.72-3.03).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43149892/) · [DOI](https://doi.org/10.1245/s10434-026-21046-9) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43149892)</small>
+
+---
+<a id="pmid-43150113"></a>
+#### [심방세동 환자에서 구강 건강 상태와 췌장암 발생 위험의 연관성: 인구 기반 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43150113/)
+<small>Association of oral health with incident pancreatic cancer among individuals with atrial fibrillation: a population-based cohort study</small>
+
+`논문` `관찰연구` `진단·조기발견` `지지요법·삶의질` `제약사·규제` · 2026-09-17 · PubMed · BMC Oral Health · 중요도 0.67
+
+본 연구는 한국 국민건강보험공단 데이터를 활용하여 심방세동(atrial fibrillation) 환자 31,377명의 구강 건강 상태와 췌장암 발생 위험 간의 연관성을 분석했습니다. 중앙값 15.7년의 추적 관찰 기간 동안 231명(0.74%)에서 췌장암이 발생했습니다. 분석 결과 치주염(periodontitis) 병력이 있는 경우 췌장암 발병 위험이 유의하게 높았으며, 하루 3회 이상 양치질을 하는 경우 위험이 낮아졌습니다. 이는 구강 건강 상태 관리가 췌장암 발생 위험에 영향을 줄 수 있음을 시사합니다.
+
+- 치주염(periodontitis)이 있는 심방세동 환자는 치주염이 없는 환자에 비해 췌장암 발생 위험비(HR)가 1.69배 높았습니다(95% 신뢰구간[CI], 1.08-2.63).
+- 하루 3회 이상 양치질을 하는 경우 췌장암 발생 위험비가 0.84로 낮아졌습니다(95% 신뢰구간, 0.70-0.98).
+- 심방세동 환자 31,377명을 중앙값 15.7년 동안 추적 관찰한 결과 총 231명(0.74%)에서 췌장암이 발생했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43150113/) · [DOI](https://doi.org/10.1186/s12903-026-09820-3) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13842932/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43150113)</small>
+
+---
 <a id="pmid-43147507"></a>
 #### [췌장 신경내분비종양을 모방하며 완만한 경과를 보인 SMARCB1 결핍 췌장 선암종: 내시경 초음파 하 조직 검사 시 진단적 고려사항](https://pubmed.ncbi.nlm.nih.gov/43147507/)
 <small>An indolent SMARCB1-deficient pancreatic adenocarcinoma mimicking pancreatic neuroendocrine tumor: diagnostic considerations in endoscopic ultrasound-guided tissue acquisition</small>
@@ -542,22 +572,5 @@ Revolution Medicines가 개발한 경구용 다중선택적 비공유 결합 RAS
 - 수술 불가능 환자의 약제별 mOS는 S-1 18.0개월, gemcitabine(젬시타빈) 5.4개월, 5-fluorouracil(5-플루오로우라실) 4.0개월이었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/42996569/) · [DOI](https://doi.org/10.21037/jgo-2026-0117) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13740531/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42996569)</small>
-
----
-<a id="nct-nct07671937"></a>
-#### [다학제 종양 위원회에서의 체계적 환자 보고 평가 통합: INSPIRE 연구](https://clinicaltrials.gov/study/NCT07671937)
-<small>INtegrating Systematic PatIent-Reported Evaluations in Multi-Disciplinary Tumor Boards: The INSPIRE Study</small>
-
-`임상시험` `기타` `지지요법·삶의질` `치료 전반` `제약사·규제` · 2026-06-26 · ClinicalTrials.gov · University of Alabama at Birmingham · 중요도 0.65
-
-**NCT07671937** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07671937.md)
-
-이 연구는 다학제 종양 위원회(MDTB) 논의 과정에 전자 환자 보고 결과(ePRO)를 통합하는 INSPIRE 중재의 효과를 평가하기 위한 임상시험입니다. 췌장암, 유방암, 부인암 등의 환자를 대상으로 하며 전향적 관찰 코호트와 무작위 대조 임상시험을 포함합니다. 연구진은 환자의 건강 상태, 삶의 질, 치료 선호도 등을 조사하여 종양 위원회 논의에 활용합니다. 이를 통해 치료 권고사항, 의료 이용, 환자 보고 결과 등에 미치는 영향을 평가합니다.
-
-- 목표 연구 대상자는 총 2,748명입니다.
-- 환자들은 기준선, 3개월, 6개월 시점에 설문조사를 완료합니다.
-- INSPIRE 중재 그룹은 환자의 건강 상태와 치료 선호도가 담긴 발표 슬라이드가 다학제 종양 위원회에서 공유됩니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07671937) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07671937)</small>
 
 ---

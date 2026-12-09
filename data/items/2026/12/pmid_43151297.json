@@ -1,0 +1,63 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is an aggressive malignancy with limited treatment options and poor prognosis. Immune checkpoint inhibitors (ICIs) have shown limited activity in PDAC, potentially due to the complex immunosuppressive tumor microenvironment (TME), in which transforming growth factor beta (TGF-β) signaling and abnormal angiogenesis may contribute to immune resistance. SHR-1701, a bifunctional programmed death ligand 1 (PD-L1)/TGF-β fusion protein, combined with apatinib and gemcitabine plus nab-paclitaxel (GnP), may provide a rational approach to enhance antitumor immunity. This is a prospective, single-arm, open-label, single-center, phase Ib/II clinical trial (NCT07802184) evaluating this combination as first-line treatment for metastatic PDAC. Approximately 45 patients will be enrolled. Patients will receive SHR-1701, apatinib, and GnP every 3 weeks until disease progression, unacceptable toxicity, or death. The primary endpoints are recommended phase II dose (RP2D) in phase Ib and objective response rate (ORR) in phase II. Secondary endpoints mainly include progression-free survival (PFS), disease control rate (DCR), overall survival (OS) and safety. Exploratory analyses will assess biomarkers associated with treatment response and resistance, including PD-L1, tumor mutational burden (TMB), circulating tumor DNA (ctDNA), immune cell subsets, cytokines, and tumor immune microenvironment characteristics.",
+ "authors": [
+  "Liu J",
+  "Zhang C",
+  "Cao D",
+  "Ren M"
+ ],
+ "categories": [
+  "drug",
+  "trial",
+  "treatment"
+ ],
+ "entities": [
+  "gem-nabp"
+ ],
+ "evidence": "phase1",
+ "first_seen": "2026-12-09",
+ "history": [
+  {
+   "date": "2026-12-09",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43151297",
+ "importance": 0.72,
+ "key_points_ko": [
+  "전이성 췌관선암 환자 약 45명을 대상으로 하는 1차 치료 1b/2상 임상시험(NCT07802184) 프로토콜입니다.",
+  "PD-L1/TGF-β 억제제인 SHR-1701과 표적항암제 apatinib(아파티닙), GnP(젬시타빈+냅-팍리탁셀) 4제 병용 요법을 평가합니다.",
+  "주요 평가변수는 1b상 2상 권장 용량(RP2D)과 2상 객관적 반응률(ORR)이며 무진행 생존기간(PFS) 및 전체 생존기간(OS) 등도 함께 분석합니다."
+ ],
+ "last_updated": "2026-12-09",
+ "links": {
+  "doi": "10.3389/fphar.2026.2005163",
+  "nct": [
+   "NCT07802184"
+  ],
+  "pmcid": "PMC13841779",
+  "pmid": "43151297"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-23",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Pharmacol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43151297/"
+ },
+ "summary_ko": "이 연구는 전이성 췌관선암(PDAC) 환자의 1차 치료로서 SHR-1701, apatinib(아파티닙), gemcitabine(젬시타빈) 및 nab-paclitaxel(냅-팍리탁셀) 병용 요법의 효과와 안전성을 평가하는 임상시험 프로토콜입니다. SHR-1701은 PD-L1과 TGF-β를 동시에 억제하는 이중기능 융합 단백질입니다. 단일기관에서 진행되는 1b/2상 임상시험으로 약 45명의 환자가 참여할 예정입니다. 주요 목표는 1b상에서 2상 권장 용량(RP2D)을 확인하고 2상에서 객관적 반응률(ORR)을 평가하는 것입니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Nab-paclitaxel plus gemcitabine combined with SHR-1701 and apatinib as first-line treatment for metastatic pancreatic ductal adenocarcinoma: a single-center, open-label, phase Ib/II trial protocol",
+ "title_ko": "전이성 췌관선암의 1차 치료로서 냅-팍리탁셀 및 젬시타빈과 SHR-1701, 아파티닙 병용 요법: 단일기관, 공개, 1b/2상 임상시험 프로토콜",
+ "trial": null,
+ "type": "paper"
+}

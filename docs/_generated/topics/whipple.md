@@ -24,8 +24,8 @@ search:
 | [췌장 췌관선암 환자의 췌십이지장절제술 시 전중췌장절제술의 효과를 평가하는 임상시험](../trials/NCT07946380.md) | 해당 없음 | 모집 중 | - |
 | [주요 개복 복부 수술에서 수술 후 통증 관리 계획의 적용 및 효과 비교](../trials/NCT07901582.md) | 해당 없음 | 모집 중 | - |
 | [SURGIMEDIA: 수술 동의서 작성 과정의 이해도 향상을 위한 멀티미디어 활용](../trials/NCT07494994.md) | 해당 없음 | 일시 중단 | - |
-| [췌장두부암 환자에서 전췌장간막절제술(TMpE)의 예후적 성과](../trials/NCT07232810.md) | 해당 없음 | 모집 중 | - |
-| [췌십이지장절제술 시 N-butyl-2-cyanoacrylate의 췌장 실질 주입](../trials/NCT07230509.md) | 2상 | 모집 중 | - |
+| [췌장두부암에 대한 전체 췌장간막 절제술의 예후 결과 평가](../trials/NCT07232810.md) | 해당 없음 | 모집 중 | - |
+| [췌장십이지장절제술 시 N-butyl-2-cyanoacrylate의 췌실질 내 주입 임상시험](../trials/NCT07230509.md) | 2상 | 모집 중 | - |
 | [수술 가능 췌장암 및 주유두부암 환자를 대상으로 한 선행화학요법과 즉각 수술의 비교](../trials/NCT07081360.md) | 3상 | 모집 중 | - |
 | [췌장십이지장절제술 후 췌장루 발생 예측 위험 요인](../trials/NCT07022015.md) | 해당 없음 | 모집 중 | - |
 | [복강경 췌십이지장절제술](../trials/NCT07009119.md) | 해당 없음 | 모집 중 | - |
@@ -37,8 +37,38 @@ search:
 | [수술 가능 췌장선암 환자에서 수술 전 mFOLFIRINOX와 경구 하이드록시클로로퀸 병용 임상시험](../trials/NCT04911816.md) | 1상/2상 | 모집 중 | - |
 | [췌담도 부위 암 환자에서의 최소침습 췌십이지장절제술과 개복 췌십이지장절제술의 비교](../trials/NCT04763642.md) | 해당 없음 | 완료 | - |
 
-## 타임라인 (52)
+## 타임라인 (55)
 
+<a id="pmid-43149926"></a>
+#### [췌두부 양성 및 저등급 악성 종양에서 로봇 십이지장 보존 췌두부 절제술과 로봇 유문보존 췌십이지장절제술의 비교: 안전성 및 기능적 결과에 대한 단일기관 후향적 연구](https://pubmed.ncbi.nlm.nih.gov/43149926/)
+<small>Robot-assisted duodenum-preserving pancreatic head resection versus robot-assisted pylorus-preserving pancreaticoduodenectomy for benign and low-grade malignant tumors of the pancreatic head: a single-center retrospective cohort study on safety and functional outcomes</small>
+
+`논문` `관찰연구` `수술` `치료 전반` `지지요법·삶의질` `진단·조기발견` · 2026-12-08 · PubMed · J Robot Surg · 중요도 0.77
+
+췌장 머리 부위의 양성 및 저등급 악성 종양 환자 300명을 대상으로 로봇 십이지장 보존 췌두부 절제술(R-DPPHR)과 로봇 유문보존 췌십이지장절제술(R-PPPD)의 안전성과 기능적 결과를 후향적으로 비교했습니다. 12개월 시점 신규 당뇨병 발생률은 두 군 간에 통계적으로 유의한 차이가 없었습니다. 그러나 R-DPPHR 수술을 받은 환자군에서 중증 합병증, 임상적 췌장루, 위배출지연 발생률이 유의하게 낮았습니다. 또한 R-DPPHR군은 췌장 외분비 기능 보존, 체중 유지 및 삶의 질 측면에서 더 나은 결과를 보였습니다.
+
+- 수술 후 12개월 신규 당뇨병 누적 발생률은 R-DPPHR군 18.2%, R-PPPD군 24.6%로 통계적 유의차가 없었습니다(P=0.322).
+- 중증 합병증(12% 대 34%), B/C등급 췌장루(9% 대 25%), 위배출지연(3% 대 22%) 발생률은 R-DPPHR군에서 유의하게 낮았습니다.
+- R-DPPHR군은 출혈량이 적었고, 12개월 시점 췌장 외분비 기능(대변 엘라스타제-1 250.0 대 161.6 ug/g)과 삶의 질이 더 잘 보존되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43149926/) · [DOI](https://doi.org/10.1007/s11701-026-04230-7) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43149926)</small>
+
+---
+<a id="pmid-43149808"></a>
+#### [로봇 췌십이지장절제술에서 단순화 및 단계적 표준화를 적용한 췌공장문합술(SIMPLE-PJ) 기법 연구](https://pubmed.ncbi.nlm.nih.gov/43149808/)
+<small>The SIMPLE-PJ approach for robotic pancreatojejunostomy: simplification and stepwise standardization during the first 50 robotic pancreatoduodenectomies</small>
+
+`논문` `관찰연구` `수술` · 2026-12-07 · PubMed · Surg Endosc · 중요도 0.77
+
+로봇 췌십이지장절제술(RPD) 중 복잡한 췌공장문합술(PJ) 과정을 단순화하고 표준화한 SIMPLE-PJ 기법의 임상적 유용성을 평가한 연구입니다. 단일 집도의가 시행한 초기 50건의 수술을 세 단계(Phase 1~3)로 나누어 재건 시간과 수술 후 경과를 분석했습니다. 단계가 진행됨에 따라 췌공장문합 및 전체 재건 시간이 크게 단축되었고 기술적 안정성을 보였습니다. 임상적으로 의미 있는 췌장루(CR-POPF)와 주요 합병증 발생률도 점차 감소했습니다.
+
+- 중앙값 기준 췌공장문합술(PJ) 소요 시간은 Phase 1의 50.0분에서 Phase 2 36.0분, Phase 3 29.0분으로 유의하게 단축되었습니다(p<0.001).
+- 전체 재건 시간은 Phase 1의 146.0분에서 Phase 2 106.0분, Phase 3 79.0분으로 유의하게 감소했습니다(p<0.001).
+- 임상적으로 유의한 췌장루(CR-POPF) 발생률은 Phase 1에서 20.0%, Phase 2에서 10.0%, Phase 3에서 0%로 줄어들었으며, 주요 합병증 발생률도 20.0%에서 6.7%로 감소했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43149808/) · [DOI](https://doi.org/10.1007/s00464-026-13616-5) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43149808)</small>
+
+---
 <a id="pmid-43137789"></a>
 #### [유럽 17개국 최소침습 췌십이지장절제술 후 이상적 치료 결과 분석](https://pubmed.ncbi.nlm.nih.gov/43137789/)
 <small>Ideal outcome following minimally invasive pancreatoduodenectomy across 17 European countries</small>
@@ -281,6 +311,21 @@ search:
 - 다변량 분석에서 로봇 췌십이지장절제술은 전체 생존기간 향상과 관련된 독립적 보호 요인으로 확인되었습니다(위험비 0.57, 95% 신뢰구간: 0.36-0.89, p=0.014).
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/42995288/) · [DOI](https://doi.org/10.1007/s11701-026-04137-3) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42995288)</small>
+
+---
+<a id="pmid-43152082"></a>
+#### [췌장관선암 환자의 췌십이지장절제술 후 재발 시기 및 생존율: 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43152082/)
+<small>Recurrence Timing and Survival After Pancreaticoduodenectomy for Pancreatic Ductal Adenocarcinoma: A Retrospective Cohort Study</small>
+
+`논문` `관찰연구` `수술` `치료 전반` · 2026-11-07 · PubMed · Cureus · 중요도 0.67
+
+췌장관선암(PDAC)으로 췌십이지장절제술(pancreaticoduodenectomy)을 받은 환자 96명을 대상으로 재발 양상과 생존율을 분석한 후향적 연구입니다. 전체 환자의 40.6%(39명)에서 재발이 확인되었으며, 이 중 19명은 수술 후 12개월 이내에 조기 재발했습니다. 무재발 생존율(RFS)은 12개월 77.2%, 24개월 67.3%, 36개월 51.2%로 집계되었습니다. 조기 재발 그룹과 12개월 이후 재발한 후기 재발 그룹 간의 재발 후 생존율(PRS) 차이는 통계적으로 유의하지 않았습니다.
+
+- 췌십이지장절제술을 받은 췌장관선암 환자 96명 중 39명(40.6%)에서 재발이 확인되었습니다.
+- 무재발 생존율(RFS)은 12개월 시점 77.2%, 24개월 시점 67.3%, 36개월 시점 51.2%였습니다.
+- 조기 재발(12개월 이내, 19명)과 후기 재발(12개월 이후, 20명) 환자군 간의 재발 후 생존율(PRS) 차이는 통계적으로 유의하지 않았습니다(p = 0.494).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43152082/) · [DOI](https://doi.org/10.7759/cureus.119277) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13843696/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43152082)</small>
 
 ---
 <a id="pmid-42993282"></a>

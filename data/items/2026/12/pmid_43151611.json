@@ -1,0 +1,61 @@
+{
+ "abstract": "The fibrosis associated with Pancreatic Ductal Adenocarcinoma (PDAC) and its nutrient-restricted microenvironment makes the utilization of one-carbon metabolism substrates by different cells a crucial factor influencing tumor adaptation and immune function. This paper examines the metabolic connections between tumor cells, Cancer-associated fibroblasts (CAFs), and immune cells, outlining the supportive roles of serine synthesis, compartmentalization of one-carbon metabolism, and RNA modifications in tumor cell biosynthesis and stress adaptation. It analyzes the substrate consumption, release, and recycling involving CAFs, as well as the effects of changes in substrate availability on T cell and macrophage functions. Building on this, the potential regulatory roles of spatial heterogeneity and microbial metabolism are discussed, and research progress and boundaries regarding metabolic biomarkers, key enzyme inhibition, and combined therapies including chemotherapy, immunotherapy, and ferroptosis induction are evaluated. This paper argues for the establishment of a dynamic evaluation system from a systemic perspective of tumor-stroma-immune cell interactions to promote combined treatments for PDAC.",
+ "authors": [
+  "Li H",
+  "Du Y",
+  "Zhang Y",
+  "Cao X",
+  "Zhang C",
+  "Zhang H"
+ ],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-09",
+ "history": [
+  {
+   "date": "2026-12-09",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43151611",
+ "importance": 0.64,
+ "key_points_ko": [
+  "췌장암의 영양 제한 미세환경에서 일탄소 대사 기질 활용은 종양 적응과 면역 기능에 중요한 요인입니다.",
+  "암 연관 섬유아세포(CAF)와 종양 세포, 면역 세포 간의 기질 소비·방출·재활용 과정을 분석했습니다.",
+  "대사 바이오마커, 주요 효소 억제제 및 화학요법·면역치료·페롭토시스(ferroptosis) 유도 복합 치료의 연구 동향을 평가했습니다."
+ ],
+ "last_updated": "2026-12-09",
+ "links": {
+  "doi": "10.3389/fimmu.2026.2005980",
+  "nct": [],
+  "pmcid": "PMC13842343",
+  "pmid": "43151611"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-11-23",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Immunol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43151611/"
+ },
+ "summary_ko": "본 논문은 췌장관선암(PDAC) 미세환경에서 일탄소 대사가 종양 세포, 암 연관 섬유아세포(CAF), 면역 세포 간 대사 연결성에 미치는 영향을 분석한 종설 논문입니다. 세린 합성, 일탄소 대사의 구획화, RNA 수식이 종양의 생합성과 스트레스 적응에 미치는 역할을 설명했습니다. 또한 대사물질 변화가 T 세포와 거대세포(macrophage) 기능에 미치는 영향을 다루며 동적 평가 체계 구축의 필요성을 강조했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Research on the development of cross-cellular metabolic interactions and immune transformation driven by one carbon metabolism in the pancreatic cancer microenvironment",
+ "title_ko": "췌장암 미세환경 내 일탄소 대사 기반 세포 간 대사 상호작용 및 면역 전환 연구",
+ "trial": null,
+ "type": "paper"
+}

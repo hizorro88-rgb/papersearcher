@@ -1,0 +1,59 @@
+{
+ "abstract": "BACKGROUND: Pathologic response after neoadjuvant therapy may reflect residual tumor burden in pancreatic ductal adenocarcinoma (PDAC), but its prognostic value remains uncertain. We evaluated its association with survival after resection for PDAC.\nMETHODS: PubMed, Embase, Cochrane Library, and Web of Science were searched. Eligible studies reported survival by pathologic response after preoperative therapy and resection for PDAC. Response categories were harmonized as low versus high response. Hazard ratios (HRs) were standardized so that HR > 1 indicated worse outcomes with low response and pooled using random-effects models. Risk of bias was assessed using the Quality In Prognosis Studies tool. The protocol was registered in PROSPERO (CRD420261385221).\nRESULTS: Eight retrospective cohorts comprising 2364 patients, including 503 high responders (21.3%), were included in the overall survival (OS) analysis; five studies contributed to the exploratory disease-free/recurrence-free survival (DFS/RFS) analysis. Low response was associated with worse OS (HR 2.31; 95% confidence interval [CI] 1.67-3.21; P < 0.00001; I2 = 61%) and DFS/RFS (HR 2.28; 95% CI 1.72-3.03; P < 0.00001; I2 = 15%). After excluding the study by Truty et al., the OS association remained significant (HR 1.88; 95% CI 1.52-2.33; I2 = 13%). Key risks of bias involved patient selection, response measurement, confounding, and statistical analysis.\nCONCLUSIONS: Low pathologic response was associated with worse survival after resection for PDAC following preoperative therapy. However, confidence is limited by the low number of retrospective studies, heterogeneous response definitions and treatments, nonuniform survival time origins, and risk of bias. Prospective validation is required before pathologic response can independently guide postoperative treatment decisions.",
+ "authors": [
+  "Ren SJ",
+  "Liu C",
+  "Tan QQ",
+  "Li A"
+ ],
+ "categories": [
+  "surgery",
+  "treatment",
+  "industry"
+ ],
+ "entities": [],
+ "evidence": "meta",
+ "first_seen": "2026-12-09",
+ "history": [
+  {
+   "date": "2026-12-09",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43149892",
+ "importance": 0.95,
+ "key_points_ko": [
+  "총 2,364명 중 수술 전 치료에 높은 병리학적 반응을 보인 환자는 21.3%(503명)였습니다.",
+  "병리학적 반응이 낮은 환자는 높은 환자에 비해 전체 생존기간(OS)의 사망 위험비(HR)가 2.31로 예후가 유의하게 나빴습니다(HR 2.31, 95% CI 1.67-3.21).",
+  "무병/무재발 생존기간(DFS/RFS) 분석에서도 반응이 낮을수록 질병 진행 및 재발 위험비가 2.28로 유의하게 높았습니다(HR 2.28, 95% CI 1.72-3.03)."
+ ],
+ "last_updated": "2026-12-09",
+ "links": {
+  "doi": "10.1245/s10434-026-21046-9",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43149892"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-07",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Ann Surg Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43149892/"
+ },
+ "summary_ko": "췌관선암(PDAC) 환자가 수술 전 선행요법을 받은 후 나타난 병리학적 반응과 절제 수술 후 생존율의 연관성을 평가한 메타분석 연구입니다. 총 8건의 후향적 코호트 연구(2,364명)를 분석한 결과, 선행요법에 대한 병리학적 반응이 낮았던 환자는 반응이 높았던 환자에 비해 전체 생존기간(OS)과 무병 생존기간(DFS)이 유의하게 짧았습니다. 다만 연구들이 후향적이고 평가 기준이 다양하여, 수술 후 치료 결정을 독자적으로 이끌기 위해서는 향후 전향적 검증이 필요합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Prognostic Value of Pathologic Response After Neoadjuvant Therapy in Resected Pancreatic Ductal Adenocarcinoma: A Systematic Review and Meta-analysis",
+ "title_ko": "절제된 췌관선암에서 선행요법 후 병리학적 반응의 예후적 가치: 체계적 문헌고찰 및 메타분석",
+ "trial": null,
+ "type": "paper"
+}

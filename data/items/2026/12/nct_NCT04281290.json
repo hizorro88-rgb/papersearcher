@@ -1,0 +1,111 @@
+{
+ "abstract": "The aim of the study is to evaluate toxicity and effectiveness of electrochemotherapy (ECT) with bleomycin in pancreatic cancer in clinical study phase I and II. After surgical resection of pancreatic cancer, the posterior resection surface will be treated with ECT with the intention to lower disease recurrence rate.\n\nThe study will include 10patients in phase I clinical study and additional 10patients in phase II clinical study (or in the extension of the clinical study), which will fulfill inclusion criteria.\n\nTreatment effectiveness will be evaluated by US or CT imaging, to detect early local recurrence of the disease. Long term effectiveness of the treatment will be evaluated by frequent and precise patient follow-up. During follow-up clinical examination, laboratory tests, tumor markers (Ca 19-9 and CEA) and US/CT imaging will be performed.\n\nThe secondary objectives of the trial are to quantify the impact of the treatment on the patient's quality of life, tolerance to the therapy and suitability for larger study to be conducted.\n\nThe study will be conducted on patients with resectable pancreatic cancer. 10patients will be included in phase I clinical study and additional 10patients in phase II clinical study (or in the extension of the clinical study).\n\nAfter surgical resection of pancreatic cancer, the posterior resection surface will be treated with purpose to lower disease recurrence rate. Plate electrodes will be used for ECT treatment, the electrodes will be placed between choledochal cut-end, truncus celiacus, remaining of the pancreas and aortal lymph nodes.\n\nECT will be performed within 8-28 min after intravenous in bolus administration of bleomycin (15 mg/m2). Triggering of electric pulses will be synchronized with ECG signals, through the ECG triggering device AccuSync to avoid delivery of pulses in vulnerable period of the heart.\n\nAll patients will be treated after the procedure has been thoroughly described to them and have signed informed consent.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "surgery",
+  "treatment",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-09",
+ "history": [
+  {
+   "date": "2026-12-09",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT04281290",
+ "importance": 0.71,
+ "key_points_ko": [
+  "수술 가능한 췌장암 환자를 대상으로 수술 직후 절제면에 bleomycin 기반 전기화학요법을 적용하는 시험입니다.",
+  "bleomycin(15 mg/m2) 정맥 투여 후 8~28분 이내에 심전도 동기화 장치를 사용해 전기 펄스를 전달했습니다.",
+  "초기 1상 10명과 2상 10명을 포함하도록 설계되었으며 총 10명이 등록되어 완료되었습니다."
+ ],
+ "last_updated": "2026-12-09",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT04281290"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:NA"
+ ],
+ "published_at": "2020-02-24",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "University Medical Centre Ljubljana",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT04281290"
+ },
+ "summary_ko": "수술이 가능한 췌장암 환자를 대상으로 국소 재발을 줄이기 위해 수술 부위에 전기화학요법(ECT)을 적용하는 안전성과 유효성을 평가한 임상시험입니다. 수술로 종양을 절제한 직후 항암제인 bleomycin(블레오마이신)을 정맥 투여하고, 후방 절제면에 전극을 배치하여 전기 펄스를 가하는 방식으로 치료했습니다. 이 연구는 치료의 독성, 조기 국소 재발률, 환자의 삶의 질 및 대규모 임상 적용 가능성을 확인하기 위해 진행되었습니다. 슬로베니아 류블랴나 대학병원에서 10명을 대상으로 진행되어 완료되었습니다.",
+ "summary_source": "llm",
+ "tags": [
+  "Pancreatic cancer",
+  "Electrochemotherapy",
+  "Bleomycin"
+ ],
+ "title": "Electrochemotherapy of Posterior Resection Surface for Lowering Disease Recurrence Rate in Pancreatic Cancer (PanECT Study)",
+ "title_ko": "췌장암 수술 후 재발률 감소를 위한 후방 절제면 전기화학요법 연구 (PanECT 연구)",
+ "trial": {
+  "conditions": [
+   "Pancreas Cancer"
+  ],
+  "contacts": [],
+  "eligibility_ko": "선정 기준:\n- 수술이 가능한(절제 가능) 췌장암 환자\n- 다학제 팀을 통해 조직학적 또는 영상·검사실 검사로 확진된 췌장암 환자\n- 만 18세 이상이며 기대 여명이 3개월 이상인 환자\n- 전신 수행능력 상태가 양호한 환자(Karnofsky 점수 70 이상 또는 WHO 2 이하)\n- 이전 치료 약물에 따라 2~5주의 치료 휴약기를 거친 환자\n\n제외 기준:\n- 내장, 뼈 또는 광범위한 원격 전이가 확인된 환자\n- 다른 이차성 원발암 환자(치료된 비침습 자궁경부암, 기저세포암 제외)\n- 심부전, 부정맥 환자 또는 심박조율기(Pacemaker)를 삽입한 환자\n- 뇌전증(간질) 병력이 있는 환자\n- bleomycin 누적 투여량이 250 mg/m2를 초과했거나 해당 약물에 알레르기가 있는 환자\n- 심각한 호흡기 질환, 간부전, 신부전(혈청 크레아티닌 > 150 µmol/L) 또는 생명을 위협하는 감염이 있는 환자\n- 임신 중인 환자",
+  "eligibility_text": "Inclusion Criteria:\n\n1. Patients with resectable pancreatic cancer.\n2. Histologically confirmed and/or based on radiological imaging and laboratory tests confirmed pancreatic cancer by multidisciplinary team for pancreatic tumors.\n3. Age more than 18.\n4. Life expectancy more than 3 months.\n5. Performance status - Karnofsky ≥ 70 or WHO \\< or 2.\n6. Treatment free interval 2-5 weeks, depending on the drugs used.\n7. Patient must be mentally capable of understanding the information given.\n8. Patient must give informed consent.\n9. Patient must be discussed at the multidisciplinary team for pancreatic tumors before entering the trial.\n\nExclusion Criteria:\n\n1. Secondary primary tumor, except surgically treated noninvasive cancer of cervix, or surgically or irradiated basal cell carcinoma.\n2. Proven visceral, bone or diffuse metastases.\n3. Life-threatening infection and/or heart failure and/or liver failure and/or renal failure (creatinine more than 150 µmol/L) other severe systemic pathologies.\n4. Significant reduction in respiratory function.\n5. Age less than 18 years.\n6. Cumulative dose of 250 mg/m2 bleomycin received.\n7. Allergic reaction to bleomycin.\n8. Patients with epilepsy.\n9. Patients with arrhythmias.\n10. Patients with heart failure or pacemaker.\n11. Pregnancy.\n12. Patient incapable of understanding the aim of the study or disagree with the entering into the clinical study.",
+  "enrollment": 10,
+  "has_results": true,
+  "interventions": [
+   "Electrochemotherapy - electroporation with Cliniporator Vitae® and chemotherapy drug Bleomycin PHC 15 e. (United States Pharmacopeia - USP)"
+  ],
+  "last_update_posted": "2026-12-08",
+  "location_countries": [
+   "Slovenia"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [],
+   "ecog_max": 2,
+   "key_exclusions_ko": [
+    "원격 전이(간, 폐, 뼈 등)가 있는 환자",
+    "심부전, 부정맥 또는 심박조율기 삽입 환자",
+    "뇌전증(간질) 병력이 있는 환자",
+    "심각한 호흡 기능 저하가 있는 환자",
+    "과거 다른 암 병력이 있는 환자"
+   ],
+   "max_prior_lines": 0,
+   "measurable_required": false,
+   "min_prior_lines": 0,
+   "notes_ko": "수술적 절제가 가능한 췌장암 환자 중 수술 직후 절제연 전기화학요법을 받는 환자",
+   "prior_excluded": [],
+   "prior_required": [],
+   "setting": [
+    "resectable"
+   ],
+   "source": "llm"
+  },
+  "max_age": null,
+  "min_age": "18 Years",
+  "n_locations": 1,
+  "nct_id": "NCT04281290",
+  "phase": "NA",
+  "primary_completion_date": "2023-05-08",
+  "sex": "ALL",
+  "sponsor": "University Medical Centre Ljubljana",
+  "start_date": "2020-07-13",
+  "status": "COMPLETED",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

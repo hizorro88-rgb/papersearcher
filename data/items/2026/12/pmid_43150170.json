@@ -1,0 +1,64 @@
+{
+ "abstract": "BACKGROUND: The ATM pathway is crucial for the cellular response to DNA damage. Mutations in ATM and CHEK2 occur in cancers such as pancreatic ductal adenocarcinoma (PDAC) and alter this pathway in an important minority (~5-10%) of patients. ATM/CHEK2-mutant PDAC may not exhibit homologous recombination repair (HRR) deficiency and, unlike patients with BRCA mutations, these defects may not consistently sensitize tumors to platinum or PARP-inhibitor therapy. Preliminary studies suggest that certain types of ATM pathway dysfunction may prevent topoisomerase I-DNA adduct removal, possibly producing genomic instability that is sensitive to topoisomerase I inhibitors such as irinotecan.\nMETHODS: We analyzed treatment and outcome data for patients with ATM/CHEK2-mutated advanced/metastatic PDAC using an institutional real-world database (48 chemotherapy lines; 16 patients). In addition, PANC-1 isogenic cell lines were CRISPR-edited for homozygous and heterozygous ATM knockout (Synthego Corporation), allele-verified by whole-exome sequencing, and tested for colony formation, proliferation, and viability after exposure to SN-38, the active metabolite of irinotecan (SN-38 was used for in vitro experiments because irinotecan is metabolized to SN-38 by the liver).\nRESULTS: Irinotecan-containing therapy out-performed other treatment types (median second line for each), including platinum/PARP-inhibitor-containing regimens; median progression-free survival (PFS) was 11.5 versus 3 months (p < 0.001). Moreover, in vitro studies using the CRISPR-edited isogenic panel demonstrated increasing vulnerability to SN-38 with increasing ATM loss, both in colony formation (ATM-/- half-maximal inhibitory concentration [IC50]=0.3 nM; ATM+/-, IC50 = 0.8 nM; wild-type, IC50 = 7 nM) and in proliferation/viability assays (all p < 0.01).\nCONCLUSIONS: Real-world data show that patients with ATM/CHEK2-mutated PDAC achieved longer disease control on irinotecan- than on platinum/PARP-inhibitor-based therapy. Moreover, CRISPR-edited heterozygous and homozygous ATM-deleted PDAC cell lines demonstrated correspondingly increased growth/viability sensitivity to the active irinotecan metabolite SN-38. Topoisomerase I inhibitors merit prospective investigation in ATM pathway-mutated PDAC.",
+ "authors": [
+  "Kamgar M",
+  "McFall T",
+  "Mehdi M",
+  "Thapa B",
+  "Szabo A",
+  "Ahmed G",
+  "Davidson R",
+  "Scheuber G"
+ ],
+ "categories": [
+  "drug",
+  "treatment",
+  "basic",
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-09",
+ "history": [
+  {
+   "date": "2026-12-09",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43150170",
+ "importance": 0.57,
+ "key_points_ko": [
+  "ATM/CHEK2 변이 진행성 췌장암 환자에서 이리노테칸 포함 치료군의 중앙 무진행 생존기간(PFS)은 11.5개월로, 백금계 항암제 또는 PARP 억제제 치료군의 3.0개월에 비해 유의하게 길었습니다(p < 0.001).",
+  "CRISPR로 편집된 췌장암 세포주 실험에서 ATM 완전 결손(ATM-/-) 세포의 SN-38 반수 최대 억제 농도(IC50)는 0.3nM로, 부분 결손(0.8nM) 및 정상 세포(7nM) 대비 감수성이 증가했습니다(p < 0.01).",
+  "실제 환자 16명의 48개 치료 라인 데이터 분석을 통해 이리노테칸 치료가 다른 표준 치료 대비 우수한 질병 조절 효과를 입증했습니다."
+ ],
+ "last_updated": "2026-12-09",
+ "links": {
+  "doi": "10.1186/s13073-026-01774-z",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43150170"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-09-15",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Genome Med",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43150170/"
+ },
+ "summary_ko": "본 연구는 ATM 또는 CHEK2 변이가 있는 진행성 및 전이성 췌장암 환자를 대상으로 이리노테칸(irinotecan) 기반 치료의 효과를 실체적 데이터(real-world data) 및 세포실험으로 분석했습니다. 16명의 환자(48개 치료 라인) 데이터 분석 결과, ATM/CHEK2 변이 환자는 백금계 항암제나 PARP 억제제보다 이리노테칸 포함 치료에서 더 뛰어난 질환 조율 효과를 보였습니다. 세포실험에서도 ATM 유전자 손실이 커질수록 이리노테칸의 활성 대사물질인 SN-38에 대한 세포 독성 감수성이 유의하게 증가했습니다. 이 결과는 ATM 경로 변이 췌장암에서 토포이소머라아제 I(topoisomerase I) 억제제의 전향적 임상 연구 필요성을 제시합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Beyond BRCAness: ATM pathway defects confer sensitivity to topoisomerase I inhibition",
+ "title_ko": "BRCAness를 넘어: ATM 경로 결함이 토포이소머라아제 I 억제제 반응성을 향상시킴",
+ "trial": null,
+ "type": "paper"
+}

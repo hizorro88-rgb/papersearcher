@@ -1,5 +1,5 @@
 {
- "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is an aggressive cancer with poor survival outcomes, even when treated with modern chemotherapy and radiation. Patients with borderline resectable PDAC often receive neoadjuvant systemic therapy to improve the likelihood of successful surgical removal of the tumor, but rates of incomplete tumor regression and positive surgical margins remain high.\n\nThis Phase Ib/II, single-arm study evaluates the safety and feasibility of adding trans-arterial microperfusion (TAMP) delivery of gemcitabine to standard neoadjuvant therapy for patients with borderline resectable PDAC. In this study, patients receive standard systemic chemotherapy with modified FOLFIRINOX followed by stereotactic body radiation therapy (SBRT). After completion of chemoradiation, gemcitabine is delivered directly to the tumor through the arterial blood supply using the RenovoCath® catheter system. Gemcitabine is an FDA-approved chemotherapy drug for pancreatic cancer, and the study is evaluating a novel method of delivering the drug rather than a new medication.\n\nThe primary objective of the study is to assess the safety and tolerability of neoadjuvant TAMP-delivered gemcitabine in this treatment setting. Secondary objectives include evaluation of surgical margin status and pathologic tumor regression following surgical resection. Exploratory analyses will examine relapse-free survival. Results from this study will help determine whether this locoregional chemotherapy approach can be safely integrated into neoadjuvant treatment strategies for patients with borderline resectable PDAC.\n\nPancreatic ductal adenocarcinoma (PDAC) remains one of the most lethal malignancies, with low long-term survival rates despite advances in systemic chemotherapy, radiation therapy, and surgical techniques. Surgical resection offers the only potential for cure; however, many patients present with borderline resectable disease, where tumor involvement of adjacent vascular structures increases the risk of incomplete resection and positive surgical margins. Neoadjuvant treatment strategies are commonly used in this population to improve the likelihood of margin-negative (R0) resection, but local disease progression and incomplete tumor response remain significant challenges.\n\nTrans-arterial microperfusion (TAMP) chemotherapy is a locoregional drug delivery platform designed to enhance intratumoral drug concentration while limiting systemic exposure. Using the RenovoCath® catheter system, chemotherapy is delivered directly into the arterial supply of the pancreas under controlled pressure conditions. Prior early-phase clinical studies of TAMP-delivered gemcitabine in patients with locally advanced PDAC have demonstrated feasibility and acceptable safety profiles, as well as evidence of improved local drug delivery compared with standard intravenous administration. However, the use of TAMP chemotherapy in the neoadjuvant setting for borderline resectable PDAC has not been well studied.\n\nThe PRISM-TAMP study is a Phase Ib/II, single-arm, open-label clinical trial designed to evaluate the safety and tolerability of incorporating TAMP-delivered gemcitabine into a modern neoadjuvant treatment regimen for patients with borderline resectable PDAC. In this study, patients receive standard systemic chemotherapy with modified FOLFIRINOX, followed by stereotactic body radiation therapy (SBRT), consistent with contemporary neoadjuvant management approaches. After completion of chemoradiation, patients undergo TAMP delivery of gemcitabine using the RenovoCath® catheter system. Gemcitabine is an FDA-approved chemotherapy agent for pancreatic cancer, and its use in this protocol is on-label; the investigational aspect of the study relates to the method of delivery rather than the drug itself.\n\nRadiation therapy is included as a required component of the treatment sequence based on preclinical and early clinical data suggesting that radiation may favorably modify the tumor microenvironment and enhance retention of intra-arterially delivered gemcitabine. The intent of radiation in this study is not solely cytotoxic, but also to serve as a biological modulator that may improve the effectiveness of subsequent TAMP chemotherapy.\n\nFollowing completion of neoadjuvant therapy, patients who remain appropriate surgical candidates proceed to operative resection per standard surgical practice. Pathologic assessment of the resected specimen is performed to evaluate tumor regression and margin status. Patients are followed postoperatively for safety outcomes and disease status.\n\nThe primary objective of the study is to assess the safety and tolerability of neoadjuvant TAMP-delivered gemcitabine when administered following systemic chemotherapy and SBRT in patients with borderline resectable PDAC. Secondary objectives include evaluation of intraoperative surgical margin status and pathologic tumor regression. Exploratory objectives include assessment of relapse-free survival. This study is intended to generate safety and feasibility data to inform future studies evaluating locoregional chemotherapy strategies in pancreatic cancer.",
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is an aggressive cancer with poor survival outcomes, even when treated with modern chemotherapy and radiation. Patients with borderline resectable PDAC often receive neoadjuvant systemic therapy to improve the likelihood of successful surgical removal of the tumor, but rates of incomplete tumor regression and positive surgical margins remain high.\n\nThis Phase Ib/II, single-arm study evaluates the safety and feasibility of trans-arterial microperfusion (TAMP) delivery of gemcitabine in patients with borderline resectable pancreatic ductal adenocarcinoma (PDAC) who have completed standard neoadjuvant therapy consisting of modified FOLFIRINOX chemotherapy and stereotactic body radiation therapy (SBRT). Following completion of standard therapy and confirmation of continued eligibility, participants will receive gemcitabine delivered directly to the tumor through the arterial blood supply using the RenovoCath® catheter system. Gemcitabine is an FDA-approved chemotherapy drug for pancreatic cancer, and the investigational component of this study is the method of drug delivery rather than the drug itself.\n\nThe primary objective is to evaluate the safety and tolerability of neoadjuvant TAMP-delivered gemcitabine in this treatment setting. Secondary objectives include evaluation of pathologic tumor regression and surgical margin status following surgical resection. Exploratory objectives include assessment of disease control prior to surgery, relapse-free survival, and overall survival. Results from this study will help determine whether TAMP-delivered gemcitabine can be safely integrated into the treatment sequence following standard neoadjuvant chemoradiation for patients with borderline resectable PDAC.\n\nPancreatic ductal adenocarcinoma (PDAC) remains one of the most lethal malignancies, with low long-term survival rates despite advances in systemic chemotherapy, radiation therapy, and surgical techniques. Surgical resection offers the only potential for cure; however, many patients present with borderline resectable disease, where tumor involvement of adjacent vascular structures increases the risk of incomplete resection and positive surgical margins. Neoadjuvant treatment strategies are commonly used in this population to improve the likelihood of margin-negative (R0) resection, but local disease progression and incomplete tumor response remain significant challenges.\n\nTrans-arterial microperfusion (TAMP) chemotherapy is a locoregional drug delivery platform designed to enhance intratumoral drug concentration while limiting systemic exposure. Using the RenovoCath® catheter system, gemcitabine is delivered directly into the arterial supply of the pancreas under controlled pressure conditions. Early-phase clinical studies of TAMP-delivered gemcitabine in patients with pancreatic ductal adenocarcinoma (PDAC) have demonstrated feasibility and acceptable safety profiles, with evidence of improved local drug delivery compared with standard intravenous administration. However, the use of TAMP-delivered gemcitabine following standard neoadjuvant therapy for borderline resectable PDAC has not been well studied.\n\nThe PRISM-TAMP study is a Phase Ib/II, single-arm, open-label clinical trial evaluating the safety and tolerability of TAMP-delivered gemcitabine in patients with borderline resectable PDAC who have completed standard neoadjuvant therapy consisting of modified FOLFIRINOX chemotherapy and stereotactic body radiation therapy (SBRT). Participants are enrolled after completion of standard therapy and receive gemcitabine delivered via the RenovoCath® catheter system prior to planned surgical resection. Gemcitabine is an FDA-approved chemotherapy agent for pancreatic cancer, and the investigational aspect of the study is the method of drug delivery rather than the drug itself.\n\nRadiation therapy is required before study enrollment based on preclinical and early clinical data suggesting that radiation may favorably modify the tumor microenvironment and enhance retention of intra-arterially delivered gemcitabine. Although administered as part of standard clinical care rather than the study intervention, completion of SBRT is required before participants receive protocol-directed TAMP therapy.\n\nFollowing TAMP treatment, participants who remain appropriate surgical candidates proceed to surgical resection according to standard clinical practice. Pathologic assessment of the resected specimen will evaluate tumor regression and surgical margin status, and participants will be followed postoperatively for safety and disease outcomes.\n\nThe primary objective is to assess the safety and tolerability of TAMP-delivered gemcitabine administered after completion of standard neoadjuvant chemotherapy and SBRT in patients with borderline resectable PDAC. Secondary objectives include evaluation of pathologic tumor regression, surgical margin status, and intraoperative pancreas characteristics. Exploratory objectives include disease control prior to surgery, relapse-free survival, and overall survival. Results from this study will provide safety and feasibility data to inform future studies of locoregional chemotherapy strategies in pancreatic cancer.",
  "authors": [],
  "categories": [
   "trial",
@@ -18,17 +18,27 @@
    "date": "2026-10-06",
    "detail": null,
    "event": "created"
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "모집 예정 → 초대 모집",
+   "event": "trial_status_changed"
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "참여 조건 변경",
+   "event": "eligibility_changed"
   }
  ],
  "id": "nct:NCT07477418",
- "importance": 0.77,
+ "importance": 0.97,
  "key_points_ko": [
-  "경계성 절제 가능 췌관선암(PDAC) 환자 10명을 대상으로 합니다.",
-  "modified FOLFIRINOX 및 방사선치료 후 TAMP 방식을 통한 젬시타빈(gemcitabine) 투여를 평가합니다.",
-  "주요 목표는 선행치료 시 TAMP 전달 젬시타빈의 안전성과 내인성 평가입니다.",
-  "이차 목표로 수술 절제면 상태와 병리학적 종양 퇴행을 평가합니다."
+  "대상 질환은 경계성 절제 가능 췌관선암(PDAC)이며 목표 환자 수는 10명입니다.",
+  "중재 방법은 RenovoCath 시스템을 이용한 동맥 내 미세관류(TAMP) 젬시타빈(gemcitabine) 투여입니다.",
+  "환자들은 연구 참여 전 modified FOLFIRINOX 6주기와 정위체부방사선치료(SBRT)를 완료해야 합니다.",
+  "일차 목적은 TAMP 젬시타빈 투여의 안전성 및 내약성 평가입니다."
  ],
- "last_updated": "2026-10-06",
+ "last_updated": "2026-12-09",
  "links": {
   "doi": null,
   "nct": [
@@ -51,7 +61,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT07477418"
  },
- "summary_ko": "본 연구는 경계성 절제 가능 췌관선암(PDAC) 환자를 대상으로 표준 선행치료(modified FOLFIRINOX 및 정위체부방사선치료) 이후 RenovoCath 카테터 시스템을 이용한 젬시타빈(gemcitabine)의 경동맥 미세관류(TAMP) 전달의 안전성과 타당성을 평가하는 제1b/2상 단일군 임상시험입니다. 총 10명의 환자가 참여하며, 주요 목표는 치료의 안전성과 내인성을 평가하고, 이차적으로 수술 절제면 상태와 병리학적 종양 퇴행을 평가합니다. 탐색적 분석을 통해 무재발 생존기간(relapse-free survival)을 조사합니다. 이는 새로운 약물이 아닌 약물 전달 방식을 평가하는 연구입니다.",
+ "summary_ko": "이 연구는 표준 선행치료(modified FOLFIRINOX 및 SBRT)를 완료한 경계성 절제 가능 췌관선암(PDAC) 환자 10명을 대상으로 동맥 내 미세관류(TAMP)를 통한 gemcitabine(젬시타빈) 투여의 안전성과 타당성을 평가하는 1/2상 임상시험입니다. RenovoCath 카테터 시스템을 이용하여 종양 혈류에 직접 항암제를 투여하며, 주요 목표는 치료의 안전성 및 내인성 평가입니다. 이차 목표로는 수술 후 병리학적 종양 퇴행과 수술 절제면 상태를 평가합니다. 결과는 국소 지역적 항암화학요법 전략의 향후 연구를 위한 데이터 제공을 목표로 합니다.",
  "summary_source": "llm",
  "tags": [
   "Neoadjuvant Therapy",
@@ -59,28 +69,22 @@
   "Intra-arterial Chemotherapy"
  ],
  "title": "PDAC Regression and Intraoperative Surgical Margin With Neoadjuvant TAMP (PRISM-TAMP)",
- "title_ko": "경계성 절제 가능 췌관선암 환자를 위한 선행치료 시 젬시타빈(gemcitabine)의 경동맥 미세관류(TAMP)를 평가하는 PRISM-TAMP 임상시험",
+ "title_ko": "경계성 절제 가능 췌관선암에서 선행요법 TAMP 젬시타빈의 안전성 및 타당성 평가(PRISM-TAMP)",
  "trial": {
   "conditions": [
    "Pancreatic Ductal Adenocarcinoma (PDAC)",
    "Borderline Resectable Pancreatic Cancer",
    "Pancreatic Neoplasms"
   ],
-  "contacts": [
-   {
-    "email": "conor.oneill@uvm.edu",
-    "name": "Conor O'Neill, MD",
-    "phone": "1 (802) 656-2021"
-   }
-  ],
-  "eligibility_ko": "선정 기준:\n- 조직학적으로 확진된 췌관선암(PDAC)\n- ABC 분류 기준에 따른 경계성 절제 가능 질환\n- PDAC에 대한 이전 치료력이 없음\n- 18세 이상\n- ECOG 수행능력 0 또는 1\n- 서면 동의서 작성 능력과 의지\n\n제외 기준:\n- 국소 진행성 PDAC 또는 전이성 PDAC\n- 선암이 아닌 조직학적 유형\n- 접근 불가능한 동맥 해부학적 구조\n- 젬시타빈(gemcitabine) 과민성 또는 mFOLFIRINOX 치료 금기증",
-  "eligibility_text": "Inclusion Criteria:\n\n* Histologically confirmed pancreatic ductal adenocarcinoma (PDAC).\n* Borderline resectable disease as defined by the ABC classification criteria, incorporating one or more of the following:\n\n  * Anatomy (A): Vascular involvement consistent with borderline resectable or resectable locally advanced-PDAC (e.g., abutment of the superior mesenteric vein or artery, portal vein, or celiac axis) as determined by cross-sectional imaging\n  * Biology (B): Concern for extra-pancreatic metastasis or known N1 disease or suspicious but nonconfirmatory liver/lung lesion(s). CA19-9\\>500 after normalized bilirubin\n  * Condition (C): Functional status and comorbidity profile adequate for curative-intent surgery, as assessed by the multidisciplinary team, specifically WHO PS \\>/=1.\n* No prior treatment for PDAC (e.g., chemotherapy, radiation, or surgery).\n* Age ≥ 18 years.\n* ECOG performance status of 0 or 1.\n* Ability to understand and the willingness to sign a written informed consent.\n\nExclusion Criteria:\n\n* Locally Advanced PDAC or metastatic PDAC\n* Histology other than adenocarcinoma\n* Non-accessible arterial anatomy\n* Gemcitabine hypersensitivity or contraindication to mFOLFIRINOX therapy based on provider assessment",
+  "contacts": [],
+  "eligibility_ko": "선정 기준: 조직학적으로 확진된 췌관선암(PDAC), ABC 분류 기준에 따른 경계성 절제 가능 병기, 18세 이상, ECOG 수행능력 0 또는 1, 서면 동의서 작성 가능, modified FOLFIRINOX 6주기와 정위체부방사선치료(SBRT) 완료.\n\n제외 기준: 국소 진행성 PDAC 또는 전이성 PDAC, 선암(adenocarcinoma)이 아닌 조직학적 유형, 접근 불가능한 동맥 해부학적 구조, 젬시타빈 과민반응.",
+  "eligibility_text": "Inclusion Criteria:\n\n* Histologically confirmed pancreatic ductal adenocarcinoma (PDAC).\n* Borderline resectable disease as defined by the ABC classification criteria, incorporating one or more of the following:\n\n  * Anatomy (A): Vascular involvement consistent with borderline resectable or resectable locally advanced-PDAC (e.g., abutment of the superior mesenteric vein or artery, portal vein, or celiac axis) as determined by cross-sectional imaging\n  * Biology (B): Concern for extra-pancreatic metastasis or known N1 disease or suspicious but nonconfirmatory liver/lung lesion(s). CA19-9\\>500 after normalized bilirubin\n  * Condition (C): Functional status and comorbidity profile adequate for curative-intent surgery, as assessed by the multidisciplinary team, specifically WHO PS \\>/=1.\n* Age ≥ 18 years.\n* ECOG performance status of 0 or 1.\n* Ability to understand and the willingness to sign a written informed consent.\n* Completed 6 cycles of modified FOLFIRINOX chemotherapy and stereotactic body radiation therapy (SBRT).\n\nExclusion Criteria:\n\n* Locally Advanced PDAC or metastatic PDAC\n* Histology other than adenocarcinoma\n* Non-accessible arterial anatomy\n* Gemcitabine hypersensitivity based on provider assessment",
   "enrollment": 10,
   "has_results": false,
   "interventions": [
    "Gemcitabine Delivered by Transarterial Microperfusion"
   ],
-  "last_update_posted": "2026-03-17",
+  "last_update_posted": "2026-12-08",
   "location_countries": [
    "United States"
   ],
@@ -90,19 +94,22 @@
    "biomarkers_required": [],
    "ecog_max": 1,
    "key_exclusions_ko": [
-    "국소 진행성 또는 전이성 췌관선암",
-    "선암이 아닌 다른 조직학적 유형",
-    "접근 불가능한 동맥 해부학적 구조",
-    "젬시타빈 과민성 또는 mFOLFIRINOX 치료 금기증"
+    "국소 진행성 또는 전이성 췌장암",
+    "다른 조직학적 유형",
+    "동맥 접근 불가",
+    "젬시타빈 과민반응"
    ],
-   "max_prior_lines": 0,
+   "max_prior_lines": null,
    "measurable_required": null,
-   "min_prior_lines": 0,
-   "notes_ko": "이전 치료력이 없는 경계성 절제 가능 췌관선암 환자",
+   "min_prior_lines": null,
+   "notes_ko": "표준 선행치료(FOLFIRINOX 및 방사선치료)를 마친 경계성 절제 가능 췌관선암 환자",
    "prior_excluded": [],
-   "prior_required": [],
+   "prior_required": [
+    "FOLFIRINOX",
+    "radiotherapy"
+   ],
    "setting": [
-    "resectable"
+    "neoadjuvant"
    ],
    "source": "llm"
   },
@@ -111,11 +118,11 @@
   "n_locations": 1,
   "nct_id": "NCT07477418",
   "phase": "PHASE1/PHASE2",
-  "primary_completion_date": "2030-12",
+  "primary_completion_date": "2032-12",
   "sex": "ALL",
   "sponsor": "University of Vermont",
-  "start_date": "2026-12",
-  "status": "NOT_YET_RECRUITING",
+  "start_date": "2026-09-18",
+  "status": "ENROLLING_BY_INVITATION",
   "study_type": "INTERVENTIONAL"
  },
  "type": "trial"

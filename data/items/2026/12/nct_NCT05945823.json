@@ -21,11 +21,12 @@
  "id": "nct:NCT05945823",
  "importance": 0.83,
  "key_points_ko": [
-  "이전 전신 치료 경험이 없는 국소 진행성 수술 불가 또는 전이성 췌장암 환자를 대상으로 투여를 진행했습니다.",
-  "유도 단계에서 futibatinib(푸티바티닙) + pembrolizumab(펨브롤리주맙) + mFOLFIRINOX 병용 치료를 시행했습니다.",
-  "공고 치료 단계에서는 푸티바티닙과 펨브롤리주맙 병용 치료를 유지 투여했습니다."
+  "국소 진행성 절제 불가능 또는 전이성 췌장암 및 식도암 환자를 대상으로 합니다.",
+  "췌장암 환자군은 futibatinib, pembrolizumab, mFOLFIRINOX 병용 요법을 받습니다.",
+  "이 연구는 비무작위, 공개, 다기관 제2상 임상시험으로 진행되었습니다.",
+  "목표 등록 환자 수는 총 53명입니다."
  ],
- "last_updated": "2026-12-08",
+ "last_updated": "2026-12-09",
  "links": {
   "doi": null,
   "nct": [
@@ -48,7 +49,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT05945823"
  },
- "summary_ko": "이 연구는 국소 진행성 수술 불가 또는 전이성 췌장암 및 식도암 환자를 대상으로 futibatinib(푸티바티닙)과 pembrolizumab(펨브롤리주맙) 및 표준 항암화학요법의 병용 치료에 대한 유효성과 안전성을 평가한 2상 임상시험입니다. 췌장암 환자군은 유도 치료 단계에서 푸티바티닙, 펨브롤리주맙 및 mFOLFIRINOX(변형 폴피리녹스) 병용요법을 투여받고, 공고 치료 단계에서 푸티바티닙과 펨브롤리주맙 병용요법을 지속 투여받았습니다. 이전 전신 항암 치료 경험이 없는 환자를 대상으로 총 53명이 참여하였습니다.",
+ "summary_ko": "이 연구는 국소 진행성 절제 불가능 또는 전이성 고형암 환자를 대상으로 futibatinib과 pembrolizumab 및 표준 항암화학요법의 병용 치료 효과, 안전성, 내인성을 평가하기 위한 비무작위, 공개, 다기관 제2상 임상시험입니다. 췌장암(췌관선암, PDAC) 환자군은 mFOLFIRINOX와 futibatinib, pembrolizumab 병용 치료를 받습니다. 환자들은 유도 단계에서 병용 치료를 받고, 이후 유지 단계에서 futibatinib과 pembrolizumab 병용 치료를 이어갑니다. 이 임상시험의 목표 인원은 53명입니다.",
  "summary_source": "llm",
  "tags": [
   "Futibatinib",
@@ -62,7 +63,7 @@
   "pancreatic cancer"
  ],
  "title": "Phase 2 Futibatinib in Combination With PD-1 Antibody Based Standard of Care in Solid Tumors",
- "title_ko": "고형암 환자를 대상으로 한 푸티바티닙과 PD-1 항체 기반 표준 치료 병용요법의 2상 임상시험",
+ "title_ko": "진행성 고형암에서 Futibatinib과 PD-1 항체 기반 표준 치료 병용 요법에 대한 제2상 임상시험",
  "trial": {
   "conditions": [
    "Locally Advanced Unresectable or Metastatic Solid Tumors Including Esophageal Cancer",
@@ -72,7 +73,7 @@
    "Pancreatic Cancer"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n• 만 18세 이상\n• 조직학적 또는 세포학적으로 확증된 국소 진행성 수술 불가 또는 전이성 췌관선암\n• 국소 진행성 또는 전이성 질환에 대해 이전 전신 항암 치료 경험이 없는 환자\n• RECIST 기준에 따른 측정 가능한 병변 보유\n• ECOG 수행능력 평가 점수 0점 또는 1점\n• 경구 약물 복용이 가능한 환자\n\n제외 기준:\n• 수술 가능하거나 방사선 치료로 완치 가능성이 있는 국소 진행성 질환\n• 이전 anti-PD-1/PD-L1 억제제 또는 FGF/FGFR 표적 치료제 투여 이력이 있는 환자\n• 칼슘 및 인 항상성 장애 또는 임상적으로 유의미한 망막 질환이 있는 환자\n• 지난 2년 이내 전신 치료가 필요했던 활동성 자가면역 질환 환자\n• 스테로이드 치료가 필요했던 비감염성 폐렴 이력 또는 현재 폐렴이 있는 환자",
+  "eligibility_ko": "선정 기준:\n1. 동의서 서명 시점 기준 만 18세 이상인 자\n2. 조직학적 또는 세포학적으로 확진된 국소 진행성 절제 불가능 또는 전이성 췌관선암(PDAC) 환자 (코호트 B)\n3. 국소 진행성, 절제 불가능 또는 전이성 질환에 대해 이전에 전신 치료를 받은 적이 없는 자\n4. RECIST 기준에 따른 측정 가능한 병변이 있는 자\n5. ECOG 수행능력 상태가 0 또는 1인 자\n6. 장기 기능이 적절한 자\n7. 경구 약물 복용이 가능한 자\n\n제외 기준:\n1. 방사선 치료로 절제 가능하거나 잠재적으로 완치 가능한 국소 진행성 질환이 있는 자\n2. 이전에 anti-PD-1/PD-L1 또는 FGF/FGFR 표적 치료제를 투여받은 적이 있는 자\n3. 칼슘 및 인 항상성 장애의 병력 또는 현재 증거가 있는 자\n4. 임신 또는 수유 중인 여성\n5. 활동성 자가면역 질환이 있는 자",
   "eligibility_text": "Inclusion criteria\n\n1. Is ≥18 years of age at the time of informed consent\n2. Cohort A: Histologically or cytologically confirmed, locally advanced, unresectable or metastatic adenocarcinoma or squamous cell carcinoma of the esophagus or advanced/metastatic Siewert type 1 adenocarcinoma of the esophagogastric junction (EGJ).\n3. Cohort B: Histologically or cytologically confirmed, locally advanced, unresectable or metastatic pancreatic ductal adenocarcinoma.\n4. No prior systemic treatment for locally advanced, unresectable or metastatic disease\n5. Measurable disease as defined by Response Evaluation Criteria in Solid Tumors (RECIST) guidelines.\n6. Eastern Cooperative Oncology Group (ECOG) performance status 0 or 1\n7. Adequate organ function\n8. Able to take medications orally\n\nExclusion Criteria\n\n1. Has locally advanced disease that is resectable or potentially curable with radiation therapy (as determined by local investigator).\n2. Has an adenocarcinoma histology and is eligible to receive approved targeted therapy (eg, HER-2 positive patients).\n3. Has received prior treatment with an anti-PD-1/PD-L1 or FGF/FGFR targeting drug, or any other agent directed to stimulatory or co-stimulatory T-cell receptor.\n4. Has known additional malignancy that is progressing or requires active treatment.\n5. History or current evidence of calcium and phosphate homeostasis disorder\n6. Current evidence of clinically significant retinal disorder\n7. Pregnant or lactating female.\n8. Has known hypersensitivity or severe reaction to any of the study drugs or their excipients.\n9. Has a diagnosis of immunodeficiency.\n10. Has known human immunodeficiency virus (HIV) and/or history of Hepatitis B or C infections, or known to be positive for Hepatitis B antigen (HBsAg)/ Hepatitis B virus (HBV) DNA or Hepatitis C antibody or RNA.\n11. Has an active autoimmune disease that has required systemic treatment in the past 2 years\n12. Has a history of (noninfectious) pneumonitis that required steroids or has current pneumonitis.\n13. Has had an allogenic tissue/organ transplant.",
   "enrollment": 53,
   "has_results": false,
@@ -99,17 +100,18 @@
    "biomarkers_required": [],
    "ecog_max": 1,
    "key_exclusions_ko": [
-    "이전 PD-1/PD-L1 억제제 또는 FGFR 표적 치료제를 투여받은 환자",
-    "수술이나 방사선 치료로 완치 가능한 국소 진행성 환자",
-    "활동성 자가면역 질환이 있는 환자",
-    "망막 질환 또는 칼슘/인 항상성 장애가 있는 환자"
+    "이전에 면역관문억제제 또는 FGFR 표적 치료를 받은 경우",
+    "임신 또는 수유 중인 경우",
+    "칼슘 및 인 항상성 장애가 있는 경우",
+    "활동성 자가면역 질환이 있는 경우"
    ],
    "max_prior_lines": 0,
    "measurable_required": true,
    "min_prior_lines": 0,
-   "notes_ko": "이전 전신 항암 치료를 받은 적이 없는 국소 진행성 수술 불가 또는 전이성 췌장암 환자",
+   "notes_ko": "이전 전신 치료력이 없는 국소 진행성 또는 전이성 췌장암 환자",
    "prior_excluded": [
-    "immunotherapy"
+    "immunotherapy",
+    "KRAS_inhibitor"
    ],
    "prior_required": [],
    "setting": [

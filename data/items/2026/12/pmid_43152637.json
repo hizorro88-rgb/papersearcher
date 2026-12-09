@@ -1,0 +1,69 @@
+{
+ "abstract": "BACKGROUND: Adenosquamous carcinoma of the pancreas (ASCP) is a rare variant of pancreatic ductal adenocarcinoma with extremely poor prognosis. The oral drug Minnelide inhibits the Transcription Factor IIH complex, reducing expression of MYC, a key driver of ASCP. This Phase II single-center study was designed to assess the clinical benefit of Minnelide in ASCP patients (NCT04896073).\nMETHODS: Adult patients with previously treated, advanced ASCP were eligible. Participants self-administered Minnelide (2 or 2.5 mg) daily on days 1-21 of a 28-day cycle. The primary objective was assessment of clinical benefit rate (CBR). Historical data on response to standard chemotherapy was obtained from Minnelide study participants and from contemporary ASCP patients enrolled on the NCI Rare Solid Tumor Natural History Study (NCT03739827).\nRESULTS: Twelve patients received Minnelide treatment. One patient met the study clinical benefit criteria of stable disease for more than 16 weeks (CBR = 8.3%). The most common treatment-related adverse events were nausea, vomiting, anemia, and thrombocytopenia. Historically, ASCP patients in the NCI Natural History study had median time on treatment of 23.5 weeks (n = 14, range: 1.9-39) on first-line FOLFIRINOX, and 14.5 weeks (n = 16; range: 1.4-31.1) when receiving gemcitabine/ nab-paclitaxel.\nCONCLUSIONS: Anti-tumor activity of single-agent oral Minnelide was insufficient to provide 16 weeks of clinical benefit to most ASCP patients. Future studies in this difficult to treat patient population will focus on combination of Minnelide with other targeted agents. This study demonstrates feasibility of prospective interventional trials in an ultra-rare, aggressive cancer.",
+ "authors": [
+  "Alewine C",
+  "Lee MJ",
+  "Donahue RN",
+  "Patel K",
+  "Kabbara K",
+  "Alam MS",
+  "Lee S",
+  "Rastogi S"
+ ],
+ "categories": [
+  "drug",
+  "treatment",
+  "trial"
+ ],
+ "entities": [
+  "folfirinox",
+  "gem-nabp"
+ ],
+ "evidence": "phase2",
+ "first_seen": "2026-12-09",
+ "history": [
+  {
+   "date": "2026-12-09",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43152637",
+ "importance": 0.8,
+ "key_points_ko": [
+  "이전 치료를 받은 진행성 췌장 선편평세포암 환자 12명 중 16주 이상 안정 병변을 보인 환자는 1명으로 임상적 이득률(CBR)은 8.3%였습니다.",
+  "가장 흔하게 발생한 치료 관련 부작용은 메스꺼움, 구토, 빈혈, 혈소판 감소증이었습니다.",
+  "자연사 연구 대조군 데이터에서 1차 치료 FOLFIRINOX(폴피리녹스)의 중앙 치료 기간은 23.5주, gemcitabine(젬시타빈)/nab-paclitaxel(납-파클리탁셀)은 14.5주였습니다."
+ ],
+ "last_updated": "2026-12-09",
+ "links": {
+  "doi": "10.1093/oncolo/oyag487",
+  "nct": [
+   "NCT03739827",
+   "NCT04896073"
+  ],
+  "pmcid": null,
+  "pmid": "43152637"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-08",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Oncologist",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43152637/"
+ },
+ "summary_ko": "예후가 매우 불량한 희귀 췌장암 유형인 진행성 췌장 선편평세포암(ASCP) 환자를 대상으로 경구 표적치료제 Minnelide(미넬라이드)의 효과와 안전성을 평가한 2상 임상시험 결과입니다. 이전에 표준 항암치료를 받은 성인 환자 12명에게 Minnelide를 투여한 결과, 16주 이상 질병이 진행되지 않고 유지된 환자는 1명(임상적 이득률 8.3%)에 그쳤습니다. 주된 치료 관련 부작용으로는 메스꺼움, 구토, 빈혈, 혈소판 감소증이 보고되었습니다. 연구진은 Minnelide 단일 투여로는 충분한 효과를 보이지 못했으므로, 향후 다른 표적 치료제와의 병용 요법 연구가 필요하다고 결론지었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Phase II study of Minnelide in patients with advanced previously treated adenosquamous carcinoma of the pancreas",
+ "title_ko": "이전 치료 경험이 있는 진행성 췌장 선편평세포암 환자를 대상으로 한 Minnelide 2상 임상시험",
+ "trial": null,
+ "type": "paper"
+}

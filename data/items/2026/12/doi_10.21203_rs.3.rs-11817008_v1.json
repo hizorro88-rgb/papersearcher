@@ -1,0 +1,60 @@
+{
+ "abstract": "<title>Abstract</title>  <p>Background.  Interferon-responsive macrophages are found in several solid tumors. Whether their transcriptional features recur across patients with pancreatic ductal adenocarcinoma (PDAC) and across single-cell and single-nucleus assays remains unclear. Methods.  We analyzed five public cohorts comprising 247 participants and 270 specimens or spatial sections. We estimated the fraction of interferon-high macrophages per donor and compared interferon-high and interferon-low macrophages using donor-paired pseudobulk models in three cohorts. We excluded state-defining genes from the cross-cohort comparison of expression changes and used paired Wilcoxon tests to evaluate CD47 expression. Spatial and bulk transcriptomic data provided tissue and clinical context. We compared steady-state transcription factor activity with RNA velocity-based perturbation results. Results.  The median fraction of interferon-high macrophages in the discovery cohort was 29.9% in PDAC and 8.6% in nonmalignant pancreas (p = 0.0010). Interferon-high macrophages were detected after neoadjuvant therapy and in metastatic biopsies. They showed higher expression of genes involved in major histocompatibility complex class I antigen processing in the discovery cohort. CD47 transcript levels were higher in interferon-high macrophages in 22 of 31, 26 of 34, and 14 of 15 paired donors across the three cohorts. Across all shared genes outside the state-defining signature, fold-change correlations with the discovery cohort were weak in both external cohorts (Spearman ρ = 0.059 and 0.120). No single transcription factor passed multiple-testing correction in the 1,000-permutation RegVelo analysis (184 tests, minimum adjusted p = 0.797). Conclusions.  An interferon-associated macrophage state recurs across PDAC cohorts. The consistent difference in CD47 transcript levels supports testing the functional role of CD47 in this state.</p>",
+ "authors": [
+  "Li J",
+  "Chen Y",
+  "Wang G",
+  "Cheng J",
+  "Song Z",
+  "Zhang Z."
+ ],
+ "categories": [
+  "basic",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-09",
+ "history": [
+  {
+   "date": "2026-12-09",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.21203/rs.3.rs-11817008/v1",
+ "importance": 0.69,
+ "key_points_ko": [
+  "인터페론-고(high) 대식세포 비율 중앙값은 췌장암에서 29.9%로, 비악성 췌장 조직의 8.6%보다 유의하게 높았습니다(p=0.0010).",
+  "3개 코호트의 환자-대조군 분석 결과, 다수 환자(각각 31명 중 22명, 34명 중 26명, 15명 중 14명)의 인터페론-고 대식세포에서 CD47 전사체 수준이 더 높았습니다.",
+  "인터페론 관련 대식세포 상태는 선행치료(neoadjuvant therapy) 후 조직 및 전이성 병변 검체에서도 검출되었습니다."
+ ],
+ "last_updated": "2026-12-09",
+ "links": {
+  "doi": "10.21203/rs.3.rs-11817008/v1",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-08",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Research Square",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1387404"
+ },
+ "summary_ko": "본 연구는 췌관선암종(PDAC) 환자에서 인터페론 반응성 대식세포의 전사적 특징이 재현되는지 확인하기 위해 247명의 환자와 270개 검체를 포함하는 5개 코호트를 통합 분석했습니다. 분석 결과, 췌관선암종 조직에서는 정상 췌장 조직보다 인터페론 활성이 높은 대식세포의 비율이 유의하게 높았으며 선행치료 후나 전이 병변에서도 관찰되었습니다. 또한 3개 코호트 전반에서 인터페론-고(high) 대식세포가 인터페론-저(low) 대식세포에 비해 CD47 발현 수준이 일관되게 높은 것으로 나타났습니다. 연구진은 이러한 결과가 췌장암 내 인터페론 관련 대식세포에서 CD47의 기능적 역할을 규명할 근거가 된다고 밝혔습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Patient-reproducible interferon-associated macrophage states in pancreatic ductal adenocarcinoma: donor-aware integration of cis- regulatory networks, RNA velocity, and spatial transcriptomics",
+ "title_ko": "췌관선암종에서 환자 간 재현성을 보이는 인터페론 관련 대식세포 상태: 시스 조절 네트워크, RNA 속도론 및 공간 전사체 통합 분석",
+ "trial": null,
+ "type": "preprint"
+}

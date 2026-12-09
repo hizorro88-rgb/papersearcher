@@ -1,0 +1,61 @@
+{
+ "abstract": "BACKGROUND: Modifiable factors associated with pancreatic cancer risk in atrial fibrillation (AF) populations remain poorly defined. We aimed to evaluate the associations of oral health status and oral hygiene behaviors with incident pancreatic cancer in individuals with AF.\nMETHODS: Using the Korean National Health Insurance Service database, adults (≥ 40 years) with AF who received oral health screening were included. Exposures were periodontitis, toothbrushing frequency, tooth loss, dental visits, and dental scaling. The primary outcome was incident pancreatic cancer (≥ 2 claims for ICD-10 C25 plus V193). Cox proportional hazards models estimated hazard ratios (HRs) and 95% confidence intervals (CIs). Propensity score matching (PSM; 1:4) was performed to balance baseline characteristics.\nRESULTS: Among 31,377 participants (mean age, 56.0 years; 64.0% men), 231 (0.74%) developed pancreatic cancer over a median 15.7-year follow-up. In multivariable analyses, periodontitis was associated with higher pancreatic cancer risk and remained significant after PSM (HR, 1.69; 95% CI, 1.08-2.63). Frequent toothbrushing (≥ 3 times/day) was linked to lower risk (HR, 0.84; 95% CI, 0.70-0.98). Tooth loss, dental visits, and dental scaling were not consistently associated after multivariable adjustment.\nCONCLUSION: In this population-based AF cohort, periodontitis was associated with higher pancreatic cancer incidence. Further studies are needed to determine whether these associations are causal and whether improving oral health can modify pancreatic cancer risk.",
+ "authors": [
+  "Chang Y",
+  "Leem GH",
+  "Wang S",
+  "Lee HB",
+  "Park JH",
+  "Song TJ"
+ ],
+ "categories": [
+  "diagnosis",
+  "supportive",
+  "industry"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-09",
+ "history": [
+  {
+   "date": "2026-12-09",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43150113",
+ "importance": 0.67,
+ "key_points_ko": [
+  "치주염(periodontitis)이 있는 심방세동 환자는 치주염이 없는 환자에 비해 췌장암 발생 위험비(HR)가 1.69배 높았습니다(95% 신뢰구간[CI], 1.08-2.63).",
+  "하루 3회 이상 양치질을 하는 경우 췌장암 발생 위험비가 0.84로 낮아졌습니다(95% 신뢰구간, 0.70-0.98).",
+  "심방세동 환자 31,377명을 중앙값 15.7년 동안 추적 관찰한 결과 총 231명(0.74%)에서 췌장암이 발생했습니다."
+ ],
+ "last_updated": "2026-12-09",
+ "links": {
+  "doi": "10.1186/s12903-026-09820-3",
+  "nct": [],
+  "pmcid": "PMC13842932",
+  "pmid": "43150113"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-09-17",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "BMC Oral Health",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43150113/"
+ },
+ "summary_ko": "본 연구는 한국 국민건강보험공단 데이터를 활용하여 심방세동(atrial fibrillation) 환자 31,377명의 구강 건강 상태와 췌장암 발생 위험 간의 연관성을 분석했습니다. 중앙값 15.7년의 추적 관찰 기간 동안 231명(0.74%)에서 췌장암이 발생했습니다. 분석 결과 치주염(periodontitis) 병력이 있는 경우 췌장암 발병 위험이 유의하게 높았으며, 하루 3회 이상 양치질을 하는 경우 위험이 낮아졌습니다. 이는 구강 건강 상태 관리가 췌장암 발생 위험에 영향을 줄 수 있음을 시사합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Association of oral health with incident pancreatic cancer among individuals with atrial fibrillation: a population-based cohort study",
+ "title_ko": "심방세동 환자에서 구강 건강 상태와 췌장암 발생 위험의 연관성: 인구 기반 코호트 연구",
+ "trial": null,
+ "type": "paper"
+}

@@ -9,7 +9,9 @@
   "Yellu M"
  ],
  "categories": [
-  "surgery"
+  "surgery",
+  "treatment",
+  "supportive"
  ],
  "entities": [],
  "evidence": "observational",
@@ -23,7 +25,12 @@
  ],
  "id": "pmid:43149507",
  "importance": 0.77,
- "key_points_ko": [],
+ "key_points_ko": [
+  "총 30,842건의 초기 수술 중 30일 및 90일 가중 재입원율은 각각 18.3%, 28.7%였습니다.",
+  "수술 건수가 가장 많은 병원 그룹은 가장 적은 병원 그룹에 비해 30일 재입원 위험이 낮았습니다 (조정 오즈비 0.63).",
+  "수술 건수가 가장 많은 병원 그룹은 90일 재입원 위험도 낮았습니다 (조정 오즈비 0.66).",
+  "주요 재입원 진단은 치료 합병증(24.3%), 수술 후 소화기 합병증(10.7%), 패혈증(9.8%) 순이었습니다."
+ ],
  "last_updated": "2026-12-08",
  "links": {
   "doi": "10.14701/ahbps.26-222",
@@ -45,11 +52,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43149507/"
  },
- "summary_ko": "BACKGROUNDS/AIMS: We evaluated whether hospital-volume associations differ between early and late readmission after pancreatic resection in patients with pancreatic cancer. METHODS: We analyzed adults with an index-admission pancreatic malignancy code in the 2016-2022 Nationwide Readmissions Database.",
- "summary_source": "excerpt",
+ "summary_ko": "이 연구는 췌장암 환자가 췌장 절제술을 받은 후 병원 수술 건수가 조기 및 후기 재입원에 미치는 영향을 평가했습니다. 2016년부터 2022년까지의 전국 재입원 데이터베이스를 분석하여 수술 후 30일 및 90일 재입원율을 조사했습니다. 연구 결과, 수술 건수가 가장 많은 병원은 가장 적은 병원에 비해 30일 및 90일 재입원 위험이 유의하게 낮았습니다. 주요 재입원 원인으로는 치료 합병증, 수술 후 소화기 합병증, 패혈증이 있었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Hospital volume and timing-specific readmission after pancreatic resection in patients with pancreatic cancer: A nationwide retrospective cohort study, 2016-2022",
- "title_ko": null,
+ "title_ko": "췌장암 환자에서 췌장 절제술 후 병원 수술 건수와 시기별 재입원율: 2016-2022년 전국 후향적 코호트 연구",
  "trial": null,
  "type": "paper"
 }

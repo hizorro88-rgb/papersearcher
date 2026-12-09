@@ -1,0 +1,63 @@
+{
+ "abstract": "To compare the safety, pancreatic function, and quality of life of robot-assisted duodenum-preserving pancreatic head resection (R-DPPHR) and robot-assisted pylorus-preserving pancreaticoduodenectomy (R-PPPD) in the treatment of benign/low-grade malignant tumors of the pancreatic head. A retrospective cohort study of 300 consecutive patients (156 R-DPPHR and 144 R-PPPD) was performed; confounding was controlled using propensity score-based overlap weighting. The primary endpoint was the 12-month cumulative incidence of new-onset diabetes mellitus (NODM), analysed with an overlap-weighted Fine-Gray competing-risk model. Secondary endpoints included severe complications (Clavien-Dindo grade > = III), postoperative pancreatic fistula (POPF) grade B/C, delayed gastric emptying (DGE), operative time, blood loss, hospital stay, faecal elastase-1 (FE-1, exocrine pancreatic function), weight change, and quality of life (EORTC QLQ-C30). Weighted logistic and linear regression with robust variance and Benjamini-Hochberg false-discovery-rate control were used for secondary endpoints. The 12-month cumulative incidence of NODM was 18.2% (95% CI 12.8-25.7) after R-DPPHR versus 24.6% (95% CI 18.2-33.0) after R-PPPD; the difference was not statistically significant in the primary overlap-weighted Fine-Gray analysis (sHR 0.71, 95% CI 0.36-1.39, P = 0.322). R-DPPHR was associated with fewer Clavien-Dindo grade > = III complications (12% vs. 34%, OR 0.21, FDR-adjusted P = 0.002), fewer grade B/C POPF (9% vs. 25%, OR 0.24, FDR-adjusted P = 0.009), and less DGE (3% vs. 22%, OR 0.21, FDR-adjusted P = 0.034). Operative time was longer (280.6 vs. 232.2 min, P < 0.001) and blood loss lower (median 195 [130, 313] vs. 305 [210, 493] mL, P < 0.001); hospital stay was similar (10.4 vs. 12.0 days, P = 0.062). At 12 months, FE-1 was higher (250.0 vs. 161.6 ug/g, P < 0.001), weight loss was less (-3.4% vs. -7.5%, P < 0.001), and QLQ-C30 global health scores were higher (P < 0.001). In strictly selected benign or low-grade malignant tumours of the pancreatic head, R-DPPHR did not significantly reduce 12-month NODM compared with R-PPPD in this single-centre retrospective cohort, although the direction of effect favoured R-DPPHR and the study was underpowered for this endpoint (post hoc power 0.27). R-DPPHR was associated with fewer severe complications and better preserved exocrine pancreatic function, nutritional status, and quality of life. These hypothesis-generating findings require confirmation in multicentre prospective studies before any broader recommendation.",
+ "authors": [
+  "Hu H",
+  "Liu Z",
+  "Huang Y",
+  "He T"
+ ],
+ "categories": [
+  "surgery",
+  "treatment",
+  "supportive",
+  "diagnosis"
+ ],
+ "entities": [
+  "whipple"
+ ],
+ "evidence": "observational",
+ "first_seen": "2026-12-09",
+ "history": [
+  {
+   "date": "2026-12-09",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43149926",
+ "importance": 0.77,
+ "key_points_ko": [
+  "수술 후 12개월 신규 당뇨병 누적 발생률은 R-DPPHR군 18.2%, R-PPPD군 24.6%로 통계적 유의차가 없었습니다(P=0.322).",
+  "중증 합병증(12% 대 34%), B/C등급 췌장루(9% 대 25%), 위배출지연(3% 대 22%) 발생률은 R-DPPHR군에서 유의하게 낮았습니다.",
+  "R-DPPHR군은 출혈량이 적었고, 12개월 시점 췌장 외분비 기능(대변 엘라스타제-1 250.0 대 161.6 ug/g)과 삶의 질이 더 잘 보존되었습니다."
+ ],
+ "last_updated": "2026-12-09",
+ "links": {
+  "doi": "10.1007/s11701-026-04230-7",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43149926"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Comparative Study"
+ ],
+ "published_at": "2026-12-08",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Robot Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43149926/"
+ },
+ "summary_ko": "췌장 머리 부위의 양성 및 저등급 악성 종양 환자 300명을 대상으로 로봇 십이지장 보존 췌두부 절제술(R-DPPHR)과 로봇 유문보존 췌십이지장절제술(R-PPPD)의 안전성과 기능적 결과를 후향적으로 비교했습니다. 12개월 시점 신규 당뇨병 발생률은 두 군 간에 통계적으로 유의한 차이가 없었습니다. 그러나 R-DPPHR 수술을 받은 환자군에서 중증 합병증, 임상적 췌장루, 위배출지연 발생률이 유의하게 낮았습니다. 또한 R-DPPHR군은 췌장 외분비 기능 보존, 체중 유지 및 삶의 질 측면에서 더 나은 결과를 보였습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Robot-assisted duodenum-preserving pancreatic head resection versus robot-assisted pylorus-preserving pancreaticoduodenectomy for benign and low-grade malignant tumors of the pancreatic head: a single-center retrospective cohort study on safety and functional outcomes",
+ "title_ko": "췌두부 양성 및 저등급 악성 종양에서 로봇 십이지장 보존 췌두부 절제술과 로봇 유문보존 췌십이지장절제술의 비교: 안전성 및 기능적 결과에 대한 단일기관 후향적 연구",
+ "trial": null,
+ "type": "paper"
+}

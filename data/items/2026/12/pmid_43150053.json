@@ -1,0 +1,61 @@
+{
+ "abstract": "BACKGROUND: Lymph node metastasis (LNM) is a critical prognostic factor in pancreatic ductal adenocarcinoma (PDAC), but preoperative prediction remains challenging. This study aimed to evaluate the predictive value of combining dual-energy CT (DECT) multiparameters with clinical indicators for LNM in PDAC, and to develop a preoperative model to support clinical decision-making.\nMETHODS: A total of 126 pathologically confirmed PDAC patients were retrospectively enrolled and divided into training (n=87) and test (n=39) cohorts. Univariate and multivariate Logistic regression were used to identify independent predictors of LNM and construct a combined model. Model performance was assessed using the area under the receiver operating characteristic curve (AUC), calibration curves, and decision curve analysis (DCA).\nRESULTS: Multivariate logistic regression identified CA19-9, intratumoral necrosis, and the slope of the energy attenuation curve (λ) in venous phase (λ_VP) as independent predictors of LNM. The combined model yielded an AUC of 0.816 (95% CI: 0.730-0.874) in the training cohort and 0.761 (95% CI: 0.613-0.909) in the test cohort, with satisfactory calibration (Hosmer-Lemeshow test: P = 0.722 and P = 0.604, respectively). DCA confirmed superior net benefit within threshold probabilities of 0-0.78 (training cohort) and 0-0.80 (test cohort).\nCONCLUSION: The combined model integrating DECT multiparameters and clinical indicators can effectively predict LNM in PDAC, with favourable diagnostic performance and promising clinical application value.",
+ "authors": [
+  "Zhu H",
+  "Ming S",
+  "Cheng P",
+  "Zhang W",
+  "Li J",
+  "Wang B",
+  "Jiang M",
+  "Zhu C"
+ ],
+ "categories": [
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-09",
+ "history": [
+  {
+   "date": "2026-12-09",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43150053",
+ "importance": 0.67,
+ "key_points_ko": [
+  "다변량 로지스틱 회귀 분석 결과 CA19-9, 종양 내 괴사, 정맥기 에너지 감쇠 곡선 기울기(λ_VP)가 림프절 전이를 예측하는 독립 인자로 나타났습니다.",
+  "복합 예측 모델의 예측 성능(AUC)은 훈련 코호트에서 0.816(95% CI: 0.730-0.874), 시험 코호트에서 0.761(95% CI: 0.613-0.909)을 기록했습니다.",
+  "의사결정 곡선 분석(DCA) 결과 훈련 코호트(임계 확률 0~0.78) 및 시험 코호트(0~0.80)에서 우수한 순이익을 확인했습니다."
+ ],
+ "last_updated": "2026-12-09",
+ "links": {
+  "doi": "10.1186/s12880-026-02765-7",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43150053"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-09-12",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "BMC Med Imaging",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43150053/"
+ },
+ "summary_ko": "이 연구는 췌관선암(PDAC) 환자에서 수술 전 림프절 전이(LNM)를 예측하기 위해 이중 에너지 CT(DECT) 다중 매개변수와 임상 지표를 결합한 예측 모델을 개발하고 검증했습니다. 병리학적으로 확진된 췌관선암 환자 126명을 훈련 코호트(87명)와 시험 코호트(39명)로 나누어 후향적으로 분석했습니다. 다변량 분석 결과 CA19-9 수치, 종양 내 괴사, 정맥기 에너지 감쇠 곡선 기울기(λ_VP)가 림프절 전이의 독립적인 예측 인자로 확인되었습니다. 이 세 가지 지표를 통합한 복합 모델은 양호한 진단 정확도를 보여 임상적 의사결정을 지원할 가능성을 제시했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Model construction and validation of dual-energy CT multi-parameters combined with clinical indicators for predicting lymph node metastasis in pancreatic ductal adenocarcinoma",
+ "title_ko": "췌관선암의 림프절 전이 예측을 위한 이중 에너지 CT 다중 매개변수와 임상 지표 결합 모델 구축 및 검증",
+ "trial": null,
+ "type": "paper"
+}

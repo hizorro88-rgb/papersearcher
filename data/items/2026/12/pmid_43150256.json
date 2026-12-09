@@ -1,0 +1,64 @@
+{
+ "abstract": "BACKGROUND: Synchronous liver metastasis is an important prognostic factor in patients with pancreatic neuroendocrine tumors (PNETs). Imaging features of the primary tumor may provide information on metastatic propensity beyond direct assessment of the liver, but the contribution of the peritumoral region remains unclear. We therefore evaluated a CT-based radiomics model incorporating intratumoral and peritumoral features for preoperative prediction of synchronous liver metastasis in PNETs.\nMETHODS: This retrospective study included 109 patients with pathologically confirmed PNETs. Patients were randomly assigned to a training cohort (n = 76) and a test cohort (n = 33). Radiomics features were extracted from intratumoral, 3-mm peritumoral, and combined intratumoral-peritumoral regions. After model comparison, the best-performing radiomics model was combined with the independent clinical predictor identified by logistic regression. Model performance was evaluated using discrimination, calibration, decision curve analysis, and Shapley additive explanations.\nRESULTS: Among the radiomics models, the intratumoral-peritumoral model achieved the best performance, with areas under the receiver operating characteristic curve of 0.964 and 0.885 in the training and test cohorts, respectively. Tumor margin was the only independent clinical predictor. Incorporating the radiomics signature with tumor margin further improved model performance, yielding AUCs of 0.967 (95% CI, 0.933-1.000) in the training cohort and 0.907 (95% CI, 0.793-1.000) in the test cohort. The combined model also correctly identified six of eight patients with CT-occult synchronous liver metastasis.\nCONCLUSIONS: A CT-based radiomics model integrating intratumoral and peritumoral features showed good performance for preoperative risk stratification of synchronous liver metastasis in PNETs. Combining radiomics with CT semantic features may provide complementary information for identifying patients at increased risk of CT-occult synchronous liver metastasis.",
+ "authors": [
+  "Liu JB",
+  "Liu Y",
+  "Tang C",
+  "Li YX",
+  "Guo Q",
+  "Lyu ZN",
+  "Peng P"
+ ],
+ "categories": [
+  "diagnosis",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-09",
+ "history": [
+  {
+   "date": "2026-12-09",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43150256",
+ "importance": 0.54,
+ "key_points_ko": [
+  "췌장 신경내분비종양 환자 109명의 데이터를 바탕으로 수술 전 동시성 간전이 위험을 평가하는 예측 모델을 개발했습니다.",
+  "종양 내·주위 라디오믹스 특성과 종양 경계를 통합한 결합 모델은 검증군에서 AUC 0.907(95% CI, 0.793-1.000)의 높은 예측 정확도를 기록했습니다.",
+  "일반 CT상 감지되지 않은 동시성 간전이(CT-occult metastasis) 환자 8명 중 6명을 해당 모델로 정밀하게 식별했습니다."
+ ],
+ "last_updated": "2026-12-09",
+ "links": {
+  "doi": "10.1186/s12876-026-05350-y",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43150256"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Validation Study"
+ ],
+ "published_at": "2026-09-18",
+ "relevance": 0.36,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "BMC Gastroenterol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43150256/"
+ },
+ "summary_ko": "췌장 신경내분비종양(PNETs) 환자를 대상으로 수술 전 동시성 간전이 위험을 예측하기 위한 컴퓨터단층촬영(CT) 기반 라디오믹스(radiomics) 모델 개발 연구입니다. 연구진은 병리적으로 확진된 환자 109명을 훈련군(76명)과 검증군(33명)으로 나누어 종양 내부 및 주위 영역의 영상 특징을 분석했습니다. 종양 내·주위 라디오믹스 특징과 임상적 변수인 종양 경계(tumor margin) 특성을 결합한 모델이 가장 뛰어난 예측 성능을 나타냈습니다. 이 통합 모델은 일반 CT 검사에서 명확히 보이지 않았던 간전이 환자 8명 중 6명을 정확히 식별했습니다.",
+ "summary_source": "llm",
+ "tags": [
+  "신경내분비종양"
+ ],
+ "title": "Development and validation of an intratumoral-peritumoral radiomics-clinical model for preoperative prediction of synchronous liver metastasis in pancreatic neuroendocrine tumors",
+ "title_ko": "췌장 신경내분비종양 환자의 동시성 간전이 수술 전 예측을 위한 종양 내·주위 라디오믹스-임상 결합 모델의 개발 및 검증",
+ "trial": null,
+ "type": "paper"
+}
