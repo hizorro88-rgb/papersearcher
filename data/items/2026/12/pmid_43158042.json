@@ -1,0 +1,54 @@
+{
+ "abstract": null,
+ "authors": [],
+ "categories": [
+  "basic",
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-10",
+ "history": [
+  {
+   "date": "2026-12-10",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43158042",
+ "importance": 0.6,
+ "key_points_ko": [
+  "해당 논문은 췌장암에서 hsa_circ_0050102의 역할과 분자 기전을 다룬 연구였습니다.",
+  "저널 측에 의해 논문 철회가 공지되었습니다.",
+  "초록에 구체적인 생존기간, 환자 수, 반응률 등의 수치는 명시되지 않았습니다."
+ ],
+ "last_updated": "2026-12-10",
+ "links": {
+  "doi": "10.1093/carcin/bgag029",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43158042"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Retraction Notice"
+ ],
+ "published_at": "2026-12-04",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Carcinogenesis",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43158042/"
+ },
+ "summary_ko": "본 논문은 Carcinogenesis 저널에 게재되었던 췌장암 관련 논문의 철회(Retraction) 공지입니다. 초록에 추가적인 실험 결과나 환자 대상 수치는 명시되지 않았습니다. 원저 논문의 연구 내용과 결과는 철회되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Retraction: The promoting effects of hsa_circ_0050102 in pancreatic cancer and the molecular mechanism by targeting miR-1182/NPSR1",
+ "title_ko": "철회: 췌장암에서 hsa_circ_0050102의 촉진 효과 및 miR-1182/NPSR1 표적을 통한 분자 기전",
+ "trial": null,
+ "type": "paper"
+}

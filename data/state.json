@@ -1,36 +1,6 @@
 {
  "runs": [
   {
-   "date": "2026-10-10",
-   "llm": {
-    "attempted": 120,
-    "cache_read_tokens": 1446,
-    "errors": [
-     "pmid:42854278: ReadTimeout: The read operation timed out",
-     "nct:NCT07644559: ReadTimeout: The read operation timed out",
-     "nct:NCT07562152: ReadTimeout: The read operation timed out",
-     "nct:NCT06673017: ReadTimeout: The read operation timed out",
-     "nct:NCT06532344: ReadTimeout: The read operation timed out",
-     "nct:NCT07645651: ReadTimeout: The read operation timed out"
-    ],
-    "failed": 6,
-    "input_tokens": 282676,
-    "model": "gemini-3.5-flash-lite",
-    "models_used": {
-     "gemini-3.5-flash-lite": 82,
-     "gemini-3.6-flash": 10,
-     "gemini-3.7-flash": 6,
-     "gemini-3.8-flash": 16
-    },
-    "output_tokens": 103375,
-    "provider": "gemini",
-    "succeeded": 114
-   },
-   "new": 3,
-   "total": 494,
-   "updated": 0
-  },
-  {
    "date": "2026-10-12",
    "llm": {
     "attempted": 120,
@@ -1573,24 +1543,50 @@
    "new": 25,
    "total": 1739,
    "updated": 1
+  },
+  {
+   "date": "2026-12-10",
+   "llm": {
+    "attempted": 45,
+    "cache_read_tokens": 1465,
+    "errors": [
+     "nct:NCT05116072: ReadTimeout: The read operation timed out",
+     "nct:NCT07981298: RuntimeError: gemini-3.5-flash-lite: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later / gemi",
+     "nct:NCT07977944: RuntimeError: gemini-3.5-flash-lite: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later"
+    ],
+    "failed": 3,
+    "input_tokens": 88425,
+    "model": "gemini-3.5-flash-lite",
+    "models_used": {
+     "gemini-3.5-flash": 1,
+     "gemini-3.5-flash-lite": 30,
+     "gemini-3.6-flash": 11
+    },
+    "output_tokens": 28557,
+    "provider": "gemini",
+    "succeeded": 42
+   },
+   "new": 23,
+   "total": 1762,
+   "updated": 1
   }
  ],
  "sources": {
   "clinicaltrials": {
-   "at": "2026-12-09T05:13:32+00:00",
-   "count": 24,
+   "at": "2026-12-10T09:07:15+00:00",
+   "count": 30,
    "error": null,
    "ok": true
   },
   "europepmc": {
-   "at": "2026-12-09T05:13:56+00:00",
-   "count": 1,
+   "at": "2026-12-10T09:07:16+00:00",
+   "count": 3,
    "error": null,
    "ok": true
   },
   "pubmed": {
-   "at": "2026-12-09T05:13:31+00:00",
-   "count": 58,
+   "at": "2026-12-10T09:07:14+00:00",
+   "count": 67,
    "error": null,
    "ok": true
   }

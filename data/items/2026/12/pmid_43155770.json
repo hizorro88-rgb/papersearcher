@@ -1,0 +1,60 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is a highly aggressive and lethal form of cancer. Recent research has uncovered the role of the gut microbiota in influencing PDAC progression and treatment outcomes. Dysbiosis of gut microbiota in PDAC patients has been shown to negatively impact disease progression and treatment efficacy, indicating the therapeutic potential targeting the gut microbe. As PDAC progresses, there is a significant decrease in the abundance of Lactobacillus. Utilizing a subcutaneous tumor model in mice with PDAC, we found that orally administering Lactobacillus inhibited tumor growth and induced apoptosis, accompanied by a beneficial shift in the gut microbial composition. We also observed that Lactobacillus metabolites significantly suppressed pancreatic cancer growth and induced apoptosis in both PDAC cell lines and PDAC organoids. RNA-seq analysis revealed the activation of apoptosis-related pathways in cancer cells treated with Lactobacillus metabolites. Untargeted metabolomics identified Harmaline, a metabolite of Lactobacillus, as a key inhibitor of cancer cell proliferation and inducer of apoptosis through the TNF-NFκB signaling pathway. Our findings demonstrate the potential of Lactobacillus as a novel therapeutic agent for PDAC by modulating the gut microbiota, inhibiting tumor growth, and inducing apoptosis.",
+ "authors": [
+  "Gao W",
+  "Yi J",
+  "Meng M",
+  "Lu C",
+  "Xu F",
+  "Yu C"
+ ],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-10",
+ "history": [
+  {
+   "date": "2026-12-10",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43155770",
+ "importance": 0.54,
+ "key_points_ko": [
+  "췌장암 생쥐 모델에서 락토바실러스(Lactobacillus) 구강 투여 시 종양 성장이 억제되고 암세포 사멸(apoptosis)이 유도되었습니다.",
+  "락토바실러스 대사산물 처리 시 췌장암 세포주 및 오가노이드(organoid) 모델 모두에서 성장이 억제되었습니다.",
+  "비표적 대사체학 분석을 통해 하마라인(Harmaline)이 TNF-NFκB 신호 경로를 거쳐 암세포 증식을 억제하는 핵심 대사산물로 확인되었습니다."
+ ],
+ "last_updated": "2026-12-10",
+ "links": {
+  "doi": "10.1186/s12986-026-01205-1",
+  "nct": [],
+  "pmcid": "PMC13849896",
+  "pmid": "43155770"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-09-18",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Nutr Metab (Lond)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43155770/"
+ },
+ "summary_ko": "췌관선암(PDAC)의 진행에 따라 장내 유익균인 락토바실러스(Lactobacillus)의 수치가 크게 감소하는 것으로 나타났습니다. 연구진은 췌장암 생쥐 모델에 락토바실러스를 구강 투여한 결과 종양 성장이 억제되고 세포 사멸이 유도됨을 확인했습니다. 락토바실러스의 대사산물인 하마라인(Harmaline)이 TNF-NFκB 신호 전달 경로를 통해 암세포 증식을 억제하는 핵심 물질로 밝혀졌습니다. 이 연구는 장내 미생물 조절을 통한 새로운 췌장암 치료법 개발 가능성을 보여줍니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Potential therapeutic effects of Lactobacillus on Pancreatic ductal adenocarcinoma through its metabolite Harmaline",
+ "title_ko": "대사산물 하마라인을 통한 락토바실러스의 췌관선암 치료 효과 잠재성",
+ "trial": null,
+ "type": "paper"
+}

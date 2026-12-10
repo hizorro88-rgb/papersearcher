@@ -25,11 +25,11 @@
   "KRAS G12R 변이는 PI3K-AKT 및 RAF-MEK-ERK 신호 전달이 약화되는 특징을 보입니다.",
   "TCGA-PAAD 메틸화 및 전사체 분석 결과, G12D, G12V, G12R 종양 간에 뚜렷한 프로모터 메틸화 프로파일과 후성유전체 조절인자 차이가 확인되었습니다."
  ],
- "last_updated": "2026-12-08",
+ "last_updated": "2026-12-10",
  "links": {
   "doi": "10.1007/s10555-026-10404-4",
   "nct": [],
-  "pmcid": null,
+  "pmcid": "PMC13845015",
   "pmid": "43147430"
  },
  "pub_types": [

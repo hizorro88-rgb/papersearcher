@@ -1,0 +1,64 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) predominantly affects older adults, yet how aging shapes antitumor immunity in PDAC remains unclear. GDF-15 emerged as a therapeutic target linked to age-associated suppression of antitumor immunity. Across mouse models, human datasets, and clinical samples, aging and GDF-15 were linked to impaired antitumor immunity. GDF-15 neutralization preferentially suppressed tumor growth in aged hosts, with efficacy dependent on host-derived GDF-15 and the presence of T-cells. Improved tumor control was accompanied by enrichment of antigen-receptor and cytokine-response programs without consistent increases in intratumoral CD8+ T-cell abundance, suggesting enhanced responsiveness beyond T-cell recruitment alone. Among patients receiving vaccine-based immunotherapy, higher baseline GDF-15 was associated with older age and shorter overall survival. Adding GDF-15 blockade to the combination of mutant KRAS vaccination and dual checkpoint inhibition further reduced tumor burden in aged mice. These findings support targeting age-associated immune constraints alongside antigen-specific stimulation to enhance PDAC immunotherapy.",
+ "authors": [
+  "Kartalia E",
+  "Young SE",
+  "DeBetta JD",
+  "Okulate I",
+  "Barrett B",
+  "Gross NE",
+  "Hernandez AG",
+  "Sun Y"
+ ],
+ "categories": [
+  "basic",
+  "drug",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-10",
+ "history": [
+  {
+   "date": "2026-12-10",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.64898/2026.12.06.767341",
+ "importance": 0.54,
+ "key_points_ko": [
+  "노화와 GDF-15는 췌장암에서 항종양 면역 손상과 연관되어 있습니다.",
+  "GDF-15 중화는 T세포와 숙주 유래 GDF-15에 의존하여 노화된 숙주에서 종양 성장을 억제했습니다.",
+  "백신 기반 면역치료 환자에서 높은 기저 GDF-15는 더 짧은 전체 생존기간(OS)과 연관되었습니다.",
+  "돌연변이 KRAS 백신과 이중 면역관문 억제제 치료에 GDF-15 차단을 추가하자 노화된 마우스에서 종양 부담이 더욱 감소했습니다."
+ ],
+ "last_updated": "2026-12-10",
+ "links": {
+  "doi": "10.64898/2026.12.06.767341",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-09",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "bioRxiv",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1388985"
+ },
+ "summary_ko": "본 연구는 노화와 연관된 GDF-15가 췌장관선암(PDAC)에서 항종양 면역을 억제하는 기전을 조사했습니다. 마우스 모델, 인간 데이터셋, 임상 검체를 분석한 결과, 노화와 GDF-15는 면역 저하와 연관이 있었습니다. GDF-15 중화 항체 투여는 노화된 숙주에서 종양 성장을 억제했으며, 이는 T세포와 숙주 유래 GDF-15에 의존적이었습니다. 백신 기반 면역치료를 받은 환자 중 기저 GDF-15가 높은 경우는 고령 및 짧은 전체 생존기간(OS)과 연관을 보였습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Targeting Aging-Associated GDF-15 Enhances Antitumor Immunity in Pancreatic Cancer",
+ "title_ko": "노화 관련 GDF-15 표적화를 통한 췌장암 항종양 면역 강화",
+ "trial": null,
+ "type": "preprint"
+}

@@ -1,0 +1,119 @@
+{
+ "abstract": "This is a phase III, multi-center study to evaluate the efficacy and safety of chiauranib plus plus toripalimab, albumin-paclitaxel and gemcitabine as first-line therapy in patients with metastatic pancreatic ductal adenocarcinoma. The study includes two period: Run-in period and Randomized controlled period. The Run-in period is a single-arm, open-label study enrolling approximately 20 participants, who received the combination therapy of chiauranib plus toripalimab, albumin-paclitaxel and gemcitabine. The Randomized controlled period is a randomized, double-blind, parallel-controlled study enrolling approximately 538 participants, who are 1:1 randomly assigned to the experimental arm(chiauranib plus Toripalimab, albumin-paclitaxel and gemcitabine) or the control arm (Chiauranib placebo plus toripalimab placebo, albumin-paclitaxel and gemcitabine).",
+ "authors": [],
+ "categories": [
+  "trial",
+  "drug",
+  "treatment",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "phase3",
+ "first_seen": "2026-12-10",
+ "history": [
+  {
+   "date": "2026-12-10",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT07445295",
+ "importance": 0.96,
+ "key_points_ko": [
+  "전이성 췌장관선암 환자 1차 치료를 위한 3상(phase III) 임상시험입니다.",
+  "목표 환자 수는 약 558명입니다.",
+  "실험군은 chiauranib, toripalimab, albumin-paclitaxel, gemcitabine 병용요법을 투여받습니다."
+ ],
+ "last_updated": "2026-12-10",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT07445295"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:PHASE3"
+ ],
+ "published_at": "2026-03-03",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Chipscreen Biosciences, Ltd.",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT07445295"
+ },
+ "summary_ko": "본 임상시험은 전이성 췌장관선암(metastatic pancreatic ductal adenocarcinoma) 환자 1차 치료로서 chiauranib, toripalimab(PD-1 억제제), albumin-paclitaxel, gemcitabine 병용요법의 유효성과 안전성을 평가하기 위한 다기관 3상(phase III) 연구입니다. 연구는 런인(run-in) 기간과 무작위 대조 기간의 두 단계로 진행되며, 총 558명의 목표 인원을 대상으로 합니다. 실험군에게는 chiauranib, toripalimab, albumin-paclitaxel, gemcitabine 병용요법이 투여되며, 대조군에게는 위약(placebo)과 함께 동일한 항암화학요법이 투여됩니다. 초록에 명시된 구체적인 유효성 및 안전성 결과 수치는 초록에 명시되지 않음.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Chiauranib Plus PD-1 Inhibitor, Albumin-paclitaxel and Gemcitabine in Patients With Metastatic Pancreatic Ductal Adenocarcinoma",
+ "title_ko": "전이성 췌장관선암 환자에서 chiauranib와 PD-1 억제제,  albumin-paclitaxel, gemcitabine 병용요법을 평가하는 3상 임상시험",
+ "trial": {
+  "conditions": [
+   "Metastatic Pancreatic Ductal Adenocarcinoma"
+  ],
+  "contacts": [],
+  "eligibility_ko": "선정 기준:\n- 만 18세 이상 75세 이하의 남성 또는 여성\n- 조직학적 또는 세포학적으로 확진된 전이성 췌장관선암\n- 전이성 질환에 대한 이전 전신 치료력이 없음 (완치 목적의 보조/선행화학요법 등의 경우 마지막 치료 후 재발 또는 전이까지 최소 6개월 이상 경과해야 함)\n- RECIST v1.1 기준에 따른 측정 가능한 병변이 최소 1개 이상 존재\n- ECOG 수행능력(Performance Status) 0 또는 1\n- 기대여명 3개월 이상\n\n제외 기준:\n- 선방세포암(acinar cell carcinoma), 신경내분비암 등 다른 병리학적 유형의 췌장암\n- 주요 혈관을 침범하여 출혈 위험이 크거나 동맥류 병력이 있는 경우\n- 활성형 또는 미치료된 뇌전이, 수막전이 등이 있는 경우\n- 이전의 VEGF/VEGFR 억제제, 면역관문억제제(PD-1, PD-L1, CTLA-4 억제제 등) 투여력\n- 첫 투여 전 28일 이내의 방사선치료, 항암화학요법, 면역요법, 표적치료력",
+  "eligibility_text": "Inclusion Criteria:\n\n1. Understand and voluntarily sign the written informed consent form.\n2. Age 18-75 years on the day of signing the informed consent form, male or female.\n3. Histologically or cytologically confirmed metastatic pancreatic ductal adenocarcinoma.\n4. No prior systemic therapy for metastatic pancreatic ductal adenocarcinoma. Participants who have received prior induction chemotherapy, concurrent radiotherapy, or adjuvant/neoadjuvant chemotherapy with curative intent, the interval of recurrence or metastasis must be at least 6 months after the last treatment.\n5. At least one measurable lesion according to Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1. Previously received local therapy lesion can be considered as measurable lesion unless imaging-confirmed progression.\n6. ECOG Performance Status 0 or 1.\n7. Life expectancy≥3 months.\n8. Major organ functions meet the following criteria(no blood transfusions, hematopoietic growth factors, albumin and other medications considered by the investigator to be corrective therapy within 14 days prior to examination, except for iron supplements): Hematology: hemoglobin≥90g/L, absolute neutrophil count (ANC) ≥1.5×10\\^9/L, platelets≥100×10\\^9/L. Biochemistry: serum creatinine≤1.5×ULN, total bilirubin≤1.5×ULN, AST/ALT≤2.5×ULN (≤5×ULN for patients with hepatic metastasis). Coagulation profile: INR \\< 1.5×ULN(for participants undergoing prophylactic anticoagulation therapy, investigators should determine whether the INR is within a safe and effective therapeutic range).\n\nExclusion Criteria:\n\n1. Histological or cytological confirmed other pathological types, such as acinar cell carcinoma, neuroendocrine carcinoma, pancreablastoma, etc.\n2. During screening, tumor invades major vessels (e.g., pulmonary artery, superior vena cava, or inferior vena cava) and significant risk of hemorrhage judged by the investigator; or known history of aneurysm.\n3. Presence of active or untreated brain metastases, meningeal metastases, spinal cord compression, or leptomeningeal disease during the screening period. However, enrolment is permitted for subjects who meet the following requirements and have measurable lesion outside the CNS: asymptomatic after treatment and stable on imaging for at least 28 days prior to the first dose (e.g., no new or enlarging brain metastases) and have been off systemic glucocorticosteroids and anticonvulsant medications for at least 14 days prior to the first dose.\n4. Presence of clinically symptomatic pleural effusion, pericardial effusion or ascites requiring frequent drainage (≥1 time/month) during the screening period.\n5. Previous received Aurora kinase inhibitors, or systemic treatment of VEGF/VEGFR inhibitors such as bevacizumab, sorafenib, sunitinib, amlotinib, apatinib, and endostar, or immunotherapy drugs of PD-1, PD-L1, CTLA-4 inhibitors, etc.\n6. Previous radiation therapy, chemotherapy, immunotherapy, targeted therapy within 28 days prior to the first dose. Chinese patent medicine witn anti-malignancy effect approved by National Medical Products Administration within 14 days prior to the first dose.\n7. Adverse effects of prior antineoplastic therapy that have not returned to ≤grade 1 of CTCAE v5.0 criteria (except for alopecia without safety risk judged by the investigator and laboratory tests specified in Inclusion Criterion 8).\n8. Presence of peripheral neuropathy of CTCAE v5.0 criteria, Grade 2 or higher.\n9. Major surgery (craniotomy, thoracotomy, or laparotomy) or serious unhealed wounds, ulcers, or fractures within 28 days prior to the first dose. Needle biopsy or other minor surgery (except for intravenous infusion) within 7 days prior to the first dose.\n10. Significant arterial/venous thrombotic events within 6 months prior to first dose, such as deep vein thrombosis and pulmonary embolism. Superficial vein thrombosis without safety risk judged by the investigator is permitted.\n11. Cardiac dysfunction or clinically meaningful cardiovascular disease, including: (1)New York Heart Association (NYHA) grade III\\~IV congestive cardiac failure, unstable angina pectoris, and/or myocardial infarction within the 6 months prior to the first dose of the investigational drug, clinically significant arrhythmia unable to be controlled with medical treatment or left ventricular ejection fraction (LVEF) \\<50% at screening. (2)Primary cardiomyopathies (e.g., dilated cardiomyopathy, hypertrophic cardiomyopathy, arrhythmogenic right ventricular cardiomyopathy, restrictive cardiomyopathy, indeterminate cardiomyopathy). (3)Clinically significant history of prolonged QTc interval, or QTcF interval \\>470ms for females or \\>450 ms for males during the screening period. (4)Coronary heart disease with symptoms requiring medication. (5)Documentation of hypertension treatment with≥3 antihypertensive medications simultaneously within 14 days before the first dose of medication or systolic blood pressure≥140 mmHg and/or diastolic blood pressure≥90 mmHg during the screening period (resting state, measured approximately every 5 minutes, averaged after three consecutive measurements, rounded to the nearest integer). (6)History of hypertensive crisis or hypertensive encephalopathy. (7)Other cardiovascular disease judged by the investigator to be unsuitable for enrolment.\n12. Active bleeding within 2 months prior to the first dose, or taking anticoagulants, such as warfarin, phenprocoumon (prophylactic low-dose aspirin and low-molecular heparin are permitted) during the screening period, or at high risk of bleeding judged by the investigator during screening period (e.g., esophageal varix associated with bleeding risk, locally active ulcer lesions, positive fecal occult blood that can not exclude gastrointestinal bleeding, intermittent haemoptysis) .\n13. Presence of significant gastrointestinal abnormalities during the screening period that may interfere with drug intake, transit or absorption (e.g. inability to swallow, chronic diarrhoea, post-small bowel resection or total gastrectomy), according to the investigator's judgment.\n14. History of gastrointestinal perforation and/or fistula, peptic ulcer disease, intestinal obstruction (including incomplete intestinal obstruction that requires parenteral nutrition), or biliary obstruction within 6 months prior to the first dose.\n15. History of other malignant tumors within 3 years prior to the first dose, except for those treated with expected curative outcomes, such as basal cell carcinoma, squamous cell carcinoma of the skin, superficial bladder cancer, carcinoma in situ of the cervix, ductal carcinoma in situ of the breast, localized prostate cancer, and papillary thyroid microcarcinoma.\n16. For urine protein≥2+ by urinalysis during the screening period, a 24-hour urine protein quantification test should be performed. The subject cannot be enrolled if the quantified urine protein is≥1g/24h. If the quantified urine protein is \\<1g/24h, the subject can still be enrolled.\n17. Known severe hypersensitivity to any monoclonal antibody. Known hypersensitivity to Chiauranib capsules or any of its components. Known contraindications to albumin-paclitaxel and gemcitabine chemotherapy (refer to descriptions for albumin-paclitaxel and gemcitabine).\n18. Presence of active tuberculosis during the screening period. Suspected subjects should be excluded by a combination of chest imaging, sputum, and through clinical signs and symptoms.\n19. Presence of active hepatitis, positive HBsAg or positive HBcAb must undergo further HBV-DNA testing, enrollment is permitted only if the results meet either of the following criteria: within the normal range of the investigational site or \\<200 IU/mL. Positive HCV-Ab with positive viral replication. Positive of HIV. Active syphilis infection (syphilis-specific antibody and nonspecific antibody positive). (Note: Priority for qualitative detection and quantitative detection of viral replication when needed).\n20. Previous or screening chest imaging showing the presence of interstitial lung disease or pulmonary fibrosis or non-infectious pneumonitis requiring treatment.\n21. Active infection during the screening period, including systemic anti-infective therapy requiring oral or intravenous infusion within 2 weeks prior to the first dose, unexplained fever (≥38°C) during the screening period.\n22. Screening period or history of allogeneic organ transplantation and allogeneic haematopoietic stem cell transplantation.\n23. Unexplained weight loss of 5% or more between signing the ICF and the first dose.\n24. NRS pain score ≥4 after analgesic medication during the screening period.\n25. Severe central nervous system or psychiatric illness during the screening period.\n26. Active or prior documented autoimmune or inflammatory disorders (including inflammatory bowel disease \\[e.g., colitis or Crohn's disease\\], diverticulitis \\[with the exception of diverticulosis\\], systemic lupus erythematosus, Sarcoidosis syndrome, Wegener syndrome \\[granulomatosis with polyangiitis, Graves' disease, rheumatoid arthritis, hypophysitis, uveitis, etc.\\]). The following are exceptions to this criterion: vitiligo, hypothyroidism (e.g., following Hashimoto syndrome) stable on hormone replacement, any chronic skin condition that does not require systemic therapy, celiac disease controlled by diet alone, type I diabetes with good glycaemic control.\n27. Received corticosteroid medication within 14 days before the first dose(exceed 10 mg/day of prednisone or its equivalent) or other immunosuppressive drugs. The following are exceptions to this criterion: intranasal, inhaled, topical steroids, or local steroid injections (e.g., intra-articular injection), corticosteroids as prophylaxis for allergic reactions (e.g. before imaging or chemotherapy), adrenal steroid replacement(not to exceed 10 mg/day of prednisone or its equivalent).\n28. Administration of a live attenuated vaccine within 28 days prior to the first dose. Live vaccines include but are not limited to: measles, epidemic parotitis, rubella, varicella, yellow fever, rabies, Bacillus Calmette-Guerin, typhoid fever vaccines. Injectable inactivated seasonal influenza vaccines are allowed, but intranasal live attenuated influenza, vaccines are not allowed.\n29. Pregnant or lactating females. Female participants of childbearing potential or male subjects whose partners of childbearing potential are unable or unwilling to use effective contraception (e.g., IUDs, subcutaneous implant, sterilisation, long-acting contraceptive injections, compound of short-acting oral contraceptives, etc.) from 7 days prior to the first dose until 6 months after the end of treatment. Female participants of childbearing potential must have a blood pregnancy test negative within 7days prior to the first dose. Note: Females with fertility include those who have experienced menarche and have not undergone successful artificial sterilization procedures (such as hysterectomy, bilateral tubal ligation, or bilateral oophorectomy) or have not reached menopause.\n30. During the screening period, the investigator deems other conditions unsuitable for participation in this trial, such as clinically unacceptable worsening symptoms or signs of pancreatic cancer progression, comorbidities, concurrent treatments, or any laboratory abnormalities that may interfere with the assessment of efficacy and safety outcomes.",
+  "enrollment": 558,
+  "has_results": false,
+  "interventions": [
+   "Chiauranib",
+   "Toripalimab Injection",
+   "Albumin-paclitaxel Injection",
+   "Gemcitabine Injection",
+   "Chiauranib placebo",
+   "Toripalimab Injection placebo"
+  ],
+  "last_update_posted": "2026-12-09",
+  "location_countries": [
+   "China"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [],
+   "ecog_max": 1,
+   "key_exclusions_ko": [
+    "미치료 또는 활성형 뇌전이 및 수막전이",
+    "이전 면역요법 또는 특정 표적치료(VEGF/VEGFR 억제제 등) 투여력",
+    "조절되지 않는 심혈관계 질환 또는 6개월 이내 심근경색/혈전 이벤트",
+    "활동성 출혈 또는 출혈 위험이 높은 상태"
+   ],
+   "max_prior_lines": 0,
+   "measurable_required": true,
+   "min_prior_lines": 0,
+   "notes_ko": "이전 전신 항암 치료력이 없는 전이성 췌장관선암 1차 치료 환자를 위한 시험입니다.",
+   "prior_excluded": [
+    "gemcitabine",
+    "platinum",
+    "fluoropyrimidine",
+    "irinotecan",
+    "taxane",
+    "immunotherapy",
+    "radiotherapy"
+   ],
+   "prior_required": [],
+   "setting": [
+    "metastatic"
+   ],
+   "source": "llm"
+  },
+  "max_age": "75 Years",
+  "min_age": "18 Years",
+  "n_locations": 1,
+  "nct_id": "NCT07445295",
+  "phase": "PHASE3",
+  "primary_completion_date": "2028-06-30",
+  "sex": "ALL",
+  "sponsor": "Chipscreen Biosciences, Ltd.",
+  "start_date": "2026-03-24",
+  "status": "ACTIVE_NOT_RECRUITING",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

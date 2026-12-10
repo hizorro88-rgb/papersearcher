@@ -1,0 +1,61 @@
+{
+ "abstract": "BACKGROUND: Pancreatic cancer (PC), largely consisting of pancreatic ductal adenocarcinoma (PDAC), is associated with poor prognosis and high mortality, with poor survival attributed to late diagnosis, therapeutic resistance, and a dense desmoplastic tumour microenvironment (TME). Fibroblast activation protein (FAP), highly expressed by cancer-associated fibroblasts (CAFs) within PDAC stroma, has emerged as a promising target for stromal imaging and theranostic applications. This review aimed to map and synthesise the current evidence regarding the diagnostic, prognostic, treatment-monitoring, and theranostic applications of fibroblast activation protein inhibitor (FAPI) in PDAC.\nMETHODS: A scoping review was conducted by systematically searching MEDLINE, Embase, and Scopus for studies published between January 1, 2010, and May 29, 2026. Data were extracted and synthesised narratively across diagnostic, prognostic, treatment-response, and theranostic domains.\nFINDINGS: Forty-one studies met the inclusion criteria. Across comparative imaging studies, FAPI imaging frequently demonstrated higher tumour uptake and tumour-to-background ratio (TBR) than conventional imaging modalities, particularly for several sites of metastatic disease. However, diagnostic performance varied according to lesion location, comparator modality, tracer, and imaging protocol. FAPI imaging was associated with changes in TNM staging and clinical management in several cohorts, although evidence of direct patient outcome benefit was limited. Across prognostic studies, higher FAPI-derived volumetric and uptake-based biomarkers were frequently associated with poorer progression-free, recurrence-free, or overall survival, while evidence for treatment-response assessment and FAP-targeted radionuclide therapy remained limited.\nINTERPRETATION: Current evidence suggests that FAPI PET provides clinically relevant information beyond conventional anatomical and metabolic imaging by non-invasively characterising tumour-associated stromal biology. FAPI-based imaging shows promise across the PDAC care pathway, including diagnosis, staging, prognostication, treatment monitoring, and theranostic patient selection. However, available evidence remains limited by small, heterogeneous, predominantly single-centre studies. Prospective multi-centre investigations with standardised imaging methodologies and clinical outcome measures are required to establish the role of FAPI-guided management strategies in PDAC.",
+ "authors": [
+  "Pearson-McKenzie J",
+  "Tronchin S",
+  "Hull A",
+  "Bartholomeusz D",
+  "Bezak E"
+ ],
+ "categories": [
+  "diagnosis",
+  "treatment",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-10",
+ "history": [
+  {
+   "date": "2026-12-10",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43161184",
+ "importance": 0.72,
+ "key_points_ko": [
+  "총 41개의 연구를 선별하여 FAPI의 진단, 병기 설정, 예후 예측 및 표적 치료 유용성을 종합 분석했습니다.",
+  "FAPI 영상은 기존 영상 기법 대비 전이 부위 등에서 더 높은 종양 섭취율과 종양 대 배경비(TBR)를 보였습니다.",
+  "높은 FAPI 부피 및 섭취 지표는 환자의 짧은 진행무생존기간(PFS), 재발무생존기간(RFS), 전체생존기간(OS)과 밀접하게 연관되었습니다."
+ ],
+ "last_updated": "2026-12-10",
+ "links": {
+  "doi": "10.1053/j.semnuclmed.2026.11.002",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43161184"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-09",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Semin Nucl Med",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43161184/"
+ },
+ "summary_ko": "본 연구는 췌관선암(PDAC)의 암 관련 섬유아세포에 높게 발현되는 섬유아세포 활성화 단백질(FAP)을 표적으로 하는 FAPI의 진단 및 치료 유용성을 다룬 문헌을 종합적으로 분석했습니다. 총 41개의 연구를 검토한 결과, FAPI 영상 검사는 기존 영상 검사에 비해 전이 부위 등에서 종양 섭취율과 종양 대 배경비(TBR)가 더 높았습니다. 높은 FAPI 섭취 지표는 진행무생존기간(PFS) 및 전체생존기간(OS) 단축 등 불량한 예후와 연관되었습니다. FAPI 양전자 방출 단층촬영(PET)은 진단, 병기 설정, 예후 예측 등에서 유용성을 보였으나 연구 규모가 작아 표준화를 위한 추가 다기관 연구가 필요합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Applications of fibroblast activation protein inhibitor in pancreatic cancer: A scoping review of diagnostic, prognostic, response assessment and theranostic evidence",
+ "title_ko": "췌장암에서 섬유아세포 활성화 단백질 억제제(FAPI)의 응용: 진단, 예후, 치료 반응 평가 및 테라노스틱스 증거에 대한 범위 검토",
+ "trial": null,
+ "type": "paper"
+}

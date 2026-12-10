@@ -1,0 +1,63 @@
+{
+ "abstract": "PURPOSE: Preclinical studies show that vitamin D remodels the tumor microenvironment and enhances chemotherapy responses in pancreatic ductal adenocarcinoma (PDAC). This Phase II trial tested whether adding IV paricalcitol, a vitamin D analogue, to ongoing gemcitabine-based chemotherapy after stable disease (SD) or progressive disease (PD) could augment disease control or resensitize tumors to chemotherapy in patients with metastatic PDAC.\nPATIENTS AND METHODS: 34 patients with metastatic PDAC were enrolled across two sites. Upon attaining SD or PD during chemotherapy, 16 participants started paricalcitol (25 µg IV) three times per week. Chemotherapy was continued. The primary endpoints were objective response rate (ORR) per RECIST 1.1, progression-free survival (PFS), and overall survival (OS). Safety and circulating tumor markers were secondary endpoints.\nRESULTS: Of the 15 evaluable participants, the ORR (95% CI) was 0% (0.0-21.8%). Of the 14 participants evaluable at 8-9 weeks, 3 achieved SD. The median (95% CI) PFS after starting paricalcitol was 1.6 (1.3-2.4) months. Median (95% CI) OS was 10.5 (10.1-16.8) months after study entry and 4.8 (2.4-10.4) months after starting paricalcitol. Two Grade 3+ anemia events were potentially attributable to paricalcitol treatment. Paricalcitol did not reduce tumor marker levels.\nCONCLUSIONS: IV paricalcitol was well tolerated but showed minimal or no clinical benefit when added to gemcitabine-based chemotherapy after SD or PD in patients with metastatic PDAC.",
+ "authors": [
+  "Propper D",
+  "Jameson GS",
+  "Downes M",
+  "Truitt M",
+  "Evans RM",
+  "Wertheim BC",
+  "Roe DJ",
+  "Von Hoff DD"
+ ],
+ "categories": [
+  "drug",
+  "trial",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "phase2",
+ "first_seen": "2026-12-10",
+ "history": [
+  {
+   "date": "2026-12-10",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43156276",
+ "importance": 0.86,
+ "key_points_ko": [
+  "파리칼시톨 투여 후 평가 가능한 환자 15명에서 객관적 반응률(ORR)은 0%였습니다.",
+  "파리칼시톨 시작 후 무진행 생존기간(PFS) 중앙값은 1.6개월이었습니다.",
+  "파리칼시톨 시작 후 전체 생존기간(OS) 중앙값은 4.8개월이었고, 연구 등록 기준 OS 중앙값은 10.5개월이었습니다."
+ ],
+ "last_updated": "2026-12-10",
+ "links": {
+  "doi": "10.1158/2767-9764.CRC-26-0639",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43156276"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-08",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Res Commun",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43156276/"
+ },
+ "summary_ko": "전이성 췌관선암(PDAC) 환자를 대상으로 1차 젬시타빈(gemcitabine) 기반 항암화학요법 중 질병 안정(SD) 또는 질병 진행(PD) 상태가 되었을 때 비타민 D 유사체인 paricalcitol(파리칼시톨) 정맥 투여를 추가하는 2상 임상시험 결과입니다. 총 34명의 환자가 등록되었으며, 그 중 16명이 파리칼시톨 투여를 시작했습니다. 파리칼시톨 추가 투여는 안전성 면에서 양호했으나 임상적 이점은 거의 관찰되지 않았습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Phase II Pilot Trial of Frontline Chemotherapy with Paricalcitol Addition Upon Stable or Progressive Disease in Metastatic Pancreatic Ductal Adenocarcinoma (PINBALL)",
+ "title_ko": "전이성 췌관선암 환자에서 질병 안정 또는 진행 시 파리칼시톨 추가 투여에 관한 1차 항암화학요법 2상 파일럿 임상시험 (PINBALL)",
+ "trial": null,
+ "type": "paper"
+}

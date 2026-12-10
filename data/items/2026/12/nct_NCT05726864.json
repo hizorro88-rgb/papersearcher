@@ -1,0 +1,131 @@
+{
+ "abstract": "This is a Phase 1/2 study to assess the safety and efficacy of ELI-002 7P immunotherapy (a lipid-conjugated immune-stimulatory oligonucleotide \\[Amph-CpG-7909\\] plus a mixture of lipid-conjugated peptide-based antigens \\[Amph-Peptides 7P\\]) as adjuvant treatment in subjects with solid tumors with mutated KRAS/NRAS. This study builds on the experience obtained with related product ELI-002 2P, which was studied in protocol ELI-002-001 under IND 26909.\n\nThe study consists of 3 phases: Phase 1A, Phase 1B, and Phase 2. In Phase 1A, seven Amph modified KRAS and NRAS peptides, G12D, G12R, G12V, G12A, G12C, G12S, G13D (Amph-Peptides 7P) will be evaluated in combination with recommended Phase 2 dose of Amph-CpG-7909 (10.0mg). This Amph-CpG-7909 dose will be evaluated with two Amph-Peptides 7P dose levels (1.4mg and 4.9mg) in 6 subjects per dose level. Following enrollment of these 12 subjects, the independent data monitoring committee (IDMC) will decide if another 6 subjects should be enrolled or if the dose can be determined for Phase 1B and Phase 2 portions of the study to be opened. If another 6 subjects are enrolled to Phase 1A, the IDMC will meet again to decide upon the dose for Phase 1B and Phase 2 prior to opening these portions of the study.\n\nIn Phase 1B, one dose expansion cohort of up to 17 colorectal cancer \\[CRC\\] subjects may be added to evaluate for preliminary evidence of biomarker response, including circulating tumor deoxyribonucleic acid (ctDNA) and/or serum tumor biomarker (such as CA19-9 and CEA) reduction and clearance in KRAS and NRAS.\n\nIn Phase 2, an additional 135 PDAC subjects will be randomized 2:1 (ELI-002 7P versus observation) to further evaluate antitumor activity. Subjects randomized to ELI-002 7P will receive subcutaneous (SC) injections of ELI-002 7P during Immunization and Booster Periods. Subjects randomized to observation will have the same safety and efficacy evaluations and will follow the same assessment schedule as subjects randomized to ELI-002 7P but will not receive study treatment. Subjects randomized to observation will be able to elect to cross-over to ELI-002 7P treatment in the event of confirmed disease progression.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "drug",
+  "treatment",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "phase2",
+ "first_seen": "2026-12-10",
+ "history": [
+  {
+   "date": "2026-12-10",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT05726864",
+ "importance": 0.79,
+ "key_points_ko": [
+  "목표 인원은 총 158명이며, 2상에서는 췌관선암(PDAC) 환자 135명을 2:1로 ELI-002 7P 군과 관찰군에 무작위 배정합니다.",
+  "ELI-002 7P는 지질 결합 면역 자극성 올리고뉴클레오티드(Amph-CpG-7909)와 지질 결합 펩타이드 기반 항원(Amph-Peptides 7P)의 조합입니다.",
+  "연구는 1A상, 1B상, 2상 단계로 나누어 진행됩니다."
+ ],
+ "last_updated": "2026-12-10",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT05726864"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:PHASE1/PHASE2"
+ ],
+ "published_at": "2023-02-14",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Elicio Therapeutics",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT05726864"
+ },
+ "summary_ko": "본 임상시험은 KRAS 또는 NRAS 변이가 있는 고형암 환자를 대상으로 면역항암제 ELI-002 7P의 안전성과 유효성을 평가하기 위한 1상 및 2상 연구입니다. 췌관선암(Pancreatic Ductal Adenocarcinoma) 환자를 포함하여 KRAS/NRAS 변이 고형암 환자들을 대상으로 진행됩니다. 2상에서는 135명의 췌관선암(PDAC) 환자를 무작위 배정하여 ELI-002 7P 투여군과 관찰군(observation)의 항종양 효과를 비교합니다.",
+ "summary_source": "llm",
+ "tags": [
+  "Kirsten rat sarcoma (KRAS)",
+  "Neuroblastoma ras viral oncogene homolog (NRAS)",
+  "Pancreatic ductal adenocarcinoma (PDAC)",
+  "Colorectal cancer (CRC)",
+  "Colon cancer",
+  "Rectal cancer",
+  "Immunotherapy",
+  "Vaccine therapy",
+  "Adjuvant therapy",
+  "serum tumor biomarker"
+ ],
+ "title": "A Study of ELI-002 7P in Subjects With KRAS/NRAS Mutated Solid Tumors",
+ "title_ko": "KRAS/NRAS 변이 고형암 환자를 위한 ELI-002 7P 연구",
+ "trial": {
+  "conditions": [
+   "Pancreatic Ductal Adenocarcinoma",
+   "Colorectal Cancer",
+   "KRAS G12D",
+   "KRAS G12R",
+   "KRAS G12V",
+   "KRAS G12A",
+   "KRAS G12C",
+   "KRAS G12S",
+   "KRAS G13D",
+   "NRAS G12D",
+   "NRAS G12R",
+   "NRAS G12V",
+   "NRAS G12C",
+   "NRAS G12S"
+  ],
+  "contacts": [],
+  "eligibility_ko": "선정 기준:\n* KRAS/NRAS 변이(G12D, G12R, G12V, G12A, G12C, G12S, G13D)가 있는 고형암\n* (1상만 해당) 수술 및 항암/방사선 치료 등 표준 치료 이후에도 순환 종양 DNA(ctDNA) 양성 및/또는 혈청 종양 표지자(CA19-9, CEA 등) 상승\n* 스크리닝 CT에서 재발 소견이 없음\n* 동부외과협력군(ECOG) 수행능력 상태 0 또는 1\n\n제외 기준:\n* 표적 치료제가 승인되어 있는 종양 변이가 있는 경우\n* 뇌전이(Brain metastases)가 있는 경우\n* 면역억제제(Immunosuppressive drugs)를 사용 중인 경우",
+  "eligibility_text": "Inclusion Criteria:\n\n* KRAS/NRAS mutated (G12D, G12R, G12V, G12A, G12C, G12S, G13D) solid tumor\n* Phase 1 only: positive for circulating tumor DNA and/or elevated serum tumor biomarkers (such as CA19-9 and CEA) despite prior standard therapy including surgery and chemotherapy/radiation therapy where applicable\n* Screening CT is negative for recurrent disease\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1\n\nExclusion Criteria:\n\n* Presence of tumor mutations where specific therapy is approved\n* Known brain metastases\n* Use of immunosuppressive drugs",
+  "enrollment": 158,
+  "has_results": false,
+  "interventions": [
+   "ELI-002 7P"
+  ],
+  "last_update_posted": "2026-12-09",
+  "location_countries": [
+   "United States"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [
+    "KRAS_mutant"
+   ],
+   "ecog_max": 1,
+   "key_exclusions_ko": [
+    "뇌전이가 있는 경우",
+    "면역억제제를 사용하는 경우",
+    "표적 치료제가 승인된 종양 변이가 있는 경우"
+   ],
+   "max_prior_lines": null,
+   "measurable_required": null,
+   "min_prior_lines": null,
+   "notes_ko": "수술 등 표준 치료 후 재발 소견은 없으나 ctDNA 양성 또는 종양 표지자가 상승한 KRAS/NRAS 변이 췌장암 환자를 위한 시험입니다.",
+   "prior_excluded": [],
+   "prior_required": [],
+   "setting": [
+    "adjuvant"
+   ],
+   "source": "llm"
+  },
+  "max_age": null,
+  "min_age": "18 Years",
+  "n_locations": 28,
+  "nct_id": "NCT05726864",
+  "phase": "PHASE1/PHASE2",
+  "primary_completion_date": "2026-04-20",
+  "sex": "ALL",
+  "sponsor": "Elicio Therapeutics",
+  "start_date": "2023-04-14",
+  "status": "ACTIVE_NOT_RECRUITING",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

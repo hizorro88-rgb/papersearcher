@@ -1,6 +1,6 @@
-<div class="ps-stats"><div class="ps-stat"><b>1,739</b><span>누적 수집<br><small>논문·소식 1,089 · 임상시험 650</small></span></div><div class="ps-stat"><b>+25</b><span>오늘 신규<br><small>갱신 20건</small></span></div><div class="ps-stat"><b>32</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
+<div class="ps-stats"><div class="ps-stat"><b>1,762</b><span>누적 수집<br><small>논문·소식 1,107 · 임상시험 655</small></span></div><div class="ps-stat"><b>+23</b><span>오늘 신규<br><small>갱신 28건</small></span></div><div class="ps-stat"><b>32</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
 
-최근 수집일: [2026-12-09](_generated/daily/2026/12/09.md)
+최근 수집일: [2026-12-10](_generated/daily/2026/12/10.md)
 
 <a id="nct-nct03816163"></a>
 #### [전이성 췌장암 성인 환자를 대상으로 한 졸베툭시맙(zolbetuximab) 연구](https://clinicaltrials.gov/study/NCT03816163)
@@ -20,18 +20,18 @@
 
 ---
 <a id="nct-nct06989437"></a>
-#### [전이성 췌장암 및 악액질 환자를 대상으로 하는 폰세그로맙(ponsegromab)의 효과와 안전성을 평가하는 임상시험](https://clinicaltrials.gov/study/NCT06989437)
+#### [전이성 췌장암 및 악액질 환자를 위한 ponsegromab 평가 제2b/3상 임상시험](https://clinicaltrials.gov/study/NCT06989437)
 <small>A Study to Learn About the Medicine Ponsegromab in Adults With Cancer of the Pancreas Which Has Spread and Caused Significant Body Weight Loss and Fatigue</small>
 
 `임상시험` `3상` `신약·치료제` `치료 전반` `지지요법·삶의질` · 2025-05-25 · ClinicalTrials.gov · Pfizer · 중요도 1.00
 
 **NCT06989437** · 2상/3상 · 모집 중 · 국내 10곳 · [참여 조건·기관 보기](_generated/trials/NCT06989437.md)
 
-이 임상시험은 전이성 췌관선암(metastatic pancreatic ductal adenocarcinoma, mPDAC)과 체중 감소가 있는 악액질(cachexia) 성인 환자를 대상으로 1차 전신 항암치료와 함께 ponsegromab(폰세그로맙) 또는 위약을 투여하여 유효성과 안전성을 평가합니다. 연구는 2b상과 3상으로 진행되며, 환자들은 nab-paclitaxel(나브-파클리탁셀)과 gemcitabine(젬시타빈) 또는 FOLFIRINOX(폴피리녹스) 치료를 받은 후 무작위 배정됩니다. 목표 참여 인원은 982명이며, 국내 10곳의 기관이 참여합니다.
+이 임상시험은 체중 감소와 피로를 동반한 전이성 췌관선암(metastatic pancreatic ductal adenocarcinoma, mPDAC) 및 악액질(cachexia) 성인 환자를 대상으로 1차 전신 항암화학요법과 병용하여 ponsegromab의 유효성, 안전성, 내인성을 평가합니다. 환자들은 1차 항암치료(nab-paclitaxel plus gemcitabine 또는 FOLFIRINOX)를 일정 기간 마친 후 무작위 배정되어 ponsegromab 또는 위약(placebo)을 투여받습니다. 연구는 제2b상과 제3상으로 나누어 진행되며, 이중 맹검 기간 이후 공개 연장 기간이 제공될 수 있습니다. 총 목표 인원은 982명이며, 국내 10곳의 기관이 참여합니다.
 
-- 대상 질환은 악액질을 동반한 전이성 췌관선암(mPDAC)입니다.
-- 1차 항암치료(nab-paclitaxel+gemcitabine 또는 FOLFIRINOX)와 병행하여 ponsegromab 또는 위약을 투여합니다.
-- 목표 인원은 982명이며, 국내 10개 기관에서 진행 중입니다.
+- 목표 대상 인원은 총 982명이며 국내 10개 기관이 참여합니다.
+- 1차 항암화학요법(nab-paclitaxel plus gemcitabine 또는 FOLFIRINOX)과 병용하여 ponsegromab 또는 위약을 평가합니다.
+- 제2b상 및 제3상 무작위 배정 연구로 진행됩니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT06989437) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06989437)</small>
 
@@ -66,18 +66,18 @@
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43142169/) · [DOI](https://doi.org/10.1016/j.lanepe.2026.101940) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13838547/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43142169)</small>
 
 ---
-<a id="pmid-43127391"></a>
-#### [경구 피임약 및 폐경 후 호르몬 요법 사용과 췌장암 위험: 체계적 문헌고찰, 메타분석 및 용량-반응 분석](https://pubmed.ncbi.nlm.nih.gov/43127391/)
-<small>Oral contraceptive and menopausal hormone therapy use and risk of pancreatic cancer: a systematic review, meta-analysis, and dose-response analysis</small>
+<a id="pmid-43156276"></a>
+#### [전이성 췌관선암 환자에서 질병 안정 또는 진행 시 파리칼시톨 추가 투여에 관한 1차 항암화학요법 2상 파일럿 임상시험 (PINBALL)](https://pubmed.ncbi.nlm.nih.gov/43156276/)
+<small>Phase II Pilot Trial of Frontline Chemotherapy with Paricalcitol Addition Upon Stable or Progressive Disease in Metastatic Pancreatic Ductal Adenocarcinoma (PINBALL)</small>
 
-`논문` `메타분석` `치료 전반` `기초연구` `제약사·규제` · 2026-09-12 · PubMed · BMC Cancer · 중요도 0.85
+`논문` `2상` `신약·치료제` `임상시험` `치료 전반` · 2026-12-08 · PubMed · Cancer Res Commun · 중요도 0.86
 
-여성 호르몬제 사용이 췌장암 발병 위험에 미치는 영향을 평가하기 위해 27개 연구를 분석한 메타분석 결과입니다. 분석 결과, 경구 피임약(OCPs), 폐경 후 호르몬 요법(MHT), 에스트로겐 단독 요법(ET) 사용은 췌장암 위험과 통계적으로 유의미한 연관성을 보이지 않았습니다. 반면 에스트로겐-프로게스틴 병용 요법(EPT)은 췌장암 위험이 소폭 낮아지는 결과(위험비 0.85)를 보였으나 근거의 확신도는 낮았습니다.
+전이성 췌관선암(PDAC) 환자를 대상으로 1차 젬시타빈(gemcitabine) 기반 항암화학요법 중 질병 안정(SD) 또는 질병 진행(PD) 상태가 되었을 때 비타민 D 유사체인 paricalcitol(파리칼시톨) 정맥 투여를 추가하는 2상 임상시험 결과입니다. 총 34명의 환자가 등록되었으며, 그 중 16명이 파리칼시톨 투여를 시작했습니다. 파리칼시톨 추가 투여는 안전성 면에서 양호했으나 임상적 이점은 거의 관찰되지 않았습니다.
 
-- 경구 피임약(OCPs) 사용은 췌장암 위험에 유의미한 영향이 없었습니다(위험비 0.99, 95% 신뢰구간 0.86-1.14).
-- 폐경 후 호르몬 요법(MHT) 전체 사용(위험비 0.92) 및 에스트로겐 단독 요법(ET)(위험비 0.82) 또한 췌장암 위험과 유의미한 연관성이 없었습니다.
-- 에스트로겐-프로게스틴 병용 요법(EPT) 사용 시 췌장암 위험이 소폭 감소하는 연관성이 관찰되었습니다(위험비 0.85, 95% 신뢰구간 0.78-0.93).
+- 파리칼시톨 투여 후 평가 가능한 환자 15명에서 객관적 반응률(ORR)은 0%였습니다.
+- 파리칼시톨 시작 후 무진행 생존기간(PFS) 중앙값은 1.6개월이었습니다.
+- 파리칼시톨 시작 후 전체 생존기간(OS) 중앙값은 4.8개월이었고, 연구 등록 기준 OS 중앙값은 10.5개월이었습니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43127391/) · [DOI](https://doi.org/10.1186/s12885-026-16902-6) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13825670/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43127391)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43156276/) · [DOI](https://doi.org/10.1158/2767-9764.CRC-26-0639) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43156276)</small>
 
 ---

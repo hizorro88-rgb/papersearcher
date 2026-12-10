@@ -22,11 +22,11 @@
  "id": "nct:NCT07232810",
  "importance": 0.74,
  "key_points_ko": [
-  "목표 환자 수는 총 90명입니다.",
-  "주요 평가 변수는 24개월 시점의 무진행 생존기간(DFS)입니다.",
-  "이차 평가 변수에는 전체 생존기간(OS)과 R0 절제율이 포함됩니다."
+  "목표 환자 수는 90명이며, 수술 가능한 췌장두부암 환자를 대상으로 합니다.",
+  "주요 평가변수는 24개월 시점의 무진행 생존기간(DFS)입니다.",
+  "이차 평가변수로 전체 생존기간(OS), R0 절제율, 수술 후 이병률 등을 평가합니다."
  ],
- "last_updated": "2026-12-09",
+ "last_updated": "2026-12-10",
  "links": {
   "doi": null,
   "nct": [
@@ -49,7 +49,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT07232810"
  },
- "summary_ko": "이 임상시험은 수술 가능한 췌장두부암(Pancreatic Head Cancer) 및 췌관선암(Pancreatic Ductal Adenocarcinoma, PDAC) 환자 90명을 대상으로 전체 췌장간막 절제술(Total Mesopancreas Excision, TMpE)의 예후를 평가합니다. 주요 목적은 24개월 시점의 무진행 생존기간(Disease-Free Survival, DFS)을 확인하는 것입니다. 이차 목적에는 전체 생존기간(Overall Survival, OS), R0 절제율, 재발 양상, 주위 수술기 결과 평가가 포함됩니다. 본 연구는 단일군 전향적 연구로 진행됩니다.",
+ "summary_ko": "이 연구는 수술 가능한 췌장관선암(PDAC) 환자를 대상으로 췌십이지장절제술 시 전체 췌장간막 절제술(Total Mesopancreas Excision, TMpE)을 시행하는 단일군 전향적 임상시험입니다. 총 90명의 환자를 대상으로 하며, 주요 목적은 24개월 무진행 생존기간(DFS)을 평가하는 것입니다. 이차 목적에는 전체 생존기간(OS), R0 절제율, 재발 양상, 주위 수술기 성적이 포함됩니다.",
  "summary_source": "llm",
  "tags": [
   "Total Mesopancreas Excision",
@@ -60,7 +60,7 @@
   "R0 Resection"
  ],
  "title": "Prognostic Outcomes of Total Mesopancreas Excision for Pancreatic Head Cancer",
- "title_ko": "췌장두부암에 대한 전체 췌장간막 절제술의 예후 결과 평가",
+ "title_ko": "췌장두부암에 대한 전체 췌장간막 절제술의 예후 결과 평가 임상시험",
  "trial": {
   "conditions": [
    "Pancreatic Head Cancer",
@@ -73,7 +73,7 @@
     "phone": "01201765401"
    }
   ],
-  "eligibility_ko": "선정 기준:\n- 18세 이상\n- 췌장간막 절제술을 포함한 췌십이지장절제술(pancreaticoduodenectomy) 예정 환자\n- 조직학적으로 확정된 췌장두부의 췌관선암(PDAC)\n- NCCN 가이드라인 기준 수술 가능 병기\n- ECOG 수행능력 0~2\n- 적절한 장기 기능\n- 서면 동의서 제출 가능\n\n제외 기준:\n- 수술 불가능한 췌관선암\n- 원격 전이 동반\n- 췌장 선암이 아닌 주위 팽대부 종양\n- 이전 선행화학요법 또는 방사선치료 이력\n- 활동성 이차 악성종양\n- 수술을 불가능하게 하는 중증 동반 질환\n- 임신 또는 수유 중인 환자",
+  "eligibility_ko": "선정 기준:\n- 18세 이상\n- 췌장간막 절제술이 계획된 췌십이지장절제술 예정 환자\n- 조직학적으로 확인된 췌장두부 췌장관선암(PDAC)\n- NCCN 가이드라인 기준 절제 가능 병기\n- ECOG 수행능력 0~2\n- 적절한 장기 기능\n- 연구 참여 동의서 서면 동의\n\n제외 기준:\n- 절제 불가능한 췌장관선암\n- 원격 전이\n- 췌장 선암이 아닌 주위 팽대부 종양\n- 이전 선행화학요법 또는 방사선치료 이력\n- 활동성 이차 악성종양\n- 수술이 불가능한 심각한 동반 질환\n- 임신 중이거나 수유 중인 환자\n- 복부 방사선치료 이력",
   "eligibility_text": "Inclusion Criteria:\n\n* Age ≥18 years.\n* Patients scheduled to undergo pancreaticoduodenectomy with planned mesopancreatic excision.\n* Histologically confirmed PDAC of the pancreatic head (via endoscopic ultrasound-guided biopsy).\n* Resectable disease per National Comprehensive Cancer Network(NCCN) guidelines (no distant metastases, no arterial involvement \\>180°, venous involvement reconstructable).\n* Eastern Cooperative Oncology Group(ECOG) performance status 0-2.\n* Adequate organ function (e.g., bilirubin \\<1.5x upper limit of normal(ULN), creatinine clearance \\>50 mL/min).\n* Informed consent.\n\nExclusion Criteria:\n\n* Irresectable PDAC.\n* Distant metastases.\n* Periampullary tumors other than pancreatic adenocarcinoma\n* Prior neoadjuvant chemotherapy or radiotherapy (to isolate TMpE effect;may be amended for subgroups).\n* Active second malignancy.\n* Severe comorbidities precluding surgery (e.g., uncontrolled cardiac disease).\n* Pregnancy or lactation.\n* Patients who have received prior radiotherapy to the abdomen.\n* Patients unwilling or unable to provide informed consent.",
   "enrollment": 90,
   "has_results": false,
@@ -90,18 +90,16 @@
    "biomarkers_required": [],
    "ecog_max": 2,
    "key_exclusions_ko": [
-    "원격 전이 동반",
+    "원격 전이",
     "이전 선행화학요법 또는 방사선치료 이력",
     "활동성 이차 악성종양",
-    "수술을 불가능하게 하는 중증 동반 질환",
-    "임신 또는 수유 중인 환자"
+    "수술이 불가능한 중증 동반 질환"
    ],
    "max_prior_lines": 0,
    "measurable_required": null,
    "min_prior_lines": 0,
-   "notes_ko": "수술 가능한 췌장두부 췌관선암 환자로서 이전 항암·방사선 치료를 받지 않은 환자",
+   "notes_ko": "이전 치료가 없고 수술 가능한 췌장두부 췌장관선암 환자",
    "prior_excluded": [
-    "immunotherapy",
     "radiotherapy"
    ],
    "prior_required": [],

@@ -1,0 +1,62 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is among the most aggressive malignancies, and has limited treatment options largely ascribed to obscure molecular subtyping and lack of targetable vulnerabilities. Here, our multi-omics analyses consistently identified 3 subtypes of PDAC with discrepant prognosis. These malignancies display distinct metabolic preferences, and coordinately varied pathogenic characteristics including pancreas islet‒related signaling and phosphorylation‒dependent oncogenic pathways. Furthermore, a concurrent upregulation of glycolysis and amino acid metabolism was detected in PDAC. Mechanistically, phosphoglycerate kinase 1 (PGK1), a glycolytic enzyme that connects serine / glycine anabolism, undergoes lactylation‒mediated hyperactivation in PDAC cells. This metabolic rewiring leads to a feedback reinforcement of glycolysis, and improved one-carbon metabolism, thus synergistically fueling macromolecule biosynthesis required for cell proliferation. Together, our findings provide a novel taxonomy of PDACs, and suggest the applicability of targeting the hub enzyme(s) in remodeled metabolic pathways for treatment of PDACs.",
+ "authors": [
+  "Li X",
+  "Yang L",
+  "Du Y",
+  "Li W",
+  "Li H",
+  "Cheng Y",
+  "Guan J",
+  "Jia L"
+ ],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-10",
+ "history": [
+  {
+   "date": "2026-12-10",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43154247",
+ "importance": 0.64,
+ "key_points_ko": [
+  "다중오믹스 분석을 통해 예후와 대사적 특성이 서로 다른 3가지 췌장관선암 아형을 분류했습니다.",
+  "당분해 효소인 PGK1이 락틸화 과정을 통해 과활성화되며 당분해와 일탄소 대사를 상호 강화함을 규명했습니다.",
+  "변화된 대사 경로의 핵심 효소를 표적으로 하는 췌장암 치료 전략의 타당성을 입증했습니다."
+ ],
+ "last_updated": "2026-12-10",
+ "links": {
+  "doi": "10.1016/j.canlet.2026.219031",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43154247"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-08",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Lett",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43154247/"
+ },
+ "summary_ko": "다중오믹스(multi-omics) 분석을 통해 예후가 서로 다른 3가지 췌장관선암(PDAC) 아형을 식별했습니다. 연구 결과 췌장암 세포 내에서 당분해 효소인 PGK1(phosphoglycerate kinase 1)이 락틸화(lactylation)를 통해 과활성화되는 것을 확인했습니다. 이러한 대사 재배선 현상은 당분해와 일탄소 대사(one-carbon metabolism)를 동시에 촉진하여 암세포 증식을 돕습니다. 본 연구는 개조된 대사 경로의 핵심 효소를 표적으로 하는 새로운 췌장암 치료법의 가능성을 제시합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Multiomics analysis reveals synergized glycolysis and one-carbon metabolism underpinning PDAC pathogenesis",
+ "title_ko": "다중오믹스 분석을 통해 밝혀낸 췌장관선암 발병 기전의 협동적 당분해 및 일탄소 대사",
+ "trial": null,
+ "type": "paper"
+}

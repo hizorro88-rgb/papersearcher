@@ -16,61 +16,72 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 289건 · 최근 30일 135건
+전체 293건 · 최근 30일 132건
 
 월별 보기: [2026-12](supportive/2026-12.md) · [2026-11](supportive/2026-11.md) · [2026-10](supportive/2026-10.md)
 
 ## 최근 30일
 
 <a id="nct-nct06989437"></a>
-#### [전이성 췌장암 및 악액질 환자를 대상으로 하는 폰세그로맙(ponsegromab)의 효과와 안전성을 평가하는 임상시험](https://clinicaltrials.gov/study/NCT06989437)
+#### [전이성 췌장암 및 악액질 환자를 위한 ponsegromab 평가 제2b/3상 임상시험](https://clinicaltrials.gov/study/NCT06989437)
 <small>A Study to Learn About the Medicine Ponsegromab in Adults With Cancer of the Pancreas Which Has Spread and Caused Significant Body Weight Loss and Fatigue</small>
 
 `임상시험` `3상` `신약·치료제` `치료 전반` `지지요법·삶의질` · 2025-05-25 · ClinicalTrials.gov · Pfizer · 중요도 1.00
 
 **NCT06989437** · 2상/3상 · 모집 중 · 국내 10곳 · [참여 조건·기관 보기](../../_generated/trials/NCT06989437.md)
 
-이 임상시험은 전이성 췌관선암(metastatic pancreatic ductal adenocarcinoma, mPDAC)과 체중 감소가 있는 악액질(cachexia) 성인 환자를 대상으로 1차 전신 항암치료와 함께 ponsegromab(폰세그로맙) 또는 위약을 투여하여 유효성과 안전성을 평가합니다. 연구는 2b상과 3상으로 진행되며, 환자들은 nab-paclitaxel(나브-파클리탁셀)과 gemcitabine(젬시타빈) 또는 FOLFIRINOX(폴피리녹스) 치료를 받은 후 무작위 배정됩니다. 목표 참여 인원은 982명이며, 국내 10곳의 기관이 참여합니다.
+이 임상시험은 체중 감소와 피로를 동반한 전이성 췌관선암(metastatic pancreatic ductal adenocarcinoma, mPDAC) 및 악액질(cachexia) 성인 환자를 대상으로 1차 전신 항암화학요법과 병용하여 ponsegromab의 유효성, 안전성, 내인성을 평가합니다. 환자들은 1차 항암치료(nab-paclitaxel plus gemcitabine 또는 FOLFIRINOX)를 일정 기간 마친 후 무작위 배정되어 ponsegromab 또는 위약(placebo)을 투여받습니다. 연구는 제2b상과 제3상으로 나누어 진행되며, 이중 맹검 기간 이후 공개 연장 기간이 제공될 수 있습니다. 총 목표 인원은 982명이며, 국내 10곳의 기관이 참여합니다.
 
-- 대상 질환은 악액질을 동반한 전이성 췌관선암(mPDAC)입니다.
-- 1차 항암치료(nab-paclitaxel+gemcitabine 또는 FOLFIRINOX)와 병행하여 ponsegromab 또는 위약을 투여합니다.
-- 목표 인원은 982명이며, 국내 10개 기관에서 진행 중입니다.
+- 목표 대상 인원은 총 982명이며 국내 10개 기관이 참여합니다.
+- 1차 항암화학요법(nab-paclitaxel plus gemcitabine 또는 FOLFIRINOX)과 병용하여 ponsegromab 또는 위약을 평가합니다.
+- 제2b상 및 제3상 무작위 배정 연구로 진행됩니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT06989437) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06989437)</small>
 
 ---
 <a id="nct-nct07230509"></a>
-#### [췌장십이지장절제술 시 N-butyl-2-cyanoacrylate의 췌실질 내 주입 임상시험](https://clinicaltrials.gov/study/NCT07230509)
+#### [췌장십이지장절제술 시 췌장 실질 내 N-butyl-2-cyanoacrylate 주입의 효과](https://clinicaltrials.gov/study/NCT07230509)
 <small>Pancreatic Parenchymal Injection of N-butyl-2-cyanoacrylate</small>
 
 `임상시험` `2상` `수술` `치료 전반` `지지요법·삶의질` · 2025-11-17 · ClinicalTrials.gov · Minia University · 중요도 0.90
 
 **NCT07230509** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07230509.md)
 
-이 임상시험은 췌장십이지장절제술(pancreaticoduodenectomy, PD)을 받는 환자들을 대상으로 수술 후 췌장루(postoperative pancreatic fistula, POPF) 발생률을 줄이기 위해 N-butyl-2-cyanoacrylate(Histoacryl®)를 췌장 실질에 주입하는 방법의 안전성과 유효성을 평가합니다. 총 90명의 환자가 무작위로 NBCA 주입군 또는 표준 췌장공장문합술(pancreaticojejunostomy) 대조군으로 배정됩니다. 주 평가변수는 국제췌장수술연구그룹(ISGPS) 정의에 따른 POPF 발생률이며, 부차 평가변수로는 입원 기간, 재입원율, 재수술율, 사망률 등이 포함됩니다. 초록에 명시된 구체적인 결과 수치는 없습니다.
+본 임상시험은 췌장십이지장절제술(pancreaticoduodenectomy, PD)을 받는 환자를 대상으로 췌장 실질 내 N-butyl-2-cyanoacrylate(Histoacryl®) 주입이 수술 후 췌장 누출(postoperative pancreatic fistula, POPF) 발생률을 줄이는지 평가합니다. 총 90명의 환자가 무작위로 NBCA 주입군 또는 표준 췌장공장문합술(pancreaticojejunostomy) 대조군에 배정됩니다. 주요 평가지표는 국제췌장수술연구그룹(ISGPS) 기준에 따른 POPF 발생률입니다. 초록에 세부 결과 수치는 명시되지 않았습니다.
 
-- 목표 환자 수는 총 90명입니다.
-- 중재 방법은 N-butyl-2-cyanoacrylate(Histoacryl®) 주입군과 표준 췌장공장문합술 대조군의 비교입니다.
-- 주요 평가지표는 수술 후 췌장루(POPF) 발생률입니다.
+- 목표 환자 수는 약 90명입니다.
+- 중재 방법은 췌장 실질 내 N-butyl-2-cyanoacrylate(Histoacryl®) 주입입니다.
+- 주요 평가지표는 ISGPS 기준에 따른 수술 후 췌장 누출(POPF) 발생률입니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07230509) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07230509)</small>
 
 ---
 <a id="nct-nct07769502"></a>
-#### [췌담도암 성인 환자에서 telisotuzumab adizutecan 병용 투여의 이상반응 및 질병 활성도 변화를 평가하는 연구](https://clinicaltrials.gov/study/NCT07769502)
+#### [췌담도암 성인 환자를 대상으로 telisotuzumab adizutecan 병용 투여의 이상반응 및 질병 활성도 변화를 평가하는 연구](https://clinicaltrials.gov/study/NCT07769502)
 <small>A Study to Assess Adverse Events and Change in Disease Activity With Treatment Combinations With Telisotuzumab Adizutecan in Adults Participants With Pancreatobiliary Cancers</small>
 
 `임상시험` `2상` `신약·치료제` `치료 전반` `지지요법·삶의질` · 2026-08-18 · ClinicalTrials.gov · AbbVie · 중요도 0.90
 
 **NCT07769502** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07769502.md)
 
-이 연구는 췌담도암 성인 환자를 대상으로 telisotuzumab adizutecan과 gemcitabine 및 nab-paclitaxel 병용 요법의 안전성과 유효성을 평가하기 위한 임상 2상 시험입니다. 연구는 하위연구 1(Substudy 1)의 용량 증량(dose escalation) 및 용량 최적화(dose optimization) 단계로 구성되며 약 3년간 진행됩니다. 전 세계 약 50개 기관에서 총 168명의 참여자를 모집할 예정입니다. 참여자들은 telisotuzumab adizutecan과 젬시타빈(gemcitabine) 병용 또는 표준 치료(gemcitabine 및 nab-paclitaxel) 그룹으로 무작위 배정됩니다.
+이 임상시험은 췌담도암 및 췌장관선암(Pancreatic Ductal Adenocarcinoma) 성인 환자를 대상으로 신약 telisotuzumab adizutecan과 gemcitabine 및 nab-paclitaxel 병용 요법의 안전성과 유효성을 평가합니다. 하위연구 1(Substudy 1)에서는 환자들이 telisotuzumab adizutecan과 gemcitabine 병용 투여군 또는 표준치료(gemcitabine 및 nab-paclitaxel) 군으로 무작위 배정됩니다. 연구는 용량 단계적 증량(dose escalation) 단계와 용량 최적화(dose optimization) 단계로 진행되며, 전 세계 약 50개 기관에서 총 168명의 환자를 모집합니다. 환자들은 정기적인 병원 방문, 혈액 검사, 설문조사 등을 통해 치료 효과와 부작용을 면밀히 모니터링 받습니다.
 
 - 목표 환자 수는 전 세계 약 168명입니다.
-- 연구 기간은 약 3년입니다.
-- 참여자는 telisotuzumab adizutecan 병용 요법 또는 표준 치료군으로 나뉩니다.
+- 중재 치료로 telisotuzumab adizutecan, gemcitabine, nab-paclitaxel이 사용됩니다.
+- 연구 기간은 약 3년 동안 진행됩니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07769502) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07769502)</small>
+
+---
+<a id="nct-nct05116072"></a>
+#### [Efficacy and Safety of TPIAT for Resectable Adenocarcinoma of the Pancreas Region at High Risk of Postoperative Fistula](https://clinicaltrials.gov/study/NCT05116072)
+`임상시험` `2상` `수술` `지지요법·삶의질` `치료 전반` · 2021-11-10 · ClinicalTrials.gov · University Hospital, Lille · 중요도 0.90
+
+**NCT05116072** · 1상/2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT05116072.md)
+
+Curative management of locally resectable invasive adenocarcinomas located in the cephalic region of the pancreas (pancreas, duodenum and ampulla of Vater) requires a pancreaticoduodenectomy followed by adjuvant chemotherapy. Pancreaticoduodenectomy is a major surgery that often leads to major complications including approximately 20% of relevant clinical postoperative pancreatic fistula.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT05116072) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT05116072)</small>
 
 ---
 <a id="pmid-43149926"></a>
@@ -85,7 +96,54 @@ search:
 - 중증 합병증(12% 대 34%), B/C등급 췌장루(9% 대 25%), 위배출지연(3% 대 22%) 발생률은 R-DPPHR군에서 유의하게 낮았습니다.
 - R-DPPHR군은 출혈량이 적었고, 12개월 시점 췌장 외분비 기능(대변 엘라스타제-1 250.0 대 161.6 ug/g)과 삶의 질이 더 잘 보존되었습니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43149926/) · [DOI](https://doi.org/10.1007/s11701-026-04230-7) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43149926)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43149926/) · [DOI](https://doi.org/10.1007/s11701-026-04230-7) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13844745/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43149926)</small>
+
+---
+<a id="nct-nct07791550"></a>
+#### [췌장암 환자 화학요법 중 삶의 질에 미치는 팔단진(Baduanjin)의 효과](https://clinicaltrials.gov/study/NCT07791550)
+<small>Baduanjin for Quality of Life in Pancreatic Cancer Chemotherapy</small>
+
+`임상시험` `기타` `지지요법·삶의질` `치료 전반` `진단·조기발견` · 2026-08-28 · ClinicalTrials.gov · Tianjin Medical University Cancer Institute and Hospital · 중요도 0.74
+
+**NCT07791550** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07791550.md)
+
+이 임상시험은 NALIRIFOX 화학요법을 받는 췌장암 환자 96명을 대상으로 12주간의 팔단진(Baduanjin) 운동 중재가 삶의 질과 심리적 증상에 미치는 효과를 평가합니다. 환자들은 1:1 비율로 팔단진 운동 그룹 또는 일상 관리 대조 그룹에 무작위 배정됩니다. 주요 평가변수는 EORTC QLQ-C30을 통한 삶의 질이며, 부수적 평가변수로는 불안, 우울, 심폐 기능, 치료 순응도 등이 포함됩니다. 초록에 명시되지 않음.
+
+- 목표 환자 수는 총 96명이며, 1:1 비율로 운동 그룹과 대조 그룹에 무작위 배정됩니다.
+- 주요 평가변수는 EORTC QLQ-C30을 이용하여 평가한 삶의 질입니다.
+- NALIRIFOX 요법을 받는 진행성 췌장암 환자의 5년 생존율은 12% 미만이며 3등급 이상의 이상반응 발생률은 73.1%에 달합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT07791550) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07791550)</small>
+
+---
+<a id="pmid-43156975"></a>
+#### [췌장암으로 인한 악성 담도 폐쇄에서 고주파 절제술이 비피복 금속 스텐트 개통성에 미치는 영향](https://pubmed.ncbi.nlm.nih.gov/43156975/)
+<small>Impact of Radiofrequency Ablation on Uncovered Metal Stent Patency in Malignant Biliary Obstruction from Pancreatic Cancer</small>
+
+`논문` `관찰연구` `치료 전반` `지지요법·삶의질` · 2026-11-17 · PubMed · Endosc Int Open · 중요도 0.72
+
+췌장암으로 인한 악성 담도 폐쇄 환자를 대상으로 비피복 자가확장형 금속 스텐트(UCSEMS) 단독 치료와 온도 제어 내시경 담도 고주파 절제술(TC-RFA) 병용 치료의 효과를 비교한 연구입니다. 총 176명의 환자 중 129명은 스텐트 단독 치료를, 47명은 TC-RFA 후 스텐트 삽입 치료를 받았습니다. 임상적 성공률과 부작용, 수술 절제율, 사망률은 두 군 간에 유의한 차이가 없었습니다. 하지만 6개월 시점의 재발성 담도 폐쇄(RBO) 발생률은 TC-RFA 병용군에서 56.5%로 스텐트 단독군(24.0%)보다 유의하게 높았습니다.
+
+- 총 176명의 환자 중 스텐트 단독군 129명, TC-RFA 병용군 47명을 비교 평가했습니다.
+- 6개월 재발성 담도 폐쇄(RBO) 발생률은 TC-RFA 병용군이 56.5%로 스텐트 단독군(24.0%)에 비해 유의하게 높았습니다(p < 0.001).
+- 임상적 성공률(94.4% 대 95.7%), 부작용 발생, 수술 절제율 및 사망률은 두 군 간에 차이가 없었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43156975/) · [DOI](https://doi.org/10.1055/a-2989-1743) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13845411/) · [NCT05826639](https://clinicaltrials.gov/study/NCT05826639) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43156975)</small>
+
+---
+<a id="pmid-43155391"></a>
+#### [전이성 소장 및 췌장 신경내분비종양 환자의 사망 원인 분석](https://pubmed.ncbi.nlm.nih.gov/43155391/)
+<small>Causes of death in patients with metastatic small-intestine or pancreatic neuroendocrine tumours</small>
+
+`논문` `관찰연구` `치료 전반` `지지요법·삶의질` `신경내분비종양` · 2026-12-01 · PubMed · J Neuroendocrinol · 중요도 0.63
+
+전이성 소장 신경내분비종양(siNET) 및 췌장 신경내분비종양(panNET) 환자 293명의 사망 원인과 관련 기전을 분석한 연구입니다. 분석 가능한 220명의 기록 중 가장 흔한 사망 원인은 간담도계(25%), 심폐계(23.2%), 패혈성(17.8%), 소화기계(15.9%) 질환이었습니다. 사망에 이르게 한 주요 기전은 종양 부담(68.2%)이 가장 많았습니다. 종양 부담에 의한 사망은 췌장 신경내분비종양, 산발성 양상, 이전 전신 항암 치료 횟수가 많은 경우와 관련이 있었습니다.
+
+- 주요 사망 원인은 간담도계 질환(25%), 심폐계 질환(23.2%), 패혈증(17.8%), 소화기계 질환(15.9%) 순이었습니다.
+- 사망을 유발한 주요 기전은 종양 부담(68.2%), 호르몬 과다분비(10.9%), 의원성(10.9%), 신경내분비종양과 무관한 요인(10%)이었습니다.
+- 종양 부담으로 인한 사망은 췌장 신경내분비종양 환자 및 이전 전신 항암 치료를 많이 받은 환자에서 높게 나타났습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43155391/) · [DOI](https://doi.org/10.1111/jne.70354) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13848382/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43155391)</small>
 
 ---
 <a id="doi-10.21203-rs.3.rs-11817008-v1"></a>
@@ -2031,112 +2089,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 현재의 근거로는 신규 발생 당뇨병 환자 전체를 대상으로 한 췌장암 선별검사를 지지하지 않습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43001179/) · [DOI](https://doi.org/10.7759/cureus.117696) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13744758/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43001179)</small>
-
----
-<a id="nct-nct05969860"></a>
-#### [진행성 암 환자를 위한 재택 항암 치료 대 병원 내 치료 비교 임상시험](https://clinicaltrials.gov/study/NCT05969860)
-<small>At-Home Cancer Directed Therapy Versus in Clinic for the Treatment of Patients With Advanced Cancer</small>
-
-`임상시험` `2상` `치료 전반` `지지요법·삶의질` `진단·조기발견` · 2023-08-01 · ClinicalTrials.gov · Mayo Clinic · 중요도 0.80
-
-**NCT05969860** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT05969860.md)
-
-이 임상시험은 진행성 암 환자를 대상으로 집에서 받는 항암 치료와 병원(외래 수액실)에서 받는 표준 치료의 효과를 비교합니다. 환자들은 1주기의 표준 치료를 병원에서 받은 후 집에서 치료를 계속 받거나 병원에서 치료를 유지한 뒤 집으로 전환하는 군으로 무작위 배정됩니다. 연구의 주요 목적은 환자가 체감하는 접근성과 원격 전문 의료 서비스(CARE) 만족도, 삶의 질, 안전성 등을 평가하는 것입니다. 췌장암(췌관선암, Pancreatic adenocarcinoma)을 포함한 다양한 진행성 고형암 및 혈액암 환자가 참여할 수 있습니다.
-
-- 목표 인원은 220명입니다.
-- 집에서 원격 모니터링과 지원을 받으며 정맥주사(IV) 및 피하주사(SQ) 약물 치료를 진행합니다.
-- 주요 평가 항목은 8주 후 환자 보고 접근성 및 원격 전문 의료 서비스(CARE) 평가, 환자 선호도, 삶의 질, 이상반응 발생률 등입니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT05969860) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT05969860)</small>
-
----
-<a id="pmid-42999014"></a>
-#### [CARG 점수를 통한 췌장암 수술 전후 항암화학요법 완수 예측 및 완수 여부와 전체 생존기간의 연관성](https://pubmed.ncbi.nlm.nih.gov/42999014/)
-<small>CARG Score Predicts Perioperative Chemotherapy Completion in Pancreatic Cancer: Association of Completion with Overall Survival</small>
-
-`논문` `관찰연구` `치료 전반` `수술` `지지요법·삶의질` · 2026-11-07 · PubMed · Ann Surg Oncol · 중요도 0.69
-
-수술 가능 및 정맥 침범이 있는 경계성 절제 가능 췌장암 환자 122명을 대상으로 수술 전후 항암화학요법 완수율과 전체 생존기간(OS)의 연관성을 후향적으로 분석했습니다. 전체 환자 중 52명(42.6%)이 수술 전후 항암화학요법을 기준치 이상으로 완수했습니다. 랜드마크 분석 시점을 통과한 102명 중 항암치료를 완수한 군의 5년 생존율은 42.8%로 미완수군(29.8%)에 비해 유의하게 높았습니다. 또한 항암제 독성 예측 도구인 CARG 점수가 높을수록 수술 전후 항암화학요법을 완수하지 못할 가능성이 유의하게 높았습니다.
-
-- 수술 전후 항암화학요법을 완수한 군의 5년 생존율은 42.8%로, 완수하지 못한 군의 29.8%보다 유의하게 높았습니다(p=0.022).
-- 다변량 분석 결과 수술 전후 항암치료를 완수하지 못한 환자는 사망 위험이 약 2.7배 높았습니다(HR 2.708, p=0.008).
-- 항암 독성 예측 도구인 CARG 점수가 높은 환자는 항암치료를 완전히 마칠 확률이 유의하게 낮았습니다(오즈비 0.204, p=0.021).
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42999014/) · [DOI](https://doi.org/10.1245/s10434-026-20864-1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42999014)</small>
-
----
-<a id="pmid-42996841"></a>
-#### [중증 췌장암 환자에서 백혈구 대 헤모글로빈 비율과 원내 사망률의 연관성: MIMIC-IV 및 eICU-CRD 기반 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/42996841/)
-<small>Association between white blood cell-to-hemoglobin ratio and in-hospital mortality among critically ill patients with pancreatic cancer: a retrospective cohort study based on MIMIC-IV and eICU-CRD</small>
-
-`논문` `관찰연구` `진단·조기발견` `지지요법·삶의질` · 2026-09-30 · PubMed · J Gastrointest Oncol · 중요도 0.65
-
-중환자실(ICU)에 입원한 중증 췌장암 환자를 대상으로 백혈구 대 헤모글로빈 비율(WHR)과 병원 내 사망률 간의 연관성을 평가한 후향적 연구입니다. 대규모 중환자 데이터베이스(MIMIC-IV 및 eICU-CRD)에서 추출한 638명의 환자를 분석했습니다. 입원 초기 측정한 WHR이 1.7 이상으로 높은 환자는 원내 사망 위험이 유의하게 높았습니다. 다만 기존 임상 변수에 WHR을 추가했을 때의 예측력 향상은 제한적이었습니다.
-
-- 총 638명의 중증 췌장암 환자 중 53명(8.3%)이 병원 내에서 사망했습니다.
-- WHR 1.7 이상인 환자는 다른 요인을 보정한 후에도 원내 사망 위험이 2.75배 유의하게 높았습니다(OR 2.75, 95% CI 1.39-5.42, P=0.004).
-- 기존 임상 예측 모델에 WHR을 추가했을 때 곡선하면적(AUC)은 0.786에서 0.796으로 소폭 증가했으나 통계적으로 유의미한 차이는 아니었습니다(P=0.49).
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42996841/) · [DOI](https://doi.org/10.21037/jgo-2026-0639) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13740547/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42996841)</small>
-
----
-<a id="pmid-42996876"></a>
-#### [복잡한 췌장암에서 다학제팀 기반 수술 기회 프레임워크의 개발 및 예비 임상 특성: 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/42996876/)
-<small>Development and preliminary clinical characterization of an MDT-defined surgical-window framework for complex pancreatic cancer: a retrospective cohort study</small>
-
-`논문` `관찰연구` `수술` `치료 전반` `지지요법·삶의질` · 2026-09-29 · PubMed · J Gastrointest Oncol · 중요도 0.61
-
-까다로운 혈관 침범, 간 소수전이(oligometastases), 심한 증상 등을 동반하여 표준 지침의 경계선에 있는 복잡한 췌장암 환자 37명을 대상으로 다학제팀(MDT) 논의를 통한 치료 경로를 후향적으로 분석했습니다. 환자들은 MDT 결정에 따라 수술을 포함한 수술 기회 경로 20명과 비수술 경로 17명으로 분류되어 경과를 추적 관찰받았습니다. 초기 MDT 결정 중 9건(24.3%)은 표준 지침을 벗어나 수술을 포함하는 전략이었으며, 이는 모두 종양 부담이 적은 4기 환자 중 매우 선별된 환자에서 적용되었습니다. 연구진은 이 결과가 수술의 인과적 이득을 입증한 것은 아니며 향후 전향적 검증이 필요하다고 결론지었습니다.
-
-- 복잡한 병태를 지닌 췌장암 환자 37명 중 20명은 수술을 포함한 경로로, 17명은 비수술 경로로 치료 방침이 결정되었습니다.
-- 표준 가이드라인을 벗어난 수술 포함 결정은 전체의 24.3%(9건)였으며, 모두 종양 부담이 낮은 4기 환자에서 신중하게 선택되었습니다.
-- 본 연구는 후향적 분석으로 수술이나 다학제 논의 자체의 생존 이득을 직접적으로 입증하지는 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42996876/) · [DOI](https://doi.org/10.21037/jgo-2026-0759) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13740579/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42996876)</small>
-
----
-<a id="pmid-42998802"></a>
-#### [아토바쿠온(atovaquone)의 AMPK 조절을 통한 췌장암 근육 소모 억제 효과](https://pubmed.ncbi.nlm.nih.gov/42998802/)
-<small>Atovaquone impedes muscle wasting in pancreatic cancer by AMPK modulation</small>
-
-`논문` `전임상` `지지요법·삶의질` `기초연구` `신약·치료제` `치료 전반` · 2026-11-07 · PubMed · Cancer Lett · 중요도 0.60
-
-췌장암 환자의 80% 이상에서 전신 염증과 골격근 및 지방 소모를 특징으로 하는 암 악액질(cachexia)이 발생하지만 승인된 치료제가 부족한 상황입니다. 본 연구는 항말라리아제로 사용되는 아토바쿠온(atovaquone)이 췌장암 관련 근육 소모를 억제하는 효과를 세포 및 동물실험을 통해 평가했습니다. 연구진은 아토바쿠온이 AMPK를 활성화하여 Glut4 발현 및 당분해능을 촉진하고 활성산소종을 줄여 근육 위축을 막는 기전을 확인했습니다. 췌장암 동물 모델 실험 결과 아토바쿠온은 종양의 성장에는 직접적인 영향을 주지 않으면서 암 악액질 증상을 유의미하게 억제했습니다.
-
-- 췌장암 환자의 80% 이상에서 암 악액질이 나타나며 이는 사망률 증가의 주된 원인이 됩니다.
-- 아토바쿠온(atovaquone)은 농도 의존적으로 암 유래 매개물질에 의한 근육세포 위축과 활성산소종(ROS)을 감소시켰습니다.
-- 췌장암 마우스 모델에서 종양 크기 변화 없이 악액질 증상(근육 소모)을 억제하는 효과를 확인했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42998802/) · [DOI](https://doi.org/10.1016/j.canlet.2026.218951) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42998802)</small>
-
----
-<a id="pmid-42996612"></a>
-#### [통통함부터 마름까지: 췌장암에서 체질량지수(BMI)의 양날의 검과 같은 예후적 역할](https://pubmed.ncbi.nlm.nih.gov/42996612/)
-<small>Husky or lean and everything in between: the double-edged prognostic role of body mass index in pancreatic cancer</small>
-
-`논문` `종설` `지지요법·삶의질` `치료 전반` · 2026-10-13 · PubMed · J Gastrointest Oncol · 중요도 0.58
-
-본 사설은 췌장암 환자의 체질량지수(BMI)가 예후에 미치는 상반된 영향을 다룹니다. 비만은 췌장암 발병의 위험 요인이지만, 진단 후에는 적정 체중 유지가 예후에 긍정적일 수 있는 '비만 역설' 현상이 논의됩니다. 췌장암 환자의 체중 감소와 근감소증 관리가 치료 경과 및 예후에 중요함을 강조합니다.
-
-- 췌장암 발병 위험 요인으로서의 높음 BMI와 진단 후 체중 유지가 가지는 예후적 의미를 분석했습니다.
-- 단순 BMI 수치뿐만 아니라 체중 변화 및 근감소증 등 체성분 평가가 중요합니다.
-- 췌장암 환자 치료 시 영양 관리와 체중 감소 방지가 필수적입니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42996612/) · [DOI](https://doi.org/10.21037/jgo-2026-1049) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13740572/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42996612)</small>
-
----
-<a id="pmid-42996839"></a>
-#### [리포좀 이리노테칸 기반 치료를 받는 환자의 설사 관리: 기전, 임상적 영향 및 근거 기반 전략](https://pubmed.ncbi.nlm.nih.gov/42996839/)
-<small>Management of diarrhea in patients receiving liposomal irinotecan-based regimens: a narrative review of mechanisms, clinical impact, and evidence-based strategies</small>
-
-`논문` `종설` `지지요법·삶의질` `신약·치료제` `치료 전반` · 2026-09-14 · PubMed · J Gastrointest Oncol · 중요도 0.49
-
-본 고찰 연구는 젬시타빈(gemcitabine) 기반 치료 후 진행된 전이성 췌장관선암(mPDAC)의 2차 표준 치료제인 리포좀 이리노테칸(nal-IRI) 요법 시 발생하는 설사의 기전과 관리 전략을 정리했습니다. nal-IRI 관련 설사는 급성 콜린성 반응과 SN-38에 의한 지연성 장점막 손상이 복합적으로 작용합니다. 주요 췌장암 임상시험에서 3~4등급의 심각한 설사 발생률은 13~20% 수준으로 집계되었습니다. 아트로핀(atropine), 로페라미드(loperamide) 등 근거 기반 약물 치료와 선제적 감량 프로토콜을 적용하여 부작용을 줄이고 치료 효과를 최적화할 수 있습니다.
-
-- 주요 췌장암 임상시험에서 리포좀 이리노테칸(nal-IRI) 투여 시 3~4등급의 중증 설사 발생률은 약 13~20%였습니다.
-- 설사의 지연성 원인은 active metabolite인 SN-38에 의한 장점막 손상 및 장간 순환에 의해 유발됩니다.
-- 아트로핀(atropine), 로페라미드(loperamide), 옥트레오타이드(octreotide) 등 선제적 약물 치료와 UGT1A1*28 유전자형 검사 등의 맞춤형 관리가 강조됩니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/42996839/) · [DOI](https://doi.org/10.21037/jgo-2026-0627) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13740549/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42996839)</small>
 
 ---

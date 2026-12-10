@@ -1,0 +1,62 @@
+{
+ "abstract": "Pancreatic cancer is characterized by mutations in the KRAS, TP53, CDKN2A and SMAD4 genes, however, lower frequency mutations are observed in some patients and may represent actionable therapeutic targets. For example, PARP inhibitors have shown efficacy in tumors harboring BRCA mutations, leading to the hypothesis that mutations in genes involved in homologous recombination, other than BRCA1/2, may sensitize to these inhibitors. Here, we generate and characterize genetically engineered pancreatic cancer mouse models harboring deletion of Atm or Brca1 and investigate responses to targeted therapies. Loss of Atm or Brca1 results in homologous recombination deficiency and accelerated tumor progression. PARP inhibition extends the survival of tumor-bearing BRCA1-deficient mice, but not ATM-deficient mice, which are more susceptible to ATR inhibition. BRCA1-deficient tumors display immune enrichment compared with ATM-deficient tumors, however, immune checkpoint blockade alone, or in combination with PARP inhibition, is ineffective. In contrast, ATR inhibition enhances the efficacy of immunotherapy in ATM-deficient tumor-bearing mice. Our data suggest that pancreatic cancers with homologous recombination deficiency are heterogeneous, with distinct microenvironment composition and differential sensitivities to therapies.",
+ "authors": [
+  "Tesson M",
+  "Repiscak P",
+  "Kong K",
+  "Bader A",
+  "Karim SA",
+  "Dunlop C",
+  "Smith A",
+  "Nourse C"
+ ],
+ "categories": [
+  "basic",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-10",
+ "history": [
+  {
+   "date": "2026-12-10",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43155274",
+ "importance": 0.6,
+ "key_points_ko": [
+  "Atm 또는 Brca1 유전자 손실은 상동재조합결핍과 가속화된 종양 진행을 유발합니다.",
+  "PARP 억제제는 BRCA1 결핍 마우스의 생존을 연장했으나 ATM 결핍 마우스에는 효과가 없었습니다.",
+  "ATM 결핍 마우스는 ATR 억제제에 더 감수성을 보였으며, ATR 억제는 면역요법의 효능을 높였습니다."
+ ],
+ "last_updated": "2026-12-10",
+ "links": {
+  "doi": "10.1038/s44319-026-01042-6",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43155274"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-08",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "EMBO Rep",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43155274/"
+ },
+ "summary_ko": "연구진은 Atm 또는 Brca1 유전자가 결손된 유전자 조작 췌장암 마우스 모델을 생성하여 표적 치료에 대한 반응을 조사했습니다. Atm 또는 Brca1의 손실은 상동재조합결핍(homologous recombination deficiency)을 유발하고 종양 진행을 가속화했습니다. PARP 억제제(PARP inhibitor)는 BRCA1 결핍 마우스의 생존 기간을 연장했으나, ATM 결핍 마우스에서는 효과가 없었습니다. 반면 ATM 결핍 마우스는 ATR 억제제(ATR inhibitor)에 더 감수성을 보였고, ATR 억제는 면역요법의 효능을 향상시켰습니다. 본 데이터는 상동재조합결핍을 가진 췌장암이 이질적이며 서로 다른 미세환경과 치료 감수성을 보인다는 것을 시사합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Therapeutic vulnerabilities in murine models of homologous recombination deficient pancreatic cancer",
+ "title_ko": "상동재조합결핍 췌장암 마우스 모델에서의 치료적 취약점",
+ "trial": null,
+ "type": "paper"
+}

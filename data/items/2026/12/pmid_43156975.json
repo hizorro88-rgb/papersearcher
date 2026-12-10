@@ -1,0 +1,64 @@
+{
+ "abstract": "BACKGROUND AND STUDY AIMS: Pancreatic ductal adenocarcinoma (PDAC) with malignant biliary obstruction is frequently unresectable and carries a median survival of less than one year. Uncovered self-expandable metal stents (UCSEMS) are standard for biliary decompression but are limited by tumor ingrowth. Temperature-controlled endobiliary radiofrequency ablation (TC-RFA) has been proposed to prolong stent patency. We evaluated the efficacy and safety of TC-RFA followed by UCSEMS compared with UCSEMS alone for PDAC-related biliary stricture.\nPATIENTS AND METHODS: In this single-center study, patients with PDAC were prospectively treated with TC-RFA plus UCSEMS and compared with a retrospective cohort treated with UCSEMS alone. The primary outcome was time to recurrent biliary obstruction (TRBO) within six months. Secondary outcomes included technical and clinical success, adverse events (AEs), surgical resection, and mortality.\nRESULTS: Among 176 patients, 129 received UCSEMS alone and 47 received TC-RFA plus UCSEMS. Technical success was higher with UCSEMS alone (100 vs. 95.7%; p = 0.02), while clinical success was similar between groups (94.4 vs. 95.7%; p = 0.72). Six-month cumulative incidence of recurrent biliary obstruction (RBO) was significantly higher with TC-RFA (56.5 vs. 24.0%; p < 0.001), with tissue ingrowth being the most common cause. AEs, surgical resection, and mortality did not differ between groups.\nCONCLUSIONS: TC-RFA before UCSEMS placement was safe but associated with shorter TRBO and higher RBO incidence, without improvement in surgical or survival outcomes. These findings do not support routine TC-RFA for PDAC-related biliary strictures. ClinicalTrials.gov: NCT05826639.",
+ "authors": [
+  "Wang L",
+  "Mitsuhashi S",
+  "Law RJ",
+  "Simadibrata DM",
+  "Dierkhising R",
+  "Yamparala A",
+  "Bofill-Garcia A",
+  "Storm AC"
+ ],
+ "categories": [
+  "treatment",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-10",
+ "history": [
+  {
+   "date": "2026-12-10",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43156975",
+ "importance": 0.72,
+ "key_points_ko": [
+  "총 176명의 환자 중 스텐트 단독군 129명, TC-RFA 병용군 47명을 비교 평가했습니다.",
+  "6개월 재발성 담도 폐쇄(RBO) 발생률은 TC-RFA 병용군이 56.5%로 스텐트 단독군(24.0%)에 비해 유의하게 높았습니다(p < 0.001).",
+  "임상적 성공률(94.4% 대 95.7%), 부작용 발생, 수술 절제율 및 사망률은 두 군 간에 차이가 없었습니다."
+ ],
+ "last_updated": "2026-12-10",
+ "links": {
+  "doi": "10.1055/a-2989-1743",
+  "nct": [
+   "NCT05826639"
+  ],
+  "pmcid": "PMC13845411",
+  "pmid": "43156975"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-17",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Endosc Int Open",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43156975/"
+ },
+ "summary_ko": "췌장암으로 인한 악성 담도 폐쇄 환자를 대상으로 비피복 자가확장형 금속 스텐트(UCSEMS) 단독 치료와 온도 제어 내시경 담도 고주파 절제술(TC-RFA) 병용 치료의 효과를 비교한 연구입니다. 총 176명의 환자 중 129명은 스텐트 단독 치료를, 47명은 TC-RFA 후 스텐트 삽입 치료를 받았습니다. 임상적 성공률과 부작용, 수술 절제율, 사망률은 두 군 간에 유의한 차이가 없었습니다. 하지만 6개월 시점의 재발성 담도 폐쇄(RBO) 발생률은 TC-RFA 병용군에서 56.5%로 스텐트 단독군(24.0%)보다 유의하게 높았습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Impact of Radiofrequency Ablation on Uncovered Metal Stent Patency in Malignant Biliary Obstruction from Pancreatic Cancer",
+ "title_ko": "췌장암으로 인한 악성 담도 폐쇄에서 고주파 절제술이 비피복 금속 스텐트 개통성에 미치는 영향",
+ "trial": null,
+ "type": "paper"
+}

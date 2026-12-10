@@ -1,0 +1,60 @@
+{
+ "abstract": "BACKGROUND: Pancreatic fat measurement is not standardized, leading to large differences across studies.\nPURPOSE: To compare regional and whole-pancreas proton density fat fraction (PDFF).\nSTUDY TYPE: Post hoc analysis of longitudinal study.\nPOPULATION: Forty-two participants (age 52.9 ± 7.5 years; 34 female, 8 male) had a baseline MRI; 37 received a second MRI following a 2-week diet.\nFIELD STRENGTH/SEQUENCES: 3 T; six-echo chemical shift-encoded gradient-echo.\nASSESSMENT: Two readers measured fat fraction using ROIs. Fat fraction was measured for whole pancreas and in concentric shells. Intralobular, interlobular, and peripancreatic compartments were defined by thresholding. Comparisons included readers, methods, and sessions, with sensitivity analyses for erosion, thresholding, and pancreas volume.\nSTATISTICAL TESTS: Paired t-tests, Pearson/Spearman correlation, intraclass correlation coefficient (ICC), Bland-Altman, Cohen's d. p < 0.05 indicated significance.\nRESULTS: ROI-derived PDFF (7.74% ± 4.42%) was lower than whole-pancreas PDFF (14.07% ± 8.06%; n = 42; dz = 1.19). Session-to-session ICC was higher for whole pancreas (0.98, 95% CI: 0.97 to 0.99) than ROIs (0.66, 95% CI: 0.35 to 0.90; n = 37). PDFF decreased with depth (slope -1.56 ± 0.84 percentage points/mm). After 5 mm erosion, automated PDFF (8.63% ± 7.24%) did not differ from ROI-derived PDFF (p = 0.27). Neither whole-pancreas (13.89 ± 8.33 to 13.66% ± 7.84%; p = 0.40) nor ROI-derived PDFF (7.54 ± 4.52 to 7.93% ± 5.66%; p = 0.58) changed after diet. Interlobular mean PDFF declined after diet (32.79 ± 10.30 to 31.50% ± 9.95%; 95% CI: -0.81 to -0.12), but not after FDR adjustment (q = 0.10) or 3.5 mm erosion (p = 0.27). Intralobular volume declined after diet (56.2 ± 17.3 to 52.0 ± 19.7 cc; q = 0.02) and correlated with change in pancreas volume (r = 0.94).\nDATA CONCLUSION: Differences between ROI and whole pancreas result from high PDFF in the pancreas periphery. Automated whole-pancreas PDFF showed higher session-to-session agreement than ROI PDFF. Imaging-defined compartmental analysis may provide novel readouts of diet-induced declines in PDFF but require validation.\nEVIDENCE LEVEL: 2.\nSTAGE OF TECHNICAL EFFICACY: 4.",
+ "authors": [
+  "Sharma K",
+  "Kenoff M",
+  "Gonzalez-Adame E",
+  "Knight-Scott J",
+  "Haley AP",
+  "Virostko J"
+ ],
+ "categories": [
+  "diagnosis",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-10",
+ "history": [
+  {
+   "date": "2026-12-10",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43155916",
+ "importance": 0.77,
+ "key_points_ko": [
+  "관심 영역(ROI) 기반 췌장 지방 분율(7.74%)은 전체 췌장 측정값(14.07%)보다 낮았습니다.",
+  "검사 간 신뢰도(ICC)는 전체 췌장 측정(0.98)이 ROI 측정(0.66)보다 우수했습니다.",
+  "췌장 깊이가 1mm 깊어질수록 지방 분율은 1.56 퍼센트포인트 감소했습니다."
+ ],
+ "last_updated": "2026-12-10",
+ "links": {
+  "doi": "10.1002/jmri.70655",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43155916"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-08",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Magn Reson Imaging",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43155916/"
+ },
+ "summary_ko": "본 연구는 자기공명영상(MRI)을 이용하여 췌장 전체와 특정 관심 영역(ROI)의 양성자 밀도 지방 분율(PDFF)을 비교 평가했습니다. 총 42명의 참가자를 대상으로 분석한 결과, 췌장 외곽 주변부의 지방 함량이 높아 전체 췌장 측정값이 ROI 기반 측정값보다 높게 나타났습니다. 또한 자동화된 전체 췌장 PDFF 측정 방식이 ROI 방식보다 검사 간 높은 일치도를 보였습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Characterization of Spatial Heterogeneity in Pancreatic Fat Distribution Using MRI",
+ "title_ko": "자기공명영상(MRI)을 이용한 췌장 지방 분포의 공간적 이형성 특성 분석",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,64 @@
+{
+ "abstract": "After numerous negative or borderline-positive clinical trials, pancreatic cancer has revealed obstacles: tumor heterogeneity, a dense stromal matrix, and an immunosuppressive ecosystem jointly drive \"efficacy dilution\" and acquired resistance. Drawing on clinical evidence, this narrative review examines the progress and limitations of targeted therapy, immunotherapy, and selected drug-delivery and local treatment strategies. Immune checkpoint inhibitors have shown limited efficacy in unstratified populations, while single-modality strategies targeting stromal depletion or cancer-associated fibroblast inhibition have failed to yield meaningful clinical translation. In contrast, precision targeted therapies for small subgroups, such as those with DNA damage repair deficiency, homologous recombination deficiency, or specific KRAS mutations, exhibit clinical potential but are hampered by a \"narrow efficacy window\". Meanwhile, clinically evaluated drug-delivery approaches, such as liposomal chemotherapy and regional drug administration, aim to improve drug exposure, whereas local treatments primarily seek to enhance disease control. However, their survival benefits remain variable across clinical studies. Against this backdrop, we propose a reimagining of clinical trial frameworks centered on the principles of \"stratification, combination, and sequencing\". This entails patient stratification at enrollment, a core strategy of myeloid de-suppression and T cell recruitment with multi-pronged synergy, complemented by mechanism-driven combinations that restore major histocompatibility complex class I antigen presentation, and evaluating clinically relevant drug-delivery approaches in appropriate treatment settings. Looking forward, the integration of precision stratification, multidimensional synergy across immune, targeted, and stromal interventions, and drug-delivery methods, coupled with platform-driven trial methodologies, offers the promise of translating early biological signals into reproducible survival benefits for pancreatic cancer patients.",
+ "authors": [
+  "Liu J",
+  "Wu G",
+  "Luo P",
+  "Song H",
+  "Zhang B",
+  "Yuan Q",
+  "Goel A",
+  "Shang D"
+ ],
+ "categories": [
+  "treatment",
+  "drug",
+  "trial"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-10",
+ "history": [
+  {
+   "date": "2026-12-10",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43154308",
+ "importance": 0.67,
+ "key_points_ko": [
+  "미층화 환자를 대상으로 한 면역관문억제제 및 기질 고갈 치료법은 췌장암에서 유의미한 clinical 효과를 내지 못했습니다.",
+  "DNA 손상 복구 결함(DDRD), 상동 재조합 결함(HRD), 특정 KRAS 변이 환자를 위한 정밀 표적치료는 가능성을 보였으나 적용 가능 대상 범위가 좁습니다.",
+  "연구진은 환자 정밀 층화, 면역·표적·기질 개입의 다차원적 시너지, 효율적 약물 전달 방식을 결합한 플랫폼 기반 임상시험 프레임워크를 제안했습니다."
+ ],
+ "last_updated": "2026-12-10",
+ "links": {
+  "doi": "10.1016/j.critrevonc.2026.105751",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43154308"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-08",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Crit Rev Oncol Hematol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43154308/"
+ },
+ "summary_ko": "본 종설은 췌장암의 표적치료, 면역치료, 약물 전달 기술 및 국소 치료 전략의 최신 연구 성과와 한계를 검토했습니다. 면역관문억제제 단독 및 기질 고갈 치료법은 미층화 환자군에서 유의미한 치료 효과를 보이지 못했습니다. 반면 DNA 손상 복구 결함(DDRD) 및 KRAS 변이를 표적으로 하는 치료법은 가능성을 보였으나 적용 범위가 제한적이었습니다. 연구진은 환자 정밀 층화, 다차원적 병용 전략 및 차세대 약물 전달 방식을 결합한 치료 방향을 제안했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "From Clinical Trials to Targeted Therapy: Precision Stratification and Multimodal Strategies for Pancreatic Cancer",
+ "title_ko": "임상시험에서 표적치료까지: 췌장암을 위한 정밀 층화 및 다중모달 전략",
+ "trial": null,
+ "type": "paper"
+}

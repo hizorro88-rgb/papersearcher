@@ -1,0 +1,57 @@
+{
+ "abstract": "In this issue of Developmental Cell, Zhu, Chen, Xiao et al.1 show that tumor-cell FXR1 promotes PCSK9 expression, limiting lipid uptake and IL-33 production by VLDLR⁺ fibroblasts. This circuit suppresses CD8⁺ T cell responses and identifies a stromal metabolic program that could be targeted to improve pancreatic cancer immunotherapy.",
+ "authors": [
+  "Zhou Z",
+  "Li M"
+ ],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-10",
+ "history": [
+  {
+   "date": "2026-12-10",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43160187",
+ "importance": 0.56,
+ "key_points_ko": [
+  "종양 세포의 FXR1이 PCSK9 발현을 높여 VLDLR⁺ 섬유아세포의 지질 섭취와 IL-33 생성을 감소시킵니다.",
+  "이 신호 회로는 CD8⁺ T 세포 중심의 항종양 면역 반응을 억제합니다.",
+  "기질 대사 과정을 조절하는 치료가 췌장암 면역치료 효과 증대에 기여할 수 있습니다."
+ ],
+ "last_updated": "2026-12-10",
+ "links": {
+  "doi": "10.1016/j.devcel.2026.11.009",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43160187"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Comment"
+ ],
+ "published_at": "2026-12-09",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Dev Cell",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43160187/"
+ },
+ "summary_ko": "본 논문은 췌장암 세포의 FXR1이 PCSK9 발현을 촉진하여 VLDLR⁺ 섬유아세포(fibroblast)의 지질 섭취와 인터루킨-33(IL-33) 생성을 억제한다는 연구 결과를 소개합니다. 이 과정은 CD8⁺ T 세포의 면역 반응을 억제하는 것으로 나타났습니다. 이번 발견은 췌장암 면역치료(immunotherapy) 반응을 향상시킬 수 있는 기질 대사 표적 가능성을 제시합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Lipid uptake by fibroblasts supports antitumor immunity in pancreatic cancer",
+ "title_ko": "섬유아세포의 지질 섭취가 췌장암의 항종양 면역을 지원함을 밝힌 연구",
+ "trial": null,
+ "type": "paper"
+}

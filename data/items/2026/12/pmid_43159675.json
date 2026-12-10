@@ -1,0 +1,62 @@
+{
+ "abstract": "BACKGROUND: This study aimed to investigate the therapeutic effects of 131I-Fibroblast Activation Protein Inhibitor(FAPI)-Y4, 131I-FAPI-caerin1.1, and 131I-FAPI-46 on human pancreatic cancer cell xenografts.\nMATERIALS AND METHODS: The in vitro anti-tumor effects of FAPI-Y4, FAPI-caerin1.1, and FAPI-46 were evaluated using the CCK-8 assay and colony-formation assay. FAPI-Y4, FAPI-caerin1.1 and FAPI-46 were radiolabeled with 131I, and their fundamental radiochemical properties were characterized. Cellular uptake and elution assays were performed to investigate the uptake and wash-out profiles of 131I-FAPI-Y4, 131I-FAPI-caerin1.1, and 131I-FAPI-46 in human pancreatic cancer cells. A Pancreatic Cancer Cells (PANC-1) xenograft nude-mouse model was established to compare the therapeutic efficacy of these novel targeted molecular probes for internal-radiation therapy against pancreatic cancer. Hematoxylin-eosin (H&E) staining was used to detect necrotic areas in tumor tissue sections, and immunohistochemical (IHC) staining was applied to analyze FAP expression in tumor cells.\nRESULTS: In in-vitro assays, both FAPI-caerin1.1 and FAPI-46 inhibited the proliferation of human pancreatic cancer cells and normal pancreatic ductal epithelial cells in a concentration-dependent manner, with statistically significant differences (P < 0.05). In contrast, FAPI-Y4 exerted no obvious inhibitory effect on the proliferation of either human pancreatic cancer cells or normal pancreatic ductal epithelial cells, indicating its favorable biosafety potential. In vivo experiments demonstrated that 131I-FAPI-Y4 exhibited superior anti-tumor activity compared with 131I-FAPI-caerin1.1 and 131I-FAPI-46.\nCONCLUSIONS: 131I-labeled FAPI-Y4, FAPI-caerin1.1 and FAPI-46 could suppress the proliferation and growth of PANC-1-derived tumors, with statistically significant inter-group differences (P < 0.05). Among them, 131I-FAPI-Y4 exerted the most prominent therapeutic effect and may serve as a potential therapeutic agent for human pancreatic cancer.",
+ "authors": [
+  "Ren W",
+  "Zhou Y",
+  "Li Y",
+  "Lai Q",
+  "Lv K",
+  "Chen J",
+  "Huang R",
+  "Xiao Z"
+ ],
+ "categories": [
+  "basic",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-10",
+ "history": [
+  {
+   "date": "2026-12-10",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43159675",
+ "importance": 0.64,
+ "key_points_ko": [
+  "세 가지 131I-표지 FAPI 프로브 모두 PANC-1 유래 종양의 증식과 성장을 억제했습니다 (P < 0.05).",
+  "생체 내(in vivo) 실험에서 131I-FAPI-Y4는 131I-FAPI-caerin1.1 및 131I-FAPI-46에 비해 우수한 항종양 활성을 나타냈습니다.",
+  "초록에 명시되지 않음"
+ ],
+ "last_updated": "2026-12-10",
+ "links": {
+  "doi": "10.2478/raon-2026-0061",
+  "nct": [],
+  "pmcid": "PMC13851250",
+  "pmid": "43159675"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-09",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Radiol Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43159675/"
+ },
+ "summary_ko": "본 연구는 새로운 131I-표적 섬유아세포 활성화 단백질 억제제(FAPI) 분자 프로브인 131I-FAPI-Y4, 131I-FAPI-caerin1.1, 131I-FAPI-46의 췌장암 치료 효과를 조사했습니다. 세포 실험과 PANC-1 췌장암 세포 이식 누드 마우스 모델을 사용하여 항종양 효과와 방사화학적 특성을 평가했습니다. 실험 결과, 131I로 표지된 세 가지 FAPI 프로브 모두 종양 세포의 증식과 성장을 억제했습니다. 그중 131I-FAPI-Y4가 가장 뛰어난 항종양 치료 효과를 보였습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Experimental study of internal irradiation with a novel targeted FAPI molecular probe for the treatment of human pancreatic cancer xenografts",
+ "title_ko": "새로운 표적 FAPI 분자 프로브를 이용한 내부 방사선 치료의 인간 췌장암 이식편 치료에 대한 실험적 연구",
+ "trial": null,
+ "type": "paper"
+}

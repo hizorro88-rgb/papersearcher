@@ -1,0 +1,135 @@
+{
+ "abstract": "This phase III trial compares the effect of adding stereotactic magnetic resonance-guided adaptive radiation therapy (SMART) to standard systemic chemotherapy (oxaliplatin, irinotecan, leucovorin, and fluorouracil \\[FOLFIRNOX\\]) versus standard systemic chemotherapy, with or without conventional chemoradiation, for improving survival in patients with pancreatic cancer that has spread to nearby tissue or lymph nodes (locally advanced). SMART uses magnetic resonance imaging to guide and adapt delivery of stereotactic body radiation therapy (SBRT). SBRT is a type of external radiation therapy that uses special equipment to position a patient and precisely deliver radiation to tumors in the body (except the brain). The total dose of radiation is divided into smaller doses given over several days. This type of radiation therapy helps spare normal tissue. Oxaliplatin is in a class of medications called platinum-containing antineoplastic agents. It damages the cell's deoxyribonucleic acid (DNA) and may kill cancer cells. Irinotecan is in a class of antineoplastic medications called topoisomerase I inhibitors. It blocks a certain enzyme needed for cell division and DNA repair and may kill cancer cells. Other chemotherapy drugs, such as leucovorin and fluorouracil, work in different ways to stop the growth of tumor cells, either by killing the cells, by stopping them from dividing, or by stopping them from spreading. Chemoradiation is a treatment that combines chemotherapy drugs with radiation therapy. Adding SMART to standard systemic chemotherapy may be more effective than standard systemic chemotherapy, with or without conventional chemoradiation, at improving survival in patients with locally advanced pancreatic cancer.\n\nPRIMARY OBJECTIVE:\n\nI. To determine whether the addition of dose-escalated adaptive magnetic resonance imaging (MRI)-guided SBRT to modified FOLFIRINOX improves overall survival compared with modified FOLFIRINOX with or without chemoradiation in patients with locally advanced pancreatic cancer.\n\nSECONDARY OBJECTIVES:\n\nI. To determine whether there are differences in progression-free survival (PFS) between patients treated with modified FOLFIRINOX plus dose-escalated adaptive MRI-guided SBRT and those treated with modified FOLFIRINOX with or without chemoradiation.\n\nII. To determine whether there are differences in local control (LC) between patients treated with modified FOLFIRINOX plus dose-escalated adaptive MRI-guided SBRT and those treated with modified FOLFIRINOX with or without chemoradiation.\n\nIII. To determine whether there are differences in locoregional control (LC) between patients treated with modified FOLFIRINOX plus dose-escalated adaptive MRI-guided SBRT and those treated with modified FOLFIRINOX with or without chemoradiation.\n\nIV. To determine the proportion of patients with initially unresectable disease who are deemed eligible for surgical resection following treatment, as determined by multidisciplinary evaluation based on radiographic, clinical, and/or intraoperative findings.\n\nV. To determine whether there are differences in rates of acute and late grade 3 and higher treatment-related adverse events (per Common Terminology Criteria in Adverse Events \\[CTCAE\\] version \\[v\\] 5.0) between patients treated with modified FOLFIRINOX plus dose-escalated adaptive MRI-guided SBRT and those treated with modified FOLFIRINOX with or without chemoradiation.\n\nVI. To determine whether there are differences in health-related quality of life (HRQOL) outcomes between patients treated with modified FOLFIRINOX plus dose-escalated adaptive MRI-guided SBRT and those treated with modified FOLFIRINOX with or without chemoradiation.\n\nOUTLINE: Patients are randomized to 1 of 2 arms.\n\nARM A: Patients receive one of the following systemic therapy regimens according to the current standard of care and based on performance status, comorbidities, and molecular profile: oxaliplatin intravenously (IV), irinotecan IV, leucovorin IV, and fluorouracil IV bolus followed by fluorouracil continuous infusion over 46 hours (FOLFIRINOX) every 2 weeks, oxaliplatin IV, irinotecan IV, leucovorin IV, and fluorouracil continuous infusion over 46 hours (mFOLFIRINOX) every 2 weeks, or liposomal irinotecan, fluorouracil, leucovorin, and oxaliplatin (NALIRIFOX). Treatment continues for up to 6 months in the absence of disease progression or unacceptable toxicity. After completion of systemic therapy, patients may proceed to conventional chemoradiation with treatment decisions including dose, technique, and use of concurrent systemic therapy made at the discretion of the treating physician and according to institutional standards. Patients also undergo MRI at screening and undergo CT throughout the trial.\n\nARM B: Patients receive one of the following systemic therapy regimens according to the current standard of care and based on performance status, comorbidities, and molecular profile: FOLFIRINOX every 2 weeks, mFOLFIRINOX every 2 weeks, or NALIRIFOX. Treatment continues for approximately 4 months in the absence of disease progression or unacceptable toxicity. After 4 months, patients undergo SMART for at least 2 fractions per week, for a total of 5 fractions. Following completion of SMART, patients receive an additional 2 months of systemic therapy, as described above, in the absence of disease progression or unacceptable toxicity. Patients also undergo MRI and CT throughout the trial.\n\nAfter completion of study treatment, patients are followed up every 3 months for 2 years and then every 6 months until year 5.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "treatment",
+  "diagnosis",
+  "surgery"
+ ],
+ "entities": [
+  "nalirifox",
+  "folfirinox",
+  "sbrt"
+ ],
+ "evidence": "phase3",
+ "first_seen": "2026-12-10",
+ "history": [
+  {
+   "date": "2026-12-10",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT07983924",
+ "importance": 0.96,
+ "key_points_ko": [
+  "국소 진행성 췌장암 환자 186명을 대상으로 전신 항암화학요법과 SMART 방사선 치료 병용요법의 전체 생존기간 개선 효과를 평가합니다.",
+  "SMART 병용군은 4개월 전신 항암 치료 후 5회 분할 SMART 방사선 치료를 받고 추가 2개월 전신 항암 치료를 진행합니다.",
+  "무진행 생존기간(PFS), 국소 제어율, 수술적 절제 가능 전환율 및 3등급 이상 부작용 발생률을 이차 평가기준으로 확인합니다."
+ ],
+ "last_updated": "2026-12-10",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT07983924"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:PHASE3"
+ ],
+ "published_at": "2026-12-09",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Jonsson Comprehensive Cancer Center",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT07983924"
+ },
+ "summary_ko": "이 3상 임상시험은 국소 진행성 췌장암 환자를 대상으로 표준 전신 항암화학요법에 입체조형 자기공명 영상 유도 적응 방사선 치료(SMART)를 추가하는 치료법의 효과를 비교 평가합니다. 환자들은 표준 전신 항암화학요법 단독(필요시 기존 화학방사선요법 진행) 군과, 항암 치료 후 SMART 방사선 치료 5회를 시행하는 군으로 무작위 배정됩니다. 목표 대상자는 총 186명이며 전체 생존기간(OS)의 개선 여부를 주요하게 평가합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Systemic Chemotherapy, With or Without Stereotactic Magnetic Resonance-Guided Adaptive Radiation Therapy, for Treating Locally Advanced Pancreatic Cancer, MAGNIFY-LAPC Trial",
+ "title_ko": "국소 진행성 췌장암 환자를 대상으로 한 자기공명 영상 유도 적응 방사선 치료(SMART) 병용 전신 항암화학요법의 3상 임상시험 (MAGNIFY-LAPC)",
+ "trial": {
+  "conditions": [
+   "Locally Advanced Pancreatic Adenocarcinoma",
+   "Stage II Pancreatic Cancer AJCC v8",
+   "Stage III Pancreatic Cancer AJCC v8"
+  ],
+  "contacts": [
+   {
+    "email": "cpalodichuk@mednet.ucla.edu",
+    "name": "CHRISTY R. PALODICHUK",
+    "phone": "3107942971"
+   },
+   {
+    "email": "cfelix@mednet.ucla.edu",
+    "name": "Carol Felix",
+    "phone": "3108259771"
+   }
+  ],
+  "eligibility_ko": "선정 기준:\n• 만 18세 이상이며 ECOG 수행능력 평가 점수 0~2점인 환자\n• 조직학적으로 확진된 국소 진행성 췌장 선암 환자\n• 이전 방사선 치료 이력이 없는 환자\n• 최근 5년 이내 다른 악성 종양 병력이 없는 환자\n\n제외 기준:\n• 원격 전이(간, 폐, 복막 등)가 확인된 환자\n• MRI 검사가 불가능하거나 금기 사항이 있는 환자\n• 진단 시 CA 19-9 수치가 1,000 U/mL 초과인 환자\n• 조절되지 않는 감염 또는 주요 동반 질환이 있는 환자\n• 예상 생존 기간이 3개월 미만인 환자",
+  "eligibility_text": "Inclusion Criteria:\n\n* Age \\>= 18 years\n* Eastern Cooperative Oncology Group (ECOG) 0-2\n* Histologically confirmed pancreatic adenocarcinoma\n* Locally advanced disease, defined as: tumor involvement of major arteries or veins that makes surgical resection unsafe or not feasible, such as: celiac axis, superior mesenteric artery (SMA), common hepatic artery, superior mesenteric vein (SMV)/portal vein (PV)-when involvement is too extensive to permit reconstruction\n* No overlapping prior radiation\n* No prior malignancy in prior 5 years, with exception of non-melanoma skin cancer\n* Absolute neutrophil count (ANC) \\> 1.5 cell/mm\\^3\n* Hemoglobin (Hgb) \\> 8.0 gm/ dL\n* Platelets (PLT) \\> 150,000/mm\\^3\n* Total bilirubin \\< or equal to 1.5 x upper limit of normal\n* Aspartate aminotransferase (AST) and alanine aminotransferase (ALT) \\< or equal to three times upper limit of normal\n* If a woman is of childbearing potential, a negative serum pregnancy test must be documented prior to initiation of radiation therapy\n* Written informed consent obtained from participant or participant's legal representative and ability for participant to comply with the requirements of the study\n\nExclusion Criteria:\n\n* Uncontrolled infection or major comorbidity\n* Pregnant or breastfeeding\n* MRI contraindication\n* Life expectancy \\< 3 months\n* Distant metastases (spread to liver, lungs, peritoneum, etc.)\n* CA 19-9 \\> 1,000 U/mL at diagnosis",
+  "enrollment": 186,
+  "has_results": false,
+  "interventions": [
+   "Chemoradiotherapy",
+   "Computed Tomography",
+   "Fluorouracil",
+   "Irinotecan",
+   "Leucovorin",
+   "Magnetic Resonance Imaging",
+   "Oxaliplatin",
+   "Pegylated Liposomal Irinotecan",
+   "Questionnaire Administration",
+   "Stereotactic Magnetic Resonance-guided Adaptive Radiation Therapy"
+  ],
+  "last_update_posted": "2026-12-09",
+  "location_countries": [
+   "United States"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [],
+   "ecog_max": 2,
+   "key_exclusions_ko": [
+    "간, 폐, 복막 등의 원격 전이",
+    "MRI 촬영 금기 사항",
+    "진단 시 CA 19-9 수치 1,000 U/mL 초과",
+    "조절되지 않는 감염 또는 주요 동반 질환",
+    "예상 생존 기간 3개월 미만"
+   ],
+   "max_prior_lines": 0,
+   "measurable_required": null,
+   "min_prior_lines": 0,
+   "notes_ko": "이전 방사선 치료 및 원격 전이가 없는 국소 진행성 췌장암 환자",
+   "prior_excluded": [
+    "radiotherapy"
+   ],
+   "prior_required": [],
+   "setting": [
+    "locally_advanced"
+   ],
+   "source": "llm"
+  },
+  "max_age": null,
+  "min_age": "18 Years",
+  "n_locations": 1,
+  "nct_id": "NCT07983924",
+  "phase": "PHASE3",
+  "primary_completion_date": "2036-12-21",
+  "sex": "ALL",
+  "sponsor": "Jonsson Comprehensive Cancer Center",
+  "start_date": "2027-01-01",
+  "status": "NOT_YET_RECRUITING",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

@@ -1,0 +1,60 @@
+{
+ "abstract": "Renal cell carcinoma (RCC) is a common urological malignancy, and up to one-third of patients develop metastases during the course of the disease. Metastasis to the gallbladder, ovary and pancreas is rare, and such lesions can closely mimic a primary tumour of the involved organ. We describe three patients. A woman in 60s with a right renal mass and a gallbladder fundal lesion underwent laparoscopic radical nephrectomy with cholecystectomy. A woman in late 40s with a right renal mass and a right adnexal mass underwent laparoscopic radical nephrectomy with right salpingo-oophorectomy. A man in early 50s developed two pancreatic lesions 3 months after radical nephrectomy and underwent distal pancreaticosplenectomy. In each case, histopathology with PAX8 and CAIX immunohistochemistry confirmed metastatic clear cell RCC. All three patients are recurrence free at 1 year. Recognising these lesions as RCC metastases avoided organ-specific radical surgery and allowed complete metastasectomy within a multidisciplinary plan.",
+ "authors": [
+  "Subramani VN",
+  "Kushwaha A",
+  "Kumar R",
+  "Singh P",
+  "Panaiyadiyan S"
+ ],
+ "categories": [
+  "surgery",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "case",
+ "first_seen": "2026-12-10",
+ "history": [
+  {
+   "date": "2026-12-10",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43160830",
+ "importance": 0.6,
+ "key_points_ko": [
+  "신세포암 환자에서 담낭, 난소, 췌장 전이는 매우 드문 경우입니다.",
+  "면역조직화학 검사(PAX8, CAIX)를 통해 전이성 투세포 신세포암(clear cell RCC)임을 확진했습니다.",
+  "세 환자 모두 수술 후 1년 동안 재발 없이 생존해 있습니다."
+ ],
+ "last_updated": "2026-12-10",
+ "links": {
+  "doi": "10.1136/bcr-2026-276101",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43160830"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Case Reports"
+ ],
+ "published_at": "2026-12-09",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "BMJ Case Rep",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43160830/"
+ },
+ "summary_ko": "신세포암(renal cell carcinoma, RCC) 환자에서 드물게 발생하는 담낭, 난소, 췌장 전이에 대한 3가지 증례를 보고합니다. 60대 여성, 40대 후반 여성, 50대 초반 남성 환자가 각각 담낭, 난소, 췌장에 전이 병변을 보여 수술적 절제를 받았습니다. 조직병리학적 검사에서 PAX8 및 CAIX 면역조직화학 검사를 통해 전이성 투세포 신세포암(clear cell RCC)으로 확진되었습니다. 세 환자 모두 1년 동안 재발이 없는 상태입니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Unusual visceral metastases in renal cell carcinoma: gallbladder, ovarian and pancreatic metastasis",
+ "title_ko": "신세포암의 드문 내장 전이: 담낭, 난소 및 췌장 전이 증례 보고",
+ "trial": null,
+ "type": "paper"
+}

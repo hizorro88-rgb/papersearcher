@@ -1,0 +1,127 @@
+{
+ "abstract": "Baduanjin is a traditional Chinese mind-body exercise originating from the Song Dynasty, integrating body adjustment, breathing regulation, and mental focus. With a metabolic equivalent of approximately 2.4 METs, it is classified as low-intensity aerobic exercise incorporating resistance, flexibility, and balance components. Accumulating evidence has demonstrated significant improvements in quality of life and psychological symptoms among various cancer populations including breast and lung cancer. However, no study has specifically investigated its effects in pancreatic cancer patients undergoing chemotherapy.\n\nThis is a multicenter, prospective, parallel-group randomized controlled trial. A total of 96 pancreatic cancer patients receiving NALIRIFOX chemotherapy will be enrolled and randomly assigned in a 1:1 ratio to either a 12-week Baduanjin exercise intervention group or a usual care control group. The intervention comprises a phased, symptom-guided program integrating seated and standing Baduanjin exercises, with intensity and format dynamically adjusted according to the temporal pattern of chemotherapy-related adverse events.\n\nThe primary outcome is quality of life assessed by the EORTC QLQ-C30. Secondary outcomes include anxiety and depression (HADS), cardiopulmonary function (FEV1, FVC, 6-minute walk test), treatment tolerance (number of completed chemotherapy cycles, body weight change), and biomarkers (CRP, NLR, etc). Safety events will be monitored throughout the study. This trial aims to provide evidence for a safe and feasible non-pharmacological exercise rehabilitation strategy for pancreatic cancer patients during chemotherapy.\n\nBackground Pancreatic cancer is a highly aggressive malignancy with a 5-year survival rate below 12%. More than 80% of patients present with consumptive symptoms at diagnosis, including weight loss and fatigue. The NALIRIFOX regimen has emerged as a first-line chemotherapy for advanced pancreatic cancer, extending median overall survival from 8.9 to 12.9 months. However, the incidence of grade ≥3 adverse events reaches 73.1%, including neutropenia (46.2%), nausea (73.1%), fatigue (65.4%), and diarrhea (55.1%). These toxicities persist throughout the chemotherapy course and severely impair patients' quality of life and treatment adherence.\n\nPain and psychological stress may promote pancreatic cancer progression through sympathetic-exosome pathways, establishing a \"somatic-psychological\" vicious cycle. Therefore, safe and effective non-pharmacological interventions are urgently needed to alleviate chemotherapy-related impairments. Regular exercise can enhance anti-tumor immune activity and improve physical and psychological symptoms; however, over 85% of pancreatic cancer patients present with cachexia at diagnosis, limiting their tolerance to conventional-intensity exercise regimens.\n\nA 2025 network meta-analysis incorporating 121 studies and 11,072 cancer patients demonstrated that Baduanjin had the largest effect size for improving quality of life (SMD = 3.03). Baduanjin is characterized by gentle movements and controllable intensity, can be performed either standing or seated, and is well-suited to the physical condition of pancreatic cancer patients. Nevertheless, no study has specifically investigated Baduanjin in this population, and existing research is limited by small sample sizes, single-center designs, heterogeneous intervention protocols, and narrow outcome assessments.\n\nStudy Objectives This study aims to: (1) investigate the effects of Baduanjin on quality of life and psychological symptoms in pancreatic cancer patients during chemotherapy; (2) evaluate its impact on cardiopulmonary function, immune status, and treatment tolerance.\n\nStudy Design This is a multicenter, prospective, parallel-group randomized controlled trial with a 1:1 allocation ratio to the intervention or control group.\n\nParticipants Inclusion criteria: age ≥18 years; histologically confirmed pancreatic cancer; first-line neoadjuvant/adjuvant chemotherapy with the NALIRIFOX regimen; ECOG PS ≤2; life expectancy \\>3 months; and voluntary informed consent. Exclusion criteria are detailed in the study protocol. A total of 96 participants (48 per group) are planned for enrollment.\n\nIntervention\n\nThe intervention group receives a 12-week phased Baduanjin training program guided by the FITT principle, with dynamic adjustments according to the temporal distribution of adverse events across the 14-day chemotherapy cycle:\n\nDays 1-3 (acute phase): seated Baduanjin, 10 minutes/session, once daily, RPE Borg 6-8; Days 4-10 (early recovery): if severe myelosuppression, diarrhea, or fatigue occurs, Baduanjin is suspended and replaced by bedside deep breathing exercises and ankle pumping; Days 11-12 (mid-recovery): seated Baduanjin, 10 minutes/session, once daily, RPE Borg 9-11; Days 13-14 (late recovery): standing Baduanjin, 10 minutes/session, once daily, RPE Borg 9-11; During hospitalization, one-on-one bedside instruction is provided by the responsible nurse. At home, exercises are supervised via video, with daily check-in recording. The program adheres to the RAMP principles: low-intensity ramp-up, symptom-guided assessment, multi-stage implementation, safety-first protocol, and quantifiable progress tracking.\n\nThe control group receives routine care at each center (symptom monitoring, pain management, psychological support, nutritional counseling, etc.) without additional exercise intervention.\n\nOutcome Measures Primary outcome: Quality of life assessed by the EORTC QLQ-C30 at baseline (T0), week 4 (T1), week 8 (T2), and week 12 (T3).\n\nSecondary outcomes: Anxiety and depression (HADS-A and HADS-D), pulmonary function (FEV1, FVC), and exercise tolerance (6-minute walk test), assessed at T0-T3.\n\nExploratory outcomes: Biomarkers including NLR, MLR, albumin, total protein, hemoglobin, and glucose, assessed prior to each chemotherapy cycle.\n\nTreatment tolerance: Number of completed chemotherapy cycles and body weight change.\n\nAdherence: Daily check-in rate, exercise log completion rate, and wristband data.\n\nSafety: Adverse events (CTCAE v5.0), recorded daily. Statistical Analysis Primary analyses follow the intention-to-treat principle. Continuous variables are compared using independent t-tests or Mann-Whitney U tests; categorical variables using χ² or Fisher's exact tests. Primary and secondary outcomes are analyzed using repeated-measures ANOVA to assess between-group differences, time effects, and interaction effects. Missing data are handled by multiple imputation.\n\nEthics and Registration This study has been approved by the Medical Ethics Committee of Tianjin Medical University Cancer Institute \\& Hospital (Approval No.: bc20262678). All participants will provide written informed consent.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "supportive",
+  "treatment",
+  "diagnosis"
+ ],
+ "entities": [
+  "nalirifox"
+ ],
+ "evidence": "other",
+ "first_seen": "2026-12-10",
+ "history": [
+  {
+   "date": "2026-12-10",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT07791550",
+ "importance": 0.74,
+ "key_points_ko": [
+  "목표 환자 수는 총 96명이며, 1:1 비율로 운동 그룹과 대조 그룹에 무작위 배정됩니다.",
+  "주요 평가변수는 EORTC QLQ-C30을 이용하여 평가한 삶의 질입니다.",
+  "NALIRIFOX 요법을 받는 진행성 췌장암 환자의 5년 생존율은 12% 미만이며 3등급 이상의 이상반응 발생률은 73.1%에 달합니다."
+ ],
+ "last_updated": "2026-12-10",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT07791550"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:NA"
+ ],
+ "published_at": "2026-08-28",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Tianjin Medical University Cancer Institute and Hospital",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT07791550"
+ },
+ "summary_ko": "이 임상시험은 NALIRIFOX 화학요법을 받는 췌장암 환자 96명을 대상으로 12주간의 팔단진(Baduanjin) 운동 중재가 삶의 질과 심리적 증상에 미치는 효과를 평가합니다. 환자들은 1:1 비율로 팔단진 운동 그룹 또는 일상 관리 대조 그룹에 무작위 배정됩니다. 주요 평가변수는 EORTC QLQ-C30을 통한 삶의 질이며, 부수적 평가변수로는 불안, 우울, 심폐 기능, 치료 순응도 등이 포함됩니다. 초록에 명시되지 않음.",
+ "summary_source": "llm",
+ "tags": [
+  "Pancreatic Cancer",
+  "Baduanjin",
+  "Exercise Therapy",
+  "Chemotherapy",
+  "Randomized Controlled Trial",
+  "Quality of Life",
+  "Mental Health",
+  "Multicenter Study"
+ ],
+ "title": "Baduanjin for Quality of Life in Pancreatic Cancer Chemotherapy",
+ "title_ko": "췌장암 환자 화학요법 중 삶의 질에 미치는 팔단진(Baduanjin)의 효과",
+ "trial": {
+  "conditions": [
+   "Pancreatic Neoplasms",
+   "Pancreatic Cancer",
+   "Drug-Related Side Effects and Adverse Reactions (MeSH Term)"
+  ],
+  "contacts": [
+   {
+    "email": "wangying3046@tjmuch.com",
+    "name": "Ying Wang Director of Nursing Administration Office",
+    "phone": "82+022-23340123"
+   }
+  ],
+  "eligibility_ko": "선정 기준: \n- 만 18세 이상\n- 조직학적으로 또는 세포학적으로 확진된 췌장암\n- NALIRIFOX 요법으로 1차 선행화학요법(neoadjuvant) 또는 보조화학요법(adjuvant)을 받는 환자\n- ECOG 수행능력(performance status) 2 이하\n- 기대여명 3개월 초과\n- 자발적 서면 동의서 제출\n\n제외 기준: \n- 심각한 심폐 질환 또는 운동 금기증\n- 운동 안전성에 영향을 미치는 중추신경계 전이, 골절 위험이 높은 뼈 전이, 또는 심각한 근골격계 질환\n- 연구 협조를 방해하는 심각한 정신적 또는 인지적 장애\n- 화학요법과 관련된 급성 불안정 상태(심각한 골수억제, 조절되지 않는 통증, 활동성 감염 등)",
+  "eligibility_text": "Inclusion Criteria:\n\n* Age ≥ 18 years; Histologically or cytologically confirmed pancreatic cancer; Receiving first-line neoadjuvant or adjuvant chemotherapy with the NALIRIFOX regimen (liposomal irinotecan + 5-fluorouracil + leucovorin + oxaliplatin), including standard, reduced-dose, or modified regimens; ECOG performance status ≤ 2; Life expectancy \\> 3 months; Adequate physical tolerance to perform low-intensity Baduanjin exercise, as assessed by the investigator; Ability to understand and communicate normally; Voluntary signed informed consent.\n\nExclusion Criteria:\n\n* Severe cardiopulmonary disease or other contraindications to exercise training; Central nervous system metastases affecting exercise safety, bone metastases with high fracture risk, or severe musculoskeletal disease; Severe psychiatric or cognitive disorders that preclude cooperation with the study; Chemotherapy-related acute unstable conditions, including severe myelosuppression, uncontrolled pain, active infection, or uncontrolled seizures; Any other condition that, in the opinion of the investigator, would preclude safe participation or protocol adherence.",
+  "enrollment": 96,
+  "has_results": false,
+  "interventions": [
+   "Baduanjin Exercise"
+  ],
+  "last_update_posted": "2026-12-09",
+  "location_countries": [
+   "China"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [],
+   "ecog_max": 2,
+   "key_exclusions_ko": [
+    "심각한 심폐 질환 또는 운동 금기증",
+    "중추신경계 전이, 골절 위험이 높은 뼈 전이",
+    "심각한 정신적 또는 인지적 장애",
+    "활동성 감염 또는 조절되지 않는 통증"
+   ],
+   "max_prior_lines": 0,
+   "measurable_required": null,
+   "min_prior_lines": 0,
+   "notes_ko": "NALIRIFOX 요법으로 1차 선행항암 또는 보조항암 치료를 받는 췌장암 환자",
+   "prior_excluded": [],
+   "prior_required": [],
+   "setting": [
+    "metastatic",
+    "adjuvant",
+    "neoadjuvant"
+   ],
+   "source": "llm"
+  },
+  "max_age": null,
+  "min_age": "18 Years",
+  "n_locations": 1,
+  "nct_id": "NCT07791550",
+  "phase": "NA",
+  "primary_completion_date": "2027-01-31",
+  "sex": "ALL",
+  "sponsor": "Tianjin Medical University Cancer Institute and Hospital",
+  "start_date": "2026-08-28",
+  "status": "RECRUITING",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

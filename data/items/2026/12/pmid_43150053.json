@@ -30,15 +30,16 @@
   "복합 예측 모델의 예측 성능(AUC)은 훈련 코호트에서 0.816(95% CI: 0.730-0.874), 시험 코호트에서 0.761(95% CI: 0.613-0.909)을 기록했습니다.",
   "의사결정 곡선 분석(DCA) 결과 훈련 코호트(임계 확률 0~0.78) 및 시험 코호트(0~0.80)에서 우수한 순이익을 확인했습니다."
  ],
- "last_updated": "2026-12-09",
+ "last_updated": "2026-12-10",
  "links": {
   "doi": "10.1186/s12880-026-02765-7",
   "nct": [],
-  "pmcid": null,
+  "pmcid": "PMC13846327",
   "pmid": "43150053"
  },
  "pub_types": [
-  "Journal Article"
+  "Journal Article",
+  "Validation Study"
  ],
  "published_at": "2026-09-12",
  "relevance": 1.0,

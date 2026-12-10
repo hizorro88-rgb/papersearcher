@@ -18,11 +18,10 @@
  "id": "nct:NCT07270237",
  "importance": 0.65,
  "key_points_ko": [
-  "다매개변수 초음파(mpUS) 영상 기법과 기존 표준 초음파 진단 성능을 비교하는 임상연구입니다.",
-  "췌장암 고위험군, 췌관선암(PDAC) 환자, 갑상선 결절 환자, 건강한 자원자 등 총 85명을 대상으로 진행됩니다.",
-  "췌장암 환자 코호트는 표준 진료 과정의 일환으로 내시경 초음파 유도하 조직 생검을 받는 환자를 포함합니다."
+  "목표 인원은 85명입니다.",
+  "다중모수 초음파 영상(mpUS)과 표준 초음파 영상을 비교합니다."
  ],
- "last_updated": "2026-12-09",
+ "last_updated": "2026-12-10",
  "links": {
   "doi": null,
   "nct": [
@@ -45,7 +44,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT07270237"
  },
- "summary_ko": "이 연구는 다매개변수 초음파(mpUS) 영상 기법이 암성 및 비암성 조직을 평가하고 진단하는 데 얼마나 유용한지 알아보기 위한 임상시험입니다. 연구진은 mpUS 결과를 기존의 표준 초음파 및 기타 표준 검사 결과와 비교할 예정입니다. mpUS 기법은 기존 초음파와 달리 혈관, 혈류, 세부 조직 미세구조를 종합적으로 시각화하여 더 정밀한 암 평가를 제공할 것으로 기대됩니다.",
+ "summary_ko": "이 연구는 다중모수 초음파(mpUS) 영상 기법이 암성 및 비암성 조직을 검사하고 평가하는 데 얼마나 유용한지 평가하기 위해 진행됩니다. 연구진은 mpUS 영상 결과를 표준 초음파 영상 및 기타 표준 검사와 비교합니다. mpUS 영상은 다양한 초음파 방법과 분석을 결합하여 혈관, 혈류, 세부 조직 구조를 더 자세히 보여줍니다. 췌장암 위험이 높은 환자, 췌장관선암 환자, 갑신선 결절 환자 등을 대상으로 합니다.",
  "summary_source": "llm",
  "tags": [
   "Ultrasound",
@@ -53,7 +52,7 @@
   "25-299"
  ],
  "title": "A Study of Multiparametric Ultrasound Imaging Methods",
- "title_ko": "다매개변수 초음파 영상 진단 기법에 관한 연구",
+ "title_ko": "다중모수 초음파 영상 방법에 대한 연구",
  "trial": {
   "conditions": [
    "Pancreatic Cancer",
@@ -71,7 +70,7 @@
     "phone": null
    }
   ],
-  "eligibility_ko": "선정 기준:\n* [코호트 1 - 췌장암 고위험군] 췌장암 고위험군으로 표준 내시경 초음파(EUS) 검사를 받는 환자 (가족력 또는 유전적 변이 조건 충족 필요)\n* [코호트 2 - 췌관선암 환자] 췌관선암(PDAC) 진단을 받은 환자\n* 코호트 2 환자 중 표준 진료의 일환으로 내시경 초음파 유도하 조직 중심생검(EUS-guided tissue core biopsy)을 받는 환자\n* 임신 중이거나 수유 중이 아닌 환자\n* 만 18세 이상\n\n제외 기준:\n* 의학적 또는 기타 사유로 작성된 연구 동의서에 서명할 수 없는 경우\n* 미국 본토 외 지역 거주자\n* 만 18세 미만",
+  "eligibility_ko": "선정 기준:\n* 췌장암 고위험군, 췌장관선암(PDAC) 환자, 갑상선 결절 환자, 또는 건강한 자원봉사자\n* 18세 이상 (고위험군 코호트는 연령 기준 별도 적용)\n* 표준 치료의 일환으로 내시경 초음파(EUS) 또는 초음파 유도 하 생검을 받는 환자\n* 임신부 및 수유부 제외\n\n제외 기준:\n* 동의서를 작성할 수 없는 경우\n* 미국 본토 외 지역 거주자\n* 18세 미만",
   "eligibility_text": "Inclusion Criteria:\n\n* Cohort 1 - Feasibility of multiparametric endoscopic ultrasound (mpEUS) imaging of patients at high-risk for pancreatic cancer:\n\nPatient Group: those having standard endoscopic ultrasounds because they are at high risk of pancreatic cancer Participants enrolled into the Memorial Sloan Kettering Cancer Center Pancreatic Registry protocol (IRB#: 02-102) will be eligible for this study. Specifically, related individuals without pancreatic cancer who are at-risk for developing pancreatic cancer and meet all of the following criteria (family health history will be self-reported):\n\n* 10 years younger than the earliest pancreatic cancer diagnosis in the family\n* Be at least 50 years old\n* Be at least 40 years old if diagnosed with FAMMM syndrome (CDKN2A/p16) or Hereditary Pancreatitis (PRSS1, SPINK1/PST1, CTRC, CPA1 or other candidate hereditary pancreatitis genes)\n* Be at least 35 years old if diagnosed with Peutz-Jeghers syndrome (STK11 aka LKB1)\n* Not pregnant and not Nursing\n* Relatives at least 21 years old with other high-risk clinical criteria that warrants pancreatic cancer surveillance or follow-up as determined by the project leader (Dr. Vineet Rolston)\n* Must agree to be contacted for follow-up\n* Must satisfy at least one of the following 4 criteria:\n\n  1. Have at least two affected relatives who are a first-degree relative to each other, of whom at least one is a first degree relative to the individual OR have at least two affected first-degree relatives on the same side of the family.\n  2. Have at least one first- or second-degree affected relative and have germline genetic test results that confirm a likely pathogenic or pathogenic variant in at least one of the following genes:\n\n     1. APC (Familial Adenomatous Polyposis (FAP) and Attenuated FAP syndrome\n     2. BRCA1(Hereditary Breast and Ovarian Cancer Symptoms)\n     3. MLH1, MSH2, MSH6, PMS2, or EPCAM (Lynch Syndrome)\n     4. PALB2\n     5. TP53 (Li-Fraumeni Syndrome)\n     6. Other established pancreatic cancer predisposition gene per project leader's discretion\n  3. Have germline genetic test results that confirm a likely pathogenic or pathogenic variant in one or more of the following genes:\n\n     1. CDKN2A/p16 (Familial Atypical Multiple Mole Melanoma Syndrome (FAMMM))\n     2. STK11 aka LKB1 (Peutz-Jeghers Syndrome)\n     3. PRSS1, SPINK1/PST1, CTRC, CPA1 or other candidate hereditary pancreatitis genes per project leader's discretion\n     4. ATM (ataxia telangiectasia mutated)\n     5. BRCA 2(Hereditary Breast and Ovarian Cancer Symptoms)\n  4. Relatives at least 21 years old with other high-risk clinical criteria that warrants pancreatic cancer surveillance or follow-up as determined the project leader (Dr. Vineet Rolston)\n\nCohort 2 - Multiparametric endoscopic ultrasound imaging (mpEUS) of patients with pancreatic ductal adenocarcinoma:\n\nPatient Group: those with pancreatic cancer having endoscopic ultrasound-guided biopsies\n\nPatients will be entered into the study if they meet the following criteria:\n\n* Patients with pancreatic ductal adenocarcinoma\n* Are undergoing endoscopic ultrasound-guided tissue core biopsy as part of their standard of care\n* Not pregnant and not nursing\n\nCohort 3 - Thyroid nodule assessment with multiparametric ultrasound (mpUS) imaging:\n\nPatient Group: those with a thyroid nodule that will be biopsied whether they have known cancer or not\n\n* Are undergoing ultrasound-guided thyroid biopsy as part of their standard of care\n* Not pregnant and not nursing\n\nHealthy Volunteers will be entered into the study if they meet the following criteria:\n\n* No known cancer diagnosis or thyroid nodules\n* Age ≥ 18\n* Able to understand and give informed consent\n* Not pregnant and not nursing\n\nExclusion Criteria:\n\nCohort 2 - Multiparametric endoscopic ultrasound imaging (mpEUS) of patients with pancreatic ductal adenocarcinoma:\n\n* Unable to sign an informed consent for medical or other reasons; residents outside the continental United States\n* Under 18 years of age\n\nCohort 3 -Thyroid nodule assessment with multiparametric ultrasound (mpUS) imaging\n\n* Unable to sign an informed consent for medical or other reasons; residents outside the continental United States\n* Under 18 years of age",
   "enrollment": 85,
   "has_results": false,
@@ -88,14 +87,14 @@
    "biomarkers_required": [],
    "ecog_max": null,
    "key_exclusions_ko": [
-    "만 18세 미만",
-    "의학적 또는 기타 사유로 동의서 서명이 불가능한 경우",
-    "미국 본토 외 거주자"
+    "18세 미만",
+    "임신 또는 수유 중",
+    "동의서 작성 불가"
    ],
    "max_prior_lines": null,
    "measurable_required": null,
    "min_prior_lines": null,
-   "notes_ko": "표준 진료로 내시경 초음파 유도하 조직 생검을 받는 췌관선암 환자 또는 췌장암 고위험군 환자",
+   "notes_ko": "다중모수 내시경 초음파(mpEUS) 검사를 받는 췌장암 고위험군 또는 췌장관선암 환자 대상 연구입니다.",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [],

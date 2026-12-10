@@ -1,0 +1,63 @@
+{
+ "abstract": "RNA binding proteins are crucial regulators of post-transcriptional processes, yet their roles in cancer metabolic-immune networks remain unclear. Here, we identified fragile X mental retardation, autosomal homolog 1 (FXR1) through patient-level screening and generated an autochthonous pancreatic ductal adenocarcinoma (PDAC) mouse model with conditional Fxr1 deletion (Fxr1loxP/loxP; Pdx1-Cre; LSL-KrasG12D/+; LSL-Trp53R172H/+). Pancreatic lineage-specific Fxr1 ablation expanded a lipid-metabolizing VLDLR+ cancer-associated fibroblast (CAF) subset associated with enhanced CD8+ T cell cytotoxicity. Mechanistically, FXR1 promotes proprotein convertase subtilisin/kexin type 9 (PCSK9) expression in a liquid-liquid phase separation (LLPS)-associated manner by facilitating EIF3C-mediated translation and limiting YTHDF2-associated mRNA decay. Secreted PCSK9 reduced cell-surface VLDLR, thereby suppressing VLDL uptake and IL-33 production in VLDLR+ CAFs and attenuating CD8+ T cell activity. Therapeutically, lipid nanoparticle-encapsulated small interfering RNA (siRNA) targeting FXR1, alone or co-encapsulated with PCSK9-targeting siRNA, enhanced responses to anti-PD-1 therapy in immunotherapy-resistant PDAC models. Thus, FXR1 coordinates tumor-stromal-immune metabolic interactions and represents a potential therapeutic target in PDAC.",
+ "authors": [
+  "Zhu H",
+  "Chen Y",
+  "Xiao M",
+  "Xu J",
+  "Wang W",
+  "Wu D",
+  "Lei Y",
+  "Tan Z"
+ ],
+ "categories": [
+  "basic",
+  "drug",
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-10",
+ "history": [
+  {
+   "date": "2026-12-10",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43160190",
+ "importance": 0.64,
+ "key_points_ko": [
+  "FXR1 결손 시 VLDLR+ 암 연관 섬유아세포(CAF)가 확장되고 CD8+ T 세포의 세포독성이 강화되었습니다.",
+  "FXR1은 PCSK9 발현을 촉진하여 세포 표면 VLDLR 및 IL-33 생성을 줄임으로써 CD8+ T 세포 활성을 억제했습니다.",
+  "지질 나노입자(LNP)로 캡슐화된 FXR1 및 PCSK9 표적 siRNA 치료는 면역항암제 저항성 췌장암 모델에서 항-PD-1 치료 반응을 향상시켰습니다."
+ ],
+ "last_updated": "2026-12-10",
+ "links": {
+  "doi": "10.1016/j.devcel.2026.11.007",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43160190"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-09",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Dev Cell",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43160190/"
+ },
+ "summary_ko": "본 연구는 췌장관선암(PDAC)에서 FXR1 단백질이 암 연관 섬유아세포(CAF)의 지질 대사와 CD8+ T 세포 면역에 미치는 영향을 조사했습니다. 연구진은 췌장 특이적 Fxr1 유전자 유전자 결손 생쥐 모델을 통해 FXR1이 PCSK9 발현을 증가시키고 CD8+ T 세포의 활성을 억제함을 확인했습니다. 또한 FXR1 및 PCSK9를 표적으로 하는 siRNA 치료가 면역항암제 저항성을 보이는 췌장암 모델에서 항-PD-1(anti-PD-1) 치료 반응을 향상시켰습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "XR1 promotes PCSK9 to restrain cancer-associated fibroblast lipid metabolism and CD8+ T cell immunity in pancreatic ductal adenocarcinoma",
+ "title_ko": "췌장관선암에서 FXR1의 PCSK9 촉진을 통한 암 연관 섬유아세포 지질 대사 및 CD8+ T 세포 면역 억제 작용",
+ "trial": null,
+ "type": "paper"
+}
