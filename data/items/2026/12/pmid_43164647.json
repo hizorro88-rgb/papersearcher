@@ -1,0 +1,62 @@
+{
+ "abstract": "UNLABELLED: Pancreatic ductal adenocarcinoma (PDAC) harbors a distinct intratumoral microbiome. Yet rigorous characterization of its composition is hampered by pervasive environmental and procedural contamination. Sources of contamination have not been thoroughly explored, and the methods of decontamination have not been sufficiently evaluated. We systematically collected 337 negative control (NCT) samples comprising paraffin from formalin-fixed paraffin-embedded (FFPE) samples, lysis buffer, and sterile water over a period of 4 years, processed by different laboratory personnel (LP). All samples were sequenced using full-length 16S rRNA gene sequencing with Oxford Nanopore Technologies. We evaluated four decontamination methods (restrictive filtering, decontam, statistical correction of reagent-derived bias [SCRuB], and the Nejman et al.-derived [Nj] pipeline) against fresh-frozen (FF) tumor samples from LSL-KrasG12D/+;LSL-Trp53R172H/+;Pdx-1-Cre (KPC) mice, using the above-mentioned contamination assessment to calculate a composite score. Further, we validated those methods via technical replicates. Microbial profiles of NCT samples were significantly determined by control type, LP, year, calendar quarter, and sequencing depth, reflecting complex batch effects. The most abundant contaminants spanned well-characterized environmental taxa and human commensals. The LP processing samples left a significant microbial trace, highly contributing to the batch effect. Decontamination appraisal demonstrated that the Nj method outperformed alternatives in both composite score and inter-replicate concordance. Application of Nj to fresh-frozen PDAC samples substantially reduced contaminant burden while preserving putative tumor-associated signals in FF but not FFPE samples. Our results support the adoption of the Nj decontamination approach for future microbiome studies with full-length 16S rRNA gene sequencing in fresh-frozen murine tumor samples.\nIMPORTANCE: Tumors are increasingly recognized to harbor their own bacterial communities. For pancreatic ductal adenocarcinoma (PDAC)-one of the deadliest cancers-it has previously been shown that the intratumoral microbiome influences cancer proliferation and treatment response. But tumor tissue contains very little bacterial DNA, so trace contamination from reagents, lab surfaces, and the people processing samples can easily be mistaken for real biological signal. Using one of the largest longitudinal collections of negative control samples, together with tumor samples from a mouse model of pancreatic cancer, we show that the person handling a sample can introduce more bacterial noise than the sample's environment, and we identify a decontamination strategy that reliably distinguishes genuine tumor-associated bacteria from background contamination in fresh-frozen tissue, but not in formalin-preserved tissue with full-length 16S rRNA gene sequencing. This provides practical guidance for researchers designing low-biomass microbiome studies.",
+ "authors": [
+  "Dang L",
+  "Eskelson L",
+  "Hamm J",
+  "Wollborn T",
+  "Dresbach A",
+  "Blumberg J",
+  "Wegner U",
+  "Beißbarth T"
+ ],
+ "categories": [
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-11",
+ "history": [
+  {
+   "date": "2026-12-11",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43164647",
+ "importance": 0.64,
+ "key_points_ko": [
+  "4년 동안 337개의 음성 대조군(NCT) 샘플을 분석하여 복잡한 배치 효과와 주요 오염원을 확인했습니다.",
+  "실험을 진행하는 연구진(laboratory personnel)이 샘플에 상당한 미생물 흔적을 남겨 오염에 크게 기여하는 것으로 나타났습니다.",
+  "네 가지 제균 방법 중 Nejman 등(Nj)의 방식이 복합 점수와 재현성 일치도에서 가장 뛰어난 성능을 보였습니다.",
+  "Nj 방법을 신선 동결(FF) PDAC 샘플에 적용했을 때는 오염이 크게 줄었으나, 포르말린 고정 파라핀 포매(FFPE) 샘플에서는 효과가 없었습니다."
+ ],
+ "last_updated": "2026-12-11",
+ "links": {
+  "doi": "10.1128/msystems.01098-26",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43164647"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-10",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "mSystems",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43164647/"
+ },
+ "summary_ko": "이 연구는 췌장관선암(PDAC) 마우스 모델을 활용하여 종양 내 마이크로바이옴 분석 시 발생하는 환경 및 실험실 오염원을 체계적으로 평가했습니다. 4년 동안 수집된 337개의 음성 대조군(NCT) 샘플을 분석한 결과, 실험 진행자와 시약 등이 주요 오염원으로 작용함을 확인했습니다. 네 가지 제균 방법을 비교한 결과, Nejman 등(Nj)의 파이프라인이 신선 동결(fresh-frozen) 조직에서 오염을 줄이고 종양 연관 신호를 보존하는 데 가장 우수한 성능을 보였습니다. 초록에 명시되지 않음.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Profiling the intratumoral microbiome in murine pancreatic ductal adenocarcinoma: a longitudinal assessment of contamination sources and decontamination strategies",
+ "title_ko": "마우스 췌장암 모델의 종양 내 마이크로바이옴 프로파일링: 오염원 및 제균 전략에 대한 종단적 평가",
+ "trial": null,
+ "type": "paper"
+}

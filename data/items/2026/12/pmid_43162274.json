@@ -1,0 +1,62 @@
+{
+ "abstract": "PURPOSE: Multimodal therapy is recommended for many patients with pancreatic cancer, yet the extent to which demographic, socioeconomic, and clinical factors influence treatment utilization among older adults remains incompletely understood. This study examined factors associated with receipt of multimodal therapy among older adults with pancreatic cancer in the United States.\nMETHODS: We conducted a retrospective cohort study using SEER-Medicare data for patients aged ≥ 66 years diagnosed with pancreatic cancer between 2008 and 2019. Treatment modality within 6 months of diagnosis was categorized as no treatment, single-modality therapy (surgery, chemotherapy, or radiotherapy alone), or multimodal therapy (any combination of two or more modalities). Multinomial logistic regression was used to estimate associations between demographic, socioeconomic, and clinical characteristics and treatment modality, stratified by stage at diagnosis.\nRESULTS: Among 23,562 patients with pancreatic cancer, 40.4% received no cancer-directed therapy, 37.1% received single-modality treatment, and 22.5% received multimodal therapy. Older age, greater comorbidity burden, non-Hispanic Black race, unmarried status, lower neighborhood median household income, and residence in areas with lower educational attainment were associated with a greater likelihood of receiving no treatment compared with multimodal therapy (all p < 0.05). Geographic variation was also observed, with patients residing in the South and North Central regions more likely to receive no treatment compared with those in the Northeast. These associations were consistent across stage 0-3 and stage 4 cohorts.\nCONCLUSION: Multimodal therapy remains underutilized among older adults with pancreatic cancer, with substantial variation associated with demographic, socioeconomic, and geographic factors. Addressing these disparities may help improve equitable access to recommended pancreatic cancer treatments and enhance care delivery for this high-risk population.",
+ "authors": [
+  "Muska Nataliansyah M",
+  "Xing Y",
+  "Pezzin LE",
+  "Nattinger AB",
+  "Lytle N",
+  "Clarke CN",
+  "Evans DB",
+  "Tsai S"
+ ],
+ "categories": [
+  "treatment",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-11",
+ "history": [
+  {
+   "date": "2026-12-11",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43162274",
+ "importance": 0.77,
+ "key_points_ko": [
+  "분석 대상 췌장암 환자 23,562명 중 40.4%가 암 치료를 받지 않았고, 22.5%만이 다중 양식 치료(multimodal therapy)를 받았습니다.",
+  "고령, 높은 동반질환 부담, 비히스패닉 흑인, 미혼, 낮은 지역 소득 및 교육 수준이 치료를 받지 않을 확률을 높였습니다.",
+  "미국 남부 및 북중부 지역 거주 환자가 북동부 지역 환자에 비해 치료를 받지 않을 가능성이 높았습니다."
+ ],
+ "last_updated": "2026-12-11",
+ "links": {
+  "doi": "10.1002/jso.70482",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43162274"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-09",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Surg Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43162274/"
+ },
+ "summary_ko": "2008년부터 2019년 사이에 진단받은 66세 이상 췌장암 환자 23,562명을 대상으로 치료 형태 수용 요인을 분석한 관찰 연구입니다. 전체 환자 중 40.4%는 암 치료를 받지 않았으며, 37.1%는 단일 요법, 22.5%는 다중 양식 치료(multimodal therapy)를 받았습니다. 고령, 동반질환, 낮은 소득 및 교육 수준, 미혼 상태 등 사회경제적·인구통계학적 요인이 치료 미수용과 유의하게 연관되어 있었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Socioeconomic and Demographic Disparities in Multimodal Treatment for Pancreatic Cancer: A SEER-Medicare Analysis",
+ "title_ko": "췌장암 다학제·다중 양식 치료 수용의 사회경제적 및 인구통계학적 격차: SEER-Medicare 분석",
+ "trial": null,
+ "type": "paper"
+}

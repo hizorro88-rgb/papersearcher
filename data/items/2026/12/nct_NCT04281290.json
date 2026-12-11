@@ -25,7 +25,7 @@
   "치료 효과는 초음파 또는 CT 영상, 종양표지자(Ca 19-9, CEA) 및 추적 관찰을 통해 평가합니다.",
   "정맥 주사로 bleomycin(15 mg/m2)을 투여한 후 8~28분 이내에 전기화학요법을 수행합니다."
  ],
- "last_updated": "2026-12-10",
+ "last_updated": "2026-12-11",
  "links": {
   "doi": null,
   "nct": [
@@ -48,8 +48,8 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT04281290"
  },
- "summary_ko": "이 연구는 췌장암 수술 후 후방 절제면에 bleomycin을 이용한 전기화학요법(ECT)을 시행하여 재발률을 낮추고 독성과 유효성을 평가하기 위한 임상시험입니다. 수술 가능한 췌장암 환자 총 20명(1상 10명, 2상 10명)을 대상으로 합니다. 치료 효과는 초음파 또는 CT 영상 검사와 종양표지자 검사를 통해 평가합니다. 2차 목적은 환자의 삶의 질, 치료 내성, 향후 대규모 연구 적합성을 평가하는 것입니다.",
- "summary_source": "llm",
+ "summary_ko": "The aim of the study is to evaluate toxicity and effectiveness of electrochemotherapy (ECT) with bleomycin in pancreatic cancer in clinical study phase I and II. After surgical resection of pancreatic cancer, the posterior resection surface will be treated with ECT with the intention to lower disease recurrence rate.",
+ "summary_source": "excerpt",
  "tags": [
   "Pancreatic cancer",
   "Electrochemotherapy",
@@ -78,22 +78,17 @@
    "biomarkers_excluded": [],
    "biomarkers_required": [],
    "ecog_max": 2,
-   "key_exclusions_ko": [
-    "다른 이차 원발암",
-    "내장, 뼈, 또는 미만성 전이",
-    "심부전, 간부전, 신부전 등 심각한 전신 질환",
-    "임신부"
-   ],
-   "max_prior_lines": 0,
+   "key_exclusions_ko": [],
+   "max_prior_lines": null,
    "measurable_required": null,
-   "min_prior_lines": 0,
-   "notes_ko": "수술 가능한 췌장암 환자",
+   "min_prior_lines": null,
+   "notes_ko": "",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [
     "resectable"
    ],
-   "source": "llm"
+   "source": "rules"
   },
   "max_age": null,
   "min_age": "18 Years",

@@ -4,8 +4,8 @@
  "categories": [
   "trial",
   "surgery",
-  "supportive",
-  "treatment"
+  "drug",
+  "supportive"
  ],
  "entities": [
   "whipple"
@@ -21,7 +21,12 @@
  ],
  "id": "nct:NCT05116072",
  "importance": 0.9,
- "key_points_ko": [],
+ "key_points_ko": [
+  "췌십이지장절제술 후 임상적으로 유의한 수술 후 췌장루(postoperative pancreatic fistula) 발생률은 약 20%입니다.",
+  "중증 췌장루(C등급)를 겪은 환자의 약 67.4%는 항암치료를 전혀 받지 못해 전체적인 항암 치료 전략이 조기에 중단될 수 있습니다.",
+  "전체 췌장절제술과 췌도 자가이식(TPIAT)을 통해 췌장루 위험을 완전히 제거하고 보조 항암치료의 접근성을 높이고자 합니다.",
+  "이식된 내분비 췌도는 3년 시점에서 70%의 사례에서 외생 인슐린 필요량을 줄이며 효과적인 이식편 기능을 보였습니다."
+ ],
  "last_updated": "2026-12-10",
  "links": {
   "doi": null,
@@ -45,8 +50,8 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT05116072"
  },
- "summary_ko": "Curative management of locally resectable invasive adenocarcinomas located in the cephalic region of the pancreas (pancreas, duodenum and ampulla of Vater) requires a pancreaticoduodenectomy followed by adjuvant chemotherapy. Pancreaticoduodenectomy is a major surgery that often leads to major complications including approximately 20% of relevant clinical postoperative pancreatic fistula.",
- "summary_source": "excerpt",
+ "summary_ko": "이 임상시험은 췌장두부암 등 절제 가능한 췌장 지역 선암 환자 중 수술 후 췌장루(postoperative pancreatic fistula) 고위험군을 대상으로 합니다. 표준적인 췌십이지장절제술 대신 전체 췌장절제술 및 문맥 내 췌도 자가이식(total pancreatectomy with intraportal islet autotransplantation, TPIAT)을 시행하여 수술 후 췌장루 위험을 없애고 보조 항암치료 완료율을 높이는지 평가합니다. 3년간 70%의 사례에서 효과적인 이식편 기능과 적절한 혈당 조절 유지를 목표로 합니다. 본 연구는 1상 및 2상 임상시험으로 진행됩니다.",
+ "summary_source": "llm",
  "tags": [
   "the cephalic region of the pancreas",
   "total pancreatectomy",
@@ -55,7 +60,7 @@
   "adenocarcinoma"
  ],
  "title": "Efficacy and Safety of TPIAT for Resectable Adenocarcinoma of the Pancreas Region at High Risk of Postoperative Fistula",
- "title_ko": null,
+ "title_ko": "수술 후 췌장루 고위험 환자에서 절제 가능한 췌장암에 대한 전체 췌장절제술 및 문맥 내 췌도 자가이식(TPIAT)의 효능 및 안전성",
  "trial": {
   "conditions": [
    "Adenocarcinoma of the Pancreas",
@@ -69,7 +74,7 @@
     "phone": "0320445962"
    }
   ],
-  "eligibility_ko": null,
+  "eligibility_ko": "선정 기준:\n* 18세 이상의 연령\n* 내시경 초음파 및 세침 흡인 생검으로 확인된 췌장, 십이지장, 바터팽대부의 국소 절제 가능한 침윤성 선암\n* 다학제 전문 팀의 승인을 받은 근치적 목적의 원발종양 절제 전략\n* 수술 후 임상적 췌장루(CR-POPF) 고위험군 (남성, 비만, 췌관 직경 3mm 이하, 내장 지방 과다, 근감소증 중 2가지 이상 해당 및 수술 중 ua-FRS 점수 20% 이상)\n* 가임기 여성의 경우 부정확한 임신을 방지하기 위한 엄격한 피임 조건 충족\n* 건강보험 가입자 및 서면 동의서 제출 환자\n\n제외 기준:\n* 수술 전 당뇨병 환자 (식후 2시간 혈당 2g/dL 대비 자극된 C-펩타이드 0.5 ng/mL 미만)\n* 췌장암 위험과 관련된 유전적 증후군이 알려졌거나 강력히 의심되는 환자\n* 다발성 췌장 선암\n* 주요 복부 수술에 부적절한 전신 수행능력 및 동반 질환\n* 자가 췌도 문맥 내 이식 금기증\n* 선행 항암화학요법(neoadjuvant chemotherapy)을 받았거나 예정된 환자\n* 췌장 외 전이가 확인된 환자\n* 복잡한 혈관 재건술이 필요한 환자 (문맥 혈종 위험 증가)\n* 췌도 분리를 저해하는 담도 배액 후 췌장염 병력\n* HIV, B형/C형 간염, HTLV, 매독 감염 환자 및 활성형 코로나19(SARS-CoV-2) 감염 환자\n* 임신부 또는 수유부, 디하이드로피리미딘 탈수소효소 완전 결핍증",
   "eligibility_text": "Inclusion criteria\n\nInclusion criteria are composed of preoperative conditions validated by intraoperative confirmation to plan an exit of the protocol if the pancreas does not finally appear with a high-risk of CR-POPF.\n\n* Age ≥ 18 years\n* Locale resectable invasive adenocarcinomas located in the cephalic region of the pancreas documented by endoscopic ultrasonography with fine-needle aspiration biopsy\n* pancreatic adenocarcinoma;\n* duodenal adenocarcinoma;\n* ampullary adenocarcinoma;\n* and IPMNs with adenocarcinoma degeneration;\n* A potentially curative strategy with primary tumor resection approved by a multidisciplinary expert team\n* A high-risk of CR-POPF\n\n  1. Suspected during preoperative evaluation by the presence of 2 or more of the following criteria (screening criteria of inclusion) : sex male;an obesity (BMI ≥ 30 kg/m2);a main pancreatic duct diameter ≤ 3 mm on preoperative endoscopic ultrasonography a visceral obesity (i.e. a visceral fat area \\> 84 cm2) ; a sarcopenia (i.e. a skeletal muscle index \\< 43 cm2/m2 in men with a BMI of \\<25 kg/m2 or \\<53 cm2/m2 in men with a BMI of ≥25 kg2/m2, and \\<41 cm2/m2 in women)\n  2. and validated during intraoperative evaluation (finale inclusion) by a probability score above or equal to 20% on the validated updated alternative Fistula Risk Score ua-FRS for pancreaticoduodenectomy (ua-FRS) based of pancreas texture, duct size, BMI, sex .\n* Women of childbearing potential should only be included after a confirmed menstrual period, and a negative highly sensitive urine or serum pregnancy test and must agree to be subjected to a monthly pregnancy test (urine or blood) until the end of the relevant systemic exposure to chemotherapy agents, in accordance with current CTFG recommendations (Recommendations related to contraception and pregnancy testing in clinical trials);\n* Women of child-bearing potential and male subjects must agree to use a birth control methods which may be considered as highly effective (failure rate of less than 1% per year ) as recommended by the CTFG (Cinical Trials Facilitation and Coordination Group, version 1.1). These recommandations related to contraception and pregnancy testing in clinical trials suggested such method (see below) that will be use during chemotherapy exposure for included women of child-bearing potential and woman of child-bearing potential when partner of included male : combined (estrogen and progestogen containing) hormonal contraception associated with inhibition of ovulation (oral, intravaginal or transdermal) ; progestogen-only hormonal contraception associated with inhibition of ovulation (oral, injectable or implantable) ; intrauterine device (IUD) ; intrauterine hormone-releasing system ( IUS) ; bilateral tubal occlusion; vasectomised partner ;sexual abstinence For included male partner of a women of child-bearing potential, contraception with condom.\n\nContraception will be perform during the relevant systemic exposure to chemotherapy agents and will be extended by 6 months for women of childbearing potential and by 1 month for men included as recommended by the CTFG\n\n* Patient covered by a health insurance system\n* Patient who provides a written informed consent to participate to the study\n\nExclusion criteria\n\n* Patient will be screened and excluded if they present a preoperative diabetes defined by a stimulated C-peptide \\< 0.5 ng/mL relative to blood glucose \\> 2 g/dL, at 2 hours in post prandial\n* Patients with a known or highly suspected genetic syndrome associated with a risk of pancreatic adenocarcinoma: familial pancreatic cancer, multiple familial melanoma, Peutz-Jeghers syndrome, hereditary chronic pancreatitis, cystic fibrosis, familial breast Ovarian Cancer, Lynch syndrome, adenomatous polyposis family, Li Fraumeni syndrome, Multi-endocrine disorder type I;\n* Multifocal pancreatic adenocarcinomas identified during preoperative evaluation;\n* Performance status and comorbidity profile inappropriate for a major abdominal surgery;\n* Contraindication for autologous islet intraportal transplantation\n* Current or indicated/scheduled neoadjuvant chemotherapy;\n* Extra pancreatic metastasis identified during preoperative evaluation (high-definition cross-sectional imaging with thorax-abdomen-pelvis multi-detection computed tomography or abdominal MRI with T1, T2 and diffusion weighted sequences) or during intraoperative assessment (clinical examination and ultrasonography);\n* Need for complex vascular reconstructions (endovascular treatment or release of the arcuate ligament will be not considered as complex vascular reconstructions), major vein reconstructions will exclude the patients because of the over-risk of portal thrombosis following islet intraportal infusion.\n* evident macroscopically or biologically proved post biliary drainage pancreatitis that jeopardize islet isolation\n* Known infection or positive serology performed at screening for human immunodeficiency virus (HIV) infection, Hepatitis B or C virus infection, HTLV infection or syphilis infection.\n* Active infection for SARS-CoV-2 virus (positive PCR), which will require rescheduling of the intervention 30 days later.\n* Pregnant or breastfeeding woman\n* Dihydropyrimidine dehydrogenase total deficiency\n* Ethics / regulatory criteria :\n\n  * Person unable to understand purposes, benefits and risks of the study and/or unable to provide a written informed consent.\n  * Person unable to comply with the whole study schedule.\n  * Person not covered by a health insurance system.\n  * Person kept in detention and/or receiving psychiatric medical care and/or patients admitted in a social or medical sanatorium.\n  * Person in an emergency situation.",
   "enrollment": 36,
   "has_results": false,
@@ -86,19 +91,22 @@
    "biomarkers_excluded": [],
    "biomarkers_required": [],
    "ecog_max": null,
-   "key_exclusions_ko": [],
-   "max_prior_lines": null,
+   "key_exclusions_ko": [
+    "수술 전 당뇨병이 있는 경우",
+    "췌장 외 전이가 있는 경우",
+    "선행 항암화학요법을 받았거나 예정된 경우",
+    "임신부 또는 수유부"
+   ],
+   "max_prior_lines": 0,
    "measurable_required": null,
-   "min_prior_lines": null,
-   "notes_ko": "",
+   "min_prior_lines": 0,
+   "notes_ko": "수술 후 췌장루 고위험군인 절제 가능한 췌장암 환자",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [
-    "resectable",
-    "adjuvant",
-    "neoadjuvant"
+    "resectable"
    ],
-   "source": "rules"
+   "source": "llm"
   },
   "max_age": null,
   "min_age": "18 Years",

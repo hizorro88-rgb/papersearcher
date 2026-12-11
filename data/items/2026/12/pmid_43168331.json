@@ -1,0 +1,62 @@
+{
+ "abstract": "BACKGROUND/AIMS: The management of pancreatic lesions with inconclusive findings on endoscopic ultrasound-guided fine-needle acquisition (EUS-FNA) remains challenging.\nMETHODS: We analyzed patients with suspected pancreatic ductal adenocarcinoma (PDAC) who showed no conclusive diagnosis of PDAC on initial EUS-FNA at our institution between July 2016 and June 2023.\nRESULTS: Of the 1,150 patients who underwent EUS-FNA, 103 (9.0%) had inconclusive diagnoses. Of these, 44 (42.7%) were eventually diagnosed with PDAC: 20 based on clinical findings, 12 by repeat EUS-FNA, 11 by other sampling methods, and one due to disease progression. The remaining 59 (57.3%) had benign lesions: 44 diagnosed through follow-up imaging, 10 by repeat EUS-FNA, three based on response to corticosteroids, and two by resection. Multivariate analysis identified three independent factors: serum carbohydrate antigen 19-9 (CA19-9) ≥ 37 U/mL (p<0.001),serum immunoglobulin G4 (IgG4) <135 mg/dL (p=0.022), and distal main pancreatic duct dilation (p=0.048). Assigning one point to each, patients with scores of 0-3 had PDAC probabilities of 15.8%, 28.3%, 63.0%, and 100%, respectively.\nCONCLUSIONS: The post-test probability of PDAC remained high even after inconclusive findings on EUS-FNA. Elevated CA19-9 levels, non-elevated IgG4 levels, and distal pancreatic duct dilatation were associated with higher PDAC risk.",
+ "authors": [
+  "Hirai T",
+  "Okamoto T",
+  "Sato Y",
+  "Maegawa Y",
+  "Mie T",
+  "Furukawa T",
+  "Takeda T",
+  "Sasaki T"
+ ],
+ "categories": [
+  "diagnosis",
+  "industry"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-11",
+ "history": [
+  {
+   "date": "2026-12-11",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43168331",
+ "importance": 0.77,
+ "key_points_ko": [
+  "EUS-FNA 결과가 불확실했던 환자 103명 중 44명(42.7%)이 최종적으로 췌관선암(PDAC)으로 확진되었습니다.",
+  "혈청 CA19-9 37 U/mL 이상, 혈청 IgG4 135 mg/dL 미만, 원위부 주췌관 확장이 독립적인 악성 위험 인자였습니다.",
+  "위험 인자 개수에 따른 점수(0~3점)별 췌장암 진단 확률은 각각 15.8%, 28.3%, 63.0%, 100%였습니다."
+ ],
+ "last_updated": "2026-12-11",
+ "links": {
+  "doi": "10.5946/ce.2025.398",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43168331"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-08",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Clin Endosc",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43168331/"
+ },
+ "summary_ko": "본 연구는 내시경 초음파 유도하 세침 흡인 검사(EUS-FNA) 결과가 진단 불확실로 나온 췌장 병변 환자 103명을 대상으로 악성 종양 예측 인자를 후향적으로 분석했습니다. 최초 EUS-FNA 결과가 불확실했던 환자의 42.7%(44명)가 최종적으로 췌관선암(PDAC)으로 진단되었습니다. 분석 결과 혈청 탄수화물항원 19-9(CA19-9) 상승, 정상 수준의 면역글로불린 G4(IgG4), 원위부 주췌관 확장이 췌장암 위험을 높이는 독립적 인자로 확인되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Predictors of malignancy in endoscopic ultrasound-guided fine-needle acquisition-negative pancreatic masses: a Japanese retrospective study",
+ "title_ko": "내시경 초음파 유도하 세침 흡인 검사(EUS-FNA) 음성 췌장 종괴에서 악성 종양 예측 인자: 일본 후향적 연구",
+ "trial": null,
+ "type": "paper"
+}

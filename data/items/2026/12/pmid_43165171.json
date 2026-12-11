@@ -1,0 +1,63 @@
+{
+ "abstract": "IMPORTANCE: Previous studies have demonstrated an association between diabetes and pancreatic cancer (PC), potentially mediated by hyperinsulinemia, insulin resistance, chronic inflammation, and hyperglycemia. Prediabetes shares similar pathophysiological features with diabetes, but its association with PC remains inconclusive.\nOBJECTIVE: To investigate the associations between longitudinal glycemic trajectories and PC risk.\nDESIGN, SETTING, AND PARTICIPANTS: This retrospective cohort study with external validation used territory-wide health records from Hong Kong (January 2007-December 2022) and the UK Biobank (January 2006-December 2010) as a validation cohort. Adults 18 years and older with 1 or more recorded measurement of hemoglobin A1c (HbA1c) or fasting glucose (FG) were included. Individuals were followed up until PC, death, pancreatectomy, or study end. Exclusions were prior PC, immunoglobulin G4-related disease, prior pancreatectomy, and type 1 diabetes. Data were analyzed from March 2025 to October 2026.\nEXPOSURES: The primary exposure was baseline glycemic status: normoglycemia (HbA1c less than 5.7% and FG less than 100.9 mg/dL), prediabetes (HbA1c of 5.7% to 6.4% and/or FG of 100.9 to 124.3 mg/dL), or diabetes (diabetes International Classification of Diseases coding, antidiabetic medication use, HbA1c of 6.5% or greater, and/or FG of 126.1 mg/dL or greater). Secondary exposures were 3-year glycemic trajectories among individuals with prediabetes: reversion to normoglycemia, persistent prediabetes, or progression to diabetes.\nMAIN OUTCOMES AND MEASURES: The primary outcome was incident PC, identified using diagnosis codes and/or histological information (pancreatic adenocarcinoma, neuroendocrine neoplasms/carcinomas, and other malignant pancreatic neoplasms). Multivariable Cox proportional hazards models were used to estimate adjusted hazard ratios (aHRs), adjusting for demographic characteristics, lifestyle factors, comorbidities, diabetes complications, and medications. As PC-associated new-onset glycemic abnormalities may precede diagnosis by up to 3 years, analyses were stratified by follow-up duration (less than 3 years vs 3 or more years).\nRESULTS: Of 2 366 603 patients included in the local cohort, 1 075 888 (45.5%) were male, and the median (IQR) age was 55.5 (45.1-65.3) years. PC occurred in 4796 individuals (0.2%) over a median (IQR) of 7.5 (3.5-11.2) years. The associations between glycemic status and PC risk varied by follow-up duration. Within the first 3 years, prediabetes (aHR, 1.96; 95% CI, 1.75-2.19) and diabetes (aHR, 4.39; 95% CI, 3.93-4.91) were associated with higher PC risk; this association was attenuated after 3 years (prediabetes: aHR, 1.23; 95% CI, 1.12-1.34; diabetes: aHR, 1.35; 95% CI, 1.22-1.51). Among individuals with prediabetes, persistent prediabetes (aHR, 1.42; 95% CI, 1.19-1.68) and progression to diabetes (aHR, 1.58; 95% CI, 1.28-1.94) at 3 years were associated with higher PC risk, whereas reversion to normoglycemia was not (aHR, 1.12; 95% CI, 0.87-1.45). The UK Biobank analysis supported the baseline findings but was underpowered to validate the trajectory findings.\nCONCLUSIONS AND RELEVANCE: In this cohort study, prediabetes was independently associated with higher PC risk. These findings support further investigation of whether prediabetes reversal may reduce PC risk.",
+ "authors": [
+  "Cheung KS",
+  "Tan JT",
+  "Lin J",
+  "Mao X",
+  "Zhu J",
+  "Lui DT",
+  "Cheng HM",
+  "Yiu KH"
+ ],
+ "categories": [
+  "diagnosis",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-11",
+ "history": [
+  {
+   "date": "2026-12-11",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43165171",
+ "importance": 0.81,
+ "key_points_ko": [
+  "총 2,366,603명의 참여자 중 중앙값 7.5년의 추적 기간 동안 4,796명(0.2%)에서 췌장암이 발생했습니다.",
+  "추적 관찰 첫 3년 이내에는 당뇨 전 단계(조정 위험비 1.96)와 당뇨병(조정 위험비 4.39) 모두 췌장암 위험을 유의하게 높였습니다.",
+  "당뇨 전 단계 환자 중 3년 후 정상 혈당으로 회복된 경우 췌장암 위험이 유의하게 증가하지 않았습니다(조정 위험비 1.12).",
+  "당뇨 전 단계가 지속되거나(조정 위험비 1.42) 당뇨병으로 진행된 경우(조정 위험비 1.58) 췌장암 발생 위험이 높게 유지되었습니다."
+ ],
+ "last_updated": "2026-12-11",
+ "links": {
+  "doi": "10.1001/jamaoncol.2026.5288",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43165171"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-10",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "JAMA Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43165171/"
+ },
+ "summary_ko": "홍콩 및 영국 바이오뱅크(UK Biobank)의 의료 데이터를 활용한 대규모 후향적 코호트(cohort) 연구입니다. 236만 6,603명의 성인을 대상으로 혈당 상태에 따른 췌장암 발생 위험을 장기 추적 관찰했습니다. 분석 결과, 당뇨 전 단계(prediabetes) 환자는 정상 혈당군에 비해 췌장암 발생 위험이 유의하게 높았습니다. 특히 당뇨 전 단계에서 3년 이내에 정상 혈당으로 회복된 환자군은 췌장암 위험 증가가 관찰되지 않았습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Glycemic Trajectories in Prediabetes and Pancreatic Cancer Risk",
+ "title_ko": "당뇨 전 단계에서의 혈당 변화 궤적과 췌장암 발생 위험의 연관성",
+ "trial": null,
+ "type": "paper"
+}

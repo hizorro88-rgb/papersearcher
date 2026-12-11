@@ -1,0 +1,60 @@
+{
+ "abstract": "Feline exocrine pancreatic carcinoma is an uncommon but highly aggressive malignancy that is often diagnosed at an advanced stage. Although previous studies have described computed tomography (CT) findings of feline pancreatic carcinoma, attenuation patterns and portal venous involvement have not been systematically characterized. This retrospective study describes the CT findings in 18 cats with pancreatic carcinoma, with particular emphasis on attenuation patterns and associated regional, vascular, and distant abnormalities. All lesions appeared as discrete pancreatic masses with irregular margins and heterogeneous enhancement. Tumors were hypoattenuating relative to the adjacent pancreatic parenchyma across all contrast phases, with the greatest attenuation difference observed during the venous phase. A nonenhancing center was identified in 22.2% of cases. The left pancreatic lobe was involved in 14 cats (77.8%), including cats with multiple-region involvement. Regional and distant abnormalities were common, including lymphadenopathy (77.8%), peritoneal nodules (50.0%), and abdominal free fluid (55.6%). Portal venous invasion and portal venous thrombus were identified in 33.3% and 38.9% of cases, respectively, and collateral vessels were observed in 38.9% of cats. Hepatic lesions (7/18, 38.9%) and pulmonary nodules (6/17, 35.3%) were also identified. Feline pancreatic carcinomas were hypoattenuating relative to the adjacent pancreatic parenchyma on CT. Portal venous involvement and collateral vessel formation were also identified and may indicate substantial local vascular disturbance. These CT characteristics may aid in the assessment of pancreatic lesions and local vascular involvement and may provide clinically relevant information for surgical planning in cats with pancreatic carcinoma.",
+ "authors": [
+  "Lim S",
+  "Sohn SJ",
+  "Hong YJ",
+  "Jung Y",
+  "Yoon H",
+  "Lee K"
+ ],
+ "categories": [
+  "diagnosis",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-11",
+ "history": [
+  {
+   "date": "2026-12-11",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43161258",
+ "importance": 0.77,
+ "key_points_ko": [
+  "대상 고양이 18마리 모두에서 종양이 인접 췌장 실질(parenchyma)에 비해 저감쇄 소견을 보였습니다.",
+  "좌측 췌장엽 침범이 14마리(77.8%)로 가장 많았으며, 림프절 종대(77.8%), 복수(55.6%), 복막 결절(50.0%)이 자주 확인되었습니다.",
+  "문맥 침범은 33.3%, 문맥 혈전은 38.9%, 측한 혈관(collateral vessels) 형성은 38.9%에서 관찰되었습니다."
+ ],
+ "last_updated": "2026-12-11",
+ "links": {
+  "doi": "10.1111/vru.70273",
+  "nct": [],
+  "pmcid": "PMC13852170",
+  "pmid": "43161258"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2027-01-01",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Vet Radiol Ultrasound",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43161258/"
+ },
+ "summary_ko": "본 연구는 췌장암으로 진단된 고양이 18마리의 컴퓨터단층촬영(CT) 소견을 분석한 후향적 연구입니다. 모든 병변은 불규칙한 경계를 가졌으며 정상 췌장 조직에 비해 저감쇄(hypoattenuation)되는 특징을 보였습니다. 또한 림프절 종대, 복막 결절, 복수 및 문맥 침범 등의 국소 및 원격 이상 소견이 흔하게 발견되었습니다. 이 결과는 고양이 췌장암 환자의 병변 평가 및 수술 계획 수립에 유용한 정보를 제공합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Computed Tomographic Features of Feline Pancreatic Carcinoma",
+ "title_ko": "고양이 췌장암의 컴퓨터단층촬영(CT) 영상 특징",
+ "trial": null,
+ "type": "paper"
+}

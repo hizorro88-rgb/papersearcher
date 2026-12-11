@@ -1,0 +1,57 @@
+{
+ "abstract": "AIMS: A comprehensive systematic literature search was conducted across PubMed/MEDLINE, Embase, Scopus, and the Web of Science Core Collection from database inception through 15 July 2026, in accordance with the Preferred Reporting Items for Systematic reviews and Meta-Analyses (PRISMA) 2020 statement.\nBACKGROUND: Stereotactic magnetic resonance (MR)-guided adaptive radiotherapy (SMART) integrates high-resolution magnetic resonance imaging with online plan adaptation to facilitate ablative dose escalation for localized pancreatic cancer. This systematic review and single-arm proportional meta-analysis evaluates the clinical efficacy and gastrointestinal safety of SMART.\nMATERIALS AND METHODS: Following PRISMA 2020 guidelines, eligible non-comparative prospective and retrospective cohorts evaluating SMART for nonmetastatic pancreatic cancer were identified. Acute treatment-related grade ≥3 gastrointestinal (GI) toxicity definitely or probably attributable to SMART was synthesized quantitatively using a random-intercept generalized linear mixed model (GLMM) with a logit link. Actuarial local control (LC), overall survival (OS), and surgical resection rates were synthesized descriptively.\nRESULTS: Sixteen reports were retained (six primary clinical cohorts, one companion report, two overlapping cohorts, two contextual clinical series, and five methodological studies). Across five primary clinical cohorts predominantly treated to 50 Gy in 5 fractions, 1-year actuarial LC estimates ranged from 82.0% to 98.2% (Wang cohort locally advanced pancreatic cancer [LAPC] subgroup: 82.0%; complete cohort: 80.2%), while a UK registry evaluating 40 Gy in 5 fractions reported 65.0%. Across three primary cohorts with attribution-stratified safety reporting (N=250), three acute grade ≥3 GI events occurred (crude: 1.20%), yielding a model-based pooled GLMM estimate of 1.2% (95% confidence interval [CI]: 0.4%-3.7%). Daily online adaptation was implemented in 93%-100% of delivered fractions.\nCONCLUSION: Ablative SMART predominantly delivered as 50 Gy in 5 fractions, is associated with high 1-year LC (>80%) and low acute severe gastrointestinal toxicity (pooled GLMM: 1.2%). However, observed outcomes are confounded by patient selection after induction chemotherapy, and incomplete late toxicity reporting highlights the need for prospective randomized comparative trials.",
+ "authors": [
+  "Samai N",
+  "Berremdani A"
+ ],
+ "categories": [
+  "treatment",
+  "industry",
+  "trial"
+ ],
+ "entities": [],
+ "evidence": "meta",
+ "first_seen": "2026-12-11",
+ "history": [
+  {
+   "date": "2026-12-11",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43166370",
+ "importance": 0.86,
+ "key_points_ko": [
+  "5회 분할 50 Gy 선량을 조사한 주요 코호트에서 1년 국소 제어율(LC)은 82.0%~98.2%를 기록했습니다.",
+  "치료 관련 3등급 이상의 급성 위장관(GI) 독성 발생률은 메타분석 통합 추정치 1.2%(95% 신뢰구간: 0.4%-3.7%)로 나타났습니다.",
+  "치료 과정 중 일일 온라인 적응형 계획 수립은 전체 분할 조사 횟수의 93%~100%에서 시행되었습니다."
+ ],
+ "last_updated": "2026-12-11",
+ "links": {
+  "doi": "10.1016/j.clon.2026.104367",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43166370"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-20",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Clin Oncol (R Coll Radiol)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43166370/"
+ },
+ "summary_ko": "비전이성 췌장암 환자를 대상으로 자기공명영상(MR) 유도 적응형 체성 정밀 방사선 치료(SMART)의 치료 효과와 위장관 안전성을 평가한 메타분석 연구입니다. 5회에 걸쳐 총 50 Gy(그레이)의 고선량을 조사한 주요 코호트에서 1년 국소 제어율(LC)은 82.0%에서 98.2% 수준으로 높게 나타났습니다. 3등급 이상의 중증 급성 위장관(GI) 독성 발생률은 메타분석 통합 추정치 기준 1.2%로 낮은 수치를 보였습니다. 다만 유도 항암화학요법 이후 치료 대상 환자가 선별되었을 가능성이 있어 향후 무작위 대조 임상시험을 통한 검증이 필요합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Stereotactic Magnetic Resonance-Guided Adaptive Radiotherapy (SMART) for Pancreatic Cancer: A Systematic Review and Single-Arm Proportional Meta-Analysis",
+ "title_ko": "췌장암 환자를 위한 자기공명영상 유도 적응형 체성 정밀 방사선 치료(SMART)의 체계적 문헌고찰 및 단일군 비율 메타분석",
+ "trial": null,
+ "type": "paper"
+}

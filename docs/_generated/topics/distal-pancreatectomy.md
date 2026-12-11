@@ -25,7 +25,7 @@ search:
 | [국소 진행성 절제 불능 췌장암에서 선행화학요법 후 수술적 절제 결과를 평가하는 임상시험](../trials/NCT06132087.md) | 해당 없음 | 진행 중(모집 종료) | - |
 | [췌장 수술 전 사전 재활(Prehabilitation) 임상시험](../trials/NCT06069297.md) | 해당 없음 | 진행 중(모집 종료) | - |
 
-## 타임라인 (22)
+## 타임라인 (23)
 
 <a id="pmid-43147507"></a>
 #### [췌장 신경내분비종양을 모방하며 완만한 경과를 보인 SMARCB1 결핍 췌장 선암종: 내시경 초음파 하 조직 검사 시 진단적 고려사항](https://pubmed.ncbi.nlm.nih.gov/43147507/)
@@ -40,6 +40,21 @@ search:
 - 수술 전 시행한 내시경 초음파 하 조직 검사(EUS-TA) 생검 표본 분석을 통해서도 SMARCB1 결핍을 사전에 확인할 수 있음을 관찰했습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43147507/) · [DOI](https://doi.org/10.1007/s12328-026-02501-2) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43147507)</small>
+
+---
+<a id="pmid-43163086"></a>
+#### [췌장관선암(PDAC)의 원위부 췌장절제술 후 수술 전 전신 면역-염증 지수(SII)와 교과서적 결과(TO)의 연관성: 후향적 연구](https://pubmed.ncbi.nlm.nih.gov/43163086/)
+<small>Association of Preoperative Systemic Immune-Inflammation Index with Textbook Outcome After Distal Pancreatectomy for Pancreatic Ductal Adenocarcinoma: A Retrospective Study</small>
+
+`논문` `관찰연구` `수술` `치료 전반` · 2026-12-04 · PubMed · Cancer Manag Res · 중요도 0.77
+
+췌장관선암(PDAC)으로 원위부 췌장절제술(distal pancreatectomy)을 받은 환자 179명을 대상으로 수술 전 전신 면역-염증 지수(SII)와 교과서적 결과(TO) 달성 여부의 연관성을 분석했습니다. 전체 환자의 56.4%인 101명이 재입원이나 중증 합병증이 없는 교과서적 수술 결과를 달성했습니다. 분석 결과 수술 전 SII 수치가 높을수록 교과서적 결과를 달성할 가능성이 유의하게 낮았습니다(100단위 증가당 오즈비[OR] 0.899). 반면 호중구-림프구 비율(NLR), 림프구-단구 비율(LMR), 혈소판-림프구 비율(PLR)은 교과서적 결과와 유의한 연관성을 보이지 않았습니다.
+
+- 원위부 췌장절제술을 받은 췌장암 환자 179명 중 56.4%(101명)가 교과서적 수술 결과(TO)를 달성했습니다.
+- 수술 전 전신 면역-염증 지수(SII)가 100단위 증가할 때마다 교과서적 결과를 달성할 확률이 유의하게 낮아졌습니다(조정 오즈비 0.899, 95% 신뢰구간 0.812-0.977, P=0.022).
+- 함께 평가된 NLR, LMR, PLR 수치는 조정 모델에서 교과서적 결과와 통계적으로 유의한 연관성을 나타내지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43163086/) · [DOI](https://doi.org/10.2147/CMAR.S646904) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13848926/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43163086)</small>
 
 ---
 <a id="pmid-43040170"></a>

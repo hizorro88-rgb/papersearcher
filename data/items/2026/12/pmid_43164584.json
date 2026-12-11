@@ -1,0 +1,61 @@
+{
+ "abstract": "OBJECTIVE: Pancreatic ductal adenocarcinoma (PDAC) is characterized by numerous severely hypoxic areas that drives tumor progression. Hypoxia-inducible factor-1 (HIF-1) mediates hypoxic responses mainly through HIF-1α upregulation. However, how HIF-1α influences PDAC aggressiveness remains unclear. Doublecortin-like kinase 1 (DCLK1) is overexpressed in PDAC and facilitates tumor development. This study investigated whether hypoxia regulates DCLK1 to enhance PDAC malignancy.\nMETHODS: Bioinformatics analyses of Gene Expression Omnibus (GEO) and The Cancer Genome Atlas (TCGA) datasets were used to assess the prognostic values of HIF-1α and hypoxia score, and the correlation between HIF-1α and DCLK1 expression. mRNA and protein levels of HIF-1α, DCLK1, and epithelial-mesenchymal transition (EMT) markers were detected by reverse transcription polymerase chain reaction and Western blot. Transwell assays detected cell migration and invasion after the inhibition of either HIF-1α or DCLK1. Immunofluorescence staining was performed to analyze the association among HIF-1α, DCLK1, and EMT markers in PDAC tissues.\nRESULTS: Our study demonstrated significant overexpression of HIF-1α and DCLK1 in pancreatic cancer cells under hypoxic conditions. Hypoxia-driven HIF-1α upregulates DCLK1, fostering EMT and enhancing PDAC malignancy. DCLK1 inhibition in PDAC mitigates hypoxia-induced proliferation, invasiveness, and EMT progression.\nCONCLUSION: HIF-1α boosts DCLK1 in hypoxia, enhancing pancreatic cancer malignancy via EMT. Overall, targeting DCLK1 in the hypoxic tumor microenvironment of PDAC could be a promising therapeutic strategy.",
+ "authors": [
+  "Yan R",
+  "Bai YT",
+  "Yisilamu P",
+  "Liang ZW",
+  "An GY",
+  "Fan H",
+  "Ge Y"
+ ],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-11",
+ "history": [
+  {
+   "date": "2026-12-11",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43164584",
+ "importance": 0.59,
+ "key_points_ko": [
+  "저산소 환경에서 췌장암 세포 내 HIF-1α 및 DCLK1의 발현이 유의하게 증가했습니다.",
+  "HIF-1α가 유도한 DCLK1 상승은 상피간엽전환(EMT)을 촉진하여 췌장암의 악성도를 강화했습니다.",
+  "DCLK1 억제 시 저산소로 유발되는 췌장암 세포의 증식, 침윤 및 EMT가 완화되었습니다."
+ ],
+ "last_updated": "2026-12-11",
+ "links": {
+  "doi": "10.3967/bes2026.107",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43164584"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-20",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Biomed Environ Sci",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43164584/"
+ },
+ "summary_ko": "이 연구는 췌장암 내부의 저산소 환경이 암 세포의 악성도를 촉진하는 분자적 기전을 규명하고자 진행되었습니다. 연구 결과 저산소 상태에서 유도된 저산소 유도 인자-1α(HIF-1α)가 다블코르틴 유사 키나아제 1(DCLK1)의 발현을 증가시키는 것으로 확인되었습니다. 이렇게 증가된 DCLK1은 상피간엽전환(EMT)을 활성화하여 췌장암 세포의 이동 및 침윤 능력을 강화했습니다. 반대로 DCLK1을 억제하면 저산소 상태에서 발생하는 암세포 증식, 침윤성, EMT 진행이 감소함을 확인했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Hypoxia Promotes Pancreatic Cancer Malignancy via HIF-1α-induced Doublecortin-like Kinase 1 Upregulation",
+ "title_ko": "저산소증이 HIF-1α에 의한 DCLK1 발현 증가를 통해 췌장암 악성도를 촉진한다는 연구 결과",
+ "trial": null,
+ "type": "paper"
+}

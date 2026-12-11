@@ -1,0 +1,55 @@
+{
+ "abstract": null,
+ "authors": [
+  "Acar S"
+ ],
+ "categories": [
+  "treatment",
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-11",
+ "history": [
+  {
+   "date": "2026-12-11",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43167184",
+ "importance": 0.58,
+ "key_points_ko": [
+  "주요 절제 가능 췌장암 환자에서 선행화학요법과 선행 수술을 비교한 연구에 대한 논평입니다.",
+  "초록에는 구체적인 환자 수나 생존기간 수치가 명시되지 않았습니다.",
+  "치료 전략 선택에 관한 후향적 연구의 해석과 방법론을 다루고 있습니다."
+ ],
+ "last_updated": "2026-12-11",
+ "links": {
+  "doi": "10.1016/j.hpb.2026.11.003",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43167184"
+ },
+ "pub_types": [
+  "Letter"
+ ],
+ "published_at": "2026-11-20",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "HPB (Oxford)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43167184/"
+ },
+ "summary_ko": "본 논문은 주요 절제 가능 췌장암 환자를 대상으로 선행 다약제 항암화학요법(neoadjuvant multiagent chemotherapy)과 선행 수술(upfront surgery)을 비교한 후향적 의도치료분석(intention-to-treat analysis) 연구에 대한 논평입니다. 췌장암 치료 전략의 효과를 평가한 기존 연구의 방법론과 결과에 대해 의견을 제시합니다. 초록에 상세한 환자 수, 생존기간, 반응률 등의 핵심 수치는 명시되지 않았습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Comment on: \"Neoadjuvant multiagent chemotherapy or upfront surgery for primary resectable pancreatic cancer - A retrospective intention-to-treat analysis\"",
+ "title_ko": "주요 절제 가능 췌장암에 대한 선행화학요법 또는 선행 수술 - 후향적 의도치료분석 논문에 대한 논평",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,63 @@
+{
+ "abstract": "BACKGROUND: Pancreatic ductal adenocarcinoma (PDAC) is a highly lethal malignancy characterized by late diagnosis, rapid progression, and frequent resistance to chemotherapy. PDAC tumors display elevated levels of autophagy, a conserved cellular degradation pathway that recycles damaged organelles and proteins and thereby supports cancer cell survival under cytotoxic stress, contributing to chemotherapy resistance. However, whether tumor-infiltrating immune cells directly modulate autophagy in cancer cells, consequently controlling therapy resistance, remains unclear. High mobility group box 1 (HMGB1), an alarmin known to regulate autophagy and promote tumor progression, is passively released during cell death or actively secreted by myeloid cells. We therefore wondered whether HMGB1 mechanistically links myeloid cell infiltration, enhanced tumor cell autophagy, and chemotherapy resistance in PDAC.\nMETHODS: We investigated the role of myeloid cell-derived HMGB1 using in vitro systems and a myeloid cell-specific HMGB1-Cre mouse model (LysMCre HMGB1f/f). In this model, murine pancreatic cancer cells were orthotopically injected, and chemotherapy sensitivity was assessed using the clinically applied combination of 5-fluorouracil, irinotecan, and oxaliplatin (FIRINOX). Autophagic activity was analyzed using an autophagy reporter system and immunohistochemistry staining for microtubule-associated protein 1 light chain 3 beta (LC3B) and p62.\nRESULTS: Extracellular HMGB1 induced an upregulation of autophagy in pancreatic cancer cells in vitro. Deletion of HMGB1 in myeloid cells was sufficient to reduce chemotherapy-induced autophagy in an orthotopic murine PDAC model. Tumors lacking HMGB1 in myeloid cells responded to chemotherapy, as indicated by slowed proliferation and reduced tumor weights after treatment. Transcriptomic analysis suggested toll-like receptor 4 (TLR4) signaling as a potential pathway mediating the effect of HMGB1 during chemotherapy. Genetic deletion as well as pharmacological inhibition of TLR4 in tumor cells abrogated HMGB1-induced autophagy in vitro. Finally, TLR4 deficiency in cancer cells appeared sufficient to increase sensitivity to FIRINOX in vivo.\nCONCLUSION: Myeloid cells promote the autophagic activity of pancreatic cancer cells via HMGB1 and decrease the efficacy of standard-of-care chemotherapy.",
+ "authors": [
+  "Brosch S",
+  "Broering TS",
+  "Santos Cruz M",
+  "Riecken K",
+  "Beidler I",
+  "Agalioti T",
+  "Fehse B",
+  "Hackert T"
+ ],
+ "categories": [
+  "basic",
+  "treatment",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-11",
+ "history": [
+  {
+   "date": "2026-12-11",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43167816",
+ "importance": 0.64,
+ "key_points_ko": [
+  "골수성 세포 유래 HMGB1 단백질이 췌장암 세포의 자가포식을 촉진하여 FIRINOX 항암 화학요법에 대한 저항성을 유발합니다.",
+  "골수성 세포의 HMGB1을 제거한 마우스 모델에서 FIRINOX 치료 시 종양 증식이 억제되고 종양 무게가 감소했습니다.",
+  "암세포의 TLR4 신호전달을 억제하면 HMGB1에 의한 자가포식이 차단되고 FIRINOX 치료 감수성이 향상되었습니다."
+ ],
+ "last_updated": "2026-12-11",
+ "links": {
+  "doi": "10.1186/s13046-026-03882-5",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43167816"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-08",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Exp Clin Cancer Res",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43167816/"
+ },
+ "summary_ko": "췌장암은 높은 자가포식(autophagy) 작용으로 인해 항암 치료에 대한 저항성을 흔히 보입니다. 본 연구진은 골수성 세포에서 분비되는 HMGB1 단백질이 췌장암 세포의 자가포식을 촉진하여 FIRINOX(5-fluorouracil, irinotecan, oxaliplatin) 항암제 저항성을 유발하는지 검증했습니다. 동물실험 모델에서 골수성 세포의 HMGB1을 결손시켰을 때 항암제로 유발되는 자가포식이 줄어들고 종양 성장이 억제되었습니다. 또한 HMGB1은 암세포의 TLR4(Toll-like receptor 4) 신호전달 경로를 통해 이러한 저항성을 유발하는 것으로 확인되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Myeloid cell-derived HMGB1 mediates resistance to FIRINOX chemotherapy in pancreatic cancer",
+ "title_ko": "골수성 세포 유래 HMGB1 단백질의 췌장암 FIRINOX 항암제 저항성 매개 기전",
+ "trial": null,
+ "type": "paper"
+}

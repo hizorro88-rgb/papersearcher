@@ -1,0 +1,61 @@
+{
+ "abstract": "BACKGROUND/AIMS: Clinically relevant postoperative pancreatic fistula (CR-POPF) remains the principal driver of morbidity after pancreaticoduodenectomy (PD). This study describes CR-POPF incidence, severity and associated outcomes in consecutive patients managed within a standardized multimodal preventive pathway (perioperative pasireotide, piperacillin-tazobactam prophylaxis and duct-to-mucosa pancreaticojejunostomy), benchmarked against International Study Group of Pancreatic Surgery (ISGPS) class-specific reference rates.\nMETHODS: Prospectively collected data from 63 consecutive patients undergoing PD at a single hepatopancreatobiliary unit between January 2018 and April 2026 were retrospectively analyzed. Patients were stratified into ISGPS risk classes A-D based on intraoperative pancreatic texture and main pancreatic duct (MPD) diameter. The primary outcome was CR-POPF (ISGPS grade B or C). Observed CR-POPF was compared with the number expected from ISGPS validation-cohort rates. Exploratory univariable associations were estimated with Firth penalized-likelihood logistic regression.\nRESULTS: CR-POPF occurred in 6 of 63 patients (9.5%; 95% CI 3.6-19.6; all grade B). Applying ISGPS class-specific rates, 7.24 events were expected [observed/expected 0.83 (95% CI 0.30-1.80)]. Half of the cohort was ISGPS class A (32/63), in which CR-POPF occurred in 3/32 (9.4%) against a 3.5% reference, and 60.3% had pancreatic ductal adenocarcinoma (PDAC), a lower-risk case mix than the ISGPS reference cohort. All 6 events occurred in 2018-2022 (6/31) and none in 2023-2026 (0/32; p = 0.011), while the proportion of PDAC rose from 48% to 72% (p = 0.07). CR-POPF occurred in 1/38 patients with PDAC and 5/25 with other histology. Clavien-Dindo ≥ IIIa complications occurred in 4 patients (6.3%), all grade IIIa. There was no 90-day mortality (upper 95% confidence limit 5.7%). Median length of stay was 6.5 vs. 6 days with and without CR-POPF (p = 0.24).\nCONCLUSIONS: In this small descriptive cohort from a low-volume unit managed within a multimodal preventive pathway, the CR-POPF rate was consistent with, but not demonstrably lower than, ISGPS benchmark expectations, and the favorable case mix and the concentration of events in the early years preclude attributing outcomes to the pathway. Comparative studies are required to establish whether such pathways reduce CR-POPF.",
+ "authors": [
+  "Pantelis AG",
+  "Galanis I",
+  "Pagkratis S",
+  "Kolovelonis G",
+  "Tzimas GN"
+ ],
+ "categories": [
+  "surgery",
+  "treatment"
+ ],
+ "entities": [
+  "whipple"
+ ],
+ "evidence": "observational",
+ "first_seen": "2026-12-11",
+ "history": [
+  {
+   "date": "2026-12-11",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43163193",
+ "importance": 0.72,
+ "key_points_ko": [
+  "췌두십이지장절제술을 받은 환자 63명 중 임상적으로 유의한 췌장 누출(CR-POPF) 발생률은 9.5%(6명)였습니다.",
+  "췌관선암(PDAC) 환자 38명 중 췌장 누출은 1명(2.6%)에서 발생한 반면, 타 질환 환자 25명 중에서는 5명(20%)에서 발생했습니다.",
+  "수술 후 90일 사망률은 0%였으며 중증 합병증(Clavien-Dindo IIIa 이상) 발생률은 6.3%(4명)였습니다."
+ ],
+ "last_updated": "2026-12-11",
+ "links": {
+  "doi": "10.3389/fsurg.2026.1996974",
+  "nct": [],
+  "pmcid": "PMC13848409",
+  "pmid": "43163193"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-25",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43163193/"
+ },
+ "summary_ko": "본 연구는 췌두십이지장절제술(PD)을 받은 환자 63명을 대상으로 다중 예방 경로(pasireotide[파시레오타이드], piperacillin-tazobactam[피페라실린-타조박탐], 관-점막 췌장공장문합술) 적용 후 임상적으로 유의한 수술 후 췌장 누출(CR-POPF) 발생률을 평가했습니다. 전체 환자 63명 중 CR-POPF는 9.5%(6명, 모두 B등급)에서 발생했습니다. 국제췌장외과연구회(ISGPS) 기준 예상 발생 수(7.24건)와 비교 시 관찰/예상 비율은 0.83이었습니다. 수술 후 90일 사망률은 0%였으며 Clavien-Dindo(클라비엔-딘도) IIIa 이상 중증 합병증은 6.3%(4명)에서 발생했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Clinically relevant postoperative pancreatic fistula after pancreaticoduodenectomy within a standardized multimodal preventive pathway: a descriptive single-center cohort benchmarked against ISGPS risk classes",
+ "title_ko": "표준화된 다중 예방 경로를 적용한 췌두십이지장절제술 후 임상적으로 유의한 췌장 누출 위험 분석",
+ "trial": null,
+ "type": "paper"
+}

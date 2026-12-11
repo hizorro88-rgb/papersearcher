@@ -34,11 +34,11 @@ search:
 | [췌십이지장절제술 후 통증 조절을 위한 리포소말 부피바카인을 이용한 복직근초 차단술과 흉부 경막외 진통법의 비교](../trials/NCT06411795.md) | 2상 | 모집 중 | - |
 | [국소 진행성 절제 불능 췌장암에서 선행화학요법 후 수술적 절제 결과를 평가하는 임상시험](../trials/NCT06132087.md) | 해당 없음 | 진행 중(모집 종료) | - |
 | [주위암 및 췌장 누출 고위험 환자에서 췌장두부절제술 대 전체 췌장절제술 및 자가 도도세포 이식](../trials/NCT05843877.md) | 3상 | 모집 중 | - |
-| [Efficacy and Safety of TPIAT for Resectable Adenocarcinoma of the Pan…](../trials/NCT05116072.md) | 1상/2상 | 모집 중 | - |
+| [수술 후 췌장루 고위험 환자에서 절제 가능한 췌장암에 대한 전체 췌장절제술 및 문맥 내 췌도 자가이식(TPIAT)의 효능 및…](../trials/NCT05116072.md) | 1상/2상 | 모집 중 | - |
 | [수술 가능 췌장선암 환자에서 수술 전 mFOLFIRINOX와 경구 하이드록시클로로퀸 병용 임상시험](../trials/NCT04911816.md) | 1상/2상 | 모집 중 | - |
 | [췌담도 부위 암 환자에서의 최소침습 췌십이지장절제술과 개복 췌십이지장절제술의 비교](../trials/NCT04763642.md) | 해당 없음 | 완료 | - |
 
-## 타임라인 (55)
+## 타임라인 (57)
 
 <a id="pmid-43149926"></a>
 #### [췌두부 양성 및 저등급 악성 종양에서 로봇 십이지장 보존 췌두부 절제술과 로봇 유문보존 췌십이지장절제술의 비교: 안전성 및 기능적 결과에 대한 단일기관 후향적 연구](https://pubmed.ncbi.nlm.nih.gov/43149926/)
@@ -174,6 +174,37 @@ search:
 - 분석된 호주의 수술 성과 지표는 기존 국제 벤치마크 수치와 유사한 수준이었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43081717/) · [DOI](https://doi.org/10.1002/jso.70462) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43081717)</small>
+
+---
+<a id="pmid-43163193"></a>
+#### [표준화된 다중 예방 경로를 적용한 췌두십이지장절제술 후 임상적으로 유의한 췌장 누출 위험 분석](https://pubmed.ncbi.nlm.nih.gov/43163193/)
+<small>Clinically relevant postoperative pancreatic fistula after pancreaticoduodenectomy within a standardized multimodal preventive pathway: a descriptive single-center cohort benchmarked against ISGPS risk classes</small>
+
+`논문` `관찰연구` `수술` `치료 전반` · 2026-11-25 · PubMed · Front Surg · 중요도 0.72
+
+본 연구는 췌두십이지장절제술(PD)을 받은 환자 63명을 대상으로 다중 예방 경로(pasireotide[파시레오타이드], piperacillin-tazobactam[피페라실린-타조박탐], 관-점막 췌장공장문합술) 적용 후 임상적으로 유의한 수술 후 췌장 누출(CR-POPF) 발생률을 평가했습니다. 전체 환자 63명 중 CR-POPF는 9.5%(6명, 모두 B등급)에서 발생했습니다. 국제췌장외과연구회(ISGPS) 기준 예상 발생 수(7.24건)와 비교 시 관찰/예상 비율은 0.83이었습니다. 수술 후 90일 사망률은 0%였으며 Clavien-Dindo(클라비엔-딘도) IIIa 이상 중증 합병증은 6.3%(4명)에서 발생했습니다.
+
+- 췌두십이지장절제술을 받은 환자 63명 중 임상적으로 유의한 췌장 누출(CR-POPF) 발생률은 9.5%(6명)였습니다.
+- 췌관선암(PDAC) 환자 38명 중 췌장 누출은 1명(2.6%)에서 발생한 반면, 타 질환 환자 25명 중에서는 5명(20%)에서 발생했습니다.
+- 수술 후 90일 사망률은 0%였으며 중증 합병증(Clavien-Dindo IIIa 이상) 발생률은 6.3%(4명)였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43163193/) · [DOI](https://doi.org/10.3389/fsurg.2026.1996974) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13848409/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43163193)</small>
+
+---
+<a id="pmid-43167183"></a>
+#### [로봇 췌십이지장절제술이 췌장암의 교과서적 결과(Textbook Outcome) 가능성을 높이는가?](https://pubmed.ncbi.nlm.nih.gov/43167183/)
+<small>Does robotic pancreatoduodenectomy increase the chance of a textbook outcome for pancreatic cancer?</small>
+
+`논문` `관찰연구` `수술` `치료 전반` · 2026-11-24 · PubMed · HPB (Oxford) · 중요도 0.72
+
+연구진은 국립암데이터베이스(National Cancer Database)를 통해 1기에서 2기 사이의 췌관선암(pancreatic ductal adenocarcinoma)으로 개복 췌십이지장절제술(OPD) 또는 로봇 췌십이지장절제술(RPD)을 받은 7,054명의 환자를 분석했습니다. 연구 결과 로봇 수술(RPD)은 개복 수술(OPD)에 비해 교과서적 결과(TO) 달성 확률이 40% 더 높았습니다. 이는 주로 입원 기간 단축에 기인한 것이며, 교과서적 결과(TO) 달성은 생존율 향상과 연관되었습니다.
+
+- 총 7,054명의 환자 중 547명(7.8%)이 로봇 췌십이지장절제술(RPD)을 받았고 1,623명(23.0%)이 교과서적 결과(TO)를 달성했습니다.
+- 로봇 수술(RPD)은 개복 수술(OPD)에 비해 더 높은 TO 비율을 보였습니다(27.2% vs. 22.7%, p = 0.014).
+- 다변수 분석에서 로봇 수술(RPD)은 TO 달성 가능성을 높였습니다(교차비(OR) 1.40, 95% 신뢰구간 1.11-1.77, p = 0.004).
+- 교과서적 결과(TO) 달성은 생존율 향상과 연관되었습니다(위험비(HR) 0.71, 95% 신뢰구간 0.66-0.76, p < 0.001).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43167183/) · [DOI](https://doi.org/10.1016/j.hpb.2026.11.004) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43167183)</small>
 
 ---
 <a id="pmid-43088243"></a>

@@ -1,0 +1,66 @@
+{
+ "abstract": "Per European clinical guidelines, long-acting somatostatin analogs, including lanreotide autogel, are recommended for treatment of gastroenteropancreatic neuroendocrine tumors (GEP-NETs) with Ki-67 <10%. KINETICS was a retrospective, longitudinal, real-world cohort study evaluating the effectiveness of lanreotide autogel as a first-line monotherapy for patients with advanced GEP-NETs with Ki-67 <10% or ≥10%. The study was conducted in seven European centers. Included patients had functional/non-functional, unresectable, locally advanced/metastatic G1, G2, or G3 GEP-NETs and initiated lanreotide autogel from March 1, 2015, to December 31, 2022. Patients were double stratified by Ki-67 index and primary tumor site; those with Ki-67 <10% in gastrointestinal and pancreatic NETs were 1:1 randomly matched with patients with Ki-67 ≥10% with the same primary tumor site. The primary endpoint was real-world progression-free survival (rwPFS). Secondary endpoints were overall survival (OS) and time to next treatment or death (TTNTD). Exploratory endpoints included time to treatment discontinuation (TTD), treatment patterns, and associations between demographic and clinical characteristics and PFS and OS. The final matched population included 310 patients; 177 (57.1%) were male. Mean age was 63.2 (standard deviation: 12.1) years at treatment initiation. Median rwPFS over the study period was 24.8 (95% confidence interval [CI]: 20.2; 30.5) months; 39.6 (95% CI: 25.1; 57.6) and 17.3 (95% CI: 12.9; 27.4) months in Ki-67 <10% and ≥10% cohorts, respectively. The 5-year survival rate was 77% and 59%; median TTNTD was 37.2 and 16.2 months; and median TTD was 30.5 and 13.3 months in Ki-67 <10% and ≥10% cohorts, respectively. KINETICS supports the real-world effectiveness of lanreotide autogel as a first-line monotherapy, including in patients with Ki-67 ≥10% who are historically underrepresented in clinical trials.",
+ "authors": [
+  "Gerard L",
+  "Steinhagen PR",
+  "Del Olmo-Garcia M",
+  "Bocquet F",
+  "Kiesewetter B",
+  "Walter T",
+  "Bolduan F",
+  "Thanh XT"
+ ],
+ "categories": [
+  "drug",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-11",
+ "history": [
+  {
+   "date": "2026-12-11",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43166548",
+ "importance": 0.6,
+ "key_points_ko": [
+  "전체 환자군의 중앙 실제 무진행 생존기간(rwPFS)은 24.8개월(95% CI: 20.2-30.5)이었습니다.",
+  "Ki-67 <10% 코호트의 중앙 rwPFS는 39.6개월, Ki-67 ≥10% 코호트는 17.3개월이었습니다.",
+  "5년 생존율은 Ki-67 <10% 코호트 77%, Ki-67 ≥10% 코호트 59%였습니다.",
+  "중앙 다음 치료까지의 시간 또는 사망(TTNTD)은 각각 37.2개월과 16.2개월이었습니다."
+ ],
+ "last_updated": "2026-12-11",
+ "links": {
+  "doi": "10.1111/jne.70357",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43166548"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Multicenter Study"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 0.42,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Neuroendocrinol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43166548/"
+ },
+ "summary_ko": "유럽 진료 지침에 따라 lanreotide autogel(란레오티드 오토젤)은 Ki-67 <10%인 위장관·췌장 신경내분비종양(GEP-NETs) 치료로 권장됩니다. KINETICS 연구는 Ki-67 지표가 10% 미만이거나 10% 이상인 진행성 GEP-NETs 환자 310명을 대상으로 1차 단독요법으로서 lanreotide autogel의 실제 임상 효과를 평가했습니다. 분석 결과 전체 환자군의 중앙 실제 무진행 생존기간(rwPFS)은 24.8개월이었으며, Ki-67 <10% 코호트는 39.6개월, Ki-67 ≥10% 코호트는 17.3개월이었습니다. 이 연구는 임상시험에서 소외되었던 Ki-67 ≥10% 환자군을 포함하여 1차 단독요법으로서 lanreotide autogel의 실제 임상 효과를 뒷받침합니다.",
+ "summary_source": "llm",
+ "tags": [
+  "신경내분비종양"
+ ],
+ "title": "Effectiveness of lanreotide autogel in patients with advanced gastroenteropancreatic neuroendocrine tumors according to Ki-67 proliferation index: Results from a real-world matched cohort study (KINETICS)",
+ "title_ko": "Ki-67 증식 지점에 따른 진행성 위장관·췌장 신경내분비종양 환자에서 lanreotide autogel의 효과: 실제 임상 현장 일치 코호트 연구 결과(KINETICS)",
+ "trial": null,
+ "type": "paper"
+}

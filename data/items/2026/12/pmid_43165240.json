@@ -1,0 +1,62 @@
+{
+ "abstract": "R-loop dysregulation and lipid metabolic reprogramming are important features of pancreatic ductal adenocarcinoma (PDAC), but their relationship in malignant cells is unclear. We characterized R-loop-associated malignant states and investigated whether AHNAK links R-loop homeostasis and lipid metabolism in PDAC progression. Single-cell and bulk transcriptomic data from 24 PDAC samples were integrated for R-loop states, metabolism, immunity, and clinical relevance. A three-gene signature (AHNAK, LDHA, RSL1D1) was constructed and validated. AHNAK expression was examined by immunohistochemistry in paired PDAC and adjacent tissues. Its functional role was evaluated in PANC-1 and MIA PaCa-2 cells using siRNA-mediated knockdown, with proliferation, apoptosis, migration, R-loop, and lipid metabolism assays. Among 49 653 cells, 15 235 malignant ductal cells formed four subclusters. Malignant cells with favorable survival showed higher R-loop regulatory signature score, whereas Low-R-loop tumors had greater malignant-cell fraction, reduced immune infiltration, T-cell dysfunction, and enrichment of lipid metabolic and tumor-promoting pathways. Pseudotime analysis suggested a High-R-loop to Low-R-loop transition accompanied by progressive lipid metabolism activation. The signature predicted survival in both cohorts. AHNAK was upregulated in Low-R-loop malignant cells, correlated with lipid metabolic pathways, and overexpressed in PDAC tissues. AHNAK knockdown suppressed proliferation, migration, and invasion, increased apoptosis and RNA-DNA hybrids, and reduced lipogenic gene expression, triglyceride and cholesterol levels, and lipid droplet accumulation. Low-R-loop malignant cells define an aggressive, lipid metabolism-enriched state in PDAC. AHNAK supports malignant behavior, limits R-loop accumulation, and maintains lipid anabolic activity, identifying it as a candidate molecular link between R-loop homeostasis, lipid metabolic reprogramming, and PDAC progression.",
+ "authors": [
+  "Yang Y",
+  "Yuan H",
+  "Shi Y",
+  "Chen W",
+  "Wu H",
+  "Gao L",
+  "Shi L",
+  "Zhang Y"
+ ],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-11",
+ "history": [
+  {
+   "date": "2026-12-11",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43165240",
+ "importance": 0.64,
+ "key_points_ko": [
+  "24개 췌관선암 조직에서 추출한 49,653개 세포 중 15,235개 악성 췌관세포의 유전체를 분석했습니다.",
+  "AHNAK, LDHA, RSL1D1으로 구성된 3개 유전자 조합이 환자 예후 예측 모델로 구축되었습니다.",
+  "췌장암 세포주(PANC-1, MIA PaCa-2)에서 AHNAK 억제 시 증식·이주·침윤이 억제되고 중성지방 및 콜레스테롤 수준이 감소했습니다."
+ ],
+ "last_updated": "2026-12-11",
+ "links": {
+  "doi": "10.1096/fj.202603868R",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43165240"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-31",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "FASEB J",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43165240/"
+ },
+ "summary_ko": "본 연구는 췌관선암(PDAC) 데이터베이스 분석을 통해 R-루프(R-loop) 상태와 지방 대사 사이의 상호작용을 조사했습니다. 분석 결과, R-루프 수준이 낮은 암세포는 면역 세포 침윤이 적고 지방 대사가 활성화되어 예후가 나쁜 특징을 보였습니다. 췌장암 세포주 실험에서 AHNAK 유전자를 억제한 결과 암세포 증식이 줄고 세포 사멸과 R-루프 축적이 증가했습니다. 연구진은 AHNAK 단백질이 R-루프 항상성을 유지하고 지방 대사를 조절하여 췌장암 악성 진행을 유도함을 규명했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "AHNAK Coordinates R-Loop Homeostasis and Lipid Metabolic Reprogramming to Promote Pancreatic Ductal Adenocarcinoma Progression",
+ "title_ko": "AHNAK 단백질의 R-루프 항상성 및 지방 대사 재편성 조절을 통한 췌관선암 진행 촉진 연구",
+ "trial": null,
+ "type": "paper"
+}

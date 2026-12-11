@@ -1,24 +1,7 @@
-<div class="ps-stats"><div class="ps-stat"><b>1,762</b><span>누적 수집<br><small>논문·소식 1,107 · 임상시험 655</small></span></div><div class="ps-stat"><b>+23</b><span>오늘 신규<br><small>갱신 28건</small></span></div><div class="ps-stat"><b>32</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
+<div class="ps-stats"><div class="ps-stat"><b>1,788</b><span>누적 수집<br><small>논문·소식 1,131 · 임상시험 657</small></span></div><div class="ps-stat"><b>+26</b><span>오늘 신규<br><small>갱신 24건</small></span></div><div class="ps-stat"><b>32</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
 
-최근 수집일: [2026-12-10](_generated/daily/2026/12/10.md)
+최근 수집일: [2026-12-11](_generated/daily/2026/12/11.md)
 
-<a id="nct-nct03816163"></a>
-#### [전이성 췌장암 성인 환자를 대상으로 한 졸베툭시맙(zolbetuximab) 연구](https://clinicaltrials.gov/study/NCT03816163)
-<small>A Study of Zolbetuximab (IMAB362) in Adults With Pancreatic Cancer</small>
-
-`임상시험` `2상` `신약·치료제` `치료 전반` `제약사·규제` · 2019-01-25 · ClinicalTrials.gov · Astellas Pharma Global Development, Inc. · 중요도 1.00
-
-**NCT03816163** · 2상 · 완료 · 국내 10곳 · [참여 조건·기관 보기](_generated/trials/NCT03816163.md)
-
-이 임상시험은 전이성 췌장암 성인 환자를 대상으로 zolbetuximab과 화학요법(chemotherapy) 병용 투여의 안전성과 유효성을 평가했습니다. 종양 세포에 Claudin 18.2(CLDN18.2) 단백질이 발현된 전이성 췌장암 환자를 대상으로 zolbetuximab 용량을 결정하고 생존율 개선 여부를 확인하고자 했습니다. 스폰서인 아스텔라스(Astellas)사는 2025년 10월 최종 전체 생존기간(OS) 분석 이후 2025년 12부로 zolbetuximab 췌장암 개발 프로그램을 종료할 예정입니다. 초록에 구체적인 생존기간, 반응률, 위험비 등의 수치는 명시되지 않았습니다.
-
-- 목표 인원은 393명이며 전 세계적으로 진행되었습니다.
-- 참여 환자는 zolbetuximab과 화학요법 병용 또는 화학요법 단독 치료를 받았습니다.
-- 아스텔라스사는 2025년 10월 최종 전체 생존기간 분석 후 2025년 12월부터 췌장암 개발 프로그램을 종료합니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT03816163) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT03816163)</small>
-
----
 <a id="nct-nct06989437"></a>
 #### [전이성 췌장암 및 악액질 환자를 위한 ponsegromab 평가 제2b/3상 임상시험](https://clinicaltrials.gov/study/NCT06989437)
 <small>A Study to Learn About the Medicine Ponsegromab in Adults With Cancer of the Pancreas Which Has Spread and Caused Significant Body Weight Loss and Fatigue</small>
@@ -34,6 +17,23 @@
 - 제2b상 및 제3상 무작위 배정 연구로 진행됩니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT06989437) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06989437)</small>
+
+---
+<a id="nct-nct07165951"></a>
+#### [전이성 췌관선암의 1차 치료로서 TQB2868 주사제 및 안로티닙 병용요법과 위약 및 항암화학요법 병용요법을 비교하는 3상 임상시험](https://clinicaltrials.gov/study/NCT07165951)
+<small>Clinical Trial Comparing TQB2868 Injection Combined With Anlotinib Hydrochloride Capsules With Placebo Combined With Chemotherapy as First-line Treatment for Metastatic Pancreatic Ductal Adenocarcinoma (mPDAC)</small>
+
+`임상시험` `3상` `신약·치료제` `치료 전반` · 2025-09-10 · ClinicalTrials.gov · Shanghai Chia Tai Tianqing Pharmaceutical Technology Development Co., Ltd. · 중요도 1.00
+
+**NCT07165951** · 3상 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](_generated/trials/NCT07165951.md)
+
+이 연구는 전이성 췌관선암(mPDAC) 환자를 대상으로 진행되는 무작위 배정, 다기관 3상 임상시험입니다. 이전에 전신 항암치료를 받지 않은 환자 566명을 대상으로 TQB2868 주사제와 anlotinib(안로티닙) 캡슐 및 화학요법(젬시타빈, 파클리탁셀) 병용 치료를 위약 및 화학요법 병용군과 비교합니다. 주요 평가변수(Primary Endpoint)는 전체 생존기간(OS)입니다.
+
+- 전이성 췌관선암 환자 566명을 대상으로 1:1 무작위 배정하여 진행하는 3상 임상시험입니다.
+- TQB2868 및 anlotinib(안로티닙)과 화학요법 병용 치료의 효과를 위약 대조군과 비교 평가합니다.
+- 1차 유효성 평가변수는 전체 생존기간(OS)입니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT07165951) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07165951)</small>
 
 ---
 <a id="pmid-43149892"></a>

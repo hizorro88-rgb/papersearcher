@@ -1,0 +1,60 @@
+{
+ "abstract": "Myeloid lineages exhibit prominent enrichment and profound heterogeneity within the pancreatic ductal adenocarcinoma (PDAC) microenvironment, significantly impacting clinical outcomes. Here, we analyzed 45,705 high-quality myeloid cells from patient-matched tumor and blood samples, with normal blood and tissues as controls. This revealed two tumor-promoting subsets: GBP5⁺ neutrophils sustaining a persistent pro-inflammatory circuit, presumably mediated by STAT3, and THBS1⁺ monocytes putatively orchestrating immunosuppression via Amphiregulin-driven differentiation blockade. We developed moGT, a heterogeneous graph transformer integrating multi-omic profiles with myeloid cellular abundance. moGT deconvolutes PDAC into four molecular subtypes governed by specific myeloid ecosystems (ECs), architectures supported by spatial transcriptomics. Notably, Subtype 2 exhibits an unexpectedly poor prognosis despite a favorable 'classical' phenotype, characterized by a GBP5⁺ neutrophil-enriched EC and NAMPT inhibition vulnerability. Conversely, aggressive Subtype 4 is defined by a THBS1⁺ monocyte-dominated EC, showing predictive sensitivity to microtubule-targeting agents. Our cross-compartment analysis links myeloid architecture to clinical heterogeneity, providing a precision oncology framework.",
+ "authors": [
+  "Zhao G",
+  "Chen L",
+  "Chen Z",
+  "Lai J",
+  "Liu S"
+ ],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-11",
+ "history": [
+  {
+   "date": "2026-12-11",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43167316",
+ "importance": 0.56,
+ "key_points_ko": [
+  "환자 맞춤형 종양 및 혈액 샘플에서 45,705개의 고품질 골수계 세포를 분석했습니다.",
+  "지속적인 염증 회로를 유지하는 GBP5⁺ 중성구와 Amphiregulin 구동 분화 차단을 통한 면역억제를 조율하는 THBS1⁺ 단세포 등 두 가지 종양 촉진 하위 집단을 발견했습니다.",
+  "moGT 모델을 통해 PDAC를 골수계 생태계에 따라 4가지 분자 아형으로 분류했습니다.",
+  "아형 2는 유리한 '고전적' 표현형에도 불구하고 GBP5⁺ 중성구로 인해 예후가 나쁜 것으로 나타났고, 공격적인 아형 4는 THBS1⁺ 단세포가 주도하며 미세소관 표적 약물에 대한 예측 감수성을 보였습니다."
+ ],
+ "last_updated": "2026-12-11",
+ "links": {
+  "doi": "10.1038/s41698-026-01673-x",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43167316"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-09-01",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "NPJ Precis Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43167316/"
+ },
+ "summary_ko": "이 연구는 췌장관선암(PDAC) 미세환경 내 골수계 세포의 이질성을 분석하기 위해 환자 맞춤형 종양 및 혈액 샘플에서 유래한 45,705개의 고품질 골수계 세포를 분석했습니다. 연구진은 종양 촉진 특성을 가진 두 가지 하위 집단인 GBP5⁺ 중성구와 THBS1⁺ 단세포를 규명했습니다. 또한, 다중오믹스 프로파일과 골수계 세포 풍부도를 통합한 이종 그래프  трансформа터인 moGT를 개발하여 PDAC를 4가지 분자 아형으로 분류했습니다. 이번 교차 구획 분석은 골수계 세포 구조와 임상적 이질성을 연결하여 정밀 종양학 프레임워크를 제공합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Dissecting the myeloid cell-driven ecosystems through multi-omics and heterogeneous graph learning in pancreatic ductal adenocarcinoma",
+ "title_ko": "다중오믹스와 이종 그래프 학습을 통한 췌장관선암의 골수계 세포 주도 생태계 분석",
+ "trial": null,
+ "type": "paper"
+}

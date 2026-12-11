@@ -1,0 +1,107 @@
+{
+ "abstract": "To learn if piflufolastat F18 can be used in imaging scans for patients with breast cancer, HCC, or pancreatic cancer\n\nPrimary Objective:\n\n* To assess the diagnosis accuracy of PYLARIFY (piflufolastat F18 ) PET-CT for imaging patients with suspected metastatic pancreatic cancer, hepatocellular carcinoma (HCC) and breast cancer. Accuracy is defined as the number of concordant cases between PYLARIFY PET-CT and the gold standard truth divided by the total sample size\n\nSecondary Objectives:\n\n* To assess diagnosis accuracy of PYLARIFY (piflufolastat F18 ) PET-CT for imaging patients with suspected metastatic pancreatic cancer, hepatocellular carcinoma (HCC) and breast cancer by additional accuracy measures including sensitivity, specificity, negative predictive value and positive predictive value.\n* To evaluate the added clinical usefulness of PYLARIFY (piflufolastat F18) PET-CT for imaging patients with suspected metastatic pancreatic cancer, HCC and breast cancer.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "diagnosis",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "phase1",
+ "first_seen": "2026-12-11",
+ "history": [
+  {
+   "date": "2026-12-11",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT05394259",
+ "importance": 0.81,
+ "key_points_ko": [
+  "대상 질환은 췌장암, 간세포암(HCC), 유방암이며, 전이 진단 정확도를 평가합니다.",
+  "목표 인원은 20명이며, 제1상(phase1) 임상시험으로 진행되었습니다.",
+  "중재(intervention) 약물은 piflufolastat F18입니다."
+ ],
+ "last_updated": "2026-12-11",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT05394259"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:PHASE1"
+ ],
+ "published_at": "2022-05-27",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "M.D. Anderson Cancer Center",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT05394259"
+ },
+ "summary_ko": "이 연구는 췌장암, 간세포암(HCC), 유방암 환자를 대상으로 PYLARIFY (piflufolastat F18) 양전자 방출 단층촬영(PET-CT) 스캔이 전이 진단에 사용될 수 있는지 확인하기 위한 제1상(phase1) 임상시험입니다. 주요 목적은 의심되는 전이성 췌장암, 간세포암, 유방암 환자에서 PYLARIFY PET-CT의 진단 정확도를 평가하는 것입니다. 연구는 민감도, 특이도, 양성 예측도, 음성 예측도 및 추가적인 임상적 유용성을 평가하는 것을 부차적 목적으로 합니다. 이 시험은 M.D. Anderson Cancer Center에서 진행되었으며 목표 인원은 20명이었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "A Pilot Study to Assess the Clinical Utility of PYLARIFY PET-CT for Detecting Metastasis in Pancreatic Cancer, Hepatocellular Carcinoma and Breast Cancer",
+ "title_ko": "췌장암, 간세포암, 유방암 환자의 전이 진단을 위한 PYLARIFY PET-CT의 임상적 유용성 평가 파일럿 연구",
+ "trial": {
+  "conditions": [
+   "Pancreatic Cancer",
+   "Breast Cancer",
+   "Hepatocellular Carcinoma"
+  ],
+  "contacts": [],
+  "eligibility_ko": "선정 기준:\n- 18세 이상 성인 환자\n- ECOG 수행능력 상태 2 이하\n- 조직학적 또는 세포학적으로 확진된 췌관선암(pancreatic ductal adenocarcinoma), 간세포암(HCC), 침윤성 소엽암\n- 임상적 또는 방사선학적으로 전이성 질환이 의심되거나 전이가 확인되었으나 치료 접근 방식을 바꿀 수 있는 추가 종양 부하가 의심되는 환자\n- 표준 치료 영상 검사에서 최소 1개의 측정 가능한 병변이 있는 환자\n\n제외 기준:\n- 임신 중이거나 모유 수유 중인 환자\n- PSMA PET 방사성의약품에 대한 알레르기 반응 병력\n- 연구 요구사항을 준수하기 어렵게 만드는 정신 질환 또는 사회적 상황\n- PET-CT 검사 동안 똑바로 누워있지 못하거나 견딜 수 없는 환자\n- PYLARIFY 주사 전 4주 이내에 항암화학요법, 면역요법, 방사선 치료를 받은 환자",
+  "eligibility_text": "Inclusion Criteria:\n\n1. Age ≥18 years. Because no dosing or adverse event data are currently available on the use of PYLARIFY in patients \\<18 years of age, children are excluded from this study.\n2. ECOG performance status ≤2 (Karnofsky ≥60%,).\n3. Subject or subject's Legally Authorized Representative (LAR) is able to understand, willing and able to provide written informed consent.\n4. Patients must have histologically or cytologically confirmed pancreatic ductal adenocarcinoma, HCC and invasive lobular carcinoma\n5. Patients with either: a) clinical or radiological (SoC CT, or MRI or FDG PET-CT tests) suspicion of metastatic disease; or b) proven metastatic disease but in whom there is suspicion of an even greater tumor burden that could change therapy approach.\n6. Patients with at least one measurable lesion on SoC imaging modality (CT, or MRI, or FDG PET-CT).\n\n   Patients must have measurable disease, defined as at least one lesion that can be accurately measured in at least one dimension (longest diameter to be recorded for non-nodal lesions and short axis for nodal lesions) as ≥20 mm (≥2 cm) by chest x-ray or as ≥10 mm (≥1 cm) with CT scan, MRI, or calipers by clinical exam.\n7. Ability and willingness to undergo biopsy if needed per standard of care for possible metastasis which could change therapy approach. Subject requires further confirmatory diagnostic procedures to confirm PYLARIFY (piflufolastat F18)-PET-CT findings and is planned for: a) Biopsy as SoC; or b) Clinical follow- up as SoC.\n8. Either: a) treatment naïve; or b) in active treatment but with suboptimal clinical outcome/response, as determined by treating physicians, and with SoC plan to further biopsy suspected metastatic lesions, PYLARIFY (piflufolastat F18) PET- CT can be performed at least 1 day prior to the planned biopsy.\n9. Estimated life expectancy of at least 3 months as determined by the Investigator or treating physician.\n\nExclusion Criteria:\n\n1. Pregnant or breastfeeding during participation in the study are excluded because: There is no information on the risk of adverse developmental outcomes in pregnant women or animals with the use of piflufolastat F18. All radiopharmaceuticals, including PYLARIFY, have the potential to cause fetal harm depending on the fetal stage of development and the magnitude of the radiation dose; There is no information on the presence of piflufolastat F18 in human milk, the effect on the breastfed infant, or the effect on milk production.\n2. History of allergic reactions to PSMA PET radiopharmaceuticals.\n3. Patients with psychiatric illness/social situations that would limit compliance with study requirements.\n4. Unable to lie flat during or tolerate PET-CT\n5. Patients who have had chemotherapy, immunotherapy or radiotherapy within 4 weeks prior to PYLARIFY (piflufolastat F18) injection.\n6. Contraindications to PYLARIFY Injection have not been established in humans. None are known or have been observed in nonclinical or clinical studies performed to date. As indicated FDA product labels: Androgen deprivation therapy (ADT) and other therapies targeting the androgen pathway, such as androgen receptor antagonists, may result in changes in uptake of PYLARIFY in prostate cancer. The effect of these therapies on performance of PYLARIFY PET has not been established.\n7. Subjects with any medical condition or circumstance that the investigator believes may compromise the safety or compliance of the subject to produce reliable data or completing the study.\n8. Patients with other types of pancreatic, hepatic or breast neoplasms will be excluded",
+  "enrollment": 20,
+  "has_results": false,
+  "interventions": [
+   "Piflufolastat F18"
+  ],
+  "last_update_posted": "2026-12-10",
+  "location_countries": [
+   "United States"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [],
+   "ecog_max": 2,
+   "key_exclusions_ko": [
+    "임신 또는 모유 수유 중인 환자",
+    "PSMA PET 방사성의약품 알레르기 병력",
+    "PET-CT 검사 시 누워있지 못하는 환자",
+    "최근 4주 이내 항암화학요법, 면역요법, 방사선 치료를 받은 환자"
+   ],
+   "max_prior_lines": 0,
+   "measurable_required": true,
+   "min_prior_lines": null,
+   "notes_ko": "전이가 의심되거나 확인된 췌장관선암 환자를 위한 진단 목적의 PET-CT 임상시험입니다.",
+   "prior_excluded": [],
+   "prior_required": [],
+   "setting": [
+    "metastatic"
+   ],
+   "source": "llm"
+  },
+  "max_age": null,
+  "min_age": "18 Years",
+  "n_locations": 1,
+  "nct_id": "NCT05394259",
+  "phase": "PHASE1",
+  "primary_completion_date": "2026-12-01",
+  "sex": "ALL",
+  "sponsor": "M.D. Anderson Cancer Center",
+  "start_date": "2022-10-28",
+  "status": "TERMINATED",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

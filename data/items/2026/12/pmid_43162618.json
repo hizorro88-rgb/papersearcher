@@ -1,0 +1,63 @@
+{
+ "abstract": "INTRODUCTION: Pancreatic ductal adenocarcinoma (PDAC) is a highly lethal cancer, characterized by distinct molecular subtypes with varying prognoses. Recent advances have highlighted the role of the microbiome in modulating the tumor microenvironment and influencing cancer progression. Microbial abundance is associated with the malignancy of PDAC and can influence the inflammatory, immune, and metabolic responses in the tumor microenvironment, leading to changes in tumor gene expression patterns. This, in turn, reveals the molecular characteristics, subtype differences, and interactions within the tumor microenvironment of PDAC to some extent.\nMETHODS: This study investigates intratumoral microbiome and gene expression data using a machine learning framework to identify candidate molecular features associated with different PDAC subtypes. We first applied nine feature ranking algorithms to rank features. Using Incremental Feature Selection (IFS), we extracted optimal feature subsets from above feature ranking results, which can support the highest classification performance for basal-like, classical, and hybrid PDAC subtypes.\nRESULTS: Enrichment analyses highlighted ECM-receptor interaction and focal adhesion among pathways associated with the selected genes and subtype-related expression patterns. We also uncovered several key genes and microbial features, such as LGALS4, SPTBN1, TSPAN8, Azoarcus, Blastomonas, Acidovorax, Brevundimonas, and Cellulosimicrobium, which are strongly linked to PDAC subtypes. Finally, we established classification rules based on decision tree for predicting each PDAC subtype.\nCONCLUSION: Our findings provide insights into the molecular underpinnings of PDAC subtypes and suggest potential avenues for targeted therapeutic interventions.",
+ "authors": [
+  "Cui E",
+  "Bao Y",
+  "Chen L",
+  "Feng K",
+  "Guo W",
+  "Wang D",
+  "Zhou W",
+  "Yang Y"
+ ],
+ "categories": [
+  "basic",
+  "diagnosis",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-11",
+ "history": [
+  {
+   "date": "2026-12-11",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43162618",
+ "importance": 0.59,
+ "key_points_ko": [
+  "9가지 특징 순위 알고리즘과 점진적 특징 선택(IFS)을 통해 기저형, 고전형, 혼합형 췌장관선암(PDAC) 아형의 최적 특징을 추출했습니다.",
+  "풍부도 분석 결과 세포외기질(ECM)-수용체 상호작용 및 국소 부착(focal adhesion) 경로가 확인되었습니다.",
+  "LGALS4, SPTBN1, TSPAN8 및 Azoarcus, Blastomonas 등을 포함한 핵심 유전자와 미생물 특징이 췌장관선암(PDAC) 아형과 강하게 연관되어 있음을 밝혔습니다."
+ ],
+ "last_updated": "2026-12-11",
+ "links": {
+  "doi": "10.3389/fonc.2026.1951823",
+  "nct": [],
+  "pmcid": "PMC13847941",
+  "pmid": "43162618"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-25",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43162618/"
+ },
+ "summary_ko": "이 연구는 췌장관선암(PDAC)의 기저형, 고전형, 혼합형 아형을 분류하기 위해 종양 내 미생물군과 유전자 발현 데이터를 활용하는 기계학습 프레임워크를 조사했습니다. 9가지 특징 순위 알고리즘과 점진적 특징 선택(IFS) 기법을 적용하여 아형 분류 성능을 지원하는 최적의 특징 하위 집합을 추출했습니다. 연구 결과 세포외기질(ECM)-수용체 상호작용 및 국소 부착 경로가 강조되었으며, LGALS4, SPTBN1, TSPAN8, Azoarcus, Blastomonas 등 핵심 유전자와 미생물 특징이 식별되었습니다. 최종적으로 각 췌장관선암 아형을 예측하기 위한 의사결정나무 기반의 분류 규칙을 수립했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "A machine learning-based subtyping method of pancreatic ductal adenocarcinoma by tumor microbiome and transcriptional expression",
+ "title_ko": "종양 미생물군과 전사 발현을 이용한 췌장관선암의 기계학습 기반 아형 분류 방법",
+ "trial": null,
+ "type": "paper"
+}

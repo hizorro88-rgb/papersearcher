@@ -1,0 +1,63 @@
+{
+ "abstract": "BACKGROUND: Pancreatic ductal adenocarcinoma (PDAC) is characterized by profound metabolic plasticity and remains highly resistant to therapy. Activating KRAS mutations occur in approximately 90% of PDACs, with KRAS G12D being the most prevalent variant (~ 35-40%). Recent evidence indicates that KRAS G12D PDAC cells exploit KHK-C-dependent fructolysis, enabling fructose-derived carbon to bypass the phosphofructokinase-1 glycolytic checkpoint and sustain anabolic metabolism under nutrient stress. This metabolic dependency provides a potential therapeutic vulnerability, but the ability of PDAC cells to adapt to metabolic inhibition may limit the efficacy of single-target approaches.\nMETHODS: We review the emerging role of fructose metabolism in KRAS-driven PDAC and discuss the therapeutic potential of targeting fructolysis using specific inhibitors of fructose uptake and metabolism, including AKR1B1, and KHK inhibitors. We further consider high-dose sodium citrate (SCT) as a complementary metabolic strategy to reinforce fructolysis inhibition and potentially constrain metabolic adaptation.\nRESULTS: Preclinical studies support KHK-C-dependent fructolysis as a metabolic vulnerability in KRAS G12D PDAC. However, the metabolic flexibility of PDAC cells raises the possibility that inhibition of a single fructolytic pathway may induce compensatory metabolic rewiring and limit therapeutic efficacy. SCT, through its broader effects on glycolytic and mitochondrial metabolism, may increase metabolic stress and tumor-cell vulnerability and thereby potentiate the effects of fructolysis inhibitors. Importantly, SCT also inhibits the growth of experimental PDAC models harboring KRAS G12D, KRAS G12C, KRAS G12V, and KRAS wild-type backgrounds, suggesting that its antitumor activity may extend beyond fructolytic KRAS G12D tumors. SCT may additionally enhance tumor-cell sensitivity to commonly used PDAC chemotherapeutics and cytotoxic immune responses.\nCONCLUSIONS: Fructolysis represents an emerging metabolic vulnerability in KRAS G12D PDAC that may be therapeutically exploited using specific pathway inhibitors. Combining fructolysis inhibition with SCT may provide a broader metabolic strategy capable of limiting adaptive metabolic responses and enhancing tumor vulnerability. The activity of SCT across distinct KRAS backgrounds further suggests a potentially broader therapeutic role that warrants investigation independently of KRAS G12D-associated fructolytic dependency.",
+ "authors": [
+  "Icard P",
+  "Brinza A",
+  "Allouche S",
+  "Coquerel A",
+  "Plard L",
+  "Simula L"
+ ],
+ "categories": [
+  "basic",
+  "drug",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-11",
+ "history": [
+  {
+   "date": "2026-12-11",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43161866",
+ "importance": 0.62,
+ "key_points_ko": [
+  "KRAS G12D 변이 췌장관선암종(PDAC) 세포는 KHK-C 의존성 과당분해(fructolysis)를 통해 영양 스트레스 속에서도 대사를 유지합니다.",
+  "과당분해 단독 억제는 세포의 보상적 대사 재배선(metabolic rewiring)을 유발할 수 있습니다.",
+  "구연산나트륨(SCT)은 광범위한 대사 억제 효과를 통해 과당분해 억제제의 효과를 강화하고 KRAS G12D, G12C, G12V, 야생형 모델의 성장을 억제했습니다.",
+  "구연산나트륨(SCT)은 표준 항암화학요법과 세포독성 면역 반응에 대한 종양 세포의 민감성을 높일 수 있습니다."
+ ],
+ "last_updated": "2026-12-11",
+ "links": {
+  "doi": "10.1186/s13046-026-03829-w",
+  "nct": [],
+  "pmcid": "PMC13853811",
+  "pmid": "43161866"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-09-19",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Exp Clin Cancer Res",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43161866/"
+ },
+ "summary_ko": "이 논문은 췌장관선암종(PDAC)에서 과당 대사의 역할을 검토하고, 특히 KRAS G12D 변이 췌장암 세포가 KHK-C 의존성 과당분해(fructolysis)를 이용하는 대사 취약성을 분석했습니다. 저자들은 과당분해 억제제와 고용량 구연산나트륨(SCT)을 병용하는 대사 치료 전략이 종양의 적응 반응을 제한하고 치료 효과를 높일 수 있음을 논의했습니다. 초록에 환자 수나 구체적인 생존기간 수치는 명시되지 않았습니다. 전임상 연구 결과에 따르면 구연산나트륨은 KRAS G12D뿐만 아니라 KRAS G12C, KRAS G12V, KRAS 야생형(wild-type) 모델에서도 항종양 활성을 보였습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Fructose metabolism in pancreatic ductal adenocarcinoma: emerging vulnerabilities in KRAS G12D tumors and therapeutic perspectives with sodium citrate",
+ "title_ko": "췌장관선암종에서의 과당 대사: KRAS G12D 종양의 새로운 취약점과 구연산나트륨을 이용한 치료적 관점",
+ "trial": null,
+ "type": "paper"
+}

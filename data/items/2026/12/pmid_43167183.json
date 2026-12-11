@@ -1,0 +1,65 @@
+{
+ "abstract": "BACKGROUND: Textbook outcome (TO) is a composite quality metric assessing outcomes after cancer surgery. We evaluated whether robotic pancreatoduodenectomy (RPD) increases the likelihood of achieving TO over open pancreatoduodenectomy (OPD).\nMETHODS: Patients undergoing OPD or RPD for stage I-II pancreatic ductal adenocarcinoma (2015-2021) were identified in the National Cancer Database. TO requires R0 resection, adequate lymphadenectomy, non-prolonged length of stay (LOS), no 30-day readmission or mortality, and timely adjuvant chemotherapy. Multivariable mixed-effects logistic regression and Cox proportional hazards models assessed associations with TO and survival.\nRESULTS: Among 7054 patients, 547 (7.8%) underwent RPD and 1623 (23.0%) achieved TO. RPD utilization increased from 6.0% to 12.5% from 2015 to 2021. RPD was associated with a higher TO rate than OPD (27.2% vs. 22.7%, p = 0.014). Among TO components, RPD was only associated with a higher rate of non-prolonged LOS (70.3% vs. 54.2%, p < 0.001). On multivariable analysis, RPD increased the likelihood of TO (OR 1.40, 95% CI 1.11-1.77, p = 0.004). TO was associated with improved survival (HR 0.71, 95% CI 0.66-0.76, p < 0.001).\nCONCLUSION: RPD is associated with a 40% higher likelihood of achieving a TO compared with OPD, largely attributable to reduced LOS. Achieving TO was associated with improved survival.",
+ "authors": [
+  "Cheung DC",
+  "Yu S",
+  "Fong ZV",
+  "Egbert L",
+  "Wallace A",
+  "Motamed M",
+  "Tan PH",
+  "Stucky CC"
+ ],
+ "categories": [
+  "surgery",
+  "treatment"
+ ],
+ "entities": [
+  "whipple"
+ ],
+ "evidence": "observational",
+ "first_seen": "2026-12-11",
+ "history": [
+  {
+   "date": "2026-12-11",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43167183",
+ "importance": 0.72,
+ "key_points_ko": [
+  "총 7,054명의 환자 중 547명(7.8%)이 로봇 췌십이지장절제술(RPD)을 받았고 1,623명(23.0%)이 교과서적 결과(TO)를 달성했습니다.",
+  "로봇 수술(RPD)은 개복 수술(OPD)에 비해 더 높은 TO 비율을 보였습니다(27.2% vs. 22.7%, p = 0.014).",
+  "다변수 분석에서 로봇 수술(RPD)은 TO 달성 가능성을 높였습니다(교차비(OR) 1.40, 95% 신뢰구간 1.11-1.77, p = 0.004).",
+  "교과서적 결과(TO) 달성은 생존율 향상과 연관되었습니다(위험비(HR) 0.71, 95% 신뢰구간 0.66-0.76, p < 0.001)."
+ ],
+ "last_updated": "2026-12-11",
+ "links": {
+  "doi": "10.1016/j.hpb.2026.11.004",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43167183"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-24",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "HPB (Oxford)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43167183/"
+ },
+ "summary_ko": "연구진은 국립암데이터베이스(National Cancer Database)를 통해 1기에서 2기 사이의 췌관선암(pancreatic ductal adenocarcinoma)으로 개복 췌십이지장절제술(OPD) 또는 로봇 췌십이지장절제술(RPD)을 받은 7,054명의 환자를 분석했습니다. 연구 결과 로봇 수술(RPD)은 개복 수술(OPD)에 비해 교과서적 결과(TO) 달성 확률이 40% 더 높았습니다. 이는 주로 입원 기간 단축에 기인한 것이며, 교과서적 결과(TO) 달성은 생존율 향상과 연관되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Does robotic pancreatoduodenectomy increase the chance of a textbook outcome for pancreatic cancer?",
+ "title_ko": "로봇 췌십이지장절제술이 췌장암의 교과서적 결과(Textbook Outcome) 가능성을 높이는가?",
+ "trial": null,
+ "type": "paper"
+}

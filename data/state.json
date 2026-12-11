@@ -1,29 +1,6 @@
 {
  "runs": [
   {
-   "date": "2026-10-12",
-   "llm": {
-    "attempted": 120,
-    "cache_read_tokens": 2117,
-    "errors": [],
-    "failed": 0,
-    "input_tokens": 281084,
-    "model": "gemini-3.5-flash-lite",
-    "models_used": {
-     "gemini-3.5-flash-lite": 80,
-     "gemini-3.6-flash": 7,
-     "gemini-3.7-flash": 15,
-     "gemini-3.8-flash": 18
-    },
-    "output_tokens": 97221,
-    "provider": "gemini",
-    "succeeded": 120
-   },
-   "new": 15,
-   "total": 509,
-   "updated": 0
-  },
-  {
    "date": "2026-10-13",
    "llm": {
     "attempted": 17,
@@ -1569,24 +1546,49 @@
    "new": 23,
    "total": 1762,
    "updated": 1
+  },
+  {
+   "date": "2026-12-11",
+   "llm": {
+    "attempted": 53,
+    "cache_read_tokens": 437,
+    "errors": [
+     "nct:NCT07488676: RuntimeError: gemini-3.5-flash-lite: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later / gemi",
+     "nct:NCT01174121: RuntimeError: gemini-3.5-flash-lite: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
+     "nct:NCT04281290: RuntimeError: gemini-3.5-flash-lite: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later"
+    ],
+    "failed": 3,
+    "input_tokens": 104656,
+    "model": "gemini-3.5-flash-lite",
+    "models_used": {
+     "gemini-3.5-flash-lite": 35,
+     "gemini-3.6-flash": 15
+    },
+    "output_tokens": 34202,
+    "provider": "gemini",
+    "succeeded": 50
+   },
+   "new": 26,
+   "total": 1788,
+   "updated": 2
   }
  ],
  "sources": {
   "clinicaltrials": {
-   "at": "2026-12-10T09:07:15+00:00",
-   "count": 30,
+   "at": "2026-12-11T10:43:15+00:00",
+   "count": 28,
    "error": null,
    "ok": true
   },
   "europepmc": {
-   "at": "2026-12-10T09:07:16+00:00",
-   "count": 3,
+   "at": "2026-12-11T10:43:19+00:00",
+   "count": 4,
    "error": null,
    "ok": true
   },
   "pubmed": {
-   "at": "2026-12-10T09:07:14+00:00",
-   "count": 67,
+   "at": "2026-12-11T10:43:14+00:00",
+   "count": 78,
    "error": null,
    "ok": true
   }

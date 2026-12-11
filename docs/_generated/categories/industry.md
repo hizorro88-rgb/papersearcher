@@ -16,12 +16,42 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 67건 · 최근 30일 35건
+전체 69건 · 최근 30일 37건
 
 월별 보기: [2026-12](industry/2026-12.md) · [2026-11](industry/2026-11.md) · [2026-10](industry/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43166370"></a>
+#### [췌장암 환자를 위한 자기공명영상 유도 적응형 체성 정밀 방사선 치료(SMART)의 체계적 문헌고찰 및 단일군 비율 메타분석](https://pubmed.ncbi.nlm.nih.gov/43166370/)
+<small>Stereotactic Magnetic Resonance-Guided Adaptive Radiotherapy (SMART) for Pancreatic Cancer: A Systematic Review and Single-Arm Proportional Meta-Analysis</small>
+
+`논문` `메타분석` `치료 전반` `제약사·규제` `임상시험` · 2026-11-20 · PubMed · Clin Oncol (R Coll Radiol) · 중요도 0.86
+
+비전이성 췌장암 환자를 대상으로 자기공명영상(MR) 유도 적응형 체성 정밀 방사선 치료(SMART)의 치료 효과와 위장관 안전성을 평가한 메타분석 연구입니다. 5회에 걸쳐 총 50 Gy(그레이)의 고선량을 조사한 주요 코호트에서 1년 국소 제어율(LC)은 82.0%에서 98.2% 수준으로 높게 나타났습니다. 3등급 이상의 중증 급성 위장관(GI) 독성 발생률은 메타분석 통합 추정치 기준 1.2%로 낮은 수치를 보였습니다. 다만 유도 항암화학요법 이후 치료 대상 환자가 선별되었을 가능성이 있어 향후 무작위 대조 임상시험을 통한 검증이 필요합니다.
+
+- 5회 분할 50 Gy 선량을 조사한 주요 코호트에서 1년 국소 제어율(LC)은 82.0%~98.2%를 기록했습니다.
+- 치료 관련 3등급 이상의 급성 위장관(GI) 독성 발생률은 메타분석 통합 추정치 1.2%(95% 신뢰구간: 0.4%-3.7%)로 나타났습니다.
+- 치료 과정 중 일일 온라인 적응형 계획 수립은 전체 분할 조사 횟수의 93%~100%에서 시행되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43166370/) · [DOI](https://doi.org/10.1016/j.clon.2026.104367) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43166370)</small>
+
+---
+<a id="pmid-43168331"></a>
+#### [내시경 초음파 유도하 세침 흡인 검사(EUS-FNA) 음성 췌장 종괴에서 악성 종양 예측 인자: 일본 후향적 연구](https://pubmed.ncbi.nlm.nih.gov/43168331/)
+<small>Predictors of malignancy in endoscopic ultrasound-guided fine-needle acquisition-negative pancreatic masses: a Japanese retrospective study</small>
+
+`논문` `관찰연구` `진단·조기발견` `제약사·규제` · 2026-12-08 · PubMed · Clin Endosc · 중요도 0.77
+
+본 연구는 내시경 초음파 유도하 세침 흡인 검사(EUS-FNA) 결과가 진단 불확실로 나온 췌장 병변 환자 103명을 대상으로 악성 종양 예측 인자를 후향적으로 분석했습니다. 최초 EUS-FNA 결과가 불확실했던 환자의 42.7%(44명)가 최종적으로 췌관선암(PDAC)으로 진단되었습니다. 분석 결과 혈청 탄수화물항원 19-9(CA19-9) 상승, 정상 수준의 면역글로불린 G4(IgG4), 원위부 주췌관 확장이 췌장암 위험을 높이는 독립적 인자로 확인되었습니다.
+
+- EUS-FNA 결과가 불확실했던 환자 103명 중 44명(42.7%)이 최종적으로 췌관선암(PDAC)으로 확진되었습니다.
+- 혈청 CA19-9 37 U/mL 이상, 혈청 IgG4 135 mg/dL 미만, 원위부 주췌관 확장이 독립적인 악성 위험 인자였습니다.
+- 위험 인자 개수에 따른 점수(0~3점)별 췌장암 진단 확률은 각각 15.8%, 28.3%, 63.0%, 100%였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43168331/) · [DOI](https://doi.org/10.5946/ce.2025.398) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43168331)</small>
+
+---
 <a id="pmid-43149892"></a>
 #### [절제된 췌관선암에서 선행요법 후 병리학적 반응의 예후적 가치: 체계적 문헌고찰 및 메타분석](https://pubmed.ncbi.nlm.nih.gov/43149892/)
 <small>Prognostic Value of Pathologic Response After Neoadjuvant Therapy in Resected Pancreatic Ductal Adenocarcinoma: A Systematic Review and Meta-analysis</small>

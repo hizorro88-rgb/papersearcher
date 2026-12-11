@@ -1,0 +1,61 @@
+{
+ "abstract": "<title>Abstract</title>  <p>  <bold>Background.</bold>  Higher hospital volume is associated with lower mortality after pancreatic surgery. This nationwide cohort study examined the association between hospital volume and mortality after pancreatic cancer resection in the Czech Republic.  <bold>Methods.</bold>  The Czech National Cancer Registry was linked to nationwide health insurance claims. Patients with stage I–II pancreatic cancer diagnosed in 2017–2023 who underwent resection were included. Hospitals were classified by mean annual volume using the Ministry of Health threshold of 17 qualifying pancreatic surgery admissions per year. Logistic regression estimated 90-day mortality and Cox regression estimated overall survival after resection, with adjustment for age, sex, co-morbidity, stage and neoadjuvant therapy. Hospital-clustered confidence intervals were examined in sensitivity analyses.  <bold>Results.</bold>  Of 1414 patients treated at 36 hospitals, 30 of 250 (12.0 per cent) at low-volume hospitals and 57 of 1164 (4.9 per cent) at high-volume hospitals died within 90 days (adjusted odds ratio 2.52, 95 per cent c.i. 1.55 to 4.02). Low volume was associated with worse overall survival (adjusted hazard ratio 1.29, 95 per cent c.i. 1.09 to 1.53). The association was strongest within 90 days (hazard ratio 2.48, 95 per cent c.i. 1.59 to 3.86) and smaller thereafter (hazard ratio 1.16, 95 per cent c.i. 0.96 to 1.40). Results were similar with hospital-clustered standard errors and across alternative thresholds of 12–30 admissions per year. Conclusions. Lower hospital volume was associated with higher postoperative mortality after pancreatic cancer resection, particularly within 90 days. These pre-guideline data support the rationale for centralisation under the Czech minimum-volume policy.  </p>",
+ "authors": [
+  "Štorchová R",
+  "Oliverius M",
+  "Bielčiková Z",
+  "Tichopád A",
+  "Šarkanová I",
+  "Donin G."
+ ],
+ "categories": [
+  "surgery",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-11",
+ "history": [
+  {
+   "date": "2026-12-11",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.21203/rs.3.rs-11888991/v1",
+ "importance": 0.69,
+ "key_points_ko": [
+  "총 36개 병원에서 1414명의 환자가 포함되었습니다.",
+  "90일 이내 사망률은 저수술량 병원 12.0%(250명 중 30명), 고수술량 병원 4.9%(1164명 중 57명)였습니다.",
+  "저수술량 병원은 고수술량 병원에 비해 조정된 90일 사망 오즈비(adjusted odds ratio)가 2.52였습니다.",
+  "저수술량은 더 나쁜 전체 생존기간(조정된 위험비 1.29)과 연관되었습니다."
+ ],
+ "last_updated": "2026-12-11",
+ "links": {
+  "doi": "10.21203/rs.3.rs-11888991/v1",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-10",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Research Square",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1389489"
+ },
+ "summary_ko": "이 연구는 체코공화국에서 2017년부터 2023년까지 1–2기 췌장암으로 절제술을 받은 환자 1414명을 대상으로 병원 수술 건수와 사망률의 연관성을 조사했습니다. 연간 수술 건수가 기준(17건)보다 적은 저수술량 병원과 고수술량 병원을 비교하여 90일 사망률과 전체 생존기간을 분석했습니다. 분석 결과, 저수술량 병원에서 치료받은 환자는 고수술량 병원에 비해 90일 이내 사망할 위험이 더 높았습니다. 또한 낮은 병원 수술 건수는 전반적인 전체 생존기간 단축과도 연관성을 보였습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Hospital volume and postoperative mortality after pancreatic cancer resection in the Czech Republic: a nationwide registry-linked cohort study",
+ "title_ko": "체코공화국에서의 췌장암 절제술 후 병원 수술 건수와 수술 후 사망률: 전국 등록 기반 코호트 연구",
+ "trial": null,
+ "type": "preprint"
+}

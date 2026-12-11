@@ -1,0 +1,63 @@
+{
+ "abstract": "Acute pancreatitis (AP) is the most common exocrine pancreatic disorder, with a high risk of progression to diabetes mellitus, chronic pancreatitis, and pancreatic cancer. AP is a life-threatening inflammatory condition with an annual incidence of 33.7 cases per 100,000. It is the primary cause of gastrointestinal-related hospitalisations globally. In severe cases, representing up to 20% of all AP cases, mortality may reach up to 30%. Exocrine pancreatic acinar cells (PACs) become the origin of AP when damaged by excess alcohol metabolites or bile acid reflux into the pancreatic duct caused by gallstone obstruction in the biliary ducts. The initiation mechanisms of AP are closely linked to abnormal Ca2+ signalling in PACs, driven by Ca2+ release from internal stores triggered by alcohol metabolites or bile acids. This is followed by excessive Ca2+ entry, mainly through Orai1/Ca2+ release-activated Ca2+ (CRAC) channels at the plasma membrane. The primary causes of AP are high alcohol consumption and biliary gallstone disease, which together are responsible for up to 80% of cases. Other contributors include the toxic effects of certain drugs, obesity, hypercalcemia, and genetic factors. Recently, investigations of rare genetic disorders of calcium signalling and autophagy have suggested specific mechanisms implicated in AP pathogenesis that may be worth exploring. Recently reported contributors to acute pancreatitis include gain-of-function mutations in the intracellular ryanodine receptor type 1 (RYR1) Ca2+ release channels, which result in Ca2+ leakage into the cytosol. The resulting cytosolic Ca2+ overload can cause mitochondrial failure that affects ATP production, premature activation of pancreatic proteases such as trypsin, disruption of autophagy, necrosis, and autodigestion of the pancreatic tissue and surrounding organs. This cascade can lead to systemic inflammation and, in severe instances, multiple organ failure. Other recently identified contributors include recessive mutations in the key autophagy gene EPG5, which also affect key and partly overlapping processes. Moreover, SARS-CoV-2 infection may provide a non-genetic model of AP pathogenesis, potentially offering further therapeutic targets. This review highlights recent progress in identifying potential molecular therapeutic targets from research on rare genetic and infectious diseases.",
+ "authors": [
+  "Gerasimenko JV",
+  "Coughlan A",
+  "Sun Z",
+  "Dafsari HS",
+  "Fanto M",
+  "Jungbluth H",
+  "Gerasimenko OV"
+ ],
+ "categories": [
+  "basic",
+  "treatment",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-11",
+ "history": [
+  {
+   "date": "2026-12-11",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43163417",
+ "importance": 0.68,
+ "key_points_ko": [
+  "급성 췌장염의 연간 발생률은 10만 명당 33.7명이며, 중증 사례(전체의 20%)의 사망률은 최대 30%에 달합니다.",
+  "과도한 음주와 담석 질환이 급성 췌장염 원인의 최대 80%를 차지합니다.",
+  "RYR1 칼슘 채널의 기능 획득 변이와 EPG5 자가포식 유전자 변이 등이 세포 손상과 염증 폭포 반응을 일으키는 주요 기전으로 확인되었습니다."
+ ],
+ "last_updated": "2026-12-11",
+ "links": {
+  "doi": "10.3389/fphys.2026.1965032",
+  "nct": [],
+  "pmcid": "PMC13848932",
+  "pmid": "43163417"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-11-25",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Physiol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43163417/"
+ },
+ "summary_ko": "본 종설 논문은 급성 췌장염(AP)의 발병 기전과 새로운 치료 표적을 발굴하기 위한 최신 연구 동향을 다룹니다. 급성 췌장염은 연간 10만 명당 33.7명이 발생하는 질환이며, 중증 환자의 경우 사망률이 최대 30%에 이릅니다. 연구자들은 세포 내 이상 칼슘(Ca2+) 신호전달과 자가포식(autophagy) 장애를 핵심 발병 기전으로 설명합니다. 희귀 유전 질환 및 감염병 연구를 통해 RYR1 및 EPG5 유전자 변이 등 새로운 분자 치료 표적이 제시되고 있습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Investigating novel approaches to discover therapeutic targets for acute pancreatitis",
+ "title_ko": "급성 췌장염의 치료 표적 발굴을 위한 새로운 접근법 탐구",
+ "trial": null,
+ "type": "paper"
+}

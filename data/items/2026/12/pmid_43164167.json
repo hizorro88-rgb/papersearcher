@@ -1,0 +1,60 @@
+{
+ "abstract": "INTRODUCTION: Chronic pancreatitis is a fibroinflammatory disease leading to persistent pancreatic injury and impaired function. The incidence in neighboring countries is approximately 10 per 100000 person years. The study aimed to assess incidence, age, sex, etiology and risk factors, complications, treatment and survival of patients with chronic pancreatitis and the proportion without prior acute pancreatitis.\nMATERIAL AND METHODS: This retrospective cohort study included patients identified from electronic medical records at Landspítali University hospital using ICD-10 codes K86.0 and K86.1 for the years 2016-2024. Diagnoses were established using M-ANNHEIM criteria.\nRESULTS: 36 patients were diagnosed with chronic pancreatitis (CP). The mean annual incidence was 1.8 per 100000 inhabitants in the greater metropolitan area of Reykjavík. The median age was 61 years, 69% were male. Alcohol was the most common etiology (72%). A history of acute pancreatitis was present in 28 (78%), 24 (67%) had recurrent episodes. Notably, 8 patients (22%) were diagnosed without a prior history of acute pancreatitis. Upper abdominal pain occurred in 29 (81%). A pseudocyst was diagnosed in 25 patients (69%), 8 patients (22%) developed diabetes mellitus, 13 (36%) exocrine pancreatic insufficiency and 2 (6%) pancreatic cancer. Pancreatic enzyme therapy was used in 20 patients (56%) and 16 (44%) underwent endoscopic intervention. Ten patients (28%) died, 60% related to chronic pancreatitis and 5-year survival was 67%.\nCONCLUSION: Chronic pancreatitis incidence in the Greater Reykjavik Area appears lower than in neighboring countries. Approximately one third of patients with chronic pancreatitis died within 5 years, with most deaths associated with the pancreatic disease.",
+ "authors": [
+  "Johannsdottir AT",
+  "Baldursdottir MB",
+  "Konradsson M",
+  "Bjornsson ES"
+ ],
+ "categories": [
+  "treatment",
+  "diagnosis",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-11",
+ "history": [
+  {
+   "date": "2026-12-11",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43164167",
+ "importance": 0.67,
+ "key_points_ko": [
+  "만성 췌장염의 연간 평균 발병률은 인구 10만 명당 1.8명이었으며, 환자의 중앙 연령은 61세, 남성이 69%를 차지했습니다.",
+  "합병증으로는 췌장 가성낭종(Pseudocyst) 69%, 외분비 췌장 기능부전(Exocrine pancreatic insufficiency) 36%, 당뇨병(Diabetes mellitus) 22%, 췌장암(Pancreatic cancer) 6%가 발생했습니다.",
+  "환자의 56%가 췌장 효소 치료(Pancreatic enzyme therapy)를 받았고 44%가 내시경 시술(Endoscopic intervention)을 받았으며, 5년 생존율은 67%였습니다."
+ ],
+ "last_updated": "2026-12-11",
+ "links": {
+  "doi": "10.17992/lbl.2026.12.924",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43164167"
+ },
+ "pub_types": [
+  "English Abstract",
+  "Journal Article"
+ ],
+ "published_at": "2026-01-01",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Laeknabladid",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43164167/"
+ },
+ "summary_ko": "2016년부터 2024년까지 아이슬란드 레이캬비크 대도시 지역에서 만성 췌장염(Chronic Pancreatitis) 환자 36명을 대상으로 시행된 후향적 코호트 연구(Retrospective cohort study)입니다. 해당 지역의 만성 췌장염 연간 평균 발병률은 인구 10만 명당 1.8명으로 이웃 국가들에 비해 낮게 나타났습니다. 환자의 72%에서 음주가 가장 흔한 원인이었으며, 22%는 이전 급성 췌장염(Acute Pancreatitis) 병력 없이 만성 췌장염으로 진단되었습니다. 전체 환자의 5년 생존율은 67%였습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "[Chronic pancreatitis in the greater Reykjavík area: Incidence, etiology, complications and treatment]",
+ "title_ko": "레이캬비크 대도시 지역의 만성 췌장염: 발병률, 원인, 합병증 및 치료",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,60 @@
+{
+ "abstract": "Extracellular vesicle (EV)-mediated communication in pancreatic ductal adenocarcinoma (PDAC) occurs between tumor cells and their microenvironmental components. Tumor-derived EVs can promote fibroblast activation, extracellular matrix remodeling, immune suppression, epithelial-mesenchymal plasticity, angiogenesis, metastatic niche formation, and therapeutic resistance. Conversely, stromal EVs can alter tumor cell metabolism, survival, invasion, and chemotherapy response. Recent findings suggest that EV-mediated transfer can extend beyond regulatory RNA to include functional oncogenic proteins, including KRASG12D, enabling non cell autonomous remodeling of the PDAC microenvironment. In this review, we discuss current knowledge on the role of EVs in PDAC, focusing on tumor-stroma interaction and immune modulation. We describe the potential of EVs as biomarkers and therapeutics in PDAC.",
+ "authors": [
+  "Peetani LG",
+  "Machavarapu D",
+  "Basha R",
+  "Srilatha M",
+  "Nagaraju GP"
+ ],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-11",
+ "history": [
+  {
+   "date": "2026-12-11",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43166588",
+ "importance": 0.72,
+ "key_points_ko": [
+  "종양 유래 세포외 소포체(EV)는 췌장암 미세환경을 재구성하고 면역 억제 및 항암제 저항성을 유도합니다.",
+  "세포외 소포체를 통해 조절 RNA뿐만 아니라 KRAS G12D 변이 단백질과 같은 발암 단백질이 주변 세포로 전달될 수 있습니다.",
+  "세포외 소포체는 췌장암 진단을 위한 바이오마커 및 새로운 치료 표적으로서 연구되고 있습니다."
+ ],
+ "last_updated": "2026-12-11",
+ "links": {
+  "doi": "10.1016/j.drudis.2026.104875",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43166588"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-10",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Drug Discov Today",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43166588/"
+ },
+ "summary_ko": "본 종설 논문은 췌장관선암(PDAC)에서 종양 세포와 주변 미세환경 간의 세포외 소포체(EV) 매개 상호작용을 다룹니다. 종양 유래 세포외 소포체는 섬유아세포 활성화, 면역 억제, 전이 형성 및 항암제 저항성을 촉진합니다. 또한 세포외 소포체를 통한 KRAS G12D 변이 단백질 전달 등 췌장암 미세환경의 비세포 자율적 재구성이 보고되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Extracellular vesicles in pancreatic ductal adenocarcinoma and therapeutic challenges",
+ "title_ko": "췌장관선암종에서 세포외 소포체의 역할과 치료적 과제",
+ "trial": null,
+ "type": "paper"
+}

@@ -18,9 +18,9 @@
  "id": "nct:NCT07981298",
  "importance": 0.72,
  "key_points_ko": [
-  "c-Met 표적 PET/CT를 통해 췌장암을 포함한 여러 암종에서 종양 검출 및 전이 범위 확인 성능을 평가합니다.",
-  "참여자는 1주일 이내에 표준 영상 검사와 c-Met 표적 PET/CT 검사를 각각 1회씩 진행합니다.",
-  "목표 등록 환자 수는 총 150명이며, 조기 1상(Early Phase 1) 진단 연구입니다."
+  "목표 연구 대상자는 폐암, 위암, 대장암, 유방암, 췌장암, 난소암, 골육종이 의심되거나 진단된 성인 150명입니다.",
+  "참가자는 c-Met 표적 PET/CT 스캔과 표준 암 영상 스캔을 일주일 내에 두 번 받습니다.",
+  "연구의 주요 목적은 c-Met 표적 영상이 종양을 식별하고 암의 전립 정도를 보여주는 능력을 평가하는 것입니다."
  ],
  "last_updated": "2026-12-10",
  "links": {
@@ -45,8 +45,8 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT07981298"
  },
- "summary_ko": "This study will evaluate the safety of c-Met-targeted PET/CT imaging and how well it detects cancer. c-Met is a protein found on the surface of some cancer cells.",
- "summary_source": "excerpt",
+ "summary_ko": "이 연구는 c-Met 표적 양전자 방출 단층촬영(PET/CT) 영상의 안전성과 암 검출 능력을 평가합니다. 폐암, 위암, 대장암, 유방암, 췌장암, 난소암, 골육종이 의심되거나 새로 진단된 성인 환자 150명을 대상으로 합니다. 참가자는 일주일 이내에 c-Met 표적 스캔과 표준 암 영상 스캔을 포함하여 두 번의 PET/CT 스캔을 받습니다. 연구팀은 부작용을 모니터링하고 두 스캔 결과를 조직 검사 또는 수술 결과와 비교합니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "A Clinical Study of a c-Met-Targeted PET Tracer for the Evaluation of Malignant Tumors",
  "title_ko": "악성 종양 평가를 위한 c-Met 표적 PET 추적자의 임상 연구",
@@ -61,7 +61,7 @@
    "Ovarian Cancer"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n* 만 18세 이상 성인\n* 췌장암, 폐암, 위암, 대장암, 유방암, 난소암, 골육종에 대해 이전 영상 검사에서 강력히 의심되거나 새로 확진된 환자\n* CT, MRI, 핵의학 영상, 초음파 중 최소 2가지 이상의 영상 검사 결과가 있는 환자\n* 연구 검사에 협조하고 검사를 완료할 수 있는 환자\n* 연구 설명을 이해하고 서면 동의를 제공한 환자\n\n제외 기준:\n* 현재 평가 중인 암 외에 다른 악성 종양의 병력이 있는 환자\n* 검사 절차를 이해하지 못하거나 검사에 협조하기 어려운 환자",
+  "eligibility_ko": "선정 기준:\n- 18세 이상의 성인으로 폐암, 위암, 대장암, 유방암, 췌장암, 골육종, 난소암에 대한 초기 평가를 받는 환자\n- 암이 이전 영상에서 강하게 의심되거나 이미 확진된 경우\n- CT, MRI, 핵의학 영상, 초음파 등 최소 2가지 이상의 다른 영상 검사 결과가 있는 경우\n- 연구 검사에 협조하고 완료할 수 있는 경우\n- 연구를 이해하고 서면 동의서에 자발적으로 참여하는 경우\n\n제외 기준:\n- 평가 대상 암 외에 다른 악성 종양 병력이 있는 경우\n- 검사 절차를 이해하지 못하거나 검사에 협조할 수 없는 경우",
   "eligibility_text": "Inclusion Criteria:\n\n* Adults aged 18 years or older undergoing initial evaluation for lung cancer, gastric cancer, colon cancer, breast cancer, pancreatic cancer, osteosarcoma, or ovarian cancer. The cancer must be either strongly suspected on prior imaging or already confirmed.\n* Results available from at least two other imaging modalities, such as CT, MRI, nuclear medicine imaging, or ultrasound.\n* Able to cooperate with and complete the study examinations.\n* Able to understand the study and willing to participate, with written informed consent.\n\nExclusion Criteria:\n\n* History of a malignancy other than the cancer under evaluation.\n* Unable to understand the examination procedures or cooperate with the examinations.",
   "enrollment": 150,
   "has_results": false,
@@ -77,15 +77,17 @@
    "biomarkers_excluded": [],
    "biomarkers_required": [],
    "ecog_max": null,
-   "key_exclusions_ko": [],
+   "key_exclusions_ko": [
+    "평가 대상 암 외의 다른 악성 종양 병력이 있는 경우"
+   ],
    "max_prior_lines": null,
    "measurable_required": null,
    "min_prior_lines": null,
-   "notes_ko": "",
+   "notes_ko": "췌장암을 포함한 여러 고형암이 의심되거나 새로 진단된 성인 환자 대상 진단용 PET/CT 임상시험",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [],
-   "source": "rules"
+   "source": "llm"
   },
   "max_age": null,
   "min_age": "18 Years",

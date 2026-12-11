@@ -1,0 +1,62 @@
+{
+ "abstract": "BACKGROUND: Indocyanine green (ICG) fluorescence imaging, which visualizes the biliary tract and blood vessels, is a valuable intraoperative tool during laparoscopic duodenum-preserving pancreatic head resection (LDPPHR).This study aimed to evaluate the clinical application value of fluorescence laparoscopy-assisted duodenum-preserving pancreatic head resection (FLDPPHR) for benign pancreatic head tumors at our institution.\nMETHODS: The data of patients who underwent LDPPHR from January 2020 to December 2025 were retrospectively collected. Patients using fluorescence laparoscopy were assigned to the fluorescence laparoscopy group (ICG group), while those using conventional laparoscopy were assigned to the traditional group (non-ICG group). Baseline and perioperative data were compared and analyzed between the two groups.\nRESULTS: A total of 34 patients were included in the analysis, with 18 patients in the ICG group and 16 patients in the non-ICG group. There were no statistically significant differences between the two groups in terms of preoperative examinations and other baseline indicators. The ICG group had lower operation time, a lower incidence of postoperative bile leakage, and a shorter postoperative hospital stay compared to the non-ICG group.\nCONCLUSION: Indocyanine green fluorescence imaging enables real-time visualization of the common bile duct, which helps reduce bile duct injury and the incidence of postoperative bile leakage. It also clearly delineates the pancreaticoduodenal arterial arcade, minimizing injury to the mesenteric vessels of the duodenum and reducing intraoperative blood loss. This technique has good clinical application value and is worthy of widespread adoption.",
+ "authors": [
+  "Shen Z",
+  "Xi S",
+  "Jiang B",
+  "Chen Z",
+  "Jiang Y",
+  "Wang X"
+ ],
+ "categories": [
+  "surgery",
+  "treatment",
+  "diagnosis",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-11",
+ "history": [
+  {
+   "date": "2026-12-11",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43161821",
+ "importance": 0.65,
+ "key_points_ko": [
+  "총 34명의 양성 췌두부 종양 환자 중 ICG 형광 복강경군 18명과 기존 복강경군 16명을 비교했습니다.",
+  "ICG 형광 복강경 사용군은 기존 복강경군에 비해 수술 시간이 짧고 수술 후 담즙 누출 발생률이 낮았습니다.",
+  "ICG 형광 복강경 사용군은 기존 복강경군보다 수술 후 입원 기간이 더 짧았습니다."
+ ],
+ "last_updated": "2026-12-11",
+ "links": {
+  "doi": "10.1186/s12893-026-04208-0",
+  "nct": [],
+  "pmcid": "PMC13849601",
+  "pmid": "43161821"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-09-21",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "BMC Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43161821/"
+ },
+ "summary_ko": "2020년 1월부터 2025년 12월까지 양성 췌장두부 종양으로 복강경 췌두부 보존 췌장절제술(LDPPHR)을 받은 환자 34명의 데이터를 회고적으로 비교했습니다. 인도시아닌 그린(ICG) 형광 복강경을 적용한 그룹(18명)과 기존 복강경 그룹(16명)의 수술 결과를 분석했습니다. 연구 결과 ICG 형광 복강경을 사용한 그룹은 수술 시간이 줄어들고 수술 후 담즙 누출 발생률이 낮았으며 수술 후 입원 기간도 단축되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Application of intraoperative vascular and biliary tract imaging in laparoscopic duodenum-preserving pancreatic head resection",
+ "title_ko": "복강경 췌두부 보존 췌장절제술 시 수술 중 혈관 및 담도 형광 영상의 임상적 적용 평가",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,63 @@
+{
+ "abstract": "OBJECTIVE: To examine the association between preoperative systemic immune-inflammation index (SII) and textbook outcome (TO) after distal pancreatectomy for pancreatic ductal adenocarcinoma (PDAC) and to secondarily evaluate the continuous associations of neutrophil-to-lymphocyte ratio (NLR), lymphocyte-to-monocyte ratio (LMR), and platelet-to-lymphocyte ratio (PLR) with TO.\nMETHODS: We retrospectively analyzed 179 patients undergoing distal pancreatectomy for PDAC (February 2017-July 2024). The study-specific TO required the absence of 30-day unplanned readmission, Clavien-Dindo grade ≥III complications, grade B/C postoperative pancreatic fistula, postpancreatectomy hemorrhage, and in-hospital death. SII was analyzed as a continuous exposure per 100 units in logistic regression adjusted for age, CA19-9, tumor size, and operative time. NLR, LMR, and PLR were secondarily evaluated as continuous variables using the same adjustment set. Restricted cubic spline, component, alternative-outcome, and blood-count sensitivity analyses were performed.\nRESULTS: TO was achieved in 101/179 patients (56.4%). Higher SII was associated with lower odds of achieving TO after adjustment (OR per 100 units, 0.899; 95% CI, 0.812-0.977; P = 0.022). NLR, LMR, and PLR were not significantly associated with TO in adjusted models. Median SII was 392.5 (IQR, 281.6-507.1) in the TO group and 415.4 (267.3-649.7) in the non-TO group (Mann-Whitney P = 0.250). Restricted cubic spline analysis found no clear departure from linearity (P = 0.227). The association weakened after exclusion of the highest 1% of SII values (P = 0.079) and in some blood-count sensitivity analyses. The BH-FDR-adjusted P value for SII across the four index comparisons was 0.088.\nCONCLUSION: Higher preoperative SII was inversely associated with achieving a study-specific composite outcome, whereas no statistically significant associations were observed for NLR, LMR, or PLR. The findings are exploratory and require external validation.",
+ "authors": [
+  "Chen J",
+  "Qiu C",
+  "Jiang Y",
+  "Mao Y",
+  "Gao G",
+  "Hua Y",
+  "Xia T"
+ ],
+ "categories": [
+  "surgery",
+  "treatment"
+ ],
+ "entities": [
+  "distal-pancreatectomy"
+ ],
+ "evidence": "observational",
+ "first_seen": "2026-12-11",
+ "history": [
+  {
+   "date": "2026-12-11",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43163086",
+ "importance": 0.77,
+ "key_points_ko": [
+  "원위부 췌장절제술을 받은 췌장암 환자 179명 중 56.4%(101명)가 교과서적 수술 결과(TO)를 달성했습니다.",
+  "수술 전 전신 면역-염증 지수(SII)가 100단위 증가할 때마다 교과서적 결과를 달성할 확률이 유의하게 낮아졌습니다(조정 오즈비 0.899, 95% 신뢰구간 0.812-0.977, P=0.022).",
+  "함께 평가된 NLR, LMR, PLR 수치는 조정 모델에서 교과서적 결과와 통계적으로 유의한 연관성을 나타내지 않았습니다."
+ ],
+ "last_updated": "2026-12-11",
+ "links": {
+  "doi": "10.2147/CMAR.S646904",
+  "nct": [],
+  "pmcid": "PMC13848926",
+  "pmid": "43163086"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-04",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Manag Res",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43163086/"
+ },
+ "summary_ko": "췌장관선암(PDAC)으로 원위부 췌장절제술(distal pancreatectomy)을 받은 환자 179명을 대상으로 수술 전 전신 면역-염증 지수(SII)와 교과서적 결과(TO) 달성 여부의 연관성을 분석했습니다. 전체 환자의 56.4%인 101명이 재입원이나 중증 합병증이 없는 교과서적 수술 결과를 달성했습니다. 분석 결과 수술 전 SII 수치가 높을수록 교과서적 결과를 달성할 가능성이 유의하게 낮았습니다(100단위 증가당 오즈비[OR] 0.899). 반면 호중구-림프구 비율(NLR), 림프구-단구 비율(LMR), 혈소판-림프구 비율(PLR)은 교과서적 결과와 유의한 연관성을 보이지 않았습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Association of Preoperative Systemic Immune-Inflammation Index with Textbook Outcome After Distal Pancreatectomy for Pancreatic Ductal Adenocarcinoma: A Retrospective Study",
+ "title_ko": "췌장관선암(PDAC)의 원위부 췌장절제술 후 수술 전 전신 면역-염증 지수(SII)와 교과서적 결과(TO)의 연관성: 후향적 연구",
+ "trial": null,
+ "type": "paper"
+}
