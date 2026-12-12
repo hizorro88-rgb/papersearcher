@@ -33,8 +33,38 @@ search:
 | [췌장암 및 비소세포폐암 환자에서 TNG462 병용 투여의 안전성, 내인성, 약동학 및 유효성을 평가하기 위한 임상시험](../trials/NCT06922591.md) | 1상/2상 | 모집 중 | - |
 | [특정 RAS 변이가 있는 진행성 고형암 환자를 대상으로 한 RMC-6236 연구](../trials/NCT05379985.md) | 1상/2상 | 모집 중 | - |
 
-## 타임라인 (20)
+## 타임라인 (22)
 
+<a id="doi-10.64898-2026.12.09.772646"></a>
+#### [BET 및 MNK 억제제 병용을 통한 췌장암 내 Myc 표적화 효과](https://europepmc.org/article/PPR/PPR1391009)
+<small>Effective targeting of Myc in pancreatic cancer with the combination of BET and MNK inhibitors</small>
+
+`프리프린트` `전임상` `기초연구` `신약·치료제` · 2026-12-11 · Europe PMC (preprint) · bioRxiv · 중요도 0.56
+
+본 연구는 췌관선암(PDAC)에서 BET 억제제와 MNK 억제제를 함께 사용하여 Myc 암유전자를 효과적으로 억제하는 기전을 밝힌 전임상 연구입니다. BET 억제제 단독 투여 시 보상 기전으로 인해 Myc 단백질 수준이 유지되는 한계가 있었으나, Mnk2-eIF4E 축을 추가로 억제하면 Myc 번역이 줄어들어 세포사멸(apoptosis)이 유도되었습니다. KPC 마우스 모델 및 pan-RAS 억제제인 daraxonrasib(다락소나십) 내성 췌관선암 모델에서 두 억제제의 병용 투여 효능이 확인되었습니다.
+
+- Mnk2 결핍은 Myc mRNA 번역을 억제하여 BET 억제제에 대한 민감도를 높이고 암세포 사멸을 유도했습니다.
+- BET 억제제와 MNK 억제제의 병용 투여는 KPC 마우스 모델에서 Myc 수준을 낮추고 세포사멸을 유발했습니다.
+- pan-RAS 억제제인 daraxonrasib(다락소나십)에 획득 내성을 보이는 췌관선암 모델에서도 병용 치료의 효과가 입증되었습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1391009) · [DOI](https://doi.org/10.64898/2026.12.09.772646) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.09.772646)</small>
+
+---
+<a id="pmid-43171787"></a>
+#### [췌장암에서의 RAS 표적 치료: 빠르게 발전하는 분야](https://pubmed.ncbi.nlm.nih.gov/43171787/)
+<small>RAS-targeted therapies in pancreatic cancer, a rapidly evolving field</small>
+
+`논문` `종설` `신약·치료제` `치료 전반` · 2026-12-06 · PubMed · Eur J Cancer · 중요도 0.72
+
+췌관선암(PDAC)의 90% 이상에서 KRAS 돌연변이가 발견되며, 최근 다양한 RAS 억제제가 빠르게 개발되고 있습니다. daraxonrasib(다락소나십)을 비롯한 pan-RAS 및 KRAS G12D 표적 치료제들이 고무적인 종양 반응률을 보이고 있습니다. 특히 daraxonrasib은 무작위 3상 임상시험(RASolute-302)에서 표준 항암화학요법 대비 유의한 생존율 혜택을 보여 이전 치료를 받은 전이성 췌관선암을 대상으로 미국 FDA 승인을 받았습니다. 현재 항암화학요법이나 PRMT5 억제제와의 병용 치료 및 수술 전후 요법이 활발히 연구되고 있으나, 빠르게 발생하는 치료 내성 극복이 중요한 과제로 남아 있습니다.
+
+- 췌관선암의 90% 이상에서 KRAS 변이가 나타나며, pan-RAS 및 KRAS G12D 표적 억제제들이 활발히 개발되고 있습니다.
+- daraxonrasib(다락소나십)은 3상 임상(RASolute-302)에서 항암화학요법 대비 생존 이점을 입증하여 이전에 치료받은 전이성 췌관선암에 대해 FDA 승인을 받았습니다.
+- 30개 이상의 약제와 최소 8개의 3상 임상시험이 진행 중이며, 내성 극복을 위한 병용요법 연구가 집중되고 있습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43171787/) · [DOI](https://doi.org/10.1016/j.ejca.2026.118225) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43171787)</small>
+
+---
 <a id="pmid-43142417"></a>
 #### [췌장암의 신흥 RNA 치료법: 기전적 통찰에서 임상적용까지](https://pubmed.ncbi.nlm.nih.gov/43142417/)
 <small>Emerging RNA therapeutics in pancreatic cancer: from mechanistic insights to clinical applications</small>

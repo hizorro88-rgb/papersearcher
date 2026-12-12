@@ -1,0 +1,65 @@
+{
+ "abstract": "TP53 mutations are prevalent in pancreatic ductal adenocarcinoma (PDAC), yet their prognostic significance remains controversial. We evaluated the impact of different mutation subtypes on the overall (OS) and disease-free survival (DFS) in resected PDAC. Next-generation sequencing of the TP53 coding regions was performed on 241 PDACs, including 192 resected tumors with available survival follow-up. Of these, 81 received adjuvant gemcitabine. TP53 mutations were classified based on pathogenicity, oncogenicity, structural and functional effects, dominant-negative/loss-of-function status, and hotspot location. TP53 mutations were identified in 62.7% of the total cohort. Across all classification systems, no significant OS or DFS differences emerged between mutation carriers and wild-type (WT) patients, either in the entire resected cohort or in the gemcitabine-treated subgroup. However, biologically relevant associations were identified: mutations in TP53 and BRCA1/BRCA2/PALB2 genes rarely co-occurred (p = 0.019). Mutant TP53 tumors were associated with older age than WT in all classifications except dominant-negative effect/loss of function, with no differences between mutation types. High-grade PDAC was enriched for TP53 missense, gain of function and hotspot mutations compared with low/intermediate-grade PDAC. R175H was associated with worse OS than WT (p = 0.020), while R248 mutations were associated with longer OS than other mutations (p = 0.048). Different TP53 mutation subtypes show limited prognostic utility in resected PDAC, suggesting that the clinical significance of individual TP53 alterations may warrant further study.",
+ "authors": [
+  "Emelyanova M",
+  "Ikonnikova A",
+  "Pudova E",
+  "Krasnov G",
+  "Kudashkin N",
+  "Abramov I",
+  "Fedoseeva E",
+  "Mikhailovich V"
+ ],
+ "categories": [
+  "basic",
+  "surgery",
+  "treatment",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43176052",
+ "importance": 0.72,
+ "key_points_ko": [
+  "분석 대상 췌장관선암 환자 중 62.7%에서 TP53 유전자 변이가 발견되었습니다.",
+  "전체 변이 유무는 전체 생존기간(OS)이나 무질병 생존기간(DFS)에 유의미한 차이를 보이지 않았습니다.",
+  "특정 변이 위치인 R175H 변이는 야생형 대비 전체 생존기간이 유의하게 짧았습니다(p = 0.020).",
+  "R248 변이는 다른 TP53 변이에 비해 전체 생존기간이 유의하게 길었습니다(p = 0.048)."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": "10.3390/ijms272310615",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43176052"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-24",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Int J Mol Sci",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43176052/"
+ },
+ "summary_ko": "수술적 절제를 받은 췌장관선암(PDAC) 환자의 조직을 대상으로 TP53 유전자 변이 하위 유형과 생존율의 연관성을 분석한 연구입니다. 전체 변이 환자와 야생형(WT) 환자 간에는 전체 생존기간(OS) 및 무질병 생존기간(DFS)에서 유의미한 차이가 관찰되지 않았습니다. 하지만 세부 유전자 위치에 따른 차이가 확인되어 R175H 변이는 생존율이 더 낮았고 R248 변이는 상대적으로 생존기간이 길었습니다. 연구진은 TP53 변이 하위 유형이 췌장암 예후 예측에 미치는 영향은 제한적이지만 특정 변이 위치에 대한 추가 연구가 필요하다고 제시했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Comprehensive Analysis of TP53 Mutation Subtypes and Survival Outcomes in Resected Pancreatic Ductal Adenocarcinoma",
+ "title_ko": "절제 수술을 받은 췌장관선암 환자에서 TP53 변이 하위 유형과 생존 결과의 종합 분석",
+ "trial": null,
+ "type": "paper"
+}

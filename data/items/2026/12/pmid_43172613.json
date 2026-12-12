@@ -1,0 +1,62 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) features a desmoplastic, stiff extracellular matrix promoting tumor progression and therapeutic resistance. However, how matrix stiffness is transduced into immunosuppressive signaling remains elusive. Here, the role of the mechanosensor Piezo1 in coupling matrix stiffness to stromal immune evasion is investigated. Clinically, elevated Piezo1 expression correlated with hard-matrix PDAC and predicted poor prognosis. Using stiffness-tunable hydrogels and in vivo models, it is demonstrated that high matrix stiffness promotes integrin β1-actomyosin-dependent Piezo1 activation, accelerating tumor kinetics and fostering an immunosuppressive microenvironment with exhausted CD8+ T cells. Notably, Piezo1 expression alone was insufficient to activate downstream signaling under low-stiffness conditions. Mechanistically, integrated cytokine array and assay for transposase-accessible chromatin with sequencing analyses revealed that Piezo1 triggers the nuclear translocation of Yes-associated protein (YAP). YAP cooperates with TEA domain transcription factor 4 (TEAD4) to transactivate interleukin-1β (IL1B). Tumor-derived IL-1β polarized fibroblasts toward an inflammatory cancer-associated fibroblast phenotype, orchestrating immune evasion via IL-6. Pharmacological Piezo1 inhibition with GsMTx4 enhanced antitumor activity, with greater efficacy when combined with anti-PD-1 therapy. Thus, targeting this Piezo1-YAP-IL-1β \"mechanical checkpoint\" may sensitize PDAC to immunotherapy.",
+ "authors": [
+  "Wang Z",
+  "Ding X",
+  "Hou J",
+  "Cai C",
+  "Wang S",
+  "Li B",
+  "Xu Y",
+  "Yang D"
+ ],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43172613",
+ "importance": 0.61,
+ "key_points_ko": [
+  "Piezo1의 높은 발현은 딱딱한 기질 형태의 췌장암 및 불량한 예후와 연관성을 보였습니다.",
+  "Piezo1 활성화는 YAP-TEAD4 복합체를 통해 IL-1β 분비를 촉진하고 섬유아세포 중심의 면역 회피 환경을 형성했습니다.",
+  "Piezo1 약물 억제제 GsMTx4와 항-PD-1 면역항암제 병용 시 병용 치료 효과가 향상되었습니다."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": "10.1016/j.canlet.2026.219036",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43172613"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-11",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Lett",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43172613/"
+ },
+ "summary_ko": "본 연구는 기계자극 수용체인 Piezo1이 췌장암의 딱딱한 세포외 기질 강도를 감지하여 면역 억제 환경을 유도하는 기전을 규명했습니다. 높은 기질 강도로 활성화된 Piezo1은 YAP 단백질의 핵 이동을 유발하여 인터루킨-1β(IL-1β) 발현을 촉진했습니다. 분비된 IL-1β는 암 관련 섬유아세포를 변형시켜 CD8+ T세포 고갈을 초래하는 면역 회피 환경을 조성했습니다. 동물 실험 결과, Piezo1 억제제인 GsMTx4와 항-PD-1 항체를 병용 투여했을 때 우수한 항암 효과를 확인했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Piezo1 transduces matrix stiffness to drive fibroblast-mediated immune evasion in pancreatic cancer via IL-1β signaling",
+ "title_ko": "Piezo1의 기질 강도 감지를 통한 IL-1β 신호전달 및 췌장암 면역 회피 유도 기전 연구",
+ "trial": null,
+ "type": "paper"
+}

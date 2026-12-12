@@ -31,11 +31,11 @@
   "AHNAK, LDHA, RSL1D1으로 구성된 3개 유전자 조합이 환자 예후 예측 모델로 구축되었습니다.",
   "췌장암 세포주(PANC-1, MIA PaCa-2)에서 AHNAK 억제 시 증식·이주·침윤이 억제되고 중성지방 및 콜레스테롤 수준이 감소했습니다."
  ],
- "last_updated": "2026-12-11",
+ "last_updated": "2026-12-12",
  "links": {
   "doi": "10.1096/fj.202603868R",
   "nct": [],
-  "pmcid": null,
+  "pmcid": "PMC13854851",
   "pmid": "43165240"
  },
  "pub_types": [

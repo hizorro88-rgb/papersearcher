@@ -1,0 +1,58 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) vaccine trials require a clear distinction between biological activity and clinical benefit. This critical narrative review integrates selected vaccine studies with established immune-assay, biomarker, and trial-design methods to propose a PDAC-focused planning framework. Five complementary evidentiary claims are distinguished: strategy deliverability, antigen-specific immune induction, tumor engagement, molecular disease modulation, and clinical benefit. The framework separates assignment before vaccine preparation from randomization after product readiness, aligns clinical and biological assessment times, and specifies participant denominators and missing-data handling. PDAC-specific applications address preparation alongside adjuvant chemotherapy, early recurrence, tissue availability, antigen selection, and interpretation of carbohydrate antigen 19-9 and circulating tumor DNA. Historical and contemporary trials illustrate why immune activity cannot substitute for a randomized clinical effect. A trial summary, schematic, design tables, and sixteen-item checklist translate existing principles into prospective decisions. The contribution is their integration around PDAC vaccine development questions, not new estimand methodology or validated surrogate endpoints. The proposed framework requires independent evaluation and does not establish vaccine efficacy.",
+ "authors": [
+  "Singh S",
+  "Singh N"
+ ],
+ "categories": [
+  "trial",
+  "drug",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43173816",
+ "importance": 0.68,
+ "key_points_ko": [
+  "췌장암 백신 평가를 위해 전달 가능성, 면역 유도, 종양 결합, 분자 조절, 임상적 이득 등 5가지 단계의 평가 기준을 제시했습니다.",
+  "백신 제조 지연 및 조기 재발 문제를 고려하여 백신 준비 완료 후 무작위 배정을 진행하는 임상 설계 분리를 제안했습니다.",
+  "면역 반응의 유도만으로는 환자의 생존율 개선 등 실제 무작위 배정 임상 효과를 대체할 수 없음을 지적했습니다."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": "10.3390/cancers18233766",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43173816"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-11-25",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancers (Basel)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43173816/"
+ },
+ "summary_ko": "이 종설(Review) 논문은 췌관선암(PDAC) 환자를 대상으로 하는 KRAS 및 개인 맞춤형 신생항원 백신 임상시험에서 생물학적 활성과 실제 임상적 이점을 명확히 구분하기 위한 평가 프레임워크를 제안했습니다. 연구진은 전달 가능성, 항원 특이적 면역 반응 유도, 종양 결합, 분자 질환 조절, 임상적 유익성이라는 5가지 보완적 근거 단계를 제시했습니다. 또한 백신 제조 전 배정과 제품 준비 완료 후 무작위 배정을 분리하고, 보조 화학요법 병행, 조기 재발, CA 19-9 및 순환 종양 DNA(ctDNA) 분석 등 췌장암의 특성을 반영한 설계 원칙을 정리했습니다. 저자들은 면역 활성 지표가 무작위 대조 임상시험을 통한 임상적 치료 효과를 온전히 대체할 수 없음을 강조했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Defining Success in Pancreatic Cancer Vaccination: An Endpoint and Trial-Design Framework for KRAS and Personalized Neoantigen Vaccines",
+ "title_ko": "췌장암 백신 치료의 성공 정의: KRAS 및 개인 맞춤형 신생항원 백신을 위한 평가변수 및 임상시험 설계 프레임워크",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,56 @@
+{
+ "abstract": null,
+ "authors": [
+  "Koo DH",
+  "Park CY"
+ ],
+ "categories": [
+  "basic",
+  "diagnosis",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43170318",
+ "importance": 0.6,
+ "key_points_ko": [
+  "당뇨전단계 환자의 혈당 수준과 췌장암 위험 간의 연관성 연구에 대한 독자의 의견에 답변하는 글입니다.",
+  "구체적인 임상 수치나 수술·치료 관련 결과는 초록에 명시되지 않았습니다."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": "10.1111/jdi.70520",
+  "nct": [],
+  "pmcid": "PMC13856952",
+  "pmid": "43170318"
+ },
+ "pub_types": [
+  "Letter"
+ ],
+ "published_at": "2026-12-11",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Diabetes Investig",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43170318/"
+ },
+ "summary_ko": "본 논문은 당뇨전단계(prediabetes) 환자의 혈당 상태와 췌장암 발병 위험의 연관성을 다룬 기존 논문에 대해 제기된 코멘트에 대한 답변입니다. 연구진은 이전 연구 결과와 관련된 학술적 질의에 대해 논의를 진행했습니다. 구체적인 추가 데이터나 핵심 수치는 초록에 명시되지 않았습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Response to comment on 'Lower glycemic status was associated with pancreatic cancer risk in prediabetes'",
+ "title_ko": "'당뇨전단계에서 낮은 혈당 상태가 췌장암 위험과 연관된다' 연구에 대한 코멘트 답변",
+ "trial": null,
+ "type": "paper"
+}

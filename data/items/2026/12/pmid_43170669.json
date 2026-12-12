@@ -1,0 +1,63 @@
+{
+ "abstract": null,
+ "authors": [
+  "Watanabe F",
+  "Suzuki K",
+  "Hasebe R",
+  "Mizusawa Y",
+  "Aizawa H",
+  "Abe I",
+  "Endo Y",
+  "Ichida K"
+ ],
+ "categories": [
+  "basic",
+  "diagnosis",
+  "drug",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43170669",
+ "importance": 0.67,
+ "key_points_ko": [
+  "KRAS 변이 순환 종양 DNA(ctDNA) 분석 관련 췌장암 예후 연구의 정정 고지입니다.",
+  "세부적인 수치, 분석 데이터 및 결과는 초록에 명시되지 않았습니다."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": "10.1097/MPA.0000000000002701",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43170669"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2027-01-01",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Pancreas",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43170669/"
+ },
+ "summary_ko": "본 텍스트는 치료 전 KRAS 변이 순환 종양 DNA(ctDNA)로 정의된 췌장암 조직의 DNA 저메틸화(DNA Hypomethylation)와 예후의 연관성을 연구한 논문의 정정(Erratum) 고지입니다. 제공된 텍스트에 세부 초록 내용이 포함되어 있지 않습니다. 환자 수, 생존기간, 위험비 등 세부 수치 및 결론은 초록에 명시되지 않았습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Erratum: DNA Hypomethylation in Pancreatic Cancer Tissues before Treatment, Defined by KRAS-mutated Circulating Tumor DNA, is Associated With Poor Prognosis",
+ "title_ko": "정정: 치료 전 KRAS 변이 순환 종양 DNA로 정의된 췌장암 조직의 DNA 저메틸화와 불량한 예후의 연관성",
+ "trial": null,
+ "type": "paper"
+}

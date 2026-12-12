@@ -1,0 +1,62 @@
+{
+ "abstract": "OBJECTIVES: Sarcopenia is highly prevalent and associated with impaired treatment tolerance and poor survival in pancreatic cancer (PC). However, its clinical impact on the outcomes of endoscopic biliary drainage in distal malignant biliary obstruction (MBO) has not been clarified yet.\nMETHODS: This retrospective single-center study included 115 consecutive patients with advanced PC who underwent covered self-expandable metal stent (cSEMS) placement for MBO. Skeletal muscle mass index (SMI) was assessed using computed tomography (CT)-based body composition analysis. Patients were categorized according to baseline SMI and the degree of post-stenting SMI decrease. Time to recurrent biliary obstruction (TRBO), overall survival (OS), and procedure-related adverse events (AEs) were evaluated. Cox proportional hazards models were used to identify predictors of TRBO and OS.\nRESULTS: Among 115 patients, 76 (66%) had low baseline SMI. Serial CT assessment was available in 75 patients, of whom 38 were classified as having a large SMI decrease after cSEMS placement. Low baseline SMI was not significantly associated with TRBO or OS in either unadjusted or adjusted analyses. In contrast, longitudinal SMI decrease independently predicted both shorter TRBO (hazard ratio [HR] 2.06, 95% confidence interval [CI] 1.07-3.94, p = 0.030) and poorer OS (HR 2.30, 95% CI 1.27-4.18, p = 0.006). Chemotherapy improved OS but not TRBO, while AE rates were comparable regardless of skeletal muscle status.\nCONCLUSIONS: Progressive skeletal muscle loss after biliary stenting, rather than low baseline SMI alone, was independently associated with early stent dysfunction and poor survival in advanced PC. Trial Registration: N/A.",
+ "authors": [
+  "Kurihara K",
+  "Takahara N",
+  "Saito K",
+  "Nishio H",
+  "Fukuda K",
+  "Endo G",
+  "Tange S",
+  "Fukuda R"
+ ],
+ "categories": [
+  "supportive",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43169019",
+ "importance": 0.69,
+ "key_points_ko": [
+  "스텐트 삽입 후 지속적인 골격근량 감소는 재발성 담도 폐쇄 발생 위험(HR 2.06, p=0.030)을 2배 이상 높이는 독립적 예측 인자였습니다.",
+  "시술 후 골격근량 감소가 큰 환자는 전체 생존기간(OS) 또한 유의하게 단축되었습니다(HR 2.30, p=0.006).",
+  "시술 전 낮은 골격근량 상태 자체는 스텐트 개통 기간이나 생존기간과 유의한 연관성을 보이지 않았습니다."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": "10.1002/deo2.70474",
+  "nct": [],
+  "pmcid": "PMC13852072",
+  "pmid": "43169019"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-09",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "DEN Open",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43169019/"
+ },
+ "summary_ko": "악성 담도 폐쇄를 동반한 진행성 췌장암 환자 115명을 대상으로 피복형 금속 스텐트 삽입 후 골격근량 변화가 스텐트 유지와 생존에 미치는 영향을 후향적으로 분석한 연구입니다. 시술 전 골격근량 지수(SMI) 감소는 스텐트 개통 기간이나 생존율과 유의한 연관이 없었습니다. 반면 스텐트 삽입 후 추적 관찰에서 골격근량이 지속적으로 크게 감소한 환자는 재발성 담도 폐쇄 위험이 약 2배 높았고 전체 생존기간(OS)도 유의하게 짧았습니다. 시술 관련 부작용 발생률은 근육량 상태에 따른 차이가 없었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Longitudinal Skeletal Muscle Depletion Impacts Biliary Stent Patency and Survival After Covered Metal Stent Placement in Advanced Pancreatic Cancer",
+ "title_ko": "진행성 췌장암 환자에서 피복형 금속 스텐트 삽입 후 골격근량 감소가 담도 스텐트 개통 기간 및 생존에 미치는 영향",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,58 @@
+{
+ "abstract": "BACKGROUND: Pancreatic ductal adenocarcinoma (PDAC) is highly lethal, with metastasis as the primary cause of death. The genomic and microenvironmental divergence between primary and metastatic lesions remains insufficiently characterized.\nMETHODS: We integrated bulk genomic, clinical, and public single-cell transcriptomic data. Somatic alterations, copy-number variation, tumor purity, survival, epithelial and immune-cell states, intercellular communication, and myeloid co-expression networks were compared between primary and metastatic disease.\nRESULTS: Metastatic PDAC exhibited higher KRAS mutant dosage, increased copy-number alterations, elevated fraction of genome altered, and greater estimated tumor purity than primary tumors. KRT17-positive malignant epithelial cells showed the highest inferred chromosomal instability, and high KRT17 expression was associated with advanced stage and worse survival. In silico KRT17 perturbation implicated adhesion, anoikis, extracellular-matrix, and complement-related programs. Metastatic lesions also displayed impaired T/NK-cell cytotoxicity, enhanced exhaustion-related states, altered B-cell composition, SPP1-positive macrophage enrichment, metastasis-associated communication pathways, and SPP1-associated myeloid modules.\nCONCLUSIONS: Primary and metastatic PDAC differ in genomic features and immune-cell states. KRT17-positive epithelial cells and SPP1-positive macrophages are candidate biomarkers and targets for mechanistic follow-up rather than validated drivers. This retrospective public-data study relies on computational inference; therefore, further experimental and spatial validation is warranted in future studies.",
+ "authors": [
+  "Yu Z",
+  "Hu D",
+  "Rao M",
+  "An Z"
+ ],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43172155",
+ "importance": 0.75,
+ "key_points_ko": [
+  "전이성 췌관선암은 원발암에 비해 KRAS 변이 용량, 복제수 변이, 추정 종양 순도가 더 높았습니다.",
+  "KRT17 양성 악성 상피세포는 가장 높은 염색체 불안정성을 보였으며 높은 KRT17 발현은 진행성 병기 및 불량한 생존율과 연관되었습니다.",
+  "전이성 병변에서는 T세포 및 자연살해세포(NK-cell)의 세포독성이 손상되고 소진 상태가 강화되었으며 SPP1 양성 대식세포가 유의하게 축적되었습니다."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": "10.1016/j.tranon.2026.103148",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43172155"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-11",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Transl Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43172155/"
+ },
+ "summary_ko": "본 연구는 대규모 유전체, 임상 데이터 및 공개 단일세포 전사체 데이터를 통합 분석하여 원발성 췌장암과 전이성 췌장암의 유전적 및 면역 미세환경 차이를 비교했습니다. 분석 결과 전이성 병변은 원발암에 비해 KRAS 변이 용량, 유전자 복제수 변이, 유전체 변형 비율이 더 높았습니다. 또한 KRT17 양성 악성 상피세포의 발현이 높은 환자는 병기가 더 진행되고 생존율이 더 낮았습니다. 아울러 전이성 부위는 T세포 및 NK세포의 독성 기능이 저하되고 소진 상태를 보였으며 SPP1 양성 대식세포가 풍부하게 관찰되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Integrative transcriptomics analysis reveals the differences of genomic alteration and immune microenvironment reprogramming between primary and metastatic PDAC",
+ "title_ko": "통합 전사체 분석을 통해 밝혀낸 원발성 및 전이성 췌관선암의 유전체 변이와 면역 미세환경 재프로그래밍의 차이",
+ "trial": null,
+ "type": "paper"
+}

@@ -20,11 +20,11 @@
  "id": "nct:NCT05726864",
  "importance": 0.79,
  "key_points_ko": [
-  "임상시험 단계: 1상/2상 임상시험입니다.",
-  "목표 환자 수: 총 158명의 환자를 대상으로 합니다.",
-  "2상 연구 대상: 135명의 췌장관선암(Pancreatic Ductal Adenocarcinoma) 환자가 ELI-002 7P 대 관찰(observation) 군으로 2:1 무작위 배정됩니다."
+  "목표 인원은 총 158명입니다.",
+  "2상에서는 췌장암 환자 135명을 2:1 비율로 ELI-002 7P 투여군 또는 관찰군으로 무작위 배정합니다.",
+  "평가 대상 변이는 KRAS/NRAS G12D, G12R, G12V, G12A, G12C, G12S, G13D를 포함합니다."
  ],
- "last_updated": "2026-12-11",
+ "last_updated": "2026-12-12",
  "links": {
   "doi": null,
   "nct": [
@@ -47,7 +47,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT05726864"
  },
- "summary_ko": "이 연구는 KRAS 또는 NRAS 변이가 있는 고형암 환자를 대상으로 면역항암제 ELI-002 7P의 안전성과 유효성을 평가하는 1상 및 2상 임상시험입니다. 췌장관선암(Pancreatic Ductal Adenocarcinoma) 환자를 대상으로 한 2상에서는 ELI-002 7P와 관찰(observation) 군을 2대 1로 무작위 배정하여 항종양 효과를 평가합니다. 1상에서는 용량 Escalation 및 팽창 코호트를 통해 안전성과 바이오마커 반응을 평가합니다. 총 목표 인원은 158명입니다.",
+ "summary_ko": "이 연구는 KRAS 또는 NRAS 변이가 있는 고형암 환자를 대상으로 면역항암제 ELI-002 7P의 안전성과 유효성을 평가하기 위한 임상 1/2상 시험입니다. 췌관선암(Pancreatic Ductal Adenocarcinoma) 환자 등을 대상으로 수술 등 표준 치료 후 보조 치료(adjuvant treatment)로 진행됩니다. 2상에서는 췌장암 환자 135명을 무작위 배정하여 ELI-002 7P 투여군과 관찰군(observation)의 항종양 효과를 비교합니다.",
  "summary_source": "llm",
  "tags": [
   "Kirsten rat sarcoma (KRAS)",
@@ -81,7 +81,7 @@
    "NRAS G12S"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n* KRAS 또는 NRAS 변이(G12D, G12R, G12V, G12A, G12C, G12S, G13D)가 있는 고형암\n* 1상 한정: 수술 및 항암화학요법/방사선치료 등 이전 표준 치료에도 불구하고 순환 종양 DNA(ctDNA) 양성 및/또는 혈청 종양표지자(CA19-9, CEA 등) 상승\n* 선별 검사 CT에서 재발 소견이 없음\n* 동부외과종양학협회(ECOG) 수행능력 상태 0 또는 1\n\n제외 기준:\n* 특정 표적 치료제가 승인되어 있는 종양 변이가 있는 경우\n* 뇌전이(Brain metastases)가 있는 경우\n* 면역억제제 투여 중인 경우",
+  "eligibility_ko": "선정 기준:\n- KRAS 또는 NRAS 변이(G12D, G12R, G12V, G12A, G12C, G12S, G13D)가 있는 고형암\n- 1상 한정: 수술 및 항암/방사선 치료 등 이전 표준 치료에도 불구하고 순환 종양 DNA(ctDNA) 양성 및/또는 혈청 종양 표지자(CA19-9, CEA 등) 상승\n- 스크리닝 CT에서 재발 소견이 없음\n- 미국동우양성협력그룹(ECOG) 수행능력 상태 0 또는 1\n\n제외 기준:\n- 특정 표적 치료제가 승인된 종양 변이가 있는 경우\n- 뇌전이가 확인된 경우\n- 면역억제제 사용 중인 경우",
   "eligibility_text": "Inclusion Criteria:\n\n* KRAS/NRAS mutated (G12D, G12R, G12V, G12A, G12C, G12S, G13D) solid tumor\n* Phase 1 only: positive for circulating tumor DNA and/or elevated serum tumor biomarkers (such as CA19-9 and CEA) despite prior standard therapy including surgery and chemotherapy/radiation therapy where applicable\n* Screening CT is negative for recurrent disease\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1\n\nExclusion Criteria:\n\n* Presence of tumor mutations where specific therapy is approved\n* Known brain metastases\n* Use of immunosuppressive drugs",
   "enrollment": 158,
   "has_results": false,
@@ -101,17 +101,15 @@
    "ecog_max": 1,
    "key_exclusions_ko": [
     "뇌전이가 있는 경우",
-    "면역억제제를 사용하는 경우",
-    "특정 표적 치료제가 승인된 종양 변이가 있는 경우"
+    "면역억제제를 사용하는 경우"
    ],
    "max_prior_lines": null,
-   "measurable_required": null,
+   "measurable_required": false,
    "min_prior_lines": null,
-   "notes_ko": "KRAS 또는 NRAS 변이가 있는 고형암 및 췌장관선암 환자를 위한 임상시험입니다.",
+   "notes_ko": "수술 등 이전 표준 치료 후 재발 소견은 없으나 KRAS/NRAS 변이가 있는 췌장암(보조치료 세팅) 환자",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [
-    "metastatic",
     "adjuvant"
    ],
    "source": "llm"

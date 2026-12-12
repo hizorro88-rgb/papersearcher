@@ -27,11 +27,12 @@
  "id": "nct:NCT07900789",
  "importance": 1.0,
  "key_points_ko": [
-  "목표 환자 수는 총 825명입니다.",
-  "대상 질환은 전신 치료를 받은 적이 없는 고위험 수술 가능/경계성 수술 가능 췌장암입니다.",
-  "평가 변수는 무진행 생존기간(EFS)입니다."
+  "임상시험 단계: 3상(PHASE3)",
+  "대상 환자: 전신 치료를 받지 않은 고위험 수술 가능 또는 경계성 수술 가능 췌장암 환자",
+  "평가 항목: 사건 자유 생존기간(EFS)을 통한 유효성 평가",
+  "목표 환자 수: 825명"
  ],
- "last_updated": "2026-12-11",
+ "last_updated": "2026-12-12",
  "links": {
   "doi": null,
   "nct": [
@@ -54,7 +55,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT07900789"
  },
- "summary_ko": "이 연구는 고위험 수술 가능 또는 경계성 수술 가능 췌장암(HR-RPC/BRPC) 환자를 대상으로 HRS-4642와 젬시타빈(gemcitabine), 냅-파클리탁셀(nab-paclitaxel, AG) 병용요법(± SHR-1316)의 유효성을 무증행 생존기간(EFS)을 기준으로 표준 치료와 비교 평가합니다. 대상은 전신 치료를 받은 적이 없는 18세에서 75세 사이의 환자 825명입니다. 중재법으로는 HRS-4642와 SHR-1316 및 젬시타빈/파클리탁셀 병용 등이 포함됩니다.",
+ "summary_ko": "이 연구는 고위험 수술 가능 또는 경계성 수술 가능 췌장암(HR-RPC/BRPC) 환자를 대상으로 HRS-4642와 젬시타빈(gemcitabine) 및  nab-paclitaxel(앱락산, AG) 병용 치료(± SHR-1316)의 유효성을 표준 치료와 비교하여 평가하기 위한 3상 임상시험입니다. 대상 질환은 전신 치료를 받은 적이 없는 췌장암이며, 주요 평가 변수는 사건 자유 생존기간(EFS)입니다. 목표 인원은 825명이며, 연령은 18세에서 75세 사이의 환자가 참여합니다. 초록에 명시되지 않은 구체적인 생존율 결과는 초록에 명시되지 않음으로 처리합니다.",
  "summary_source": "llm",
  "tags": [],
  "title": "HRS-4642 Combined With Antitumor Agents for the Treatment of Perioperative Pancreatic Cancer",
@@ -70,7 +71,7 @@
     "phone": "+86 0518-82342973"
    }
   ],
-  "eligibility_ko": "선정 기준:\n- 서면 동의서를 제공할 수 있는 환자.\n- ICF 서명 당시 18세 이상 75세 이하의 연령.\n- 동부종양학협력그룹 수행능력 상태(ECOG PS) 0 또는 1.\n- 조직학적으로 또는 세포학적으로 췌관 상피에서 유래한 췌장암으로 확진된 환자.\n- 고위험 수술 가능 췌장암(HR-RPC) 또는 경계성 수술 가능 췌장암(BRPC).\n- 고형암 반응평가기준(RECIST) 버전 1.1에 따른 측정 가능한 병변이 최소 1개 이상.\n\n제외 기준:\n- 이전에 췌장암에 대한 전신 치료를 받은 병력이 있는 환자.\n- 영상 검사로 확인된 원격 전이 병변.\n- 활동성 자가면역 질환이 있거나 재발 가능성이 있는 자가면역 질환 병력.\n- 5년 이내에 다른 악성 종양 진단을 받은 병력.\n- 활동성 B형 간염 또는 C형 간염.",
+  "eligibility_ko": "선정 기준:\n- 18세 이상 75세 이하의 연령\n- ECOG 수행능력 평가 0 또는 1\n- 췌관 상피에서 기원한 조직학적 또는 세포학적으로 확진된 췌장암\n- 고위험 수술 가능 췌장암(HR-RPC) 또는 경계성 수술 가능 췌장암(BRPC)\n- 고형암 반응평가기준(RECIST) 버전 1.1에 따른 최소 1개의 측정 가능한 병변\n\n제외 기준:\n- 췌장암에 대한 이전 전신 치료(선행화학요법 또는 방사선 치료 포함) 이력\n- 영상 검사로 확인된 원격 전이 병변\n- 5년 이내에 다른 악성 종양 진단 이력\n- 활동성 B형 간염 또는 C형 간염\n- 중증 또는 조절되지 않는 심혈관/뇌혈관 질환 이력",
   "eligibility_text": "Inclusion Criteria:\n\n1. Able to provide informed consent, with a signed and dated IRB/EC-approved informed consent form (ICF), and willing and able to comply with the scheduled visits, treatment plan, examinations, and other protocol-required procedures.\n2. Aged between 18 and 75 years (inclusive) at the time of ICF signing; of either gender.\n3. Eastern Cooperative Oncology Group performance status (ECOG PS) of 0 or 1.\n4. Expected survival of at least 6 months.\n5. Histologically or cytologically confirmed pancreatic cancer originating from the pancreatic ductal epithelium.\n6. High-risk resectable pancreatic cancer (HR-RPC) or borderline resectable pancreatic cancer (BRPC).\n7. At least one measurable lesion per Response Evaluation Criteria in Solid Tumors (RECIST) Version 1.1.\n8. Adequate major organ function meeting the protocol-specified criteria.-\n\nExclusion Criteria:\n\n1. Prior systemic therapy for pancreatic cancer, including neoadjuvant chemotherapy or radiotherapy.\n2. Distant metastatic lesions confirmed by imaging.\n3. Has not recovered from the toxicity and/or complications of prior interventions to NCI-CTCAE Grade ≤ 1 or the level specified in the inclusion/exclusion criteria.\n4. Currently has active autoimmune disease or a history of autoimmune disease with potential recurrence.\n5. Received systemic immunosuppressive therapy within 14 days prior to randomization.\n6. Known or suspected interstitial lung disease; or presence within 6 months prior to randomization of moderate-to-severe pulmonary diseases that may interfere with the detection or management of drug-related pulmonary toxicity or significantly impair respiratory function.\n7. Symptomatic moderate or severe ascites; uncontrolled or moderate-to-large pleural effusion or pericardial effusion.\n8. Gastrointestinal obstruction within 6 months prior to initiation of study treatment, or current signs and symptoms of gastrointestinal obstruction.\n9. Clinically significant bleeding episodes or a clear bleeding tendency within 6 months prior to randomization.\n10. Uncontrolled or severe cardiovascular/cerebrovascular disease, or arterial/venous thromboembolic events within 6 months prior to randomization; or arrhythmia, deep vein thrombosis, etc. requiring clinical intervention.\n11. Carotid ultrasound demonstrating ≥ 50% stenosis, or carotid plaques with ≥ 2 high-risk features.\n12. Diagnosis of any other malignancy within 5 years prior to randomization.\n13. Serious infection within 28 days prior to the first dose; or active infection requiring therapeutic intravenous antibiotics within 2 weeks prior to initiation of study treatment.\n14. Clinically significant acute or chronic pancreatitis.\n15. Active hepatitis B or active hepatitis C.\n16. Active pulmonary tuberculosis infection within 1 year prior to enrollment.\n17. History of immunodeficiency or organ transplantation.\n18. Active autoimmune disease requiring systemic treatment within 2 years prior to randomization.\n19. Administration of a live attenuated vaccine within 28 days prior to randomization, or anticipated need for live attenuated vaccination during study treatment.\n20. Participation in any other clinical drug trial within 4 weeks or 5 half-lives (whichever is longer) of the last study drug administration prior to randomization.\n21. Major surgery (other than diagnostic procedure or biopsy) within 28 days prior to randomization; invasive minor surgery within 7 days prior to the first dose; or presence of a non-healing wound.\n22. Known hypersensitivity to any component of HRS-4642; or known severe hypersensitivity to any of the combination antitumor agents (including SHR-1316, gemcitabine, and nab-paclitaxel).\n23. Uncontrolled psychiatric illness, or known alcoholism, drug abuse, substance dependence, criminal detention, or other conditions that may interfere with completion of study procedures.",
   "enrollment": 825,
   "has_results": false,
@@ -89,15 +90,15 @@
    "biomarkers_required": [],
    "ecog_max": 1,
    "key_exclusions_ko": [
-    "원격 전이 병변이 있는 경우",
-    "이전 췌장암 전신 치료(화이트, 방사선 등) 이력이 있는 경우",
-    "활동성 자가면역 질환이 있는 경우",
-    "5년 이내 다른 암 병력이 있는 경우"
+    "원격 전이 병변 확인",
+    "5년 이내 다른 악성 종양 진단 이력",
+    "활동성 B형 간염 또는 C형 간염",
+    "조절되지 않는 심혈관 및 뇌혈관 질환"
    ],
    "max_prior_lines": 0,
    "measurable_required": true,
    "min_prior_lines": 0,
-   "notes_ko": "이전 치료력이 없는 고위험 수술 가능 또는 경계성 수술 가능 췌장암 환자",
+   "notes_ko": "이전 치료력이 없는 고위험 수술 가능 또는 경계성 수술 가능 췌장암 환자를 위한 시험입니다.",
    "prior_excluded": [
     "gemcitabine",
     "taxane",
@@ -106,6 +107,7 @@
    ],
    "prior_required": [],
    "setting": [
+    "locally_advanced",
     "resectable"
    ],
    "source": "llm"

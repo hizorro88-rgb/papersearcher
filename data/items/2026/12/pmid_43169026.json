@@ -1,0 +1,60 @@
+{
+ "abstract": "Pancreatic cancer exhibits metabolic heterogeneity that may shape chemotherapy response. Biguanides inhibit mitochondrial complex I, raising the possibility that brief exposure could metabolically prime tumors for greater chemosensitivity. Using five patient-derived organoids profiled by extracellular flux analysis, we tested whether transient priming with phenformin (1 μM) versus metformin (10 μM), followed by washout, alters sensitivity to five chemotherapies. Phenformin drove stronger mitochondrial suppression and was associated with greater chemosensitivity in 22 of 25 organoid-drug combinations. Per-drug effects were significant for 5-fluorouracil and oxaliplatin, though the pooled cross-drug estimate was not. Chemosensitization tracked baseline oxidative phenotype, coinciding with suppressed stress-induced metabolic compensation in more oxidative organoids, while one organoid showed a mixed response. These exploratory findings suggest that baseline metabolic phenotype may help stratify tumors for biguanide-based priming, a hypothesis requiring validation in larger, metabolically characterized cohorts before clinical inference.",
+ "authors": [
+  "Roalsø MTT",
+  "Alexeeva M",
+  "Oanæs C",
+  "Søreide K",
+  "Hagland HR"
+ ],
+ "categories": [
+  "basic",
+  "drug",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43169026",
+ "importance": 0.51,
+ "key_points_ko": [
+  "5개의 환자 유래 췌장암 오가노이드에서 펜포르민(1 μM)과 메트포르민(10 μM) 사전 처치 후 5종의 항암제 민감도 변화를 평가했습니다.",
+  "펜포르민 사전 처치는 25개 오가노이드-약물 조합 중 22개에서 항암 민감성을 증대시켰습니다.",
+  "약물별 민감화 효과는 5-플루오로우라실(5-fluorouracil)과 옥살리플라틴(oxaliplatin)에서 유의미하게 관찰되었습니다."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": "10.1016/j.isci.2026.118383",
+  "nct": [],
+  "pmcid": "PMC13852718",
+  "pmid": "43169026"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-02",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "iScience",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43169026/"
+ },
+ "summary_ko": "췌장암의 대사적 이질성은 항암화학요법 반응성에 영향을 줄 수 있습니다. 본 연구는 5개의 환자 유래 오가노이드(patient-derived organoid)를 사용하여 비구아니드(biguanide)계 약물인 펜포르민(phenformin)과 메트포르민(metformin)의 단기 사전 처치가 항암제 민감도를 높이는지 분석했습니다. 연구 결과 펜포르민은 강력한 미토콘드리아 억제 작용을 통해 총 25개 오가노이드-약물 조합 중 22개에서 항암 민감화 효과를 보였습니다. 이러한 효과는 특히 기저 산화 대사 활동이 활발한 오가노이드에서 뚜렷하게 나타났습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Metabolic phenotype and chemosensitization by biguanide priming in patient-derived pancreatic cancer organoids",
+ "title_ko": "환자 유래 췌장암 오가노이드에서 대사 표현형 및 비구아니드 사전 처치에 의한 항암제 민감성 증대",
+ "trial": null,
+ "type": "paper"
+}

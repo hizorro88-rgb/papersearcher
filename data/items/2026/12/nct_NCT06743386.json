@@ -1,0 +1,129 @@
+{
+ "abstract": "Pancreatic adenocarcinoma (PDAC) constitutes 90% of pancreatic tumors and is projected to become the second leading cause of cancer-related mortality in Europe by 2030. In France, its incidence doubled in men and tripled in women between 1982 and 2012. PDAC remains the digestive cancer with the poorest prognosis, with a five-year overall survival rate below 10% across all stages. Only surgical management with R0 resection (surgical margins free of cancer cells) offers a chance for cure or prolonged survival. However, surgery is feasible in only 15% of patients, as the disease is typically diagnosed at a late stage-locally advanced in 35% of cases or metastatic in 50%. Chemotherapy, specifically FOLFIRINOX, is the standard treatment for advanced cases, but resistance to chemotherapy poses a significant challenge. A key contributor to this resistance is the tumor stroma, which constitutes most of the tumor mass. This fibrous tissue acts as a mechanical barrier, restricting blood flow and potentially limiting the delivery of chemotherapy to cancer cells. The development of endoscopic ultrasound-guided radiofrequency ablation (EUS-RFA) has shown promise in treating pancreatic neuroendocrine tumors (pNETs) and pancreatic cystic neoplasms, sparking interest in its potential for PDAC. Preliminary studies demonstrate the feasibility of radiofrequency in PDAC, showing increased blood flow around treated sites. Combining systemic chemotherapy with radiofrequency may enhance drug diffusion and improve treatment efficacy. Additionally, tumor thermoablation could stimulate an immune response, as observed in experimental and clinical research. This study aims to evaluate the feasibility of tumor destruction via radiofrequency ablation combined with FOLFIRINOX in improving progression-free survival for patients with PDAC.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "treatment",
+  "drug",
+  "diagnosis"
+ ],
+ "entities": [
+  "folfirinox"
+ ],
+ "evidence": "other",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT06743386",
+ "importance": 0.74,
+ "key_points_ko": [
+  "원격 전이가 없는 국소 진행성, 경계성 절제 가능 또는 수술 불가 췌장암 환자 30명을 대상으로 고주파 절제술과 FOLFIRINOX 병용을 평가합니다.",
+  "이전에 항암 치료를 받은 적이 없고 초음파 내시경 접근이 가능한 환자를 대상으로 합니다.",
+  "초음파 내시경 유도 고주파 절제술을 병용하여 약물 전달 효율 증대 및 무진행 생존기간 향상 가능성을 탐색합니다."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT06743386"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:NA"
+ ],
+ "published_at": "2024-12-19",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Société Française d'Endoscopie Digestive",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT06743386"
+ },
+ "summary_ko": "이 연구는 이전 치료 경험이 없고 원격 전이가 없는 국소 진행성, 경계성 절제 가능 또는 수술 불가능한 췌장암 환자 30명을 대상으로 진행되는 예비 임상시험입니다. 초음파 내시경 유도하 고주파 절제술(EUS-RFA)로 종양을 열 소작하는 시술과 표준 항암화학요법인 FOLFIRINOX를 병용합니다. 연구진은 고주파 절제술이 종양 기질 장벽을 완화하여 혈류를 증가시키고 약물 전달 및 면역 반응을 촉진할 수 있는지를 평가하고자 합니다. 이를 통해 무진행 생존기간(PFS) 개선 효과와 치료의 실행 가능성을 확인하는 것이 목표입니다.",
+ "summary_source": "llm",
+ "tags": [
+  "EUS-Guided Radiofrequency Ablation (RFA)",
+  "Pancreatic Tumor Ablation",
+  "Minimally Invasive Tumor Treatment"
+ ],
+ "title": "Pilot Study of EUS-Guided Radiofrequency and FOLFIRINOX in Advanced Pancreatic Cancer (RadioFAP )",
+ "title_ko": "진행성 췌장암에서 초음파 내시경 유도하 고주파 절제술과 FOLFIRINOX 병용 요법에 대한 예비 연구",
+ "trial": {
+  "conditions": [
+   "Pancreatic Adenocarcinoma"
+  ],
+  "contacts": [
+   {
+    "email": "rechercheclinique@sfed.org",
+    "name": "Maira MORENO, PhD",
+    "phone": "+33472117513"
+   }
+  ],
+  "eligibility_ko": "선정 기준:\n• 만 18세 이상 90세 이하 환자\n• 원격 전이가 없으며, 조직학적 또는 세포학적으로 확진된 국소 진행성, 경계성 절제 가능 또는 수술 불가 췌관선암 환자\n• 이전에 항암 치료를 받은 적이 없는 환자\n• WHO/ECOG 수행능력 점수 0 또는 1점\n• RECIST v1.1 기준 측정 가능한 병변이 있는 환자\n• 전신 마취에 금기가 없고 초음파 내시경으로 종양 접근이 가능한 환자\n\n제외 기준:\n• 원격 전이가 동반된 경우\n• 신경내분비종양, 세엽세포암 등 비도관형 또는 기타 췌장 종양 환자\n• 5-FU, 옥살리플라틴(oxaliplatin), 이리노테칸(irinotecan) 치료에 금기증이 있는 환자\n• 수술 전 선행 항암화학요법 또는 방사선항암치료로 2차 절제가 가능한 상태의 종양 환자\n• 기존 신경병증, 길버트 증후군 또는 UGT1A1*28/*28 유전자형 환자\n• 만성 염증성 장질환 환자\n• 최근 5년 이내 다른 암 병력이 있는 환자(완치된 자궁경부 상피내암, 기저세포암 등 제외)\n• 심장박동기(Pacemaker) 또는 체내 삽입형 제세동기(ICD)를 삽입한 환자\n• 임신 중이거나 모유 수유 중인 여성",
+  "eligibility_text": "Inclusion Criteria:\n\n1. Patients over the age of 18\n2. Patients with locally advanced, borderline resectable, or inoperable pancreatic adenocarcinoma, confirmed by histological or cytological tests and assessed through a multidisciplinary consultation.\n3. Patients without evidence of metastases.\n4. No prior anti-tumoral treatment.\n5. World Health Organization (WHO) performance status ≤ 1.\n6. Measurable tumor according to the RECIST v1.1 criteria: a tumor lesion with the largest diameter ≥ 20 mm using conventional imaging techniques or ≥ 10 mm using spiral CT scan.\n7. Patient who has provided written consent.\n8. Patient with no contraindications to general anesthesia.\n9. Pancreatic tumor accessible via endoscopic ultrasound.\n10. Patient enrolled in a social security program (beneficiary or dependent).\n\nExclusion Criteria:\n\n* 1\\. Other types of non-ductal or solid pancreatic tumors, including endocrine tumors, acinar cell adenocarcinoma, cystadenocarcinoma, and malignant ampullary tumors.\n\n  2\\. Presence of metastases. 3. Contraindication to treatment with 5FU, oxaliplatin, or irinotecan. 4. Patients with a tumor that could benefit from neoadjuvant treatment with radiochemotherapy or chemotherapy alone for secondary resection (decision by a multidisciplinary committee).\n\n  5\\. Pre-existing neuropathy, Gilbert's disease, or known UGT1A1\\*28/\\*28 genotype. 6. Chronic inflammatory bowel disease. 7. Other concurrent cancers, or a history of cancer within the last 5 years, except for in situ cervical cancer that has been treated or a properly treated basal cell carcinoma or squamous cell carcinoma.\n\n  8\\. Hereditary intolerance to fructose. 9. Individuals deprived of liberty or under guardianship. 10. Inability to follow up with the study due to geographical, social, or psychological reasons.\n\n  11\\. Contraindication to echo-endoscopy-guided cytopuncture (coagulation disorders or previously operated stomach).\n\n  12\\. Neutrophil count \\< 1500/mm³. 13. Platelet count \\< 70,000/mm³. 14. Patients are not effectively treated for neoplastic jaundice if present at diagnosis.\n\n  15\\. Patient in an exclusion period or currently participating in another clinical research protocol.\n\n  16\\. Patients are unable to understand or read the information/consent form. 17. Pregnant women or those wishing to become pregnant during the study period, or breastfeeding women.\n\n  18\\. Patients with implanted pacemakers or implantable cardioverter-defibrillators (ICDs).",
+  "enrollment": 30,
+  "has_results": false,
+  "interventions": [
+   "Therapeutic procedure combines EUS-Guided Radiofrequency Ablation (RFA)"
+  ],
+  "last_update_posted": "2026-12-11",
+  "location_countries": [
+   "France"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [],
+   "ecog_max": 1,
+   "key_exclusions_ko": [
+    "원격 전이 동반 환자",
+    "심장박동기 또는 체내 제세동기 삽입 환자",
+    "기존 신경병증 또는 길버트 증후군 병력",
+    "만성 염증성 장질환 환자",
+    "최근 5년 이내 다른 암 병력"
+   ],
+   "max_prior_lines": 0,
+   "measurable_required": true,
+   "min_prior_lines": 0,
+   "notes_ko": "이전 치료 경험이 없고 전이가 없는 국소 진행성 또는 수술 불가 췌장암 환자",
+   "prior_excluded": [
+    "gemcitabine",
+    "FOLFIRINOX",
+    "platinum",
+    "fluoropyrimidine",
+    "irinotecan",
+    "taxane",
+    "immunotherapy",
+    "radiotherapy"
+   ],
+   "prior_required": [],
+   "setting": [
+    "locally_advanced",
+    "resectable"
+   ],
+   "source": "llm"
+  },
+  "max_age": "90 Years",
+  "min_age": "18 Years",
+  "n_locations": 8,
+  "nct_id": "NCT06743386",
+  "phase": "NA",
+  "primary_completion_date": "2029-01",
+  "sex": "ALL",
+  "sponsor": "Société Française d'Endoscopie Digestive",
+  "start_date": "2025-07-21",
+  "status": "RECRUITING",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

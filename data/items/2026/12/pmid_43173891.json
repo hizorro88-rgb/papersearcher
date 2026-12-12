@@ -1,0 +1,62 @@
+{
+ "abstract": "Background/Objectives: The impact of achieving textbook outcomes (TOs) in patients undergoing pancreatic resection for resectable pancreatic ductal adenocarcinoma (rPDAC) remains controversial. Moreover, few studies have investigated the effect of minimally invasive pancreatic resection (MIPR) on TO in patients with rPDAC. This study aimed to investigate the impact of TO achievement on survival and the effect of MIPR on TO in patients with rPDAC following neoadjuvant chemotherapy (NAC). Methods: This multicenter, retrospective study included 205 patients who underwent pancreatic resection for rPDAC following NAC between January 2016 and December 2024. Prognostic factors associated with the achievement of m-TO were investigated. Moreover, the impact of the achievement of an m-TO on survival was examined. Results: An m-TO was achieved in 100 (48.8%) patients. Multivariate analyses revealed that MIPR was an independent factor for achieving an m-TO (odds ratio 1.88, P = 0.047). Patients who achieved m-TO had significantly longer 5-year recurrence-free survival (RFS) than those who did not (63.6% vs. 16.2%, P < 0.001), as well as longer 5-year overall survival (OS) (87.2% vs. 20.6%, P < 0.001). Achievement of m-TO was significantly associated with better RFS (hazard ratio 0.24, P < 0.001) and OS (hazard ratio 0.13, P < 0.001). Conclusions: This study demonstrated that achievement of m-TO was associated with favorable survival outcomes in patients with rPDAC following NAC. However, MIPR was not significantly associated with m-TO achievement after propensity score matching.",
+ "authors": [
+  "Takagi K",
+  "Uchida Y",
+  "Yasui K",
+  "Takahara T",
+  "Fuji T",
+  "Nishiyama T",
+  "Uyama I",
+  "Suda K"
+ ],
+ "categories": [
+  "surgery",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43173891",
+ "importance": 0.72,
+ "key_points_ko": [
+  "선행항암화학요법 후 수술을 받은 환자 205명 중 48.8%(100명)가 교과서적 치료 성과(m-TO)를 달성했습니다.",
+  "m-TO 달성군은 미달성군에 비해 5년 무재발 생존율(63.6% vs 16.2%)과 5년 전체 생존율(87.2% vs 20.6%)이 현저히 높았습니다.",
+  "m-TO 달성은 무재발 생존(위험비 0.24, P < 0.001) 및 전체 생존(위험비 0.13, P < 0.001) 개선과 강하게 연관되어 있었습니다."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": "10.3390/cancers18233841",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43173891"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-30",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancers (Basel)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43173891/"
+ },
+ "summary_ko": "본 연구는 선행항암화학요법(NAC) 후 췌장 절제술을 받은 절제 가능 췌관선암(rPDAC) 환자 205명을 대상으로 교과서적 치료 성과(m-TO) 달성이 생존에 미치는 영향을 분석한 다기관 후향적 연구입니다. 전체 환자 중 48.8%가 합병증 없는 완전 절제 등을 의미하는 m-TO를 달성했습니다. 다변량 분석에서 최소침습 췌장절제술(MIPR)이 m-TO 달성의 독립적인 요인으로 나타났으나, 성향점수 매칭 후에는 유의한 연관성이 관찰되지 않았습니다. m-TO를 달성한 환자군은 그렇지 못한 환자군에 비해 재발 없는 생존과 전체 생존 기간이 유의미하게 길었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Impact of Textbook Outcome Achievement on Survival in Patients with Resectable Pancreatic Ductal Adenocarcinoma Following Neoadjuvant Chemotherapy in the Era of Minimally Invasive Surgery",
+ "title_ko": "최소침습 수술 시대에 선행항암화학요법을 받은 절제 가능 췌관선암 환자에서 교과서적 치료 성과 달성이 생존에 미치는 영향",
+ "trial": null,
+ "type": "paper"
+}

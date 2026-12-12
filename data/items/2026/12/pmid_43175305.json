@@ -1,0 +1,64 @@
+{
+ "abstract": "Background/Objectives: Serum proteomic differences between pancreatobiliary malignancies and biliary lithiasis may reflect cholestatic biochemistry. We examined the sensitivity of this contrast to clinical adjustment and bilirubin-based restriction. Methods: This exploratory, single-center cross-sectional secondary analysis included 57 nonconsecutively selected archived serum specimens clinically classified as pancreatic ductal adenocarcinoma (n = 15), perihilar cholangiocarcinoma (n = 15), gallbladder cancer (n = 15), or biliary lithiasis (n = 12). Pre-intervention collection was investigator-reported. Retained positive histological or cytological entries were available for 14 of 45 malignancy-classified cases; one record contained a discordant diagnostic description. We analyzed 635 proteins using nested clinical models, bilirubin restriction, and within-malignancy analyses. Results: Mean age was 69.2 ± 10.1 years; 31 participants (54.4%) were female. The unadjusted malignancy-versus-biliary lithiasis comparison identified 26 proteins at Benjamini-Hochberg q < 0.05, all lower in malignancy. In the same 54 complete cases, 26 were FDR-supported without adjustment, 11 after age, sex, and C-reactive protein adjustment, and none after additional bilirubin adjustment. Within malignancy, 20 original discovery proteins were associated with bilirubin after adjustment for cancer entity. Neither bilirubin-restricted comparison yielded FDR-supported proteins, and alkaline phosphatase imbalance persisted (primary restriction SMD = 1.782). Observed median attenuation was 24.15% (selection-conditional bootstrap percentile interval, 7.80-47.21%). Conclusions: The observed proteomic contrast was sensitive to measured cholestatic biochemistry. Incomplete diagnostic documentation, residual biochemical imbalance, and the exploratory design preclude malignancy-specific diagnostic or causal conclusions.",
+ "authors": [
+  "Mocan T",
+  "Soporan MA",
+  "Uifălean A",
+  "Pralea IE",
+  "Mureșan XM",
+  "Cenariu D",
+  "Iacobescu M",
+  "Mocan LP"
+ ],
+ "categories": [
+  "diagnosis",
+  "basic",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43175305",
+ "importance": 0.66,
+ "key_points_ko": [
+  "췌장담도 악성 종양 45명과 담도 결석 12명 등 총 57명의 혈청에서 635개 단백질을 분석했습니다.",
+  "보정 전 악성 종양군과 담도 결석군 비교 시 26개 단백질이 유의미하게 발현 감소했습니다.",
+  "연령, 성별, C-반응성 단백질(CRP) 및 빌리루빈 수치를 추가 보정한 후에는 유의미한 차이를 유지한 단백질이 없었습니다.",
+  "단백체 보정 수치의 중간 감쇄율은 24.15%로 담즙 정체 생화학 지표의 영향을 크게 받는 것으로 나타났습니다."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": "10.3390/jcm15239354",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43175305"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-28",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Clin Med",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43175305/"
+ },
+ "summary_ko": "본 연구는 췌관선암(PDAC), 문부성 담도암, 담낭암 등 췌장담도 악성 종양 환자와 담도 결석 환자의 혈청 단백체 차이를 분석했습니다. 총 57개의 혈청 검체(췌장암 15명, 담도암 15명, 담낭암 15명, 담도 결석 12명)를 대상으로 635개 단백질을 분석했습니다. 보정 전에는 악성 종양군에서 26개 단백질 발현이 낮게 나타났으나, 빌리루빈(bilirubin) 수준을 보정한 후에는 유의미한 차이를 보인 단백질이 없었습니다. 연구진은 혈청 단백체 분석 결과가 담즙 정체 생화학적 상태에 크게 영향받으므로 암 특이적 진단 지표로 활용하기에는 한계가 있다고 결론지었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Serum Proteomic Differences Between Pancreatobiliary Malignancies and Biliary Lithiasis in Relation to Cholestatic Biochemistry: An Exploratory Single-Centre Cross-Sectional Study",
+ "title_ko": "담즙 정체 생화학적 지표에 따른 췌장담도 악성 종양과 담도 결석 환자 간 혈청 단백체 차이: 탐색적 단일 기관 단면 연구",
+ "trial": null,
+ "type": "paper"
+}

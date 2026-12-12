@@ -1,0 +1,51 @@
+{
+ "abstract": "We are writing to express our serious concerns regarding the recent article, \"Repeated COVID-19 Vaccination as a Poor Prognostic Factor in Pancreatic Cancer: A Retrospective, Single-Center Cohort Study\" [...].",
+ "authors": [
+  "Suzuki S"
+ ],
+ "categories": [
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43173796",
+ "importance": 0.64,
+ "key_points_ko": [],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": "10.3390/cancers18233745",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43173796"
+ },
+ "pub_types": [
+  "Comment",
+  "Journal Article"
+ ],
+ "published_at": "2026-11-24",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancers (Basel)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43173796/"
+ },
+ "summary_ko": "We are writing to express our serious concerns regarding the recent article, \"Repeated COVID-19 Vaccination as a Poor Prognostic Factor in Pancreatic Cancer: A Retrospective, Single-Center Cohort Study\" [...].",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Request for Retraction. Comment on Abue et al. Repeated COVID-19 Vaccination as a Poor Prognostic Factor in Pancreatic Cancer: A Retrospective, Single-Center Cohort Study. Cancers 2025, 17, 2006",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

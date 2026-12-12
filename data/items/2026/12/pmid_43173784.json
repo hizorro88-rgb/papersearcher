@@ -1,0 +1,62 @@
+{
+ "abstract": "Background/Objectives: We compared age-associated mutations across gastrointestinal malignancies. Methods: AACR Project GENIE v18.0 contributed 27,233 patients: colorectal cancer (18,339), pancreatic ductal adenocarcinoma (7900), small bowel cancer (541) and anal squamous-cell carcinoma (453). We selected one eligible tissue sample per patient and used gene-specific assay denominators. Comparisons of sequencing age <50 versus ≥50 years used within-cancer false-discovery correction and logistic regression adjusted for sex, recorded race and center. Results: Nine colorectal genes passed the primary screen. Principal adjusted odds ratios were TP53 1.31 (95% CI 1.21-1.42), BRAF 0.53 (0.46-0.60), RNF43 0.62 (0.53-0.71) and TCF7L2 1.37 (1.22-1.53). The BRAF association differed by sex (interaction OR 0.49, 95% CI 0.38-0.65; p = 4.11 × 10-7). Younger pancreatic tumors had lower KRAS prevalence (adjusted OR 0.41, 95% CI 0.31-0.54). Exploratory pathway analysis in a smaller complete-coverage subset suggested higher colorectal p53-axis prevalence (80.9% versus 77.2%; q = 0.0037), without center adjustment. RNF43 did not retain false-discovery significance after exclusion of tumors with high tumor mutational burden. Site-specific associations were heterogeneous. Small bowel and anal comparisons were underpowered. Conclusions: Age at sequencing was associated with selected colorectal and pancreatic mutation patterns, including a sex-dependent colorectal BRAF association. These findings support further investigation in cohorts with diagnosis dates, microsatellite status and comparable sequencing coverage.",
+ "authors": [
+  "Ganatra NK",
+  "Abdelhakeem A",
+  "Majeed U",
+  "O'Donnell CDJ",
+  "Jones JC",
+  "Sonbol MB",
+  "Borad MJ",
+  "Bekaii-Saab TS"
+ ],
+ "categories": [
+  "basic",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43173784",
+ "importance": 0.58,
+ "key_points_ko": [
+  "AACR Project GENIE 데이터베이스를 통해 췌장암 7,900명, 대장암 18,339명 등 총 27,233명의 소화기암 환자 유전자 검사 데이터를 분석했습니다.",
+  "50세 미만 췌장암 환자는 50세 이상 환자에 비해 KRAS 변이 발견 비율이 낮았습니다(조정 오즈비 0.41, 95% 신뢰구간 0.31-0.54).",
+  "대장암에서는 50세 미만 그룹에서 TP53 변이 비율이 높았고(조정 오즈비 1.31), BRAF 변이 비율은 낮았습니다(조정 오즈비 0.53)."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": "10.3390/cancers18233732",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43173784"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-22",
+ "relevance": 0.3,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancers (Basel)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43173784/"
+ },
+ "summary_ko": "본 연구는 AACR Project GENIE 데이터베이스를 활용하여 소화기암 환자 27,233명의 유전자 변이 특성을 유전자 검사 시점 연령별로 비교 분석했습니다. 췌관선암(췌장암) 환자 7,900명이 포함된 분석에서 50세 미만의 젊은 췌장암 환자는 50세 이상 환자에 비해 KRAS 변이 빈도가 유의하게 낮았습니다. 대장암 연구에서도 TP53, BRAF 등의 변이가 연령 및 성별과 유의한 연관성을 보였습니다. 이 결과는 췌장암과 대장암의 발병 연령에 따른 분자생물학적 특성 차이를 보여줍니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Age at Sequencing and Recorded Race and Ethnicity in the Mutational Landscape of Gastrointestinal Cancer: An Analysis of 27,233 Patients in AACR Project GENIE",
+ "title_ko": "소화기암 유전자 변이 지형에서 검사 연령과 인종·민족성: AACR Project GENIE 27,233명 환자 분석",
+ "trial": null,
+ "type": "paper"
+}

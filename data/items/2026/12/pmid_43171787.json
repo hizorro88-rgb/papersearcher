@@ -1,0 +1,65 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) remains one of the most lethal malignancies, with RAS mutations, mostly KRASG12X, present in over 90% of tumors. Considered undruggable for four decades, KRAS is now targeted by a rapidly expanding class of small-molecule inhibitors. This review summarizes the mechanistic classes of direct and indirect RAS inhibitors (OFF-state and ON-state binders, mutant-selective and pan-RAS/pan-KRAS agents, and targeted degraders) and their clinical development in PDAC. KRASG12C inhibitors show limited opportunity in PDAC given the low prevalence of the targeted mutation, whereas KRASG12D-selective agents and pan-RAS/pan-KRAS inhibitors, led by daraxonrasib, have produced encouraging response rates. Daraxonrasib, a RAS(ON) tri-complex inhibitor, achieved a significant survival benefit over chemotherapy in the randomised phase III RASolute-302 trial, leading to FDA approval in previously treated metastatic PDAC, although data are scarce for RAS wild-type and non-G12 tumours, which are not covered by the updated ESMO guidelines. Resistance through on-target (RAS amplification, secondary mutations) and off-target (RTK reactivation, phenotypic plasticity) mechanisms emerges rapidly and requires translational studies. Combinations with chemotherapy, methylthioadenosine (MTA)-cooperative protein arginine methyltransferase 5 (PRMT5) inhibitors or other targeted agents, and use in the perioperative and locally advanced settings, are now being tested. With over thirty distinct compounds and at least eight randomised phase III trials open or opening, RAS-targeted therapy is rapidly transforming PDAC management, although resistance and long-term outcome data remain critical unmet needs.",
+ "authors": [
+  "Boilève A",
+  "Facchinetti F",
+  "Carné Trécesson S",
+  "Blanchet-Deverly S",
+  "Swales L",
+  "Smolenschi C",
+  "Camilleri GM",
+  "Tarabay A"
+ ],
+ "categories": [
+  "drug",
+  "treatment"
+ ],
+ "entities": [
+  "daraxonrasib"
+ ],
+ "evidence": "review",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43171787",
+ "importance": 0.72,
+ "key_points_ko": [
+  "췌관선암의 90% 이상에서 KRAS 변이가 나타나며, pan-RAS 및 KRAS G12D 표적 억제제들이 활발히 개발되고 있습니다.",
+  "daraxonrasib(다락소나십)은 3상 임상(RASolute-302)에서 항암화학요법 대비 생존 이점을 입증하여 이전에 치료받은 전이성 췌관선암에 대해 FDA 승인을 받았습니다.",
+  "30개 이상의 약제와 최소 8개의 3상 임상시험이 진행 중이며, 내성 극복을 위한 병용요법 연구가 집중되고 있습니다."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": "10.1016/j.ejca.2026.118225",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43171787"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-06",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Eur J Cancer",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43171787/"
+ },
+ "summary_ko": "췌관선암(PDAC)의 90% 이상에서 KRAS 돌연변이가 발견되며, 최근 다양한 RAS 억제제가 빠르게 개발되고 있습니다. daraxonrasib(다락소나십)을 비롯한 pan-RAS 및 KRAS G12D 표적 치료제들이 고무적인 종양 반응률을 보이고 있습니다. 특히 daraxonrasib은 무작위 3상 임상시험(RASolute-302)에서 표준 항암화학요법 대비 유의한 생존율 혜택을 보여 이전 치료를 받은 전이성 췌관선암을 대상으로 미국 FDA 승인을 받았습니다. 현재 항암화학요법이나 PRMT5 억제제와의 병용 치료 및 수술 전후 요법이 활발히 연구되고 있으나, 빠르게 발생하는 치료 내성 극복이 중요한 과제로 남아 있습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "RAS-targeted therapies in pancreatic cancer, a rapidly evolving field",
+ "title_ko": "췌장암에서의 RAS 표적 치료: 빠르게 발전하는 분야",
+ "trial": null,
+ "type": "paper"
+}

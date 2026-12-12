@@ -16,12 +16,42 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 69건 · 최근 30일 37건
+전체 71건 · 최근 30일 39건
 
 월별 보기: [2026-12](industry/2026-12.md) · [2026-11](industry/2026-11.md) · [2026-10](industry/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43173909"></a>
+#### [췌장암 위험 예측 및 조기 발견을 위한 다유전자 위험 점수의 임상적 유용성에 대한 체계적 문헌고찰](https://pubmed.ncbi.nlm.nih.gov/43173909/)
+<small>Polygenic Risk Scores for Pancreatic Cancer Risk Prediction and Early Detection: A Systematic Evidence Review of Clinical Utility</small>
+
+`논문` `종설` `진단·조기발견` `기초연구` `제약사·규제` · 2026-11-30 · PubMed · Cancers (Basel) · 중요도 0.66
+
+췌장암 위험 평가에서 다유전자 위험 점수(PRS)의 임상적 유용성을 다룬 38개 연구를 분석한 체계적 문헌고찰 결과입니다. PRS 단독 사용 시의 판별 능력은 0.56에서 0.64 수준으로 완만했습니다. 그러나 당뇨병 환자 등 사전 위험도가 높은 집단에 PRS와 임상 예측 모델을 함께 적용했을 때는 판별 능력이 0.80 이상으로 크게 상승했습니다. 실제 임상 현장에서 활용되기 위해서는 외적 검증을 거친 절대 위험도 모델과 의사결정 분석이 추가로 필요합니다.
+
+- 총 38개 연구 분석 결과, 다유전자 위험 점수(PRS) 단독의 위험 판별 능력은 0.56~0.64 수준이었습니다.
+- 일반 인구 대상 임상 모델에 PRS를 추가 시 판별 능력 증가량은 최대 0.06이었으나, 당뇨병 환자 대상 3개 연구에서는 combined 모델이 0.80을 초과했습니다.
+- 평가 대상 38개 연구 중 24개 연구가 편향 위험(Risk of bias)이 높은 것으로 판단되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43173909/) · [DOI](https://doi.org/10.3390/cancers18233858) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43173909)</small>
+
+---
+<a id="pmid-43175233"></a>
+#### [췌장 신경내분비종양의 단면 영상 소견 범위: 체계적 문헌고찰](https://pubmed.ncbi.nlm.nih.gov/43175233/)
+<small>The Spectrum of Cross-Sectional Imaging Findings of Pancreatic Neuroendocrine Neoplasms: A Systematic Review</small>
+
+`논문` `종설` `진단·조기발견` `치료 전반` `제약사·규제` `임상시험` `신경내분비종양` · 2026-11-26 · PubMed · J Clin Med · 중요도 0.60
+
+본 연구는 췌장 신경내분비종양(PanNENs)의 컴퓨터단층촬영(CT) 및 자기공명영상(MRI) 소견을 평가한 체계적 문헌고찰입니다. 총 14개의 후향적 연구를 검토하여 종양의 병리학적 등급과 영상 특성 간의 연관성을 분석했습니다. 저등급 췌장 신경내분비종양(PanNET G1/G2)은 동맥기 강한 조영증강과 명확한 경계를 보였습니다. 반면 고등급 종양(PanNET G3 및 췌장 신경내분비암종[PanNEC])은 저혈관성 조영, 불분명한 경계, 주췌관(MPD) 확장 및 낮은 겉보기 확산 계수(ADC) 소견을 주로 나타냈습니다.
+
+- 저등급 췌장 신경내분비종양(G1/G2)은 동맥기 강한 조영증강과 명확한 경계를 주로 나타냈습니다.
+- 고등급 종양(PanNET G3 및 PanNEC)은 저혈관성 조영, 불분명한 경계, 주췌관 확장, 낮은 겉보기 확산 계수(ADC) 특성을 보였습니다.
+- 비과혈관성 신경내분비종양과 췌관선암(PDAC)의 감별 시 주췌관 확장이 없고 경계가 명확한 소견 등이 구별에 도움을 주었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43175233/) · [DOI](https://doi.org/10.3390/jcm15239280) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43175233)</small>
+
+---
 <a id="pmid-43166370"></a>
 #### [췌장암 환자를 위한 자기공명영상 유도 적응형 체성 정밀 방사선 치료(SMART)의 체계적 문헌고찰 및 단일군 비율 메타분석](https://pubmed.ncbi.nlm.nih.gov/43166370/)
 <small>Stereotactic Magnetic Resonance-Guided Adaptive Radiotherapy (SMART) for Pancreatic Cancer: A Systematic Review and Single-Arm Proportional Meta-Analysis</small>

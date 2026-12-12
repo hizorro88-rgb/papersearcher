@@ -1,0 +1,119 @@
+{
+ "abstract": "The goal of this clinical trial is to evaluate efficacy, safety, and tolerability of a combined treatment approach to locally advanced pancreatic cancer, utilizing both a local (IRE) and systemic immunotherapy.\n\nAll patients undergoing IRE for the treatment of locally advanced pancreatic carcinoma will be treated with oral beta-glucan and/or ALT-803 and/or Immunotherapy.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "treatment",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "phase2",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT03080974",
+ "importance": 0.9,
+ "key_points_ko": [
+  "임상적 3기(국소 진행성) 췌장암 환자를 대상으로 비가역적 전기천공술(IRE)과 전신 면역치료의 병용 효과를 평가합니다.",
+  "선행 또는 유도 항암화학요법을 최소 2개월 이상 받은 측정 가능한 병변이 있는 환자가 참여할 수 있습니다.",
+  "목표 시험 대상자 수는 총 110명이며 현재 해외에서 환자를 모집하고 있습니다."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT03080974"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:PHASE2"
+ ],
+ "published_at": "2017-03-15",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Robert C. Martin",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT03080974"
+ },
+ "summary_ko": "국소 진행성(3기) 췌장암 환자를 대상으로 국소 치료인 비가역적 전기천공술(IRE)과 면역 치료를 함께 적용하는 2상 임상시험입니다. 최소 2개월 이상의 유도 또는 선행 화학요법을 받은 환자가 등록 대상입니다. IRE 시술을 시행한 후 면역항암제 pembrolizumab(펨브롤리주맙)과 면역보조 물질인 beta-glucan(베타글루칸), ALT-803 등을 병용하여 안전성과 유효성을 평가합니다. 총 110명의 환자 모집을 목표로 진행 중입니다.",
+ "summary_source": "llm",
+ "tags": [
+  "irreversible electroporation",
+  "ALT-803",
+  "Immunotherapy"
+ ],
+ "title": "Immunotherapy and Irreversible Electroporation in the Treatment of Advanced Pancreatic Adenocarcinoma",
+ "title_ko": "국소 진행성 췌장선암에서 비가역적 전기천공술(IRE)과 면역항암 요법 병용 치료의 2상 임상시험",
+ "trial": {
+  "conditions": [
+   "Pancreatic Adenocarcinoma"
+  ],
+  "contacts": [
+   {
+    "email": "robert.martin@louisville.edu",
+    "name": "Robert Martin, MD, PhD",
+    "phone": "502-629-3355"
+   }
+  ],
+  "eligibility_ko": "선정 기준:\n* 만 18세 이상\n* 임상적 3기(국소 진행성) 췌관선암으로 진단된 환자\n* 표준 유도/선행 화학요법을 최소 2개월 이상 받은 환자\n* 삼상 CT 또는 수술 중 초음파로 측정 가능한 병변이 있는 환자\n* 신기능(사구체여과율 30 mL/min/1.73m² 초과) 및 간기능이 적절한 환자\n* 수술 후 안정적인 상태(수술 집도의 기준 ECOG 0 또는 1)\n* 가임기 여성의 경우 임신 검사 음성 및 적절한 피임법 준수\n\n제외 기준:\n* 스크리닝 당시 췌장암에 대한 다른 임상시험에 참여 중인 환자\n* 시술 중 비활성화할 수 없는 심장박동기(pacemaker) 또는 체내 삽입형 제세동기(ICD)를 장착한 환자\n* 종양 병변 1cm 이내에 제거 불가능한 금속 보철물이 있는 환자\n* 등록 전 3개월 이내 심근경색 병력이 있거나 중대한 부정맥 및 간질 병력이 있는 환자\n* 활동성 출혈, 항응고 치료 중이거나 교정되지 않은 응고 장애가 있는 환자\n* 전신 스테로이드나 면역억제제 치료가 필요한 자가면역질환 환자\n* 폐렴 또는 간질성 폐질환 병력이 있는 환자(IRE 후 펨브롤리주맙 투여 불가)",
+  "eligibility_text": "Inclusion Criteria:\n\n* ≥ 18 years of age\n* Diagnosed with clinical stage III pancreatic cancer (per NCCN guidelines)\n* Has undergone standard of care (per NCCN guidelines) neo-adjuvant/ induction base chemotherapy for at least two months in duration\n* Tumor is measurable (bi-dimensional tumor measurements per 3 phase CT scan)\\*\n* Glomerular Filtration Rate \\> 30 mL/min/1.73 m(2)\n* Willing and able to comply with the protocol requirements\n* Able to comprehend and have signed the informed consent (ICF) to participate in the study\n* AST/ALT ≤ 3 times the upper limit of normal and total bilirubin \\< 3 times the upper limit of normal\n* Stable surgical post-operative course as defined by the operative surgeon (ECOG of 0 or 1)\n* For women of child-bearing potential (WOCBP), a pregnancy test prior to IRE\n* Must be willing to use adequate contraception\n* One of the following conditions applies during the treatment period and for at least 5 months for women and 7 months for men: (1) is a woman of non-childbearing potential (WONCBP), OR (2) is a WOCBP and using a contraceptive method that is highly effective (with a failure rate of \\< 1% per year), OR (3) is a man who is sexually active with a WOCBP and using highly effective contraception.\n\n  * if pre-op CT cannot provide 2 dimensional size criteria, then intra-operative ultrasound will be used for baseline size criteria.\n\nExclusion Criteria:\n\n* Participating in another clinical trial for the treatment of their pancreatic cancer at time of screening\n* Has not received prior anti-PD-1 therapy\n* Are pregnant or currently breast feeding\n* Have a cardiac pacemaker or Implantable Cardioverter Defibrillator implanted that cannot be deactivated during the procedure\n* Clinically significant history of epilepsy or cardiac arrhythmia\n* Have non-removable implants with metal parts within 1 cm of the target lesion\n* Had a myocardial infarction within 3 months prior to enrollment\n* Patients who are actively bleeding, anticoagulated, or have a known or suspected coagulopathy which has not been corrected\n* Patients with autoimmune disease and/or a medical condition requiring treatment with corticosteroids or other immuno-suppressive medications\n* Patients with prior history of pneumonitis/interstitial lung disease will not be eligible for post IRE pembrolizumab",
+  "enrollment": 110,
+  "has_results": false,
+  "interventions": [
+   "Pembrolizumab",
+   "Irreversible Electroporation",
+   "Beta-Glucan",
+   "ALT-803"
+  ],
+  "last_update_posted": "2026-12-11",
+  "location_countries": [
+   "United States"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [],
+   "ecog_max": 1,
+   "key_exclusions_ko": [
+    "조절 불가능한 심장박동기나 삽입형 제세동기 장착 환자",
+    "등록 전 3개월 이내 심근경색 또는 심각한 부정맥·간질 병력",
+    "면역억제제 치료가 필요한 자가면역질환 환자",
+    "폐렴 또는 간질성 폐질환 병력 환자",
+    "출혈 경향이나 교정되지 않은 응고 장애 환자"
+   ],
+   "max_prior_lines": null,
+   "measurable_required": true,
+   "min_prior_lines": 1,
+   "notes_ko": "최소 2개월 이상의 선행 화학요법을 받은 국소 진행성(3기) 췌장암 환자",
+   "prior_excluded": [],
+   "prior_required": [],
+   "setting": [
+    "locally_advanced"
+   ],
+   "source": "llm"
+  },
+  "max_age": null,
+  "min_age": "18 Years",
+  "n_locations": 1,
+  "nct_id": "NCT03080974",
+  "phase": "PHASE2",
+  "primary_completion_date": "2028-06-01",
+  "sex": "ALL",
+  "sponsor": "Robert C. Martin",
+  "start_date": "2017-08-14",
+  "status": "RECRUITING",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

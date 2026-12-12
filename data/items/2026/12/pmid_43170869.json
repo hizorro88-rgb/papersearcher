@@ -1,0 +1,59 @@
+{
+ "abstract": "Gold nanobeacons (Au-nanobeacons) are multifunctional nanostructures that integrate nucleic acid detection and gene silencing into a single theranostic platform. Comprising gold nanoparticles functionalized with hairpin antisense oligonucleotides (ASOs), Au-nanobeacons offer increased biocompatibility, stability, nuclease resistance, and efficient cellular uptake, while their intrinsic fluorescence-quenching properties enable real-time, sequence-specific detection of target sequences. These features make Au-nanobeacons powerful theranostic tools for studying gene regulation and developing nanotechnology-based gene therapeutics. This chapter describes detailed methodologies for the synthesis and functionalization of Au-nanobeacons and their application in the silencing of miR-21-5p, an oncogenic microRNA implicated in pancreatic ductal adenocarcinoma. It outlines protocols for delivering nanobeacons into three-dimensional (3D) cancer spheroids, monitoring intracellular localization and target engagement in real time using confocal fluorescence microscopy, and quantifying gene silencing efficiency by reverse transcription quantitative PCR (RT-qPCR). This approach provides a robust workflow for dual-function detection and modulation of miRNA activity in vitro.",
+ "authors": [
+  "Valente R",
+  "Fernandes AR",
+  "Baptista PV"
+ ],
+ "categories": [
+  "basic",
+  "diagnosis",
+  "drug",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43170869",
+ "importance": 0.56,
+ "key_points_ko": [
+  "금 나노비콘은 핵산 검출과 유전자 억제 기능을 하나로 결합한 테라노스틱스 기술입니다.",
+  "췌관선암 유발 microRNA인 miR-21-5p를 표적으로 하여 3차원 암 스페로이드 모델에 전달하는 프로토콜을 제시했습니다.",
+  "공초점 형광 현미경과 RT-qPCR을 활용해 세포 내 실시간 위치 확인 및 유전자 억제 효율을 측정했습니다."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": "10.1007/978-1-0716-5715-7_4",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43170869"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2027-01-01",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Methods Mol Biol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43170869/"
+ },
+ "summary_ko": "본 연구는 췌장암에서 microRNA(miRNA) 검출과 유전자 억제를 동시에 수행하는 금 나노비콘(Au-nanobeacons) 기술을 제시합니다. 금 나노입자에 헤어핀 안티센스 올리고뉴클레오타이드(ASO)를 결합하여 높은 생체 적합성과 세포 흡수율을 확보했습니다. 췌관선암(PDAC)의 발암 microRNA인 miR-21-5p를 표적으로 3차원 암 스페로이드(3D cancer spheroids) 모델에서 억제 프로토콜을 설명합니다. 이 기법은 in vitro 상에서 miRNA 활성을 모니터링하고 조절하는 테라노스틱스(진단·치료) 플랫폼을 제공합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Gold Nanobeacons for miRNA Detection and Silencing in Pancreatic Cancer",
+ "title_ko": "췌장암에서 microRNA 검출 및 억제를 위한 금 나노비콘 기술",
+ "trial": null,
+ "type": "paper"
+}

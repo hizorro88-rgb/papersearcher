@@ -1,0 +1,63 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is frequently diagnosed at an advanced stage and remains a major diagnostic challenge, which underscores the need to investigate circulating molecular biomarkers for improved disease detection. Circular RNAs (circRNAs) are potential biomarker candidates because of their stability and regulatory roles; however, the diagnostic relevance of circAPLP2, circFAT1, and circNFIX in PDAC requires further investigation. We evaluated plasma circAPLP2, circFAT1, and circNFIX expression in 65 patients with PDAC and 65 healthy controls using quantitative RT-PCR. Diagnostic performance was assessed using receiver operating characteristic (ROC) analyses, and survival associations were assessed using Kaplan-Meier and Cox regression analyses. circAPLP2 and circNFIX were upregulated in PDAC, whereas circFAT1 was downregulated (all p < 0.001). For discriminating PDAC from controls, the AUCs were 0.964 (95% CI, 0.933-0.995), 0.924 (95% CI, 0.873-0.976), and 0.986 (95% CI, 0.972-1.000), respectively. The three circRNAs also discriminated metastatic from non-metastatic PDAC (AUCs, 0.829, 0.810, and 0.817, respectively). In Firth-adjusted logistic regression, circAPLP2 (adjusted OR, 1.962), circNFIX (adjusted OR, 7.065), and circFAT1 (adjusted OR, 0.355) were associated with PDAC status. In Cox regression adjusted for TNM stage and tumor grade, only circAPLP2 was significantly associated with mortality (adjusted HR, 1.051; 95% CI, 1.021-1.083; p = 0.001); none of the three circRNAs was significantly associated with progression after adjustment. These exploratory findings indicate that further independent investigation is required for the identification of circulating circRNAs as potential PDAC biomarkers. Diagnostic and prognostic uses, however, still need to be clinically proven.",
+ "authors": [
+  "Abouelenin MAH",
+  "El Derbaly SA",
+  "Soliman SE",
+  "Abouelatta ZAM",
+  "Abdelmoneum RA",
+  "Ahmed MM",
+  "Abdelmoneim HA",
+  "Mostafa BA"
+ ],
+ "categories": [
+  "diagnosis",
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43176239",
+ "importance": 0.72,
+ "key_points_ko": [
+  "췌장암 환자와 대조군을 구별하는 AUC는 circAPLP2 0.964, circFAT1 0.924, circNFIX 0.986으로 높았습니다.",
+  "세 바이오마커 모두 전이성과 비전이성 췌장암을 구별할 수 있었습니다(AUC 각각 0.829, 0.810, 0.817).",
+  "TNM 병기 등을 보정한 분석에서 circAPLP2 발현 상승만이 사망 위험 증가(보정 위험비 1.051, p=0.001)와 유의하게 연관되었습니다."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": "10.3390/ijms272310801",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43176239"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-27",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Int J Mol Sci",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43176239/"
+ },
+ "summary_ko": "췌장관선암(PDAC) 환자 65명과 건강한 대조군 65명을 대상으로 혈장 내 환상 RNA(circRNA)인 circAPLP2, circFAT1, circNFIX의 발현을 평가했습니다. 분석 결과 circAPLP2와 circNFIX는 췌장암 환자에서 발현이 증가했고 circFAT1은 감소했습니다. 이 세 가지 바이오마커는 췌장암 진단 및 전이성 췌장암을 구별하는 데 높은 진단 정확도를 보였습니다. 병기와 종양 등급을 보정한 분석에서는 circAPLP2만이 사망 위험 증가와 유의하게 연관되어 있었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Circulating circAPLP2, circFAT1, and circNFIX in Pancreatic Ductal Adenocarcinoma: Associations with Disease Status, Metastasis, and Survival",
+ "title_ko": "췌장관선암 환자에서 혈중 circAPLP2, circFAT1, circNFIX: 질환 상태, 전이 및 생존율과의 연관성",
+ "trial": null,
+ "type": "paper"
+}

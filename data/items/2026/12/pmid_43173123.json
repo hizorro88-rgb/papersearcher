@@ -1,0 +1,59 @@
+{
+ "abstract": "BACKGROUND: The aim of this study was to compare the regional variance in surgical resection rates between CRLM versus PDAC and gastric cancer in the U.S.\nMETHODS: The 2011-2018 SEER-Medicare database was used to identify patients 66 and older, diagnosed with pathologically confirmed CRLM (stage IV) or stage I-III PDAC or gastric cancer. Variance in resection rates for CRLM, PDAC, and gastric cancer was measured across four domains: patient-level factors, regional-level factors (HSAs), random variation, and unmeasured variance.\nRESULTS: Among 8577 patients with CRLM, only 470 (5.5%) underwent liver resection within 1 year of diagnosis. The largest contributor to variation in CRLM resection was unmeasured factors (55.9%), followed by random chance (37.0%), regional factors (HSAs) (6.1%), and patient-level factors (1.0%). Similar trends were observed across all cancers combined.\nCONCLUSION: Similar to PDAC and gastric cancer, CRLM also exhibits the greatest variation in surgical resection due to unmeasured factors.",
+ "authors": [
+  "Desai M",
+  "Ruan M",
+  "Liem MNE",
+  "Teeken MD",
+  "Molina G"
+ ],
+ "categories": [
+  "surgery",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43173123",
+ "importance": 0.6,
+ "key_points_ko": [
+  "대장암 간전이 환자 8,577명 중 진단 1년 이내 간 절제 수술을 받은 비율은 5.5%(470명)에 그쳤습니다.",
+  "수술 절제율 변이에 영향을 준 주요 원인은 측정되지 않은 요인(55.9%)과 우연에 의한 변이(37.0%)였습니다.",
+  "지역적 요인(6.1%)과 환자 개인적 요인(1.0%)의 영향은 상대적으로 적었으며 췌관선암 및 위암에서도 유사한 결과를 보였습니다."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": "10.1016/j.amjsurg.2026.117411",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43173123"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-30",
+ "relevance": 0.4,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Am J Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43173123/"
+ },
+ "summary_ko": "미국 SEER-Medicare 데이터베이스(2011-2018년)를 사용하여 66세 이상의 대장암 간전이(CRLM), 1~3기 췌관선암(PDAC) 및 위암 환자를 대상으로 수술 절제율의 변이를 분석한 관찰 연구입니다. 8,577명의 대장암 간전이 환자 중 진단 후 1년 이내에 간 절제술을 받은 비율은 5.5%(470명)에 불과했습니다. 수술 절제율의 변이에 가장 큰 영향을 미친 것은 측정되지 않은 요인(55.9%)이었으며, 이러한 경향은 췌관선암 및 위암에서도 유사하게 나타났습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Evaluating variation in access to surgery for colorectal liver metastasis by using a system-level approach that includes other complex gastrointestinal cancers",
+ "title_ko": "복잡한 위장관암 비교를 통한 대장암 간전이 수술 접근성의 변이 평가",
+ "trial": null,
+ "type": "paper"
+}

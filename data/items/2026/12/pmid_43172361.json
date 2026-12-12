@@ -1,0 +1,62 @@
+{
+ "abstract": "The mammalian target of rapamycin complex 1 (mTORC1) integrates nutrient signals to regulate cell growth, metabolism, and autophagy. Although amino acid dependent mTORC1 activation is primarily mediated by the Rag GTPases, glutamine and asparagine can activate mTORC1 through a Rag-independent pathway involving the lysosomal transporter SNAT7. However, the molecular mechanisms regulating this pathway remain incompletely understood. Here, we identify CDK5 regulatory subunit-associated protein 3 (C53) as a novel regulator of SNAT7-dependent mTORC1 signaling. We demonstrate that macropinocytosis of extracellular proteins promotes the interaction of C53 with the N-terminus of SNAT7 and mTORC1. In line with these findings, C53 regulates pancreatic cancer cell growth and autophagy by modulating mTORC1 signaling. Functional assays further demonstrate that C53 plays an important role in controlling KRAS driven pancreatic cancer cell growth. Together, these findings identify C53 as a regulator of SNAT7-dependent mTORC1 signaling and reveal a mechanism linking extracellular protein derived amino acid signals to autophagy and pancreatic cancer cell growth.",
+ "authors": [
+  "Curukovic A",
+  "Guerena CD",
+  "Tiwary S",
+  "Moturi P",
+  "Molina PS",
+  "Meng D",
+  "Felan BL",
+  "Servage K"
+ ],
+ "categories": [
+  "basic",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43172361",
+ "importance": 0.49,
+ "key_points_ko": [
+  "C53 단백질이 리소좀 운반체인 SNAT7 의존성 mTORC1 신호 전달의 새로운 조절자로 확인되었습니다.",
+  "세포 외 단백질의 거대음작용이 C53과 SNAT7, mTORC1 간의 상호작용을 촉진함을 밝혔습니다.",
+  "C53은 KRAS 변이 기반 췌장암 세포의 성장과 자가포식을 조절하는 중요한 역할을 합니다."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": "10.1016/j.jbc.2026.113834",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43172361"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-11",
+ "relevance": 0.3,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Biol Chem",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43172361/"
+ },
+ "summary_ko": "이 연구는 포유류 라파마이신 표적 복합체 1(mTORC1) 신호 전달 과정을 조절하는 새로운 단백질인 C53의 작용 기전을 규명했습니다. 연구진은 세포 외 단백질의 거대음작용(macropinocytosis)이 C53과 SNAT7 운반체 및 mTORC1 간의 상호작용을 촉진함을 확인했습니다. 또한 C53이 mTORC1 신호 전달을 조절하여 췌장암 세포의 성장과 자가포식(autophagy)을 제어함을 밝혔습니다. 특히 C53은 KRAS 변이로 유도된 췌장암 세포의 성장에 중요한 역할을 하는 것으로 나타났습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "mTORC1 activity is regulated by C53 through macropinocytosis",
+ "title_ko": "거대음작용을 통한 C53의 mTORC1 활성 조절 기전",
+ "trial": null,
+ "type": "paper"
+}

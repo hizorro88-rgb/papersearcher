@@ -1,0 +1,62 @@
+{
+ "abstract": "Surveillance of individuals at high risk of pancreatic ductal adenocarcinoma (PDAC) relies on fixed-interval endoscopic ultrasound (EUS) and magnetic resonance imaging (MRI), with intervals set by gene mutations or family history. This lesion-centred model can miss progression that is under way but not yet visible, as interval cancers exist. In this critical narrative review, we explore whether pancreatic cancer risk in high-risk individuals (HRIs) can be understood as a dynamic, individualised trajectory integrating longitudinal imaging, radiomics, artificial intelligence (AI), circulating biomarkers, and germline genetics. Mild main pancreatic duct dilatation is the best-documented subtle signal in HRIs, whereas parenchymal EUS features are poorly reproducible, and quantitative serial measures are unvalidated. Radiomic and AI models can flag PDAC on prediagnostic CT, but among the studies reviewed, none applied radiomics or AI to prediagnostic EUS or MRI examinations in HRIs. Circulating markers, notably serial CA19-9 and cell-free DNA, show signals before diagnosis but lack validation in hereditary cohorts. Germline genotype sets a prior, not a trajectory. We outline a conceptual framework combining these layers to guide surveillance, distinguish current recommendations from investigational decisions, and describe PANC-GENOBIO, a translational feasibility pilot study, to explore its first components.",
+ "authors": [
+  "Rubbino F",
+  "Carnevali F",
+  "Polo EM",
+  "Poletti V",
+  "Ursino N",
+  "Abou El Zahab R",
+  "Grizzi F",
+  "Terrin M"
+ ],
+ "categories": [
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43175302",
+ "importance": 0.68,
+ "key_points_ko": [
+  "경미한 주췌관 확장은 췌장암 고위험군에서 관찰되는 가장 잘 입증된 미세 징후입니다.",
+  "라디오믹스와 인공지능(AI) 모델이 진단 전 CT에서 췌관선암을 감지할 수 있으나, 고위험군의 진단 전 EUS나 MRI에 적용된 연구는 아직 없습니다.",
+  "연속적인 CA19-9 수치 및 무세포 DNA(cfDNA) 같은 순환 바이오마커는 진단 전 신호를 보이지만 유전성 코호트에서의 검증은 아직 부족합니다."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": "10.3390/jcm15239350",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43175302"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-11-28",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Clin Med",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43175302/"
+ },
+ "summary_ko": "췌관선암(PDAC) 고위험군에 대한 기존 감시 검사는 유전자 변이나 가족력에 기반해 고정된 주기의 내시경 초음파(EUS) 및 자기공명영상(MRI)에 의존하고 있어 검사 주기 사이에 발생하는 암을 놓칠 위험이 있습니다. 이 종설 논문은 시계열 영상, 라디오믹스(radiomics), 인공지능(AI), 순환 바이오마커, 생식세포 유전학을 통합하여 고위험군의 췌장암 위험을 개인화된 동적 궤적으로 파악할 수 있는지 검토했습니다. 경미한 주췌관 확장이 고위험군에서 가장 잘 입증된 미세 징후인 반면, 췌장 실질의 EUS 소견은 재현성이 낮았으며 진단 전 EUS나 MRI에 AI 모델을 적용한 연구는 아직 없었습니다. 연구진은 이러한 다중 요소를 결합한 감시 개념 체계를 제시하고 관련 가능성을 탐색하는 'PANC-GENOBIO' 시험 연구를 소개했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "From Genetic Susceptibility to Biological Progression: Artificial Intelligence and Multimodal Surveillance for Early Pancreatic Cancer Detection-Critical Narrative Review with a Translational Perspective",
+ "title_ko": "유전적 감수성에서 생물학적 진행까지: 췌장암 조기 발견을 위한 인공지능과 다중 모달 감시 체계에 관한 고찰",
+ "trial": null,
+ "type": "paper"
+}

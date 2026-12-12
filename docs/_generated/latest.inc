@@ -1,6 +1,6 @@
-<div class="ps-stats"><div class="ps-stat"><b>1,788</b><span>누적 수집<br><small>논문·소식 1,131 · 임상시험 657</small></span></div><div class="ps-stat"><b>+26</b><span>오늘 신규<br><small>갱신 24건</small></span></div><div class="ps-stat"><b>32</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
+<div class="ps-stats"><div class="ps-stat"><b>1,822</b><span>누적 수집<br><small>논문·소식 1,160 · 임상시험 662</small></span></div><div class="ps-stat"><b>+34</b><span>오늘 신규<br><small>갱신 30건</small></span></div><div class="ps-stat"><b>32</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
 
-최근 수집일: [2026-12-11](_generated/daily/2026/12/11.md)
+최근 수집일: [2026-12-12](_generated/daily/2026/12/12.md)
 
 <a id="nct-nct06989437"></a>
 #### [전이성 췌장암 및 악액질 환자를 위한 ponsegromab 평가 제2b/3상 임상시험](https://clinicaltrials.gov/study/NCT06989437)

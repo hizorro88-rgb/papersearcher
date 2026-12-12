@@ -1,0 +1,65 @@
+{
+ "abstract": "BACKGROUND: Delayed gastric emptying (DGE) is among the most frequent complications of pancreaticoduodenectomy (PD) and can delay adjuvant therapy. Dexmedetomidine is widely used during major cancer surgery, but α2-adrenergic activation inhibits gastrointestinal motility, and whether the cumulative intraoperative dose affects recovery after PD is unknown.\nMETHODS: In this single-centre retrospective cohort, 298 patients undergoing PD (2019-2025) were analysed. Cumulative intraoperative dexmedetomidine dose was categorised as none (n = 66), low (≤30 µg, n = 87), medium (>30 to ≤50 µg, n = 84) and high (>50 µg, n = 61). Outcomes were derived from the recorded nasogastric tube and oral intake days using International Study Group of Pancreatic Surgery thresholds; the primary outcome was severe (grade C) DGE. Multivariable logistic regression with trend, spline, subgroup, sensitivity and E-value analyses was used.\nRESULTS: Severe DGE increased across dose groups (6.1%, 10.3%, 15.5% and 24.6%; p for trend = 0.002). After adjustment, each dose-level increase was associated with severe DGE (odds ratio [OR] 1.72, 95% confidence interval [CI] 1.19-2.48), clinically relevant DGE (OR 1.34, 1.04-1.72) and Clavien-Dindo grade ≥ III complications (OR 1.52, 1.07-2.15); high versus no dexmedetomidine, OR 3.90 (1.23-12.35). Risk rose in a graded manner without departure from linearity (p = 0.10). Findings did not differ by calendar period (interaction p = 0.60), but the age interaction was borderline (p = 0.057), with a larger estimate in younger patients (E-value 3.36; 1.46 at the confidence limit).\nCONCLUSIONS: Higher intraoperative dexmedetomidine dose was associated with impaired gastrointestinal recovery and more severe complications after PD, contrasting with trials in other abdominal procedures. Dose was not randomised and severe events were few, so these findings are hypothesis-generating.",
+ "authors": [
+  "Li H",
+  "Han C",
+  "Zhu W",
+  "Yang J",
+  "Yang C",
+  "Liu Y",
+  "Wei J",
+  "Tan H"
+ ],
+ "categories": [
+  "surgery",
+  "supportive",
+  "treatment"
+ ],
+ "entities": [
+  "whipple"
+ ],
+ "evidence": "observational",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43173894",
+ "importance": 0.72,
+ "key_points_ko": [
+  "중증(grade C) 위배출지연(DGE) 발생률은 덱스메데토미딘 미사용군 6.1%, 저용량군 10.3%, 중용량군 15.5%, 고용량군 24.6%로 용량에 따라 유의하게 증가했습니다(경향성 p = 0.002).",
+  "보정 후 용량 단계가 1단계 증가할 때마다 중증 위배출지연 위험은 1.72배(OR 1.72), Clavien-Dindo 3등급 이상의 주요 합병증 위험은 1.52배(OR 1.52) 증가했습니다.",
+  "고용량군(>50 µg)은 미사용군에 비해 중증 위배출지연 발생 위험이 3.90배(OR 3.90, 95% CI 1.23-12.35) 높았습니다."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": "10.3390/cancers18233844",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43173894"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-30",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancers (Basel)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43173894/"
+ },
+ "summary_ko": "췌장 및 팽대부 주위 종양으로 췌십이지장절제술을 받은 환자 298명을 대상으로 수술 중 진정·마취 보조제인 dexmedetomidine(덱스메데토미딘) 투여량이 수술 후 위배출지연(DGE)에 미치는 영향을 분석한 후향적 연구입니다. 수술 중 투여한 덱스메데토미딘 용량을 4개 군(미사용, 저용량, 중용량, 고용량)으로 나누어 평가했습니다. 분석 결과, 수술 중 덱스메데토미딘 투여량이 많을수록 중증 위배출지연 발생률이 유의하게 증가했습니다. 연구진은 고용량 투여가 수술 후 위장관 기능 회복 지연 및 중증 합병증 위험과 연관될 수 있으나 후향적 연구이므로 추가 검증이 필요하다고 결론지었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Dexmedetomidine Dose and Delayed Gastric Emptying After Pancreaticoduodenectomy for Pancreatic and Periampullary Tumours: A Single-Centre Retrospective Cohort Study",
+ "title_ko": "췌장 및 팽대부 주위 종양에 대한 췌십이지장절제술 후 덱스메데토미딘 용량과 위배출지연의 연관성: 단일 기관 후향적 코호트 연구",
+ "trial": null,
+ "type": "paper"
+}

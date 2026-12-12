@@ -1,0 +1,113 @@
+{
+ "abstract": "This trial is a Phase Ib/II study. All patients are stage IV pancreatic cancer (PDAC) patients with Eastern Cooperative Oncology Group (ECOG) performance status of 0-1. The purpose of this study is to evaluate the safety and efficacy of AK112 and Cadonilimab combined with chemotherapy as first-line treatment for patients with metastatic pancreatic cancer.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "drug",
+  "treatment"
+ ],
+ "entities": [
+  "gem-nabp"
+ ],
+ "evidence": "phase2",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT06646055",
+ "importance": 0.87,
+ "key_points_ko": [
+  "전이성 췌장암 환자의 1차 치료로 AK112, 카도닐리맙(cadonilimab), 항암화학요법 병용의 안전성과 효과를 평가합니다.",
+  "연구 목표 대상자 수는 총 110명이며, ECOG 수행능력 평가 점수 0-1점인 환자가 대상입니다.",
+  "BRCA1/2 또는 PALB2 유전자 변이가 있는 환자는 시험 대상에서 제외됩니다."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT06646055"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:PHASE1/PHASE2"
+ ],
+ "published_at": "2024-10-17",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Akeso",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT06646055"
+ },
+ "summary_ko": "이 연구는 전이성 췌관선암(PDAC) 환자를 대상으로 하는 1b/2상 임상시험입니다. 전이 단계에서 이전에 전신 항암치료를 받은 적이 없는 환자에게 1차 치료로 AK112 및 카도닐리맙(cadonilimab)을 항암화학요법(젬시타빈+nab-파클리탁셀)과 병용 투여합니다. 연구의 목적은 이러한 병용요법의 안전성과 유효성을 평가하는 것입니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "AK112 and Cadonilimab Combined With Chemotherapy for 1L Treatment of Metastatic Pancreatic Cancer",
+ "title_ko": "전이성 췌장암 1차 치료로서 AK112 및 카도닐리맙(Cadonilimab)과 항암화학요법 병용요법 연구",
+ "trial": {
+  "conditions": [
+   "Metastatic Pancreatic Ductal Adenocarcinoma"
+  ],
+  "contacts": [],
+  "eligibility_ko": "선정 기준:\n- 만 18세 이상 75세 이하의 성인\n- 조직학적 또는 세포학적으로 확인된 전이성 췌관선암(PDAC)\n- 전이성 질환에 대해 이전에 전신 항암치료를 받은 적이 없는 환자\n- ECOG 수행능력 평가 점수 0-1점\n- 기대 여명이 3개월 이상인 환자\n- RECIST 1.1 기준에 따른 측정 가능한 병변 보유\n- 적절한 장기 기능 보유\n\n제외 기준:\n- 췌관선암 외 다른 병리학적 유형의 췌장암\n- BRCA1/2 또는 PALB2 유전자 변이 보유\n- 활동성 중추신경계(뇌) 전이\n- 최근 5년 이내 다른 악성 종양의 병력\n- 전신 치료가 필요한 활동성 감염\n- 급성 또는 아급성 췌장염\n- 전신 혈관신생 억제 치료를 받고 있는 경우",
+  "eligibility_text": "Inclusion Criteria:\n\n1. Be able and willing to provide written informed consent and to comply with all requirements of study participation (including all study procedures).\n2. ≥18 years old and ≤ 75 years (regardless of sex).\n3. ECOG performance status 0-1\n4. Life expectancy longer than 3 months.\n5. Histologically or cytologically confirmed diagnosis of metastatic pancreatic ductal carcinoma (PDAC).\n6. No prior systemic anti-tumor therapy for metastatic PDAC.\n7. Adequate organ function.\n8. Measurable disease based on Response Evaluation Criteria in Solid Tumors (RECIST) 1.1.\n\nExclusion Criteria:\n\n1. Histological or cytological diagnosis of other pathological types.\n2. BRCA1/2 or PALB2 mutations.\n3. Participating in another clinical research.\n4. Active central nervous system (CNS) metastases.\n5. Undergoing systemic antiangiogenic therapy.\n6. Acute or subacute pancreatitis.\n7. Other known malignancies within five years.\n8. Active infection requiring systemic therapy.",
+  "enrollment": 110,
+  "has_results": false,
+  "interventions": [
+   "AK112, Cadonilimab, nab-paclitaxel, gemcitabine",
+   "AK112, Cadonilimab, nab-paclitaxel, gemcitabine",
+   "AK112, Cadonilimab, nab-paclitaxel, gemcitabine",
+   "AK112, nab-paclitaxel, gemcitabine",
+   "nab-paclitaxel, gemcitabine"
+  ],
+  "last_update_posted": "2026-12-11",
+  "location_countries": [
+   "China"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [
+    "BRCA_PALB2"
+   ],
+   "biomarkers_required": [],
+   "ecog_max": 1,
+   "key_exclusions_ko": [
+    "활동성 중추신경계(뇌) 전이",
+    "최근 5년 이내의 다른 악성 종양 병력",
+    "전신 치료가 필요한 활동성 감염 질환",
+    "급성 또는 아급성 췌장염"
+   ],
+   "max_prior_lines": 0,
+   "measurable_required": true,
+   "min_prior_lines": 0,
+   "notes_ko": "이전 전신 치료를 받지 않은 전이성 췌관선암 환자 중 BRCA 및 PALB2 변이가 없는 환자를 위한 1차 치료 임상시험입니다.",
+   "prior_excluded": [],
+   "prior_required": [],
+   "setting": [
+    "metastatic"
+   ],
+   "source": "llm"
+  },
+  "max_age": "75 Years",
+  "min_age": "18 Years",
+  "n_locations": 1,
+  "nct_id": "NCT06646055",
+  "phase": "PHASE1/PHASE2",
+  "primary_completion_date": "2026-07-30",
+  "sex": "ALL",
+  "sponsor": "Akeso",
+  "start_date": "2025-01-21",
+  "status": "ACTIVE_NOT_RECRUITING",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

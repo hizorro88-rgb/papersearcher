@@ -16,12 +16,29 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 298건 · 최근 30일 136건
+전체 305건 · 최근 30일 141건
 
 월별 보기: [2026-12](supportive/2026-12.md) · [2026-11](supportive/2026-11.md) · [2026-10](supportive/2026-10.md)
 
 ## 최근 30일
 
+<a id="nct-nct05116072"></a>
+#### [수술 후 췌장 누출 고위험 환자에서 전췌장절제술 및 문맥 내 자가 도도세포 이식술(TPIAT)의 유효성과 안전성 평가](https://clinicaltrials.gov/study/NCT05116072)
+<small>Efficacy and Safety of TPIAT for Resectable Adenocarcinoma of the Pancreas Region at High Risk of Postoperative Fistula</small>
+
+`임상시험` `2상` `수술` `신약·치료제` `지지요법·삶의질` · 2021-11-10 · ClinicalTrials.gov · University Hospital, Lille · 중요도 0.90
+
+**NCT05116072** · 1상/2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT05116072.md)
+
+이 임상시험은 췌장두부암, 십이지장암, 유두부암 등 국소 절제 가능한 췌장 지역 선암 환자를 대상으로 전췌장절제술 후 문맥 내 자가 도도세포 이식술(TPIAT)을 평가합니다. 췌장십이지장절제술 후 발생할 수 있는 심각한 췌장 누출(fistula) 위험을 없애고, 보조 항암화학요법의 완료율을 높이는 것을 목표로 합니다. TPIAT는 수술 후 발생할 수 있는 취약성 당뇨병(brittle diabetes)을 예방하고 대사 조절을 유지하기 위해 시행됩니다. 초록에 따르면 적절한 글루코스 대사 조절과 외인성 인슐린 필요량 감소가 3년 시점에서 70%의 사례에서 효과적인 이식편 기능으로 관찰되었습니다.
+
+- 췌장십이지장절제술은 약 20%의 임상적으로 유의한 수술 후 췌장 누출을 유발합니다.
+- 중증 췌장 누출(C등급)을 겪은 환자의 약 67.4%는 항암화학요법을 받지 못합니다.
+- TPIAT는 3년 시점에서 70%의 사례에서 효과적인 이식편 기능과 적절한 포도당 대사 조절을 허용합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT05116072) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT05116072)</small>
+
+---
 <a id="nct-nct04074135"></a>
 #### [폰 히펠-린다우(VHL) 질환 관련 췌장 신경내분비종양의 자연경과 및 관리](https://clinicaltrials.gov/study/NCT04074135)
 <small>Natural History and Management of Von Hippel-Lindau (VHL) Associated Pancreatic Neuroendocrine Tumors</small>
@@ -30,11 +47,11 @@ search:
 
 **NCT04074135** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04074135.md)
 
-이 연구는 폰 히펠-린다우(VHL) 질환을 앓고 있는 환자들을 대상으로 췌장 병변의 자연경과를 평가하고 68-Gallium DOTATATE PET/CT 스캔의 진단 유효성을 평가합니다. 12세 이상의 VHL 진단 환자 및 췌장 병변이 있는 환자가 참여 대상입니다. 연구진은 정기적인 영상 검사, 혈액 및 소변 검사, 임상 평가를 진행합니다.
+이 연구는 폰 히펠-린다우(VHL) 질환을 앓고 있는 환자들을 대상으로 췌장 병변의 자연경과를 평가하고 68-Gallium DOTATATE PET/CT 스캔의 유용성을 평가하기 위한 임상시험입니다. 12세 이상의 VHL 진단 환자 중 췌장에 낭종이나 종양 등의 병변이 있는 환자가 참여 대상입니다. 연구진은 정기적인 영상 검사, 혈액 및 소변 검사, 유전자 분석 등을 통해 환자의 상태를 장기적으로 추적 관찰합니다.
 
-- 목표 참여 인원은 총 740명입니다.
-- 12세 이상의 VHL 진단 및 췌장 병변이 있는 환자가 참여합니다.
-- 중재 방법으로 68-Gallium DOTATATE PET/CT 스캔을 사용합니다.
+- 대상 질환은 췌장 병변이 동반된 폰 히펠-린다우(VHL) 질환입니다.
+- 중재 방법으로 68-Gallium DOTATATE PET/CT 영상 검사를 활용합니다.
+- 목표 참여 인원은 최대 740명입니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT04074135) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04074135)</small>
 
@@ -52,24 +69,130 @@ search:
 - 당뇨 전 단계 환자 중 3년 후 정상 혈당으로 회복된 경우 췌장암 위험이 유의하게 증가하지 않았습니다(조정 위험비 1.12).
 - 당뇨 전 단계가 지속되거나(조정 위험비 1.42) 당뇨병으로 진행된 경우(조정 위험비 1.58) 췌장암 발생 위험이 높게 유지되었습니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43165171/) · [DOI](https://doi.org/10.1001/jamaoncol.2026.5288) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43165171)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43165171/) · [DOI](https://doi.org/10.1001/jamaoncol.2026.5288) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13856736/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43165171)</small>
+
+---
+<a id="pmid-43172423"></a>
+#### [광범위 통각과민, 췌장선암 환자의 사망 위험 예측 지표](https://pubmed.ncbi.nlm.nih.gov/43172423/)
+<small>Widespread Hyperalgesia Predicts Mortality in Pancreatic Adenocarcinoma</small>
+
+`논문` `관찰연구` `지지요법·삶의질` `치료 전반` · 2026-12-11 · PubMed · J Pain · 중요도 0.77
+
+췌장선암(PDAC) 환자 143명을 대상으로 진단 후 췌장 정량적 감각 검사(P-QST)를 시행하여 통증 반응 변화와 예후의 관계를 전향적으로 분석했습니다. 전체 환자는 정상 통증 반응(84명), 분절성 통각과민(30명), 광범위 통각과민(29명)으로 분류되었습니다. 분석 결과, 광범위 통각과민(widespread hyperalgesia)이 있는 환자군은 병기 및 진통제 치료 등 기존 임상 요인을 보정한 후에도 사망 위험이 2.33배 높았습니다. 이는 중추 통증 처리의 변화를 반영하는 광범위 통각과민이 독립적인 사망 위험 예측 인자가 될 수 있음을 시사합니다.
+
+- 광범위 통각과민이 있는 췌장선암 환자는 정상 환자 대비 사망 위험비(HR)가 1.96배(95% CI 1.14-3.35) 높았습니다.
+- 나이, 성별, 병기, 마약성 진통제 치료 등을 보정한 후에도 광범위 통각과민군의 사망 위험은 2.33배 높게 유지되었습니다(조정 HR 2.33, 95% CI 1.30-4.15).
+- 분절성 통각과민(segmental hyperalgesia) 환자군은 사망 위험과 유의한 연관성을 보이지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43172423/) · [DOI](https://doi.org/10.1016/j.jpain.2026.106518) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43172423)</small>
 
 ---
 <a id="nct-nct07791550"></a>
-#### [췌장암 화학요법 환자의 삶의 질 향상을 위한 팔단진(Baduanjin) 운동 임상시험](https://clinicaltrials.gov/study/NCT07791550)
+#### [췌장암 화학요법 환자의 삶의 질을 위한 팔단진 운동](https://clinicaltrials.gov/study/NCT07791550)
 <small>Baduanjin for Quality of Life in Pancreatic Cancer Chemotherapy</small>
 
 `임상시험` `기타` `지지요법·삶의질` `치료 전반` `진단·조기발견` · 2026-08-28 · ClinicalTrials.gov · Tianjin Medical University Cancer Institute and Hospital · 중요도 0.74
 
 **NCT07791550** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07791550.md)
 
-이 연구는 NALIRIFOX 화학요법을 받는 췌장암 환자 96명을 대상으로 12주간의 팔단진(Baduanjin) 운동 프로그램의 효과를 평가하는 다기관 무작위 대조 임상시험입니다. 환자들은 팔단진 운동 중재군과 일반 관리 대조군으로 1:1 무작위 배정됩니다. 주요 평가변수는 EORTC QLQ-C30을 통해 측정한 삶의 질이며, 이차적으로 불안, 우울, 심폐 기능, 치료 순응도 등을 평가합니다. 초록에 명시된 결과는 아직 없습니다.
+이 임상시험은 NALIRIFOX 항암화학요법을 받는 췌장암 환자 96명을 대상으로 12주 동안 팔단진(Baduanjin) 운동 중재가 삶의 질과 심리적 증상에 미치는 효과를 평가합니다. 환자들은 1:1로 무작위 배정되어 팔단진 운동 그룹 또는 통상 치료 대조 그룹으로 나뉩니다. 주요 결과 지표는 EORTC QLQ-C30을 이용한 삶의 질 평가입니다.
 
-- 목표 환자 수는 총 96명이며, 1:1 비율로 중재군과 대조군에 배정됩니다.
-- 중재군은 12주 동안 화학요법 주기에 맞춰 조정된 단계별 팔단진(Baduanjin) 운동을 수행합니다.
-- 주요 평가변수는 EORTC QLQ-C30으로 측정한 삶의 질입니다.
+- 목표 환자 수는 총 96명이며, 1:1 비율로 무작위 배정됩니다.
+- 중재 그룹은 12주 동안 증상 주기에 맞춘 단계별 팔단진 운동 프로그램을 수행합니다.
+- 주요 평가지표는 EORTC QLQ-C30으로 측정한 삶의 질입니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07791550) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07791550)</small>
+
+---
+<a id="pmid-43173894"></a>
+#### [췌장 및 팽대부 주위 종양에 대한 췌십이지장절제술 후 덱스메데토미딘 용량과 위배출지연의 연관성: 단일 기관 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43173894/)
+<small>Dexmedetomidine Dose and Delayed Gastric Emptying After Pancreaticoduodenectomy for Pancreatic and Periampullary Tumours: A Single-Centre Retrospective Cohort Study</small>
+
+`논문` `관찰연구` `수술` `지지요법·삶의질` `치료 전반` · 2026-11-30 · PubMed · Cancers (Basel) · 중요도 0.72
+
+췌장 및 팽대부 주위 종양으로 췌십이지장절제술을 받은 환자 298명을 대상으로 수술 중 진정·마취 보조제인 dexmedetomidine(덱스메데토미딘) 투여량이 수술 후 위배출지연(DGE)에 미치는 영향을 분석한 후향적 연구입니다. 수술 중 투여한 덱스메데토미딘 용량을 4개 군(미사용, 저용량, 중용량, 고용량)으로 나누어 평가했습니다. 분석 결과, 수술 중 덱스메데토미딘 투여량이 많을수록 중증 위배출지연 발생률이 유의하게 증가했습니다. 연구진은 고용량 투여가 수술 후 위장관 기능 회복 지연 및 중증 합병증 위험과 연관될 수 있으나 후향적 연구이므로 추가 검증이 필요하다고 결론지었습니다.
+
+- 중증(grade C) 위배출지연(DGE) 발생률은 덱스메데토미딘 미사용군 6.1%, 저용량군 10.3%, 중용량군 15.5%, 고용량군 24.6%로 용량에 따라 유의하게 증가했습니다(경향성 p = 0.002).
+- 보정 후 용량 단계가 1단계 증가할 때마다 중증 위배출지연 위험은 1.72배(OR 1.72), Clavien-Dindo 3등급 이상의 주요 합병증 위험은 1.52배(OR 1.52) 증가했습니다.
+- 고용량군(>50 µg)은 미사용군에 비해 중증 위배출지연 발생 위험이 3.90배(OR 3.90, 95% CI 1.23-12.35) 높았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43173894/) · [DOI](https://doi.org/10.3390/cancers18233844) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43173894)</small>
+
+---
+<a id="nct-nct06645808"></a>
+#### [고형암 환자를 대상으로 한 두 가지 바투맙(Vartumab) 항체 절편 PET 영상 평가 시험](https://clinicaltrials.gov/study/NCT06645808)
+<small>PET-imaging of Two Vartumabs in Patients With Solid Tumors</small>
+
+`임상시험` `1상` `진단·조기발견` `신약·치료제` `지지요법·삶의질` · 2024-10-17 · ClinicalTrials.gov · Var2 Pharmaceuticals · 중요도 0.70
+
+**NCT06645808** · 초기 1상 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT06645808.md)
+
+암태아성 콘드로이틴 황산염(oncofetal Chondroitin Sulfate)을 표적하는 두 가지 방사선 표지 항체 절편(89Zr-C9scFv 및 89Zr-F8scFv)의 체내 분포와 약리학적 특성을 평가하는 0상 미세용량(microdosing) PET/CT 분자 영상 임상시험입니다. 췌장암을 포함하여 병기 1기에서 4기까지의 다양한 고형암 환자를 대상으로 진행되었습니다. 방사성 동위원소 지르코늄-89(89Zr)로 표지된 극소량의 단일클론항체 단편을 1회 투여하여 종양 축적과 체내 소실 경로를 확인하고 최적의 표적화 후보를 탐색했습니다.
+
+- 정상 조직에는 거의 없고 대부분의 암에 발현되는 암태아성 콘드로이틴 황산염을 표적하는 2종의 항체 절편(C9, F8)에 대한 최초 인체 대상 영상 연구입니다.
+- 췌장암 등 다양한 고형암 환자를 대상으로 30 nmol 미만의 극소량 단회 투여를 통해 약동학 및 생체 내 분포를 평가했습니다.
+- 양전자방출단층촬영(PET/CT)을 통해 두 후보 물질 중 어떤 것이 환자의 종양을 더 우수하게 표적하는지 확인했습니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT06645808) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06645808)</small>
+
+---
+<a id="pmid-43169019"></a>
+#### [진행성 췌장암 환자에서 피복형 금속 스텐트 삽입 후 골격근량 감소가 담도 스텐트 개통 기간 및 생존에 미치는 영향](https://pubmed.ncbi.nlm.nih.gov/43169019/)
+<small>Longitudinal Skeletal Muscle Depletion Impacts Biliary Stent Patency and Survival After Covered Metal Stent Placement in Advanced Pancreatic Cancer</small>
+
+`논문` `관찰연구` `지지요법·삶의질` `치료 전반` · 2026-12-09 · PubMed · DEN Open · 중요도 0.69
+
+악성 담도 폐쇄를 동반한 진행성 췌장암 환자 115명을 대상으로 피복형 금속 스텐트 삽입 후 골격근량 변화가 스텐트 유지와 생존에 미치는 영향을 후향적으로 분석한 연구입니다. 시술 전 골격근량 지수(SMI) 감소는 스텐트 개통 기간이나 생존율과 유의한 연관이 없었습니다. 반면 스텐트 삽입 후 추적 관찰에서 골격근량이 지속적으로 크게 감소한 환자는 재발성 담도 폐쇄 위험이 약 2배 높았고 전체 생존기간(OS)도 유의하게 짧았습니다. 시술 관련 부작용 발생률은 근육량 상태에 따른 차이가 없었습니다.
+
+- 스텐트 삽입 후 지속적인 골격근량 감소는 재발성 담도 폐쇄 발생 위험(HR 2.06, p=0.030)을 2배 이상 높이는 독립적 예측 인자였습니다.
+- 시술 후 골격근량 감소가 큰 환자는 전체 생존기간(OS) 또한 유의하게 단축되었습니다(HR 2.30, p=0.006).
+- 시술 전 낮은 골격근량 상태 자체는 스텐트 개통 기간이나 생존기간과 유의한 연관성을 보이지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43169019/) · [DOI](https://doi.org/10.1002/deo2.70474) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13852072/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43169019)</small>
+
+---
+<a id="pmid-43175305"></a>
+#### [담즙 정체 생화학적 지표에 따른 췌장담도 악성 종양과 담도 결석 환자 간 혈청 단백체 차이: 탐색적 단일 기관 단면 연구](https://pubmed.ncbi.nlm.nih.gov/43175305/)
+<small>Serum Proteomic Differences Between Pancreatobiliary Malignancies and Biliary Lithiasis in Relation to Cholestatic Biochemistry: An Exploratory Single-Centre Cross-Sectional Study</small>
+
+`논문` `관찰연구` `진단·조기발견` `기초연구` `지지요법·삶의질` · 2026-11-28 · PubMed · J Clin Med · 중요도 0.66
+
+본 연구는 췌관선암(PDAC), 문부성 담도암, 담낭암 등 췌장담도 악성 종양 환자와 담도 결석 환자의 혈청 단백체 차이를 분석했습니다. 총 57개의 혈청 검체(췌장암 15명, 담도암 15명, 담낭암 15명, 담도 결석 12명)를 대상으로 635개 단백질을 분석했습니다. 보정 전에는 악성 종양군에서 26개 단백질 발현이 낮게 나타났으나, 빌리루빈(bilirubin) 수준을 보정한 후에는 유의미한 차이를 보인 단백질이 없었습니다. 연구진은 혈청 단백체 분석 결과가 담즙 정체 생화학적 상태에 크게 영향받으므로 암 특이적 진단 지표로 활용하기에는 한계가 있다고 결론지었습니다.
+
+- 췌장담도 악성 종양 45명과 담도 결석 12명 등 총 57명의 혈청에서 635개 단백질을 분석했습니다.
+- 보정 전 악성 종양군과 담도 결석군 비교 시 26개 단백질이 유의미하게 발현 감소했습니다.
+- 연령, 성별, C-반응성 단백질(CRP) 및 빌리루빈 수치를 추가 보정한 후에는 유의미한 차이를 유지한 단백질이 없었습니다.
+- 단백체 보정 수치의 중간 감쇄율은 24.15%로 담즙 정체 생화학 지표의 영향을 크게 받는 것으로 나타났습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43175305/) · [DOI](https://doi.org/10.3390/jcm15239354) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43175305)</small>
+
+---
+<a id="pmid-43173827"></a>
+#### [췌장암 환자의 코로나19 백신 접종과 예후에 관한 독자 투고에 대한 답변서](https://pubmed.ncbi.nlm.nih.gov/43173827/)
+<small>The Letter to the Editor Regarding COVID-19 Vaccination and Prognosis in Pancreatic Cancer. Reply to Suzuki, S. Comment on &quot;Abue et al. Repeated COVID-19 Vaccination as a Poor Prognostic Factor in Pancreatic Cancer: A Retrospective, Single-Center Cohort Study. Cancers 2025, 17, 2006&quot;</small>
+
+`논문` `기타` `지지요법·삶의질` `치료 전반` · 2026-11-26 · PubMed · Cancers (Basel) · 중요도 0.65
+
+이 글은 췌장암 환자에서 반복적인 코로나19(COVID-19) 백신 접종이 불량한 예후 인자로 작용한다는 이전 연구에 대해 제기된 질의에 대한 저자들의 답변 서한입니다. 제공된 텍스트에는 구체적인 분석 수치나 세부 논의 내용이 명시되지 않았습니다. 상세한 반론 내용 및 추가 임상 결과는 초록에 명시되지 않았습니다.
+
+- 췌장암 환자의 코로나19 백신 접종과 예후에 대한 선행 연구 관련 독자 의견에 답변하는 서한입니다.
+- 구체적인 분석 수치 및 추가 결과는 초록에 명시되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43173827/) · [DOI](https://doi.org/10.3390/cancers18233777) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43173827)</small>
+
+---
+<a id="pmid-43170318"></a>
+#### ['당뇨전단계에서 낮은 혈당 상태가 췌장암 위험과 연관된다' 연구에 대한 코멘트 답변](https://pubmed.ncbi.nlm.nih.gov/43170318/)
+<small>Response to comment on &#x27;Lower glycemic status was associated with pancreatic cancer risk in prediabetes&#x27;</small>
+
+`논문` `기타` `기초연구` `진단·조기발견` `지지요법·삶의질` · 2026-12-11 · PubMed · J Diabetes Investig · 중요도 0.60
+
+본 논문은 당뇨전단계(prediabetes) 환자의 혈당 상태와 췌장암 발병 위험의 연관성을 다룬 기존 논문에 대해 제기된 코멘트에 대한 답변입니다. 연구진은 이전 연구 결과와 관련된 학술적 질의에 대해 논의를 진행했습니다. 구체적인 추가 데이터나 핵심 수치는 초록에 명시되지 않았습니다.
+
+- 당뇨전단계 환자의 혈당 수준과 췌장암 위험 간의 연관성 연구에 대한 독자의 의견에 답변하는 글입니다.
+- 구체적인 임상 수치나 수술·치료 관련 결과는 초록에 명시되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43170318/) · [DOI](https://doi.org/10.1111/jdi.70520) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13856952/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43170318)</small>
 
 ---
 <a id="pmid-43163417"></a>
@@ -179,24 +302,6 @@ search:
 - 연구 기간은 약 3년 동안 진행됩니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07769502) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07769502)</small>
-
----
-<a id="nct-nct05116072"></a>
-#### [수술 후 췌장루 고위험 환자에서 절제 가능한 췌장암에 대한 전체 췌장절제술 및 문맥 내 췌도 자가이식(TPIAT)의 효능 및 안전성](https://clinicaltrials.gov/study/NCT05116072)
-<small>Efficacy and Safety of TPIAT for Resectable Adenocarcinoma of the Pancreas Region at High Risk of Postoperative Fistula</small>
-
-`임상시험` `2상` `수술` `신약·치료제` `지지요법·삶의질` · 2021-11-10 · ClinicalTrials.gov · University Hospital, Lille · 중요도 0.90
-
-**NCT05116072** · 1상/2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT05116072.md)
-
-이 임상시험은 췌장두부암 등 절제 가능한 췌장 지역 선암 환자 중 수술 후 췌장루(postoperative pancreatic fistula) 고위험군을 대상으로 합니다. 표준적인 췌십이지장절제술 대신 전체 췌장절제술 및 문맥 내 췌도 자가이식(total pancreatectomy with intraportal islet autotransplantation, TPIAT)을 시행하여 수술 후 췌장루 위험을 없애고 보조 항암치료 완료율을 높이는지 평가합니다. 3년간 70%의 사례에서 효과적인 이식편 기능과 적절한 혈당 조절 유지를 목표로 합니다. 본 연구는 1상 및 2상 임상시험으로 진행됩니다.
-
-- 췌십이지장절제술 후 임상적으로 유의한 수술 후 췌장루(postoperative pancreatic fistula) 발생률은 약 20%입니다.
-- 중증 췌장루(C등급)를 겪은 환자의 약 67.4%는 항암치료를 전혀 받지 못해 전체적인 항암 치료 전략이 조기에 중단될 수 있습니다.
-- 전체 췌장절제술과 췌도 자가이식(TPIAT)을 통해 췌장루 위험을 완전히 제거하고 보조 항암치료의 접근성을 높이고자 합니다.
-- 이식된 내분비 췌도는 3년 시점에서 70%의 사례에서 외생 인슐린 필요량을 줄이며 효과적인 이식편 기능을 보였습니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT05116072) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT05116072)</small>
 
 ---
 <a id="pmid-43149926"></a>
@@ -2123,36 +2228,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 환자는 시술 2일 후 특별한 합병증 없이 정상적으로 퇴원했습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43012007/) · [DOI](https://doi.org/10.12890/2026_007278) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13750782/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43012007)</small>
-
----
-<a id="pmid-43004285"></a>
-#### [간담췌암 수술 환자의 기능적 결과에 미치는 운동 포함 다모달 수술 전 재활의 효과: 메타분석](https://pubmed.ncbi.nlm.nih.gov/43004285/)
-<small>Exercise-containing multimodal prehabilitation on functional outcome of patients with hepatobiliary and pancreatic cancer after surgery: a meta-analysis</small>
-
-`논문` `메타분석` `수술` `지지요법·삶의질` `치료 전반` · 2026-08-11 · PubMed · BMC Cancer · 중요도 0.77
-
-이 연구는 간담췌암 수술을 받는 성인 환자를 대상으로 운동을 포함한 다모달 수술 전 재활(exercise-containing multimodal prehabilitation)이 기능적 결과에 미치는 영향을 평가하기 위한 메타분석입니다. 총 1,643명의 환자가 포함된 15개의 연구를 분석했습니다. 분석 결과, 수술 전 재활은 6분 보행 검사(6MWT)와 삶의 질(QoL)을 유의하게 향상시켰습니다. 반면 입원 기간, 수술 후 합병증, 단기 사망률은 유의미한 감소를 보이지 않았습니다.
-
-- 총 1,643명의 환자가 포함된 15개 연구(무작위 대조시험 8개, 비무작위 연구 7개)를 분석했습니다.
-- 운동 포함 다모달 수술 전 재활은 6분 보행 검사(6MWT)를 평균 30.79미터 유의하게 향상시켰습니다(p < 0.001).
-- 삶의 질(QoL) 또한 표준화된 평균 차이 0.39로 유의하게 개선되었습니다(p = 0.02).
-- 입원 기간(평균 차이 -1.10일), 수술 후 합병증(오즈비 0.70), 단기 사망률(오즈비 0.80)은 통계적으로 유의한 차이가 없었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43004285/) · [DOI](https://doi.org/10.1186/s12885-026-16581-3) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13746705/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43004285)</small>
-
----
-<a id="pmid-43004858"></a>
-#### [로봇 췌십이지장절제술에서 스텐트 외부 유출이 중요한가요? 내부 및 외부 췌관 스텐트의 위험도 계층화 비교](https://pubmed.ncbi.nlm.nih.gov/43004858/)
-<small>Does Stent Externalization Matter in Robotic Pancreaticoduodenectomy? A Risk-Stratified Comparison of Internal and External Pancreatic Stenting</small>
-
-`논문` `관찰연구` `수술` `치료 전반` `지지요법·삶의질` · 2026-11-09 · PubMed · J Surg Oncol · 중요도 0.77
-
-이 연구는 로봇 췌십이지장절제술(robotic pancreaticoduodenectomy, RPD)을 받은 환자들을 대상으로 내부 췌관 스텐트와 외부 췌관 스텐트의 수술 후 췌장 누출(postoperative pancreatic fistula, POPF) 발생률을 비교했습니다. 단일 대학 기관에서 182명의 환자를 후향적으로 분석한 결과, 전체 POPF 발생률은 두 군 간에 차이가 없었습니다. 그러나 췌장 누출 위험이 높은 환자군에서는 외부 스텐트 삽입이 임상적으로 유의한 POPF를 유의하게 줄였습니다. 초록에 명시된 바와 같이, 외부 스텐트 삽입은 입원 기간이나 재입원율을 증가시키지 않았습니다.
-
-- 총 182명의 환자 중 83명(45.6%)이 외부 스텐트를 받았습니다.
-- 전체 POPF 발생률은 내부 스텐트 군과 외부 스텐트 군에서 각각 18.2%와 18.1%로 거의 동일했습니다.
-- 고위험군 환자에서 외부 스텐트는 임상적으로 유의한 POPF를 0.0% 대 21.7%로 유의하게 줄였습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43004858/) · [DOI](https://doi.org/10.1002/jso.70439) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43004858)</small>
 
 ---

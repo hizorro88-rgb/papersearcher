@@ -1,0 +1,67 @@
+{
+ "abstract": "Background and Objectives: Pancreatic neuroendocrine neoplasms (PanNENs)-encompassing well-differentiated pancreatic neuroendocrine tumors (PanNETs; Grades G1-G3) and poorly differentiated pancreatic neuroendocrine carcinomas (PanNECs)-represent a biologically heterogeneous group of neoplasms with varied prognoses that appear differently on imaging compared with other pancreatic tumors. Accurate preoperative assessment and diagnosis are crucial for clinical management and outcome prediction. Computed tomography (CT) and magnetic resonance imaging (MRI) are essential frontline diagnostic steps for assessing patients with PanNENs. In this systematic review, we comprehensively evaluate the current literature on the cross-sectional imaging findings (CT and MRI), associated local and metastatic complications, and diagnostic and grading outcomes of PanNENs across evolving World Health Organization (WHO) classification eras. Methods: This systematic review was retrospectively registered with PROSPERO after completion of the literature search (CRD420251073308) and conducted following PRISMA 2020 guidelines. A literature search was performed in PubMed and Embase databases from inception through December 2022, with an updated search in December 2025, for eligible studies evaluating the diagnostic and grading performance of CT and MRI in PanNENs using a PICOD (Population, Intervention, Comparator, Outcome, Design) framework. Two reviewers independently selected studies, extracted data, and assessed methodological quality. Risk of bias was appraised using QUADAS-2 for diagnostic accuracy studies (n = 12) and PROBAST for multivariable prediction model studies (n = 2). Due to substantial clinical and methodological heterogeneity across study designs, imaging protocols, WHO grading eras (2010 vs. 2017/2019), and statistical endpoints without uniform 2 × 2 contingency tables, a structured qualitative narrative synthesis was conducted following the Synthesis Without Meta-analysis (SWiM) guideline rather than a quantitative meta-analysis. Results: A total of 14 retrospective studies with sample sizes ranging from 21 to 156 participants (including 21 patients with 45 lesions in a multiple endocrine neoplasia type 1 [MEN-1] surveillance cohort) aged 11 to 84 years were included in the review. Well-differentiated low-grade PanNETs (G1/G2) most frequently demonstrated avid hyperenhancement in the arterial phase with clearly defined borders. High-grade neoplasms (comprising poorly differentiated PanNECs in pre-2017 WHO 2010 cohorts and both PanNET G3 and PanNEC in post-2017 cohorts) were most often characterized by iso- or hypovascular enhancement, indistinct boundaries, dilatation of the main pancreatic duct (MPD), and lower apparent diffusion coefficient (ADC) values compared with low-grade tumors. In a single study comparing PanNET and PanNEC on dual-layer spectral CT (n = 104), portal-venous phase iodine concentration and effective atomic number discriminated PanNEC from PanNET of all grades with an AUC of 0.921, using thresholds derived without external validation. Non-hypervascular PanNETs shared morphological features with pancreatic ductal adenocarcinoma (PDAC); however, features associated with PanNET in individual studies included portal-venous phase iso- or hyperenhancement, well-defined borders, absence of MPD dilatation (92% accuracy), absence of peripancreatic infiltration (79% accuracy), and intratumoral calcifications (100% specificity). Conclusions: PanNENs demonstrate a broad spectrum of imaging features on cross-sectional CT and MRI that reflect their underlying biological heterogeneity. Imaging features-including enhancement patterns, tumor margins, pancreatic duct involvement, and diffusion characteristics-provide valuable information for lesion detection, differentiation from other pancreatic neoplasms such as PDAC and solid-type serous cystic neoplasms, and estimation of tumor grade. Interpreting imaging markers of tumor grade requires accounting for the historical transition from the WHO 2010 classification to the WHO 2017/2019/2022 classifications, which separated well-differentiated PanNET G3 from poorly differentiated PanNEC. Because all included studies were retrospective, mostly single-center, and at high risk of bias, these findings should be regarded as hypothesis-generating rather than as validated diagnostic criteria. Further standardized, prospective multicenter studies are recommended to strengthen the evidence base and improve the consistency of imaging-based characterization of PanNENs.",
+ "authors": [
+  "Alhassan MJ",
+  "Alsayegh H",
+  "Aldeen H",
+  "AlmohammedAli M",
+  "M Alsadah A",
+  "Alyousif SF",
+  "Aljoqiman K",
+  "Almaqhawi A"
+ ],
+ "categories": [
+  "diagnosis",
+  "treatment",
+  "industry",
+  "trial"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43175233",
+ "importance": 0.6,
+ "key_points_ko": [
+  "저등급 췌장 신경내분비종양(G1/G2)은 동맥기 강한 조영증강과 명확한 경계를 주로 나타냈습니다.",
+  "고등급 종양(PanNET G3 및 PanNEC)은 저혈관성 조영, 불분명한 경계, 주췌관 확장, 낮은 겉보기 확산 계수(ADC) 특성을 보였습니다.",
+  "비과혈관성 신경내분비종양과 췌관선암(PDAC)의 감별 시 주췌관 확장이 없고 경계가 명확한 소견 등이 구별에 도움을 주었습니다."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": "10.3390/jcm15239280",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43175233"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-11-26",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Clin Med",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43175233/"
+ },
+ "summary_ko": "본 연구는 췌장 신경내분비종양(PanNENs)의 컴퓨터단층촬영(CT) 및 자기공명영상(MRI) 소견을 평가한 체계적 문헌고찰입니다. 총 14개의 후향적 연구를 검토하여 종양의 병리학적 등급과 영상 특성 간의 연관성을 분석했습니다. 저등급 췌장 신경내분비종양(PanNET G1/G2)은 동맥기 강한 조영증강과 명확한 경계를 보였습니다. 반면 고등급 종양(PanNET G3 및 췌장 신경내분비암종[PanNEC])은 저혈관성 조영, 불분명한 경계, 주췌관(MPD) 확장 및 낮은 겉보기 확산 계수(ADC) 소견을 주로 나타냈습니다.",
+ "summary_source": "llm",
+ "tags": [
+  "신경내분비종양"
+ ],
+ "title": "The Spectrum of Cross-Sectional Imaging Findings of Pancreatic Neuroendocrine Neoplasms: A Systematic Review",
+ "title_ko": "췌장 신경내분비종양의 단면 영상 소견 범위: 체계적 문헌고찰",
+ "trial": null,
+ "type": "paper"
+}

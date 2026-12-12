@@ -1,0 +1,62 @@
+{
+ "abstract": "Pain in pancreatic ductal adenocarcinoma (PDAC) is associated with poor survival, but whether altered pain processing carries prognostic significance is unknown. We analyzed a prospective cohort of 143 patients with PDAC who underwent pancreatic quantitative sensory testing (P-QST) after diagnosis. Patients were classified as having normal pain processing (n=84), segmental hyperalgesia (n=30), or widespread hyperalgesia (n=29). Survival was measured from the date of P-QST assessment. During follow-up, 70 deaths occurred. Widespread hyperalgesia was associated with increased mortality in unadjusted Cox analysis (HR 1.96, 95% CI 1.14-3.35) and after adjustment for age, sex, tumor stage, comorbidity, opioid treatment, and body mass index (adjusted HR 2.33, 95% CI 1.30-4.15). Segmental hyperalgesia was not associated with mortality. Kaplan-Meier analysis demonstrated lower survival probability in the widespread hyperalgesia group (log-rank p=0.025). These findings suggest that widespread hyperalgesia, reflecting altered central pain processing, identifies a subgroup of PDAC patients at increased risk of mortality independent of conventional clinical factors.",
+ "authors": [
+  "Faghih M",
+  "Damm M",
+  "Kassik MT",
+  "Cheesman L",
+  "Rauschenberg S",
+  "Olesen SS",
+  "Laheru DA",
+  "Zheng L"
+ ],
+ "categories": [
+  "supportive",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43172423",
+ "importance": 0.77,
+ "key_points_ko": [
+  "광범위 통각과민이 있는 췌장선암 환자는 정상 환자 대비 사망 위험비(HR)가 1.96배(95% CI 1.14-3.35) 높았습니다.",
+  "나이, 성별, 병기, 마약성 진통제 치료 등을 보정한 후에도 광범위 통각과민군의 사망 위험은 2.33배 높게 유지되었습니다(조정 HR 2.33, 95% CI 1.30-4.15).",
+  "분절성 통각과민(segmental hyperalgesia) 환자군은 사망 위험과 유의한 연관성을 보이지 않았습니다."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": "10.1016/j.jpain.2026.106518",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43172423"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-11",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Pain",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43172423/"
+ },
+ "summary_ko": "췌장선암(PDAC) 환자 143명을 대상으로 진단 후 췌장 정량적 감각 검사(P-QST)를 시행하여 통증 반응 변화와 예후의 관계를 전향적으로 분석했습니다. 전체 환자는 정상 통증 반응(84명), 분절성 통각과민(30명), 광범위 통각과민(29명)으로 분류되었습니다. 분석 결과, 광범위 통각과민(widespread hyperalgesia)이 있는 환자군은 병기 및 진통제 치료 등 기존 임상 요인을 보정한 후에도 사망 위험이 2.33배 높았습니다. 이는 중추 통증 처리의 변화를 반영하는 광범위 통각과민이 독립적인 사망 위험 예측 인자가 될 수 있음을 시사합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Widespread Hyperalgesia Predicts Mortality in Pancreatic Adenocarcinoma",
+ "title_ko": "광범위 통각과민, 췌장선암 환자의 사망 위험 예측 지표",
+ "trial": null,
+ "type": "paper"
+}

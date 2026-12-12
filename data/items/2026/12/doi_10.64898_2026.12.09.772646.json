@@ -1,0 +1,64 @@
+{
+ "abstract": "The Myc oncogene is a central driver of tumor development and progression. Although bromo- and extra-terminal (BET) domain inhibitors were initially developed to suppress Myc transcription, they have failed to demonstrate single-agent efficacy as cancer cells continue to activate compensatory mechanisms to maintain Myc protein levels. In this study, we identify a translational mechanism mediated by the Mnk2-eIF4E axis that can limit the efficacy of BET inhibitors in pancreatic ductal adenocarcinoma (PDAC). We show that Mnk2 deficiency lowers baseline Myc protein levels and enhances response to BET inhibitors in vitro and in vivo. Mechanistically, our data show that Mnk2-deficient cells are defective in Myc mRNA translation, which reduces protein output and lowers the Myc survival threshold. Titrated Myc knockdown demonstrated that apoptosis occurs only when Myc levels fall below a critical threshold, and ectopic expression of Myc rescued Mnk2-deficient cells from BET inhibitor effects. These findings suggest that effective targeting of Myc can induce apoptosis in PDAC and can be achieved by co-targeting its translation and transcription. As a proof-of-concept, we show that combined MNK and BET inhibition suppresses Myc levels and induces apoptosis in the autochthonous KPC mouse model and in PDAC models with acquired resistance to the pan-RAS inhibitor daraxonrasib. Collectively, this study provides a mechanistic rationale for the clinical development of combinations of BET and MNK inhibitors to target Myc in PDAC.",
+ "authors": [
+  "Pham TD",
+  "Becker JH",
+  "Majumder A",
+  "Ponvilawan B",
+  "Nahotko D",
+  "Spaulding C",
+  "Beauchamp EM",
+  "Marinelarena AM"
+ ],
+ "categories": [
+  "basic",
+  "drug"
+ ],
+ "entities": [
+  "daraxonrasib"
+ ],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.64898/2026.12.09.772646",
+ "importance": 0.56,
+ "key_points_ko": [
+  "Mnk2 결핍은 Myc mRNA 번역을 억제하여 BET 억제제에 대한 민감도를 높이고 암세포 사멸을 유도했습니다.",
+  "BET 억제제와 MNK 억제제의 병용 투여는 KPC 마우스 모델에서 Myc 수준을 낮추고 세포사멸을 유발했습니다.",
+  "pan-RAS 억제제인 daraxonrasib(다락소나십)에 획득 내성을 보이는 췌관선암 모델에서도 병용 치료의 효과가 입증되었습니다."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": "10.64898/2026.12.09.772646",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-11",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "bioRxiv",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1391009"
+ },
+ "summary_ko": "본 연구는 췌관선암(PDAC)에서 BET 억제제와 MNK 억제제를 함께 사용하여 Myc 암유전자를 효과적으로 억제하는 기전을 밝힌 전임상 연구입니다. BET 억제제 단독 투여 시 보상 기전으로 인해 Myc 단백질 수준이 유지되는 한계가 있었으나, Mnk2-eIF4E 축을 추가로 억제하면 Myc 번역이 줄어들어 세포사멸(apoptosis)이 유도되었습니다. KPC 마우스 모델 및 pan-RAS 억제제인 daraxonrasib(다락소나십) 내성 췌관선암 모델에서 두 억제제의 병용 투여 효능이 확인되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Effective targeting of Myc in pancreatic cancer with the combination of BET and MNK inhibitors",
+ "title_ko": "BET 및 MNK 억제제 병용을 통한 췌장암 내 Myc 표적화 효과",
+ "trial": null,
+ "type": "preprint"
+}

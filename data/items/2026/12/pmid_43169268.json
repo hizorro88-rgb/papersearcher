@@ -1,0 +1,63 @@
+{
+ "abstract": "Cancer-associated fibroblasts (CAFs) are a major stromal component across solid tumors, but their biological and therapeutic relevance is particularly pronounced in pancreatic ductal adenocarcinoma (PDAC), where dense desmoplasia, immune exclusion, and treatment refractoriness converge. Emerging single-cell, spatial, and multi-omics studies indicate that CAF heterogeneity is more appropriately understood as the context-dependent deployment of conserved stromal programs across cancers, rather than as an ever-expanding list of subtype labels. In PDAC, these programs are classically represented by myofibroblastic, inflammatory, and antigen-presenting CAF states, with additional transitional and lineage-biased populations becoming apparent as profiling resolution improves. Functionally, CAF programs converge on four interrelated axes-mechanical remodeling, immune instruction, metabolic regulation, and therapeutic adaptation-through which they shape extracellular matrix architecture, immune topology, nutrient availability, and treatment response. These activities confer the paradoxical, double-edged nature of CAFs: certain stromal programs reinforce immune evasion, drug resistance, and metastatic progression, whereas others constrain tumor expansion, preserve tissue architecture, or support anti-tumor immunity in specific contexts. This framework helps explain why indiscriminate stromal depletion has produced disappointing or even deleterious outcomes in preclinical and clinical settings. In this review, we synthesize CAF programs across cancers and map them onto the specific biology of PDAC, with emphasis on lineage contribution, spatial organization, functional plasticity, and translational vulnerabilities. We further discuss emerging therapeutic strategies centered on subtype-aware modulation and stromal reprogramming, aiming to advance a more precise and biologically grounded approach to CAF-targeted therapy in PDAC.",
+ "authors": [
+  "Xu J",
+  "Chu T",
+  "Liu Z",
+  "Liu H",
+  "Duan K",
+  "Liu X",
+  "Yang H",
+  "Lou F"
+ ],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43169268",
+ "importance": 0.62,
+ "key_points_ko": [
+  "암 연관 섬유아세포(CAF)는 기질 리모델링, 면역 조절, 대사 조절, 치료 적응의 4가지 주요 축으로 종양 미세환경에 영향을 미칩니다.",
+  "CAF 프로그램은 종양 증식을 억제하는 이로운 역할과 면역 회피 및 약물 저항성을 유발하는 해로운 역할을 모두 가집니다.",
+  "무차별적인 기질 제거 치료의 실패 원인을 설명하고, 기질 재설계(리프로그래밍) 기반 표적 치료 전략을 제시했습니다."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": "10.1016/j.gendis.2026.102275",
+  "nct": [],
+  "pmcid": "PMC13852697",
+  "pmid": "43169268"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-06-09",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Genes Dis",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43169268/"
+ },
+ "summary_ko": "본 종설 연구는 췌관선암(PDAC)을 포함한 고형암에서 암 연관 섬유아세포(CAF)의 복합적인 생물학적 역할을 종합적으로 분석했습니다. CAF는 세포외 기질 리모델링, 면역 조절, 대사 조절, 치료 적응이라는 4가지 핵심 기능 축을 통해 종양 미세환경을 형성합니다. 특정 CAF 프로그램은 종양 억제 작용을 하는 반면 다른 프로그램은 면역 회피와 약물 저항성을 촉진하는 양날의 검 역할을 수행합니다. 이에 따라 무분별한 기질 제거가 아닌, 기질을 선택적으로 조절하고 재설계하는 정밀 치료 전략의 필요성을 강조했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Cancer-associated fibroblast programs across cancers: Functional axes and double-edged roles in pancreatic ductal adenocarcinoma",
+ "title_ko": "암종 전반에 걸친 암 연관 섬유아세포 프로그램: 췌관선암에서의 기능적 축과 양날의 검 역할",
+ "trial": null,
+ "type": "paper"
+}

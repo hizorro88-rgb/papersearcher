@@ -1,0 +1,60 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is one of the most aggressive malignancies and remains highly resistant to conventional therapies. This therapeutic resistance is largely driven by its dense desmoplastic stroma and immunologically \"cold\" tumor microenvironment (TME). Among stromal components, cancer-associated fibroblasts (CAFs) are the predominant cell population and play central roles in tissue remodeling, immune suppression, and therapeutic resistance. This review provides a comprehensive overview of recent advances in CAFs in PDAC, with a particular focus on their diverse cellular origins, differentiation trajectories, and spatial organization within the tumor-stroma. We further discuss how distinct CAF subtypes, particularly myofibroblastic CAFs (myCAFs) and inflammatory CAFs (iCAFs), establish physical, biochemical, and metabolic barriers that limit T-cell infiltration, promote T-cell dysfunction, and ultimately support tumor progression and immune evasion. Finally, we highlight the therapeutic implications of these findings and the ongoing shift from indiscriminate stromal depletion to precise remodeling of the tumor microenvironment. We summarize emerging translational strategies, including induction of CAF quiescence, subtype-specific targeting, extracellular matrix remodeling, and biomaterial-based drug delivery systems, which collectively aim to normalize the tumor-stroma. Such approaches may convert the immunosuppressive, tumor-promoting microenvironment into a therapeutically permissive niche, thereby improving the efficacy of both chemotherapy and immunotherapy in PDAC.",
+ "authors": [
+  "Lai L",
+  "Chen Q",
+  "Xiao L",
+  "Xian M"
+ ],
+ "categories": [
+  "basic",
+  "drug",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-12",
+ "history": [
+  {
+   "date": "2026-12-12",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43176081",
+ "importance": 0.66,
+ "key_points_ko": [
+  "암 연관 섬유아세포(CAF)는 췌관선암 미세환경의 핵심 구성 세포로, T세포 침투를 억제하여 종양 성장을 돕고 면역 회피를 유도합니다.",
+  "근섬유아세포성 CAF(myCAF)와 염증성 CAF(iCAF) 같은 개별 아형들이 물리적·생화학적·대사적 장벽을 만듭니다.",
+  "기질을 무조건 고갈시키던 과거 방식에서 벗어나 CAF를 휴면 상태로 유도하거나 특정 아형만을 표적하여 종양 기질을 정상화하는 치료 전략이 연구되고 있습니다."
+ ],
+ "last_updated": "2026-12-12",
+ "links": {
+  "doi": "10.3390/ijms272310643",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43176081"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-11-24",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Int J Mol Sci",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43176081/"
+ },
+ "summary_ko": "췌관선암(PDAC)의 치료 저항성은 두꺼운 기질과 면역학적으로 차가운(cold) 종양 미세환경에 의해 유발됩니다. 기질의 주요 구성 요소인 암 연관 섬유아세포(CAF)는 조직 리모델링, 면역 억제 및 치료 저항성에 핵심적인 역할을 합니다. 본 종설 논문은 근섬유아세포성 CAF(myCAF)와 염증성 CAF(iCAF) 등 다양한 아형이 T세포의 침투를 막고 기능을 저하시키는 물리적·생화학적 장벽을 형성하는 기전을 설명합니다. 또한 기존의 무차별적인 기질 제거 방식에서 벗어나 기질을 정밀하게 재구성하여 면역항암제와 화학요법의 효과를 높이려는 최신 치료 전략을 다룹니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "CAF Heterogeneity and Spatial Cartography in Pancreatic Cancer: Orchestrating the Immunosuppressive Microenvironment",
+ "title_ko": "췌장암에서 암 연관 섬유아세포(CAF)의 이질성과 공간 지도: 면역억제 미세환경의 형성 기전",
+ "trial": null,
+ "type": "paper"
+}
