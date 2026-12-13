@@ -16,12 +16,46 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 305건 · 최근 30일 141건
+전체 306건 · 최근 30일 140건
 
 월별 보기: [2026-12](supportive/2026-12.md) · [2026-11](supportive/2026-11.md) · [2026-10](supportive/2026-10.md)
 
 ## 최근 30일
 
+<a id="nct-nct04074135"></a>
+#### [폰 히펠-린다우(VHL) 증후군 연관 췌장 신경내분비종양의 자연 경과 및 관리 연구](https://clinicaltrials.gov/study/NCT04074135)
+<small>Natural History and Management of Von Hippel-Lindau (VHL) Associated Pancreatic Neuroendocrine Tumors</small>
+
+`임상시험` `2상` `진단·조기발견` `지지요법·삶의질` `신경내분비종양` · 2019-08-29 · ClinicalTrials.gov · National Cancer Institute (NCI) · 중요도 0.82
+
+**NCT04074135** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04074135.md)
+
+폰 히펠-린다우(VHL, Von Hippel-Lindau) 증후군 환자에서 발생하는 췌장 낭종 및 췌장 신경내분비종양의 자연 경과를 장기적으로 평가하는 2상 임상시험입니다. 68-갈륨 도타테이트(68-Gallium DOTATATE) PET/CT와 같은 신규 영상 기법을 도입하여 췌장 종양을 보다 정밀하게 탐지할 수 있는지 검증합니다. 만 12세 이상 환자 총 740명을 목표로 모집하며, 정기적인 영상 검사와 유전자 분석, 바이오마커 측정을 장기적으로 시행합니다. 종양의 성장 속도와 전이 위험을 정밀하게 분석하여 췌장 병변에 대한 수술 기준과 치료 지침을 개선하는 것이 목표입니다.
+
+- VHL 증후군 및 연관 췌장 신경내분비종양 환자 740명을 대상으로 68-Gallium DOTATATE PET/CT의 진단 유용성을 평가하는 장기 추적 연구입니다.
+- 만 12세 이상으로 영상 검사에서 췌장 낭종, 췌장 신경내분비종양 의심 병변 등이 확인된 환자를 대상으로 합니다.
+- 질환 상태에 따라 1~2년 간격으로 추적 검사를 진행하며 수술 기준 개정을 위한 임상 데이터를 축적합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT04074135) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04074135)</small>
+
+---
+<a id="nct-nct06645808"></a>
+#### [고형암 환자를 대상으로 한 두 가지 바투맙(Vartumab)의 PET 영상 연구](https://clinicaltrials.gov/study/NCT06645808)
+<small>PET-imaging of Two Vartumabs in Patients With Solid Tumors</small>
+
+`임상시험` `1상` `진단·조기발견` `신약·치료제` `지지요법·삶의질` · 2024-10-17 · ClinicalTrials.gov · Var2 Pharmaceuticals · 중요도 0.70
+
+**NCT06645808** · 초기 1상 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT06645808.md)
+
+본 연구는 고형암 환자를 대상으로 온코페탈 콘드로이틴 황산염(oncofetal CS)을 표적으로 하는 두 가지 항체 조각 89Zr-C9scFv 및 89Zr-F8scFv의 생체 내 분포와 약동학을 평가하는 초기 1상 임상시험입니다. 온코페탈 CS는 정상 조직에는 거의 없고 대부분의 암종 및 태아 조직에 선택적으로 발현되는 종양 특이적 표적입니다. 환자에게 방사선 동위원소가 표지된 항체 조각을 미량 투여한 후 PET/CT 영상을 촬영하여 종양 축적 및 체내 배설 경로를 확인합니다. 췌장암을 포함한 다양한 고형암 환자를 대상으로 진행되었습니다.
+
+- 온코페탈 CS를 표적으로 하는 89Zr-C9scFv 및 89Zr-F8scFv 항체 조각의 생체 분포를 확인하는 최초의 인체 대상 PET/CT 영상 연구입니다.
+- 30 nmol 미만의 미량 투여(microdosing) 방식을 사용하는 Phase 0/초기 1상 임상시험으로 진행되었습니다.
+- 췌장암, 대장암, 폐암, 위암 등 다양한 고형암 환자 24명을 목표로 수행되었습니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT06645808) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06645808)</small>
+
+---
 <a id="nct-nct05116072"></a>
 #### [수술 후 췌장 누출 고위험 환자에서 전췌장절제술 및 문맥 내 자가 도도세포 이식술(TPIAT)의 유효성과 안전성 평가](https://clinicaltrials.gov/study/NCT05116072)
 <small>Efficacy and Safety of TPIAT for Resectable Adenocarcinoma of the Pancreas Region at High Risk of Postoperative Fistula</small>
@@ -37,23 +71,6 @@ search:
 - TPIAT는 3년 시점에서 70%의 사례에서 효과적인 이식편 기능과 적절한 포도당 대사 조절을 허용합니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT05116072) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT05116072)</small>
-
----
-<a id="nct-nct04074135"></a>
-#### [폰 히펠-린다우(VHL) 질환 관련 췌장 신경내분비종양의 자연경과 및 관리](https://clinicaltrials.gov/study/NCT04074135)
-<small>Natural History and Management of Von Hippel-Lindau (VHL) Associated Pancreatic Neuroendocrine Tumors</small>
-
-`임상시험` `2상` `진단·조기발견` `지지요법·삶의질` `신경내분비종양` · 2019-08-29 · ClinicalTrials.gov · National Cancer Institute (NCI) · 중요도 0.82
-
-**NCT04074135** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04074135.md)
-
-이 연구는 폰 히펠-린다우(VHL) 질환을 앓고 있는 환자들을 대상으로 췌장 병변의 자연경과를 평가하고 68-Gallium DOTATATE PET/CT 스캔의 유용성을 평가하기 위한 임상시험입니다. 12세 이상의 VHL 진단 환자 중 췌장에 낭종이나 종양 등의 병변이 있는 환자가 참여 대상입니다. 연구진은 정기적인 영상 검사, 혈액 및 소변 검사, 유전자 분석 등을 통해 환자의 상태를 장기적으로 추적 관찰합니다.
-
-- 대상 질환은 췌장 병변이 동반된 폰 히펠-린다우(VHL) 질환입니다.
-- 중재 방법으로 68-Gallium DOTATATE PET/CT 영상 검사를 활용합니다.
-- 목표 참여 인원은 최대 740명입니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT04074135) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04074135)</small>
 
 ---
 <a id="pmid-43165171"></a>
@@ -119,23 +136,6 @@ search:
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43173894/) · [DOI](https://doi.org/10.3390/cancers18233844) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43173894)</small>
 
 ---
-<a id="nct-nct06645808"></a>
-#### [고형암 환자를 대상으로 한 두 가지 바투맙(Vartumab) 항체 절편 PET 영상 평가 시험](https://clinicaltrials.gov/study/NCT06645808)
-<small>PET-imaging of Two Vartumabs in Patients With Solid Tumors</small>
-
-`임상시험` `1상` `진단·조기발견` `신약·치료제` `지지요법·삶의질` · 2024-10-17 · ClinicalTrials.gov · Var2 Pharmaceuticals · 중요도 0.70
-
-**NCT06645808** · 초기 1상 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT06645808.md)
-
-암태아성 콘드로이틴 황산염(oncofetal Chondroitin Sulfate)을 표적하는 두 가지 방사선 표지 항체 절편(89Zr-C9scFv 및 89Zr-F8scFv)의 체내 분포와 약리학적 특성을 평가하는 0상 미세용량(microdosing) PET/CT 분자 영상 임상시험입니다. 췌장암을 포함하여 병기 1기에서 4기까지의 다양한 고형암 환자를 대상으로 진행되었습니다. 방사성 동위원소 지르코늄-89(89Zr)로 표지된 극소량의 단일클론항체 단편을 1회 투여하여 종양 축적과 체내 소실 경로를 확인하고 최적의 표적화 후보를 탐색했습니다.
-
-- 정상 조직에는 거의 없고 대부분의 암에 발현되는 암태아성 콘드로이틴 황산염을 표적하는 2종의 항체 절편(C9, F8)에 대한 최초 인체 대상 영상 연구입니다.
-- 췌장암 등 다양한 고형암 환자를 대상으로 30 nmol 미만의 극소량 단회 투여를 통해 약동학 및 생체 내 분포를 평가했습니다.
-- 양전자방출단층촬영(PET/CT)을 통해 두 후보 물질 중 어떤 것이 환자의 종양을 더 우수하게 표적하는지 확인했습니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT06645808) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06645808)</small>
-
----
 <a id="pmid-43169019"></a>
 #### [진행성 췌장암 환자에서 피복형 금속 스텐트 삽입 후 골격근량 감소가 담도 스텐트 개통 기간 및 생존에 미치는 영향](https://pubmed.ncbi.nlm.nih.gov/43169019/)
 <small>Longitudinal Skeletal Muscle Depletion Impacts Biliary Stent Patency and Survival After Covered Metal Stent Placement in Advanced Pancreatic Cancer</small>
@@ -193,6 +193,20 @@ search:
 - 구체적인 임상 수치나 수술·치료 관련 결과는 초록에 명시되지 않았습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43170318/) · [DOI](https://doi.org/10.1111/jdi.70520) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13856952/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43170318)</small>
+
+---
+<a id="pmid-43173796"></a>
+#### [논문 철회 요청: 췌장암에서 반복적인 코로나19 백신 접종이 불량한 예후 인자로 작용한다는 연구에 대한 논평](https://pubmed.ncbi.nlm.nih.gov/43173796/)
+<small>Request for Retraction. Comment on Abue et al. Repeated COVID-19 Vaccination as a Poor Prognostic Factor in Pancreatic Cancer: A Retrospective, Single-Center Cohort Study. Cancers 2025, 17, 2006</small>
+
+`논문` `기타` `치료 전반` `지지요법·삶의질` · 2026-11-24 · PubMed · Cancers (Basel) · 중요도 0.57
+
+이 글은 췌장암 환자에서 반복적인 코로나19 백신 접종이 나쁜 예후와 연관이 있다고 보고한 이전 후향적 단일 기관 연구에 대해 심각한 우려를 제기하는 논평입니다. 저자들은 해당 연구 논문의 문제점을 지적하며 공식적인 철회를 요청했습니다. 논문 초록에는 구체적인 분석 수치나 세부 근거가 명시되지 않았습니다.
+
+- 코로나19 백신 접종이 췌장암 환자의 예후를 악화시킨다는 이전 연구 논문에 대한 심각한 우려를 표명했습니다.
+- 해당 연구 논문에 대한 공식적인 철회를 저널에 요청했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43173796/) · [DOI](https://doi.org/10.3390/cancers18233745) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43173796)</small>
 
 ---
 <a id="pmid-43163417"></a>
@@ -2198,35 +2212,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 위험비와 반응률 또한 초록에 명시되지 않았습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43018085/) · [DOI](https://doi.org/10.1097/MPA.0000000000002732) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43018085)</small>
-
----
-<a id="pmid-43012757"></a>
-#### [임신 중 난소 신생물처럼 보인 췌장 신생물의 관리: 증례 보고](https://pubmed.ncbi.nlm.nih.gov/43012757/)
-<small>Management of an incidentally discovered pancreatic neoplasm mimicking an ovarian neoplasm during pregnancy: A case report</small>
-
-`논문` `증례` `수술` `치료 전반` `진단·조기발견` `지지요법·삶의질` · 2026-10-30 · PubMed · Medicine (Baltimore) · 중요도 0.59
-
-임신 36주 차에 19.4 × 14.5 cm 크기의 췌장 점액성 낭성 신생물(MCN)이 발견된 36세 여성의 증례입니다. 환자는 임신 37주 2일에 제왕절개로 출산한 뒤, 출산 11주 후에 복강경 췌장 원위부 절제술 및 비장 절제술을 받았습니다. 최종 병리 검사에서 고등급 신생물을 동반한 췌장 MCN으로 확인되었으며 전이는 없었고, 합병증 없이 수술 후 6개월 추적 관찰을 진행 중입니다.
-
-- 임신 36주에 우연히 19.4 × 14.5 cm 크기의 췌장 미부 점액성 낭성 신생물(MCN)이 발견되었습니다.
-- 제왕절개 출산 11주 후 복강경 췌장 원위부 절제술 및 비장 절제술을 시행하여 완치했습니다.
-- 임신 중 악성이 의심되지 않는 췌장 MCN은 출산 후 계획적인 절제가 안전한 접근법입니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43012757/) · [DOI](https://doi.org/10.1097/MD.0000000000051361) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13727251/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43012757)</small>
-
----
-<a id="pmid-43012007"></a>
-#### [복강 내 유즙 저류에 대한 초음파내시경 유도 배액술](https://pubmed.ncbi.nlm.nih.gov/43012007/)
-<small>Endoscopic Drainage of An Intra-Abdominal Chylous Collection</small>
-
-`논문` `증례` `수술` `치료 전반` `지지요법·삶의질` `진단·조기발견` · 2026-10-16 · PubMed · Eur J Case Rep Intern Med · 중요도 0.45
-
-췌장암으로 췌장 원위부 절제술(distal pancreatectomy)을 받은 53세 여성 환자에게 수술 후 유즙 누출(chylous leak)로 인한 복강 내 저류가 발생했습니다. 보존적 치료에도 유즙 누출이 지속되어 초음파내시경 유도하 낭종위문합술(EUS-guided cyst gastrostomy)을 시행했습니다. 시술을 통해 유즙을 위 내부로 배액하는 데 성공했습니다. 환자는 합병증 없이 회복하여 시술 2일 후 퇴원했습니다.
-
-- 췌장 원위부 절제술 후 7일째에 14 × 5 cm 크기의 복강 내 유즙 저류가 확인되었습니다.
-- 초음파내시경 유도하 낭종위문합술(EUS-guided cyst gastrostomy)을 시행해 유즙을 위 내부로 배액했습니다.
-- 환자는 시술 2일 후 특별한 합병증 없이 정상적으로 퇴원했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43012007/) · [DOI](https://doi.org/10.12890/2026_007278) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13750782/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43012007)</small>
 
 ---

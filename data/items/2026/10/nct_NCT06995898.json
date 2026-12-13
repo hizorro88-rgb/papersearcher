@@ -22,7 +22,7 @@
   "참여자는 2개의 MCD 검사군 또는 1개의 대조군 중 하나로 무작위 배정됩니다.",
   "등록 시점과 1년 후 혈액을 채취하며, 최대 10년 동안 추적 관찰합니다."
  ],
- "last_updated": "2026-12-12",
+ "last_updated": "2026-12-13",
  "links": {
   "doi": null,
   "nct": [
@@ -45,8 +45,8 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT06995898"
  },
- "summary_ko": "본 연구는 다중 암 조기 검출(multi-cancer early detection, MCD) 검사의 타당성을 평가하기 위한 예비 연구입니다. 45세에서 75세 사이의 암이 없는 성인 24,000명을 대상으로 두 개의 서로 다른 MCD 검사군과 대조군으로 무작위 배정하여 진행합니다. 연구 목적은 MCD 검사의 모집 및 순응도 타당성을 평가하고, 향후 확증적 무작위 대조 임상시험을 위한 기초 자료를 수집하는 것입니다. 참여자들은 등록 시점과 1년 후에 혈액을 채취하며 최대 10년 동안 추적 관찰합니다.",
- "summary_source": "llm",
+ "summary_ko": "The Vanguard Study is a feasibility study to explore several aspects of evaluating multi-cancer detection (MCD) tests in a future definitive randomized controlled trial. An MCD test measures markers in the blood in order to screen for multiple cancers simultaneously.",
+ "summary_source": "excerpt",
  "tags": [],
  "title": "The Vanguard Study: Testing a New Way to Screen for Cancer",
  "title_ko": "Vanguard 연구: 암 선별검사를 위한 새로운 방법 평가",
@@ -86,20 +86,15 @@
    "biomarkers_excluded": [],
    "biomarkers_required": [],
    "ecog_max": null,
-   "key_exclusions_ko": [
-    "지난 5년 이내 암 진단 이력",
-    "현재 진행 중인 암 진단 검사",
-    "임신 중이거나 수유 중인 경우",
-    "장기 이식 또는 최근 수혈 이력"
-   ],
+   "key_exclusions_ko": [],
    "max_prior_lines": null,
    "measurable_required": null,
    "min_prior_lines": null,
-   "notes_ko": "암이 없는 45~75세 성인을 대상으로 하는 다중 암 조기 검출(MCD) 선별검사 타당성 연구입니다.",
+   "notes_ko": "",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [],
-   "source": "llm"
+   "source": "rules"
   },
   "max_age": "75 Years",
   "min_age": "45 Years",

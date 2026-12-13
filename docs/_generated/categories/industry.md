@@ -16,7 +16,7 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 71건 · 최근 30일 39건
+전체 71건 · 최근 30일 37건
 
 월별 보기: [2026-12](industry/2026-12.md) · [2026-11](industry/2026-11.md) · [2026-10](industry/2026-10.md)
 
@@ -585,36 +585,5 @@ Revolution Medicines가 개발한 경구용 다중선택적 비공유 결합 RAS
 - 확인된 무작위 대조 임상시험(RCT)은 3건에 불과했으며 모두 동맥 선행 접근법을 검증한 연구였습니다.
 
 <small>[원문](https://europepmc.org/article/PPR/PPR1365340) · [DOI](https://doi.org/10.21203/rs.3.rs-11488607/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-11488607/v1)</small>
-
----
-<a id="pmid-43013192"></a>
-#### [근치적 절제술을 받은 췌장관선암 환자에서 수술 후 종양 맞춤형 순환 종양 DNA(ctDNA) 상태를 이용한 분자적 잔류 질환 검출: 체계적 문헌고찰 및 메타분석](https://pubmed.ncbi.nlm.nih.gov/43013192/)
-<small>Postoperative Tumor-Informed Circulating Tumor DNA Status for Molecular Residual Disease Detection After Curative-Intent Resection of Pancreatic Ductal Adenocarcinoma: A Systematic Review and Meta-Analysis</small>
-
-`논문` `메타분석` `진단·조기발견` `치료 전반` `수술` `제약사·규제` · 2026-11-11 · PubMed · J Gastrointest Cancer · 중요도 0.93
-
-이 연구는 근치적 목적의 수술을 받은 췌장관선암(PDAC) 환자를 대상으로 수술 후 종양 맞춤형 순환 종양 DNA(ctDNA) 양성 여부가 재발 및 생존에 미치는 영향을 평가한 체계적 문헌고찰 및 메타분석입니다. 5개의 관찰 코호트에서 총 237명의 환자가 포함되었습니다. 분석 결과, 수술 후 ctDNA 양성은 방사선학적 재발 위험 증가, 무병 생존기간(DFS) 악화, 그리고 전체 생존기간(OS) 악화와 유의하게 연관되었습니다. 저자들은 ctDNA가 예후 예측에 유용하지만, ctDNA 기반 감시나 치료 변경을 표준 진료로 권장하기 위해서는 전향적 중재 연구가 추가로 필요하다고 결론지었습니다.
-
-- 수술 후 ctDNA 양성은 방사선학적 재발 위험 증가와 관련이 있었습니다 (위험비 RR 2.50).
-- 수술 후 ctDNA 양성 환자는 무병 생존기간(DFS)이 불리했습니다 (위험비 HR 8.11).
-- 수술 후 ctDNA 양성 환자는 전체 생존기간(OS)이 불리했습니다 (위험비 HR 5.15).
-- 총 5개의 관찰 코호트에서 237명의 환자 데이터가 분석에 포함되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43013192/) · [DOI](https://doi.org/10.1007/s12029-026-01629-1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43013192)</small>
-
----
-<a id="pmid-43006245"></a>
-#### [췌장관 선암종의 내시경 초음파 유도하 조직 채취 시 현장 즉시 분자 적합성 프로토콜 적용 결과](https://pubmed.ncbi.nlm.nih.gov/43006245/)
-<small>Implementation of a rapid onsite molecular adequacy protocol for endoscopic ultrasound-guided sampling of pancreatic ductal adenocarcinoma</small>
-
-`논문` `관찰연구` `진단·조기발견` `치료 전반` `제약사·규제` · 2026-12-01 · PubMed · Cancer Cytopathol · 중요도 0.77
-
-췌장관 선암종(PDAC) 환자를 대상으로 내시경 초음파(EUS) 유도하 검체 채취 시 차세대 염기서열 분석(NGS) 적합성을 높이기 위한 현장 즉시 평가(ROSE) 프로토콜을 분석했습니다. 세포진으로 확진된 환자 61명 중 49명(80.3%)이 현장 평가에서 NGS 분석에 적합한 것으로 판정되었습니다. 실제 NGS를 진행한 41명 검체 중 DNA 기반 NGS는 39건(95.1%), RNA 기반 융합 분석은 22건(53.7%)에서 성공했습니다. 표준화된 프로토콜이 높은 DNA 분석 성공률을 보였으나, 암세포 비율이 낮고 섬유화 간질이 많은 췌장암 특성상 전체 검체 적합성을 대폭 높이는 데는 한계가 있었습니다.
-
-- EUS 조직 채취를 받은 췌장암 환자 61명 중 49명(80.3%)이 현장 즉시 평가에서 NGS 적합 판정을 받았습니다.
-- NGS를 시행한 41명 중 DNA 기반 NGS 성공률은 95.1%(39명), RNA 기반 융합 분석 성공률은 53.7%(22명)였습니다.
-- 검체 접수 후 NGS 결과가 보고되기까지 걸린 중앙 시간은 영업일 기준 10일이었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43006245/) · [DOI](https://doi.org/10.1002/cncy.70165) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13749367/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43006245)</small>
 
 ---

@@ -3,32 +3,6 @@
   {
    "date": "2026-10-14",
    "llm": {
-    "attempted": 38,
-    "cache_read_tokens": 0,
-    "errors": [
-     "nct:NCT07173387: ReadTimeout: The read operation timed out",
-     "pmid:42866901: ReadTimeout: The read operation timed out",
-     "nct:NCT06596915: ReadTimeout: The read operation timed out"
-    ],
-    "failed": 3,
-    "input_tokens": 76394,
-    "model": "gemini-3.5-flash-lite",
-    "models_used": {
-     "gemini-3.5-flash-lite": 13,
-     "gemini-3.7-flash": 11,
-     "gemini-3.8-flash": 11
-    },
-    "output_tokens": 27056,
-    "provider": "gemini",
-    "succeeded": 35
-   },
-   "new": 23,
-   "total": 544,
-   "updated": 2
-  },
-  {
-   "date": "2026-10-14",
-   "llm": {
     "attempted": 65,
     "cache_read_tokens": 0,
     "errors": [
@@ -1576,24 +1550,49 @@
    "new": 34,
    "total": 1822,
    "updated": 1
+  },
+  {
+   "date": "2026-12-13",
+   "llm": {
+    "attempted": 27,
+    "cache_read_tokens": 0,
+    "errors": [
+     "nct:NCT04222413: ReadTimeout: The read operation timed out",
+     "nct:NCT06995898: ReadTimeout: The read operation timed out"
+    ],
+    "failed": 2,
+    "input_tokens": 58643,
+    "model": "gemini-3.8-flash",
+    "models_used": {
+     "gemini-3.6-flash": 8,
+     "gemini-3.7-flash": 2,
+     "gemini-3.8-flash": 15
+    },
+    "output_tokens": 21678,
+    "provider": "gemini",
+    "succeeded": 25
+   },
+   "new": 0,
+   "total": 1822,
+   "updated": 0
   }
  ],
  "sources": {
   "clinicaltrials": {
-   "at": "2026-12-12T10:51:09+00:00",
-   "count": 32,
+   "at": "2026-12-13T08:56:18+00:00",
+   "count": 26,
    "error": null,
    "ok": true
   },
   "europepmc": {
-   "at": "2026-12-12T10:51:29+00:00",
-   "count": 4,
-   "error": null,
-   "ok": true
+   "at": "2026-12-13T08:56:53+00:00",
+   "count": 0,
+   "error": "HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%28TITLE%3A%22pancreatic+cancer%22+OR+TITLE%3A%22pancreatic+adenocarcinoma%22+OR+TITLE%3APDAC+OR+TITLE%3A%22pancreatic+ductal%22%29+AND+%28SRC%3APPR%29%29+AND+%28FIRST_PDATE%3A%5B2026-12-10+TO+2026-12-13%5D%29&format=json&resultType=core&pageSize=100&sort=P_PDATE_D+desc'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+   "ok": false
   },
   "pubmed": {
-   "at": "2026-12-12T10:51:09+00:00",
-   "count": 85,
+   "at": "2026-12-13T08:56:18+00:00",
+   "count": 61,
    "error": null,
    "ok": true
   }

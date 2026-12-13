@@ -1,4 +1,4 @@
-<div class="ps-stats"><div class="ps-stat"><b>1,822</b><span>누적 수집<br><small>논문·소식 1,160 · 임상시험 662</small></span></div><div class="ps-stat"><b>+34</b><span>오늘 신규<br><small>갱신 30건</small></span></div><div class="ps-stat"><b>32</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
+<div class="ps-stats"><div class="ps-stat"><b>1,822</b><span>누적 수집<br><small>논문·소식 1,160 · 임상시험 662</small></span></div><div class="ps-stat"><b>+0</b><span>오늘 신규<br><small>갱신 26건</small></span></div><div class="ps-stat"><b>32</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
 
 최근 수집일: [2026-12-12](_generated/daily/2026/12/12.md)
 

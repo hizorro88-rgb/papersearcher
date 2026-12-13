@@ -12,14 +12,15 @@ search:
 
 | 소스 | 마지막 실행 | 결과 | 건수 |
 |---|---|---|---|
-| pubmed | 2026-12-12T10:51:09+00:00 | 정상 | 85 |
-| clinicaltrials | 2026-12-12T10:51:09+00:00 | 정상 | 32 |
-| europepmc | 2026-12-12T10:51:29+00:00 | 정상 | 4 |
+| pubmed | 2026-12-13T08:56:18+00:00 | 정상 | 61 |
+| clinicaltrials | 2026-12-13T08:56:18+00:00 | 정상 | 26 |
+| europepmc | 2026-12-13T08:56:53+00:00 | 실패: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%28TITLE%3A%22pancreatic+cancer%22+OR+TITLE%3A%22pancreatic+adenocarcinoma%22+OR+TITLE%3APDAC+OR+TITLE%3A%22pancreatic+ductal%22%29+AND+%28SRC%3APPR%29%29+AND+%28FIRST_PDATE%3A%5B2026-12-10+TO+2026-12-13%5D%29&format=json&resultType=core&pageSize=100&sort=P_PDATE_D+desc' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503 | 0 |
 
 ## 최근 실행
 
 | 날짜 | 신규 | 갱신 | 누적 | LLM | 성공/실패 | 토큰(입력/출력) |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | 0 | 0 | 1822 | gemini-3.8-flash | 25/2 | 58643/21678 |
 | 2026-12-12 | 34 | 1 | 1822 | gemini-3.5-flash-lite | 61/1 | 126759/42722 |
 | 2026-12-11 | 26 | 2 | 1788 | gemini-3.5-flash-lite | 50/3 | 104656/34202 |
 | 2026-12-10 | 23 | 1 | 1762 | gemini-3.5-flash-lite | 42/3 | 88425/28557 |
@@ -49,6 +50,5 @@ search:
 | 2026-11-16 | 6 | 0 | 1248 | gemini-3.8-flash | 32/0 | 65184/21187 |
 | 2026-11-15 | 22 | 0 | 1242 | gemini-3.5-flash-lite | 49/14 | 124184/36706 |
 | 2026-11-14 | 23 | 0 | 1220 | gemini-3.5-flash-lite | 45/12 | 107322/32327 |
-| 2026-11-13 | 31 | 2 | 1197 | gemini-3.5-flash-lite | 52/9 | 118566/38338 |
 
-요약 상태: AI 1821 · 발췌 1 · 수동 0 · 대기 0
+요약 상태: AI 1820 · 발췌 2 · 수동 0 · 대기 0
