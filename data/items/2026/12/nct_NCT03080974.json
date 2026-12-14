@@ -3,8 +3,8 @@
  "authors": [],
  "categories": [
   "trial",
-  "drug",
-  "treatment"
+  "treatment",
+  "drug"
  ],
  "entities": [],
  "evidence": "phase2",
@@ -19,11 +19,11 @@
  "id": "nct:NCT03080974",
  "importance": 0.9,
  "key_points_ko": [
-  "국소진행성 3기 췌관선암 환자 110명을 대상으로 IRE 국소 치료와 면역항암제 병용 요법을 평가하는 2상 연구입니다.",
-  "등록 전 최소 2개월 이상의 표준 선행 항암화학요법을 완료한 환자가 대상입니다.",
-  "중재 치료로 IRE 시술과 함께 pembrolizumab, ALT-803, 경구 beta-glucan 등을 평가합니다."
+  "국소진행성(3기) 췌장암 환자 110명을 대상으로 IRE와 면역항암 요법 병용의 효과와 안전성을 평가합니다.",
+  "표준 선행 및 유도 항암화학요법을 최소 2개월 이상 받은 환자가 참여 대상입니다.",
+  "국소 치료인 IRE 시술 후 베타글루칸, ALT-803, 펨브롤리주맙 등의 면역요법을 병용합니다."
  ],
- "last_updated": "2026-12-13",
+ "last_updated": "2026-12-14",
  "links": {
   "doi": null,
   "nct": [
@@ -46,7 +46,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT03080974"
  },
- "summary_ko": "이 2상 임상시험은 국소진행성 췌장암 환자를 대상으로 국소 치료인 비가역적 전기천공법(IRE)과 전신 면역치료의 병용요법에 대한 유효성과 안전성을 평가합니다. 참여 환자들은 IRE 시술을 받으며 경구용 베타글루칸(beta-glucan), ALT-803, pembrolizumab(펨브롤리주맙) 등을 병용하여 투여받게 됩니다. 최소 2개월 이상의 표준 선행 화학요법을 거친 국소진행성 3기 환자 110명을 목표로 진행됩니다.",
+ "summary_ko": "이 임상시험은 수술이 불가능한 국소진행성(3기) 췌장암 환자를 대상으로 국소 치료인 비가역적 전기천공술(IRE)과 전신 면역요법을 병용하는 치료의 유효성과 안전성을 평가하는 2상 연구입니다. 등록된 환자는 국소 부위에 비가역적 전기천공술(IRE)을 시행받은 후, 경구 베타글루칸(Beta-Glucan), ALT-803, 면역관문억제제 펨브롤리주맙(Pembrolizumab) 등의 면역치료를 함께 투여받습니다. 표준 유도 항암화학요법을 최소 2개월 이상 진행한 환자 총 110명을 모집할 계획입니다. 국내 참여 기관은 없습니다.",
  "summary_source": "llm",
  "tags": [
   "irreversible electroporation",
@@ -54,7 +54,7 @@
   "Immunotherapy"
  ],
  "title": "Immunotherapy and Irreversible Electroporation in the Treatment of Advanced Pancreatic Adenocarcinoma",
- "title_ko": "진행성 췌관선암 환자를 대상으로 한 면역항암치료와 비가역적 전기천공법 병용요법 연구",
+ "title_ko": "국소진행성 췌관선암 환자를 대상으로 한 면역요법 및 비가역적 전기천공술(IRE) 병용 치료 2상 임상시험",
  "trial": {
   "conditions": [
    "Pancreatic Adenocarcinoma"
@@ -66,7 +66,7 @@
     "phone": "502-629-3355"
    }
   ],
-  "eligibility_ko": "선정 기준:\n- 만 18세 이상 성인 환자\n- NCCN 가이드라인 기준 임상 3기(국소진행성) 췌장암 진단\n- 최소 2개월 이상 표준 선행 항암화학요법(유도 항암화학요법)을 받은 환자\n- 3상 CT 또는 수술 중 초음파로 확인 가능한 측정 가능 병변 보유\n- 수술 후 안정적인 경과를 보이며 ECOG 수행능력 평가 0~1점인 환자\n\n제외 기준:\n- 심장 박동기 또는 시술 중 비활성화할 수 없는 이식형 제세동기를 삽입한 환자\n- 표적 병변 1cm 이내에 제거 불가능한 금속 부품이 이식되어 있는 환자\n- 등록 전 3개월 이내 심근경색 병력 또는 임상적으로 유의한 부정맥, 뇌전증 병력\n- 자가면역 질환이 있거나 코르티코스테로이드 등 면역억제 치료가 필요한 환자\n- 폐렴 또는 간질성 폐질환의 병력이 있는 환자(시술 후 pembrolizumab 투약 제외)",
+  "eligibility_ko": "선정 기준:\n* 만 18세 이상 성인\n* NCCN 가이드라인 기준 임상 3기 췌장암 진단\n* 표준 선행/유도 항암화학요법을 최소 2개월 이상 지속하여 시행받은 환자\n* 3상 CT(또는 수술 중 초음파)로 확인 가능한 측정 가능 병변 보유\n* 신장 및 간 기능이 일정 기준 이상 유지되는 환자\n* 수술자가 정의한 수술 후 안정적 상태(ECOG 수행능력 평가 0~1점)\n\n제외 기준:\n* 선별 검사 시점에 다른 췌장암 임상시험에 참여 중인 경우\n* 이전에 항 PD-1 치료를 받지 않은 경우\n* 시술 중 비활성화할 수 없는 심장박동기 또는 이식형 제세동기를 보유한 경우\n* 표적 병변 1cm 이내에 제거 불가능한 금속성 임플란트가 있는 경우\n* 등록 전 3개월 이내 심근경색 병력, 심각한 부정맥 또는 뇌전증 병력\n* 활동성 출혈, 항응고 치료 중이거나 교정되지 않은 응고장애가 있는 경우\n* 스테로이드나 면역억제 치료가 필요한 활동성 자가면역질환 보유자\n* 폐렴 또는 간질성 폐질환 병력이 있는 경우(IRE 후 펨브롤리주맙 투여 대상에서 제외)",
   "eligibility_text": "Inclusion Criteria:\n\n* ≥ 18 years of age\n* Diagnosed with clinical stage III pancreatic cancer (per NCCN guidelines)\n* Has undergone standard of care (per NCCN guidelines) neo-adjuvant/ induction base chemotherapy for at least two months in duration\n* Tumor is measurable (bi-dimensional tumor measurements per 3 phase CT scan)\\*\n* Glomerular Filtration Rate \\> 30 mL/min/1.73 m(2)\n* Willing and able to comply with the protocol requirements\n* Able to comprehend and have signed the informed consent (ICF) to participate in the study\n* AST/ALT ≤ 3 times the upper limit of normal and total bilirubin \\< 3 times the upper limit of normal\n* Stable surgical post-operative course as defined by the operative surgeon (ECOG of 0 or 1)\n* For women of child-bearing potential (WOCBP), a pregnancy test prior to IRE\n* Must be willing to use adequate contraception\n* One of the following conditions applies during the treatment period and for at least 5 months for women and 7 months for men: (1) is a woman of non-childbearing potential (WONCBP), OR (2) is a WOCBP and using a contraceptive method that is highly effective (with a failure rate of \\< 1% per year), OR (3) is a man who is sexually active with a WOCBP and using highly effective contraception.\n\n  * if pre-op CT cannot provide 2 dimensional size criteria, then intra-operative ultrasound will be used for baseline size criteria.\n\nExclusion Criteria:\n\n* Participating in another clinical trial for the treatment of their pancreatic cancer at time of screening\n* Has not received prior anti-PD-1 therapy\n* Are pregnant or currently breast feeding\n* Have a cardiac pacemaker or Implantable Cardioverter Defibrillator implanted that cannot be deactivated during the procedure\n* Clinically significant history of epilepsy or cardiac arrhythmia\n* Have non-removable implants with metal parts within 1 cm of the target lesion\n* Had a myocardial infarction within 3 months prior to enrollment\n* Patients who are actively bleeding, anticoagulated, or have a known or suspected coagulopathy which has not been corrected\n* Patients with autoimmune disease and/or a medical condition requiring treatment with corticosteroids or other immuno-suppressive medications\n* Patients with prior history of pneumonitis/interstitial lung disease will not be eligible for post IRE pembrolizumab",
   "enrollment": 110,
   "has_results": false,
@@ -86,16 +86,16 @@
    "biomarkers_required": [],
    "ecog_max": 1,
    "key_exclusions_ko": [
-    "심장 박동기 또는 비활성화 불가능한 이식형 제세동기 보유자",
-    "표적 병변 1cm 이내 제거 불가 금속 임플란트 보유자",
-    "최근 3개월 이내 심근경색 병력 또는 임상적으로 유의한 부정맥/간질 병력",
-    "전신 면역억제제 치료가 필요한 자가면역 질환 환자",
-    "폐렴 또는 간질성 폐질환 병력 보유자"
+    "비활성화할 수 없는 심장박동기 또는 제세동기 삽입 환자",
+    "병변 부위 1cm 이내 금속 임플란트 보유 환자",
+    "3개월 이내 심근경색 병력 또는 심각한 부정맥·뇌전증",
+    "면역억제 치료가 필요한 자가면역질환",
+    "간질성 폐질환 또는 폐렴 병력"
    ],
    "max_prior_lines": null,
    "measurable_required": true,
-   "min_prior_lines": null,
-   "notes_ko": "최소 2개월 이상의 선행 화학요법을 받은 3기 국소진행성 췌장암 환자",
+   "min_prior_lines": 1,
+   "notes_ko": "표준 항암화학요법을 최소 2개월 이상 받은 국소진행성(3기) 췌장암 환자 대상",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [

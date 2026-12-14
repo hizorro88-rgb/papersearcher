@@ -1,0 +1,50 @@
+{
+ "abstract": "BACKGROUND: Pancreatic cancer remains one of the most lethal malignancies worldwide due to aggressive tumor progression, delayed diagnosis, extensive metastasis, and resistance to conventional chemotherapy. Messenger RNA (mRNA) vaccines have emerged as promising therapeutic platforms capable of inducing potent antigen-specific immune responses; however, limited intracellular delivery and inefficient antigen presentation continue to restrict their clinical efficacy. Therefore, this study aimed to design and evaluate a novel R8 peptide-enhanced multi-epitope mRNA vaccine targeting pancreatic cancer using integrated immunoinformatics and computational immunology approaches.\nMETHODS: Pancreatic cancer-associated antigens including mesothelin (MSLN), mucin-1 (MUC1), survivin (BIRC5), and KRAS G12D mutation peptides were selected based on tumor specificity and immunogenicity. Cytotoxic T lymphocyte (CTL), helper T lymphocyte (HTL), and B-cell epitopes were predicted and screened for antigenicity, allergenicity, toxicity, and HLA binding affinity. Selected epitopes were assembled into a multi-epitope construct using appropriate linkers, followed by incorporation of the octa-arginine (R8) cell-penetrating peptide to improve intracellular uptake. Codon optimization, physicochemical characterization, mRNA secondary structure prediction, tertiary structural modeling, molecular docking with Toll-like receptor-4, and immune simulation analyses were subsequently performed.\nRESULTS: A total of 12 highly immunogenic epitopes were selected, including 4 CTL epitopes, 4 HTL epitopes, and 4 B-cell epitopes. The final vaccine construct consisted of 268 amino acids with a molecular weight of 29.8 kDa and theoretical isoelectric point of 8.92. Codon optimization achieved a codon adaptation index of 0.96 and GC content of 56.2%, indicating efficient translational potential in human cells. The vaccine demonstrated high antigenicity with a VaxiJen score of 0.89 and was predicted to be non-allergenic and non-toxic. Secondary structure analysis revealed stable mRNA folding with a minimum free energy of - 342.7 kcal/mol. Structural validation demonstrated that 91.8% of residues were located within favored regions of the Ramachandran plot. Molecular docking analysis showed strong interaction with Toll-like receptor-4, exhibiting a binding energy of - 912.3 kcal/mol and formation of 12 hydrogen bonds. Immune simulation predicted a 3.4-fold increase in IgG antibody production, 2.8-fold increase in CD8 + T-cell responses, and 2.5-fold increase in CD4 + T-cell activation following booster immunization. Additionally, interferon-gamma production increased by 72%, memory B-cell formation increased by 68%, and predicted tumor growth inhibition reached 74%.\nCONCLUSION: The designed R8-mediated multi-epitope mRNA vaccine demonstrated strong predicted immunogenicity, structural stability, efficient receptor interaction, and potent anti-tumor immune activation against pancreatic cancer. Incorporation of the R8 peptide enhanced the predicted intracellular delivery and antigen presentation efficiency of the vaccine construct. These findings suggest that the proposed vaccine represents a promising candidate for pancreatic cancer immunotherapy and warrants further experimental and clinical validation.",
+ "authors": [
+  "Kassab M"
+ ],
+ "categories": [
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-14",
+ "history": [
+  {
+   "date": "2026-12-14",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43178352",
+ "importance": 0.7,
+ "key_points_ko": [],
+ "last_updated": "2026-12-14",
+ "links": {
+  "doi": "10.1007/s40203-026-00793-3",
+  "nct": [],
+  "pmcid": "PMC13855820",
+  "pmid": "43178352"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-10",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "In Silico Pharmacol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43178352/"
+ },
+ "summary_ko": "BACKGROUND: Pancreatic cancer remains one of the most lethal malignancies worldwide due to aggressive tumor progression, delayed diagnosis, extensive metastasis, and resistance to conventional chemotherapy. Messenger RNA (mRNA) vaccines have emerged as promising therapeutic platforms capable of inducing potent antigen-specific immune responses; however, limited intracellular delivery and inefficient antigen presentation continue to restrict their clinical efficacy.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Computational design and molecular dynamics validation of an R8 cell-penetrating multi-epitope mRNA vaccine targeting pancreatic cancer: an integrated immunoinformatics and immune simulation approach",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

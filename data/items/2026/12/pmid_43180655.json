@@ -1,0 +1,59 @@
+{
+ "abstract": "BACKGROUND: Pancreatic cancer, characterized by its aggressive behavior, has maintained a persistently low five-year survival rate of approximately 10%. For patients with unresectable or borderline resectable tumors, radiotherapy has become a key treatment modality, showing promise in improving local tumor control and overall survival. This study provides a comprehensive bibliometric analysis to delineate the evolving research trends and advances in radiotherapy for pancreatic cancer.\nMETHODS: A bibliometric analysis of pancreatic cancer radiotherapy was conducted using data retrieved from the Web of Science Core Collection (WoSCC; Clarivate). Visualization tools, including CiteSpace, VOSviewer and an online bibliometric analysis platform, were employed to analyze publication trends, research hotspots, and collaborative networks.\nRESULTS: A total of 3,728 publications were included in this bibliometric analysis. The United States led in national productivity, with The University of Texas MD Anderson Cancer Center being the most prolific institution. The most frequently cited article was \"FOLFIRINOX versus gemcitabine for metastatic pancreatic cancer\" by Thierry Conroy et al., which received 509 citations. Among the authors, Herman Joseph M published the greatest number of papers, whereas Neoptolemos JP received the most co-citations. Keyword analysis identified current research hotspots, including immunotherapy, the tumor microenvironment, and neoadjuvant chemoradiotherapy.\nCONCLUSION: This study offers insights into the research trends and potential future hotspots in pancreatic cancer radiotherapy through bibliometric analysis.",
+ "authors": [
+  "Lu S",
+  "Zhang M",
+  "Meng Y",
+  "Wang M",
+  "Yao Y",
+  "Zhou P",
+  "Li D"
+ ],
+ "categories": [
+  "treatment",
+  "surgery"
+ ],
+ "entities": [
+  "folfirinox"
+ ],
+ "evidence": "other",
+ "first_seen": "2026-12-14",
+ "history": [
+  {
+   "date": "2026-12-14",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43180655",
+ "importance": 0.7,
+ "key_points_ko": [],
+ "last_updated": "2026-12-14",
+ "links": {
+  "doi": "10.1002/pro6.70111",
+  "nct": [],
+  "pmcid": "PMC13862989",
+  "pmid": "43180655"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-12",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Precis Radiat Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43180655/"
+ },
+ "summary_ko": "BACKGROUND: Pancreatic cancer, characterized by its aggressive behavior, has maintained a persistently low five-year survival rate of approximately 10%. For patients with unresectable or borderline resectable tumors, radiotherapy has become a key treatment modality, showing promise in improving local tumor control and overall survival.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "A bibliometric analysis of pancreatic cancer radiotherapy research: Mapping the scientific landscape from 2004 to 2024",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

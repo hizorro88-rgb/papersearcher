@@ -16,12 +16,21 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 71건 · 최근 30일 37건
+전체 72건 · 최근 30일 38건
 
 월별 보기: [2026-12](industry/2026-12.md) · [2026-11](industry/2026-11.md) · [2026-10](industry/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43180345"></a>
+#### [Systemic disease mapping in pancreatic ductal adenocarcinoma with [68Ga]Ga-FAPI-46 PET: A systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/43180345/)
+`논문` `메타분석` `진단·조기발견` `제약사·규제` · 2026-12-09 · PubMed · Pancreatology · 중요도 0.85
+
+BACKGROUND/OBJECTIVES: Metastases that are occult on conventional imaging are a major cause for early post-surgical recurrence in PDA. Since these metastases are characterized by stroma rich in cancer-associated fibroblasts (CAF), there is biologic rationale for CAF-directed [68Ga]Ga-FAPI-46 PET to improve disease mapping.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43180345/) · [DOI](https://doi.org/10.1016/j.pan.2026.12.004) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43180345)</small>
+
+---
 <a id="pmid-43173909"></a>
 #### [췌장암 위험 예측 및 조기 발견을 위한 다유전자 위험 점수의 임상적 유용성에 대한 체계적 문헌고찰](https://pubmed.ncbi.nlm.nih.gov/43173909/)
 <small>Polygenic Risk Scores for Pancreatic Cancer Risk Prediction and Early Detection: A Systematic Evidence Review of Clinical Utility</small>
@@ -34,7 +43,7 @@ search:
 - 일반 인구 대상 임상 모델에 PRS를 추가 시 판별 능력 증가량은 최대 0.06이었으나, 당뇨병 환자 대상 3개 연구에서는 combined 모델이 0.80을 초과했습니다.
 - 평가 대상 38개 연구 중 24개 연구가 편향 위험(Risk of bias)이 높은 것으로 판단되었습니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43173909/) · [DOI](https://doi.org/10.3390/cancers18233858) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43173909)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43173909/) · [DOI](https://doi.org/10.3390/cancers18233858) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13858452/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43173909)</small>
 
 ---
 <a id="pmid-43175233"></a>
@@ -49,7 +58,7 @@ search:
 - 고등급 종양(PanNET G3 및 PanNEC)은 저혈관성 조영, 불분명한 경계, 주췌관 확장, 낮은 겉보기 확산 계수(ADC) 특성을 보였습니다.
 - 비과혈관성 신경내분비종양과 췌관선암(PDAC)의 감별 시 주췌관 확장이 없고 경계가 명확한 소견 등이 구별에 도움을 주었습니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43175233/) · [DOI](https://doi.org/10.3390/jcm15239280) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43175233)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43175233/) · [DOI](https://doi.org/10.3390/jcm15239280) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13859411/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43175233)</small>
 
 ---
 <a id="pmid-43166370"></a>

@@ -1,31 +1,6 @@
 {
  "runs": [
   {
-   "date": "2026-10-14",
-   "llm": {
-    "attempted": 65,
-    "cache_read_tokens": 0,
-    "errors": [
-     "nct:NCT06330441: ReadTimeout: The read operation timed out",
-     "pmid:42867514: ReadTimeout: The read operation timed out"
-    ],
-    "failed": 2,
-    "input_tokens": 131241,
-    "model": "gemini-3.5-flash-lite",
-    "models_used": {
-     "gemini-3.5-flash-lite": 28,
-     "gemini-3.7-flash": 18,
-     "gemini-3.8-flash": 17
-    },
-    "output_tokens": 46466,
-    "provider": "gemini",
-    "succeeded": 63
-   },
-   "new": 35,
-   "total": 579,
-   "updated": 1
-  },
-  {
    "date": "2026-10-15",
    "llm": {
     "attempted": 67,
@@ -1575,24 +1550,60 @@
    "new": 0,
    "total": 1822,
    "updated": 0
+  },
+  {
+   "date": "2026-12-14",
+   "llm": {
+    "attempted": 23,
+    "cache_read_tokens": 0,
+    "errors": [
+     "pmid:43180345: ReadTimeout: The read operation timed out",
+     "pmid:43178352: ReadTimeout: The read operation timed out",
+     "pmid:43180655: ReadTimeout: The read operation timed out",
+     "pmid:43181096: ReadTimeout: The read operation timed out",
+     "pmid:43178808: ReadTimeout: The read operation timed out",
+     "pmid:43178967: ReadTimeout: The read operation timed out",
+     "nct:NCT04222413: ReadTimeout: The read operation timed out",
+     "nct:NCT07562152: ReadTimeout: The read operation timed out",
+     "nct:NCT04820179: ReadTimeout: The read operation timed out",
+     "nct:NCT05077800: ReadTimeout: The read operation timed out",
+     "nct:NCT06743386: ReadTimeout: The read operation timed out",
+     "nct:NCT06645808: ReadTimeout: The read operation timed out"
+    ],
+    "failed": 12,
+    "input_tokens": 21555,
+    "model": "gemini-3.8-flash",
+    "models_used": {
+     "gemini-3.5-flash-lite": 1,
+     "gemini-3.6-flash": 1,
+     "gemini-3.7-flash": 2,
+     "gemini-3.8-flash": 7
+    },
+    "output_tokens": 8008,
+    "provider": "gemini",
+    "succeeded": 11
+   },
+   "new": 11,
+   "total": 1833,
+   "updated": 0
   }
  ],
  "sources": {
   "clinicaltrials": {
-   "at": "2026-12-13T08:56:18+00:00",
-   "count": 26,
+   "at": "2026-12-14T09:15:51+00:00",
+   "count": 11,
    "error": null,
    "ok": true
   },
   "europepmc": {
-   "at": "2026-12-13T08:56:53+00:00",
-   "count": 0,
-   "error": "HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%28TITLE%3A%22pancreatic+cancer%22+OR+TITLE%3A%22pancreatic+adenocarcinoma%22+OR+TITLE%3APDAC+OR+TITLE%3A%22pancreatic+ductal%22%29+AND+%28SRC%3APPR%29%29+AND+%28FIRST_PDATE%3A%5B2026-12-10+TO+2026-12-13%5D%29&format=json&resultType=core&pageSize=100&sort=P_PDATE_D+desc'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-   "ok": false
+   "at": "2026-12-14T09:16:10+00:00",
+   "count": 1,
+   "error": null,
+   "ok": true
   },
   "pubmed": {
-   "at": "2026-12-13T08:56:18+00:00",
-   "count": 61,
+   "at": "2026-12-14T09:15:51+00:00",
+   "count": 51,
    "error": null,
    "ok": true
   }

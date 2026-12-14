@@ -1,0 +1,57 @@
+{
+ "abstract": "Ochrobactrum spp. are aerobic, non-fermenting Gram-negative bacilli that are increasingly recognized as causes of healthcare-associated infections. Among them, Ochrobactrum intermedium remains a rare human pathogen and poses therapeutic challenges due to its resistance to multiple antimicrobial agents. This report describes a case of hospital-acquired sepsis caused by O. intermedium bacteremia in an 82-year-old woman with advanced pancreatic cancer. Clinical resolution was achieved following central venous catheter removal and a seven-day course of intravenous meropenem. This case underscores O. intermedium as an emerging opportunistic pathogen in immunocompromised patients.",
+ "authors": [
+  "Osman M",
+  "Awada B"
+ ],
+ "categories": [
+  "supportive",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "case",
+ "first_seen": "2026-12-14",
+ "history": [
+  {
+   "date": "2026-12-14",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43178937",
+ "importance": 0.51,
+ "key_points_ko": [
+  "진행성 췌장암을 앓는 82세 여성에서 O. intermedium에 의한 카테터 관련 균혈증 및 패혈증이 발생했습니다.",
+  "중심정맥관 제거 및 7일간의 메로페넴(meropenem) 정맥 투여를 통해 성공적으로 치료되었습니다.",
+  "면역 저하 환자에서 다제 항생제 내성을 가질 수 있는 기회감염균으로서 주의가 필요함을 시사합니다."
+ ],
+ "last_updated": "2026-12-14",
+ "links": {
+  "doi": "10.36519/idcm.2026.1037",
+  "nct": [],
+  "pmcid": "PMC13857422",
+  "pmid": "43178937"
+ },
+ "pub_types": [
+  "Case Reports",
+  "Journal Article"
+ ],
+ "published_at": "2026-11-30",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Infect Dis Clin Microbiol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43178937/"
+ },
+ "summary_ko": "진행성 췌장암을 앓고 있는 82세 여성 환자에서 오크로바크트룸 인테르메디움(Ochrobactrum intermedium) 균에 의한 원내 패혈증 발생 사례를 보고한 논문입니다. 이 균은 다제 항균제 내성을 보여 치료가 까다로운 드문 기회감염균입니다. 환자는 중심정맥관을 제거하고 7일간의 메로페넴(meropenem) 정맥 주사 치료를 받은 후 임상적으로 호전되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Ochrobactrum intermedium Catheter-Related Bloodstream Infection in a Patient with Pancreatic Cancer: A Case Report",
+ "title_ko": "췌장암 환자에서 발생한 오크로바크트룸 인테르메디움(Ochrobactrum intermedium) 카테터 관련 혈류 감염: 증례 보고",
+ "trial": null,
+ "type": "paper"
+}

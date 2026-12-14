@@ -25,7 +25,7 @@ search:
 | [국소 진행성 절제 불능 췌장암에서 선행화학요법 후 수술적 절제 결과를 평가하는 임상시험](../trials/NCT06132087.md) | 해당 없음 | 진행 중(모집 종료) | - |
 | [췌장 수술 전 사전 재활(Prehabilitation) 임상시험](../trials/NCT06069297.md) | 해당 없음 | 진행 중(모집 종료) | - |
 
-## 타임라인 (23)
+## 타임라인 (24)
 
 <a id="pmid-43147507"></a>
 #### [췌장 신경내분비종양을 모방하며 완만한 경과를 보인 SMARCB1 결핍 췌장 선암종: 내시경 초음파 하 조직 검사 시 진단적 고려사항](https://pubmed.ncbi.nlm.nih.gov/43147507/)
@@ -55,6 +55,21 @@ search:
 - 함께 평가된 NLR, LMR, PLR 수치는 조정 모델에서 교과서적 결과와 통계적으로 유의한 연관성을 나타내지 않았습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43163086/) · [DOI](https://doi.org/10.2147/CMAR.S646904) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13848926/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43163086)</small>
+
+---
+<a id="pmid-43178343"></a>
+#### [로봇 원위부 췌장절제술의 조직병리학적 스펙트럼 정의: 단일 기관 코호트 분석](https://pubmed.ncbi.nlm.nih.gov/43178343/)
+<small>Defining the histopathological spectrum of robotic distal pancreatectomy: insights from a single-center cohort</small>
+
+`논문` `관찰연구` `수술` `치료 전반` `진단·조기발견` · 2026-11-24 · PubMed · Prz Gastroenterol · 중요도 0.72
+
+2021년부터 2024년까지 da Vinci 로봇 시스템을 이용해 췌장 체부 및 미부 원위부 절제술을 시행받은 141명의 환자를 분석한 단일 기관 연구입니다. 수술 후 조직병리학적 검사를 통해 췌장암, 신경내분비종양, 낭성 신생물, 전이암 등 다양한 병변이 확인되었습니다. 원발성 췌장 종양 환자에서 완전 절제(R0) 달성률은 71%(47/66명)였습니다. 연구진은 로봇을 활용한 최소침습 원위부 췌장절제술이 절제 가능한 췌장 체부 및 미부 병변에 유용한 수술법으로 확립되었다고 결론지었습니다.
+
+- 총 141명의 환자가 로봇 시스템을 이용한 췌장 체부 및 미부 원위부 절제술을 받았습니다.
+- 원발성 췌장 종양 환자 66명 중 71%인 47명에서 완전 절제(R0)가 확인되었습니다.
+- 수술 후 병리 검사에서 췌관선암 외에도 신경내분비종양, 췌관내유두상점액종양(IPMN) 등 다양한 양성 및 악성 질환이 관찰되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43178343/) · [DOI](https://doi.org/10.5114/pg.2026.167065) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13856663/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43178343)</small>
 
 ---
 <a id="pmid-43040170"></a>

@@ -1,0 +1,60 @@
+{
+ "abstract": "BACKGROUND AND AIMS: Pancreatic cancer remains one of the deadliest malignancies and is frequently associated with disturbances in glucose metabolism. However, the prognostic impact of glycemic status remains incompletely understood. This study aimed to evaluate the overall survival (OS) according to glycemic status in patients with pancreatic adenocarcinoma.\nMETHODS: We conducted a retrospective cohort study of patients with histologically confirmed pancreatic adenocarcinoma who were evaluated between October 2018 and November 2024 at a tertiary referral center. Patients were classified as non-diabetic, prediabetic, or diabetic. OS was analyzed using log-rank tests, Kaplan-Meier curves, and Cox proportional hazards regression models.\nRESULTS: A total of 177 patients were included, of whom 41.2% had diabetes and 41.8% had prediabetes, respectively. Median OS in the overall cohort was 8 months, 4 months in patients with metastatic disease, and - 25 months in patients with resected tumors. Glycemic status was not significantly associated with OS in the overall cohort (p=0.154). In the metastatic subgroup, glycemic status was significantly associated with survival (diabetes - median OS 3 months vs prediabetes 6 months vs no diabetes 4 months, p=0.022). Regarding prognostic factors in our cohort, multivariable Cox regression revealed that surgical resection (vs. no resection; HR=0.226, 95%CI: 0.116-0.443) and ECOG performance status (0 vs 3; HR=8.236, 95%CI: 2.752-24.652) were independently associated with OS.\nCONCLUSIONS: Survival in pancreatic adenocarcinoma remains poor, particularly in metastatic disease. Surgical resection and ECOG performance status were major independent prognostic factors, while the prognostic role of diabetes warrants further investigation in larger studies.",
+ "authors": [
+  "Bucur M",
+  "Bunduc S",
+  "Dumitrescu OG",
+  "Marinescu A",
+  "Gheorghe C"
+ ],
+ "categories": [
+  "supportive",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-14",
+ "history": [
+  {
+   "date": "2026-12-14",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43181095",
+ "importance": 0.75,
+ "key_points_ko": [
+  "전체 환자 177명 중 41.2%가 당뇨병, 41.8%가 당뇨병 전단계를 동반하고 있었습니다.",
+  "전체 환자의 중앙 전체 생존기간(OS)은 8개월(전이성 4개월, 수술 절제 환자 25개월)이었습니다.",
+  "전이성 하위 그룹에서 중앙 OS는 당뇨병군 3개월, 당뇨병 전단계군 6개월, 비당뇨병군 4개월로 유의미한 차이를 보였습니다(p=0.022).",
+  "다변량 분석 결과 수술적 절제(위험비 0.226)와 ECOG 수행능력(위험비 8.236)이 독립적인 생존 예후 인자였습니다."
+ ],
+ "last_updated": "2026-12-14",
+ "links": {
+  "doi": "10.15403/jgld-7337",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43181095"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-13",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Gastrointestin Liver Dis",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43181095/"
+ },
+ "summary_ko": "췌관선암(PDAC) 환자 177명을 대상으로 혈당 상태(정상, 당뇨병 전단계, 당뇨병)가 전체 생존기간(OS)에 미치는 영향을 후향적으로 분석한 연구입니다. 전체 환자 코호트에서 혈당 상태와 전체 생존기간 사이의 유의미한 연관성은 관찰되지 않았습니다. 그러나 전이성 췌장암 하위 그룹에서는 당뇨병 유무 및 상태에 따라 생존기간에 통계적으로 유의한 차이가 있었습니다. 다변량 분석 결과 수술적 절제 여부와 신체활동도(ECOG PS)가 독립적인 예후 인자로 확인되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Association between Glycemic Status and Prognosis in Patients with Pancreatic Adenocarcinoma: A Cohort Analysis",
+ "title_ko": "췌관선암 환자에서 혈당 상태와 예후 간의 연관성: 코호트 분석",
+ "trial": null,
+ "type": "paper"
+}

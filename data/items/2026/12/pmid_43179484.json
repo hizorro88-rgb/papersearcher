@@ -1,0 +1,63 @@
+{
+ "abstract": "This study aimed to develop and validate a log odds of positive lymph nodes (LODDS)-based nomogram for predicting cancer-specific survival (CSS) in patients with resected pancreatic ductal adenocarcinoma (PDAC). Prognostic risk factors were screened by univariate Cox regression. The predictive efficacy of N stage, lymph node ratio (LNR) and LODDS was compared via AUC and Kaplan-Meier analyses. Independent factors were identified by multivariate Cox regression to construct a CSS prediction nomogram. Retrospective data from 33 PDAC patients (2017-2023) were enrolled as an external validation cohort. LODDS exhibited numerically higher and modestly improved discriminative performance compared with N stage and LNR for resected PDAC. Calibration curves confirmed satisfactory agreement between predicted and actual CSS. The nomogram outperformed the 8th TNM and SEER staging systems according to receiver operating characteristic (ROC) and decision curve analysis (DCA), with good predictive efficacy demonstrated in internal validation, and preliminary supportive results observed in external validation. In resected PDAC, LODDS delivers modest improvements in prognostic discrimination for cancer-specific survival relative to AJCC 8th N-stage and LNR. Our newly constructed nomogram incorporates readily available clinicopathological and treatment variables together with LODDS. Validations including preliminary single-center external data show that this tool outperforms conventional AJCC TNM and SEER staging in discriminative power and clinical net benefit. Given the inherent limitations of retrospective observational research, large-scale prospective multi-institutional cohorts are required to confirm its clinical applicability before widespread clinical adoption.",
+ "authors": [
+  "Ding C",
+  "Jiang X",
+  "Chen G",
+  "He J",
+  "Tu S",
+  "Xiao Y",
+  "Long H",
+  "Zeng H"
+ ],
+ "categories": [
+  "surgery",
+  "diagnosis",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-14",
+ "history": [
+  {
+   "date": "2026-12-14",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43179484",
+ "importance": 0.77,
+ "key_points_ko": [
+  "LODDS는 수술받은 췌관선암 환자에서 기존 AJCC 8판 N 병기 및 림프절 비율(LNR) 대비 암 특이 생존율(CSS)에 대해 향상된 판별 능력을 나타냈습니다.",
+  "LODDS와 임상병리학적 변수를 결합한 노모그램은 기존 TNM 및 SEER 병기 시스템보다 우수한 예측 성능과 임상적 순이익을 확인했습니다.",
+  "33명의 후향적 단일 기관 외부 검증 코호트에서 예비적으로 지지하는 결과를 확인했으며 향후 대규모 전향적 검증이 필요합니다."
+ ],
+ "last_updated": "2026-12-14",
+ "links": {
+  "doi": "10.1007/s12032-026-03590-2",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43179484"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-12",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Med Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43179484/"
+ },
+ "summary_ko": "수술을 받은 췌관선암(PDAC) 환자의 암 특이 생존율(CSS)을 예측하기 위해 양성 림프절 비율의 로그값(LODDS)을 적용한 노모그램(nomogram, 예후 예측 도표)을 개발하고 검증한 연구입니다. 단변량 및 다변량 분석을 통해 독립적인 예후 인자를 선별하고 33명의 후향적 데이터를 외부 검증 코호트로 사용했습니다. 연구 결과 LODDS 기반 모델은 기존 AJCC 8판 N 병기 및 림프절 비율(LNR)보다 수치적으로 개선된 예측력을 보였습니다. 개발된 노모그램은 기존 8판 TNM 및 SEER 병기 분류 체계보다 판별력과 임상적 순이익 측면에서 우수함을 보였습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Construction and validation of a nomogram based on the log odds of positive lymph nodes to predict cancer-specific survival in patients with pancreatic ductal adenocarcinoma",
+ "title_ko": "수술 후 췌관선암 환자의 암 특이 생존율을 예측하기 위한 양성 림프절 비율 로그 기반 노모그램 개발 및 검증",
+ "trial": null,
+ "type": "paper"
+}

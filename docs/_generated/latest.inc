@@ -1,6 +1,6 @@
-<div class="ps-stats"><div class="ps-stat"><b>1,822</b><span>누적 수집<br><small>논문·소식 1,160 · 임상시험 662</small></span></div><div class="ps-stat"><b>+0</b><span>오늘 신규<br><small>갱신 26건</small></span></div><div class="ps-stat"><b>32</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
+<div class="ps-stats"><div class="ps-stat"><b>1,833</b><span>누적 수집<br><small>논문·소식 1,171 · 임상시험 662</small></span></div><div class="ps-stat"><b>+11</b><span>오늘 신규<br><small>갱신 24건</small></span></div><div class="ps-stat"><b>32</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
 
-최근 수집일: [2026-12-12](_generated/daily/2026/12/12.md)
+최근 수집일: [2026-12-14](_generated/daily/2026/12/14.md)
 
 <a id="nct-nct06989437"></a>
 #### [전이성 췌장암 및 악액질 환자를 위한 ponsegromab 평가 제2b/3상 임상시험](https://clinicaltrials.gov/study/NCT06989437)
@@ -19,21 +19,21 @@
 <small>[원문](https://clinicaltrials.gov/study/NCT06989437) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06989437)</small>
 
 ---
-<a id="nct-nct07165951"></a>
-#### [전이성 췌관선암의 1차 치료로서 TQB2868 주사제 및 안로티닙 병용요법과 위약 및 항암화학요법 병용요법을 비교하는 3상 임상시험](https://clinicaltrials.gov/study/NCT07165951)
-<small>Clinical Trial Comparing TQB2868 Injection Combined With Anlotinib Hydrochloride Capsules With Placebo Combined With Chemotherapy as First-line Treatment for Metastatic Pancreatic Ductal Adenocarcinoma (mPDAC)</small>
+<a id="nct-nct07562152"></a>
+#### [전이성 췌장선암의 1차 치료로서 아테비메티닙과 GnP 병용 요법을 평가하는 3상 임상시험](https://clinicaltrials.gov/study/NCT07562152)
+<small>Atebimetinib + GnP as a First Line Treatment in Patients With Metastatic Pancreatic Adenocarcinoma</small>
 
-`임상시험` `3상` `신약·치료제` `치료 전반` · 2025-09-10 · ClinicalTrials.gov · Shanghai Chia Tai Tianqing Pharmaceutical Technology Development Co., Ltd. · 중요도 1.00
+`임상시험` `3상` `신약·치료제` `치료 전반` `진단·조기발견` · 2026-05-01 · ClinicalTrials.gov · Immuneering Corporation · 중요도 1.00
 
-**NCT07165951** · 3상 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](_generated/trials/NCT07165951.md)
+**NCT07562152** · 3상 · 모집 중 · 국내 1곳 · [참여 조건·기관 보기](_generated/trials/NCT07562152.md)
 
-이 연구는 전이성 췌관선암(mPDAC) 환자를 대상으로 진행되는 무작위 배정, 다기관 3상 임상시험입니다. 이전에 전신 항암치료를 받지 않은 환자 566명을 대상으로 TQB2868 주사제와 anlotinib(안로티닙) 캡슐 및 화학요법(젬시타빈, 파클리탁셀) 병용 치료를 위약 및 화학요법 병용군과 비교합니다. 주요 평가변수(Primary Endpoint)는 전체 생존기간(OS)입니다.
+The purpose of this study is to evaluate the safety and efficacy of atebimetinib in combination with modified GnP compared with SOC GnP alone. This is a global, randomized, open-label, Phase 3 study designed to evaluate whether treatment with atebimetinib plus a modified schedule of gemcitabine and nab-paclitaxel will improve overall survival compared with standard gemcitabine and nab-paclitaxel when given as first-line treatment in patients with metastatic pancreatic adenocarcinoma.
 
-- 전이성 췌관선암 환자 566명을 대상으로 1:1 무작위 배정하여 진행하는 3상 임상시험입니다.
-- TQB2868 및 anlotinib(안로티닙)과 화학요법 병용 치료의 효과를 위약 대조군과 비교 평가합니다.
-- 1차 유효성 평가변수는 전체 생존기간(OS)입니다.
+- 전이성 췌장선암 1차 치료를 위한 아테비메티닙+mGnP 병용과 표준 GnP를 비교하는 글로벌 무작위 배정 3상 연구입니다.
+- 이전에 전신 항암치료를 받은 적이 없는 환자 570명을 대상으로 진행됩니다.
+- 국내 1개 기관이 참여 중인 임상시험입니다.
 
-<small>[원문](https://clinicaltrials.gov/study/NCT07165951) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07165951)</small>
+<small>[원문](https://clinicaltrials.gov/study/NCT07562152) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07562152)</small>
 
 ---
 <a id="pmid-43149892"></a>

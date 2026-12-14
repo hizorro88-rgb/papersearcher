@@ -128,7 +128,7 @@ search:
 - 보정 후 용량 단계가 1단계 증가할 때마다 중증 위배출지연 위험은 1.72배(OR 1.72), Clavien-Dindo 3등급 이상의 주요 합병증 위험은 1.52배(OR 1.52) 증가했습니다.
 - 고용량군(>50 µg)은 미사용군에 비해 중증 위배출지연 발생 위험이 3.90배(OR 3.90, 95% CI 1.23-12.35) 높았습니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43173894/) · [DOI](https://doi.org/10.3390/cancers18233844) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43173894)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43173894/) · [DOI](https://doi.org/10.3390/cancers18233844) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13858730/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43173894)</small>
 
 ---
 <a id="pmid-43100239"></a>

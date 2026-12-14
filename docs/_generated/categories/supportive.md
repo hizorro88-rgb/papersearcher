@@ -16,12 +16,143 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 306건 · 최근 30일 140건
+전체 310건 · 최근 30일 136건
 
 월별 보기: [2026-12](supportive/2026-12.md) · [2026-11](supportive/2026-11.md) · [2026-10](supportive/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43181095"></a>
+#### [췌관선암 환자에서 혈당 상태와 예후 간의 연관성: 코호트 분석](https://pubmed.ncbi.nlm.nih.gov/43181095/)
+<small>Association between Glycemic Status and Prognosis in Patients with Pancreatic Adenocarcinoma: A Cohort Analysis</small>
+
+`논문` `관찰연구` `지지요법·삶의질` `치료 전반` · 2026-12-13 · PubMed · J Gastrointestin Liver Dis · 중요도 0.75
+
+췌관선암(PDAC) 환자 177명을 대상으로 혈당 상태(정상, 당뇨병 전단계, 당뇨병)가 전체 생존기간(OS)에 미치는 영향을 후향적으로 분석한 연구입니다. 전체 환자 코호트에서 혈당 상태와 전체 생존기간 사이의 유의미한 연관성은 관찰되지 않았습니다. 그러나 전이성 췌장암 하위 그룹에서는 당뇨병 유무 및 상태에 따라 생존기간에 통계적으로 유의한 차이가 있었습니다. 다변량 분석 결과 수술적 절제 여부와 신체활동도(ECOG PS)가 독립적인 예후 인자로 확인되었습니다.
+
+- 전체 환자 177명 중 41.2%가 당뇨병, 41.8%가 당뇨병 전단계를 동반하고 있었습니다.
+- 전체 환자의 중앙 전체 생존기간(OS)은 8개월(전이성 4개월, 수술 절제 환자 25개월)이었습니다.
+- 전이성 하위 그룹에서 중앙 OS는 당뇨병군 3개월, 당뇨병 전단계군 6개월, 비당뇨병군 4개월로 유의미한 차이를 보였습니다(p=0.022).
+- 다변량 분석 결과 수술적 절제(위험비 0.226)와 ECOG 수행능력(위험비 8.236)이 독립적인 생존 예후 인자였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43181095/) · [DOI](https://doi.org/10.15403/jgld-7337) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43181095)</small>
+
+---
+<a id="pmid-43173894"></a>
+#### [췌장 및 팽대부 주위 종양에 대한 췌십이지장절제술 후 덱스메데토미딘 용량과 위배출지연의 연관성: 단일 기관 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43173894/)
+<small>Dexmedetomidine Dose and Delayed Gastric Emptying After Pancreaticoduodenectomy for Pancreatic and Periampullary Tumours: A Single-Centre Retrospective Cohort Study</small>
+
+`논문` `관찰연구` `수술` `지지요법·삶의질` `치료 전반` · 2026-11-30 · PubMed · Cancers (Basel) · 중요도 0.72
+
+췌장 및 팽대부 주위 종양으로 췌십이지장절제술을 받은 환자 298명을 대상으로 수술 중 진정·마취 보조제인 dexmedetomidine(덱스메데토미딘) 투여량이 수술 후 위배출지연(DGE)에 미치는 영향을 분석한 후향적 연구입니다. 수술 중 투여한 덱스메데토미딘 용량을 4개 군(미사용, 저용량, 중용량, 고용량)으로 나누어 평가했습니다. 분석 결과, 수술 중 덱스메데토미딘 투여량이 많을수록 중증 위배출지연 발생률이 유의하게 증가했습니다. 연구진은 고용량 투여가 수술 후 위장관 기능 회복 지연 및 중증 합병증 위험과 연관될 수 있으나 후향적 연구이므로 추가 검증이 필요하다고 결론지었습니다.
+
+- 중증(grade C) 위배출지연(DGE) 발생률은 덱스메데토미딘 미사용군 6.1%, 저용량군 10.3%, 중용량군 15.5%, 고용량군 24.6%로 용량에 따라 유의하게 증가했습니다(경향성 p = 0.002).
+- 보정 후 용량 단계가 1단계 증가할 때마다 중증 위배출지연 위험은 1.72배(OR 1.72), Clavien-Dindo 3등급 이상의 주요 합병증 위험은 1.52배(OR 1.52) 증가했습니다.
+- 고용량군(>50 µg)은 미사용군에 비해 중증 위배출지연 발생 위험이 3.90배(OR 3.90, 95% CI 1.23-12.35) 높았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43173894/) · [DOI](https://doi.org/10.3390/cancers18233844) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13858730/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43173894)</small>
+
+---
+<a id="nct-nct06645808"></a>
+#### [고형암 환자를 대상으로 한 두 가지 바투맙(Vartumab)의 PET 영상 연구](https://clinicaltrials.gov/study/NCT06645808)
+<small>PET-imaging of Two Vartumabs in Patients With Solid Tumors</small>
+
+`임상시험` `1상` `진단·조기발견` `신약·치료제` `지지요법·삶의질` · 2024-10-17 · ClinicalTrials.gov · Var2 Pharmaceuticals · 중요도 0.70
+
+**NCT06645808** · 초기 1상 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT06645808.md)
+
+VARTUTRACE is a first-in-human PET/CT molecular imaging study in patients with solid tumors. This study will investigate the biodistribution and pharmacology of two antibody fragments binding oncofetal Chondroitin Sulfate (CS).
+
+- 온코페탈 CS를 표적으로 하는 89Zr-C9scFv 및 89Zr-F8scFv 항체 조각의 생체 분포를 확인하는 최초의 인체 대상 PET/CT 영상 연구입니다.
+- 30 nmol 미만의 미량 투여(microdosing) 방식을 사용하는 Phase 0/초기 1상 임상시험으로 진행되었습니다.
+- 췌장암, 대장암, 폐암, 위암 등 다양한 고형암 환자 24명을 목표로 수행되었습니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT06645808) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06645808)</small>
+
+---
+<a id="pmid-43175305"></a>
+#### [담즙 정체 생화학적 지표에 따른 췌장담도 악성 종양과 담도 결석 환자 간 혈청 단백체 차이: 탐색적 단일 기관 단면 연구](https://pubmed.ncbi.nlm.nih.gov/43175305/)
+<small>Serum Proteomic Differences Between Pancreatobiliary Malignancies and Biliary Lithiasis in Relation to Cholestatic Biochemistry: An Exploratory Single-Centre Cross-Sectional Study</small>
+
+`논문` `관찰연구` `진단·조기발견` `기초연구` `지지요법·삶의질` · 2026-11-28 · PubMed · J Clin Med · 중요도 0.66
+
+본 연구는 췌관선암(PDAC), 문부성 담도암, 담낭암 등 췌장담도 악성 종양 환자와 담도 결석 환자의 혈청 단백체 차이를 분석했습니다. 총 57개의 혈청 검체(췌장암 15명, 담도암 15명, 담낭암 15명, 담도 결석 12명)를 대상으로 635개 단백질을 분석했습니다. 보정 전에는 악성 종양군에서 26개 단백질 발현이 낮게 나타났으나, 빌리루빈(bilirubin) 수준을 보정한 후에는 유의미한 차이를 보인 단백질이 없었습니다. 연구진은 혈청 단백체 분석 결과가 담즙 정체 생화학적 상태에 크게 영향받으므로 암 특이적 진단 지표로 활용하기에는 한계가 있다고 결론지었습니다.
+
+- 췌장담도 악성 종양 45명과 담도 결석 12명 등 총 57명의 혈청에서 635개 단백질을 분석했습니다.
+- 보정 전 악성 종양군과 담도 결석군 비교 시 26개 단백질이 유의미하게 발현 감소했습니다.
+- 연령, 성별, C-반응성 단백질(CRP) 및 빌리루빈 수치를 추가 보정한 후에는 유의미한 차이를 유지한 단백질이 없었습니다.
+- 단백체 보정 수치의 중간 감쇄율은 24.15%로 담즙 정체 생화학 지표의 영향을 크게 받는 것으로 나타났습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43175305/) · [DOI](https://doi.org/10.3390/jcm15239354) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13859918/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43175305)</small>
+
+---
+<a id="pmid-43173827"></a>
+#### [췌장암 환자의 코로나19 백신 접종과 예후에 관한 독자 투고에 대한 답변서](https://pubmed.ncbi.nlm.nih.gov/43173827/)
+<small>The Letter to the Editor Regarding COVID-19 Vaccination and Prognosis in Pancreatic Cancer. Reply to Suzuki, S. Comment on &quot;Abue et al. Repeated COVID-19 Vaccination as a Poor Prognostic Factor in Pancreatic Cancer: A Retrospective, Single-Center Cohort Study. Cancers 2025, 17, 2006&quot;</small>
+
+`논문` `기타` `지지요법·삶의질` `치료 전반` · 2026-11-26 · PubMed · Cancers (Basel) · 중요도 0.65
+
+이 글은 췌장암 환자에서 반복적인 코로나19(COVID-19) 백신 접종이 불량한 예후 인자로 작용한다는 이전 연구에 대해 제기된 질의에 대한 저자들의 답변 서한입니다. 제공된 텍스트에는 구체적인 분석 수치나 세부 논의 내용이 명시되지 않았습니다. 상세한 반론 내용 및 추가 임상 결과는 초록에 명시되지 않았습니다.
+
+- 췌장암 환자의 코로나19 백신 접종과 예후에 대한 선행 연구 관련 독자 의견에 답변하는 서한입니다.
+- 구체적인 분석 수치 및 추가 결과는 초록에 명시되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43173827/) · [DOI](https://doi.org/10.3390/cancers18233777) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13858423/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43173827)</small>
+
+---
+<a id="pmid-43170606"></a>
+#### [위장관 및 췌담도계 원발성 신경내분비신생물에서 인슐린종 관련 단백질 1(INSM1)의 발현](https://pubmed.ncbi.nlm.nih.gov/43170606/)
+<small>Insulinoma-associated protein 1 expression in primary neuroendocrine neoplasms of the gastrointestinal and pancreaticobiliary tracts</small>
+
+`논문` `관찰연구` `진단·조기발견` `기초연구` `지지요법·삶의질` `신경내분비종양` · 2027-01-01 · PubMed · Clin Ter · 중요도 0.64
+
+본 연구는 위장관 및 췌담도계 원발성 신경내분비신생물(GEP-NENs) 환자 70례의 임상적 특징과 조직형태를 후향적으로 분석했습니다. 파라핀 포매 조직 49례와 비신경내분비 대조군 10례를 대상으로 새로운 표지자인 INSM1 및 기존 표지자들의 발현을 면역조직화학염색으로 비교했습니다. 분석 결과 INSM1은 기존 표지자인 CgA보다 민감도가 높았으며, 특히 3등급(G3) 신경내분비종양에서 양성 반응을 보였습니다. 연구진은 INSM1이 신경내분비 진단 표지자로서 유용성을 지니며 추가 연구가 필요하다고 결론지었습니다.
+
+- 위장관 및 췌담도계 신경내분비신생물에서 INSM1, CgA, Syn의 발현율은 각각 71.4%, 57.1%, 87.8%였습니다.
+- INSM1의 진단 민감도는 71.4%, 특이도는 90%로 CgA(민감도 57.1%, 특이도 90%)보다 민감도가 높았습니다.
+- INSM1은 3등급(G3) 신경내분비종양에서 CgA 및 Syn 대비 양성 발현을 보였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43170606/) · [DOI](https://doi.org/10.7417/CT.2027.1520) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43170606)</small>
+
+---
+<a id="pmid-43173796"></a>
+#### [논문 철회 요청: 췌장암에서 반복적인 코로나19 백신 접종이 불량한 예후 인자로 작용한다는 연구에 대한 논평](https://pubmed.ncbi.nlm.nih.gov/43173796/)
+<small>Request for Retraction. Comment on Abue et al. Repeated COVID-19 Vaccination as a Poor Prognostic Factor in Pancreatic Cancer: A Retrospective, Single-Center Cohort Study. Cancers 2025, 17, 2006</small>
+
+`논문` `기타` `치료 전반` `지지요법·삶의질` · 2026-11-24 · PubMed · Cancers (Basel) · 중요도 0.57
+
+이 글은 췌장암 환자에서 반복적인 코로나19 백신 접종이 나쁜 예후와 연관이 있다고 보고한 이전 후향적 단일 기관 연구에 대해 심각한 우려를 제기하는 논평입니다. 저자들은 해당 연구 논문의 문제점을 지적하며 공식적인 철회를 요청했습니다. 논문 초록에는 구체적인 분석 수치나 세부 근거가 명시되지 않았습니다.
+
+- 코로나19 백신 접종이 췌장암 환자의 예후를 악화시킨다는 이전 연구 논문에 대한 심각한 우려를 표명했습니다.
+- 해당 연구 논문에 대한 공식적인 철회를 저널에 요청했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43173796/) · [DOI](https://doi.org/10.3390/cancers18233745) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13857883/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43173796)</small>
+
+---
+<a id="pmid-43178937"></a>
+#### [췌장암 환자에서 발생한 오크로바크트룸 인테르메디움(Ochrobactrum intermedium) 카테터 관련 혈류 감염: 증례 보고](https://pubmed.ncbi.nlm.nih.gov/43178937/)
+<small>Ochrobactrum intermedium Catheter-Related Bloodstream Infection in a Patient with Pancreatic Cancer: A Case Report</small>
+
+`논문` `증례` `지지요법·삶의질` `치료 전반` · 2026-11-30 · PubMed · Infect Dis Clin Microbiol · 중요도 0.51
+
+진행성 췌장암을 앓고 있는 82세 여성 환자에서 오크로바크트룸 인테르메디움(Ochrobactrum intermedium) 균에 의한 원내 패혈증 발생 사례를 보고한 논문입니다. 이 균은 다제 항균제 내성을 보여 치료가 까다로운 드문 기회감염균입니다. 환자는 중심정맥관을 제거하고 7일간의 메로페넴(meropenem) 정맥 주사 치료를 받은 후 임상적으로 호전되었습니다.
+
+- 진행성 췌장암을 앓는 82세 여성에서 O. intermedium에 의한 카테터 관련 균혈증 및 패혈증이 발생했습니다.
+- 중심정맥관 제거 및 7일간의 메로페넴(meropenem) 정맥 투여를 통해 성공적으로 치료되었습니다.
+- 면역 저하 환자에서 다제 항생제 내성을 가질 수 있는 기회감염균으로서 주의가 필요함을 시사합니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43178937/) · [DOI](https://doi.org/10.36519/idcm.2026.1037) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13857422/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43178937)</small>
+
+---
+<a id="pmid-43178967"></a>
+#### [Thrombotic Microangiopathy Associated With Concurrent Gemcitabine and Tacrolimus Exposure in a Patient With Pancreatic Adenocarcinoma and Cardiac Transplant](https://pubmed.ncbi.nlm.nih.gov/43178967/)
+`논문` `증례` `지지요법·삶의질` `신약·치료제` · 2026-11-09 · PubMed · Cureus · 중요도 0.46
+
+Drug-induced thrombotic microangiopathy (TMA) is an uncommon but potentially life-threatening condition characterized by microangiopathic hemolytic anemia, thrombocytopenia, and end-organ injury. Diagnosis can be particularly challenging in patients where hallmark features can overlap with known comorbidities.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43178967/) · [DOI](https://doi.org/10.7759/cureus.119379) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13857934/) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43178967)</small>
+
+---
 <a id="nct-nct04074135"></a>
 #### [폰 히펠-린다우(VHL) 증후군 연관 췌장 신경내분비종양의 자연 경과 및 관리 연구](https://clinicaltrials.gov/study/NCT04074135)
 <small>Natural History and Management of Von Hippel-Lindau (VHL) Associated Pancreatic Neuroendocrine Tumors</small>
@@ -37,23 +168,6 @@ search:
 - 질환 상태에 따라 1~2년 간격으로 추적 검사를 진행하며 수술 기준 개정을 위한 임상 데이터를 축적합니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT04074135) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04074135)</small>
-
----
-<a id="nct-nct06645808"></a>
-#### [고형암 환자를 대상으로 한 두 가지 바투맙(Vartumab)의 PET 영상 연구](https://clinicaltrials.gov/study/NCT06645808)
-<small>PET-imaging of Two Vartumabs in Patients With Solid Tumors</small>
-
-`임상시험` `1상` `진단·조기발견` `신약·치료제` `지지요법·삶의질` · 2024-10-17 · ClinicalTrials.gov · Var2 Pharmaceuticals · 중요도 0.70
-
-**NCT06645808** · 초기 1상 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT06645808.md)
-
-본 연구는 고형암 환자를 대상으로 온코페탈 콘드로이틴 황산염(oncofetal CS)을 표적으로 하는 두 가지 항체 조각 89Zr-C9scFv 및 89Zr-F8scFv의 생체 내 분포와 약동학을 평가하는 초기 1상 임상시험입니다. 온코페탈 CS는 정상 조직에는 거의 없고 대부분의 암종 및 태아 조직에 선택적으로 발현되는 종양 특이적 표적입니다. 환자에게 방사선 동위원소가 표지된 항체 조각을 미량 투여한 후 PET/CT 영상을 촬영하여 종양 축적 및 체내 배설 경로를 확인합니다. 췌장암을 포함한 다양한 고형암 환자를 대상으로 진행되었습니다.
-
-- 온코페탈 CS를 표적으로 하는 89Zr-C9scFv 및 89Zr-F8scFv 항체 조각의 생체 분포를 확인하는 최초의 인체 대상 PET/CT 영상 연구입니다.
-- 30 nmol 미만의 미량 투여(microdosing) 방식을 사용하는 Phase 0/초기 1상 임상시험으로 진행되었습니다.
-- 췌장암, 대장암, 폐암, 위암 등 다양한 고형암 환자 24명을 목표로 수행되었습니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT06645808) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06645808)</small>
 
 ---
 <a id="nct-nct05116072"></a>
@@ -121,21 +235,6 @@ search:
 <small>[원문](https://clinicaltrials.gov/study/NCT07791550) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07791550)</small>
 
 ---
-<a id="pmid-43173894"></a>
-#### [췌장 및 팽대부 주위 종양에 대한 췌십이지장절제술 후 덱스메데토미딘 용량과 위배출지연의 연관성: 단일 기관 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43173894/)
-<small>Dexmedetomidine Dose and Delayed Gastric Emptying After Pancreaticoduodenectomy for Pancreatic and Periampullary Tumours: A Single-Centre Retrospective Cohort Study</small>
-
-`논문` `관찰연구` `수술` `지지요법·삶의질` `치료 전반` · 2026-11-30 · PubMed · Cancers (Basel) · 중요도 0.72
-
-췌장 및 팽대부 주위 종양으로 췌십이지장절제술을 받은 환자 298명을 대상으로 수술 중 진정·마취 보조제인 dexmedetomidine(덱스메데토미딘) 투여량이 수술 후 위배출지연(DGE)에 미치는 영향을 분석한 후향적 연구입니다. 수술 중 투여한 덱스메데토미딘 용량을 4개 군(미사용, 저용량, 중용량, 고용량)으로 나누어 평가했습니다. 분석 결과, 수술 중 덱스메데토미딘 투여량이 많을수록 중증 위배출지연 발생률이 유의하게 증가했습니다. 연구진은 고용량 투여가 수술 후 위장관 기능 회복 지연 및 중증 합병증 위험과 연관될 수 있으나 후향적 연구이므로 추가 검증이 필요하다고 결론지었습니다.
-
-- 중증(grade C) 위배출지연(DGE) 발생률은 덱스메데토미딘 미사용군 6.1%, 저용량군 10.3%, 중용량군 15.5%, 고용량군 24.6%로 용량에 따라 유의하게 증가했습니다(경향성 p = 0.002).
-- 보정 후 용량 단계가 1단계 증가할 때마다 중증 위배출지연 위험은 1.72배(OR 1.72), Clavien-Dindo 3등급 이상의 주요 합병증 위험은 1.52배(OR 1.52) 증가했습니다.
-- 고용량군(>50 µg)은 미사용군에 비해 중증 위배출지연 발생 위험이 3.90배(OR 3.90, 95% CI 1.23-12.35) 높았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43173894/) · [DOI](https://doi.org/10.3390/cancers18233844) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43173894)</small>
-
----
 <a id="pmid-43169019"></a>
 #### [진행성 췌장암 환자에서 피복형 금속 스텐트 삽입 후 골격근량 감소가 담도 스텐트 개통 기간 및 생존에 미치는 영향](https://pubmed.ncbi.nlm.nih.gov/43169019/)
 <small>Longitudinal Skeletal Muscle Depletion Impacts Biliary Stent Patency and Survival After Covered Metal Stent Placement in Advanced Pancreatic Cancer</small>
@@ -151,36 +250,6 @@ search:
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43169019/) · [DOI](https://doi.org/10.1002/deo2.70474) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13852072/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43169019)</small>
 
 ---
-<a id="pmid-43175305"></a>
-#### [담즙 정체 생화학적 지표에 따른 췌장담도 악성 종양과 담도 결석 환자 간 혈청 단백체 차이: 탐색적 단일 기관 단면 연구](https://pubmed.ncbi.nlm.nih.gov/43175305/)
-<small>Serum Proteomic Differences Between Pancreatobiliary Malignancies and Biliary Lithiasis in Relation to Cholestatic Biochemistry: An Exploratory Single-Centre Cross-Sectional Study</small>
-
-`논문` `관찰연구` `진단·조기발견` `기초연구` `지지요법·삶의질` · 2026-11-28 · PubMed · J Clin Med · 중요도 0.66
-
-본 연구는 췌관선암(PDAC), 문부성 담도암, 담낭암 등 췌장담도 악성 종양 환자와 담도 결석 환자의 혈청 단백체 차이를 분석했습니다. 총 57개의 혈청 검체(췌장암 15명, 담도암 15명, 담낭암 15명, 담도 결석 12명)를 대상으로 635개 단백질을 분석했습니다. 보정 전에는 악성 종양군에서 26개 단백질 발현이 낮게 나타났으나, 빌리루빈(bilirubin) 수준을 보정한 후에는 유의미한 차이를 보인 단백질이 없었습니다. 연구진은 혈청 단백체 분석 결과가 담즙 정체 생화학적 상태에 크게 영향받으므로 암 특이적 진단 지표로 활용하기에는 한계가 있다고 결론지었습니다.
-
-- 췌장담도 악성 종양 45명과 담도 결석 12명 등 총 57명의 혈청에서 635개 단백질을 분석했습니다.
-- 보정 전 악성 종양군과 담도 결석군 비교 시 26개 단백질이 유의미하게 발현 감소했습니다.
-- 연령, 성별, C-반응성 단백질(CRP) 및 빌리루빈 수치를 추가 보정한 후에는 유의미한 차이를 유지한 단백질이 없었습니다.
-- 단백체 보정 수치의 중간 감쇄율은 24.15%로 담즙 정체 생화학 지표의 영향을 크게 받는 것으로 나타났습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43175305/) · [DOI](https://doi.org/10.3390/jcm15239354) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43175305)</small>
-
----
-<a id="pmid-43173827"></a>
-#### [췌장암 환자의 코로나19 백신 접종과 예후에 관한 독자 투고에 대한 답변서](https://pubmed.ncbi.nlm.nih.gov/43173827/)
-<small>The Letter to the Editor Regarding COVID-19 Vaccination and Prognosis in Pancreatic Cancer. Reply to Suzuki, S. Comment on &quot;Abue et al. Repeated COVID-19 Vaccination as a Poor Prognostic Factor in Pancreatic Cancer: A Retrospective, Single-Center Cohort Study. Cancers 2025, 17, 2006&quot;</small>
-
-`논문` `기타` `지지요법·삶의질` `치료 전반` · 2026-11-26 · PubMed · Cancers (Basel) · 중요도 0.65
-
-이 글은 췌장암 환자에서 반복적인 코로나19(COVID-19) 백신 접종이 불량한 예후 인자로 작용한다는 이전 연구에 대해 제기된 질의에 대한 저자들의 답변 서한입니다. 제공된 텍스트에는 구체적인 분석 수치나 세부 논의 내용이 명시되지 않았습니다. 상세한 반론 내용 및 추가 임상 결과는 초록에 명시되지 않았습니다.
-
-- 췌장암 환자의 코로나19 백신 접종과 예후에 대한 선행 연구 관련 독자 의견에 답변하는 서한입니다.
-- 구체적인 분석 수치 및 추가 결과는 초록에 명시되지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43173827/) · [DOI](https://doi.org/10.3390/cancers18233777) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43173827)</small>
-
----
 <a id="pmid-43170318"></a>
 #### ['당뇨전단계에서 낮은 혈당 상태가 췌장암 위험과 연관된다' 연구에 대한 코멘트 답변](https://pubmed.ncbi.nlm.nih.gov/43170318/)
 <small>Response to comment on &#x27;Lower glycemic status was associated with pancreatic cancer risk in prediabetes&#x27;</small>
@@ -193,20 +262,6 @@ search:
 - 구체적인 임상 수치나 수술·치료 관련 결과는 초록에 명시되지 않았습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43170318/) · [DOI](https://doi.org/10.1111/jdi.70520) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13856952/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43170318)</small>
-
----
-<a id="pmid-43173796"></a>
-#### [논문 철회 요청: 췌장암에서 반복적인 코로나19 백신 접종이 불량한 예후 인자로 작용한다는 연구에 대한 논평](https://pubmed.ncbi.nlm.nih.gov/43173796/)
-<small>Request for Retraction. Comment on Abue et al. Repeated COVID-19 Vaccination as a Poor Prognostic Factor in Pancreatic Cancer: A Retrospective, Single-Center Cohort Study. Cancers 2025, 17, 2006</small>
-
-`논문` `기타` `치료 전반` `지지요법·삶의질` · 2026-11-24 · PubMed · Cancers (Basel) · 중요도 0.57
-
-이 글은 췌장암 환자에서 반복적인 코로나19 백신 접종이 나쁜 예후와 연관이 있다고 보고한 이전 후향적 단일 기관 연구에 대해 심각한 우려를 제기하는 논평입니다. 저자들은 해당 연구 논문의 문제점을 지적하며 공식적인 철회를 요청했습니다. 논문 초록에는 구체적인 분석 수치나 세부 근거가 명시되지 않았습니다.
-
-- 코로나19 백신 접종이 췌장암 환자의 예후를 악화시킨다는 이전 연구 논문에 대한 심각한 우려를 표명했습니다.
-- 해당 연구 논문에 대한 공식적인 철회를 저널에 요청했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43173796/) · [DOI](https://doi.org/10.3390/cancers18233745) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43173796)</small>
 
 ---
 <a id="pmid-43163417"></a>
@@ -2085,132 +2140,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 좌측 쇄골위 임파선 조직검사를 통해 광범위 전이성 췌장선암으로 최종 확진되었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43023164/) · [DOI](https://doi.org/10.7759/cureus.119560) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13759170/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43023164)</small>
-
----
-<a id="pmid-43014597"></a>
-#### [PRSS1 유전자 변이 관련 유전성 췌장염의 자연 경과 및 췌장암 위험: 전국 단위 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43014597/)
-<small>Natural history and pancreatic cancer risk in PRSS1-associated hereditary pancreatitis: a nationwide cohort</small>
-
-`논문` `관찰연구` `진단·조기발견` `기초연구` `지지요법·삶의질` · 2026-11-11 · PubMed · Clin Gastroenterol Hepatol · 중요도 0.77
-
-본 연구는 프랑스 전국 단위 데이터베이스를 통해 PRSS1 유전자 변이가 확인된 455명의 유전성 췌장염 환자를 장기 추적 관찰했습니다. PRSS1 변이 보균자의 질환 침투율(penetrance)은 77.6%로 나타났습니다. 60세 시점의 누적 췌관선암(PDAC) 발생 위험은 5.9%이었으며 일반 인구 대비 췌장암 발생 위험이 32.2배 높았습니다. 당뇨병(diabetes mellitus) 진단은 췌장암 발병 위험을 독립적으로 증가시켰습니다.
-
-- PRSS1 변이 보균자 중 22명에게서 중간값 63.8세에 췌관선암(PDAC)이 발생했습니다.
-- 일반 인구 대비 췌장암 표준화 발생비(SIR)는 32.2(95% 신뢰구간 19.4-50.3)로 크게 높았습니다.
-- 당뇨병 동반 시 췌장암 발생 위험이 6.8배(위험비 6.8, 95% 신뢰구간 2.1-21.2) 독립적으로 증가했습니다.
-- 전체 사망률 또한 일반 인구에 비해 높게 나타났습니다(표준화 사망비 3.2, 95% 신뢰구간 2.4-4.3).
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43014597/) · [DOI](https://doi.org/10.1016/j.cgh.2026.10.033) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43014597)</small>
-
----
-<a id="nct-nct04951804"></a>
-#### [부피바카인(bupivacaine) 첨가 여부에 따른 내시경 초음파 유도 복강신경총 신경파괴술(EUS-CPN)](https://clinicaltrials.gov/study/NCT04951804)
-<small>EUS-CPN With and Without Bupivacaine</small>
-
-`임상시험` `기타` `지지요법·삶의질` `치료 전반` `진단·조기발견` · 2021-07-07 · ClinicalTrials.gov · Centre hospitalier de l'Université de Montréal (CHUM) · 중요도 0.74
-
-**NCT04951804** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04951804.md)
-
-이 임상시험은 췌장암 환자의 통증 조절을 위해 시행하는 내시경 초음파(EUS) 유도 복강신경총 신경파괴술(EUS-CPN)에서 부피바카인(bupivacaine) 주입 여부에 따른 통증 완화 효과와 안전성을 비교합니다. 수술적 치료가 불가능하고 췌장암과 관련된 복부 또는 등 통증이 있는 180명의 환자를 대상으로 무작위 배정 비교 임상시험을 진행합니다. 부피바카인의 제외가 시술 관련 통증 감소, 장기적인 통증 조절 및 시술 안전성에 미치는 영향을 평가하는 것이 목적입니다.
-
-- 목표 인원은 총 180명입니다.
-- 대상 질환은 수술이 불가능한 췌장암입니다.
-- 중재 방법은 부피바카인(bupivacaine)을 포함하지 않는 EUS-CPN과 포함하는 EUS-CPN의 비교입니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT04951804) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04951804)</small>
-
----
-<a id="nct-nct03187951"></a>
-#### [PancFit: 췌장암 수술 전 치료 중 다중 모달 운동 프로그램](https://clinicaltrials.gov/study/NCT03187951)
-<small>PancFit: Multimodal Exercise During Preoperative Therapy for Pancreatic Cancer</small>
-
-`임상시험` `기타` `지지요법·삶의질` `치료 전반` `수술` · 2017-06-15 · ClinicalTrials.gov · M.D. Anderson Cancer Center · 중요도 0.71
-
-**NCT03187951** · 해당 없음 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT03187951.md)
-
-이 임상시험은 표준 수술 전 항암 치료 및 방사선 치료를 받을 예정인 췌장암 환자들을 대상으로 규칙적인 운동과 행동기술 훈련이 신체 활동을 개선하는지 평가합니다. 환자들은 무작위로 두 그룹(일반 활동 권장 그룹 대 구조화된 운동 프로그램 및 행동기술 훈련 그룹)으로 나누어집니다. 연구 기간은 수술 후 최대 7개월까지이며, 설문조사, 신체 기능 평가, 영양 상담 등이 포함됩니다. 최대 128명의 참가자가 M.D. 앤더슨 암센터(M.D. Anderson Cancer Center)에서 등록을 진행했습니다.
-
-- 목표 인원은 최대 128명이며, M.D. 앤더슨 암센터에서 진행됩니다.
-- 참가자는 무작위로 운동 비참여 군(Arm A) 또는 구조화된 운동 및 행동기술 훈련 군(Arm B)으로 배정됩니다.
-- 연구 참여 기간은 수술 예정일 전부터 수술 후 최대 7개월까지입니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT03187951) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT03187951)</small>
-
----
-<a id="nct-nct07608458"></a>
-#### [췌장절제술을 받는 환자의 수술 후 결과 개선을 위한 정기 명상 임상시험](https://clinicaltrials.gov/study/NCT07608458)
-<small>Scheduled Meditation for Improving Postoperative Outcomes in Patients Undergoing Pancreatectomy</small>
-
-`임상시험` `기타` `지지요법·삶의질` `수술` `치료 전반` · 2026-05-27 · ClinicalTrials.gov · City of Hope Medical Center · 중요도 0.71
-
-**NCT07608458** · 해당 없음 · 모집 예정 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07608458.md)
-
-이 임상시험은 췌장절제술을 받는 환자들을 대상으로 수술 전후 정기적인 명상 중재가 통증, 불안, 불면증, 스트레스 및 신체 활동성에 미치는 타당성과 효과를 평가합니다. 70명의 환자를 대상으로 Headspace 스마트폰 애플리케이션을 이용한 명상 프로그램의 수용성과 불안, 삶의 질 변화에 미치는 영향을 무작위 배정 방식으로 조사합니다. 연구에 참여하는 환자들은 Garmin 활동 측정기를 착용하고 명상 프로그램을 수행하게 됩니다. 본 시험은 초록에 명시되지 않은 생존기간이나 반응률 등의 효능 수치는 아직 보고되지 않았습니다.
-
-- 목표 참여 인원은 70명입니다.
-- 연구는 Headspace 앱을 통한 명상 중재와 활동량 측정을 포함하는 2개의 군으로 나누어 진행됩니다.
-- 주요 평가지표는 등록률, 유지율, 순응도로 측정한 명상 중재의 타당성과 State-Trait Anxiety Inventory(STAI) 점수 변화로 측정한 불안 완화 효과입니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07608458) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07608458)</small>
-
----
-<a id="pmid-43015534"></a>
-#### [미국 노스캐롤라이나주 췌장암 환자의 지침 준수 치료 수령에는 시골 거주 여부가 아닌 사회적 박탈감이 영향을 미침](https://pubmed.ncbi.nlm.nih.gov/43015534/)
-<small>Social Deprivation, not Rurality, is Associated with Receipt of Guideline-concordant Care for Pancreatic Cancer in North Carolina, USA</small>
-
-`논문` `관찰연구` `치료 전반` `지지요법·삶의질` `진단·조기발견` · 2026-11-11 · PubMed · Ann Surg Oncol · 중요도 0.69
-
-2004년부터 2019년까지 노스캐롤라이나 암 등록부 데이터를 바탕으로 췌장암 환자 3,595명의 가이드라인 준수 치료(GCC) 수령 여부를 분석한 관찰 연구입니다. 거주 지역의 시골 여부(지리적 위치)는 가이드라인 준수 치료 수령과 통계적 연관성을 보이지 않았습니다. 반면 사회적 박탈 지수(SDI)가 높은 환자일수록 가이드라인에 따른 표준 치료를 받을 확률이 유의하게 낮았습니다. 특히 초기 국소 췌장암 환자에서 높은 사회적 박탈 지수가 지침 준수 치료 수령 감소와 가장 강한 연관성을 보였습니다.
-
-- 전체 췌장암 환자 3,595명 중 국소 병기 환자의 32%, 구역 병기의 82%, 원격 전이 병기의 71%가 가이드라인 준수 치료를 받았습니다.
-- 높은 사회적 박탈 지수(SDI)를 가진 환자는 전체 병기에서 가이드라인 준수 치료를 받을 확률이 29% 낮았습니다(위험비 0.71, 95% 신뢰구간 0.55-0.92).
-- 거주 지역의 시골 여부는 모든 병기에서 가이드라인 준수 치료 수령 여부와 통계적 연관성을 보이지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43015534/) · [DOI](https://doi.org/10.1245/s10434-026-20790-2) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43015534)</small>
-
----
-<a id="pmid-43015233"></a>
-#### [의사의 시각을 넘어: 다학제 및 실행 과학 접근법을 통한 췌장암의 동시 치료 발전](https://pubmed.ncbi.nlm.nih.gov/43015233/)
-<small>Beyond physician perspectives: advancing simultaneous care in pancreatic adenocarcinoma through multidisciplinary and implementation science approaches</small>
-
-`논문` `종설` `치료 전반` `지지요법·삶의질` · 2026-11-11 · PubMed · Dig Liver Dis · 중요도 0.62
-
-이 논문은 췌관선암(pancreatic adenocarcinoma) 환자를 위한 동시 치료(simultaneous care)를 발전시키기 위해 다학제 및 실행 과학 접근법을 다룹니다. 의사의 시각을 넘어선 치료 개선 방안을 논의했습니다. 초록에 구체적인 환자 수나 생존기간 등의 수치는 명시되지 않았습니다. 본 문헌은 서신(Letter) 형식으로 발표되었습니다.
-
-- 초록에 구체적인 환자 수나 생존기간 수치는 명시되지 않았습니다.
-- 다학제 및 실행 과학 접근법을 통한 췌장암 동시 치료의 발전을 다루고 있습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43015233/) · [DOI](https://doi.org/10.1016/j.dld.2026.10.029) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43015233)</small>
-
----
-<a id="pmid-43016854"></a>
-#### [소화기계 악성 종양 환자의 패혈증 사망률: 2017-2021년 전국 단위 분석](https://pubmed.ncbi.nlm.nih.gov/43016854/)
-<small>Mortality in sepsis among patients with gastrointestinal malignancies: a nationwide analysis 2017-2021</small>
-
-`논문` `관찰연구` `지지요법·삶의질` `치료 전반` · 2026-10-30 · PubMed · J Crit Care Med (Targu Mures) · 중요도 0.62
-
-미국 전국 입원 환자 데이터(2017~2021년)를 바탕으로 위암, 대장암, 간세포암, 췌장암(pancreatic cancer) 환자에서 패혈증(sepsis)의 발생률과 사망률을 분석한 후향적 연구입니다. 췌장암 입원 환자 중 패혈증 발생 비율은 19.22%로 높게 나타났습니다. 췌장암 환자에서 패혈증이 동반되었을 때 병원 내 사망률은 17.26%로 패혈증이 없는 환자(5.11%)에 비해 현저히 증가했습니다. 특히 중환자실(ICU) 입원이 필요했던 패혈증 췌장암 환자의 사망률은 67%에 달했습니다.
-
-- 췌장암 입원 환자 중 패혈증 발생 비율은 19.22%였으며, 사망률은 17.26%로 패혈증 미발생 환자(5.11%)보다 높았습니다.
-- 다변량 분석 결과 패혈증은 췌장암 환자의 병원 내 사망 위험을 독립적으로 증가시켰습니다(조정 승산비[aOR] 1.43, p<0.001).
-- 패혈증으로 중환자실(ICU) 치료를 받은 췌장암 환자의 사망률은 67%로 집계되었습니다.
-- 급성 신손상, 급성 호흡부전, 침습적 인공호흡기 사용, 파산성 혈관내 응고(DIC), 쇼크가 주요 사망 예측 요인이었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43016854/) · [DOI](https://doi.org/10.62838/jccm-2026-0056) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13752167/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43016854)</small>
-
----
-<a id="pmid-43018085"></a>
-#### [수술 가능 및 경계성 수술 가능 췌장암에서 선행항암치료 후 악액질 지수의 예후적 유용성에 대한 고찰](https://pubmed.ncbi.nlm.nih.gov/43018085/)
-<small>Re: Prognostic Utility of the Cachexia Index in Resectable and Borderline Resectable Pancreatic Cancer Treated with Neoadjuvant Chemotherapy</small>
-
-`논문` `종설` `치료 전반` `수술` `지지요법·삶의질` · 2026-11-12 · PubMed · Pancreas · 중요도 0.62
-
-본 논문은 수술 가능 및 경계성 수술 가능(borderline resectable) 췌장암 환자가 선행항암치료(neoadjuvant chemotherapy)를 받았을 때 악액질 지수(cachexia index)의 예후적 유용성을 평가했습니다. 초록에 환자 수, 구체적인 생존기간, 반응률, 위험비 등의 수치는 명시되지 않았습니다. 악액질 지수가 환자의 예후 예측에 미치는 영향에 대한 논의를 담고 있습니다.
-
-- 수술 가능 및 경계성 수술 가능 췌장암 환자를 대상으로 선행항암치료 후 악액질 지수의 유용성을 평가했습니다.
-- 구체적인 환자 수와 생존기간 수치는 초록에 명시되지 않았습니다.
-- 위험비와 반응률 또한 초록에 명시되지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43018085/) · [DOI](https://doi.org/10.1097/MPA.0000000000002732) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43018085)</small>
 
 ---

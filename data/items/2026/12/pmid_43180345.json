@@ -1,0 +1,58 @@
+{
+ "abstract": "BACKGROUND/OBJECTIVES: Metastases that are occult on conventional imaging are a major cause for early post-surgical recurrence in PDA. Since these metastases are characterized by stroma rich in cancer-associated fibroblasts (CAF), there is biologic rationale for CAF-directed [68Ga]Ga-FAPI-46 PET to improve disease mapping. However, evidence remains fragmented. Therefore, we conducted a systematic review and meta-analysis to define the clinical relevance and evidentiary limits of the current literature.\nMETHODS: PubMed, Scopus, and Web of Science were searched through August 2026 for studies that reported [68Ga]Ga-FAPI-46-specific PDA data. Risk-of-bias and applicability were assessed with QUADAS-2. Paired [18F]FDG PET comparisons were summarized descriptively when fewer than three studies were available. Management-change proportions were pooled with random-effects models using Freeman-Tukey transformation.\nRESULTS: Eight studies comprising 171 patients with confirmed PDA met inclusion criteria. Five studies had high risk-of-bias in reference-standard ascertainment and five in flow and timing. Two studies contributed PDA-specific per-patient sensitivity data, yielding a model-based pooled sensitivity of 97.4% (95% confidence interval [CI], 83.1-99.7). Pooled per-region sensitivity was 97.5% (95% CI, 91.8-99.3). Paired studies identified more disease-positive sites with [68Ga]Ga-FAPI-46 than with [18F]FDG PET/CT, particularly peritoneal and nodal disease. Management changed in 28.1% patients (95% CI, 4.4-60.7; I2 = 89.6%; k = 3) and varied by decision context (8.8% in initial staging to 52% in chemoradiotherapy planning).\nCONCLUSIONS: Current evidence identifies systemic disease mapping as the most coherent potential application of [68Ga]Ga-FAPI-46 PET/CT in PDA, but prospective multicenter studies using standardized interpretation, paired comparators, and clinically anchored endpoints are required before routine adoption.",
+ "authors": [
+  "Talukdar BJ",
+  "Jadoon AK",
+  "Mukherjee S",
+  "van de Ven SM",
+  "Peillon A",
+  "Hao J",
+  "Truty MJ",
+  "Herrmann K"
+ ],
+ "categories": [
+  "diagnosis",
+  "industry"
+ ],
+ "entities": [],
+ "evidence": "meta",
+ "first_seen": "2026-12-14",
+ "history": [
+  {
+   "date": "2026-12-14",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43180345",
+ "importance": 0.85,
+ "key_points_ko": [],
+ "last_updated": "2026-12-14",
+ "links": {
+  "doi": "10.1016/j.pan.2026.12.004",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43180345"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-09",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Pancreatology",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43180345/"
+ },
+ "summary_ko": "BACKGROUND/OBJECTIVES: Metastases that are occult on conventional imaging are a major cause for early post-surgical recurrence in PDA. Since these metastases are characterized by stroma rich in cancer-associated fibroblasts (CAF), there is biologic rationale for CAF-directed [68Ga]Ga-FAPI-46 PET to improve disease mapping.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Systemic disease mapping in pancreatic ductal adenocarcinoma with [68Ga]Ga-FAPI-46 PET: A systematic review and meta-analysis",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,57 @@
+{
+ "abstract": "BACKGROUND AND AIMS: Pancreatic ductal adenocarcinoma (PDAC) is characterized by poor survival, a profoundly immunosuppressive microenvironment, and near-universal activation of RAS signaling. Whether programmed death-ligand 1 (PD-L1) carries prognostic or predictive information in PDAC remains unresolved, partly because published studies have used different antibody clones, scoring systems, and tissue compartments. We compared five PD-L1 clones across the tumor and stromal compartments and assessed their relationship with survival and treatment response.\nMETHODS: We prospectively evaluated 79 patients with histologically confirmed PDAC. PD-L1 expression was quantified separately in tumor cells and stromal inflammatory cells using five antibody clones (22C3, 28-8, SP263, SP142, and C9C9). Human epidermal growth factor receptor 2 (HER2) was also assessed using two clones. Clinical variables, RECIST 1.1 response, overall survival (OS), and progression-free survival (PFS) were analyzed using Kaplan-Meier methods and Cox regression.\nRESULTS: Median age was 70 years; 50 patients (63.3%) had metastatic disease and 48 (60.8%) received chemotherapy. During follow-up, 72 patients progressed and 69 patients died. Median OS and PFS were 5 and 2 months, respectively. PD-L1 positivity varied substantially by clone and compartment, from 3.8% for SP142 tumor staining to 31.6% for 28-8 tumor cells positivity. Age, ECOG performance status, metastatic disease, and chemotherapy were strongly associated with survival. None of the ten tumor/stromal PD-L1 measurements independently predicted OS or PFS after adjustment for age, gender, ECOG status, metastatic disease, and chemotherapy. In chemotherapy-treated patients, stromal SP142 and stromal C9C9 expression were associated with disease control after false-discovery-rate correction, although only nine patients achieved disease control. HER2 positivity was identified in one patient (1.3%) with both clones.\nCONCLUSIONS: Clinical status and disease extent remained the dominant prognostic determinants in this prospective PDAC cohort. Multi-clone assessment demonstrated marked assay and compartment heterogeneity. Stromal PD-L1 warrants validation as a treatment-response biomarker, particularly as RAS(ON), allele-selective KRAS, degraders, vaccines, and cellular therapies reshape the therapeutic landscape of PDAC.",
+ "authors": [
+  "Borz PC",
+  "Borz MB",
+  "Pop TA",
+  "Mosteanu O",
+  "Munteanu L",
+  "Gurzu S"
+ ],
+ "categories": [
+  "drug",
+  "treatment",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-14",
+ "history": [
+  {
+   "date": "2026-12-14",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43181096",
+ "importance": 0.7,
+ "key_points_ko": [],
+ "last_updated": "2026-12-14",
+ "links": {
+  "doi": "10.15403/jgld-7715",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43181096"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-13",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Gastrointestin Liver Dis",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43181096/"
+ },
+ "summary_ko": "BACKGROUND AND AIMS: Pancreatic ductal adenocarcinoma (PDAC) is characterized by poor survival, a profoundly immunosuppressive microenvironment, and near-universal activation of RAS signaling. Whether programmed death-ligand 1 (PD-L1) carries prognostic or predictive information in PDAC remains unresolved, partly because published studies have used different antibody clones, scoring systems, and tissue compartments.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Comprehensive Evaluation of Tumoral and Stromal PD-L1 Expression Using Five Antibody Clones in Pancreatic Ductal Adenocarcinoma: Prognostic Significance and Clinical Implications in the Era of KRAS-Targeted Therapy",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

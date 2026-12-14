@@ -1,0 +1,61 @@
+{
+ "abstract": "INTRODUCTION AND AIM: Pancreatic adenocarcinoma remains associated with a poor prognosis, particularly when detected at an advanced stage. This study describes patients who underwent minimally invasive distal pancreatectomy for potentially resectable lesions. Determining the stage of cancer and obtaining a pathological diagnosis before surgery are essential in determining the surgeon's choice of treatment method. Computed tomography and endoscopic ultrasound (EUS) with fine-needle aspiration or core-needle biopsy are important tools in therapeutic decision-making.\nMATERIAL AND METHODS: In the period 2021-2024, 141 distal resections of the body and tail of the pancreas were performed using robot-assisted surgery with the da Vinci system at the National Medical Institute of the Ministry of the Interior and Administration in Warsaw.\nRESULTS: In the group of 141 patients, postoperative histopathological examination revealed neuroendocrine tumors, locally advanced pancreatic adenocarcinoma, solid pseudopapillary tumors (SPN), metastases from melanoma and clear cell renal cell carcinoma, low-risk and high-risk intraductal papillary mucinous neoplasms (IPMN), mucinous cystic neoplasms (MCN), pancreatic intraductal neoplasia (PanIN), serous cystic neoplasms (SCN), and cases of chronic pancreatitis. Complete resection (R0) was observed in 47/66 (71%) patients with primary pancreatic neoplasms.\nCONCLUSIONS: Minimally invasive distal pancreatectomy (MIDP) has become an established approach for most resectable lesions in the pancreatic body and tail. This study presents a large series of patients with pancreatic ductal adenocarcinoma and its precursor lesions, neuroendocrine tumors, and secondary and benign pancreatic neoplasms treated using the da Vinci robotic system.",
+ "authors": [
+  "Nasierowska-Guttmejer A",
+  "Żochowska M",
+  "Wiśniewska N",
+  "Durlik M"
+ ],
+ "categories": [
+  "surgery",
+  "treatment",
+  "diagnosis"
+ ],
+ "entities": [
+  "distal-pancreatectomy"
+ ],
+ "evidence": "observational",
+ "first_seen": "2026-12-14",
+ "history": [
+  {
+   "date": "2026-12-14",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43178343",
+ "importance": 0.72,
+ "key_points_ko": [
+  "총 141명의 환자가 로봇 시스템을 이용한 췌장 체부 및 미부 원위부 절제술을 받았습니다.",
+  "원발성 췌장 종양 환자 66명 중 71%인 47명에서 완전 절제(R0)가 확인되었습니다.",
+  "수술 후 병리 검사에서 췌관선암 외에도 신경내분비종양, 췌관내유두상점액종양(IPMN) 등 다양한 양성 및 악성 질환이 관찰되었습니다."
+ ],
+ "last_updated": "2026-12-14",
+ "links": {
+  "doi": "10.5114/pg.2026.167065",
+  "nct": [],
+  "pmcid": "PMC13856663",
+  "pmid": "43178343"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-24",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Prz Gastroenterol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43178343/"
+ },
+ "summary_ko": "2021년부터 2024년까지 da Vinci 로봇 시스템을 이용해 췌장 체부 및 미부 원위부 절제술을 시행받은 141명의 환자를 분석한 단일 기관 연구입니다. 수술 후 조직병리학적 검사를 통해 췌장암, 신경내분비종양, 낭성 신생물, 전이암 등 다양한 병변이 확인되었습니다. 원발성 췌장 종양 환자에서 완전 절제(R0) 달성률은 71%(47/66명)였습니다. 연구진은 로봇을 활용한 최소침습 원위부 췌장절제술이 절제 가능한 췌장 체부 및 미부 병변에 유용한 수술법으로 확립되었다고 결론지었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Defining the histopathological spectrum of robotic distal pancreatectomy: insights from a single-center cohort",
+ "title_ko": "로봇 원위부 췌장절제술의 조직병리학적 스펙트럼 정의: 단일 기관 코호트 분석",
+ "trial": null,
+ "type": "paper"
+}

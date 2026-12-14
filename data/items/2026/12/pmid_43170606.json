@@ -1,0 +1,65 @@
+{
+ "abstract": "OBJECTIVES: Neuroendocrine neoplasms (NENs) are uncommon tumours that can arise from the gastroenteropancreatic (GEP) system. The 2019 WHO GEP-NEN classification classifies them into grades of neuroendocrine tumours (NETs), neuroendocrine carcinomas (NECs) and mixed neuroendocrine-non-neuroendocrine neoplasms (MiNENs). There is no single best immunohistochemical marker for their diagnosis. The aim of the study was to evaluate the expression of INSM1 in primary GEP-NENs.\nMATERIALS AND METHODS: Retrospective review (2016-2021) was used to assess clinical features and histomorphology of 70 cases of GEP-NENs. Paraffin-embedded tissue was available in 49 GEP-NENs which along with 10 other non-neuroendocrine gastrointestinal neoplasm controls were subsequently stained with INSM1, synaptophysin (Syn), chromogranin (CgA) and Ki-67.\nRESULTS: The patients ranged from 13-87 years of age with majority of them over 50 years (68.5%) and mostly men (62.8%). Most common site for GEP-NENs was duodenum (34.3%), followed by rectum (20%). INSM1, CgA and Syn expression was noted in 71.4%, 57.1% and 87.8% of GEP-NENs respectively. INSM1 was more sensitive than CgA but less sensitive than Syn and as specific as CgA and SYN (Sensitivity - 71.4%, 57.1% and 87.8% and specificity - 90%, 90% and 90% of INSM1, CgA and Syn respectively).\nCONCLUSIONS: Compared to traditional neuroendocrine markers, INSM1 is more sensitive and as specific. In addition, we found that INSM1 showed positivity in G3 NETs as compared to CgA and Syn. Further studies on INSM1 in NENs of the entire body is recommended to validate INSM1 as a single neuroendocrine diagnostic marker.",
+ "authors": [
+  "Edwin ES",
+  "Suresh PK",
+  "Rao SA",
+  "Basavaiah SH",
+  "Kini JR",
+  "Sreeram S",
+  "Vatsala KB"
+ ],
+ "categories": [
+  "diagnosis",
+  "basic",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-14",
+ "history": [
+  {
+   "date": "2026-12-14",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43170606",
+ "importance": 0.64,
+ "key_points_ko": [
+  "위장관 및 췌담도계 신경내분비신생물에서 INSM1, CgA, Syn의 발현율은 각각 71.4%, 57.1%, 87.8%였습니다.",
+  "INSM1의 진단 민감도는 71.4%, 특이도는 90%로 CgA(민감도 57.1%, 특이도 90%)보다 민감도가 높았습니다.",
+  "INSM1은 3등급(G3) 신경내분비종양에서 CgA 및 Syn 대비 양성 발현을 보였습니다."
+ ],
+ "last_updated": "2026-12-14",
+ "links": {
+  "doi": "10.7417/CT.2027.1520",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43170606"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Observational Study"
+ ],
+ "published_at": "2027-01-01",
+ "relevance": 0.36,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Clin Ter",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43170606/"
+ },
+ "summary_ko": "본 연구는 위장관 및 췌담도계 원발성 신경내분비신생물(GEP-NENs) 환자 70례의 임상적 특징과 조직형태를 후향적으로 분석했습니다. 파라핀 포매 조직 49례와 비신경내분비 대조군 10례를 대상으로 새로운 표지자인 INSM1 및 기존 표지자들의 발현을 면역조직화학염색으로 비교했습니다. 분석 결과 INSM1은 기존 표지자인 CgA보다 민감도가 높았으며, 특히 3등급(G3) 신경내분비종양에서 양성 반응을 보였습니다. 연구진은 INSM1이 신경내분비 진단 표지자로서 유용성을 지니며 추가 연구가 필요하다고 결론지었습니다.",
+ "summary_source": "llm",
+ "tags": [
+  "신경내분비종양"
+ ],
+ "title": "Insulinoma-associated protein 1 expression in primary neuroendocrine neoplasms of the gastrointestinal and pancreaticobiliary tracts",
+ "title_ko": "위장관 및 췌담도계 원발성 신경내분비신생물에서 인슐린종 관련 단백질 1(INSM1)의 발현",
+ "trial": null,
+ "type": "paper"
+}

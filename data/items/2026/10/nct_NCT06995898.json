@@ -18,9 +18,9 @@
  "id": "nct:NCT06995898",
  "importance": 0.65,
  "key_points_ko": [
-  "목표 인원은 24,000명의 45세~75세 성인입니다.",
-  "참여자는 2개의 MCD 검사군 또는 1개의 대조군 중 하나로 무작위 배정됩니다.",
-  "등록 시점과 1년 후 혈액을 채취하며, 최대 10년 동안 추적 관찰합니다."
+  "암 병력이 없는 45~75세 성인 24,000명을 목표로 두 종류의 다중암 조기 발견(MCD) 혈액 검사를 대조군과 비교 평가합니다.",
+  "등록 시점과 1년 차에 혈액을 채취하며, 이후 최대 10년 동안 추적 관찰을 진행합니다.",
+  "최근 5년 이내에 고형암 또는 혈액암 진단이나 치료를 받은 적이 있는 사람은 참여 대상에서 제외됩니다."
  ],
  "last_updated": "2026-12-13",
  "links": {
@@ -45,11 +45,11 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT06995898"
  },
- "summary_ko": "The Vanguard Study is a feasibility study to explore several aspects of evaluating multi-cancer detection (MCD) tests in a future definitive randomized controlled trial. An MCD test measures markers in the blood in order to screen for multiple cancers simultaneously.",
- "summary_source": "excerpt",
+ "summary_ko": "미국 국립암연구소(NCI)가 주도하는 이 연구는 혈액으로 여러 암을 동시에 선별하는 다중암 조기 발견(MCD) 검사의 타당성을 평가하는 무작위 배정 임상시험입니다. 암 병력이 없는 45세에서 75세 사이의 성인 24,000명을 대상으로 두 가지 MCD 검사(Shield, Avantect)군과 대조군으로 무작위 배정하여 비교합니다. 연구 참여자는 등록 시점과 1년 후 혈액 검사를 받으며, 비정상 소견이 나온 경우 추가 정밀검사를 진행합니다. 향후 대규모 무작위 대조 시험을 설계하기 위해 검사의 타당성, 추적 관찰 순응도, 조기 발견 성과 등을 확인하는 것이 목적입니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "The Vanguard Study: Testing a New Way to Screen for Cancer",
- "title_ko": "Vanguard 연구: 암 선별검사를 위한 새로운 방법 평가",
+ "title_ko": "뱅가드 연구: 새로운 다중암 조기 발견 검사의 타당성 평가 임상시험",
  "trial": {
   "conditions": [
    "Bladder Carcinoma",
@@ -65,7 +65,7 @@
    "Prostate Carcinoma"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n- 45세에서 75세 사이의 연령\n- 등록 시점 및 등록 후 1년에 MCD 검사를 위한 혈액 채취 동의\n- 연구 목적의 의무기록 수집 허용 동의\n- 영어, 스페인어 또는 아랍어로 동의서 및 설문지 작성 가능\n\n제외 기준:\n- 지난 5년 이내에 고형 악성종양 또는 혈액암 진단 이력 (치료 여부 무관)\n- 현재 진행 중인 암 진단 검사\n- 현재 임상에서 사용되지 않는 시험용 암 선별검사 연구에 참여 중인 경우\n- 임신 중이거나 수유 중, 또는 향후 1년 이내 임신 계획이 있는 경우\n- 고형장기 또는 조혈모세포 이식 이력이 있거나 최근 30일 이내 수혈을 받은 경우",
+  "eligibility_ko": "선정 기준:\n- 만 45세 이상 75세 이하 성인\n- 등록 시점 및 등록 1년 후 다중암 조기 발견(MCD) 검사를 위한 혈액 검체 제공에 동의한 자\n- 연구 목적의 전자의무기록(EHR) 정보 수집에 동의한 자\n- 영어, 스페인어, 또는 아랍어로 동의서 및 설문지를 작성할 수 있는 자\n\n제외 기준:\n- 최근 5년 이내 고형암 또는 혈액암 진단 및 치료 병력이 있는 자 (상피내암 및 비흑색종 피부암 병력자는 참여 가능, 치료받지 않은 전립선암은 기간과 무관하게 제외)\n- 현재 암 진단을 위한 정밀검사가 진행 중인 자\n- 현재 일상 진료에서 쓰이지 않는 다른 암 검진 검사 관련 연구에 참여 중인 자\n- 현재 임신 중이거나 수유 중인 자, 또는 1년 이내 임신 계획이 있는 자\n- 고형 장기 또는 조혈모세포 이식 병력이 있는 자, 또는 최근 30일 이내에 수혈을 받은 자",
   "eligibility_text": "Inclusion Criteria:\n\n* Ages 45-75 years old\n* Agree to provide blood samples for possible MCD testing at enrollment and at 1 year following enrollment\n* Agree to allow collection of information from their medical records for study-related purposes\n* Understand and be able to complete informed consent and participant questionnaires in English, Spanish, or Arabic\n\n  * Note: Eligibility for Spanish and Arabic languages are at the Hub's discretion\n\nExclusion Criteria:\n\n* Solid malignant tumor or blood cancer diagnosis, with or without treatment, within the last 5 years\n\n  * Note: Persons with a history of in situ cancers (e.g., ductal carcinoma in situ of the breast, cervical cancer in situ, atypical melanocytic hyperplasia or melanoma in situ) or nonmelanoma skin cancer are eligible. Persons with a history of prostate cancer that has not been treated are not eligible, regardless of when the diagnosis occurred\n* Ongoing cancer diagnostic work-up\n* Ongoing participation in another study of an investigational cancer screening test or technology not currently utilized in routine clinical practice\n* Currently breastfeeding or pregnant, or planning to become pregnant in the next year\n* History of solid organ or hematopoietic transplantation at any time, or blood transfusion within the last 30 days",
   "enrollment": 24000,
   "has_results": false,
@@ -86,15 +86,20 @@
    "biomarkers_excluded": [],
    "biomarkers_required": [],
    "ecog_max": null,
-   "key_exclusions_ko": [],
+   "key_exclusions_ko": [
+    "최근 5년 이내의 고형암 또는 혈액암 병력",
+    "현재 진행 중인 암 진단 정밀검사",
+    "임신 또는 수유 중이거나 향후 1년 이내 임신 계획",
+    "장기 또는 조혈모세포 이식 병력, 최근 30일 이내 수혈 병력"
+   ],
    "max_prior_lines": null,
-   "measurable_required": null,
+   "measurable_required": false,
    "min_prior_lines": null,
-   "notes_ko": "",
+   "notes_ko": "암 병력이 없는 45~75세 일반 성인을 대상으로 혈액을 통한 다중암 조기 검진의 실행 가능성을 평가하는 연구입니다.",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [],
-   "source": "rules"
+   "source": "llm"
   },
   "max_age": "75 Years",
   "min_age": "45 Years",

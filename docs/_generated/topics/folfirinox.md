@@ -106,8 +106,17 @@ search:
 | [진행성 췌장선암 치료에서 항암화학요법과 비가역적 전기천공법(IRE)](../trials/NCT03484299.md) | 1상 | 모집 중 | - |
 | [경계성 절제 가능 췌장암 환자에서 방사선치료와 병용한 수술 전 선행치료로서 CAN-2409의 2상 임상시험](../trials/NCT02446093.md) | 2상 | 완료 | - |
 
-## 타임라인 (32)
+## 타임라인 (33)
 
+<a id="pmid-43180655"></a>
+#### [A bibliometric analysis of pancreatic cancer radiotherapy research: Mapping the scientific landscape from 2004 to 2024](https://pubmed.ncbi.nlm.nih.gov/43180655/)
+`논문` `기타` `치료 전반` `수술` · 2026-12-12 · PubMed · Precis Radiat Oncol · 중요도 0.70
+
+BACKGROUND: Pancreatic cancer, characterized by its aggressive behavior, has maintained a persistently low five-year survival rate of approximately 10%. For patients with unresectable or borderline resectable tumors, radiotherapy has become a key treatment modality, showing promise in improving local tumor control and overall survival.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43180655/) · [DOI](https://doi.org/10.1002/pro6.70111) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13862989/) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43180655)</small>
+
+---
 <a id="pmid-43152637"></a>
 #### [이전 치료 경험이 있는 진행성 췌장 선편평세포암 환자를 대상으로 한 Minnelide 2상 임상시험](https://pubmed.ncbi.nlm.nih.gov/43152637/)
 <small>Phase II study of Minnelide in patients with advanced previously treated adenosquamous carcinoma of the pancreas</small>

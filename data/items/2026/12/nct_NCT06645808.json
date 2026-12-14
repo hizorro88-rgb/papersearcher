@@ -24,7 +24,7 @@
   "30 nmol 미만의 미량 투여(microdosing) 방식을 사용하는 Phase 0/초기 1상 임상시험으로 진행되었습니다.",
   "췌장암, 대장암, 폐암, 위암 등 다양한 고형암 환자 24명을 목표로 수행되었습니다."
  ],
- "last_updated": "2026-12-13",
+ "last_updated": "2026-12-14",
  "links": {
   "doi": null,
   "nct": [
@@ -47,8 +47,8 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT06645808"
  },
- "summary_ko": "본 연구는 고형암 환자를 대상으로 온코페탈 콘드로이틴 황산염(oncofetal CS)을 표적으로 하는 두 가지 항체 조각 89Zr-C9scFv 및 89Zr-F8scFv의 생체 내 분포와 약동학을 평가하는 초기 1상 임상시험입니다. 온코페탈 CS는 정상 조직에는 거의 없고 대부분의 암종 및 태아 조직에 선택적으로 발현되는 종양 특이적 표적입니다. 환자에게 방사선 동위원소가 표지된 항체 조각을 미량 투여한 후 PET/CT 영상을 촬영하여 종양 축적 및 체내 배설 경로를 확인합니다. 췌장암을 포함한 다양한 고형암 환자를 대상으로 진행되었습니다.",
- "summary_source": "llm",
+ "summary_ko": "VARTUTRACE is a first-in-human PET/CT molecular imaging study in patients with solid tumors. This study will investigate the biodistribution and pharmacology of two antibody fragments binding oncofetal Chondroitin Sulfate (CS).",
+ "summary_source": "excerpt",
  "tags": [
   "Basket-trial",
   "Oncology",
@@ -92,22 +92,17 @@
    "biomarkers_excluded": [],
    "biomarkers_required": [],
    "ecog_max": 1,
-   "key_exclusions_ko": [
-    "연구 절차 이해 및 협조를 방해하는 정신 질환 또는 인지 장애",
-    "연구 진단 절차를 위한 정맥 혈관 확보 불충분"
-   ],
+   "key_exclusions_ko": [],
    "max_prior_lines": null,
    "measurable_required": null,
    "min_prior_lines": null,
-   "notes_ko": "췌장암을 포함한 다양한 병기의 고형암 환자를 대상으로 온코페탈 CS 표적 PET 영상 진단을 평가하는 연구입니다.",
+   "notes_ko": "",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [
-    "metastatic",
-    "locally_advanced",
-    "resectable"
+    "neoadjuvant"
    ],
-   "source": "llm"
+   "source": "rules"
   },
   "max_age": null,
   "min_age": "18 Years",

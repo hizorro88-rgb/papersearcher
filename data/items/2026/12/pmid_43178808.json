@@ -1,0 +1,58 @@
+{
+ "abstract": "Pancreatic cancer is a highly aggressive malignancy of the gastrointestinal tract, characterized by an extremely poor prognosis. In the United States, pancreatic cancer is currently the third leading cause of cancer-related death, and its mortality burden remains substantial. Early diagnosis and effective treatment are critical for prolonging patient survival. Circulating tumor cells (CTCs), often referred to as the \"seeds\" of tumor recurrence, are detectable in peripheral blood and promote tumor invasion and metastasis. Detection of CTCs, as a non-invasive, dynamic, and real-time monitoring approach, plays a crucial role in the management of pancreatic cancer. With the advancement of single-cell sequencing technologies, CTCs not only reflect the comprehensive genomic landscape of tumor cells, but also, through comparisons of genomic, transcriptomic, and epigenetic profiles between CTCs and primary tumors, metastatic lesions, and lymph nodes, help mitigate the confounding effects of tumor heterogeneity. This advancement provides a powerful new tool for CTC research. This review summarizes recent advances in CTC research in pancreatic cancer, integrating findings from both experimental studies and clinical trials.",
+ "authors": [
+  "Nie H",
+  "Xie Y",
+  "Xiang S",
+  "Li Y",
+  "Xu L",
+  "Qiu J",
+  "Che X",
+  "Du Y"
+ ],
+ "categories": [
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-14",
+ "history": [
+  {
+   "date": "2026-12-14",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43178808",
+ "importance": 0.66,
+ "key_points_ko": [],
+ "last_updated": "2026-12-14",
+ "links": {
+  "doi": "10.3389/fonc.2026.1982237",
+  "nct": [],
+  "pmcid": "PMC13856708",
+  "pmid": "43178808"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-11-27",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43178808/"
+ },
+ "summary_ko": "Pancreatic cancer is a highly aggressive malignancy of the gastrointestinal tract, characterized by an extremely poor prognosis. In the United States, pancreatic cancer is currently the third leading cause of cancer-related death, and its mortality burden remains substantial.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Advancements in circulating tumor cell research in pancreatic cancer: a comprehensive review",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}
