@@ -1,0 +1,54 @@
+{
+ "abstract": "In the original publication [...].",
+ "authors": [
+  "Clements N",
+  "Gaskins J",
+  "Martin RCG"
+ ],
+ "categories": [
+  "surgery",
+  "treatment",
+  "industry"
+ ],
+ "entities": [],
+ "evidence": "meta",
+ "first_seen": "2026-12-15",
+ "history": [
+  {
+   "date": "2026-12-15",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43186077",
+ "importance": 0.85,
+ "key_points_ko": [],
+ "last_updated": "2026-12-15",
+ "links": {
+  "doi": "10.3390/cancers18243965",
+  "nct": [],
+  "pmcid": "PMC13868643",
+  "pmid": "43186077"
+ },
+ "pub_types": [
+  "Published Erratum"
+ ],
+ "published_at": "2026-12-10",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancers (Basel)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43186077/"
+ },
+ "summary_ko": "In the original publication [...].",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Correction: Clements et al. Surgical Outcomes in Stage IV Pancreatic Cancer with Liver Metastasis Current Evidence and Future Directions: A Systematic Review and Meta-Analysis of Surgical Resection. Cancers 2025, 17, 688",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

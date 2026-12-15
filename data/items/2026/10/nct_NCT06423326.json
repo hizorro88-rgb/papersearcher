@@ -20,13 +20,13 @@
   }
  ],
  "id": "nct:NCT06423326",
- "importance": 0.85,
+ "importance": 0.9,
  "key_points_ko": [
   "대상 질환은 수술 가능 및 경계성 수술 가능한 췌관선암(pancreatic ductal adenocarcinoma)입니다.",
   "치료 요법은 2주 간격으로 젬시타빈, 시스플라틴, 냅-파클리탁셀(GCN)을 투여하는 수술 전 선행치료입니다.",
   "최대 4사이클의 치료 후 조건에 부합하는 환자는 수술적 절제를 받습니다."
  ],
- "last_updated": "2026-10-06",
+ "last_updated": "2026-12-15",
  "links": {
   "doi": null,
   "nct": [
@@ -49,8 +49,8 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT06423326"
  },
- "summary_ko": "이 2상 임상시험은 수술이 가능한(resectable) 또는 경계성 수술 가능한(borderline resectable) 췌장암 환자를 대상으로 수술 전(neoadjuvant)에 젬시타빈(gemcitabine), 시스플라틴(cisplatin), 냅-파클리탁셀(nab-paclitaxel) 병용요법의 효과를 평가합니다. 환자들은 최대 4주 주기로 4사이클 동안 치료를 받으며, 이후 표준 치료에 따라 수술적 절제를 진행합니다. 주요 목적은 해당 병용요법의 임상적 반응률을 확인하는 것입니다. 또한 항종양 면역 반응을 돕는 림프구의 종양 내 침윤 증가 여부를 확인합니다.",
- "summary_source": "llm",
+ "summary_ko": "This phase II trial tests how well gemcitabine, cisplatin and nab-paclitaxel given before surgery (neoadjuvant) works in treating patients with pancreatic cancer that can be removed by surgery (resectable) or that is borderline resectable. The standard treatment for resectable and borderline resectable pancreatic cancer is a combination of surgery and chemotherapy.",
+ "summary_source": "excerpt",
  "tags": [],
  "title": "Gemcitabine, Cisplatin and Nab-Paclitaxel as Neoadjuvant Treatment for Patients With Resectable or Borderline Resectable Pancreatic Cancer",
  "title_ko": "수술 가능 또는 경계성 수술 가능 췌장암 환자를 위한 수술 전 선행치료로서 젬시타빈, 시스플라틴, 냅-파클리탁셀 요법",
@@ -83,7 +83,7 @@
    "Nab-paclitaxel",
    "Pancreatic Surgical Procedure"
   ],
-  "last_update_posted": "2026-09-30",
+  "last_update_posted": "2026-12-15",
   "location_countries": [
    "United States"
   ],
@@ -92,23 +92,22 @@
    "biomarkers_excluded": [],
    "biomarkers_required": [],
    "ecog_max": 1,
-   "key_exclusions_ko": [
-    "2단계 이상의 말초 신경병증",
-    "조절되지 않는 심각한 동반 질환 또는 감염",
-    "임신 또는 수유 중인 환자",
-    "5년 이내 다른 미치료 암 병력"
-   ],
-   "max_prior_lines": 0,
+   "key_exclusions_ko": [],
+   "max_prior_lines": null,
    "measurable_required": null,
-   "min_prior_lines": 0,
-   "notes_ko": "수술 가능 또는 경계성 수술 가능한 췌관선암 환자를 위한 수술 전 선행치료 임상시험입니다.",
+   "min_prior_lines": null,
+   "notes_ko": "",
    "prior_excluded": [],
-   "prior_required": [],
-   "setting": [
-    "locally_advanced",
-    "resectable"
+   "prior_required": [
+    "gemcitabine",
+    "platinum",
+    "taxane"
    ],
-   "source": "llm"
+   "setting": [
+    "resectable",
+    "neoadjuvant"
+   ],
+   "source": "rules"
   },
   "max_age": null,
   "min_age": "18 Years",

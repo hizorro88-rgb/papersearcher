@@ -1,0 +1,127 @@
+{
+ "abstract": "Endoscopic retrograde cholangiopancreaticography (ERCP) has long been the main treatment for patients needing biliary drainage for distal malignant biliary obstruction (distal MBO). However, pancreatitis after ERCP is a frequent (\\~10%) complication. This complication can delay oncological treatment and make the surgical resection more difficult. In recent years, endoscopic ultrasound-guided choledochoduodenostomy (EUS-CDS) has been introduced as a promising first approach, as it avoids pancreatitis after the procedure. However, EUS-CDS relies on lumen-apposing metal stents (LAMS). The LAMS stent needs a sufficiently dilated common bile duct (CBD) for safe stent placement. However, this means that up to 50% of patients with insufficiently dilated bile ducts are not eligible for EUS-CDS. EUS-guided gallbladder drainage (EUS-GBD) bypasses the need for CBD dilation by providing access to the larger gallbladder lumen. EUS-GBD has become an established therapy for acute cholecystitis (inflammation of the gallbladder) and has recently been compared in studies to EUS-CDS. They found comparable outcomes in patients with distal MBO after failed conventional drainage techniques and as first-line treatment. EUS-GBD might therefore be a viable option in patients ineligible for EUS-CDS. Therefore, this pilot study will investigate the safety and feasibility of EUS-GBD using LAMS in small-diameter bile ducts (\\<16 mm) as primary intervention in distal MBO.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "treatment",
+  "diagnosis",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-15",
+ "history": [
+  {
+   "date": "2026-12-15",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT07990736",
+ "importance": 0.68,
+ "key_points_ko": [
+  "목표 연구 대상 환자는 총 28명입니다.",
+  "ERCP 후 췌장염 발생률은 약 10%입니다.",
+  "총담관 직경이 충분히 확장되지 않은 환자는 전체의 최대 50%에 달합니다."
+ ],
+ "last_updated": "2026-12-15",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT07990736"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:NA"
+ ],
+ "published_at": "2026-12-14",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Academisch Medisch Centrum - Universiteit van Amsterdam (AMC-UvA)",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT07990736"
+ },
+ "summary_ko": "이 연구는 총담관(common bile duct, CBD) 직경이 작은 환자를 대상으로 내시경 초음파 유도하 담낭 배액술(EUS-GBD)의 안전성과 타당성을 평가하는 임상시험입니다. 기존의 내시경 역행성 담췌관 조영술(ERCP)은 췌장염 합병증 위험이 있고, EUS-CDS는 담관 직경이 충분히 넓어야 하는 한계가 있습니다. 연구진은 담낭을 통한 배액술이 대안이 될 수 있는지 확인하기 위해 28명의 환자를 대상으로 시험을 진행합니다. 초록에 명시된 구체적인 유효성이나 생존율 결과는 없습니다.",
+ "summary_source": "llm",
+ "tags": [
+  "Endoscopy",
+  "EUS-guided drainage",
+  "EUS-GBD",
+  "EUS-gallbladder drainage",
+  "EUS-guided gallbladder drainage",
+  "Distal malignant biliary obstruction",
+  "Malignant distal biliary obstruction"
+ ],
+ "title": "Primary EUS-guided Gallbladder Drainage for Malignant Distal Biliary Obstruction With a Minimally Dilated Common Bile Duct",
+ "title_ko": "초음파 내시경(EUS)을 이용한 원발성 담낭 배액술의 악성 원위부 담도 폐쇄 대상 파일럿 연구",
+ "trial": {
+  "conditions": [
+   "Biliary Obstruction",
+   "Maligant Distal Biliary Obstruction",
+   "DISTAL MALIGNANT BILIARY OBSTRUCTION",
+   "Pancreas Neoplasm",
+   "Cholangiocarcinoma Cancer",
+   "Distal Cholangiocarcinoma"
+  ],
+  "contacts": [
+   {
+    "email": "i.devries@amsterdamumc.nl",
+    "name": "Inge de Vries, Coordinating investigator",
+    "phone": "+3120 444 0613"
+   }
+  ],
+  "eligibility_ko": "선정 기준:\n- 영상 검사(CT, MRI, EUS)로 확인된 원위부 악성 담도 폐쇄\n- 조직학적 또는 세포학적으로 증명된 원발암 또는 전이암\n- 담도 배액술의 적응증이 있으며, 수절 가능 종양의 경우 다학제 회의에서 논의됨\n- 담낭이 제자리에 있음(in situ)\n- 이전 영상 검사에서 총담관(CBD) 직경이 20 mm 미만\n- EUS 유도 시술 중 담낭관 개존성이 확인됨\n- 서면 동의서 작성\n\n제외 기준:\n- 18세 미만\n- 위, 주위 팽대부 또는 십이지장 절제술 후 수술적 변형 해부학 구조\n- WHO 수행능력 점수 4점\n- 교정되지 않은 응고장애 또는 혈소판감소증\n- 전정부 또는 근위부 십이지장으로 확장된 암\n- 임상적으로 유의미한 위출구 폐쇄(GOO)\n- 서면 동의서 작성 불능\n- 현재의 황달을 완화하기 위한 이전 배액 시술력",
+  "eligibility_text": "Inclusion Criteria:\n\n* Radiographically (CT, MRI or EUS) distal malignant bile duct obstruction\n* Histology or cytology proven malignancy of the primary tumour or metastasis; onsite cytology evaluation after EUS guided fine-needle sampling that is highly suspicious of a malignancy suffices\n* Indication for biliary drainage; in case of a resectable tumour this should be discussed during a clinical multidisciplinary meeting\n* Gallbladder is in situ\n* CBD on previous imaging \\<20 mm, considering CT and MRI -scans can overestimate the diameter of the 'landing zone' of the stent.\n* Cystic duct patency is confirmed during the EUS-guided intervention\n* Written informed consent\n\nExclusion Criteria:\n\n* \\<18 years\n* Surgically altered anatomy after previous gastric, periampullary or duodenal resection\n* WHO performance score of 4 (in bed 100% of time)\n* Uncorrected coagulopathy or thrombocytopenia, defined by INR \\>1.5 or thrombocytopenia \\< 50 x 10\\^9/L (21) \\*\n* Cancer extending in the antrum or proximal duodenum\n* Clinically relevant gastric outlet obstruction (GOO)\n* Unable to complete signed informed consent\n* Prior drainage procedure for alleviating the current obstructive jaundice\\*\\*\n\n  * Inclusion is allowed after corrective treatment measures are taken, according to local protocol and treating physician.\n\n    * ERCP without attempt of biliary cannulation is not considered a previous drainage procedure.",
+  "enrollment": 28,
+  "has_results": false,
+  "interventions": [
+   "Endoscopic ultrasonography-guided gallbladder drainage"
+  ],
+  "last_update_posted": "2026-12-14",
+  "location_countries": [
+   "Netherlands"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [],
+   "ecog_max": 3,
+   "key_exclusions_ko": [
+    "위, 주위 팽대부 또는 십이지장 절제술 후 수술적 변형 해부학 구조",
+    "WHO 수행능력 점수 4점",
+    "임상적으로 유의미한 위출구 폐쇄",
+    "현재 황달 완화를 위한 이전 배액 시술력"
+   ],
+   "max_prior_lines": 0,
+   "measurable_required": null,
+   "min_prior_lines": 0,
+   "notes_ko": "담도 폐쇄가 있으나 총담관 직경이 작아 기존 EUS-CDS가 어려운 악성 담도 폐쇄 환자",
+   "prior_excluded": [],
+   "prior_required": [],
+   "setting": [
+    "metastatic",
+    "locally_advanced",
+    "resectable"
+   ],
+   "source": "llm"
+  },
+  "max_age": null,
+  "min_age": "18 Years",
+  "n_locations": 1,
+  "nct_id": "NCT07990736",
+  "phase": "NA",
+  "primary_completion_date": "2028-06-30",
+  "sex": "ALL",
+  "sponsor": "Academisch Medisch Centrum - Universiteit van Amsterdam (AMC-UvA)",
+  "start_date": "2026-12-30",
+  "status": "NOT_YET_RECRUITING",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

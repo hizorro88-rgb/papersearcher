@@ -1,0 +1,65 @@
+{
+ "abstract": "BACKGROUND: Pancreatic ductal adenocarcinoma (PDAC) is characterized by extensive desmoplasia, in which activated mesenchymal cells and extracellular matrix (ECM) components, particularly collagen I and hyaluronic acid, comprise the majority of tumor volume. However, the cellular origins and regulatory mechanisms driving desmoplastic stroma formation remain incompletely understood. Here, we investigated the role of extracellular HSP90α (eHSP90α), a secreted protein elevated in most PDAC patients, in promoting mesenchymal transition and activation (MTA) and evaluated whether targeting eHSP90α with the neutralizing antibody HH01 could represent a novel anti-desmoplasia therapeutic strategy.\nMETHODS: Integrated single-cell RNA sequencing data comprising 130,559 cells from PDAC and adjacent non-tumor tissues were analyzed to identify cellular sources of collagen Iα1 expression. Mechanistic studies were performed in epithelial cells, endothelial cells, macrophages, and PDAC cells using recombinant HSP90α, molecular knockdown approaches, and signaling inhibitors. Therapeutic efficacy of HH01 was evaluated in multiple murine PDAC models, including syngeneic PDAC plus MTA cell grafts, K-RasG12D (KC) transgenic mice, and humanized PDAC plus MTA cell xenografts. Clinical relevance was examined using TCGA-PAAD datasets.\nRESULTS: Single-cell analyses revealed that, besides fibroblasts and stellate cells, tumor cells, ductal epithelial cells, endothelial cells, macrophages, acinar cells, and endocrine cells could contribute to collagen Iα1 production after acquiring α-SMA expression. eHSP90α induced epithelial-to-mesenchymal transition, endothelial-to-mesenchymal transition, and M2-macrophage-to-mesenchymal transition, accompanied by increased collagen Iα1, hyaluronic acid synthases, and TCF12 expression. Gene Ontology analyses identified collagen-containing ECM pathways as consistently enriched across multiple cell lineages. TCF12 knockdown abolished eHSP90α-induced MTA and ECM gene expression, establishing TCF12 as a critical downstream mediator. Clinically, TCF12 and collagen Iα1 interacting expression was associated with poor patient outcomes. In multiple murine models, HH01 disrupted the eHSP90α feedforward loop, reduced desmoplasia, remodels tumor immunity, suppressed tumor progression, and significantly prolonged survival. Combination studies demonstrated that HH01 alone displayed greater efficacy than gemcitabine, FOLFIRINOX, and anti-PD-1 monotherapies, while HH01 plus gemcitabine provided comparable or enhanced therapeutic benefit without antagonism.\nCONCLUSIONS: These findings identify the eHSP90α-TCF12 axis as a central regulator of PDAC desmoplasia and support HH01 as a promising anti-desmoplasia strategy for PDAC therapy.",
+ "authors": [
+  "Fan CS",
+  "Hung HC",
+  "Chen CH",
+  "Chen CC",
+  "Chen LL",
+  "Chang TY",
+  "Yen KJ",
+  "Hsu JT"
+ ],
+ "categories": [
+  "basic",
+  "drug",
+  "treatment"
+ ],
+ "entities": [
+  "folfirinox"
+ ],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-15",
+ "history": [
+  {
+   "date": "2026-12-15",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43181930",
+ "importance": 0.64,
+ "key_points_ko": [
+  "세포 외 HSP90α(eHSP90α)는 간질 세포의 활성화와 세포 외 기질 형성을 유도하는 중심 조절자입니다.",
+  "중화 항체 HH01은 여러 췌장암 마우스 모델에서 종양 진행을 억제하고 생존기간을 유의하게 연장했습니다.",
+  "HH01 단독 치료는 gemcitabine, FOLFIRINOX, anti-PD-1 단독 요법보다 더 큰 항종양 효과를 보였습니다."
+ ],
+ "last_updated": "2026-12-15",
+ "links": {
+  "doi": "10.1186/s40364-026-01054-3",
+  "nct": [],
+  "pmcid": "PMC13866145",
+  "pmid": "43181930"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-13",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Biomark Res",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43181930/"
+ },
+ "summary_ko": "본 연구는 췌장관선암(PDAC)에서 과발현되는 세포 외 단백질인 eHSP90α가 간질 세포 활성화와 세포 외 기질 형성을 촉진하는 역할을 규명했습니다. 연구진은 마우스 모델에서 중화 항체인 HH01을 이용해 eHSP90α를 표적화함으로써 섬유화(간질 반응)를 줄이고 종양 면역을 재조형하며 생존기간을 연장하는 효과를 확인했습니다. 또한, HH01 단독 요법이 gemcitabine(젬시타빈), FOLFIRINOX(폴피리녹스), 면역관문억제제 단독 요법보다 우수한 효능을 보였으며, HH01과 gemcitabine 병용 시 치료 효과가 향상되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Preclinical evaluation of targeting extracellular HSP90α as an efficient anti-desmoplasia strategy for pancreatic adenocarcinoma therapy",
+ "title_ko": "췌장암 치료를 위한 효율적인 간질 반응 억제 전략으로서 세포 외 HSP90α 표적화의 전임상 평가",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,62 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) remains difficult to treat with a 5-year survival rate of 12%, highlighting the need for new therapeutic approaches. The sympathetic nervous system promotes pancreatic cancer progression, but whether this neural pathway can be targeted using bioelectronic interventions remains unknown. Here, we investigated whether kilohertz-frequency alternating current (KHFAC) could block conduction of evoked compound action potentials in the pancreatic sympathetic nerve and alter tumor growth. We first established electrical parameters that enabled reversible suppression of pancreatic nerve conduction, then developed an implantable device to deliver KHFAC in an orthotopic mouse model of PDAC. Application of KHFAC over a 13-day period was associated with reduced tumor growth compared with sham treatment (overall treatment effect, P = 0.028). Reduced tumor growth was also observed in mice that received gemcitabine. These findings provide proof of concept that direct electrical modulation of tumor-associated sympathetic nerves can influence pancreatic cancer progression and support further investigation of bioelectronic approaches as a complement to conventional cancer treatment.",
+ "authors": [
+  "Brunton EK",
+  "Chang A",
+  "Mediavilla L",
+  "Middya S",
+  "Gillis R",
+  "Tai E",
+  "Coles L",
+  "Burde T"
+ ],
+ "categories": [
+  "basic",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-15",
+ "history": [
+  {
+   "date": "2026-12-15",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.64898/2026.12.11.773207",
+ "importance": 0.56,
+ "key_points_ko": [
+  "5년 생존율 12%인 췌관선암(PDAC)을 대상으로 생체전자공학적 접근법을 조사했습니다.",
+  "13일간 킬로헤르츠 주파수 교류 전류(KHFAC)를 적용한 결과 가짜 치료에 비해 종양 성장이 감소했습니다(전체 치료 효과 P = 0.028).",
+  "gemcitabine을 투여받은 마우스에서도 종양 성장 감소가 관찰되었습니다."
+ ],
+ "last_updated": "2026-12-15",
+ "links": {
+  "doi": "10.64898/2026.12.11.773207",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-14",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "bioRxiv",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1392385"
+ },
+ "summary_ko": "췌관선암(PDAC) 환자의 5년 생존율은 12%이며 새로운 치료 접근법이 필요합니다. 교감신경계가 췌장암 진행을 촉진하므로, 연구진은 킬로헤르츠 주파수 교류 전류(KHFAC)를 이용해 췌장 교감신경의 전도를 차단하고 종양 성장을 조절할 수 있는지 조사했습니다. 정위 췌장암 마우스 모델에 13일 동안 KHFAC를 적용한 결과 가짜 치료에 비해 종양 성장이 감소했습니다. 이러한 결과는 종양 연관 교감신경의 직접적인 전기적 조절이 췌장암 진행에 영향을 미칠 수 있는 개념 증명을 제공합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Reversible kilohertz-frequency nerve block slows tumor growth in a mouse model of pancreatic cancer",
+ "title_ko": "가역적 킬로헤르츠 주파수 신경 차단은 췌장암 마우스 모델에서 종양 성장을 늦춥니다",
+ "trial": null,
+ "type": "preprint"
+}

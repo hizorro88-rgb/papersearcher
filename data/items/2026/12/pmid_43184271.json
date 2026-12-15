@@ -1,0 +1,64 @@
+{
+ "abstract": "INTRODUCTION: Pancreatic cancer is known for its poor prognosis, characterized by early systemic dissemination and locally aggressive behavior. Podoplanin (PDPN) is a mucin-type transmembrane glycoprotein physiologically expressed in various tissues. In certain malignancies, overexpression of PDPN has been linked to enhanced tumor invasiveness, metastatic potential, and unfavorable clinical outcomes. In this study, we evaluated stromal PDPN expression in a cohort of patients diagnosed with pancreatic carcinoma and investigated its immunohistochemical profile in relation to patient survival.\nMETHODS: This retrospective study included 103 cases of pancreatic ductal adenocarcinoma (PDAC). Histological grade, perineural invasion, pathological tumor stage, lymph node status, and lymphovascular invasion were evaluated. Immunohistochemical expression of PDPN was evaluated as a percentage by calculating the proportion of PDPN-positive (of any staining intensity) tumor stroma relative to the total tumor stromal area.\nRESULTS: Among 103 cases of PDAC, the median value of immunohistochemical expression of PDPN in tumor stroma was 20%. Complete absence of PDPN expression was observed in 7 patients (6.8%). The survival analysis indicated that higher stromal PDPN expression was associated with shorter overall survival (log-rank p = 0.0129). High PDPN expression in cancer-associated fibroblasts showed a borderline association with overall survival in multivariable Cox regression analysis (hazard ratio: 1.52, 95% confidence interval: 1.00-2.32, p = 0.05).\nCONCLUSION: PDPN expression may serve as a prognostic biomarker in PDAC and could contribute to future therapeutic stratification.",
+ "authors": [
+  "Öğüt B",
+  "İnan MA",
+  "Ekinci Ö",
+  "Toker M",
+  "Öğe CB",
+  "Sütçüoğlu O",
+  "Gündüz Mİ",
+  "Akyol G"
+ ],
+ "categories": [
+  "basic",
+  "diagnosis",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-15",
+ "history": [
+  {
+   "date": "2026-12-15",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43184271",
+ "importance": 0.67,
+ "key_points_ko": [
+  "총 103명의 췌관선암(PDAC) 환자 코호트가 분석에 포함되었습니다.",
+  "종양 기질 내 포도플라닌(podoplanin, PDPN) 면역조직화학 발현의 중앙값은 20%였습니다.",
+  "기질 내 PDPN 발현이 높을수록 전체 생존기간이 더 짧았습니다 (log-rank p = 0.0129).",
+  "다변량 콕스 회귀 분석에서 암 연관 섬유아세포(cancer-associated fibroblast)의 높은 PDPN 발현은 전체 생존기간과 경계선의 연관성을 보였습니다 (위험비 1.52, 95% 신뢰구간 1.00-2.32, p = 0.05)."
+ ],
+ "last_updated": "2026-12-15",
+ "links": {
+  "doi": "10.1159/000552666",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43184271"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-01",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Pathobiology",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43184271/"
+ },
+ "summary_ko": "이 연구는 췌관선암(pancreatic ductal adenocarcinoma, PDAC) 환자 103명을 대상으로 종양 기질 내 포도플라닌(podoplanin, PDPN) 발현과 환자 생존율 간의 관계를 분석했습니다. 연구 결과, 종양 기질의 PDPN 발현 중앙값은 20%였습니다. 기질 내 높은 PDPN 발현은 더 짧은 전체 생존기간(overall survival)과 연관이 있었습니다. 따라서 PDPN 발현은 PDAC에서 예후 바이오마커(prognostic biomarker)로 작용할 수 있습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Stromal Podoplanin Expression as a Prognostic Biomarker in Pancreatic Ductal Adenocarcinoma",
+ "title_ko": "췌관선암에서 기질 포도플라닌(podoplanin, PDPN) 발현의 예후 바이오마커로서의 가치",
+ "trial": null,
+ "type": "paper"
+}

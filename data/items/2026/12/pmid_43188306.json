@@ -1,0 +1,64 @@
+{
+ "abstract": "BACKGROUND: Pancreatic ductal adenocarcinoma (PDAC) exhibits a pronounced procoagulant phenotype that drives tumor progression, immune evasion, and metastatic dissemination. Emerging evidence suggests that galectin-9, an immunomodulatory lectin, contributes to PDAC progression by promoting immune evasion and modulating the interplay between tumor and tumor microenvironment. However, its precise role in hematogenous tumor metastasis, including the interactions with circulating blood cells, platelets and neutrophils, remains elusive.\nMETHODS: Galectin-9 gene expression (LGALS9) was analyzed in metastatic PDAC cells and tissues using publicly available bulk and single-cell RNA-seq patient data, qRT-PCR, and immunofluorescence analysis. Bulk RNA sequencing and qRT-PCR on metastatic lung tissues from thrombocytopenic and control mice and tumor cell-platelet co-cultures was performed to assess platelet-dependent transcriptional changes. Computational docking and bioinformatics analyses were used to identify galectin-9-binding sites on platelet glycoprotein VI (GPVI). Galectin-9 specific platelet adhesion, procoagulant activity, chemokine induction and neutrophil recruitment and tumor cell extravasation were evaluated using different in vitro experimental settings and in vivo mouse models. RESULTS  : Tumor cell-derived galectin-9 activated platelets through GPVI-dependent signaling, inducing CypD- and TMEM16F-dependent procoagulant platelet formation. Although GPVI-deficient platelet adhesion to galectin-9 was normal, procoagulant activity was impaired. The procoagulant phenotype promoted neutrophil recruitment through direct phosphatidylserine (PS)- and fibrin-dependent interactions and indirectly by inducing tumor cell expression of the neutrophil-attracting chemokines CXCL2, CXCL10, and CCL20. Consistently, galectin-9 deficiency, platelet depletion, GPVI or CypD deficiency, or TMEM16F inhibition significantly reduced platelet procoagulant activity, neutrophil recruitment, tumor cell extravasation, and lung metastasis. Bulk RNA sequencing and qRT-PCR analysis of lung tissues from platelet-depleted mice demonstrated suppression of inflammatory and metastasis-associated transcriptional programs, while TCGA analyses revealed enrichment of inflammatory signatures and increased neutrophil infiltration in LGALS9-high human PDAC tumors.\nCONCLUSION: Tumor cell-derived galectin-9 promotes PDAC metastasis by activating the platelet GPVI CypD-TMEM16F signaling axis, thereby inducing platelet procoagulant activity, neutrophil recruitment that facilitate early metastatic niche formation and tumor cell extravasation. Targeting the galectin-9-GPVI pathway represents a promising strategy to inhibit platelet-dependent metastatic dissemination in PDAC.",
+ "authors": [
+  "Han C",
+  "Chalabi-Dchar M",
+  "Fei Y",
+  "Ku J",
+  "Khan M",
+  "Pinarci A",
+  "Kopp N",
+  "Mamtimin M"
+ ],
+ "categories": [
+  "basic",
+  "drug",
+  "treatment",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-15",
+ "history": [
+  {
+   "date": "2026-12-15",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43188306",
+ "importance": 0.64,
+ "key_points_ko": [
+  "종양 세포 유래 갈렉틴-9은 GPVI 의존적 신호 전달을 통해 응고 촉진 혈소판 형성을 유도했습니다.",
+  "응고 촉진 혈소판 표현형은 호중구 모집과 CXCL2, CXCL10, CCL20 등의 케모카인 발현을 촉진했습니다.",
+  "갈렉틴-9 결핍, 혈소판 고갈, GPVI 또는 CypD 결핍, TMEM16F 억제는 폐 전이와 종양 세포 혈관 외 이동을 유의하게 감소시켰습니다."
+ ],
+ "last_updated": "2026-12-15",
+ "links": {
+  "doi": "10.1186/s40164-026-00852-7",
+  "nct": [],
+  "pmcid": "PMC13866350",
+  "pmid": "43188306"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-14",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Exp Hematol Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43188306/"
+ },
+ "summary_ko": "본 연구는 췌장관선암(PDAC) 세포에서 유래한 갈렉틴-9(galectin-9)이 혈소판의 혈소판 당단백질 VI(GPVI) 수용체를 활성화하여 응고 촉진 혈소판을 형성함을 밝혔습니다. 이러한 과정은 호중구의 모집을 유도하고 종자 세포의 혈관 외 이동을 촉진하여 초기 전이 닉스 형성에 기여합니다. 마우스 모델과 환자 데이터 분석 결과, 갈렉틴-9 경로의 억제가 전이를 줄이는 잠재적인 전략임이 확인되었습니다. 초록에 환자 대상 임상시험 결과는 명시되지 않았습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Galectin-9-induced procoagulant activity drives the formation of early metastatic niches in pancreatic ductal adenocarcinoma",
+ "title_ko": "갈렉틴-9이 유도하는 응고 촉진 활성은 췌장관선암에서 초기 전이 닉스의 형성을 촉진합니다",
+ "trial": null,
+ "type": "paper"
+}

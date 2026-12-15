@@ -1,0 +1,48 @@
+{
+ "abstract": null,
+ "authors": [],
+ "categories": [
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-15",
+ "history": [
+  {
+   "date": "2026-12-15",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43189059",
+ "importance": 0.5,
+ "key_points_ko": [],
+ "last_updated": "2026-12-15",
+ "links": {
+  "doi": "10.1155/jimr/9797364",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43189059"
+ },
+ "pub_types": [
+  "Published Erratum"
+ ],
+ "published_at": "2026-01-01",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Immunol Res",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43189059/"
+ },
+ "summary_ko": "원문을 확인하세요.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Correction to \"Diet-Induced Obesity Promotes Liver Metastasis of Pancreatic Ductal Adenocarcinoma via CX3CL1/CX3CR1 Axis\"",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

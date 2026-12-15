@@ -17,7 +17,7 @@ search:
 - 종류: 시술·수술
 - 별칭: Whipple, pancreaticoduodenectomy, pancreatoduodenectomy, 췌두십이지장절제술, 휘플
 
-## 관련 임상시험 (16)
+## 관련 임상시험 (17)
 
 | 시험 | 단계 | 상태 | 국내 |
 |---|---|---|---|
@@ -26,6 +26,7 @@ search:
 | [SURGIMEDIA: 수술 동의서 작성 과정의 이해도 향상을 위한 멀티미디어 활용](../trials/NCT07494994.md) | 해당 없음 | 일시 중단 | - |
 | [췌장두부암에 대한 전체 췌장간막 절제술의 예후 결과 평가 임상시험](../trials/NCT07232810.md) | 해당 없음 | 모집 중 | - |
 | [췌장십이지장절제술 시 췌장 실질 내 N-butyl-2-cyanoacrylate 주입의 효과](../trials/NCT07230509.md) | 2상 | 모집 중 | - |
+| [췌십이지장절제술 시 췌장 실질 내 N-butyl-2-cyanoacrylate 주입을 통한 췌장공장문합술의 안정화 기법(Sal…](../trials/NCT07132541.md) | 1상 | 모집 중 | - |
 | [수술 가능 췌장암 및 주유두부암 환자를 대상으로 한 선행화학요법과 즉각 수술의 비교](../trials/NCT07081360.md) | 3상 | 모집 중 | - |
 | [췌장십이지장절제술 후 췌장루 발생 예측 위험 요인](../trials/NCT07022015.md) | 해당 없음 | 모집 중 | - |
 | [복강경 췌십이지장절제술](../trials/NCT07009119.md) | 해당 없음 | 모집 중 | - |
@@ -38,8 +39,31 @@ search:
 | [수술 가능 췌장선암 환자에서 수술 전 mFOLFIRINOX와 경구 하이드록시클로로퀸 병용 임상시험](../trials/NCT04911816.md) | 1상/2상 | 모집 중 | - |
 | [췌담도 부위 암 환자에서의 최소침습 췌십이지장절제술과 개복 췌십이지장절제술의 비교](../trials/NCT04763642.md) | 해당 없음 | 완료 | - |
 
-## 타임라인 (58)
+## 타임라인 (60)
 
+<a id="pmid-43182142"></a>
+#### [Diagnostic accuracy of fluorodeoxyglucose-positron emission tomography/computed tomography for regional lymph node metastases in pancreatic head ductal adenocarcinoma: A retrospective cohort study](https://pubmed.ncbi.nlm.nih.gov/43182142/)
+`논문` `가이드라인` `진단·조기발견` `수술` `치료 전반` · 2026-12-14 · PubMed · Ann Hepatobiliary Pancreat Surg · 중요도 0.95
+
+BACKGROUNDS/AIMS: This study aimed to evaluate the diagnostic accuracy of fluorodeoxyglucose-positron emission tomography/computed tomography (FDG-PET/CT) for determining regional lymph node status in patients with head of pancreas ductal adenocarcinoma (HOP-PDAC), with histology as the reference standard. METHODS: In compliance with the STROCSS guideline, a retrospective cohort study was conducted at a tertiary Hepato-Pancreato-Biliary centre.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43182142/) · [DOI](https://doi.org/10.14701/ahbps.26-232) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43182142)</small>
+
+---
+<a id="pmid-43187405"></a>
+#### [췌장에서의 히스트로트립시 오프라벨 사용은 임상시험으로 제한되어야 합니다](https://pubmed.ncbi.nlm.nih.gov/43187405/)
+<small>Off-label use of histotripsy in the pancreas should be limited to clinical trials: response to &quot;Post-Histotripsy Robotic Pancreaticoduodenectomy for Locally Advanced Unresectable Pancreatic Ductal Adenocarcinoma&quot;</small>
+
+`논문` `종설` `치료 전반` `수술` `임상시험` · 2026-12-14 · PubMed · J Gastrointest Surg · 중요도 0.72
+
+이 문헌은 췌관선암(pancreatic ductal adenocarcinoma)에 대한 히스트로트립시(histotripsy)의 오프라벨 사용이 임상시험으로 제한되어야 한다는 의견을 다룬 사설(editorial)입니다. 저널 J Gastrointest Surg에 발표되었습니다. 추가적인 구체적 수치나 결과는 초록에 명시되지 않았습니다.
+
+- 췌장에서의 히스트로트립시 오프라벨 사용은 임상시험으로 제한되어야 합니다.
+- 초록에 구체적인 환자 수나 생존기간 등의 수치는 명시되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43187405/) · [DOI](https://doi.org/10.1016/j.gassur.2026.102689) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43187405)</small>
+
+---
 <a id="pmid-43149926"></a>
 #### [췌두부 양성 및 저등급 악성 종양에서 로봇 십이지장 보존 췌두부 절제술과 로봇 유문보존 췌십이지장절제술의 비교: 안전성 및 기능적 결과에 대한 단일기관 후향적 연구](https://pubmed.ncbi.nlm.nih.gov/43149926/)
 <small>Robot-assisted duodenum-preserving pancreatic head resection versus robot-assisted pylorus-preserving pancreaticoduodenectomy for benign and low-grade malignant tumors of the pancreatic head: a single-center retrospective cohort study on safety and functional outcomes</small>

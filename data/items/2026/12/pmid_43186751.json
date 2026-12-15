@@ -1,0 +1,63 @@
+{
+ "abstract": "Pancreatic cancer (PC) is one of the malignancies with the lowest survival rate, mainly due to its late detection, a hostile tumor environment, and the low efficacy of currently approved therapies. To address these limitations, nanotechnology has been explored to develop innovative drug delivery strategies for PC therapy. This review aims to provide an overview of existing lipid-based nanosystems for the treatment of PC, including liposomes, nanoemulsions, solid lipid nanoparticles, nanostructured lipid carriers, lipid-polymer hybrid nanoparticles, and ionizable lipid nanoparticles. These systems are generally characterized by their biodegradability, biocompatibility, drug protection ability, potential to encapsulate multiple drugs, and specific targeting to the affected tissue, thereby reducing side effects. Preclinical studies have shown promising results in the treatment of PC. However, clinical trials for these new formulations are still in their early stages, with liposomes being the primary focus of the scientific community. The challenging transition between the preclinical and clinical phases is associated with difficulties in replicating in vitro results and scaling up these nanosystems. Despite the significant progress made to date, further research and the standardization of regulations are still needed to make the approval process for lipid-based nanosystems more efficient. STATEMENT OF SIGNIFICANCE: Lipid-based nanosystems (LBNs) have emerged as promising biomaterial-based drug delivery platforms for pancreatic cancer (PC), one of the most lethal malignancies. This review features an up-to-date overview of LBNs, including liposomes, nanoemulsions, solid lipid nanoparticles, nanostructured lipid carriers, lipid-polymer hybrid nanoparticles and ionizable lipid nanoparticles, highlighting their structural properties, manufacturing methods, and therapeutic performance in PC. It also critically discusses the major translational challenges, such as stability, scalability, toxicity, and regulatory constraints. Therefore, this work offers a structured framework to guide future research and supports the development of next-generation LBNs for PC therapy.",
+ "authors": [
+  "Alves B",
+  "Correia M",
+  "Moço G",
+  "Veiga F",
+  "Vieira ACF",
+  "Paiva-Santos AC"
+ ],
+ "categories": [
+  "drug",
+  "treatment",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-15",
+ "history": [
+  {
+   "date": "2026-12-15",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43186751",
+ "importance": 0.67,
+ "key_points_ko": [
+  "췌장암은 늦은 발견과 열악한 종양 환경, 낮은 치료 효능으로 인해 생존율이 가장 낮은 악성종양 중 하나입니다.",
+  "지질 기반 나노시스템에는 리포솜(liposomes), 나노에멀션(nanoemulsions), 고형 지질 나노입자(solid lipid nanoparticles) 등이 포함됩니다.",
+  "전임상 연구에서 긍정적인 결과가 확인되었으나, 임상시험은 주로 리포솜을 중심으로 초기 단계에 머물러 있습니다.",
+  "실험실 결과를 임상으로 전환하는 과정에서 안정성, 대량 생산, 독성, 규제 등의 과제가 존재합니다."
+ ],
+ "last_updated": "2026-12-15",
+ "links": {
+  "doi": "10.1016/j.actbio.2026.12.032",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43186751"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-14",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Acta Biomater",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43186751/"
+ },
+ "summary_ko": "이 논문은 생존율이 낮은 췌장암(pancreatic cancer, PC) 치료를 개선하기 위한 지질 기반 나노시스템(lipid-based nanosystems, LBNs)의 최신 연구 동향을 다룬 리뷰 논문입니다. 지질 나노입자는 약물 전달 능력이 뛰어나며 부작용을 줄일 수 있는 잠재력을 가집니다. 전임상 연구에서는 유망한 결과가 확인되었으나, 임상시험은 아직 초기 단계이며 생산 규모 확대 및 규제 극복 등의 과제가 남아 있습니다. 추가적인 연구와 규제 표준화가 진행되어야 합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Lipid-based nanosystems for pancreatic cancer therapy: Recent advances and translational challenges",
+ "title_ko": "췌장암 치료를 위한 지질 기반 나노시스템: 최근 발전과 임상 적용의 과제",
+ "trial": null,
+ "type": "paper"
+}

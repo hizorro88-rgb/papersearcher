@@ -19,11 +19,12 @@ search:
 - 표적/기전: PARP inhibitor (gBRCA)
 - 개발사: AstraZeneca / Merck
 
-## 관련 임상시험 (7)
+## 관련 임상시험 (8)
 
 | 시험 | 단계 | 상태 | 국내 |
 |---|---|---|---|
 | [진행성 또는 전이성 고형암 환자를 대상으로 한 경구용 MOMA-313 단독 및 병용 요법의 1상 임상시험](../trials/NCT06545942.md) | 1상 | 진행 중(모집 종료) | - |
+| [국소 진행성 절제 불가능한 췌장암에서 방사선 치료 중 항암제 durvalumab과 olaparib의 안전성 평가](../trials/NCT05411094.md) | 1상 | 진행 중(모집 종료) | - |
 | [전이성 췌장암 환자를 대상으로 한 pembrolizumab과 olaparib 병용 요법 임상연구](../trials/NCT05093231.md) | 2상 | 진행 중(모집 종료) | - |
 | [수술 후 절제된 췌장암 및 BRCA1, BRCA2 또는 PALB2 변이 환자에서 올라파립(olaparib) 대 위약의 무작위…](../trials/NCT04858334.md) | 2상 | 모집 중 | - |
 | [전이성 췌장관선암에서 다제 저용량 항암화학요법 GAX-CI 후 olaparib 및 pembrolizumab 유지 치료](../trials/NCT04753879.md) | 2상 | 완료 | - |
@@ -31,8 +32,22 @@ search:
 | [진행성 고형암에서 DNA 손상, 신생혈관생성, PD-L1 억제제를 평가하는 연구](../trials/NCT03851614.md) | 2상 | 진행 중(모집 종료) | - |
 | [진행성 고형암 환자에서 cediranib과 olaparib 병용 요법에 대한 제2상 임상시험](../trials/NCT02498613.md) | 2상 | 진행 중(모집 종료) | - |
 
-## 타임라인 (3)
+## 타임라인 (4)
 
+<a id="pmid-43182937"></a>
+#### [철회된 논문: XYL-1과 olaparib의 SCD1/BRCA1 신호전달경로 억제를 통한 췌장암 성장 상승 억제](https://pubmed.ncbi.nlm.nih.gov/43182937/)
+<small>RETRACTED: Yang et al. XYL-1 and Olaparib Synergistically Inhibit the Growth of Pancreatic Cancer by Suppressing the SCD1/BRCA1 Signaling Pathway. Molecules 2026, 31, 2781</small>
+
+`논문` `전임상` `기초연구` `신약·치료제` · 2026-12-11 · PubMed · Molecules · 중요도 0.56
+
+Molecules 저널은 XYL-1과 olaparib(올라파립)의 췌장암 성장 억제 효과를 다룬 해당 논문을 철회했습니다. 철회 이유는 초록에 명시되지 않았습니다. 본 논문은 전임상 연구 결과였으나 철회 조치되었습니다.
+
+- Molecules 저널은 XYL-1과 olaparib(올라파립)의 췌장암 성장 억제에 관한 논문을 철회했습니다.
+- 구체적인 철회 사유는 초록에 명시되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43182937/) · [DOI](https://doi.org/10.3390/molecules31244567) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13865900/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43182937)</small>
+
+---
 <a id="pmid-43095475"></a>
 #### [췌장암 바이오마커 및 진단 도구에 관한 종합 종설](https://pubmed.ncbi.nlm.nih.gov/43095475/)
 <small>Pancreatic cancer biomarkers and diagnostic tools (Review)</small>

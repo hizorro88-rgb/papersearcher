@@ -1,0 +1,119 @@
+{
+ "abstract": "This is a Phase 1 multicenter, multi-regional, open-label, first-in-human study of IBI3001 in participants with unresectable, locally advanced or metastatic solid tumors. The purpose of this study is to identify the Maximum Tolerated Dose (MTD) or the Recommended Phase 2 Dose (RP2D) of IBI3001, and to evaluate the preliminary anti-tumor activity of IBI3001.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "drug",
+  "surgery",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "phase1",
+ "first_seen": "2026-12-15",
+ "history": [
+  {
+   "date": "2026-12-15",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT06349408",
+ "importance": 0.84,
+ "key_points_ko": [
+  "임상시험 단계: 제1상(PHASE1)",
+  "목표 인원: 166명",
+  "대상 질환: 췌장암을 포함한 진행성 고형암"
+ ],
+ "last_updated": "2026-12-15",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT06349408"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:PHASE1"
+ ],
+ "published_at": "2024-04-05",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Fortvita Biologics (USA)Inc.",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT06349408"
+ },
+ "summary_ko": "본 연구는 수술이 불가능한 국소 진행성 또는 전이성 고형암 환자를 대상으로 신약 IBI3001을 평가하는 제1상 다기관 공개 임상시험입니다. 대상 질환에는 췌장암(췌관선암, PDAC)이 포함됩니다. 이 연구의 목적은 IBI3001의 최대내반용량(MTD) 또는 제2상 권장용량(RP2D)을 확인하고 초기 항종양 활성을 평가하는 것입니다. 목표 참여 인원은 166명입니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "IBI3001 in Participants With Unresectable, Locally Advanced or Metastatic Solid Tumors",
+ "title_ko": "수술 불가 국소 진행성 또는 전이성 고형암 환자를 대상으로 하는 IBI3001 제1상 임상시험",
+ "trial": {
+  "conditions": [
+   "Head and Neck Squamous Cell Carcinoma (HNSCC)",
+   "Esophageal Squamous Cell Carcinoma (ESCC)",
+   "Pancreatic Ductal Adenocarcinoma (PDAC)",
+   "Non-Small Cell Lung Cancer NSCLC",
+   "Small Cell Lung Cancer ( SCLC )"
+  ],
+  "contacts": [
+   {
+    "email": "ct.govNotifications@fortvitabio.com",
+    "name": "Fortvita Biologics CT.gov Call Center",
+    "phone": "650-370-0985"
+   }
+  ],
+  "eligibility_ko": "선정 기준:\n- 만 18세 이상의 남성 또는 여성\n- 동부암연구협력그룹(ECOG) 수행능력 상태(PS) 0 또는 1\n- 예상 기대여명이 12주 이상인 환자\n- 적절한 골수 및 장기 기능을 가진 환자\n- 용량 증량 단계에서는 RECIST v1.1에 따른 최소 1개의 평가 가능한 병변, 용량 확장 단계에서는 1개의 측정 가능한 병변 보유\n- 표준 치료에 불응성 또는 불내성이거나, 가용한 표준 치료가 없는 수술 불가 국소 진행성 또는 전이성 고형암\n\n제외 기준:\n- 톱토아이소머라제 I 저해제인 Exatecan 유도체 항체-약물 복합체(ADC) 치료에 진행성 혹은 불응성이거나 불내성인 경우\n- 임상시험 중 다른 항종양 치료를 받을 계획이 있는 경우\n- 유문 폐쇄 및/또는 지속적이고 재발하는 구토\n- 임상시험용 의약품 투여 전 6개월 이내의 위장관 천공 및/또는 누공 병력\n- 증상이 있는 중추신경계(CNS) 전이 병력",
+  "eligibility_text": "Key Inclusion Criteria:\n\n1. Male or female participants ≥ 18 years old;\n2. Has an Eastern Cooperative Oncology Group (ECOG) performance status (PS) of 0 or 1;\n3. Has an anticipated life expectancy of ≥ 12 weeks;\n4. Adequate bone marrow and organ function:\n5. At least 1 evaluable lesion according to Response Evaluation Criteria in Solid Tumors (RECIST) Version 1.1. for dose escalation , and 1 measurable lesion for dose expansion.\n6. Has a documented (histologically- or cytologically-proven), unresectable, locally advanced or metastatic solid tumor that is refractory to or intolerable with standard treatment, or for which no standard treatment is available; participants who refuse standard therapy, or are able to suspend standard therapy without major risks.\n\nKey Exclusion Criteria:\n\n1. Progressed or refractory to an ADC that consists of an Exatecan derivative that is a topoisomerase I inhibitor or intolerable with an ADC that consists of Exatecan;\n2. Plan to receive other antitumor therapy during the study excluding palliative radiotherapy for the purpose of symptom (like pain) relief that must also not have an impact on tumor assessment throughout the study;\n3. Pyloric obstruction and/or persistent recurrent vomiting (≥ 3 times in 24 hours);\n4. Gastrointestinal perforation and/or fistula within 6 months prior to first administration of the study drug, and not recovered after surgical treatment;\n5. Known symptomatic central nervous system (CNS) metastases.\n6. History of pneumonia requiring corticosteroids therapy, or history of clinically significant lung diseases; Uncontrolled diseases;\n7. History of endotracheal or gastrointestinal stent implantation;\n8. Ascites, pleural effusion, or pericardial effusion with symptoms and requiring intervention;\n9. Esophageal or gastric varices requiring immediate intervention;\n10. Not eligible to participate in this study at the discretion of the investigator;\n11. Do not have adequate treatment washout period before study drug administration. -",
+  "enrollment": 166,
+  "has_results": false,
+  "interventions": [
+   "IBI3001"
+  ],
+  "last_update_posted": "2026-12-14",
+  "location_countries": [
+   "Australia",
+   "China",
+   "United States"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [],
+   "ecog_max": 1,
+   "key_exclusions_ko": [
+    "증상이 있는 중추신경계(CNS) 전이",
+    "임상시험 중 다른 항종양 치료를 받을 계획이 있는 경우",
+    "위장관 천공 및/또는 누공 병력",
+    "유문 폐쇄 및/또는 지속적인 구토"
+   ],
+   "max_prior_lines": null,
+   "measurable_required": true,
+   "min_prior_lines": 1,
+   "notes_ko": "표준 치료에 불응하거나 가용한 표준 치료가 없는 수술 불가 국소 진행성 또는 전이성 고형암 환자",
+   "prior_excluded": [],
+   "prior_required": [],
+   "setting": [
+    "metastatic",
+    "locally_advanced"
+   ],
+   "source": "llm"
+  },
+  "max_age": null,
+  "min_age": "18 Years",
+  "n_locations": 27,
+  "nct_id": "NCT06349408",
+  "phase": "PHASE1",
+  "primary_completion_date": "2027-12-31",
+  "sex": "ALL",
+  "sponsor": "Fortvita Biologics (USA)Inc.",
+  "start_date": "2025-01-10",
+  "status": "RECRUITING",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

@@ -1,31 +1,6 @@
 {
  "runs": [
   {
-   "date": "2026-10-15",
-   "llm": {
-    "attempted": 67,
-    "cache_read_tokens": 0,
-    "errors": [
-     "nct:NCT04931394: ReadTimeout: The read operation timed out",
-     "nct:NCT06330441: ReadTimeout: The read operation timed out"
-    ],
-    "failed": 2,
-    "input_tokens": 146394,
-    "model": "gemini-3.5-flash-lite",
-    "models_used": {
-     "gemini-3.5-flash-lite": 39,
-     "gemini-3.7-flash": 12,
-     "gemini-3.8-flash": 14
-    },
-    "output_tokens": 52932,
-    "provider": "gemini",
-    "succeeded": 65
-   },
-   "new": 22,
-   "total": 601,
-   "updated": 2
-  },
-  {
    "date": "2026-10-16",
    "llm": {
     "attempted": 99,
@@ -1586,24 +1561,82 @@
    "new": 11,
    "total": 1833,
    "updated": 0
+  },
+  {
+   "date": "2026-12-15",
+   "llm": {
+    "attempted": 55,
+    "cache_read_tokens": 0,
+    "errors": [
+     "pmid:43182142: ReadTimeout: The read operation timed out",
+     "pmid:43188849: RuntimeError: gemini-3.8-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later / gemini-3.",
+     "nct:NCT04851119: ReadTimeout: The read operation timed out",
+     "pmid:43187745: ReadTimeout: The read operation timed out",
+     "pmid:43186077: ReadTimeout: The read operation timed out",
+     "nct:NCT05141643: RuntimeError: gemini-3.5-flash-lite: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later / gemi",
+     "nct:NCT04503265: ReadTimeout: The read operation timed out",
+     "pmid:43182399: RuntimeError: gemini-3.5-flash-lite: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later / gemi",
+     "pmid:43186768: RuntimeError: gemini-3.5-flash-lite: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
+     "pmid:43186725: RuntimeError: gemini-3.5-flash-lite: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
+     "doi:10.64898/2026.12.11.773177: RuntimeError: gemini-3.5-flash-lite: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
+     "pmid:43182052: RuntimeError: gemini-3.5-flash-lite: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
+     "nct:NCT06184867: RuntimeError: gemini-3.5-flash-lite: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
+     "pmid:43189059: RuntimeError: gemini-3.5-flash-lite: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
+     "nct:NCT04820179: RuntimeError: gemini-3.5-flash-lite: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
+     "nct:NCT05077800: RuntimeError: gemini-3.5-flash-lite: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
+     "pmid:43180345: RuntimeError: 사용 가능한 Gemini 모델 없음: gemini-3.8-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.7-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.6-flash=연속",
+     "nct:NCT04222413: RuntimeError: 사용 가능한 Gemini 모델 없음: gemini-3.8-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.7-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.6-flash=연속",
+     "nct:NCT06743386: RuntimeError: 사용 가능한 Gemini 모델 없음: gemini-3.8-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.7-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.6-flash=연속",
+     "nct:NCT06645808: RuntimeError: 사용 가능한 Gemini 모델 없음: gemini-3.8-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.7-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.6-flash=연속",
+     "pmid:43178352: RuntimeError: 사용 가능한 Gemini 모델 없음: gemini-3.8-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.7-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.6-flash=연속",
+     "pmid:43180655: RuntimeError: 사용 가능한 Gemini 모델 없음: gemini-3.8-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.7-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.6-flash=연속",
+     "pmid:43181096: RuntimeError: 사용 가능한 Gemini 모델 없음: gemini-3.8-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.7-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.6-flash=연속",
+     "pmid:43178808: RuntimeError: 사용 가능한 Gemini 모델 없음: gemini-3.8-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.7-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.6-flash=연속",
+     "pmid:43178967: RuntimeError: 사용 가능한 Gemini 모델 없음: gemini-3.8-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.7-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.6-flash=연속",
+     "nct:NCT07963059: RuntimeError: 사용 가능한 Gemini 모델 없음: gemini-3.8-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.7-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.6-flash=연속",
+     "nct:NCT07805954: RuntimeError: 사용 가능한 Gemini 모델 없음: gemini-3.8-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.7-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.6-flash=연속",
+     "nct:NCT06203821: RuntimeError: 사용 가능한 Gemini 모델 없음: gemini-3.8-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.7-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.6-flash=연속",
+     "nct:NCT04858334: RuntimeError: 사용 가능한 Gemini 모델 없음: gemini-3.8-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.7-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.6-flash=연속",
+     "nct:NCT07619521: RuntimeError: 사용 가능한 Gemini 모델 없음: gemini-3.8-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.7-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.6-flash=연속",
+     "nct:NCT04924075: RuntimeError: 사용 가능한 Gemini 모델 없음: gemini-3.8-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.7-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.6-flash=연속",
+     "nct:NCT06423326: RuntimeError: 사용 가능한 Gemini 모델 없음: gemini-3.8-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.7-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.6-flash=연속",
+     "nct:NCT07163273: RuntimeError: 사용 가능한 Gemini 모델 없음: gemini-3.8-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.7-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.6-flash=연속",
+     "nct:NCT07629960: RuntimeError: 사용 가능한 Gemini 모델 없음: gemini-3.8-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.7-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.6-flash=연속",
+     "nct:NCT07859085: RuntimeError: 사용 가능한 Gemini 모델 없음: gemini-3.8-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.7-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.6-flash=연속",
+     "nct:NCT01174121: RuntimeError: 사용 가능한 Gemini 모델 없음: gemini-3.8-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.7-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.6-flash=연속",
+     "nct:NCT05239143: RuntimeError: 사용 가능한 Gemini 모델 없음: gemini-3.8-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.7-flash=일일 한도 소진: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Yo | gemini-3.6-flash=연속"
+    ],
+    "failed": 37,
+    "input_tokens": 31583,
+    "model": "gemini-3.5-flash-lite",
+    "models_used": {
+     "gemini-3.5-flash-lite": 18
+    },
+    "output_tokens": 11199,
+    "provider": "gemini",
+    "succeeded": 18
+   },
+   "new": 30,
+   "total": 1863,
+   "updated": 2
   }
  ],
  "sources": {
   "clinicaltrials": {
-   "at": "2026-12-14T09:15:51+00:00",
-   "count": 11,
+   "at": "2026-12-15T15:10:51+00:00",
+   "count": 26,
    "error": null,
    "ok": true
   },
   "europepmc": {
-   "at": "2026-12-14T09:16:10+00:00",
-   "count": 1,
+   "at": "2026-12-15T15:11:34+00:00",
+   "count": 3,
    "error": null,
    "ok": true
   },
   "pubmed": {
-   "at": "2026-12-14T09:15:51+00:00",
-   "count": 51,
+   "at": "2026-12-15T15:10:50+00:00",
+   "count": 50,
    "error": null,
    "ok": true
   }

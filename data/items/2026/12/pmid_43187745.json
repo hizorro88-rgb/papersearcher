@@ -1,0 +1,61 @@
+{
+ "abstract": "Tissue factor (TF) is overexpressed in solid tumors, including pancreatic ductal adenocarcinoma (PDAC), and is a potential target for antibody-drug conjugate (ADC) therapy. We conducted a first-in-human, open-label phase Ia/b trial of MRG004A, a humanized TF-ADC conjugated to monomethyl auristatin E using site-specific technology in advanced solid tumors, with dose expansion in PDAC. The primary endpoints were safety and tolerability, and determination of the maximum tolerated dose and recommended phase 2 dose; secondary endpoints included pharmacokinetics, immunogenicity and antitumor activity assessed using the objective response rate, disease control rate, duration of response and progression-free survival. Overall, 161 patients received MRG004A, including 89 with PDAC treated at 2.0 or 2.4 mg kg-1 every 3 weeks. Grade 3 or higher treatment-related adverse events occurred in 37.9% of patients, with most ocular and cutaneous events being low grade and manageable. Safety, pharmacokinetic and efficacy analyses supported 2.0 mg kg-1 as the recommended phase 2 dose. In an exploratory second-line subgroup treated at this dose (n = 10), the confirmed objective response rate was 20.0% (95% confidence interval 2.5-55.6), with median progression-free and overall survival of 5.8 and 13.2 months, respectively. These preliminary findings support further evaluation of TF-ADC therapy in PDAC and other solid tumors. ClinicalTrials.gov identifier: NCT04843709.",
+ "authors": [
+  "Yu X",
+  "Zhang J",
+  "Shi S",
+  "Shan J",
+  "Wu X",
+  "Liu R",
+  "Liu Z",
+  "Gao S"
+ ],
+ "categories": [
+  "drug",
+  "trial",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "phase2",
+ "first_seen": "2026-12-15",
+ "history": [
+  {
+   "date": "2026-12-15",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43187745",
+ "importance": 0.86,
+ "key_points_ko": [],
+ "last_updated": "2026-12-15",
+ "links": {
+  "doi": "10.1038/s43018-026-01281-5",
+  "nct": [
+   "NCT04843709"
+  ],
+  "pmcid": null,
+  "pmid": "43187745"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-14",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Nat Cancer",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43187745/"
+ },
+ "summary_ko": "Tissue factor (TF) is overexpressed in solid tumors, including pancreatic ductal adenocarcinoma (PDAC), and is a potential target for antibody-drug conjugate (ADC) therapy. We conducted a first-in-human, open-label phase Ia/b trial of MRG004A, a humanized TF-ADC conjugated to monomethyl auristatin E using site-specific technology in advanced solid tumors, with dose expansion in PDAC.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "MRG004A, an antibody-drug conjugate targeting tissue factor, in advanced solid tumors and pancreatic cancer: safety, pharmacokinetics and antitumor activity of a phase Ia/b study",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

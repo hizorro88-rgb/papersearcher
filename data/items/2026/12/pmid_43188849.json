@@ -1,0 +1,59 @@
+{
+ "abstract": "BACKGROUND: Pancreatic ductal adenocarcinoma (PDAC) is associated with severe symptom burden, psychological distress, and impaired quality of life. We evaluated the preliminary efficacy of PAL-CHW-PDAC-a novel community health worker (CHW)-delivered, digitally enhanced intervention integrating proactive symptom tracking, care navigation, and disease education.\nMETHODS: In this single-center pilot randomized controlled trial (9/2025-5/2026), newly diagnosed patients with PDAC (within 2 weeks of diagnosis) and their family caregivers (FCGs) were randomized 1:1 to PAL-CHW-PDAC (six CHW visits over 12 weeks) or an attention control arm (standard education and scheduled check-ins). The primary outcome was 12-week physical symptom burden measured by the NCCN/FACT Hepatobiliary-Pancreatic Symptom Index. Secondary outcomes included quality of life, distress (NCCN Distress Thermometer), caregiver outcomes, and health care utilization.\nRESULTS: Sixty patients and 59 FCGs were randomized (intervention: 30 dyads; control: 30 patients, 29 FCGs). At 12 weeks, mean NCCN/FACT Hepatobiliary-Pancreatic Symptom Index-18 scores improved by 4.99 points with intervention versus a 0.80-point decline in controls (adjusted mean difference, 5.79; 95% CI, -0.65 to 12.21; d = 0.45; P = .08). Mean NCCN Distress Thermometer scores decreased by 2.90 points with intervention versus a 0.40-point decrease in controls (adjusted mean difference, -2.50; 95% CI, -3.62 to -1.37; d = 0.86; P < .001). Caregiver preparedness improved significantly (d = 0.94; P < .001), and intervention patients had higher advance care planning completion (86% vs 31%; P < .001).\nCONCLUSIONS: PAL-CHW-PDAC demonstrated feasibility and a trend toward improved symptom burden, reductions in patient distress, improved caregiver preparedness, and increased supportive care engagement. CHWs represent a scalable workforce to bridge specialized palliative care gaps in high-acuity gastrointestinal oncology.",
+ "authors": [
+  "Thiruvengadam NR",
+  "Celestin M",
+  "Bahmani A",
+  "Stern J",
+  "Rivas L",
+  "Matangi N",
+  "Azizadeh M",
+  "Orosa M"
+ ],
+ "categories": [
+  "supportive",
+  "trial",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "rct",
+ "first_seen": "2026-12-15",
+ "history": [
+  {
+   "date": "2026-12-15",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43188849",
+ "importance": 0.9,
+ "key_points_ko": [],
+ "last_updated": "2026-12-15",
+ "links": {
+  "doi": "10.1002/cncr.70717",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43188849"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-15",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43188849/"
+ },
+ "summary_ko": "BACKGROUND: Pancreatic ductal adenocarcinoma (PDAC) is associated with severe symptom burden, psychological distress, and impaired quality of life. We evaluated the preliminary efficacy of PAL-CHW-PDAC-a novel community health worker (CHW)-delivered, digitally enhanced intervention integrating proactive symptom tracking, care navigation, and disease education.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "A randomized controlled trial to evaluate the preliminary efficacy of PAL-CHW-PDAC, a digitally enhanced CHW-led intervention to facilitate stepped palliative care in patients with pancreatic cancer",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

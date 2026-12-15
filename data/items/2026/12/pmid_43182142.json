@@ -1,0 +1,60 @@
+{
+ "abstract": "BACKGROUNDS/AIMS: This study aimed to evaluate the diagnostic accuracy of fluorodeoxyglucose-positron emission tomography/computed tomography (FDG-PET/CT) for determining regional lymph node status in patients with head of pancreas ductal adenocarcinoma (HOP-PDAC), with histology as the reference standard.\nMETHODS: In compliance with the STROCSS guideline, a retrospective cohort study was conducted at a tertiary Hepato-Pancreato-Biliary centre. All consecutive adult patients with HOP-PDAC who underwent pancreaticoduodenectomy with a preoperative FDG-PET/CT scan between October 2016 and January 2026 were identified from a prospectively maintained database and included. Diagnostic performance measures, including sensitivity, specificity, positive predictive value (PPV), negative predictive value (NPV), accuracy, area under the curve (AUC), and Cohen's kappa, were calculated against histological nodal status. Subgroup analyses were performed for patients with and without neoadjuvant chemotherapy.\nRESULTS: A total of 143 patients met the eligibility criteria. Preoperative FDG-PET/CT performed poorly in detecting positive regional lymph nodes, with a sensitivity of 10.20% (95% confidence interval [CI] 5.00-17.97), specificity of 91.11% (95% CI 78.78-97.56), PPV of 71.43% (95% CI 45.31-88.30), NPV of 31.78% (95% CI 29.38-34.28), accuracy of 35.66% (95% CI 27.84-44.10), and AUC of 0.51 (95% CI 0.42-0.59). Agreement with histology was minimal (kappa 0.009, 95% CI -0.059 to 0.077). Diagnostic performance remained poor in patients both with and without neoadjuvant chemotherapy.\nCONCLUSIONS: FDG-PET/CT demonstrated poor diagnostic performance for detecting regional lymph node metastases in patients with HOP-PDAC. Therefore, the extent of lymphadenectomy should not be determined on the basis of preoperative FDG-PET/CT findings alone.",
+ "authors": [
+  "Hajibandeh S",
+  "Ahari D",
+  "To E",
+  "Barnes A",
+  "Ali R",
+  "Hajibandeh S",
+  "Satyadas T"
+ ],
+ "categories": [
+  "diagnosis",
+  "surgery",
+  "treatment"
+ ],
+ "entities": [
+  "whipple"
+ ],
+ "evidence": "guideline",
+ "first_seen": "2026-12-15",
+ "history": [
+  {
+   "date": "2026-12-15",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43182142",
+ "importance": 0.95,
+ "key_points_ko": [],
+ "last_updated": "2026-12-15",
+ "links": {
+  "doi": "10.14701/ahbps.26-232",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43182142"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-14",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Ann Hepatobiliary Pancreat Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43182142/"
+ },
+ "summary_ko": "BACKGROUNDS/AIMS: This study aimed to evaluate the diagnostic accuracy of fluorodeoxyglucose-positron emission tomography/computed tomography (FDG-PET/CT) for determining regional lymph node status in patients with head of pancreas ductal adenocarcinoma (HOP-PDAC), with histology as the reference standard. METHODS: In compliance with the STROCSS guideline, a retrospective cohort study was conducted at a tertiary Hepato-Pancreato-Biliary centre.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Diagnostic accuracy of fluorodeoxyglucose-positron emission tomography/computed tomography for regional lymph node metastases in pancreatic head ductal adenocarcinoma: A retrospective cohort study",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

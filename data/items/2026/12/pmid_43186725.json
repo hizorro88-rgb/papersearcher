@@ -1,0 +1,57 @@
+{
+ "abstract": "We investigated the significance of tumor epithelial components in pancreatic ductal adenocarcinoma (PDAC) and the genetic implications from histopathology whole slide image analysis. PDAC is characterized by its dense stroma, which often hampers effective treatment delivery. We developed a deep learning-based tumor segmentation model to automatically distinguish tumor components from stroma on whole slide images. We defined tumor percentage as the ratio of tumor area to the tumor bed where the tumor bed is manually annotated by a pathologist. Using 455 treatment-naïve primary PDAC resection cases from the MSK-IMPACT clinical sequencing cohort, we examined genetic and clinical information from cases with PDAC. PDAC cases were categorized as \"non-scirrhous\" (tumor percentage ≥ 40%) or \"scirrhous\" (tumor percentage < 40%), resulting in 48 non-scirrhous and 407 scirrhous tumors. The scirrhous group displayed heterogeneous mutational profiles, in contrast to the higher tumor mutational burden observed in the non-scirrhous group. Specific genetic alterations, like CDKN2A and CDKN2B deletions, correlated with higher tumor percentages. Mutations in BRCA2, PREX2, CARD11, and RAD50 were more frequent in the non-scirrhous group. Clinicopathological analysis revealed that non-scirrhous PDAC cases had a higher risk of poor differentiation, squamous differentiation, lymphovascular invasion, and lymph node metastases, indicating a worse prognosis. Tumor percentage emerged as an independent prognostic factor in multivariate Cox proportional hazards analysis, in addition to male sex and tumor size. This study underscores the potential of deep learning-based models to enhance our understanding of cancer biology. Collectively the data suggest that tumor cellularity should be considered when evaluating stromal-targeting strategies. These findings hold promise for the development of personalized treatment strategies for PDAC, considering its stromal component.",
+ "authors": [
+  "Umeda S",
+  "Hayashi A",
+  "Tezcan N",
+  "Truong Nguyen HC",
+  "Vanderbilt C",
+  "Erakky A",
+  "Park W",
+  "Varghese A"
+ ],
+ "categories": [
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-15",
+ "history": [
+  {
+   "date": "2026-12-15",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43186725",
+ "importance": 0.7,
+ "key_points_ko": [],
+ "last_updated": "2026-12-15",
+ "links": {
+  "doi": "10.1016/j.modpat.2026.101133",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43186725"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-14",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Mod Pathol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43186725/"
+ },
+ "summary_ko": "We investigated the significance of tumor epithelial components in pancreatic ductal adenocarcinoma (PDAC) and the genetic implications from histopathology whole slide image analysis. PDAC is characterized by its dense stroma, which often hampers effective treatment delivery.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Genomic Profiling of Treatment Naïve Pancreatic Ductal Adenocarcinoma by Deep Learning-based Whole Slide Image Segmentation",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

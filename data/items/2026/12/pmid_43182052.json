@@ -1,0 +1,57 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is characterized by a dense, poorly conductive stroma that compromises the efficacy of pulsed field ablation (PFA) and sustains immune evasion, resulting in a high rate of local recurrence. To address these challenges, we engineer an electro-triggered hydrogel APC‑CUR @eiGel, in which calcium ions serve as structural crosslinkers and curcumin is co‑encapsulated as an efflux pump inhibitor. Upon PFA, the electric field simultaneously permeabilizes tumor cell membranes and disrupts hydrogel coordination bonds, releasing Ca2+ directly at the nascen nanopores while curcumin pharmacologically blocks ATP-dependent calcium extrusion. This \"gate-lock\" action converts transient ionic influx into sustained mitochondrial calcium overload, a reactive oxygen species (ROS) burst, and gasdermin E (GSDME)-dependent pyroptosis, as evidenced by nuclear envelope vesiculation and robust release of damage-associated molecular patterns (DAMPs). The combination therapy induces marked tumor regression, increases CD4+ and CD8+ T-cell infiltration, and generates splenic effector memory T cells, thereby establishing durable systemic immunity. This synchronized physical‑immune strategy transforms PFA into a biologically amplified, immunogenic intervention and offers a translatable platform for desmoplastic solid tumors.",
+ "authors": [
+  "Xu F",
+  "Zhang C",
+  "Lou W",
+  "Ma W",
+  "Liu H",
+  "Xu L",
+  "Xie L",
+  "Jiang T"
+ ],
+ "categories": [
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-15",
+ "history": [
+  {
+   "date": "2026-12-15",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43182052",
+ "importance": 0.64,
+ "key_points_ko": [],
+ "last_updated": "2026-12-15",
+ "links": {
+  "doi": "10.1002/advs.79263",
+  "nct": [],
+  "pmcid": "PMC13864946",
+  "pmid": "43182052"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-13",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Adv Sci (Weinh)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43182052/"
+ },
+ "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) is characterized by a dense, poorly conductive stroma that compromises the efficacy of pulsed field ablation (PFA) and sustains immune evasion, resulting in a high rate of local recurrence. To address these challenges, we engineer an electro-triggered hydrogel APC‑CUR @eiGel, in which calcium ions serve as structural crosslinkers and curcumin is co‑encapsulated as an efflux pump inhibitor.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "An Electro-Immune Hydrogel Drives Calcium-Overload Pyroptosis to Potentiate Pulsed Field Ablation in Pancreatic Cancer",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

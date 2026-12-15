@@ -73,7 +73,7 @@ search:
 | [절제 가능 및 경계성 절제 가능 췌장암 환자를 위한 수술 전 선행치료 삼중 요법(PREOPANC-5)](../trials/NCT06384560.md) | 1상/2상 | 모집 중 | - |
 | [경계선 수술 가능 췌장암 환자를 대상으로 한 NALIRIFOX 단독 대비 정위 체부 방사선 치료 후 NALIRIFOX 비교…](../trials/NCT06259058.md) | 1상/2상 | 모집 예정 | - |
 | [CA19-9이 상승한 진행성 췌장암 환자에 대한 방사선치료 임상시험](../trials/NCT06250972.md) | 3상 | 모집 중 | - |
-| [수술 가능한 췌장암 환자에서 수술 전후 NP137과 FOLFIRINOX 병용요법 연구](../trials/NCT06203821.md) | 1상 | 모집 예정 | - |
+| [수술 가능한 췌장암 환자에서 수술 전후 NP137과 FOLFIRINOX 병용요법 연구](../trials/NCT06203821.md) | 1상 | 철회 | - |
 | [진행성 췌장암 환자에서 Trilaciclib와 mFOLFIRINOX 병용 치료에 관한 연구](../trials/NCT06151262.md) | 2상 | 모집 중 | - |
 | [PLATINUM 임상시험: BRCA1/2 또는 PALB2 변이 전이성 췌장암의 2차 치료를 위한 항암화학요법 최적화](../trials/NCT06115499.md) | 2상/3상 | 진행 중(모집 종료) | - |
 | [진행성 췌장암 환자에서 OT-101과 mFOLFIRINOX 병용요법을 평가하는 임상시험](../trials/NCT06079346.md) | 2상/3상 | 모집 중 | - |
@@ -106,8 +106,23 @@ search:
 | [진행성 췌장선암 치료에서 항암화학요법과 비가역적 전기천공법(IRE)](../trials/NCT03484299.md) | 1상 | 모집 중 | - |
 | [경계성 절제 가능 췌장암 환자에서 방사선치료와 병용한 수술 전 선행치료로서 CAN-2409의 2상 임상시험](../trials/NCT02446093.md) | 2상 | 완료 | - |
 
-## 타임라인 (33)
+## 타임라인 (34)
 
+<a id="pmid-43181930"></a>
+#### [췌장암 치료를 위한 효율적인 간질 반응 억제 전략으로서 세포 외 HSP90α 표적화의 전임상 평가](https://pubmed.ncbi.nlm.nih.gov/43181930/)
+<small>Preclinical evaluation of targeting extracellular HSP90α as an efficient anti-desmoplasia strategy for pancreatic adenocarcinoma therapy</small>
+
+`논문` `전임상` `기초연구` `신약·치료제` `치료 전반` · 2026-12-13 · PubMed · Biomark Res · 중요도 0.64
+
+본 연구는 췌장관선암(PDAC)에서 과발현되는 세포 외 단백질인 eHSP90α가 간질 세포 활성화와 세포 외 기질 형성을 촉진하는 역할을 규명했습니다. 연구진은 마우스 모델에서 중화 항체인 HH01을 이용해 eHSP90α를 표적화함으로써 섬유화(간질 반응)를 줄이고 종양 면역을 재조형하며 생존기간을 연장하는 효과를 확인했습니다. 또한, HH01 단독 요법이 gemcitabine(젬시타빈), FOLFIRINOX(폴피리녹스), 면역관문억제제 단독 요법보다 우수한 효능을 보였으며, HH01과 gemcitabine 병용 시 치료 효과가 향상되었습니다.
+
+- 세포 외 HSP90α(eHSP90α)는 간질 세포의 활성화와 세포 외 기질 형성을 유도하는 중심 조절자입니다.
+- 중화 항체 HH01은 여러 췌장암 마우스 모델에서 종양 진행을 억제하고 생존기간을 유의하게 연장했습니다.
+- HH01 단독 치료는 gemcitabine, FOLFIRINOX, anti-PD-1 단독 요법보다 더 큰 항종양 효과를 보였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43181930/) · [DOI](https://doi.org/10.1186/s40364-026-01054-3) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13866145/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43181930)</small>
+
+---
 <a id="pmid-43180655"></a>
 #### [A bibliometric analysis of pancreatic cancer radiotherapy research: Mapping the scientific landscape from 2004 to 2024](https://pubmed.ncbi.nlm.nih.gov/43180655/)
 `논문` `기타` `치료 전반` `수술` · 2026-12-12 · PubMed · Precis Radiat Oncol · 중요도 0.70

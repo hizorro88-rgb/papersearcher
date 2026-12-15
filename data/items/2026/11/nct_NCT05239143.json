@@ -24,7 +24,7 @@
   "대상 질환에는 췌장암이 포함됩니다.",
   "구체적인 유효성 및 생존율 결과는 초록에 명시되지 않았습니다."
  ],
- "last_updated": "2026-11-27",
+ "last_updated": "2026-12-15",
  "links": {
   "doi": null,
   "nct": [
@@ -47,8 +47,8 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT05239143"
  },
- "summary_ko": "이 연구는 진행성 또는 전이성 상피세포 유래 고형암 성인 환자를 대상으로 동종유래(allogeneic) 키메라 항원 수용체 T세포(CAR-T) 치료제인 P-MUC1C-ALLO1의 안전성과 내독성을 평가하고 권장 2상 용량(RP2D)을 찾기 위한 1상 오픈라벨 임상시험입니다. 췌장암을 포함한 다양한 고형암 환자들을 대상으로 단일 및 다중 용량 투여를 진행합니다. 초록에 명시된 구체적인 환자 수나 생존율, 반응률 등의 결과는 초록에 명시되지 않았습니다.",
- "summary_source": "llm",
+ "summary_ko": "A Phase 1, open label, dose escalation and expanded cohort study of P-MUC1C-ALLO1 in adult subjects with advanced or metastatic epithelial derived solid tumors, including but not limited to the tumor types listed below. This is an open label, multi-center Phase 1 study that will follow a 3 + 3 design of dose-escalating cohorts of single and multiple doses of P-MUC1C-ALLO1 to determine a Recommended Phase 2 Dose (RP2D).",
+ "summary_source": "excerpt",
  "tags": [],
  "title": "P-MUC1C-ALLO1 Allogeneic CAR-T Cells in the Treatment of Subjects With Advanced or Metastatic Solid Tumors",
  "title_ko": "진행성 또는 전이성 고형암 환자를 위한 동종유래 P-MUC1C-ALLO1 CAR-T 세포 치료제 1상 임상시험",
@@ -73,7 +73,7 @@
    "P-MUC1C-ALLO1 CAR-T cells",
    "Rimiducid"
   ],
-  "last_update_posted": "2026-11-24",
+  "last_update_posted": "2026-12-14",
   "location_countries": [
    "United States"
   ],
@@ -82,23 +82,18 @@
    "biomarkers_excluded": [],
    "biomarkers_required": [],
    "ecog_max": 1,
-   "key_exclusions_ko": [
-    "임신 또는 수유 중",
-    "활동성 제2의 악성肿瘤",
-    "활동성 중추신경계(CNS) 전이 또는 증상이 있는 CNS 침범",
-    "활동성 전신 감염"
-   ],
+   "key_exclusions_ko": [],
    "max_prior_lines": null,
    "measurable_required": true,
    "min_prior_lines": 1,
-   "notes_ko": "이전 치료 후 진행되었거나 기존 치료 옵션을 사용할 수 없는 진행성 또는 전이성 고형암 환자",
+   "notes_ko": "",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [
     "metastatic",
     "locally_advanced"
    ],
-   "source": "llm"
+   "source": "rules"
   },
   "max_age": null,
   "min_age": "18 Years",

@@ -1,0 +1,55 @@
+{
+ "abstract": "Pancreatic cancer has a poor prognosis and no validated screening biomarker. Salivary and fecal microbiome signatures have been proposed as non-invasive alternatives, but reported associations vary across studies, and taxon- and sample-level cross-technology concordance remains unquantified in pancreatic cancer. We reprocessed public 16S and shotgun metagenomic datasets comparing pancreatic cancer patients with non-cancer controls across eleven studies, assessing cross-cohort generalization, cross-technology replication, and same-sample concordance. Here, we show that cross-cohort classification generalizes better for feces than saliva in both technologies, including within patients sampled at both sites; that Faecalibacterium depletion (all eight fecal cohort-technology datasets) and Streptococcus/Veillonella enrichment (seven of eight) are directionally consistent; and that 16S and shotgun profiles of the same specimen agree strongly. From an identical training set, crossing a sequencing technology cost about a third as much classification performance as crossing a cohort, so cohort-level validation matters more than the choice of technology.",
+ "authors": [
+  "Podsiadło K",
+  "Kaczmarczyk M",
+  "Cembrowska-Lech D",
+  "Skonieczna-Żydecka K",
+  "Marlicz W",
+  "Łoniewski I."
+ ],
+ "categories": [
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-15",
+ "history": [
+  {
+   "date": "2026-12-15",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.64898/2026.12.11.773177",
+ "importance": 0.66,
+ "key_points_ko": [],
+ "last_updated": "2026-12-15",
+ "links": {
+  "doi": "10.64898/2026.12.11.773177",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-14",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "bioRxiv",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1392424"
+ },
+ "summary_ko": "Pancreatic cancer has a poor prognosis and no validated screening biomarker. Salivary and fecal microbiome signatures have been proposed as non-invasive alternatives, but reported associations vary across studies, and taxon- and sample-level cross-technology concordance remains unquantified in pancreatic cancer.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Cross-technology agreement contrasts with limited cross-cohort generalization in pancreatic cancer microbiome studies",
+ "title_ko": null,
+ "trial": null,
+ "type": "preprint"
+}

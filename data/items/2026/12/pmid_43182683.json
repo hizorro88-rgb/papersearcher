@@ -1,0 +1,62 @@
+{
+ "abstract": "Pancreatic cancer remains a formidable therapeutic challenge, largely owing to its marked tumor heterogeneity, which necessitates effective combination therapy. Drug-drug conjugates (DDCs) that enable simultaneous, traceless dual drug release at the tumor site are particularly attractive for this purpose. However, current DDCs typically rely on endogenous stimuli for prodrug activation, a strategy often limited by the heterogeneous expression of these stimuli within tumors. Herein, we report a click-to-dual-release (CDR) platform that achieves rapid, specific dual drug activation upon a single exogenous click reaction. As a proof of concept, a DDC co-delivering gemcitabine and a MAPK14 inhibitor was constructed with this platform and evaluated in a murine pancreatic cancer model, demonstrating pronounced synergistic tumor suppression. Mechanistic studies revealed that MAPK14 inhibition downregulates SREBP1-mediated lipid metabolism, thereby potentiating the efficacy of gemcitabine. In aggregate, this work establishes a modular CDR platform for precise combination therapy against pancreatic cancer.",
+ "authors": [
+  "Fan D",
+  "Pan Y",
+  "Liu M",
+  "Wang Y",
+  "Jia X",
+  "Xiang F",
+  "Xu F",
+  "Chen H"
+ ],
+ "categories": [
+  "drug",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-15",
+ "history": [
+  {
+   "date": "2026-12-15",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43182683",
+ "importance": 0.6,
+ "key_points_ko": [
+  "단 한 번의 외인성 클릭 반응으로 두 가지 약물이 동시에 방출되는 클릭 투 듀얼 릴리스(CDR) 플랫폼을 구축했습니다.",
+  "gemcitabine(젬시타빈)과 MAPK14 억제제를 공동 전달하는 약물-약물 접합체(DDC)를 쥐 췌장암 모델에서 평가했습니다.",
+  "MAPK14 억제는 SREBP1 매개 지질 대사를 하향 조절하여 gemcitabine의 효능을 강화하는 것으로 나타났습니다."
+ ],
+ "last_updated": "2026-12-15",
+ "links": {
+  "doi": "10.1002/anie.5622088",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43182683"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-14",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Angew Chem Int Ed Engl",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43182683/"
+ },
+ "summary_ko": "췌장암은 종양 이질성으로 인해 효과적인 병용 치료가 필요합니다. 연구진은 단 한 번의 외인성 클릭 반응으로 두 가지 약물이 종양 부위에서 동시에 방출되는 클릭 투 듀얼 릴리스(CDR) 플랫폼을 개발했습니다. 이 플랫폼을 통해 gemcitabine과 MAPK14 억제제를 함께 전달하는 약물-약물 접합체(DDC)를 제작하여 쥐 췌장암 모델에서 평가했습니다. 그 결과 뚜렷한 시너지 효과를 통한 종양 억제 능력이 확인되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Click-to-Dual-Release: A Bioorthogonal Drug-Drug Conjugate of Gemcitabine and MAPK14 Inhibitor for Synergistic Therapy of Pancreatic Cancer in Mice",
+ "title_ko": "클릭 투 듀얼 릴리스: 쥐 모델에서 췌장암의 시너지 치료를 위한 gemcitabine과 MAPK14 억제제의 생체직교성 약물-약물 접합체",
+ "trial": null,
+ "type": "paper"
+}

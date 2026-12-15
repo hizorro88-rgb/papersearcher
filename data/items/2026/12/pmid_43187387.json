@@ -1,0 +1,62 @@
+{
+ "abstract": "Natural killer (NK) cell-mediated immunotherapy has emerged as an effective treatment strategy for hematologic malignancies and is currently a major area of immunotherapy innovation. However, the development of NK cell therapies for solid tumors remains challenging in terms of promoting NK cell infiltration and enhancing cytotoxicity in vivo. Here, we used a cancer-associated fibroblast (CAF)-secreted NK cell engager (NKCE) to enhance NK cell cytotoxicity in situ. We innovatively developed an engineered bacterial inner membrane vesicle (NKCE/CX@cIMV) to target and reprogram CAFs in pancreatic ductal adenocarcinoma (PDAC) for in situ NKCE secretion. The NKCE/CX@cIMV transformed CAFs into \"factories\" for the secretion of NKCE and CX3CL1, and activated the STING pathway. Greater infiltration and stronger tumor cytotoxicity of NK cells were observed in an orthotopic murine PDAC model and a human PDAC cell line-derived xenograft model treated with NKCE/CX@cIMV. The significant tumor inhibition and survival extension indicated the clinical treatment potential and translational prospects of NKCE/CX@cIMV. Our findings underscore the potential of the \"CAF-secreted NKCE in situ\" strategy in promoting immune cell infiltration in vivo and activating NK cells for cancer cell elimination, expanding the NK cell-mediated therapeutic options for PDAC.",
+ "authors": [
+  "Yuan S",
+  "Wang J",
+  "Feng Y",
+  "Liu X",
+  "Yan X",
+  "Yang Y",
+  "Gan T",
+  "Liu J"
+ ],
+ "categories": [
+  "basic",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-15",
+ "history": [
+  {
+   "date": "2026-12-15",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43187387",
+ "importance": 0.64,
+ "key_points_ko": [
+  "조작된 박테리아 내막 소포(NKCE/CX@cIMV)를 통해 CAF를 NKCE 및 CX3CL1 분비 공장으로 변환시켰습니다.",
+  "동물 모델에서 NK 세포의 종양 내 침투 증가와 강력한 종양 세포 독성이 관찰되었습니다.",
+  "의미 있는 종양 억제 효과와 생존기간 연장이 확인되었습니다."
+ ],
+ "last_updated": "2026-12-15",
+ "links": {
+  "doi": "10.1002/adma.76072",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43187387"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-14",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Adv Mater",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43187387/"
+ },
+ "summary_ko": "자연살해(NK) 세포 기반 면역치료는 고형암에서 침투 촉진과 세포독성 강화의 어려움이 있습니다. 본 연구에서는 암세포 연관 섬유아세포(CAF)를 표적하여 NK 세포 인게이저(NKCE)를 현장 분비하도록 유도하는 조작된 박테리아 내막 소포(NKCE/CX@cIMV)를 개발했습니다. 마우스 췌관선암(PDAC) 모델에서 이 치료법은 NK 세포의 종양 침투와 세포독성을 높였습니다. 결과적으로 유의미한 종양 억제와 생존기간 연장이 관찰되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "CAF-Secreted Engager Enhances NK Cell Antitumor Activity in Pancreatic Ductal Adenocarcinoma",
+ "title_ko": "암세포 연관 섬유아세포(CAF) 분비 인게이저를 통한 췌관선암(PDAC)의 자연살해(NK) 세포 항종양 활성 강화",
+ "trial": null,
+ "type": "paper"
+}

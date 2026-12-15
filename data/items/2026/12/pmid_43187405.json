@@ -1,0 +1,57 @@
+{
+ "abstract": null,
+ "authors": [
+  "White R"
+ ],
+ "categories": [
+  "treatment",
+  "surgery",
+  "trial"
+ ],
+ "entities": [
+  "whipple"
+ ],
+ "evidence": "review",
+ "first_seen": "2026-12-15",
+ "history": [
+  {
+   "date": "2026-12-15",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43187405",
+ "importance": 0.72,
+ "key_points_ko": [
+  "췌장에서의 히스트로트립시 오프라벨 사용은 임상시험으로 제한되어야 합니다.",
+  "초록에 구체적인 환자 수나 생존기간 등의 수치는 명시되지 않았습니다."
+ ],
+ "last_updated": "2026-12-15",
+ "links": {
+  "doi": "10.1016/j.gassur.2026.102689",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43187405"
+ },
+ "pub_types": [
+  "Editorial"
+ ],
+ "published_at": "2026-12-14",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Gastrointest Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43187405/"
+ },
+ "summary_ko": "이 문헌은 췌관선암(pancreatic ductal adenocarcinoma)에 대한 히스트로트립시(histotripsy)의 오프라벨 사용이 임상시험으로 제한되어야 한다는 의견을 다룬 사설(editorial)입니다. 저널 J Gastrointest Surg에 발표되었습니다. 추가적인 구체적 수치나 결과는 초록에 명시되지 않았습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Off-label use of histotripsy in the pancreas should be limited to clinical trials: response to \"Post-Histotripsy Robotic Pancreaticoduodenectomy for Locally Advanced Unresectable Pancreatic Ductal Adenocarcinoma\"",
+ "title_ko": "췌장에서의 히스트로트립시 오프라벨 사용은 임상시험으로 제한되어야 합니다",
+ "trial": null,
+ "type": "paper"
+}

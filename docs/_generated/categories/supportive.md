@@ -16,12 +16,87 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 310건 · 최근 30일 136건
+전체 315건 · 최근 30일 139건
 
 월별 보기: [2026-12](supportive/2026-12.md) · [2026-11](supportive/2026-11.md) · [2026-10](supportive/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43188849"></a>
+#### [A randomized controlled trial to evaluate the preliminary efficacy of PAL-CHW-PDAC, a digitally enhanced CHW-led intervention to facilitate stepped palliative care in patients with pancreatic cancer](https://pubmed.ncbi.nlm.nih.gov/43188849/)
+`논문` `무작위` `지지요법·삶의질` `임상시험` `치료 전반` · 2026-12-15 · PubMed · Cancer · 중요도 0.90
+
+BACKGROUND: Pancreatic ductal adenocarcinoma (PDAC) is associated with severe symptom burden, psychological distress, and impaired quality of life. We evaluated the preliminary efficacy of PAL-CHW-PDAC-a novel community health worker (CHW)-delivered, digitally enhanced intervention integrating proactive symptom tracking, care navigation, and disease education.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43188849/) · [DOI](https://doi.org/10.1002/cncr.70717) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43188849)</small>
+
+---
+<a id="nct-nct07132541"></a>
+#### [췌십이지장절제술 시 췌장 실질 내 N-butyl-2-cyanoacrylate 주입을 통한 췌장공장문합술의 안정화 기법(Saleh 기법)](https://clinicaltrials.gov/study/NCT07132541)
+<small>Saleh&#x27;s Technique for Pancreaticojejunostomy (Pancreatic Parenchymal Injection of N-butyl-2-cyanoacrylate)</small>
+
+`임상시험` `1상` `수술` `지지요법·삶의질` · 2025-08-20 · ClinicalTrials.gov · Minia University · 중요도 0.84
+
+**NCT07132541** · 1상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07132541.md)
+
+이 임상시험은 췌십이지장절제술(pancreaticoduodenectomy)을 받는 환자 30명을 대상으로 췌장 실질 내 N-butyl-2-cyanoacrylate(상품명 Histoacryl®) 주입의 안전성과 유효성을 평가합니다. 췌장공장문합술(pancreaticojejunostomy)의 문합 부위를 강화하고 수술 후 췌장 누출(postoperative pancreatic fistula) 발생률을 줄이는 것을 목표로 합니다. 2025년 7월부터 2026년 7월까지 췌장암, 팽대부주위암 등의 악성 종양으로 수술을 받는 환자가 등록됩니다. 초록에 명시된 생존기간, 반응률, 위험비는 초록에 명시되지 않음.
+
+- 목표 환자 수는 30명의 연속된 환자입니다.
+- 연질의 췌장 조직과 3mm 미만의 작은 주췌관 직경을 가진 환자를 대상으로 합니다.
+- 초록에 명시된 생존기간, 반응률, 위험비는 초록에 명시되지 않음.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT07132541) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07132541)</small>
+
+---
+<a id="nct-nct05038254"></a>
+#### [화학요법 관련 부작용으로 인한 응급 치료 방문을 줄이기 위한 향상된 외래 증상 관리](https://clinicaltrials.gov/study/NCT05038254)
+<small>Enhanced Outpatient Symptom Management to Reduce Acute Care Visits Due to Chemotherapy-Related Adverse Events</small>
+
+`임상시험` `기타` `지지요법·삶의질` `치료 전반` `신약·치료제` · 2021-09-09 · ClinicalTrials.gov · M.D. Anderson Cancer Center · 중요도 0.71
+
+**NCT05038254** · 해당 없음 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT05038254.md)
+
+이 임상시험은 원격 의료(telemedicine)와 원격 환자 모니터링(remote monitoring)을 활용한 향상된 외래 증상 관리가 항암 치료 관련 부작용으로 인한 응급 치료 방문을 줄일 수 있는지 평가합니다. 대상 질환은 초록에 명시되지 않음(식도암, 위암 관련 언급이 있으나 췌장암은 초록에 명시되지 않음)입니다. 환자들은 표준 치료(원격 의료)만 받는 군과 원격 모니터링을 함께 받는 군으로 무작위 배정됩니다. 초록에 명시되지 않음(환자 수, 생존기간, 반응률 등의 결과는 초록에 명시되지 않음).
+
+- 목표 인원은 750명입니다.
+- 환자들은 원격 모니터링을 포함한 향상된 관리 군과 표준 치료 군으로 무작위 배정됩니다.
+- 주요 평가지표는 원격 환자 모니터링이 임상 결과 개선에 미치는 효능을 확인하는 것입니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT05038254) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT05038254)</small>
+
+---
+<a id="nct-nct07990736"></a>
+#### [초음파 내시경(EUS)을 이용한 원발성 담낭 배액술의 악성 원위부 담도 폐쇄 대상 파일럿 연구](https://clinicaltrials.gov/study/NCT07990736)
+<small>Primary EUS-guided Gallbladder Drainage for Malignant Distal Biliary Obstruction With a Minimally Dilated Common Bile Duct</small>
+
+`임상시험` `기타` `치료 전반` `진단·조기발견` `지지요법·삶의질` · 2026-12-14 · ClinicalTrials.gov · Academisch Medisch Centrum - Universiteit van Amsterdam (AMC-UvA) · 중요도 0.68
+
+**NCT07990736** · 해당 없음 · 모집 예정 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07990736.md)
+
+이 연구는 총담관(common bile duct, CBD) 직경이 작은 환자를 대상으로 내시경 초음파 유도하 담낭 배액술(EUS-GBD)의 안전성과 타당성을 평가하는 임상시험입니다. 기존의 내시경 역행성 담췌관 조영술(ERCP)은 췌장염 합병증 위험이 있고, EUS-CDS는 담관 직경이 충분히 넓어야 하는 한계가 있습니다. 연구진은 담낭을 통한 배액술이 대안이 될 수 있는지 확인하기 위해 28명의 환자를 대상으로 시험을 진행합니다. 초록에 명시된 구체적인 유효성이나 생존율 결과는 없습니다.
+
+- 목표 연구 대상 환자는 총 28명입니다.
+- ERCP 후 췌장염 발생률은 약 10%입니다.
+- 총담관 직경이 충분히 확장되지 않은 환자는 전체의 최대 50%에 달합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT07990736) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07990736)</small>
+
+---
+<a id="pmid-43188306"></a>
+#### [갈렉틴-9이 유도하는 응고 촉진 활성은 췌장관선암에서 초기 전이 닉스의 형성을 촉진합니다](https://pubmed.ncbi.nlm.nih.gov/43188306/)
+<small>Galectin-9-induced procoagulant activity drives the formation of early metastatic niches in pancreatic ductal adenocarcinoma</small>
+
+`논문` `전임상` `기초연구` `신약·치료제` `치료 전반` `지지요법·삶의질` · 2026-12-14 · PubMed · Exp Hematol Oncol · 중요도 0.64
+
+본 연구는 췌장관선암(PDAC) 세포에서 유래한 갈렉틴-9(galectin-9)이 혈소판의 혈소판 당단백질 VI(GPVI) 수용체를 활성화하여 응고 촉진 혈소판을 형성함을 밝혔습니다. 이러한 과정은 호중구의 모집을 유도하고 종자 세포의 혈관 외 이동을 촉진하여 초기 전이 닉스 형성에 기여합니다. 마우스 모델과 환자 데이터 분석 결과, 갈렉틴-9 경로의 억제가 전이를 줄이는 잠재적인 전략임이 확인되었습니다. 초록에 환자 대상 임상시험 결과는 명시되지 않았습니다.
+
+- 종양 세포 유래 갈렉틴-9은 GPVI 의존적 신호 전달을 통해 응고 촉진 혈소판 형성을 유도했습니다.
+- 응고 촉진 혈소판 표현형은 호중구 모집과 CXCL2, CXCL10, CCL20 등의 케모카인 발현을 촉진했습니다.
+- 갈렉틴-9 결핍, 혈소판 고갈, GPVI 또는 CypD 결핍, TMEM16F 억제는 폐 전이와 종양 세포 혈관 외 이동을 유의하게 감소시켰습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43188306/) · [DOI](https://doi.org/10.1186/s40164-026-00852-7) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13866350/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43188306)</small>
+
+---
 <a id="pmid-43181095"></a>
 #### [췌관선암 환자에서 혈당 상태와 예후 간의 연관성: 코호트 분석](https://pubmed.ncbi.nlm.nih.gov/43181095/)
 <small>Association between Glycemic Status and Prognosis in Patients with Pancreatic Adenocarcinoma: A Cohort Analysis</small>
@@ -2111,34 +2186,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 연구 중재 완료 후 유전체 검사 결과 수령 후 2주, 3개월, 9개월째에 추적 관찰을 진행합니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT04905082) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04905082)</small>
-
----
-<a id="pmid-43013127"></a>
-#### [췌장암 환자에서 잠재적 예후 지표로서의 노인 영양 위험 지수: 체계적 문헌고찰 및 메타분석](https://pubmed.ncbi.nlm.nih.gov/43013127/)
-<small>Geriatric nutritional risk index as a potential prognostic indicator in pancreatic cancer: evidence from a systematic review and meta-analysis</small>
-
-`논문` `메타분석` `진단·조기발견` `지지요법·삶의질` `치료 전반` `제약사·규제` · 2026-08-15 · PubMed · Aging Clin Exp Res · 중요도 0.85
-
-이 연구는 췌장암 환자에서 노인 영양 위험 지수(Geriatric Nutritional Risk Index, GNRI)와 전체 생존기간(OS)의 연관성을 체계적으로 평가하기 위해 수행되었습니다. 총 18개의 관찰 연구가 포함되었고 그중 13개 연구가 메타분석에 활용되었습니다. 분석 결과, GNRI에 따른 높은 영양 위험은 현저하게 불량한 전체 생존기간과 연관이 있었습니다. 초록에 명시되지 않음
-
-- GNRI로 평가한 높은 영양 위험은 췌장암 환자의 불량한 전체 생존기간(OS)과 유의한 연관성을 보였습니다(통합 위험비 HR=1.79, 95% 신뢰구간: 1.42-2.26).
-- 트림 앤 필(trim-and-fill) 보정 분석에서도 결과는 유사하게 유지되었습니다(보정 위험비 HR=1.58, 95% 신뢰구간: 1.25-2.00).
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43013127/) · [DOI](https://doi.org/10.1007/s40520-026-03484-3) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13755016/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43013127)</small>
-
----
-<a id="pmid-43023164"></a>
-#### [반복적인 다발성 혈전색전증을 초기 증상으로 보인 췌장선암 및 비세균성 혈전성 심내막염 의증 증례](https://pubmed.ncbi.nlm.nih.gov/43023164/)
-<small>Recurrent Multi-territory Thromboembolism As the Initial Presentation of Pancreatic Adenocarcinoma and Suspected Nonbacterial Thrombotic Endocarditis</small>
-
-`논문` `증례` `진단·조기발견` `치료 전반` `지지요법·삶의질` · 2026-11-12 · PubMed · Cureus · 중요도 0.57
-
-본 연구는 다발성 혈전증을 첫 증상으로 하여 췌장암을 진단하게 된 74세 여성 환자의 증례입니다. 환자는 심부정맥 혈전증, 뇌경색, 폐색전증, 급성 사지 허혈이 잇따라 발생했습니다. 심초음파에서 승모판 증식물이 발견되었으나 repeated 배양 검사는 모두 음성이었습니다. 좌측 쇄골위 임파선 조직검사를 통해 전이성 췌장선암(췌관선암)을 확진하였으며, 비세균성 혈전성 심내막염(NBTE)으로 최종 판단했습니다.
-
-- 74세 여성 환자 1명에서 심부정맥 혈전증, 뇌경색, 폐색전증 등 반복적인 동·정맥 혈전색전증이 진단 전 발생했습니다.
-- 심초음파에서 승모판 증식물이 확인되었으나 혈액 및 혈전 추출물 배양 검사는 음성이었습니다.
-- 좌측 쇄골위 임파선 조직검사를 통해 광범위 전이성 췌장선암으로 최종 확진되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43023164/) · [DOI](https://doi.org/10.7759/cureus.119560) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13759170/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43023164)</small>
 
 ---

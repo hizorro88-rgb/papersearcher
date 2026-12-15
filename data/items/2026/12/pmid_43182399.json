@@ -1,0 +1,62 @@
+{
+ "abstract": "BACKGROUND: The tight junction protein claudin 18.2 (CLDN18.2) and the Kirsten rat sarcoma (KRAS) G12D mutation are potential biomarkers in pancreatic ductal adenocarcinoma (PDAC). This analysis evaluated their prevalence and prognostic value in locally advanced unresectable or metastatic (la/m) PDAC.\nPATIENTS AND METHODS: This prospective cohort study used the Tumor Registry Pancreatic Cancer (NCT02089269) platform in Germany to assess patients with la/m PDAC who initiated first-line treatment in 2016-2022 and had samples tested for CLDN18.2 expression. Distributions of CLDN18.2 expression levels and KRAS G12D status were evaluated. Survival analyses were stratified by CLDN18.2 status. Cox regression models assessed CLDN18.2's potential role as a prognostic factor or effect modifier of survival, with evaluation at multiple CLDN18.2 expression cut-offs.\nRESULTS: Among 298 eligible patients, 81 (27.2%) had CLDN18.2-positive tumors and 99 (33.2%) had KRAS G12D-mutant tumors. There was no association between CLDN18.2 expression and KRAS G12D mutation (P = 0.82). Median overall survival (OS) from initiation of first-line treatment was 8.8 months [95% confidence interval (CI) 7.9-10.0] overall and 8.9 months (95% CI 6.5-10.3) and 8.8 months (95% CI 7.9-10.3) in patients with CLDN18.2-positive and CLDN18.2-negative tumors, respectively. Cox regression models showed that CLDN18.2 and KRAS G12D mutation were not prognostic factors for OS, and CLDN18.2 was not an effect modifier of treatment on OS.\nCONCLUSIONS: This analysis found that more than one-quarter of patients with la/m PDAC had CLDN18.2-positive tumors, and one-third had KRAS G12D-mutant tumors. CLDN18.2 expression and KRAS G12D mutation did not show statistically significant association with OS.",
+ "authors": [
+  "Wild PJ",
+  "Gross-Langenhoff M",
+  "Glasstetter M",
+  "Bein J",
+  "Chang L",
+  "McCabe C",
+  "Hof A",
+  "Fietz T"
+ ],
+ "categories": [
+  "treatment",
+  "drug",
+  "surgery",
+  "trial"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-15",
+ "history": [
+  {
+   "date": "2026-12-15",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43182399",
+ "importance": 0.72,
+ "key_points_ko": [],
+ "last_updated": "2026-12-15",
+ "links": {
+  "doi": "10.1016/j.esmogo.2026.100440",
+  "nct": [
+   "NCT02089269"
+  ],
+  "pmcid": "PMC13863735",
+  "pmid": "43182399"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-04",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "ESMO Gastrointest Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43182399/"
+ },
+ "summary_ko": "BACKGROUND: The tight junction protein claudin 18.2 (CLDN18.2) and the Kirsten rat sarcoma (KRAS) G12D mutation are potential biomarkers in pancreatic ductal adenocarcinoma (PDAC). This analysis evaluated their prevalence and prognostic value in locally advanced unresectable or metastatic (la/m) PDAC.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Prevalence and prognostic value of CLDN18.2 and KRAS G12D in locally advanced unresectable or metastatic pancreatic ductal adenocarcinoma in Germany",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

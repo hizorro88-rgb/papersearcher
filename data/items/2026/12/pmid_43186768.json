@@ -1,0 +1,57 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is a highly lethal malignancy characterized by aberrant glucose metabolism and a heterogeneous desmoplastic stroma. However, the spatial organization of glycolytic enzymes at the single-cell level and its relationship to the tumor microenvironment (TME) remain poorly defined. Here, we employed imaging mass cytometry (IMC) with a custom 30-antibody panel to simultaneously profile glycolytic enzymes and cell-type-specific markers across 18 matched pairs of PDAC and tumor-adjacent tissues (total 36 tissue samples), quantifying 855,668 cells. We found that glycolytic enzyme expression is systematically organized across distinct cellular populations, including acinar, islet, ductal epithelial, and fibroblast subsets. Tumor and tumor-adjacent tissues exhibited markedly different cellular compositions, with specific enzymes such as TPI, GAPDH, and HK1 being differentially expressed in distinct cell lineages. By stratifying PDAC according to the degree of desmoplasia, we observed that dense-type tumors harbored higher proportions of immune and endothelial cells, whereas loose-type tumors exhibited lower stromal and immune components. Notably, triosephosphate isomerase (TPI) was selectively overexpressed in cancer-associated fibroblasts (CAFs) within dense-type PDAC and exhibited an observational spatial proximity trend toward epithelial cells, emerging as a prominent stroma-associated spatial observation. This study provides a high-resolution, spatially resolved single-cell glycolytic atlas in PDAC, shedding light on microenvironmental metabolic heterogeneity and establishing a robust framework for spatial proteomics phenotyping.",
+ "authors": [
+  "Yu Y",
+  "Wang X",
+  "Liu X",
+  "Zhang T",
+  "Li Y",
+  "Jiang L",
+  "Shen B",
+  "Ding X"
+ ],
+ "categories": [
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-15",
+ "history": [
+  {
+   "date": "2026-12-15",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43186768",
+ "importance": 0.7,
+ "key_points_ko": [],
+ "last_updated": "2026-12-15",
+ "links": {
+  "doi": "10.1016/j.mcpro.2026.101723",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43186768"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-14",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Mol Cell Proteomics",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43186768/"
+ },
+ "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) is a highly lethal malignancy characterized by aberrant glucose metabolism and a heterogeneous desmoplastic stroma. However, the spatial organization of glycolytic enzymes at the single-cell level and its relationship to the tumor microenvironment (TME) remain poorly defined.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Spatially Resolved Profiling of the Glycolytic Enzyme Landscape at Single-Cell Resolution in Pancreatic Ductal Adenocarcinoma",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}
