@@ -22,13 +22,13 @@ search:
 | 시험 | 단계 | 상태 | 국내 |
 |---|---|---|---|
 | [국소 진행성 췌장암 환자에서 전신 항암화학요법과 정위적 자기공명유도 적응방사선치료(SMART)를 비교하는 제3상 임상시험(M…](../trials/NCT07983924.md) | 3상 | 모집 예정 | - |
-| [새로 진단된 KRAS G12D 변이 전이성 췌장관선암 환자를 대상으로 한 VS-7375의 3상 임상시험](../trials/NCT07963059.md) | 3상 | 모집 중 | - |
+| [새로 진단된 KRAS G12D 변이 전이성 췌관선암 환자를 대상으로 한 VS-7375의 3상 임상시험](../trials/NCT07963059.md) | 3상 | 모집 중 | - |
 | [췌장 췌관선암 환자의 췌십이지장절제술 시 전중췌장절제술의 효과를 평가하는 임상시험](../trials/NCT07946380.md) | 해당 없음 | 모집 중 | - |
 | [MTAP 결손 췌장암 환자에서 수술 전후 navlimetostat와 변형 FOLFIRINOX 병용요법에 대한 연구](../trials/NCT07905131.md) | 1상/2상 | 모집 예정 | - |
 | [췌장암 치료를 위한 항말라리아제 메플로퀸(Mefloquine) 약물 재창출 1상 임상시험](../trials/NCT07875907.md) | 1상 | 모집 예정 | - |
 | [국소진행성 췌장암에서 유도 항암화학요법, MR-LINAC 방사선치료, 수술적 탐색술을 통한 절제율 향상 제2상 임상시험](../trials/NCT07871461.md) | 2상 | 모집 예정 | - |
 | [췌장암 환자의 근육량 유지와 항암 치료 내성을 돕는 영양 보조제 임상시험](../trials/NCT07870421.md) | 해당 없음 | 모집 예정 | - |
-| [KRAS G12D 변이 진행성 또는 전이성 췌장암 및 대장암 환자에서 GDC-7035의 안전성과 활성을 평가하는 임상시험](../trials/NCT07859085.md) | 1상 | 모집 예정 | - |
+| [KRAS G12D 변이 진행성 또는 전이성 췌관선암 및 대장암 환자를 대상으로 GDC-7035 병용요법의 안전성 및 활성을…](../trials/NCT07859085.md) | 1상 | 모집 예정 | - |
 | [진행성 및 전이성 췌장암에서 변형 FOLFIRINOX와 펜타미딘 병용 임상 1상](../trials/NCT07829185.md) | 1상 | 모집 중 | - |
 | [췌관선암 환자를 대상으로 한 선행요법 avutometinib, defactinib 및 mFOLFIRINOX 병용요법 1/2상…](../trials/NCT07824960.md) | 1상/2상 | 모집 중 | - |
 | [수술 가능 및 경계성 수술 가능 췌관선암 환자를 위한 SMAD4 맞춤형 선행 치료 임상시험 (SMART-PANC)](../trials/NCT07748611.md) | 2상 | 모집 중 | - |
@@ -62,7 +62,7 @@ search:
 | [국소진행성 췌장암 환자를 위한 Ivonescimab, 정위체부방사선치료(SBRT) 및 항암화학요법 병용 1/2상 임상시험](../trials/NCT06844422.md) | 1상/2상 | 모집 중 | - |
 | [KRAS 변이가 있는 진행성 고형암 성인 환자를 대상으로 연구 약물 ALTA3263을 평가하는 연구](../trials/NCT06835569.md) | 1상 | 모집 중 | - |
 | [국소 진행성 췌장암 치료를 위한 알파 방사선 방출 기기(DaRT) 임상시험](../trials/NCT06755359.md) | 해당 없음 | 모집 중 | - |
-| [진행성 췌장암 환자를 대상으로 한 초음파 내시경 유도하 고주파 절제술 및 FOLFIRINOX 병용요법의 시범 연구 (Radi…](../trials/NCT06743386.md) | 해당 없음 | 모집 중 | - |
+| [진행성 췌장암 환자에서 초음파 내시경 유도하 고주파 절제술과 FOLFIRINOX 병용 요법에 대한 파일럿 연구(RadioFA…](../trials/NCT06743386.md) | 해당 없음 | 모집 중 | - |
 | [경계성 및 국소진행성 췌장암에서 수술 전 선행화학요법의 표준 기간 대 연장 기간 비교 3상 임상시험](../trials/NCT06714604.md) | 3상 | 모집 중 | - |
 | [국소 진행성 및 전이성 췌장암 치료를 위한 화학요법과 알파선 방출기(DaRT) 병용 임상시험](../trials/NCT06698458.md) | 해당 없음 | 진행 중(모집 종료) | - |
 | [치료 전적이 없는 전이성 췌장관선암 환자에서 zunsemetinib과 mFOLFIRINOX 병용 요법을 평가하는 1상 임상시험](../trials/NCT06648434.md) | 1상 | 모집 중 | - |
@@ -90,7 +90,7 @@ search:
 | [진행성 전이성 췌장암 1차 치료에서 surufatinib, camrelizumab 및 AS(nab-paclitaxel과 S-…](../trials/NCT05218889.md) | 1상/2상 | 모집 중 | - |
 | [수술 가능 췌장암 환자에서 선행화학요법 FOLFIRINOX와 pembrolizumab 병용 후 수술](../trials/NCT05132504.md) | 2상 | 모집 중 | - |
 | [경계성 절제 가능 췌장암에서 수술 전 mFOLFIRINOX(또는 Gem-Nab-P) 치료 후 고선량 정위체부방사선치료(iHD…](../trials/NCT05083247.md) | 2상 | 모집 중 | - |
-| [전이성 췌장암 환자를 위한 폴피리녹스(FOLFIRINOX)와 엘라글루십(9-ING-41) 및 로사르탄 병용 2상 임상시험](../trials/NCT05077800.md) | 2상 | 진행 중(모집 종료) | - |
+| [전이성 췌장암 환자를 대상으로 한 FOLFIRINOX, elraglusib(엘라글루십, 9-ING-41), losartan(…](../trials/NCT05077800.md) | 2상 | 진행 중(모집 종료) | - |
 | [전이성 췌장암 1차 환자를 위한 Gembrax 후속 FOLFIRINOX 요법 대 FOLFIRINOX 단독 요법의 유효성 비교…](../trials/NCT05065801.md) | 2상 | 진행 중(모집 종료) | - |
 | [췌장선암 환자를 대상으로 한 수술 전후 항암화학요법과 아나킨라(Anakinra) 병용 요법 2상 임상시험](../trials/NCT04926467.md) | 2상 | 모집 중 | - |
 | [수술 가능 췌장선암 환자에서 수술 전 mFOLFIRINOX와 경구 하이드록시클로로퀸 병용 임상시험](../trials/NCT04911816.md) | 1상/2상 | 모집 중 | - |
@@ -106,8 +106,23 @@ search:
 | [진행성 췌장선암 치료에서 항암화학요법과 비가역적 전기천공법(IRE)](../trials/NCT03484299.md) | 1상 | 모집 중 | - |
 | [경계성 절제 가능 췌장암 환자에서 방사선치료와 병용한 수술 전 선행치료로서 CAN-2409의 2상 임상시험](../trials/NCT02446093.md) | 2상 | 완료 | - |
 
-## 타임라인 (34)
+## 타임라인 (35)
 
+<a id="pmid-43193122"></a>
+#### [종양 내 알테르나리아 진균 표적을 통한 덱틴-1 축 억제 및 췌장암 면역억제·항암제 내성 극복](https://pubmed.ncbi.nlm.nih.gov/43193122/)
+<small>Targeting an intratumoral Alternaria blocks the Dectin-1 axis to reverse immunosuppression and chemoresistance in pancreatic cancer</small>
+
+`논문` `전임상` `기초연구` `신약·치료제` `치료 전반` `수술` · 2026-12-15 · PubMed · J Immunother Cancer · 중요도 0.64
+
+본 연구는 췌장암(PDAC) 종양 내부의 진균 군집 중 알테르나리아(Alternaria)가 폴피리녹스(FOLFIRINOX) 선행항암치료 저항성 및 환자의 불량한 예후와 연관되어 있음을 밝혔습니다. 연구진은 동물 실험을 통해 알테르나리아가 베타글루칸-덱틴-1(Dectin-1)/CARD9-IL-6 신호전달 축을 활성화하여 골수유래면역억제세포(MDSC) 및 M2 대식세포를 유도함으로써 종양 성장을 촉진함을 확인했습니다. 또한 가상 스크리닝을 통해 발굴한 알테르나리아 억제 저분자 화합물인 JND3229를 FOLFIRINOX와 병용 투여했을 때 동물 모델에서 종양 성장이 억제되고 생존기간이 연장되었습니다.
+
+- 종양 내 알테르나리아(Alternaria)의 풍부도는 췌장암 환자의 불량한 예후를 독립적으로 예측했습니다(위험비 HR=3.40).
+- 알테르나리아는 면역억제 세포인 MDSC 및 M2 대식세포를 유도하여 면역 회피와 종양 진행을 촉진했습니다.
+- 알테르나리아 억제제 JND3229와 FOLFIRINOX의 병용 치료는 동물 모델에서 췌장암 성장을 억제하고 생존기간을 유의미하게 연장했습니다(위험비 HR=0.158).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43193122/) · [DOI](https://doi.org/10.1136/jitc-2026-015771) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43193122)</small>
+
+---
 <a id="pmid-43181930"></a>
 #### [췌장암 치료를 위한 효율적인 간질 반응 억제 전략으로서 세포 외 HSP90α 표적화의 전임상 평가](https://pubmed.ncbi.nlm.nih.gov/43181930/)
 <small>Preclinical evaluation of targeting extracellular HSP90α as an efficient anti-desmoplasia strategy for pancreatic adenocarcinoma therapy</small>
@@ -124,12 +139,18 @@ search:
 
 ---
 <a id="pmid-43180655"></a>
-#### [A bibliometric analysis of pancreatic cancer radiotherapy research: Mapping the scientific landscape from 2004 to 2024](https://pubmed.ncbi.nlm.nih.gov/43180655/)
-`논문` `기타` `치료 전반` `수술` · 2026-12-12 · PubMed · Precis Radiat Oncol · 중요도 0.70
+#### [췌장암 방사선 치료 연구에 대한 서지학적 분석: 2004년부터 2024년까지의 과학적 지형 매핑](https://pubmed.ncbi.nlm.nih.gov/43180655/)
+<small>A bibliometric analysis of pancreatic cancer radiotherapy research: Mapping the scientific landscape from 2004 to 2024</small>
 
-BACKGROUND: Pancreatic cancer, characterized by its aggressive behavior, has maintained a persistently low five-year survival rate of approximately 10%. For patients with unresectable or borderline resectable tumors, radiotherapy has become a key treatment modality, showing promise in improving local tumor control and overall survival.
+`논문` `종설` `기초연구` `치료 전반` `수술` · 2026-12-12 · PubMed · Precis Radiat Oncol · 중요도 0.72
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43180655/) · [DOI](https://doi.org/10.1002/pro6.70111) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13862989/) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43180655)</small>
+이 연구는 2004년부터 2024년까지의 췌장암(pancreatic cancer) 방사선 치료(radiotherapy) 연구 동향을 분석하기 위해 Web of Science Core Collection(WoSCC)의 데이터를 활용한 서지학적 분석을 수행했습니다. 총 3,728편의 문헌이 분석에 포함되었으며, 미국이 국가별 생산성 1위를 차지했습니다. 주요 연구 주제로는 면역요법(immunotherapy), 종양 미세환경(tumor microenvironment), 선행화학방사선요법(neoadjuvant chemoradiotherapy) 등이 도출되었습니다.
+
+- 총 3,728편의 출판물이 분석에 포함되었습니다.
+- 췌장암의 5년 생존율은 약 10%로 낮게 유지되고 있습니다.
+- 가장 많이 인용된 논문은 Thierry Conroy 등의 전이성 췌장암 관련 FOLFIRINOX 대 gemcitabine 연구로 509회의 인용을 기록했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43180655/) · [DOI](https://doi.org/10.1002/pro6.70111) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13862989/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43180655)</small>
 
 ---
 <a id="pmid-43152637"></a>

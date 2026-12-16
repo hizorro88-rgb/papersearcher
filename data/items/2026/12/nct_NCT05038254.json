@@ -24,7 +24,7 @@
   "환자들은 원격 모니터링을 포함한 향상된 관리 군과 표준 치료 군으로 무작위 배정됩니다.",
   "주요 평가지표는 원격 환자 모니터링이 임상 결과 개선에 미치는 효능을 확인하는 것입니다."
  ],
- "last_updated": "2026-12-15",
+ "last_updated": "2026-12-16",
  "links": {
   "doi": null,
   "nct": [
@@ -47,8 +47,8 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT05038254"
  },
- "summary_ko": "이 임상시험은 원격 의료(telemedicine)와 원격 환자 모니터링(remote monitoring)을 활용한 향상된 외래 증상 관리가 항암 치료 관련 부작용으로 인한 응급 치료 방문을 줄일 수 있는지 평가합니다. 대상 질환은 초록에 명시되지 않음(식도암, 위암 관련 언급이 있으나 췌장암은 초록에 명시되지 않음)입니다. 환자들은 표준 치료(원격 의료)만 받는 군과 원격 모니터링을 함께 받는 군으로 무작위 배정됩니다. 초록에 명시되지 않음(환자 수, 생존기간, 반응률 등의 결과는 초록에 명시되지 않음).",
- "summary_source": "llm",
+ "summary_ko": "This clinical trial studies if enhanced outpatient symptom management with telemedicine and remote monitoring can help reduce acute care visit due to chemotherapy-related adverse events. Receiving telemedicine and remote monitoring may help patients have better outcomes (such as fewer avoidable emergency room visits and hospitalizations, better quality of life, fewer symptoms, and fewer treatment delays) than patients who receive usual care.",
+ "summary_source": "excerpt",
  "tags": [],
  "title": "Enhanced Outpatient Symptom Management to Reduce Acute Care Visits Due to Chemotherapy-Related Adverse Events",
  "title_ko": "화학요법 관련 부작용으로 인한 응급 치료 방문을 줄이기 위한 향상된 외래 증상 관리",
@@ -119,23 +119,18 @@
    "biomarkers_excluded": [],
    "biomarkers_required": [],
    "ecog_max": null,
-   "key_exclusions_ko": [
-    "임상시험용 신약 치료를 받는 환자",
-    "입원 주사가 필요한 환자",
-    "시설에 거주하는 환자",
-    "치매, 신체 장애 또는 신경학적 결손 병력이 있는 환자"
-   ],
+   "key_exclusions_ko": [],
    "max_prior_lines": null,
    "measurable_required": null,
    "min_prior_lines": null,
-   "notes_ko": "초록에 췌장암 환자 대상 코호트가 명시되어 있지 않습니다.",
+   "notes_ko": "",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [
     "metastatic",
     "neoadjuvant"
    ],
-   "source": "llm"
+   "source": "rules"
   },
   "max_age": null,
   "min_age": "18 Years",

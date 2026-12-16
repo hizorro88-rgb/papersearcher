@@ -1,6 +1,6 @@
-<div class="ps-stats"><div class="ps-stat"><b>1,863</b><span>누적 수집<br><small>논문·소식 1,191 · 임상시험 672</small></span></div><div class="ps-stat"><b>+30</b><span>오늘 신규<br><small>갱신 13건</small></span></div><div class="ps-stat"><b>33</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
+<div class="ps-stats"><div class="ps-stat"><b>1,869</b><span>누적 수집<br><small>논문·소식 1,197 · 임상시험 672</small></span></div><div class="ps-stat"><b>+6</b><span>오늘 신규<br><small>갱신 8건</small></span></div><div class="ps-stat"><b>33</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
 
-최근 수집일: [2026-12-15](_generated/daily/2026/12/15.md)
+최근 수집일: [2026-12-16](_generated/daily/2026/12/16.md)
 
 <a id="nct-nct06989437"></a>
 #### [전이성 췌장암 및 악액질 환자를 위한 ponsegromab 평가 제2b/3상 임상시험](https://clinicaltrials.gov/study/NCT06989437)
@@ -61,11 +61,17 @@ BACKGROUNDS/AIMS: This study aimed to evaluate the diagnostic accuracy of fluoro
 
 ---
 <a id="pmid-43188849"></a>
-#### [A randomized controlled trial to evaluate the preliminary efficacy of PAL-CHW-PDAC, a digitally enhanced CHW-led intervention to facilitate stepped palliative care in patients with pancreatic cancer](https://pubmed.ncbi.nlm.nih.gov/43188849/)
-`논문` `무작위` `지지요법·삶의질` `임상시험` `치료 전반` · 2026-12-15 · PubMed · Cancer · 중요도 0.90
+#### [췌장암 환자의 단계적 완화의료 촉진을 위한 디지털 보완 지역사회 보건인력 주도 중재(PAL-CHW-PDAC)의 초기 효능을 평가한 무작위 대조 연구](https://pubmed.ncbi.nlm.nih.gov/43188849/)
+<small>A randomized controlled trial to evaluate the preliminary efficacy of PAL-CHW-PDAC, a digitally enhanced CHW-led intervention to facilitate stepped palliative care in patients with pancreatic cancer</small>
 
-BACKGROUND: Pancreatic ductal adenocarcinoma (PDAC) is associated with severe symptom burden, psychological distress, and impaired quality of life. We evaluated the preliminary efficacy of PAL-CHW-PDAC-a novel community health worker (CHW)-delivered, digitally enhanced intervention integrating proactive symptom tracking, care navigation, and disease education.
+`논문` `무작위` `지지요법·삶의질` `치료 전반` `임상시험` · 2026-12-15 · PubMed · Cancer · 중요도 0.90
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43188849/) · [DOI](https://doi.org/10.1002/cncr.70717) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43188849)</small>
+새롭게 진단받은 췌관선암(PDAC) 환자와 가족 간병인을 대상으로 지역사회 보건인력(CHW) 주도의 디지털 보완 완화의료 중재(PAL-CHW-PDAC)의 효과를 평가한 무작위 대조 임상시험입니다. 총 60명의 환자와 59명의 가족 간병인이 중재군(12주간 6회 CHW 방문)과 대조군(표준 교육 및 정기 점검)으로 1:1 무작위 배정되었습니다. 12주 후 중재군은 대조군에 비해 신체적 증상 부담 개선 경향을 보였으며 환자의 심리적 스트레스는 유의하게 감소했습니다. 또한 간병인의 돌봄 준비도가 향상되고 사전 연명의료 계획 작성률이 높아졌습니다.
+
+- 12주 시점 신체적 증상 부담 점수(NCCN/FACT)는 중재군에서 4.99점 개선된 반면 대조군에서는 0.80점 감소했습니다(조정 평균 차이 5.79점, P = .08).
+- 환자의 심리적 스트레스 점수(NCCN Distress Thermometer)는 중재군에서 2.90점 감소하여 대조군의 0.40점 감소에 비해 유의하게 크게 줄어들었습니다(P < .001).
+- 사전 연명의료 계획 완료율은 중재군이 86%로 대조군의 31%에 비해 유의하게 높았습니다(P < .001).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43188849/) · [DOI](https://doi.org/10.1002/cncr.70717) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43188849)</small>
 
 ---

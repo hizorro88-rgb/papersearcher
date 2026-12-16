@@ -17,7 +17,11 @@
  ],
  "id": "nct:NCT04503265",
  "importance": 0.8,
- "key_points_ko": [],
+ "key_points_ko": [
+  "표준 치료 후 암이 진행했거나 기존 치료에 내성/불내성이 있는 진행성 악성 종양 환자 약 122명을 대상으로 합니다.",
+  "AMXI-5001은 PARP와 미세소관 중합을 동시에 억제하는 경구용 신약 후보물질입니다.",
+  "1상에서 권장 용량을 확정한 뒤, 2상에서 안전성 및 임상적 유효성을 추가 평가합니다."
+ ],
  "last_updated": "2026-12-15",
  "links": {
   "doi": null,
@@ -41,8 +45,8 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT04503265"
  },
- "summary_ko": "ATLAS-101 is a Phase I/II clinical trial of AMXI-5001 in adult participants with advanced malignancies who have previously failed other therapies. The study has two phases.",
- "summary_source": "excerpt",
+ "summary_ko": "본 임상시험은 기존 치료에 실패한 진행성 악성 종양(암) 성인 환자를 대상으로 AMXI-5001의 안전성과 유효성을 평가하는 1/2상 연구입니다. AMXI-5001은 경구 투여하는 이중 PARP(poly ADP ribose polymerase) 및 미세소관 중합 억제제입니다. 연구는 1상(용량 증량)과 2상(용량 확장)으로 나누어 진행되며 약 122명의 환자가 참여합니다. 참가자들은 AMXI-5001을 1일 2회 단독으로 경구 복용합니다.",
+ "summary_source": "llm",
  "tags": [
   "Breast",
   "Ovarian",
@@ -56,7 +60,7 @@
   "AMXI-5001"
  ],
  "title": "A Trial of AMXI-5001 for Treatment in Patients With Advanced Malignancies",
- "title_ko": null,
+ "title_ko": "진행성 악성 종양 환자를 대상으로 한 AMXI-5001 치료의 1/2상 임상시험",
  "trial": {
   "conditions": [
    "Advanced Malignant Neoplasm",
@@ -73,7 +77,7 @@
     "phone": "(847) 644-9818"
    }
   ],
-  "eligibility_ko": null,
+  "eligibility_ko": "선정 기준: - 병리학적으로 확진된 진행성 또는 전이성 악성 종양 환자 (표준 치료 후 진행, 기존 치료에 내성 또는 불내성) - 평가 가능하거나 측정 가능한 종양이 있는 환자 - ECOG 수행능력 평가 점수 0~1점 - 만 18세 이상 제외 기준: - 등록 당시 다른 암 치료를 받고 있는 환자 - 주요 장기계에 영향을 미치는 임상적으로 유의한 질환이 있는 환자 - 심각한 심혈관 질환 또는 심전도(ECG) 이상이 있는 환자 - 연구 치료 시작 7일 전 및 연구 기간 중 강력한 CYP3A4 억제제/유도제(특정 항생제, 항진균제, 자몽 등)를 복용한 환자 - 최근 2년 이내 대상 암종 외 다른 악성 종양 병력이 있거나 현재 동반된 환자",
   "eligibility_text": "Inclusion Criteria (Key Factors):\n\n1. Has pathologically confirmed advanced or metastatic malignancy characterized by one or more of the following:\n\n   1. Patient is intolerant of existing therapy(ies) known to provide clinical benefit for their condition\n   2. Malignancy is refractory to existing therapy(ies) known to potentially provide clinical benefit\n   3. Malignancy has progressed after standard therapy\n2. Has evaluable or measurable tumor(s) in dose escalation by standard radiological and/or laboratory assessments as applicable to their malignancy.\n3. Eastern Co-operative Oncology Group (ECOG) PS 0-1\n4. Participant must be 18 years of age or older\n5. Able to understand and sign consent\n\nExclusion Criteria (Key Factors):\n\n1. Receiving cancer treatment at the time of enrollment\n2. Any clinically significant disease or condition affecting a major organ system\n3. Significant cardiovascular disease or electrocardiogram (ECG) abnormalities\n4. Use of a strong inhibitor or inducer of CYP3A4 within 7 days prior to start of study therapy and throughout the study (e.g., some antibiotics, antifungals, anticonvulsants, grapefruit)\n5. Has had a previous (within 2 years) or has a current malignancy other than the target cancer",
   "enrollment": 122,
   "has_results": false,
@@ -90,17 +94,23 @@
    "biomarkers_excluded": [],
    "biomarkers_required": [],
    "ecog_max": 1,
-   "key_exclusions_ko": [],
+   "key_exclusions_ko": [
+    "연구 등록 당시 다른 암 치료를 받고 있는 경우",
+    "심각한 심혈관 질환 또는 심전도(ECG) 이상이 있는 경우",
+    "연구 시작 7일 이내 강력한 CYP3A4 억제제 또는 유도제(자몽, 특정 항생제 등)를 복용한 경우",
+    "최근 2년 이내 다른 악성 종양 병력이 있거나 현재 동반된 경우"
+   ],
    "max_prior_lines": null,
    "measurable_required": true,
    "min_prior_lines": 1,
-   "notes_ko": "",
+   "notes_ko": "기존 표준 치료 후 진행했거나 내성/불내성이 있는 진행성 악성 종양 환자",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [
-    "metastatic"
+    "metastatic",
+    "locally_advanced"
    ],
-   "source": "rules"
+   "source": "llm"
   },
   "max_age": null,
   "min_age": "18 Years",

@@ -6,8 +6,8 @@
   "Tran WC"
  ],
  "categories": [
-  "supportive",
-  "drug"
+  "drug",
+  "supportive"
  ],
  "entities": [],
  "evidence": "case",
@@ -21,7 +21,11 @@
  ],
  "id": "pmid:43178967",
  "importance": 0.46,
- "key_points_ko": [],
+ "key_points_ko": [
+  "75세 남성 췌장선암 및 심장 이식 환자에게서 gemcitabine과 tacrolimus 투여와 연관된 약물 유발 혈전성 미세혈관병증(TMA)이 발생했습니다.",
+  "환자는 급성 신손상, 혈소판감소증, 젖산탈수효소(LDH) 상승, 합토글로빈(haptoglobin) 소실, 파괴적 적혈구(schistocyte) 등의 미세혈관병증성 용혈성 빈혈 소견을 보였습니다.",
+  "원인 약물 중단, 고용량 스테로이드, 혈장 교환술 및 eculizumab 치료 후 신경학적, 혈액학적, 신장 기능 회복을 보였습니다."
+ ],
  "last_updated": "2026-12-14",
  "links": {
   "doi": "10.7759/cureus.119379",
@@ -44,11 +48,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43178967/"
  },
- "summary_ko": "Drug-induced thrombotic microangiopathy (TMA) is an uncommon but potentially life-threatening condition characterized by microangiopathic hemolytic anemia, thrombocytopenia, and end-organ injury. Diagnosis can be particularly challenging in patients where hallmark features can overlap with known comorbidities.",
- "summary_source": "excerpt",
+ "summary_ko": "이 논문은 심장 이식 후 tacrolimus를 복용 중이며 gemcitabine 치료를 받은 75세 췌장선암(pancreatic adenocarcinoma) 환자에게서 발생한 약물 유발 혈전성 미세혈관병증(TMA) 증례를 보고합니다. 환자는 급성 신손상(acute kidney injury), 혈소판감소증(thrombocytopenia), 미세혈관병증성 용혈성 빈혈(microangiopathic hemolytic anemia) 증상을 보였습니다. 원인 약물 중단, 고용량 스테로이드, 혈장 교환술(plasma exchange) 및 eculizumab 치료를 통해 신경학적, 혈액학적, 신장 기능의 회복을 경험했습니다. 본 증례는 복합적인 질환을 가진 환자에서 약물 유발 TMA의 진단적 어려움과 조기 진단 및 신속한 치료의 중요성을 강조합니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Thrombotic Microangiopathy Associated With Concurrent Gemcitabine and Tacrolimus Exposure in a Patient With Pancreatic Adenocarcinoma and Cardiac Transplant",
- "title_ko": null,
+ "title_ko": "췌장선암과 심장 이식을 동반한 환자에서 gemcitabine과 tacrolimus 동시 투여와 연관된 혈전성 미세혈관병증",
  "trial": null,
  "type": "paper"
 }

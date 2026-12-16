@@ -46,8 +46,17 @@ search:
 | [국소 진행성 췌장암에서 분할 정위체부 방사선 치료와 플루오로우라실 또는 카페시타빈 및 졸레드론산 병용 임상시험](../trials/NCT03073785.md) | 2상 | 진행 중(모집 종료) | - |
 | [경계성 절제 가능 췌장암 환자에서 방사선치료와 병용한 수술 전 선행치료로서 CAN-2409의 2상 임상시험](../trials/NCT02446093.md) | 2상 | 완료 | - |
 
-## 타임라인 (12)
+## 타임라인 (13)
 
+<a id="pmid-43190684"></a>
+#### [Survival and local disease control after salvage radiotherapy for locally recurrent pancreatic ductal adenocarcinoma](https://pubmed.ncbi.nlm.nih.gov/43190684/)
+`논문` `관찰연구` `치료 전반` · 2026-12-15 · PubMed · Strahlenther Onkol · 중요도 0.71
+
+PURPOSE: Evidence for salvage radiotherapy (RT) in isolated locally recurrent pancreatic ductal adenocarcinoma (PDAC) is limited. We characterized outcomes and toxicity after salvage RT and explored outcomes after chemoradiotherapy (CRT) and stereotactic body radiotherapy (SBRT).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43190684/) · [DOI](https://doi.org/10.1007/s00066-026-02626-w) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43190684)</small>
+
+---
 <a id="pmid-43084717"></a>
 #### [국소 진행성 췌장암에서 CCR2/5 길항제, 방사선 및 면역치료 병용 시 수술 가능성 및 종양 내 CD8+CD137+ T 세포 증가](https://pubmed.ncbi.nlm.nih.gov/43084717/)
 <small>CCR2/5 antagonist with radiation and immunotherapy shows higher resectability for locally advanced pancreatic cancer and increased intratumoral CD8+CD137+ T cells</small>

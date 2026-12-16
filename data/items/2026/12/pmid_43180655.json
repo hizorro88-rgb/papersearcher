@@ -10,13 +10,14 @@
   "Li D"
  ],
  "categories": [
+  "basic",
   "treatment",
   "surgery"
  ],
  "entities": [
   "folfirinox"
  ],
- "evidence": "other",
+ "evidence": "review",
  "first_seen": "2026-12-14",
  "history": [
   {
@@ -26,8 +27,12 @@
   }
  ],
  "id": "pmid:43180655",
- "importance": 0.7,
- "key_points_ko": [],
+ "importance": 0.72,
+ "key_points_ko": [
+  "총 3,728편의 출판물이 분석에 포함되었습니다.",
+  "췌장암의 5년 생존율은 약 10%로 낮게 유지되고 있습니다.",
+  "가장 많이 인용된 논문은 Thierry Conroy 등의 전이성 췌장암 관련 FOLFIRINOX 대 gemcitabine 연구로 509회의 인용을 기록했습니다."
+ ],
  "last_updated": "2026-12-14",
  "links": {
   "doi": "10.1002/pro6.70111",
@@ -49,11 +54,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43180655/"
  },
- "summary_ko": "BACKGROUND: Pancreatic cancer, characterized by its aggressive behavior, has maintained a persistently low five-year survival rate of approximately 10%. For patients with unresectable or borderline resectable tumors, radiotherapy has become a key treatment modality, showing promise in improving local tumor control and overall survival.",
- "summary_source": "excerpt",
+ "summary_ko": "이 연구는 2004년부터 2024년까지의 췌장암(pancreatic cancer) 방사선 치료(radiotherapy) 연구 동향을 분석하기 위해 Web of Science Core Collection(WoSCC)의 데이터를 활용한 서지학적 분석을 수행했습니다. 총 3,728편의 문헌이 분석에 포함되었으며, 미국이 국가별 생산성 1위를 차지했습니다. 주요 연구 주제로는 면역요법(immunotherapy), 종양 미세환경(tumor microenvironment), 선행화학방사선요법(neoadjuvant chemoradiotherapy) 등이 도출되었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "A bibliometric analysis of pancreatic cancer radiotherapy research: Mapping the scientific landscape from 2004 to 2024",
- "title_ko": null,
+ "title_ko": "췌장암 방사선 치료 연구에 대한 서지학적 분석: 2004년부터 2024년까지의 과학적 지형 매핑",
  "trial": null,
  "type": "paper"
 }

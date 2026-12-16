@@ -16,28 +16,40 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 73건 · 최근 30일 35건
+전체 73건 · 최근 30일 34건
 
 월별 보기: [2026-12](industry/2026-12.md) · [2026-11](industry/2026-11.md) · [2026-10](industry/2026-10.md)
 
 ## 최근 30일
 
 <a id="pmid-43186077"></a>
-#### [Correction: Clements et al. Surgical Outcomes in Stage IV Pancreatic Cancer with Liver Metastasis Current Evidence and Future Directions: A Systematic Review and Meta-Analysis of Surgical Resection. Cancers 2025, 17, 688](https://pubmed.ncbi.nlm.nih.gov/43186077/)
-`논문` `메타분석` `수술` `치료 전반` `제약사·규제` · 2026-12-10 · PubMed · Cancers (Basel) · 중요도 0.85
+#### [정정: 간 전이가 있는 4기 췌장암의 수술적 결과 현황 및 향후 방향: 수술적 절제에 관한 계통적 문헌고찰 및 메타분석 정정](https://pubmed.ncbi.nlm.nih.gov/43186077/)
+<small>Correction: Clements et al. Surgical Outcomes in Stage IV Pancreatic Cancer with Liver Metastasis Current Evidence and Future Directions: A Systematic Review and Meta-Analysis of Surgical Resection. Cancers 2025, 17, 688</small>
 
-In the original publication [...].
+`논문` `기타` `수술` `치료 전반` `제약사·규제` · 2026-12-10 · PubMed · Cancers (Basel) · 중요도 0.60
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43186077/) · [DOI](https://doi.org/10.3390/cancers18243965) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13868643/) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43186077)</small>
+본 논문은 간 전이를 동반한 4기 췌장암 환자의 수술 치료 성과를 분석한 메타분석 연구에 대한 정정 공지(Correction)입니다. 원문 논문의 오류를 수정하기 위해 발표되었습니다. 구체적인 정정 내용 및 결과는 초록에 명시되지 않았습니다.
+
+- 간 전이 동반 4기 췌장암 환자의 수술적 절제 성과를 다룬 메타분석 논문의 정정 공지입니다.
+- 구체적인 정정 내용 및 상세 수치는 초록에 명시되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43186077/) · [DOI](https://doi.org/10.3390/cancers18243965) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13868643/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43186077)</small>
 
 ---
 <a id="pmid-43180345"></a>
-#### [Systemic disease mapping in pancreatic ductal adenocarcinoma with [68Ga]Ga-FAPI-46 PET: A systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/43180345/)
+#### [[68Ga]Ga-FAPI-46 PET을 이용한 췌장관선암의 전신 질환 매핑: 체계적 문헌고찰 및 메타분석](https://pubmed.ncbi.nlm.nih.gov/43180345/)
+<small>Systemic disease mapping in pancreatic ductal adenocarcinoma with [68Ga]Ga-FAPI-46 PET: A systematic review and meta-analysis</small>
+
 `논문` `메타분석` `진단·조기발견` `제약사·규제` · 2026-12-09 · PubMed · Pancreatology · 중요도 0.85
 
-BACKGROUND/OBJECTIVES: Metastases that are occult on conventional imaging are a major cause for early post-surgical recurrence in PDA. Since these metastases are characterized by stroma rich in cancer-associated fibroblasts (CAF), there is biologic rationale for CAF-directed [68Ga]Ga-FAPI-46 PET to improve disease mapping.
+췌장관선암(PDA)에서 기존 영상 검사로 발견되지 않는 전이는 수술 후 조기 재발의 주요 원인입니다. 암 연관 섬유아세포(CAF)를 표적으로 하는 [68Ga]Ga-FAPI-46 양전자 방출 단층촬영(PET)의 유용성을 평가하기 위해 체계적 문헌고찰 및 메타분석을 진행했습니다. 총 171명의 환자가 포함된 8개 연구를 분석한 결과, [68Ga]Ga-FAPI-46 PET/CT는 기존 [18F]FDG PET/CT보다 복막 및 임파선 전이를 더 뛰어나게 발견했습니다. 검사 결과로 인해 전체 환자의 28.1%에서 치료 방침이 변경되었습니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43180345/) · [DOI](https://doi.org/10.1016/j.pan.2026.12.004) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43180345)</small>
+- 췌장관선암 환자 171명이 포함된 8개 연구를 메타분석했습니다.
+- [68Ga]Ga-FAPI-46 PET의 환자 단위 민감도(sensitivity)는 97.4%, 부위 단위 민감도는 97.5%로 높게 나타났습니다.
+- 기존 [18F]FDG PET/CT와 비교했을 때 복막 및 임파선 전이 부위를 더 잘 진단했습니다.
+- 검사 결과에 따라 전체 환자의 28.1%에서 실제 치료 방침이 변경되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43180345/) · [DOI](https://doi.org/10.1016/j.pan.2026.12.004) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43180345)</small>
 
 ---
 <a id="pmid-43173909"></a>
@@ -525,23 +537,5 @@ Revolution Medicines가 개발한 경구용 다중선택적 비공유 결합 RAS
 - 췌장암의 예후 및 치료 반응을 예측하는 바이오마커이자 새로운 치료 타깃으로 연구되고 있습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43028035/) · [DOI](https://doi.org/10.3390/ijms27219788) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13762728/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43028035)</small>
-
----
-<a id="nct-nct07097064"></a>
-#### [국소진행성 췌장암에 대한 자기공명영상 유도 적응형 정위적 방사선치료(SMART) 평가](https://clinicaltrials.gov/study/NCT07097064)
-<small>Evaluation of the Stereotactic MR-guided Adaptive Radiotherapy for Locally Advanced Pancreatic Cancers</small>
-
-`임상시험` `2상` `치료 전반` `진단·조기발견` `제약사·규제` · 2025-07-31 · ClinicalTrials.gov · Institut du Cancer de Montpellier - Val d'Aurelle · 중요도 0.97
-
-**NCT07097064** · 2상 · 철회 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07097064.md)
-
-본 임상시험은 국소진행성 췌장암(Locally Advanced Pancreatic Adenocarcinoma) 환자를 대상으로 자기공명영상 유도 적응형 정위적 방사선치료(SMART)의 유효성을 평가하고자 했습니다. 췌장암은 예후가 매우 불량하며 완치 목적의 수술이 가능한 환자는 20%에 불과합니다. 국소진행성 암의 경우 표준 치료가 확립되지 않아 새로운 방사선 치료 기법의 전향적 검증이 필요했습니다. 하지만 본 임상시험은 자진 취소(WITHDRAWN)되었습니다.
-
-- 췌장암의 5년 생존율은 5.5%로 매우 낮습니다.
-- 완치 목적의 수술이 가능한 환자는 전체 환자의 20%에 불과합니다.
-- 국소진행성 췌장암에 대한 새로운 방사선 치료 기법인 SMART의 전향적 검증이 필요했습니다.
-- 본 임상시험의 목표 인원은 0명이며 상태는 취소(WITHDRAWN)되었습니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07097064) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07097064)</small>
 
 ---

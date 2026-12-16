@@ -11,10 +11,11 @@
   "Varghese A"
  ],
  "categories": [
+  "basic",
   "diagnosis"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "observational",
  "first_seen": "2026-12-15",
  "history": [
   {
@@ -24,8 +25,13 @@
   }
  ],
  "id": "pmid:43186725",
- "importance": 0.7,
- "key_points_ko": [],
+ "importance": 0.77,
+ "key_points_ko": [
+  "총 455명의 치료 전 원발성 PDAC 절제 환자 케이스가 분석되었습니다.",
+  "종양 세포 비율이 40% 이상인 비경화성 그룹은 48명, 40% 미만인 경화성 그룹은 407명이었습니다.",
+  "비경화성 그룹은 높은 종양 유전자 변이 부하(TMB)를 보였으며, BRCA2, PREX2, CARD11, RAD50 변이가 더 빈번했습니다.",
+  "다변량 콕스 비례 위험 분석에서 종양 세포 비율은 남성 성별, 종양 크기와 함께 독립적인 예후 인자로 확인되었습니다."
+ ],
  "last_updated": "2026-12-15",
  "links": {
   "doi": "10.1016/j.modpat.2026.101133",
@@ -47,11 +53,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43186725/"
  },
- "summary_ko": "We investigated the significance of tumor epithelial components in pancreatic ductal adenocarcinoma (PDAC) and the genetic implications from histopathology whole slide image analysis. PDAC is characterized by its dense stroma, which often hampers effective treatment delivery.",
- "summary_source": "excerpt",
+ "summary_ko": "이 연구는 딥러닝 기반 종양 분할 모델을 개발하여 췌관선암(PDAC)의 전체 슬라이드 이미지에서 종양 상피세포와 기질을 자동으로 구분했습니다. MSK-IMPACT 임상 시퀀싱 코호트의 치료 전 원발성 PDAC 절제 환자 455명을 대상으로 유전적 및 임상적 정보를 분석했습니다. 종양 세포 비율이 40% 이상인 비경화성 그룹과 40% 미만인 경화성 그룹으로 분류하여 유전체 변이와 예후를 평가했습니다. 분석 결과, 종양 세포 비율은 독립적인 예후 인자로 확인되었으며 기질 표적 치료 전략 수립 시 종양 세포 밀도를 고려해야 함을 시사했습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Genomic Profiling of Treatment Naïve Pancreatic Ductal Adenocarcinoma by Deep Learning-based Whole Slide Image Segmentation",
- "title_ko": null,
+ "title_ko": "딥러닝 기반 전체 슬라이드 이미지 분할을 이용한 치료 전 췌관선암의 유전체 프로파일링",
  "trial": null,
  "type": "paper"
 }

@@ -4,10 +4,11 @@
   "Kassab M"
  ],
  "categories": [
+  "basic",
   "drug"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "preclinical",
  "first_seen": "2026-12-14",
  "history": [
   {
@@ -17,8 +18,13 @@
   }
  ],
  "id": "pmid:43178352",
- "importance": 0.7,
- "key_points_ko": [],
+ "importance": 0.64,
+ "key_points_ko": [
+  "백신 구조체는 총 268개의 아미노산으로 이루어져 있으며, VaxiJen 항원성 점수 0.89를 기록했습니다.",
+  "Toll-like receptor-4와의 분자 도킹에서 -912.3 kcal/mol의 결합 에너지를 보였습니다.",
+  "면역 시뮬레이션에서 IgG 항체 생산 3.4배 증가, CD8+ T세포 반응 2.8배 증가를 예측했습니다.",
+  "예측된 종양 성장 억제율은 74%, 인터페론-가마 생산 증가율은 72%였습니다."
+ ],
  "last_updated": "2026-12-14",
  "links": {
   "doi": "10.1007/s40203-026-00793-3",
@@ -40,11 +46,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43178352/"
  },
- "summary_ko": "BACKGROUND: Pancreatic cancer remains one of the most lethal malignancies worldwide due to aggressive tumor progression, delayed diagnosis, extensive metastasis, and resistance to conventional chemotherapy. Messenger RNA (mRNA) vaccines have emerged as promising therapeutic platforms capable of inducing potent antigen-specific immune responses; however, limited intracellular delivery and inefficient antigen presentation continue to restrict their clinical efficacy.",
- "summary_source": "excerpt",
+ "summary_ko": "본 연구는 면역정보학 및 컴퓨터 면역학적 접근을 통해 mesothelin(MSLN), MUC1, survivin(BIRC5), KRAS G12D 돌연변이를 표적하는 새로운 R8 펩타이드 강화 다중 에피토프 mRNA 백신을 설계하고 평가했습니다. 연구진은 면역원성과 안정성이 높은 12개의 에피토프를 선정하여 옥타-아르기닌(octa-arginine, R8) 세포막 투과 펩타이드를 결합한 268개의 아미노산으로 구성된 백신 구조체를 설계했습니다. 면역 시뮬레이션 결과, 부스터 면역 접종 후 IgG 항체 생산 3.4배 증가, CD8+ T세포 반응 2.8배 증가, CD4+ T세포 활성화 2.5배 증가를 예측했습니다. 또한 인터페론-가마(interferon-gamma) 생산이 72% 증가하고 종양 성장 억제율이 74%에 달할 것으로 예측되었습니다. 초록에 명시된 임상 환자 대상 결과는 없습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Computational design and molecular dynamics validation of an R8 cell-penetrating multi-epitope mRNA vaccine targeting pancreatic cancer: an integrated immunoinformatics and immune simulation approach",
- "title_ko": null,
+ "title_ko": "췌장암을 표적하는 R8 세포막 투과 다중 에피토프 mRNA 백신의 컴퓨터 설계 및 분자 동역학 검증",
  "trial": null,
  "type": "paper"
 }

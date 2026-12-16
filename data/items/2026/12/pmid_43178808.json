@@ -11,6 +11,8 @@
   "Du Y"
  ],
  "categories": [
+  "diagnosis",
+  "basic",
   "treatment"
  ],
  "entities": [],
@@ -25,7 +27,11 @@
  ],
  "id": "pmid:43178808",
  "importance": 0.66,
- "key_points_ko": [],
+ "key_points_ko": [
+  "췌장암은 매우 공격적인 악성종양으로 미국에서 암 관련 사망 원인 3위입니다.",
+  "순환종양세포(CTC)는 종양 재발의 씨앗으로 불리며 말초혈액에서 검출됩니다.",
+  "단일세포 시퀀싱 기술의 발전으로 순환종양세포(CTC)를 이용한 종양 이질성 극복과 실시간 모니터링이 가능해졌습니다."
+ ],
  "last_updated": "2026-12-14",
  "links": {
   "doi": "10.3389/fonc.2026.1982237",
@@ -48,11 +54,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43178808/"
  },
- "summary_ko": "Pancreatic cancer is a highly aggressive malignancy of the gastrointestinal tract, characterized by an extremely poor prognosis. In the United States, pancreatic cancer is currently the third leading cause of cancer-related death, and its mortality burden remains substantial.",
- "summary_source": "excerpt",
+ "summary_ko": "이 논문은 예후가 극도로 나쁜 공격적인 소화기 암인 췌장암에서 순환종양세포(CTC) 연구의 최근 진전을 요약한 종합 리뷰입니다. 초석이 되는 순환종양세포(CTC)는 말초혈액에서 검출되며 종양의 침습과 전이를 촉진하는 역할을 합니다. 단일세포 시퀀싱(single-cell sequencing) 기술의 발전과 함께, 순환종양세포(CTC)는 종양의 유전체적 특성을 반영하고 종양 이질성(tumor heterogeneity)의 한계를 극복하는 데 도움을 줍니다. 본 문헌 고찰은 실험적 연구와 임상시험의 결과를 통합하여 췌장암 관리에서 순환종양세포(CTC) 검출의 중요성을 조명합니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Advancements in circulating tumor cell research in pancreatic cancer: a comprehensive review",
- "title_ko": null,
+ "title_ko": "췌장암 순환종양세포 연구의 최신 동향: 종합적 문헌 고찰",
  "trial": null,
  "type": "paper"
 }

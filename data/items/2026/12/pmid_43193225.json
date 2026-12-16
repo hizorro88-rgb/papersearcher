@@ -1,0 +1,56 @@
+{
+ "abstract": "BACKGROUND: Coincident malignancies are increasingly encountered in patients with pancreatic ductal adenocarcinoma (PDAC), yet their impact on outcomes after curative-intent resection remains unclear. We evaluated their prevalence and prognostic significance in a large resected PDAC cohort.\nMETHODS: We retrospectively analyzed all patients undergoing R0/R1 resection for PDAC between 2000 and 2025. Patients were stratified by coincident malignancies (none, prior, synchronous). Clinicopathological characteristics, postoperative outcomes and overall survival (OS) were compared using Kaplan-Meier analysis and Cox regression.\nRESULTS: Among 642 patients, 134 (21%) had at least one coincident malignancy, including 97 (15%) prior and 37 (6%) synchronous malignancies. Patients with coincident malignancies were older (median 74 vs. 67 years; p < 0.001), had higher ASA scores (p = 0.012), and experienced more postoperative morbidity (48% vs. 37%; p = 0.044). Five-year OS was 26.6% in patients without coincident malignancy, 21.3% in those with prior malignancy, and 28.6% in those with synchronous malignancy (p = 0.348). On multivariable analysis, neither prior (HR 1.0, 95% CI 0.7-1.3; p = 0.917) nor synchronous malignancy (HR 1.2, 95% CI 0.8-2.0; p = 0.400) was significantly associated with OS, consistently across sensitivity analyses. Established prognostic factors included age, ASA score, nodal status, resection margin, tumor grade, perineural invasion, and adjuvant chemotherapy.\nCONCLUSION: Coincident malignancies affect one in five patients undergoing curative-intent PDAC resection. Although associated with older age and greater comorbidity, no significant difference in long-term survival was observed in these carefully selected patients. Given the small synchronous subgroup, a prior or synchronous malignancy alone should not preclude curative surgical treatment, but warrants careful multidisciplinary evaluation.",
+ "authors": [
+  "Franz V",
+  "Merkel S",
+  "Krautz C",
+  "Weber GF",
+  "Grützmann R",
+  "Brunner M"
+ ],
+ "categories": [
+  "treatment",
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-16",
+ "history": [
+  {
+   "date": "2026-12-16",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43193225",
+ "importance": 0.77,
+ "key_points_ko": [],
+ "last_updated": "2026-12-16",
+ "links": {
+  "doi": "10.1016/j.pan.2026.12.003",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43193225"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-09",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Pancreatology",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43193225/"
+ },
+ "summary_ko": "BACKGROUND: Coincident malignancies are increasingly encountered in patients with pancreatic ductal adenocarcinoma (PDAC), yet their impact on outcomes after curative-intent resection remains unclear. We evaluated their prevalence and prognostic significance in a large resected PDAC cohort.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Prognostic impact of prior and synchronous malignancies in patients undergoing resection for pancreatic ductal adenocarcinoma",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

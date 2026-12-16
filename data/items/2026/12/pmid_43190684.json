@@ -1,0 +1,59 @@
+{
+ "abstract": "PURPOSE: Evidence for salvage radiotherapy (RT) in isolated locally recurrent pancreatic ductal adenocarcinoma (PDAC) is limited. We characterized outcomes and toxicity after salvage RT and explored outcomes after chemoradiotherapy (CRT) and stereotactic body radiotherapy (SBRT).\nMETHODS: We retrospectively analyzed 22 patients treated with CRT (n = 10) or SBRT (n = 12) after surgery. Overall survival (OS) and local progression-free survival (LPFS; local progression or death) were measured from RT initiation. Acute and late toxicity were graded using CTCAE v5.0. Modality comparisons were secondary and exploratory.\nRESULTS: Median follow-up was 44.4 months. In the pooled cohort, median OS was 32.7 months and median LPFS was 13.9 months; 1‑ and 2‑year OS were 81.1% and 66.2%, respectively, with predominantly grade 1-2 adverse events. Grade 3 leukopenia occurred in one CRT patient. Concurrent chemotherapy was discontinued in 3/10 CRT patients. Median OS was 25.4 months after CRT and 53.8 months after SBRT (hazard ratio [HR] for SBRT/CRT, 0.73; 95% confidence interval [CI], 0.24-2.20). Median LPFS was 15.2 and 13.3 months, respectively (HR, 1.62; 95% CI, 0.58-4.48), with 12-month LPFS rates of 56.2% and 58.3%, respectively. All patients with nodal recurrence received CRT; among N0 patients, the OS HR was 1.02 (95% CI, 0.30-3.41).\nCONCLUSION: Salvage RT was associated with encouraging survival, promising local disease control, and favorable related toxicity. Although CRT and SBRT showed similar early LPFS estimates, patient selection and the small cohort prevent reliable comparisons of treatment effectiveness.",
+ "authors": [
+  "Kessler C",
+  "Mogler C",
+  "Friess H",
+  "Reichert M",
+  "Schmid RM",
+  "Combs SE",
+  "Münch S",
+  "Dobiasch S"
+ ],
+ "categories": [
+  "treatment"
+ ],
+ "entities": [
+  "sbrt"
+ ],
+ "evidence": "observational",
+ "first_seen": "2026-12-16",
+ "history": [
+  {
+   "date": "2026-12-16",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43190684",
+ "importance": 0.71,
+ "key_points_ko": [],
+ "last_updated": "2026-12-16",
+ "links": {
+  "doi": "10.1007/s00066-026-02626-w",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43190684"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-15",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Strahlenther Onkol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43190684/"
+ },
+ "summary_ko": "PURPOSE: Evidence for salvage radiotherapy (RT) in isolated locally recurrent pancreatic ductal adenocarcinoma (PDAC) is limited. We characterized outcomes and toxicity after salvage RT and explored outcomes after chemoradiotherapy (CRT) and stereotactic body radiotherapy (SBRT).",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Survival and local disease control after salvage radiotherapy for locally recurrent pancreatic ductal adenocarcinoma",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

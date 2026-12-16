@@ -1,29 +1,6 @@
 {
  "runs": [
   {
-   "date": "2026-10-16",
-   "llm": {
-    "attempted": 99,
-    "cache_read_tokens": 0,
-    "errors": [],
-    "failed": 0,
-    "input_tokens": 213608,
-    "model": "gemini-3.5-flash-lite",
-    "models_used": {
-     "gemini-3.5-flash-lite": 52,
-     "gemini-3.6-flash": 8,
-     "gemini-3.7-flash": 20,
-     "gemini-3.8-flash": 19
-    },
-    "output_tokens": 75347,
-    "provider": "gemini",
-    "succeeded": 99
-   },
-   "new": 39,
-   "total": 640,
-   "updated": 1
-  },
-  {
    "date": "2026-10-17",
    "llm": {
     "attempted": 51,
@@ -1619,24 +1596,56 @@
    "new": 30,
    "total": 1863,
    "updated": 2
+  },
+  {
+   "date": "2026-12-16",
+   "llm": {
+    "attempted": 50,
+    "cache_read_tokens": 1498,
+    "errors": [
+     "pmid:43193225: ReadTimeout: The read operation timed out",
+     "pmid:43190684: ReadTimeout: The read operation timed out",
+     "pmid:43191835: ReadTimeout: The read operation timed out",
+     "nct:NCT07805954: ReadTimeout: The read operation timed out",
+     "pmid:43182142: ReadTimeout: The read operation timed out",
+     "nct:NCT06203821: ReadTimeout: The read operation timed out",
+     "pmid:43186768: RuntimeError: gemini-3.5-flash-lite: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later / gemi",
+     "nct:NCT05038254: RuntimeError: gemini-3.5-flash-lite: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later"
+    ],
+    "failed": 8,
+    "input_tokens": 89875,
+    "model": "gemini-3.6-flash",
+    "models_used": {
+     "gemini-3.5-flash-lite": 17,
+     "gemini-3.6-flash": 19,
+     "gemini-3.7-flash": 1,
+     "gemini-3.8-flash": 5
+    },
+    "output_tokens": 31046,
+    "provider": "gemini",
+    "succeeded": 42
+   },
+   "new": 6,
+   "total": 1869,
+   "updated": 0
   }
  ],
  "sources": {
   "clinicaltrials": {
-   "at": "2026-12-15T15:10:51+00:00",
+   "at": "2026-12-16T09:22:55+00:00",
    "count": 26,
    "error": null,
    "ok": true
   },
   "europepmc": {
-   "at": "2026-12-15T15:11:34+00:00",
-   "count": 3,
-   "error": null,
-   "ok": true
+   "at": "2026-12-16T09:22:56+00:00",
+   "count": 0,
+   "error": "HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%28TITLE%3A%22pancreatic+cancer%22+OR+TITLE%3A%22pancreatic+adenocarcinoma%22+OR+TITLE%3APDAC+OR+TITLE%3A%22pancreatic+ductal%22%29+AND+%28SRC%3APPR%29%29+AND+%28FIRST_PDATE%3A%5B2026-12-13+TO+2026-12-16%5D%29&format=json&resultType=core&pageSize=100&sort=P_PDATE_D+desc'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+   "ok": false
   },
   "pubmed": {
-   "at": "2026-12-15T15:10:50+00:00",
-   "count": 50,
+   "at": "2026-12-16T09:22:55+00:00",
+   "count": 42,
    "error": null,
    "ok": true
   }

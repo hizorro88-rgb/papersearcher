@@ -9,12 +9,13 @@
   "Gurzu S"
  ],
  "categories": [
+  "basic",
+  "diagnosis",
   "drug",
-  "treatment",
-  "diagnosis"
+  "treatment"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "observational",
  "first_seen": "2026-12-14",
  "history": [
   {
@@ -24,8 +25,13 @@
   }
  ],
  "id": "pmid:43181096",
- "importance": 0.7,
- "key_points_ko": [],
+ "importance": 0.77,
+ "key_points_ko": [
+  "환자들의 중앙 생존기간(OS)은 5개월, 무진행 생존기간(PFS)은 2개월이었습니다.",
+  "PD-L1 양성률은 사용된 클론과 세포 구획에 따라 3.8%에서 31.6%까지 다양하게 나타났습니다.",
+  "연령, 전신 수행능력(ECOG), 전이 여부, 항암치료 여부는 생존과 강하게 연관되었습니다.",
+  "조정 분석 후, 10가지 PD-L1 측정값 모두 전체 생존기간(OS)이나 무진행 생존기간(PFS)을 독립적으로 예측하지 못했습니다."
+ ],
  "last_updated": "2026-12-14",
  "links": {
   "doi": "10.15403/jgld-7715",
@@ -47,11 +53,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43181096/"
  },
- "summary_ko": "BACKGROUND AND AIMS: Pancreatic ductal adenocarcinoma (PDAC) is characterized by poor survival, a profoundly immunosuppressive microenvironment, and near-universal activation of RAS signaling. Whether programmed death-ligand 1 (PD-L1) carries prognostic or predictive information in PDAC remains unresolved, partly because published studies have used different antibody clones, scoring systems, and tissue compartments.",
- "summary_source": "excerpt",
+ "summary_ko": "이 연구는 췌관선암(PDAC) 환자 79명을 대상으로 5가지 서로 다른 PD-L1 항체 클론을 사용하여 종양 세포와 기질 세포에서의 PD-L1 발현을 평가했습니다. 전체 환자의 중앙 연령은 70세였으며, 50명(63.3%)이 전이성 질환을 가지고 있었습니다. 연구 결과 전체 생존기간(OS) 중앙값은 5개월, 무진행 생존기간(PFS) 중앙값은 2개월이었습니다. 조정 분석 결과, PD-L1 발현은 생존기간을 독립적으로 예측하지 못했습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Comprehensive Evaluation of Tumoral and Stromal PD-L1 Expression Using Five Antibody Clones in Pancreatic Ductal Adenocarcinoma: Prognostic Significance and Clinical Implications in the Era of KRAS-Targeted Therapy",
- "title_ko": null,
+ "title_ko": "췌관선암에서 5가지 항체 클론을 이용한 종양 및 기질 PD-L1 발현의 종합적 평가: 예후적 유의성과 KRAS 표적 치료 시대의 임상적 시사점",
  "trial": null,
  "type": "paper"
 }

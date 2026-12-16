@@ -34,7 +34,7 @@ search:
 | [전이성 췌장암 환자에서 mFOLFIRINOX 또는 NALIRIFOX 화학요법과 병용한 setidegrasib의 효과와 안전성…](../trials/NCT07409272.md) | 3상 | 모집 중 | 8 |
 | [경계성 절제 가능 및 국소 진행성 췌장암 환자에서 PD-L1 항체와 병용한 AG 요법 후 FOLFIRINOX 요법을 시행하는…](../trials/NCT07208539.md) | 2상 | 모집 예정 | - |
 | [국소 진행성 췌장암 환자를 위한 정위체부방사선치료(SBRT)와 NALIRIFOX 병용 임상시험](../trials/NCT07173387.md) | 2상 | 모집 중 | - |
-| [전이성 췌장관선암 환자의 1차 치료로서 NALIRIFOX와 GnP의 월별 교대 투여](../trials/NCT07163273.md) | 2상 | 모집 중 | - |
+| [전이성 췌관선암 1차 치료로서 NALIRIFOX와 GnP의 매월 교대 요법에 관한 2상 임상시험](../trials/NCT07163273.md) | 2상 | 모집 중 | - |
 | [국소 진행성 및 전이성 췌장암 환자에서 NALIRIFOX와 변형 젬시타빈·나브-파클리탁셀·시스플라틴(mGAP)을 비교하는 2…](../trials/NCT07076212.md) | 2상 | 모집 중 | - |
 | [복강 내 paclitaxel 및 NALIRIFOX 병용요법을 이용한 복막 전이 췌관선암 임상시험](../trials/NCT07030283.md) | 1상 | 모집 중 | - |
 | [경계성 절제 가능 췌장암 치료를 위한 수술 전 NALIRIFOX 요법, Nectar 임상시험](../trials/NCT06821997.md) | 2상 | 모집 중 | - |

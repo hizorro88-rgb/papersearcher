@@ -1,0 +1,54 @@
+{
+ "abstract": "KRAS-mutant cancers are generally treated by suppressing oncogenic signaling. Here, we investigated whether endogenous lipidation machinery could instead be used to spatially perturb that signaling. The thioester-bearing peptide precursor Stb-DPhe-DPhe-SAc (1) potently reduced PANC-1 cell viability, whereas its fluorescent analog Stb-DDap(NBD)-DPhe-SAc (2), in which one D-phenylalanine is replaced by NBD-functionalized D-diaminopropionic acid, enabled imaging of accumulation. Synthetic palmitoylated 1 displayed increased assembly propensity, while fluorescent analog 2 accumulated at the Golgi in a 2-bromopalmitate-sensitive manner. Compound 1 increased plasma-membrane-associated KRAS staining and ERK/AKT phosphorylation and induced pronounced LC3B and p62 remodeling. Inhibition of palmitoylation suppressed Golgi accumulation, attenuated the LC3B response, and rescued cell viability. These findings support a model in which cellular S-acylation drives organelle-localized molecular assembly that perturbs KRAS localization, oncogenic signaling, and associated stress responses. This work identifies endogenous lipidation machinery as a synthetic handle for spatial control of cancer signaling and killing pancreatic cancer cells.",
+ "authors": [
+  "Liu Z",
+  "Tan W",
+  "Zhang Q",
+  "Zou L",
+  "Xu B"
+ ],
+ "categories": [
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-16",
+ "history": [
+  {
+   "date": "2026-12-16",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43191835",
+ "importance": 0.69,
+ "key_points_ko": [],
+ "last_updated": "2026-12-16",
+ "links": {
+  "doi": "10.1002/cbic.70640",
+  "nct": [],
+  "pmcid": "PMC13873025",
+  "pmid": "43191835"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-28",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Chembiochem",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43191835/"
+ },
+ "summary_ko": "KRAS-mutant cancers are generally treated by suppressing oncogenic signaling. Here, we investigated whether endogenous lipidation machinery could instead be used to spatially perturb that signaling.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Hijacking Cellular S-Acylation With Molecular Assemblies Rewires Oncogenic Signaling for Killing Pancreatic Cancer Cells",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

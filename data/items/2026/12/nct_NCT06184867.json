@@ -3,6 +3,8 @@
  "authors": [],
  "categories": [
   "trial",
+  "supportive",
+  "diagnosis",
   "treatment"
  ],
  "entities": [],
@@ -17,7 +19,11 @@
  ],
  "id": "nct:NCT06184867",
  "importance": 0.61,
- "key_points_ko": [],
+ "key_points_ko": [
+  "연구 목표 인원은 51명이며, 파일럿 시험 단계에는 36명이 참여했습니다.",
+  "참가자는 RA 중재 그룹과 향상된 표준 치료(EUC) 그룹 중 하나로 무작위 배정되었습니다.",
+  "주요 평가지표는 유전 검사(GT) 수용률입니다."
+ ],
  "last_updated": "2026-12-15",
  "links": {
   "doi": null,
@@ -41,8 +47,8 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT06184867"
  },
- "summary_ko": "This study seeks to enhance genetic education and increase the uptake of genetic testing for hereditary cancer risk among cancer survivors. The study will focus on the feasibility and acceptability of a digital intervention designed to improve cancer genomic care.",
- "summary_source": "excerpt",
+ "summary_ko": "이 연구는 암 생존자를 대상으로 유전 교육을 강화하고 유전 검사(genetic testing, GT) 수용률을 높이기 위해 진행되었습니다. 연구의 목표는 CATALYST 디지털 중재(관계형 에이전트, RA)의 사용성과 수용 가능성을 평가하는 것입니다. 참가자는 RA 중재 그룹 또는 향상된 표준 치료(EUC) 그룹 무작위 배정되었습니다. 주요 평가지표는 유전 검사 수용률입니다.",
+ "summary_source": "llm",
  "tags": [
   "hereditary cancer",
   "genetic testing",
@@ -51,7 +57,7 @@
   "chatbot"
  ],
  "title": "Choices About Genetic Testing And Learning Your Risk With Smart Technology",
- "title_ko": null,
+ "title_ko": "스마트 기술을 이용한 유전 검사 및 위험도 확인에 관한 선택 연구",
  "trial": {
   "conditions": [
    "Ovarian Cancer",
@@ -64,7 +70,7 @@
    "Prostate Cancer"
   ],
   "contacts": [],
-  "eligibility_ko": null,
+  "eligibility_ko": "선정 기준:\n- 18세 이상\n- 난소암, 난관암, 복막암, 유방암, 췌장암, 대장암, 자궁내막암 또는 전립선암 진단 이력\n- NCCN 기준에 따른 생식세포 유전 검사(germline GT) 대상자\n- 영어 구사 및 독해 가능\n- 동의서 제공 가능\n- 인터넷 접속 가능(스마트폰, 태블릿, 컴퓨터)\n\n제외 기준:\n- 소아 환자 제외\n- 사용자 및 사용성 테스트 단계에 참여했던 참가자는 파일럿 시험에 참여 불가\n- 이전에 유전성 암 위험에 대한 생식세포 유전 검사를 이미 받은 경우 참여 불가",
   "eligibility_text": "Inclusion Criteria:\n\nUser/Usability Testing\n\n1. Age 18 or older\n2. Diagnosed with ovarian, fallopian tube, peritoneal, breast, pancreatic, colorectal, endometrial or prostate cancer\n3. Speak/read and understand English\n4. Capable of providing informed consent\n5. Have Internet access (via smartphone, tablet, or computer)\n\nRandomized Feasibility Trial\n\n1. Age 18 or older\n2. Diagnosed with ovarian, fallopian tube, peritoneal, breast, pancreatic, colorectal, endometrial or prostate cancer\n3. Meet National Comprehensive Cancer Network (NCCN) criteria for germline GT\n4. Speak/read and understand English\n5. Capable of providing informed consent\n6. Have Internet access (via smartphone, tablet or computer)\n\nExclusion Criteria:\n\nParticipants will be 18 years of age or older because germline genetic testing is generally not recommended in children when the test results would not impact clinical management. Participants from the user and usability testing phases are not eligible for the feasibility trial. Feasibility trial participants cannot have previously undergone germline GT for hereditary cancer risk.",
   "enrollment": 51,
   "has_results": true,
@@ -81,15 +87,17 @@
    "biomarkers_excluded": [],
    "biomarkers_required": [],
    "ecog_max": null,
-   "key_exclusions_ko": [],
+   "key_exclusions_ko": [
+    "이전에 생식세포 유전 검사를 받은 적이 있는 경우"
+   ],
    "max_prior_lines": null,
    "measurable_required": null,
    "min_prior_lines": null,
-   "notes_ko": "",
+   "notes_ko": "유전성 암 위험이 있는 췌장암을 포함한 암 생존자 대상 디지털 중재 및 유전 검사 수용률 평가 연구",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [],
-   "source": "rules"
+   "source": "llm"
   },
   "max_age": null,
   "min_age": "18 Years",

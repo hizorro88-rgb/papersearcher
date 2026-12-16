@@ -20,9 +20,9 @@
  "id": "nct:NCT05239143",
  "importance": 0.7,
  "key_points_ko": [
-  "목표 인원은 180명입니다.",
-  "대상 질환에는 췌장암이 포함됩니다.",
-  "구체적인 유효성 및 생존율 결과는 초록에 명시되지 않았습니다."
+  "진행성 또는 전이성 상피세포 유래 고형암 환자 목표 인원 180명을 대상으로 진행하는 1상 임상시험입니다.",
+  "MUC1-C 항원을 표적으로 하는 동종 CAR-T 세포치료제 P-MUC1C-ALLO1의 권장 2상 용량을 탐색합니다.",
+  "ECOG 수행능력 점수 0~1점인 환자를 대상으로 단일 및 다중 용량 투여를 평가합니다."
  ],
  "last_updated": "2026-12-15",
  "links": {
@@ -47,11 +47,11 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT05239143"
  },
- "summary_ko": "A Phase 1, open label, dose escalation and expanded cohort study of P-MUC1C-ALLO1 in adult subjects with advanced or metastatic epithelial derived solid tumors, including but not limited to the tumor types listed below. This is an open label, multi-center Phase 1 study that will follow a 3 + 3 design of dose-escalating cohorts of single and multiple doses of P-MUC1C-ALLO1 to determine a Recommended Phase 2 Dose (RP2D).",
- "summary_source": "excerpt",
+ "summary_ko": "이 임상시험은 진행성 또는 전이성 상피세포 유래 고형암 환자를 대상으로 동종 카메릭 항원 수용체(CAR)-T 세포치료제인 P-MUC1C-ALLO1의 안전성과 내약성을 평가하는 1상 연구입니다. 췌장암, 유방암, 난소암, 비소세포폐암, 대장암 환자 등이 포함됩니다. Mucin1 C-터미널(MUC1-C) 항원을 표적으로 하는 치료제의 권장 2상 용량(RP2D)을 결정하고 치료 반응을 추적합니다. 필요한 경우 리미두시드(Rimiducid)를 투여할 수 있습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "P-MUC1C-ALLO1 Allogeneic CAR-T Cells in the Treatment of Subjects With Advanced or Metastatic Solid Tumors",
- "title_ko": "진행성 또는 전이성 고형암 환자를 위한 동종유래 P-MUC1C-ALLO1 CAR-T 세포 치료제 1상 임상시험",
+ "title_ko": "진행성 또는 전이성 고형암 환자를 대상으로 한 동종 CAR-T 세포치료제 P-MUC1C-ALLO1의 1상 임상시험",
  "trial": {
   "conditions": [
    "Breast Cancer",
@@ -65,7 +65,7 @@
    "Gastric Cancer"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준: \n- 18세 이상의 남성 또는 여성으로 기대여명이 3개월 초과인 환자\n- 절제 불가능한 국소 진행성 또는 전이성 상피세포 유래 암 진단이 확정된 환자\n- 이전 치료 중 또는 치료 후 진행되었거나, 현재 치료에 불내성/독성이 발생했거나, 다른 기존 치료 옵션에 부적격이거나 거부했으며 측정 가능한 병변이 있는 환자\n- ECOG 수행능력 평가 0에서 1 또는 Karnofsky 수행능력 70% 이상인 환자\n- 사전 결정된 매개변수 내에서 적절한 주요 장기 기능을 가진 환자\n제외 기준: \n- 정맥 접근이 부적절한 환자\n- 연구 대상 악성肿瘤 외에 활동성 제2의 악성肿瘤이 있는 환자\n- 임신 중이거나 수유 중인 환자\n- 자가면역질환의 병력이 있거나 활동성 자가면역질환이 있는 환자\n- 뇌졸중, 간질 등 유의미한 중추신경계(CNS) 질환 병력이 있는 환자\n- 림프구 고갈 화학요법 시작 2주 이내에 항암제를 투여받은 환자",
+  "eligibility_ko": "선정 기준: - 만 18세 이상이며 기대 수명이 3개월 초과인 환자 - 절제 불가능한 국소 진행성 또는 전이성 상피 유래 암 확진 환자 - 이전 치료 중 또는 치료 후 진행했거나, 기존 치료에 내약성이 없거나 치료를 거부한 환자 - 측정 가능한 병변을 보유한 환자 - ECOG 수행능력 점수 0~1점 또는 카르노프스키 점수 70% 이상인 환자 - 보관된 종양 조직이 있거나 조직 검사에 동의한 환자 제외 기준: - 증상이 있거나 알려진 중추신경계 뇌전이가 있는 환자 - 활동성 자가면역질환의 병력 또는 현재 질환이 있는 환자 - NYHA Class III/IV 심부전, 불안정형 협심증, 심근경색 병력이 있는 심장질환 환자 - 활동성 전신 감염이 있는 환자 - 최근 5년 이내 다른 활동성 악성 종양이 있었던 환자",
   "eligibility_text": "Inclusion Criteria:\n\n* Males or females, Subjects ≥18 years with life expectancy \\>3 months\n* Must have a confirmed diagnosis of unresectable, locally advanced or metastatic epithelial-derived cancer\n* Must have progressed during or after last therapy, developed intolerance/toxicity to current treatment, or ineligible or refused other existing treatment options, and have measurable disease\n* Must have an Eastern Cooperative Oncology Group (ECOG) performance status of 0 to 1 or Karnofsky performance status ≥70%\n* Must have adequate vital organ function within pre-determined parameters\n* Must have archived tumor tissue available or consent to a biopsy collection\n* Must be willing to practice birth control\n* Must have a negative pregnancy test at screening and prior to initiating lymphodepletion chemotherapy or study drug administration\n* Must have recovered from toxicities due to prior therapies\n\nExclusion Criteria:\n\n* Has inadequate venous access\n* Has an active second malignancy (not disease free for at least 5 years) in addition to the studied malignancy, excluding low-risk neoplasms such as non-metastatic basal cell or squamous cell skin carcinoma\n* Is pregnant or lactating\n* Has a history of or active autoimmune disease\n* Has a history of significant central nervous system (CNS) disease, such as stroke, epilepsy\n* Has an active systemic (viral, bacterial, or fungal) infection\n* Has New York Heart Association (NYHA) Class III or IV heart failure, unstable angina, or a history of myocardial infarction or significant arrhythmia\n* Has any psychiatric or medical disorder that would preclude safe participation in and/or adherence to the protocol\n* Has received anticancer medications within 2 weeks of the time of initiating lymphodepletion\n* Has received immunosuppressive medications within 2 weeks of administration of P-MUC1C-ALLO1, and/or expected to require them while enrolled in the study\n* Has received systemic corticosteroid therapy within 1 week of the administration of P-MUC1C-ALLO1 or is expected to require it during the course of the study\n* Has known CNS metastases or symptomatic CNS involvement\n* Has a history of significant liver disease or active liver disease\n* Has a history of known genetic predisposition to HLH/MAS\n* Has received anti-cancer monoclonal antibody therapy within 4 weeks of initiating LD therapy",
   "enrollment": 180,
   "has_results": false,
@@ -82,18 +82,23 @@
    "biomarkers_excluded": [],
    "biomarkers_required": [],
    "ecog_max": 1,
-   "key_exclusions_ko": [],
+   "key_exclusions_ko": [
+    "증상이 있거나 알려진 중추신경계(CNS) 뇌전이 환자",
+    "활동성 자가면역질환 병력이 있는 환자",
+    "중증 심부전(NYHA III/IV) 또는 불안정형 협심증 환자",
+    "활동성 전신 감염 환자"
+   ],
    "max_prior_lines": null,
    "measurable_required": true,
    "min_prior_lines": 1,
-   "notes_ko": "",
+   "notes_ko": "이전 치료 후 진행한 절제 불가능한 국소 진행성 또는 전이성 췌장암 등 상피 유래 고형암 환자",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [
     "metastatic",
     "locally_advanced"
    ],
-   "source": "rules"
+   "source": "llm"
   },
   "max_age": null,
   "min_age": "18 Years",

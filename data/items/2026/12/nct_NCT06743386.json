@@ -22,9 +22,9 @@
  "id": "nct:NCT06743386",
  "importance": 0.74,
  "key_points_ko": [
-  "이전 치료 경험이 없고 전이가 없는 국소 진행성 췌장선암 환자 30명을 대상으로 진행됩니다.",
-  "초음파 내시경 유도하 고주파 절제술(EUS-RFA)과 FOLFIRINOX 병용 치료의 시술 가능성 및 효과를 검증합니다.",
-  "종양의 열절제를 통해 화학요법 약물 침투성을 높이고 면역 반응을 자극하는 효과를 기대합니다."
+  "이전에 항암 치료를 받은 적이 없고 전이가 없는 국소 진행성 및 수술 불가 췌장관선암 환자 30명을 대상으로 합니다.",
+  "초음파 내시경 유도하 고주파 절제술(EUS-RFA)과 표준 항암제 FOLFIRINOX(폴피리녹스)의 병용 치료 타당성을 평가합니다.",
+  "종양 기질을 열로 완화하여 항암제 투여 효율을 높이고 면역 반응 유도를 도모합니다."
  ],
  "last_updated": "2026-12-14",
  "links": {
@@ -49,15 +49,15 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT06743386"
  },
- "summary_ko": "Pancreatic adenocarcinoma (PDAC) constitutes 90% of pancreatic tumors and is projected to become the second leading cause of cancer-related mortality in Europe by 2030. In France, its incidence doubled in men and tripled in women between 1982 and 2012.",
- "summary_source": "excerpt",
+ "summary_ko": "본 연구는 수술이 불가능하거나 국소 진행성 및 경계성 수술 가능 상태인 전이 없는 췌장암 환자를 대상으로 진행됩니다. 초음파 내시경 유도하 고주파 절제술(EUS-RFA)과 FOLFIRINOX(폴피리녹스) 화학요법을 병용하여 치료의 타당성과 무진행 생존기간(PFS) 개선 효과를 평가합니다. 고주파 열치료를 통해 종양 주변의 섬유성 기질 장벽을 완화하고 약물 전달을 도우며 면역 반응을 유도하는 것을 목표로 합니다. 총 30명의 환자를 대상으로 안전성과 치료 가능성을 검증합니다.",
+ "summary_source": "llm",
  "tags": [
   "EUS-Guided Radiofrequency Ablation (RFA)",
   "Pancreatic Tumor Ablation",
   "Minimally Invasive Tumor Treatment"
  ],
  "title": "Pilot Study of EUS-Guided Radiofrequency and FOLFIRINOX in Advanced Pancreatic Cancer (RadioFAP )",
- "title_ko": "진행성 췌장암 환자를 대상으로 한 초음파 내시경 유도하 고주파 절제술 및 FOLFIRINOX 병용요법의 시범 연구 (RadioFAP)",
+ "title_ko": "진행성 췌장암 환자에서 초음파 내시경 유도하 고주파 절제술과 FOLFIRINOX 병용 요법에 대한 파일럿 연구(RadioFAP)",
  "trial": {
   "conditions": [
    "Pancreatic Adenocarcinoma"
@@ -69,7 +69,7 @@
     "phone": "+33472117513"
    }
   ],
-  "eligibility_ko": "선정 기준:\n- 만 18세 이상 환자\n- 조직학적/세포학적으로 확인되고 전이가 없는 국소 진행성, 경계성 수술 가능 또는 수술 불가능한 췌장선암 환자\n- 이전에 항암 치료를 받은 적이 없는 환자\n- 세계보건기구(WHO) 수행능력 평가 점수 1점 이하\n- RECIST v1.1 기준 측정 가능한 병변을 가진 환자\n- 초음파 내시경으로 접근 가능한 췌장 종양을 가진 환자\n\n제외 기준:\n- 원격 전이가 확인된 환자\n- 5-FU, oxaliplatin(옥살리플라틴), irinotecan(이리노테칸) 치료 금기 환자\n- 기저 신경병증, 길버트 증후군 또는 UGT1A1*28/*28 유전자형 환자\n- 최근 5년 이내 다른 동시 암 병력이 있는 환자 (완치된 경부 상피내암, 기저세포암 등 제외)\n- 이식형 심박동기 또는 제세동기를 삽입한 환자",
+  "eligibility_ko": "선정 기준: • 만 18세 이상 환자 • 조직학적 또는 세포학적으로 확진된 국소 진행성, 경계성 수술 가능 또는 수술 불가능한 췌장관선암 환자 • 원격 전이가 없는 환자 • 이전 항암 치료 경험이 없는 환자 • 세계보건기구(WHO) 수행능력 평가 점수 1점 이하 • RECIST v1.1 기준에 따른 측정 가능한 병변 보유 환자 • 초음파 내시경(EUS) 접근이 가능한 종양 보유 환자 제외 기준: • 비관성 췌장 종양(내분비 종양, 선포세포 암종 등) • 원격 전이가 있는 환자 • 5-FU, oxaliplatin(옥살리플라틴), irinotecan(이리노테칸) 약물 투여 금기 환자 • 말초 신경병증, 길버트 증후군 또는 UGT1A1*28/*28 유전자형 환자 • 심장 박동기(페이스메이커) 또는 이식형 제세동기(ICD)를 착용한 환자 • 최근 5년 이내 다른 암 병력이 있는 환자",
   "eligibility_text": "Inclusion Criteria:\n\n1. Patients over the age of 18\n2. Patients with locally advanced, borderline resectable, or inoperable pancreatic adenocarcinoma, confirmed by histological or cytological tests and assessed through a multidisciplinary consultation.\n3. Patients without evidence of metastases.\n4. No prior anti-tumoral treatment.\n5. World Health Organization (WHO) performance status ≤ 1.\n6. Measurable tumor according to the RECIST v1.1 criteria: a tumor lesion with the largest diameter ≥ 20 mm using conventional imaging techniques or ≥ 10 mm using spiral CT scan.\n7. Patient who has provided written consent.\n8. Patient with no contraindications to general anesthesia.\n9. Pancreatic tumor accessible via endoscopic ultrasound.\n10. Patient enrolled in a social security program (beneficiary or dependent).\n\nExclusion Criteria:\n\n* 1\\. Other types of non-ductal or solid pancreatic tumors, including endocrine tumors, acinar cell adenocarcinoma, cystadenocarcinoma, and malignant ampullary tumors.\n\n  2\\. Presence of metastases. 3. Contraindication to treatment with 5FU, oxaliplatin, or irinotecan. 4. Patients with a tumor that could benefit from neoadjuvant treatment with radiochemotherapy or chemotherapy alone for secondary resection (decision by a multidisciplinary committee).\n\n  5\\. Pre-existing neuropathy, Gilbert's disease, or known UGT1A1\\*28/\\*28 genotype. 6. Chronic inflammatory bowel disease. 7. Other concurrent cancers, or a history of cancer within the last 5 years, except for in situ cervical cancer that has been treated or a properly treated basal cell carcinoma or squamous cell carcinoma.\n\n  8\\. Hereditary intolerance to fructose. 9. Individuals deprived of liberty or under guardianship. 10. Inability to follow up with the study due to geographical, social, or psychological reasons.\n\n  11\\. Contraindication to echo-endoscopy-guided cytopuncture (coagulation disorders or previously operated stomach).\n\n  12\\. Neutrophil count \\< 1500/mm³. 13. Platelet count \\< 70,000/mm³. 14. Patients are not effectively treated for neoplastic jaundice if present at diagnosis.\n\n  15\\. Patient in an exclusion period or currently participating in another clinical research protocol.\n\n  16\\. Patients are unable to understand or read the information/consent form. 17. Pregnant women or those wishing to become pregnant during the study period, or breastfeeding women.\n\n  18\\. Patients with implanted pacemakers or implantable cardioverter-defibrillators (ICDs).",
   "enrollment": 30,
   "has_results": false,
@@ -85,18 +85,24 @@
    "biomarkers_excluded": [],
    "biomarkers_required": [],
    "ecog_max": 1,
-   "key_exclusions_ko": [],
-   "max_prior_lines": null,
+   "key_exclusions_ko": [
+    "원격 전이가 있는 환자",
+    "5-FU, oxaliplatin, irinotecan 항암제 치료 금기 환자",
+    "기저 신경병증, 길버트 증후군 또는 UGT1A1*28/*28 유전자형 환자",
+    "심장 박동기 또는 이식형 제세동기(ICD)를 착용한 환자",
+    "최근 5년 이내 다른 암 병력이 있는 환자"
+   ],
+   "max_prior_lines": 0,
    "measurable_required": true,
-   "min_prior_lines": null,
-   "notes_ko": "",
+   "min_prior_lines": 0,
+   "notes_ko": "이전 항암 치료 경험이 없고 전이가 없는 국소 진행성 또는 수술 불가 췌장암 환자",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [
     "locally_advanced",
     "resectable"
    ],
-   "source": "rules"
+   "source": "llm"
   },
   "max_age": "90 Years",
   "min_age": "18 Years",

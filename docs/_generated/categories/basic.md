@@ -16,12 +16,72 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 677건 · 최근 30일 308건
+전체 687건 · 최근 30일 313건
 
 월별 보기: [2026-12](basic/2026-12.md) · [2026-11](basic/2026-11.md) · [2026-10](basic/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43190499"></a>
+#### [당뇨병 표현형에 따른 췌관선암 환자의 종양 주변 췌도 임상적 특성 및 병리학적 변화](https://pubmed.ncbi.nlm.nih.gov/43190499/)
+<small>Clinical Characteristics and Pathological Changes of Paratumoral Islets in Patients With Pancreatic Ductal Adenocarcinoma and Different Diabetes Phenotypes</small>
+
+`논문` `관찰연구` `기초연구` `진단·조기발견` `지지요법·삶의질` `수술` · 2026-01-01 · PubMed · J Diabetes Res · 중요도 0.67
+
+췌관선암(PDAC) 수술 환자 40명을 대상으로 당뇨병 동반 여부와 유병 기간에 따른 종양 주변 췌도의 병리학적 변화를 분석한 관찰 연구입니다. 환자들은 신규 당뇨(7명), 장기 당뇨(13명), 비당뇨(20명)의 세 군으로 분류되어 비종양 부위 면역세포 및 췌도 조직 검사를 받았습니다. 분석 결과 세 군 간 CD8 양성 및 FOXP3 양성 세포 밀도에서 유의미한 차이가 나타났습니다. 또한 종양표지자 CA19-9 수치는 FOXP3 양성 조절 T세포 밀도와 강한 양의 상관관계를 보였습니다.
+
+- 췌관선암 수술 환자 40명을 당뇨병 상태에 따라 세 군으로 나누어 종양 주변 조직을 비교했습니다.
+- 종양 주변 비종양 부위에서 CD8 양성 세포(p=0.003)와 FOXP3 양성 세포(p=0.035) 밀도에 유의미한 차이가 확인되었습니다.
+- 전체 환자에서 CA19-9 수치는 FOXP3 양성 세포 밀도와 유의한 양의 상관관계를 보였습니다(rs=0.749, p<0.0001).
+- 당뇨 환자군에서는 당뇨 유병 기간이 길수록 췌도 아밀로이드 폴리펩타이드(IAPP) 반응성이 높게 나타났습니다(rs=0.886, p<0.0001).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43190499/) · [DOI](https://doi.org/10.1155/jdr/3056878) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13871340/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43190499)</small>
+
+---
+<a id="pmid-43193122"></a>
+#### [종양 내 알테르나리아 진균 표적을 통한 덱틴-1 축 억제 및 췌장암 면역억제·항암제 내성 극복](https://pubmed.ncbi.nlm.nih.gov/43193122/)
+<small>Targeting an intratumoral Alternaria blocks the Dectin-1 axis to reverse immunosuppression and chemoresistance in pancreatic cancer</small>
+
+`논문` `전임상` `기초연구` `신약·치료제` `치료 전반` `수술` · 2026-12-15 · PubMed · J Immunother Cancer · 중요도 0.64
+
+본 연구는 췌장암(PDAC) 종양 내부의 진균 군집 중 알테르나리아(Alternaria)가 폴피리녹스(FOLFIRINOX) 선행항암치료 저항성 및 환자의 불량한 예후와 연관되어 있음을 밝혔습니다. 연구진은 동물 실험을 통해 알테르나리아가 베타글루칸-덱틴-1(Dectin-1)/CARD9-IL-6 신호전달 축을 활성화하여 골수유래면역억제세포(MDSC) 및 M2 대식세포를 유도함으로써 종양 성장을 촉진함을 확인했습니다. 또한 가상 스크리닝을 통해 발굴한 알테르나리아 억제 저분자 화합물인 JND3229를 FOLFIRINOX와 병용 투여했을 때 동물 모델에서 종양 성장이 억제되고 생존기간이 연장되었습니다.
+
+- 종양 내 알테르나리아(Alternaria)의 풍부도는 췌장암 환자의 불량한 예후를 독립적으로 예측했습니다(위험비 HR=3.40).
+- 알테르나리아는 면역억제 세포인 MDSC 및 M2 대식세포를 유도하여 면역 회피와 종양 진행을 촉진했습니다.
+- 알테르나리아 억제제 JND3229와 FOLFIRINOX의 병용 치료는 동물 모델에서 췌장암 성장을 억제하고 생존기간을 유의미하게 연장했습니다(위험비 HR=0.158).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43193122/) · [DOI](https://doi.org/10.1136/jitc-2026-015771) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43193122)</small>
+
+---
+<a id="pmid-43189059"></a>
+#### [식단 유도 비만은 CX3CL1/CX3CR1 경로를 통해 췌장관선암의 간 전이를 촉진합니다 논문 정오표](https://pubmed.ncbi.nlm.nih.gov/43189059/)
+<small>Correction to &quot;Diet-Induced Obesity Promotes Liver Metastasis of Pancreatic Ductal Adenocarcinoma via CX3CL1/CX3CR1 Axis&quot;</small>
+
+`논문` `전임상` `기초연구` `수술` · 2026-01-01 · PubMed · J Immunol Res · 중요도 0.44
+
+본문은 J Immunol Res에 발표된 논문 '식단 유도 비만은 CX3CL1/CX3CR1 경로를 통해 췌장관선암의 간 전이를 촉진합니다(Diet-Induced Obesity Promotes Liver Metastasis of Pancreatic Ductal Adenocarcinoma via CX3CL1/CX3CR1 Axis)'에 대한 정오표(Correction)입니다. 초록에 명시되지 않은 수치나 추가 임상 결과는 없습니다. 상세한 내용은 초록에 명시되지 않았습니다.
+
+- 초록에 명시되지 않음
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43189059/) · [DOI](https://doi.org/10.1155/jimr/9797364) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13870902/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43189059)</small>
+
+---
+<a id="pmid-43186725"></a>
+#### [딥러닝 기반 전체 슬라이드 이미지 분할을 이용한 치료 전 췌관선암의 유전체 프로파일링](https://pubmed.ncbi.nlm.nih.gov/43186725/)
+<small>Genomic Profiling of Treatment Naïve Pancreatic Ductal Adenocarcinoma by Deep Learning-based Whole Slide Image Segmentation</small>
+
+`논문` `관찰연구` `기초연구` `진단·조기발견` · 2026-12-14 · PubMed · Mod Pathol · 중요도 0.77
+
+이 연구는 딥러닝 기반 종양 분할 모델을 개발하여 췌관선암(PDAC)의 전체 슬라이드 이미지에서 종양 상피세포와 기질을 자동으로 구분했습니다. MSK-IMPACT 임상 시퀀싱 코호트의 치료 전 원발성 PDAC 절제 환자 455명을 대상으로 유전적 및 임상적 정보를 분석했습니다. 종양 세포 비율이 40% 이상인 비경화성 그룹과 40% 미만인 경화성 그룹으로 분류하여 유전체 변이와 예후를 평가했습니다. 분석 결과, 종양 세포 비율은 독립적인 예후 인자로 확인되었으며 기질 표적 치료 전략 수립 시 종양 세포 밀도를 고려해야 함을 시사했습니다.
+
+- 총 455명의 치료 전 원발성 PDAC 절제 환자 케이스가 분석되었습니다.
+- 종양 세포 비율이 40% 이상인 비경화성 그룹은 48명, 40% 미만인 경화성 그룹은 407명이었습니다.
+- 비경화성 그룹은 높은 종양 유전자 변이 부하(TMB)를 보였으며, BRCA2, PREX2, CARD11, RAD50 변이가 더 빈번했습니다.
+- 다변량 콕스 비례 위험 분석에서 종양 세포 비율은 남성 성별, 종양 크기와 함께 독립적인 예후 인자로 확인되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43186725/) · [DOI](https://doi.org/10.1016/j.modpat.2026.101133) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43186725)</small>
+
+---
 <a id="pmid-43186768"></a>
 #### [Spatially Resolved Profiling of the Glycolytic Enzyme Landscape at Single-Cell Resolution in Pancreatic Ductal Adenocarcinoma](https://pubmed.ncbi.nlm.nih.gov/43186768/)
 `논문` `기타` `기초연구` · 2026-12-14 · PubMed · Mol Cell Proteomics · 중요도 0.70
@@ -29,22 +89,6 @@ search:
 Pancreatic ductal adenocarcinoma (PDAC) is a highly lethal malignancy characterized by aberrant glucose metabolism and a heterogeneous desmoplastic stroma. However, the spatial organization of glycolytic enzymes at the single-cell level and its relationship to the tumor microenvironment (TME) remain poorly defined.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43186768/) · [DOI](https://doi.org/10.1016/j.mcpro.2026.101723) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43186768)</small>
-
----
-<a id="pmid-43186751"></a>
-#### [췌장암 치료를 위한 지질 기반 나노시스템: 최근 발전과 임상 적용의 과제](https://pubmed.ncbi.nlm.nih.gov/43186751/)
-<small>Lipid-based nanosystems for pancreatic cancer therapy: Recent advances and translational challenges</small>
-
-`논문` `종설` `신약·치료제` `치료 전반` `기초연구` · 2026-12-14 · PubMed · Acta Biomater · 중요도 0.67
-
-이 논문은 생존율이 낮은 췌장암(pancreatic cancer, PC) 치료를 개선하기 위한 지질 기반 나노시스템(lipid-based nanosystems, LBNs)의 최신 연구 동향을 다룬 리뷰 논문입니다. 지질 나노입자는 약물 전달 능력이 뛰어나며 부작용을 줄일 수 있는 잠재력을 가집니다. 전임상 연구에서는 유망한 결과가 확인되었으나, 임상시험은 아직 초기 단계이며 생산 규모 확대 및 규제 극복 등의 과제가 남아 있습니다. 추가적인 연구와 규제 표준화가 진행되어야 합니다.
-
-- 췌장암은 늦은 발견과 열악한 종양 환경, 낮은 치료 효능으로 인해 생존율이 가장 낮은 악성종양 중 하나입니다.
-- 지질 기반 나노시스템에는 리포솜(liposomes), 나노에멀션(nanoemulsions), 고형 지질 나노입자(solid lipid nanoparticles) 등이 포함됩니다.
-- 전임상 연구에서 긍정적인 결과가 확인되었으나, 임상시험은 주로 리포솜을 중심으로 초기 단계에 머물러 있습니다.
-- 실험실 결과를 임상으로 전환하는 과정에서 안정성, 대량 생산, 독성, 규제 등의 과제가 존재합니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43186751/) · [DOI](https://doi.org/10.1016/j.actbio.2026.12.032) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43186751)</small>
 
 ---
 <a id="pmid-43184271"></a>
@@ -63,34 +107,20 @@ Pancreatic ductal adenocarcinoma (PDAC) is a highly lethal malignancy characteri
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43184271/) · [DOI](https://doi.org/10.1159/000552666) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43184271)</small>
 
 ---
-<a id="pmid-43188306"></a>
-#### [갈렉틴-9이 유도하는 응고 촉진 활성은 췌장관선암에서 초기 전이 닉스의 형성을 촉진합니다](https://pubmed.ncbi.nlm.nih.gov/43188306/)
-<small>Galectin-9-induced procoagulant activity drives the formation of early metastatic niches in pancreatic ductal adenocarcinoma</small>
+<a id="pmid-43186751"></a>
+#### [췌장암 치료를 위한 지질 기반 나노시스템: 최근 발전과 임상 적용의 과제](https://pubmed.ncbi.nlm.nih.gov/43186751/)
+<small>Lipid-based nanosystems for pancreatic cancer therapy: Recent advances and translational challenges</small>
 
-`논문` `전임상` `기초연구` `신약·치료제` `치료 전반` `지지요법·삶의질` · 2026-12-14 · PubMed · Exp Hematol Oncol · 중요도 0.64
+`논문` `종설` `신약·치료제` `치료 전반` `기초연구` · 2026-12-14 · PubMed · Acta Biomater · 중요도 0.67
 
-본 연구는 췌장관선암(PDAC) 세포에서 유래한 갈렉틴-9(galectin-9)이 혈소판의 혈소판 당단백질 VI(GPVI) 수용체를 활성화하여 응고 촉진 혈소판을 형성함을 밝혔습니다. 이러한 과정은 호중구의 모집을 유도하고 종자 세포의 혈관 외 이동을 촉진하여 초기 전이 닉스 형성에 기여합니다. 마우스 모델과 환자 데이터 분석 결과, 갈렉틴-9 경로의 억제가 전이를 줄이는 잠재적인 전략임이 확인되었습니다. 초록에 환자 대상 임상시험 결과는 명시되지 않았습니다.
+이 논문은 생존율이 낮은 췌장암(pancreatic cancer, PC) 치료를 개선하기 위한 지질 기반 나노시스템(lipid-based nanosystems, LBNs)의 최신 연구 동향을 다룬 리뷰 논문입니다. 지질 나노입자는 약물 전달 능력이 뛰어나며 부작용을 줄일 수 있는 잠재력을 가집니다. 전임상 연구에서는 유망한 결과가 확인되었으나, 임상시험은 아직 초기 단계이며 생산 규모 확대 및 규제 극복 등의 과제가 남아 있습니다. 추가적인 연구와 규제 표준화가 진행되어야 합니다.
 
-- 종양 세포 유래 갈렉틴-9은 GPVI 의존적 신호 전달을 통해 응고 촉진 혈소판 형성을 유도했습니다.
-- 응고 촉진 혈소판 표현형은 호중구 모집과 CXCL2, CXCL10, CCL20 등의 케모카인 발현을 촉진했습니다.
-- 갈렉틴-9 결핍, 혈소판 고갈, GPVI 또는 CypD 결핍, TMEM16F 억제는 폐 전이와 종양 세포 혈관 외 이동을 유의하게 감소시켰습니다.
+- 췌장암은 늦은 발견과 열악한 종양 환경, 낮은 치료 효능으로 인해 생존율이 가장 낮은 악성종양 중 하나입니다.
+- 지질 기반 나노시스템에는 리포솜(liposomes), 나노에멀션(nanoemulsions), 고형 지질 나노입자(solid lipid nanoparticles) 등이 포함됩니다.
+- 전임상 연구에서 긍정적인 결과가 확인되었으나, 임상시험은 주로 리포솜을 중심으로 초기 단계에 머물러 있습니다.
+- 실험실 결과를 임상으로 전환하는 과정에서 안정성, 대량 생산, 독성, 규제 등의 과제가 존재합니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43188306/) · [DOI](https://doi.org/10.1186/s40164-026-00852-7) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13866350/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43188306)</small>
-
----
-<a id="pmid-43187387"></a>
-#### [암세포 연관 섬유아세포(CAF) 분비 인게이저를 통한 췌관선암(PDAC)의 자연살해(NK) 세포 항종양 활성 강화](https://pubmed.ncbi.nlm.nih.gov/43187387/)
-<small>CAF-Secreted Engager Enhances NK Cell Antitumor Activity in Pancreatic Ductal Adenocarcinoma</small>
-
-`논문` `전임상` `기초연구` `신약·치료제` · 2026-12-14 · PubMed · Adv Mater · 중요도 0.64
-
-자연살해(NK) 세포 기반 면역치료는 고형암에서 침투 촉진과 세포독성 강화의 어려움이 있습니다. 본 연구에서는 암세포 연관 섬유아세포(CAF)를 표적하여 NK 세포 인게이저(NKCE)를 현장 분비하도록 유도하는 조작된 박테리아 내막 소포(NKCE/CX@cIMV)를 개발했습니다. 마우스 췌관선암(PDAC) 모델에서 이 치료법은 NK 세포의 종양 침투와 세포독성을 높였습니다. 결과적으로 유의미한 종양 억제와 생존기간 연장이 관찰되었습니다.
-
-- 조작된 박테리아 내막 소포(NKCE/CX@cIMV)를 통해 CAF를 NKCE 및 CX3CL1 분비 공장으로 변환시켰습니다.
-- 동물 모델에서 NK 세포의 종양 내 침투 증가와 강력한 종양 세포 독성이 관찰되었습니다.
-- 의미 있는 종양 억제 효과와 생존기간 연장이 확인되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43187387/) · [DOI](https://doi.org/10.1002/adma.76072) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43187387)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43186751/) · [DOI](https://doi.org/10.1016/j.actbio.2026.12.032) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43186751)</small>
 
 ---
 <a id="pmid-43181930"></a>
@@ -108,6 +138,36 @@ Pancreatic ductal adenocarcinoma (PDAC) is a highly lethal malignancy characteri
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43181930/) · [DOI](https://doi.org/10.1186/s40364-026-01054-3) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13866145/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43181930)</small>
 
 ---
+<a id="pmid-43187387"></a>
+#### [암세포 연관 섬유아세포(CAF) 분비 인게이저를 통한 췌관선암(PDAC)의 자연살해(NK) 세포 항종양 활성 강화](https://pubmed.ncbi.nlm.nih.gov/43187387/)
+<small>CAF-Secreted Engager Enhances NK Cell Antitumor Activity in Pancreatic Ductal Adenocarcinoma</small>
+
+`논문` `전임상` `기초연구` `신약·치료제` · 2026-12-14 · PubMed · Adv Mater · 중요도 0.64
+
+자연살해(NK) 세포 기반 면역치료는 고형암에서 침투 촉진과 세포독성 강화의 어려움이 있습니다. 본 연구에서는 암세포 연관 섬유아세포(CAF)를 표적하여 NK 세포 인게이저(NKCE)를 현장 분비하도록 유도하는 조작된 박테리아 내막 소포(NKCE/CX@cIMV)를 개발했습니다. 마우스 췌관선암(PDAC) 모델에서 이 치료법은 NK 세포의 종양 침투와 세포독성을 높였습니다. 결과적으로 유의미한 종양 억제와 생존기간 연장이 관찰되었습니다.
+
+- 조작된 박테리아 내막 소포(NKCE/CX@cIMV)를 통해 CAF를 NKCE 및 CX3CL1 분비 공장으로 변환시켰습니다.
+- 동물 모델에서 NK 세포의 종양 내 침투 증가와 강력한 종양 세포 독성이 관찰되었습니다.
+- 의미 있는 종양 억제 효과와 생존기간 연장이 확인되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43187387/) · [DOI](https://doi.org/10.1002/adma.76072) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43187387)</small>
+
+---
+<a id="pmid-43188306"></a>
+#### [갈렉틴-9이 유도하는 응고 촉진 활성은 췌장관선암에서 초기 전이 닉스의 형성을 촉진합니다](https://pubmed.ncbi.nlm.nih.gov/43188306/)
+<small>Galectin-9-induced procoagulant activity drives the formation of early metastatic niches in pancreatic ductal adenocarcinoma</small>
+
+`논문` `전임상` `기초연구` `신약·치료제` `치료 전반` `지지요법·삶의질` · 2026-12-14 · PubMed · Exp Hematol Oncol · 중요도 0.64
+
+본 연구는 췌장관선암(PDAC) 세포에서 유래한 갈렉틴-9(galectin-9)이 혈소판의 혈소판 당단백질 VI(GPVI) 수용체를 활성화하여 응고 촉진 혈소판을 형성함을 밝혔습니다. 이러한 과정은 호중구의 모집을 유도하고 종자 세포의 혈관 외 이동을 촉진하여 초기 전이 닉스 형성에 기여합니다. 마우스 모델과 환자 데이터 분석 결과, 갈렉틴-9 경로의 억제가 전이를 줄이는 잠재적인 전략임이 확인되었습니다. 초록에 환자 대상 임상시험 결과는 명시되지 않았습니다.
+
+- 종양 세포 유래 갈렉틴-9은 GPVI 의존적 신호 전달을 통해 응고 촉진 혈소판 형성을 유도했습니다.
+- 응고 촉진 혈소판 표현형은 호중구 모집과 CXCL2, CXCL10, CCL20 등의 케모카인 발현을 촉진했습니다.
+- 갈렉틴-9 결핍, 혈소판 고갈, GPVI 또는 CypD 결핍, TMEM16F 억제는 폐 전이와 종양 세포 혈관 외 이동을 유의하게 감소시켰습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43188306/) · [DOI](https://doi.org/10.1186/s40164-026-00852-7) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13866350/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43188306)</small>
+
+---
 <a id="pmid-43182683"></a>
 #### [클릭 투 듀얼 릴리스: 쥐 모델에서 췌장암의 시너지 치료를 위한 gemcitabine과 MAPK14 억제제의 생체직교성 약물-약물 접합체](https://pubmed.ncbi.nlm.nih.gov/43182683/)
 <small>Click-to-Dual-Release: A Bioorthogonal Drug-Drug Conjugate of Gemcitabine and MAPK14 Inhibitor for Synergistic Therapy of Pancreatic Cancer in Mice</small>
@@ -123,18 +183,19 @@ Pancreatic ductal adenocarcinoma (PDAC) is a highly lethal malignancy characteri
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43182683/) · [DOI](https://doi.org/10.1002/anie.5622088) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43182683)</small>
 
 ---
-<a id="pmid-43182937"></a>
-#### [철회된 논문: XYL-1과 olaparib의 SCD1/BRCA1 신호전달경로 억제를 통한 췌장암 성장 상승 억제](https://pubmed.ncbi.nlm.nih.gov/43182937/)
-<small>RETRACTED: Yang et al. XYL-1 and Olaparib Synergistically Inhibit the Growth of Pancreatic Cancer by Suppressing the SCD1/BRCA1 Signaling Pathway. Molecules 2026, 31, 2781</small>
+<a id="pmid-43182052"></a>
+#### [전기-면역 하이드로겔이 췌장암에서 칼슘 과부하 기반의 세포사멸(파이로토시스)을 유도하여 펄스장 절제술(PFA)의 효과를 증진시킵니다](https://pubmed.ncbi.nlm.nih.gov/43182052/)
+<small>An Electro-Immune Hydrogel Drives Calcium-Overload Pyroptosis to Potentiate Pulsed Field Ablation in Pancreatic Cancer</small>
 
-`논문` `전임상` `기초연구` `신약·치료제` · 2026-12-11 · PubMed · Molecules · 중요도 0.56
+`논문` `전임상` `신약·치료제` `치료 전반` `기초연구` · 2026-12-13 · PubMed · Adv Sci (Weinh) · 중요도 0.57
 
-Molecules 저널은 XYL-1과 olaparib(올라파립)의 췌장암 성장 억제 효과를 다룬 해당 논문을 철회했습니다. 철회 이유는 초록에 명시되지 않았습니다. 본 논문은 전임상 연구 결과였으나 철회 조치되었습니다.
+췌관선암(PDAC)은 촘촘하고 전도가 낮은 기질로 인해 펄스장 절제술(PFA)의 효과가 떨어지고 면역 회피가 지속되어 재발률이 높습니다. 이를 해결하기 위해 연구진은 칼슘 이온과 curcumin(커큐민)을 포함하는 전기 자극형 하이드로겔 APC-CUR @eiGel을 개발했습니다. PFA와 함께 사용된 이 하이드로겔은 세포막에 칼슘을 지속적으로 유입시켜 미토콘드리아 칼슘 과부하, 활성산소종(ROS) 폭발, 그리고 가스더민 E(GSDME) 의존적 세포사멸(파이로토시스)을 유도합니다. 이 복합 치료는 종양 퇴행을 유도하고, CD4+ 및 CD8+ T세포 침투를 증가시키며, 전신 면역을 형성합니다.
 
-- Molecules 저널은 XYL-1과 olaparib(올라파립)의 췌장암 성장 억제에 관한 논문을 철회했습니다.
-- 구체적인 철회 사유는 초록에 명시되지 않았습니다.
+- APC-CUR @eiGel 하이드로겔은 PFA 시술 시 칼슘 이온을 방출하고 curcumin(커큐민)을 통해 칼슘 유출을 막습니다.
+- 세포 내 지속적인 칼슘 과부하와 활성산소종(ROS) 폭발을 통해 가스더민 E(GSDME) 의존적 세포사멸(파이로토시스)을 유도합니다.
+- 치료 후 CD4+ 및 CD8+ T세포 침투가 증가하고 비장 기억 T세포가 생성되어 강력한 전신 면역을 형성했습니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43182937/) · [DOI](https://doi.org/10.3390/molecules31244567) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13865900/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43182937)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43182052/) · [DOI](https://doi.org/10.1002/advs.79263) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13864946/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43182052)</small>
 
 ---
 <a id="doi-10.64898-2026.12.11.773207"></a>
@@ -152,6 +213,36 @@ Molecules 저널은 XYL-1과 olaparib(올라파립)의 췌장암 성장 억제 �
 <small>[원문](https://europepmc.org/article/PPR/PPR1392385) · [DOI](https://doi.org/10.64898/2026.12.11.773207) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.11.773207)</small>
 
 ---
+<a id="pmid-43182937"></a>
+#### [철회된 논문: XYL-1과 olaparib의 SCD1/BRCA1 신호전달경로 억제를 통한 췌장암 성장 상승 억제](https://pubmed.ncbi.nlm.nih.gov/43182937/)
+<small>RETRACTED: Yang et al. XYL-1 and Olaparib Synergistically Inhibit the Growth of Pancreatic Cancer by Suppressing the SCD1/BRCA1 Signaling Pathway. Molecules 2026, 31, 2781</small>
+
+`논문` `전임상` `기초연구` `신약·치료제` · 2026-12-11 · PubMed · Molecules · 중요도 0.56
+
+Molecules 저널은 XYL-1과 olaparib(올라파립)의 췌장암 성장 억제 효과를 다룬 해당 논문을 철회했습니다. 철회 이유는 초록에 명시되지 않았습니다. 본 논문은 전임상 연구 결과였으나 철회 조치되었습니다.
+
+- Molecules 저널은 XYL-1과 olaparib(올라파립)의 췌장암 성장 억제에 관한 논문을 철회했습니다.
+- 구체적인 철회 사유는 초록에 명시되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43182937/) · [DOI](https://doi.org/10.3390/molecules31244567) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13865900/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43182937)</small>
+
+---
+<a id="doi-10.64898-2026.12.11.773177"></a>
+#### [췌장암 마이크로바이옴 연구에서 기술 간 일치도와 제한된 코호트 간 일반화 가능성의 비교](https://europepmc.org/article/PPR/PPR1392424)
+<small>Cross-technology agreement contrasts with limited cross-cohort generalization in pancreatic cancer microbiome studies</small>
+
+`프리프린트` `전임상` `진단·조기발견` `기초연구` · 2026-12-14 · Europe PMC (preprint) · bioRxiv · 중요도 0.52
+
+이 연구는 11개의 공개된 16S 및 샷건 메타게놈(shotgun metagenomic) 데이터셋을 재분석하여 췌장암 환자와 비암성 대조군의 마이크로바이옴 특징을 평가했습니다. 타액보다 분변 마이크로바이옴의 코호트 간 분류 일반화 성능이 더 우수함을 확인했습니다. 또한 Faecalibacterium(파칼리바테리움) 감소와 Streptococcus(스트렙토코커스)/Veillonella(베이요넬라) 풍부화는 일관되게 나타났습니다. 동일한 훈련 세트에서 시퀀싱 기술의 변경은 코호트 변경보다 분류 성능에 미치는 영향이 적었습니다.
+
+- 11개 연구의 공개 16S 및 샷건 메타게놈(shotgun metagenomic) 데이터셋을 재분석했습니다.
+- 분변 마이크로바이옴이 타액보다 코호트 간 분류 일반화 성능이 더 뛰어났습니다.
+- 모든 8개 분변 코호트에서 Faecalibacterium(파칼리바테리움)의 감소와 7개 코호트에서 Streptococcus(스트렙토코커스)/Veillonella(베이요넬라)의 증가가 일관되게 관찰되었습니다.
+- 시퀀싱 기술 변경은 코호트 변경에 비해 분류 성능 저하가 약 3분의 1 수준이었습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1392424) · [DOI](https://doi.org/10.64898/2026.12.11.773177) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.11.773177)</small>
+
+---
 <a id="doi-10.64898-2026.12.11.773348"></a>
 #### [비근육 미오신 IIC와 알파-액티닌 4는 췌장암의 기계적 적응성을 조절합니다](https://europepmc.org/article/PPR/PPR1392374)
 <small>Non-muscle Myosin IIC and α-Actinin 4 Orchestrate Mechano-Adaptability in Pancreatic Cancer</small>
@@ -166,6 +257,22 @@ Molecules 저널은 XYL-1과 olaparib(올라파립)의 췌장암 성장 억제 �
 - 초록에 명시된 환자 생존기간, 반응률, 환자 수, 위험비 등의 수치는 초록에 명시되지 않음.
 
 <small>[원문](https://europepmc.org/article/PPR/PPR1392374) · [DOI](https://doi.org/10.64898/2026.12.11.773348) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.11.773348)</small>
+
+---
+<a id="pmid-43181096"></a>
+#### [췌관선암에서 5가지 항체 클론을 이용한 종양 및 기질 PD-L1 발현의 종합적 평가: 예후적 유의성과 KRAS 표적 치료 시대의 임상적 시사점](https://pubmed.ncbi.nlm.nih.gov/43181096/)
+<small>Comprehensive Evaluation of Tumoral and Stromal PD-L1 Expression Using Five Antibody Clones in Pancreatic Ductal Adenocarcinoma: Prognostic Significance and Clinical Implications in the Era of KRAS-Targeted Therapy</small>
+
+`논문` `관찰연구` `기초연구` `진단·조기발견` `신약·치료제` `치료 전반` · 2026-12-13 · PubMed · J Gastrointestin Liver Dis · 중요도 0.77
+
+이 연구는 췌관선암(PDAC) 환자 79명을 대상으로 5가지 서로 다른 PD-L1 항체 클론을 사용하여 종양 세포와 기질 세포에서의 PD-L1 발현을 평가했습니다. 전체 환자의 중앙 연령은 70세였으며, 50명(63.3%)이 전이성 질환을 가지고 있었습니다. 연구 결과 전체 생존기간(OS) 중앙값은 5개월, 무진행 생존기간(PFS) 중앙값은 2개월이었습니다. 조정 분석 결과, PD-L1 발현은 생존기간을 독립적으로 예측하지 못했습니다.
+
+- 환자들의 중앙 생존기간(OS)은 5개월, 무진행 생존기간(PFS)은 2개월이었습니다.
+- PD-L1 양성률은 사용된 클론과 세포 구획에 따라 3.8%에서 31.6%까지 다양하게 나타났습니다.
+- 연령, 전신 수행능력(ECOG), 전이 여부, 항암치료 여부는 생존과 강하게 연관되었습니다.
+- 조정 분석 후, 10가지 PD-L1 측정값 모두 전체 생존기간(OS)이나 무진행 생존기간(PFS)을 독립적으로 예측하지 못했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43181096/) · [DOI](https://doi.org/10.15403/jgld-7715) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43181096)</small>
 
 ---
 <a id="pmid-43176052"></a>
@@ -197,6 +304,21 @@ Molecules 저널은 XYL-1과 olaparib(올라파립)의 췌장암 성장 억제 �
 - TNM 병기 등을 보정한 분석에서 circAPLP2 발현 상승만이 사망 위험 증가(보정 위험비 1.051, p=0.001)와 유의하게 연관되었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43176239/) · [DOI](https://doi.org/10.3390/ijms272310801) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13859937/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43176239)</small>
+
+---
+<a id="pmid-43180655"></a>
+#### [췌장암 방사선 치료 연구에 대한 서지학적 분석: 2004년부터 2024년까지의 과학적 지형 매핑](https://pubmed.ncbi.nlm.nih.gov/43180655/)
+<small>A bibliometric analysis of pancreatic cancer radiotherapy research: Mapping the scientific landscape from 2004 to 2024</small>
+
+`논문` `종설` `기초연구` `치료 전반` `수술` · 2026-12-12 · PubMed · Precis Radiat Oncol · 중요도 0.72
+
+이 연구는 2004년부터 2024년까지의 췌장암(pancreatic cancer) 방사선 치료(radiotherapy) 연구 동향을 분석하기 위해 Web of Science Core Collection(WoSCC)의 데이터를 활용한 서지학적 분석을 수행했습니다. 총 3,728편의 문헌이 분석에 포함되었으며, 미국이 국가별 생산성 1위를 차지했습니다. 주요 연구 주제로는 면역요법(immunotherapy), 종양 미세환경(tumor microenvironment), 선행화학방사선요법(neoadjuvant chemoradiotherapy) 등이 도출되었습니다.
+
+- 총 3,728편의 출판물이 분석에 포함되었습니다.
+- 췌장암의 5년 생존율은 약 10%로 낮게 유지되고 있습니다.
+- 가장 많이 인용된 논문은 Thierry Conroy 등의 전이성 췌장암 관련 FOLFIRINOX 대 gemcitabine 연구로 509회의 인용을 기록했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43180655/) · [DOI](https://doi.org/10.1002/pro6.70111) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13862989/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43180655)</small>
 
 ---
 <a id="pmid-43173909"></a>
@@ -245,6 +367,21 @@ Molecules 저널은 XYL-1과 olaparib(올라파립)의 췌장암 성장 억제 �
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43176081/) · [DOI](https://doi.org/10.3390/ijms272310643) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13859296/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43176081)</small>
 
 ---
+<a id="pmid-43178808"></a>
+#### [췌장암 순환종양세포 연구의 최신 동향: 종합적 문헌 고찰](https://pubmed.ncbi.nlm.nih.gov/43178808/)
+<small>Advancements in circulating tumor cell research in pancreatic cancer: a comprehensive review</small>
+
+`논문` `종설` `진단·조기발견` `기초연구` `치료 전반` · 2026-11-27 · PubMed · Front Oncol · 중요도 0.66
+
+이 논문은 예후가 극도로 나쁜 공격적인 소화기 암인 췌장암에서 순환종양세포(CTC) 연구의 최근 진전을 요약한 종합 리뷰입니다. 초석이 되는 순환종양세포(CTC)는 말초혈액에서 검출되며 종양의 침습과 전이를 촉진하는 역할을 합니다. 단일세포 시퀀싱(single-cell sequencing) 기술의 발전과 함께, 순환종양세포(CTC)는 종양의 유전체적 특성을 반영하고 종양 이질성(tumor heterogeneity)의 한계를 극복하는 데 도움을 줍니다. 본 문헌 고찰은 실험적 연구와 임상시험의 결과를 통합하여 췌장암 관리에서 순환종양세포(CTC) 검출의 중요성을 조명합니다.
+
+- 췌장암은 매우 공격적인 악성종양으로 미국에서 암 관련 사망 원인 3위입니다.
+- 순환종양세포(CTC)는 종양 재발의 씨앗으로 불리며 말초혈액에서 검출됩니다.
+- 단일세포 시퀀싱 기술의 발전으로 순환종양세포(CTC)를 이용한 종양 이질성 극복과 실시간 모니터링이 가능해졌습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43178808/) · [DOI](https://doi.org/10.3389/fonc.2026.1982237) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13856708/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43178808)</small>
+
+---
 <a id="pmid-43170606"></a>
 #### [위장관 및 췌담도계 원발성 신경내분비신생물에서 인슐린종 관련 단백질 1(INSM1)의 발현](https://pubmed.ncbi.nlm.nih.gov/43170606/)
 <small>Insulinoma-associated protein 1 expression in primary neuroendocrine neoplasms of the gastrointestinal and pancreaticobiliary tracts</small>
@@ -258,6 +395,22 @@ Molecules 저널은 XYL-1과 olaparib(올라파립)의 췌장암 성장 억제 �
 - INSM1은 3등급(G3) 신경내분비종양에서 CgA 및 Syn 대비 양성 발현을 보였습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43170606/) · [DOI](https://doi.org/10.7417/CT.2027.1520) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43170606)</small>
+
+---
+<a id="pmid-43178352"></a>
+#### [췌장암을 표적하는 R8 세포막 투과 다중 에피토프 mRNA 백신의 컴퓨터 설계 및 분자 동역학 검증](https://pubmed.ncbi.nlm.nih.gov/43178352/)
+<small>Computational design and molecular dynamics validation of an R8 cell-penetrating multi-epitope mRNA vaccine targeting pancreatic cancer: an integrated immunoinformatics and immune simulation approach</small>
+
+`논문` `전임상` `기초연구` `신약·치료제` · 2026-12-10 · PubMed · In Silico Pharmacol · 중요도 0.64
+
+본 연구는 면역정보학 및 컴퓨터 면역학적 접근을 통해 mesothelin(MSLN), MUC1, survivin(BIRC5), KRAS G12D 돌연변이를 표적하는 새로운 R8 펩타이드 강화 다중 에피토프 mRNA 백신을 설계하고 평가했습니다. 연구진은 면역원성과 안정성이 높은 12개의 에피토프를 선정하여 옥타-아르기닌(octa-arginine, R8) 세포막 투과 펩타이드를 결합한 268개의 아미노산으로 구성된 백신 구조체를 설계했습니다. 면역 시뮬레이션 결과, 부스터 면역 접종 후 IgG 항체 생산 3.4배 증가, CD8+ T세포 반응 2.8배 증가, CD4+ T세포 활성화 2.5배 증가를 예측했습니다. 또한 인터페론-가마(interferon-gamma) 생산이 72% 증가하고 종양 성장 억제율이 74%에 달할 것으로 예측되었습니다. 초록에 명시된 임상 환자 대상 결과는 없습니다.
+
+- 백신 구조체는 총 268개의 아미노산으로 이루어져 있으며, VaxiJen 항원성 점수 0.89를 기록했습니다.
+- Toll-like receptor-4와의 분자 도킹에서 -912.3 kcal/mol의 결합 에너지를 보였습니다.
+- 면역 시뮬레이션에서 IgG 항체 생산 3.4배 증가, CD8+ T세포 반응 2.8배 증가를 예측했습니다.
+- 예측된 종양 성장 억제율은 74%, 인터페론-가마 생산 증가율은 72%였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43178352/) · [DOI](https://doi.org/10.1007/s40203-026-00793-3) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13855820/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43178352)</small>
 
 ---
 <a id="pmid-43173784"></a>
@@ -2145,153 +2298,5 @@ Haldar와 연구진이 개발한 다중 펩타이드 변이 KRAS 백신(mKRAS-VA
 - 열 단백질 프로파일링(TPP) 분석 결과, Txn-A는 keratin 18(KRT18)을 특이적으로 안정화하는 것으로 나타났습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43103497/) · [DOI](https://doi.org/10.1016/j.bmcl.2026.130822) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43103497)</small>
-
----
-<a id="pmid-43105162"></a>
-#### [호중구 세포외 덫 관련 유전자 통합 프로파일링을 통한 췌장암 악성도 촉진 인자 ACTB 규명](https://pubmed.ncbi.nlm.nih.gov/43105162/)
-<small>Integrative profiling of neutrophil extracellular trap-related genes identifies ACTB as a promoter of pancreatic cancer aggressiveness</small>
-
-`논문` `전임상` `기초연구` · 2026-11-13 · PubMed · Front Immunol · 중요도 0.59
-
-본 연구는 췌장암의 진행과 관련된 호중구 세포외 덫(NETs) 관련 유전자를 발굴하고 그 기능을 분석한 기초 연구입니다. 공공 데이터베이스 전사체 분석과 머신러닝 모델을 통해 ACTB 유전자가 핵심 후보 인자로 도출되었습니다. 면역조직화학 분석에서 ACTB 단백질 발현은 정상 조직 대비 췌장암 조직에서 유의하게 높았습니다. 세포 및 동물 실험 결과, ACTB 과발현은 췌장암 세포의 증식, 이동, 침습 및 이종이식 종양의 성장을 촉진했고 NET 관련 혈액 표지자 상승을 동반했습니다.
-
-- 머신러닝 모델 분석을 통해 선별된 ACTB 단백질 발현은 정상 조직 대비 췌장암 조직에서 유의하게 높았습니다(P = 1.3 × 10-¹0).
-- 췌장암 세포 및 생쥐 이종이식 모델에서 ACTB 과발현은 암세포 증식, 이동, 침습 및 종양 성장을 촉진한 반면 발현 억제 시 악성 표현형이 억제되었습니다.
-- ACTB 과발현 동물 모델에서 혈청 dsDNA 및 혈액 NE/MPO mRNA 등 호중구 세포외 덫 관련 표지자가 증가했으나 직접적인 조절 기전은 추가 연구가 필요합니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43105162/) · [DOI](https://doi.org/10.3389/fimmu.2026.1999604) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13812363/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43105162)</small>
-
----
-<a id="pmid-43103051"></a>
-#### [정위 마우스 모델에서 췌장암 표적화를 위한 항암아로배아항원 IRDye700과 IRDye800의 비교](https://pubmed.ncbi.nlm.nih.gov/43103051/)
-<small>Comparison of Anti-Carcinoembryonic Antigen IRDye700 Versus IRDye800 for Labeling Pancreatic Cancer in Orthotopic Mouse Models</small>
-
-`논문` `전임상` `기초연구` `진단·조기발견` · 2026-11-27 · PubMed · J Surg Res · 중요도 0.57
-
-이 연구는 인간 암배아항원(CEA)에 대한 항체인 M5A에 결합된 근적외선 형광 물질인 IRDye700DX와 IRDye800CW의 생체 내 종양 표적화 성능을 비교했습니다. BxPC-3(CEA 고발현) 및 MIA PaCa-2(CEA 저발현) 인간 췌장암 세포주를 이식한 마우스 모델에 각각 정맥 주사하여 형광 이미징을 수행했습니다. 두 결합체 모두 피하 BxPC-3 종양에서 특이적 형광 표지를 나타냈으며, 정위 모델에서도 높은 종양 대 배경비(TBR)를 확인했습니다. 초록에 명시된 환자 수와 수치 결과는 본문 내용에 구체적인 생존기간이나 위험비 없이 소수의 마우스 실험(n=3 또는 n=4)을 대상으로 진행되었습니다.
-
-- M5A-IRDye700DX와 M5A-IRDye800CW 모두 피하 BxPC-3 종양에서 MIA PaCa-2 종양보다 유의하게 더 높은 종양 대 배경비(TBR)를 보였습니다(P < 0.05).
-- 정위 마우스 모델에서 두 결합체 모두 높은 TBR로 BxPC-3 종양을 표지했습니다.
-- M5A-IRDye700DX는 실시간 종양 위치 확인 및 이미징을 위한 개념 증명을 입증했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43103051/) · [DOI](https://doi.org/10.1016/j.jss.2026.10.046) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43103051)</small>
-
----
-<a id="pmid-43103828"></a>
-#### [지속적인 췌장암 제어를 위한 파이롭토시스 전파와 면역 재활성화의 상호 조율](https://pubmed.ncbi.nlm.nih.gov/43103828/)
-<small>Coordinated pyroptosis propagation and immune rejuvenation are required for durable pancreatic tumour control</small>
-
-`논문` `전임상` `기초연구` `치료 전반` · 2026-11-27 · PubMed · Gut · 중요도 0.54
-
-이 연구는 췌장암 종양을 지속적으로 억제하기 위해 세포 사멸의 일종인 파이롭토시스(pyroptosis)의 전파와 면역 재활성화(immune rejuvenation)의 협동적 조율이 필수적임을 다룬 논문입니다. 소화기 분야 학술지 Gut에 게재된 기초 연구 논문입니다. 구체적인 실험 모델, 사용된 약제 및 세부 결과 수치는 제공된 정보에 명시되지 않았습니다.
-
-- 췌장암 종양의 장기적인 억제를 위해 파이롭토시스(pyroptosis) 전파와 면역 기능 회복이 필수적임을 밝혔습니다.
-- 세부적인 실험 설계와 데이터 수치는 초록에 명시되지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43103828/) · [DOI](https://doi.org/10.1136/gutjnl-2026-338928) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43103828)</small>
-
----
-<a id="pmid-43105595"></a>
-#### [종양 표적 부테인 탑재 PLGA 나노입자를 통한 췌관선암의 젬시타빈 감수성 향상 및 생존기간 연장 연구](https://pubmed.ncbi.nlm.nih.gov/43105595/)
-<small>Tumor-targeted butein-loaded PLGA nanoparticles improve gemcitabine sensitivity and prolong survival in pancreatic ductal adenocarcinoma</small>
-
-`논문` `전임상` `기초연구` `신약·치료제` · 2026-04-06 · PubMed · Genes Dis · 중요도 0.54
-
-췌관선암(PDAC)의 젬시타빈(gemcitabine) 단독 요법 한계를 극복하기 위해 종양을 표적하는 부테인(Butein) 탑재 PLGA 나노입자(TP-PLGA-B)를 개발했습니다. 세포 및 동소이식 췌장암 마우스 모델을 통해 해당 나노입자와 저용량 젬시타빈의 병용 효과를 평가했습니다. 연구 결과, 병용 투여 시 암세포 증식 및 EGFR, cMET, p-STAT3 신호 경로가 억제되었고 염증성 사이토카인 발현이 감소했습니다. 동물 실험에서는 뚜렷한 독성 없이 종양 크기가 줄어들고 중앙 생존기간이 24일에서 56일로 연장되었습니다.
-
-- TP-PLGA-B 나노입자와 저용량 젬시타빈 병용 시 대조군 대비 반수 억제 농도(IC50)가 2.5~6.2배 감소하여 유의한 시너지 효과를 보였습니다.
-- 췌장암 마우스 모델에서 병용 요법은 뚜렷한 독성 없이 중앙 생존기간을 24일에서 56일로 연장했습니다.
-- 종양 조직 내 세포자멸사(apoptosis)를 촉진하고 EGFR, cMET, p-STAT3 등 주요 신호 전달 경로를 억제했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43105595/) · [DOI](https://doi.org/10.1016/j.gendis.2026.102181) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13812967/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43105595)</small>
-
----
-<a id="pmid-43099098"></a>
-#### [H&E 염색 전체 슬라이드 병리 이미지를 활용한 암종별 콜라겐 및 관련 특징의 딥러닝 기반 정량화](https://pubmed.ncbi.nlm.nih.gov/43099098/)
-<small>Deep learning-based quantification of collagen and associated features from H&amp;E-stained whole slide pathology images across cancer types</small>
-
-`논문` `관찰연구` `기초연구` `진단·조기발견` · 2026-08-14 · PubMed · Commun Med (Lond) · 중요도 0.53
-
-헤마톡실린-에오신(H&E) 염색 조직 이미지에서 직접 콜라겐을 검출하고 정량화하는 딥러닝(Deep Learning) 모델인 iQMAI가 개발되었습니다. 이 모델은 콜라겐의 강도와 섬유 형태학적 특징을 정밀하게 추출하여 암 유전체 지도(TCGA) 데이터와 비교 검증되었습니다. 췌장관선암(Pancreatic adenocarcinoma) 분석 결과, 콜라겐 섬유 두께의 증가가 환자의 더 긴 전체 생존기간(OS)과 연관되어 있었습니다.
-
-- iQMAI 딥러닝 모델은 H&E 염색 이미지에서 콜라겐 섬유의 구불거림, 길이, 두께, 상대적 각도 등 형태학적 특징을 추출했습니다.
-- 췌장암 데이터에서 콜라겐 섬유 밀도와 두께는 LRRC-15 유전자 발현 시그니처와 음의 연관성을 보였습니다.
-- 췌장암 환자군에서 콜라겐 섬유 두께가 증가할수록 더 긴 전체 생존기간(OS)을 보였습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43099098/) · [DOI](https://doi.org/10.1038/s43856-026-01809-x) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13812055/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43099098)</small>
-
----
-<a id="pmid-43105907"></a>
-#### [세포진 검사로 췌장암의 전이 가능성을 평가할 수 있는가?](https://pubmed.ncbi.nlm.nih.gov/43105907/)
-<small>Can cytology read metastatic potential in pancreatic cancer?</small>
-
-`논문` `기타` `진단·조기발견` `기초연구` `치료 전반` · 2026-10-22 · PubMed · Cytojournal · 중요도 0.50
-
-본 글은 췌장암 세포진 검사(cytology)를 통해 암의 전이 가능성(metastatic potential)을 예측할 수 있는지 논의하는 사설(Editorial)입니다. 세부 연구 방법 및 구체적인 결과 수치는 초록에 명시되지 않았습니다. 췌장암 세포의 형태학적·분자적 특성을 통한 진단적 활용 가능성을 다룹니다.
-
-- 췌장암 세포진 검사(cytology)를 통한 전이 가능성 평가 여부를 다룬 사설입니다.
-- 구체적인 임상 연구 결과나 수치는 초록에 명시되지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43105907/) · [DOI](https://doi.org/10.25259/Cytojournal_86_2026) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13814044/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43105907)</small>
-
----
-<a id="pmid-43101452"></a>
-#### [췌장관선암과 당뇨병의 접점에 있는 공유 miRNA 조절 네트워크](https://pubmed.ncbi.nlm.nih.gov/43101452/)
-<small>Shared miRNA regulatory network at the interface of pancreatic ductal adenocarcinoma and diabetes</small>
-
-`논문` `종설` `기초연구` `진단·조기발견` `지지요법·삶의질` · 2026-11-12 · PubMed · Front Oncol · 중요도 0.68
-
-췌장관선암(PDAC)과 제2형 당뇨병(T2DM)은 임상 연관성이 높지만 생물학적 기전은 명확히 밝혀지지 않았습니다. 본 종설 논문은 췌장 암화 과정과 대사 기능 장애를 연결하는 마이크로RNA(miRNA) 조절 네트워크를 탐구했습니다. β-세포 정체성, 인슐린/IGF 신호전달, PI3K/AKT 신호전달, 염증 리모델링 등 주요 경로에서 miRNA 이상 조절이 두 질환 모두에 영향을 미침을 확인했습니다. 이는 대사 장애와 췌장암을 연결하는 분자적 가교로서 공통 miRNA 네트워크의 중요성을 강조합니다.
-
-- 제2형 당뇨병(T2DM)은 췌장관선암(PDAC) 진단에 앞서 다수 발생하며, miRNA 이상 조절이 두 질환을 연결하는 기전으로 제시되었습니다.
-- β-세포 정체성, 인슐린/IGF 및 PI3K/AKT 신호전달, 염증 리모델링 등의 경로에서 공통적인 miRNA 수렴 증거가 확인되었습니다.
-- 연구 간 이질성과 바이오마커 치중 현상으로 인해 정확한 인과관계 및 발생 시점 입증에는 한계가 존재합니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43101452/) · [DOI](https://doi.org/10.3389/fonc.2026.1934820) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13809964/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43101452)</small>
-
----
-<a id="pmid-43102066"></a>
-#### [[우려 표명] 췌장암 PANC-1 세포에서 암억제 유전자의 탈메틸화에 대한 에모딘(emodin)의 영향](https://pubmed.ncbi.nlm.nih.gov/43102066/)
-<small>[Expression of Concern] Effects of emodin on the demethylation of tumor‑suppressor genes in pancreatic cancer PANC‑1 cells</small>
-
-`논문` `기타` `기초연구` `진단·조기발견` · 2026-11-27 · PubMed · Oncol Rep · 중요도 0.62
-
-본 발표는 췌장암 PANC-1 세포주에서 에모딘(emodin) 치료 효과를 다룬 기존 논문에 대해 편집국이 발행한 우려 표명(Expression of Concern)입니다. PANC-1 세포주는 CDKN2a 유전자 결손이 알려져 있음에도 p16 단백질이 발현된 것으로 서술된 점이 지적되었습니다. 또한 웨스턴 블롯(western blot) 데이터가 다른 논문의 데이터와 유사하여 데이터 재사용 의혹이 제기되었습니다. 편집국은 현재 저자들의 해명을 기다리며 조사를 진행 중입니다.
-
-- PANC-1 췌장암 세포주에서 CDKN2a 유전자 동접합체 결손에도 불구하고 p16 단백질 발현이 관찰된 점에 대해 문제 제기가 있었습니다.
-- DNMT1 단백질 데이터가 다른 학술지 논문 데이터와 유사하다는 중복 사용 의혹이 포함되었습니다.
-- 학술지 편집국은 연구 데이터의 신뢰성에 대한 조사를 진행하면서 우려 표명을 발령했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43102066/) · [DOI](https://doi.org/10.3892/or.2026.9227) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13811139/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43102066)</small>
-
----
-<a id="pmid-43096883"></a>
-#### [췌장암의 주요 유전자 시그니처 규명: 바이오마커 및 치료 표적 발굴을 위한 첨단 전산학적 분석](https://pubmed.ncbi.nlm.nih.gov/43096883/)
-<small>Unveiling Key Gene Signatures in Pancreatic Cancer: Advanced Computational Insights for Biomarker and Therapeutic Target Discovery</small>
-
-`논문` `전임상` `기초연구` `진단·조기발견` · 2026-11-01 · PubMed · Cancer Rep (Hoboken) · 중요도 0.59
-
-본 연구는 췌장암(췌관선암, PDAC) 환자의 유전자 발현 데이터를 전산학적으로 분석하여 새로운 바이오마커 및 치료 표적을 발굴하고자 진행되었습니다. 총 461개 샘플(종양 조직 253개, 인접 비종양 조직 208개)의 유전자 데이터 세트를 종합 분석했습니다. 분석 결과 ITGA2, ITGA3, ITGB6, LAMA3, LAMB3 유전자가 췌장암 환자의 불량한 예후와 밀접하게 연관된 핵심 표적으로 확인되었습니다. 이들 유전자는 향후 췌장암 진단 및 치료적 중재를 위한 유망한 표적으로 활용될 수 있습니다.
-
-- 총 461개 조직 샘플(종양 253개, 비종양 208개)의 유전자 발현 데이터를 종합 분석했습니다.
-- ITGA2, ITGA3, ITGB6, LAMA3, LAMB3 유전자의 높은 발현이 췌장암 환자의 낮은 생존율과 연관되었습니다.
-- 종양 조직에서 LAMA3 및 LAMB3 유전자의 프로모터 메틸화 수준이 현저하게 감소한 것을 확인했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43096883/) · [DOI](https://doi.org/10.1002/cnr2.70773) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13811405/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43096883)</small>
-
----
-<a id="pmid-43100282"></a>
-#### [TR-107과 카피바세팁의 췌장암 오가노이드 성장 시너지 억제 효과](https://pubmed.ncbi.nlm.nih.gov/43100282/)
-<small>TR-107 and Capivasertib Synergistically Inhibit Pancreatic Cancer Organoid Growth In Vitro</small>
-
-`논문` `전임상` `신약·치료제` `기초연구` · 2026-11-17 · PubMed · bioRxiv · 중요도 0.59
-
-췌장암 세포주 및 오가노이드(organoid) 모델에서 미토콘드리아 ClpP 활성화제인 TR-107의 항암 효과를 평가한 전임상 연구입니다. TR-107은 낮은 나노몰 농도에서 췌장암 암세포 및 오가노이드의 생존율을 억제했습니다. 또한 저산소 환경에서도 치료 효과를 유지했으며, AKT 억제제인 capivasertib(카피바세팁)과의 병용 투여 시 시너지 효과를 나타냈습니다.
-
-- TR-107은 낮은 나노몰(nM) 농도에서 췌장암 오가노이드 4종 및 세포주 4종의 생존율을 효과적으로 감소시켰습니다.
-- TR-107은 산소가 부족한 저산소 환경에서도 항암 효과와 약리 기전을 그대로 유지했습니다.
-- AKT 억제제인 capivasertib과 병용 투여 시 세포 생존율 억제 효과가 크게 향상되는 시너지를 확인했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43100282/) · [DOI](https://doi.org/10.64898/2026.11.13.766013) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13802664/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43100282)</small>
 
 ---

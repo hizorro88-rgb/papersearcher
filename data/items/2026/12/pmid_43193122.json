@@ -1,0 +1,66 @@
+{
+ "abstract": "BACKGROUND: The tumor microbiome is increasingly recognized as a determinant of cancer progression, yet the role of intratumoral fungi in pancreatic ductal adenocarcinoma (PDAC) remains poorly understood. We aimed to identify tumor-associated fungal taxa linked to neoadjuvant therapy resistance and prognosis and to elucidate their contribution to PDAC progression and therapeutic response.\nMETHODS: We performed comprehensive cross-platform and high-throughput analyses to characterize intratumoral fungal communities in PDAC. The biological effects of Alternaria were evaluated in vivo, with a focus on myeloid-derived suppressor cells (MDSCs) and macrophage phenotypes. The β-glucan-Dectin-1/CARD9-IL-6 signaling axis was investigated mechanistically. High-throughput virtual drug screening was used to identify small-molecule inhibitors targeting Alternaria.\nRESULTS: Alternaria was consistently identified as a fungal species associated with resistance to FOLFIRINOX-based neoadjuvant therapy, and increased intratumoral Alternaria abundance independently predicted poor prognosis in PDAC (HR=3.40). Alternaria-derived nucleic acid signals were enriched in macrophages and MDSCs, and experimental administration of Alternaria spores accelerated tumor growth. Mechanistically, Alternaria induced immunosuppressive MDSCs (CD11b+ Gr1+) and M2 macrophages (CD11b+ F4/80+ CD206+) through the β-glucan-Dectin-1/CARD9-IL-6 signaling axis. Virtual screening identified JND3229, a small-molecule inhibitor targeting the Alternaria common in fungal extracellular membrane (CFEM) effector protein. JND3229 synergized with FOLFIRINOX to suppress tumor growth and prolong survival (HR=0.158) in PDAC-bearing animals.\nCONCLUSIONS: Alternaria colonization promotes immune escape and PDAC progression through myeloid immunosuppression.JND3229 exhibits antifungal activity against Alternaria and enhances the antitumor efficacy of FOLFIRINOX, although potential host-directed effects cannot be excluded. These findings provide a rationale for further investigation of fungus-associated therapeutic strategies in PDAC.",
+ "authors": [
+  "Xie Y",
+  "Zhou Y",
+  "Liu Z",
+  "Han Y",
+  "Ma Y",
+  "Kaysar P",
+  "Ni B",
+  "Yang C"
+ ],
+ "categories": [
+  "basic",
+  "drug",
+  "treatment",
+  "surgery"
+ ],
+ "entities": [
+  "folfirinox"
+ ],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-16",
+ "history": [
+  {
+   "date": "2026-12-16",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43193122",
+ "importance": 0.64,
+ "key_points_ko": [
+  "종양 내 알테르나리아(Alternaria)의 풍부도는 췌장암 환자의 불량한 예후를 독립적으로 예측했습니다(위험비 HR=3.40).",
+  "알테르나리아는 면역억제 세포인 MDSC 및 M2 대식세포를 유도하여 면역 회피와 종양 진행을 촉진했습니다.",
+  "알테르나리아 억제제 JND3229와 FOLFIRINOX의 병용 치료는 동물 모델에서 췌장암 성장을 억제하고 생존기간을 유의미하게 연장했습니다(위험비 HR=0.158)."
+ ],
+ "last_updated": "2026-12-16",
+ "links": {
+  "doi": "10.1136/jitc-2026-015771",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43193122"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-15",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Immunother Cancer",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43193122/"
+ },
+ "summary_ko": "본 연구는 췌장암(PDAC) 종양 내부의 진균 군집 중 알테르나리아(Alternaria)가 폴피리녹스(FOLFIRINOX) 선행항암치료 저항성 및 환자의 불량한 예후와 연관되어 있음을 밝혔습니다. 연구진은 동물 실험을 통해 알테르나리아가 베타글루칸-덱틴-1(Dectin-1)/CARD9-IL-6 신호전달 축을 활성화하여 골수유래면역억제세포(MDSC) 및 M2 대식세포를 유도함으로써 종양 성장을 촉진함을 확인했습니다. 또한 가상 스크리닝을 통해 발굴한 알테르나리아 억제 저분자 화합물인 JND3229를 FOLFIRINOX와 병용 투여했을 때 동물 모델에서 종양 성장이 억제되고 생존기간이 연장되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Targeting an intratumoral Alternaria blocks the Dectin-1 axis to reverse immunosuppression and chemoresistance in pancreatic cancer",
+ "title_ko": "종양 내 알테르나리아 진균 표적을 통한 덱틴-1 축 억제 및 췌장암 면역억제·항암제 내성 극복",
+ "trial": null,
+ "type": "paper"
+}

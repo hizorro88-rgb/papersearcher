@@ -11,10 +11,12 @@
   "Jiang T"
  ],
  "categories": [
-  "treatment"
+  "drug",
+  "treatment",
+  "basic"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "preclinical",
  "first_seen": "2026-12-15",
  "history": [
   {
@@ -24,8 +26,12 @@
   }
  ],
  "id": "pmid:43182052",
- "importance": 0.64,
- "key_points_ko": [],
+ "importance": 0.57,
+ "key_points_ko": [
+  "APC-CUR @eiGel 하이드로겔은 PFA 시술 시 칼슘 이온을 방출하고 curcumin(커큐민)을 통해 칼슘 유출을 막습니다.",
+  "세포 내 지속적인 칼슘 과부하와 활성산소종(ROS) 폭발을 통해 가스더민 E(GSDME) 의존적 세포사멸(파이로토시스)을 유도합니다.",
+  "치료 후 CD4+ 및 CD8+ T세포 침투가 증가하고 비장 기억 T세포가 생성되어 강력한 전신 면역을 형성했습니다."
+ ],
  "last_updated": "2026-12-15",
  "links": {
   "doi": "10.1002/advs.79263",
@@ -47,11 +53,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43182052/"
  },
- "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) is characterized by a dense, poorly conductive stroma that compromises the efficacy of pulsed field ablation (PFA) and sustains immune evasion, resulting in a high rate of local recurrence. To address these challenges, we engineer an electro-triggered hydrogel APC‑CUR @eiGel, in which calcium ions serve as structural crosslinkers and curcumin is co‑encapsulated as an efflux pump inhibitor.",
- "summary_source": "excerpt",
+ "summary_ko": "췌관선암(PDAC)은 촘촘하고 전도가 낮은 기질로 인해 펄스장 절제술(PFA)의 효과가 떨어지고 면역 회피가 지속되어 재발률이 높습니다. 이를 해결하기 위해 연구진은 칼슘 이온과 curcumin(커큐민)을 포함하는 전기 자극형 하이드로겔 APC-CUR @eiGel을 개발했습니다. PFA와 함께 사용된 이 하이드로겔은 세포막에 칼슘을 지속적으로 유입시켜 미토콘드리아 칼슘 과부하, 활성산소종(ROS) 폭발, 그리고 가스더민 E(GSDME) 의존적 세포사멸(파이로토시스)을 유도합니다. 이 복합 치료는 종양 퇴행을 유도하고, CD4+ 및 CD8+ T세포 침투를 증가시키며, 전신 면역을 형성합니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "An Electro-Immune Hydrogel Drives Calcium-Overload Pyroptosis to Potentiate Pulsed Field Ablation in Pancreatic Cancer",
- "title_ko": null,
+ "title_ko": "전기-면역 하이드로겔이 췌장암에서 칼슘 과부하 기반의 세포사멸(파이로토시스)을 유도하여 펄스장 절제술(PFA)의 효과를 증진시킵니다",
  "trial": null,
  "type": "paper"
 }

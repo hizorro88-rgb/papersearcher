@@ -3,7 +3,8 @@
  "authors": [],
  "categories": [
   "trial",
-  "diagnosis"
+  "diagnosis",
+  "treatment"
  ],
  "entities": [],
  "evidence": "phase1",
@@ -17,7 +18,11 @@
  ],
  "id": "nct:NCT05141643",
  "importance": 0.81,
- "key_points_ko": [],
+ "key_points_ko": [
+  "치료 전 18F-FAC PET 검사를 통해 표준 항암제의 암 조직 내 흡수 정도를 평가하는 연구입니다.",
+  "조직학적으로 확진된 18세 이상의 췌관선암 환자 30명을 대상으로 수행됩니다.",
+  "영상 촬영을 통해 치료 반응 예측 가능성을 확인하는 조기 임상시험입니다."
+ ],
  "last_updated": "2026-12-15",
  "links": {
   "doi": null,
@@ -41,8 +46,8 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT05141643"
  },
- "summary_ko": "The purpose of this study is to find out whether a pre-treatment PET scan using the experimental imaging tracer 18F-FAC can show how much of the standard chemotherapy for PDAC may be taken up by the cancer.",
- "summary_source": "excerpt",
+ "summary_ko": "이 연구는 췌관선암(PDAC) 환자를 대상으로 치료 전 18F-FAC PET 검사를 시행하여 표준 화학요법(항암치료) 약물이 암 조직에 얼마나 흡수되는지 확인하는 조기 1상 임상시험입니다. 실험용 영상 추적자(tracer)인 18F-FAC를 활용한 양전구출촬영(PET) 검사의 유용성을 평가합니다. 총 30명의 환자를 대상으로 진행됩니다.",
+ "summary_source": "llm",
  "tags": [
   "Pancreatic Cancer",
   "pancreatic ductal adenocarcinoma",
@@ -51,14 +56,14 @@
   "21-442"
  ],
  "title": "Imaging Study of 18F-FAC PET Scans to Assess Standard Treatment in People With Pancreatic Cancer",
- "title_ko": null,
+ "title_ko": "췌장암 환자의 표준 치료 반응 평가를 위한 18F-FAC PET 영상 연구",
  "trial": {
   "conditions": [
    "Pancreatic Cancer",
    "Pancreatic Ductal Adenocarcinoma"
   ],
   "contacts": [],
-  "eligibility_ko": null,
+  "eligibility_ko": "선정 기준:\n• 조직학적으로 확진된 췌관선암 환자\n• 만 18세 이상\n• CT 또는 MRI 상 측정 또는 평가 가능한 고형 병변이 있는 환자\n• 카르노프스키 수행능력 평가(KPS) 점수 70% 이상\n• 기대 수명이 3개월 이상인 환자\n• 임신 가능성이 있는 여성의 경우 1주일 이내 임신 반응 검사 음성\n\n제외 기준:\n• 체중 제한, 폐쇄공포증 등으로 PET/CT 검사를 받지 못하는 환자\n• 임신 중이거나 수유 중인 여성",
   "eligibility_text": "Inclusion Criteria:\n\n* Patients with histologically-confirmed (confirmed at MSKCC) PDAC\n* Patients must be ≥ 18 years old\n* Signed, written Institutional Review Board (IRB)-approved Informed Consent Form (ICF).\n* Measurable or evaluable solid disease on computed tomography (CT) or magnetic resonance imaging (MRI) scan per RECIST v1.1.\n* Karnofsky Performance Status ≥70%.\n* Life expectancy ≥3 months.\n* A negative serum pregnancy test, within 1 week of the procedure, if the patient is female of reproductive potential.\n\nExclusion Criteria:\n\n* Patients who cannot undergo PET/CT scanning (i.e. because of weight limits, claustrophobia).\n* Women who are pregnant or breast-feeding.",
   "enrollment": 30,
   "has_results": false,
@@ -74,15 +79,18 @@
    "biomarkers_excluded": [],
    "biomarkers_required": [],
    "ecog_max": null,
-   "key_exclusions_ko": [],
+   "key_exclusions_ko": [
+    "체중 제한이나 폐쇄공포증 등으로 PET/CT 검사를 받을 수 없는 경우",
+    "임신 중이거나 수유 중인 여성"
+   ],
    "max_prior_lines": null,
-   "measurable_required": null,
+   "measurable_required": true,
    "min_prior_lines": null,
-   "notes_ko": "",
+   "notes_ko": "표준 항암치료 시행 전 18F-FAC PET 검사를 통해 약물 흡수도를 평가받는 췌관선암 환자",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [],
-   "source": "rules"
+   "source": "llm"
   },
   "max_age": null,
   "min_age": "18 Years",

@@ -22,9 +22,9 @@
  "id": "nct:NCT05077800",
  "importance": 0.87,
  "key_points_ko": [
-  "이전 치료 경험이 없는 전이성 췌장암 환자 70명을 대상으로 하는 다기관 2상 임상시험입니다.",
-  "표준 항암제 FOLFIRINOX에 GSK-3β 억제제인 9-ING-41과 TGF-β를 억제하는 로사르탄을 함께 사용합니다.",
-  "BRCA 변이, NTRK 융합, MSI-H, TMB-high 등 특정 표적 치료가 가능한 환자는 제외됩니다."
+  "이전에 전신 치료를 받지 않은 전이성 췌장아선암 환자 70명을 대상으로 진행하는 2상 임상시험입니다.",
+  "표준 항암제 FOLFIRINOX에 GSK-3β 억제제인 9-ING-41(elraglusib)과 TGF-β 억제 효과가 있는 losartan을 조합하여 투여합니다.",
+  "항암화학요법에 대한 내성을 차단하고 치료 효과를 향상시킬 수 있는지 평가합니다."
  ],
  "last_updated": "2026-12-14",
  "links": {
@@ -49,21 +49,21 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT05077800"
  },
- "summary_ko": "The purpose of this study is to find out if an experimental drug will prevent metastatic pancreatic adenocarcinoma from becoming resistant to standard treatment for the disease. The names of the study drugs involved in this study are:\n\n* 9-ING-41\n* Losartan\n* Ferumoxytol\n* FOLFIRINOX (made up of 4 different drugs):\n\n  * 5-Fluorouracil (5-FU)\n  * Oxaliplatin\n  * Irinotecan\n  * Leucovorin\n\nThis is a multi-institutional, open label, four-arm, non-comparator Phase 2 study of FOLFIRINOX in combinatio…",
- "summary_source": "excerpt",
+ "summary_ko": "이 연구는 치료 받은 적이 없는 전이성 췌장아선암(PAC) 성인 환자를 대상으로 FOLFIRINOX(폴피리녹스) 표준 항암화학요법에 9-ING-41(elraglusib, 엘라글루십)과 losartan(로사르탄)을 병용 투여하는 치료법의 안전성과 유효성을 평가하는 2상 임상시험입니다. 9-ING-41은 암세포 성장을 돕고 항암제 내성을 유발하는 GSK-3β 효소를 차단하며, losartan은 TGF-β 기능을 억제하여 항암제 내성 발생을 방지하는 것을 목표로 합니다. 치료의 안전성을 먼저 확인하는 순서(Safety Run-In)를 거친 후 본격적인 2상 임상 연구로 진행됩니다. 이 연구는 총 70명의 환자를 대상으로 수행됩니다.",
+ "summary_source": "llm",
  "tags": [
   "Pancreatic Adenocarcinoma",
   "Pancreatic Adenocarcinoma Metastatic"
  ],
  "title": "FOLFIRINOX + Elraglusib + Losartan In Pancreatic Cancer",
- "title_ko": "전이성 췌장암 환자를 위한 폴피리녹스(FOLFIRINOX)와 엘라글루십(9-ING-41) 및 로사르탄 병용 2상 임상시험",
+ "title_ko": "전이성 췌장암 환자를 대상으로 한 FOLFIRINOX, elraglusib(엘라글루십, 9-ING-41), losartan(로사르탄) 병용 요법의 2상 임상시험",
  "trial": {
   "conditions": [
    "Pancreatic Adenocarcinoma",
    "Pancreatic Adenocarcinoma Metastatic"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n• 조직학적으로 확인된 전이성 췌관선암으로 이전에 치료를 받은 적이 없는 환자\n• RECIST 1.1 기준에 부합하는 측정 가능한 병변이 있는 환자\n• 만 18세 이상 성인\n• ECOG 수행능력 점수 0~1점\n• 주요 장기 및 골수 기능(호중구, 혈소판, 간, 신장 등)이 적절한 환자\n• 안정화된 뇌전이 환자 또는 즉각적인 뇌 치료가 필요 없는 활동성 뇌전이 환자 참여 가능\n\n제외 기준:\n• 췌장암으로 이전 화학요법, 방사선치료, 면역치료, 표적치료를 받은 병력(수술 전후 보조요법 포함 참여 불가)\n• BRCA 변이(생식세포/체세포), TRK 융합, MSI-H/dMMR, 고변이부담(TMB-high) 종양 환자\n• 연구 치료 시작 4주 이내 주요 수술을 받았거나 아직 회복되지 않은 환자\n• 항부정맥 치료가 필요한 심실성 부정맥 또는 방실차단 환자\n• 조절되지 않는 전신 질환 또는 중증 감염 환자",
+  "eligibility_ko": "선정 기준: • 조직학적으로 확진되고 이전에 치료받은 적이 없는 전이성 췌장아선암 환자 • RECIST 1.1 기준에 따른 측정 가능한 병변 보유 • 만 18세 이상 및 ECOG 수행능력 평가 점수 0~1 • 적절한 장기 및 골수 기능 보유 (절대 호중구 수 1,500/mcL 이상, 혈소판 100,000/mcL 이상 등) • 뇌전이 치료 후 진행 소견이 없는 환자 참여 가능 제외 기준: • 췌장암에 대해 이전에 항암화학요법, 방사선치료, 면역치료, 수술 전후 보조항암치료를 받은 이력이 있는 경우 • BRCA 유전자 변이, TRK 융합, MSI-H/dMMR, 높은 종양 변이 부하(TMB-high)가 확인된 환자 • 임상시험 치료 시작 전 4주 이내에 주요 수술을 받은 경우 • 연구 약물 성분에 대한 중증 알레르기 반응이 있거나 조절되지 않는 심장 질환 및 발작 등 동반 질환이 있는 경우",
   "eligibility_text": "Inclusion Criteria:\n\n* Histologically confirmed metastatic pancreatic adenocarcinoma without prior therapy for pancreatic adenocarcinoma.\n* Participants must have measurable disease as defined by RECIST 1.1\n* Age ≥18 years.\n* ECOG performance status ≤1 (Karnofsky ≥ 70%, see Appendix A).\n* Participants must have adequate organ and marrow function as defined below:\n\n  * Absolute neutrophil count (ANC) ≥ 1,500/mcL\n  * Platelets ≥ 100,000/mcL\n  * Total bilirubin ≤ 1.5 institutional upper limit of normal (ULN) if no biliary stenting has been done OR 2.0 x ULN if patient is status post biliary stenting or two downward trending values.\n  * AST(SGOT)/ALT(SGPT) \\< 5 x institutional ULN.\n  * Creatinine ≤ 1.5 mg/dL OR .\n  * Creatinine clearance ≥ 30 mL/min (as estimated by Cockcroft Gault Equation)\n\n    (140 - age \\[yrs\\]) (body wt \\[kg\\]) Creatinine clearance for males = ------------ (72) (serum creatinine \\[mg/dL\\])\n  * Creatinine clearance for females = 0.85 x male value\n* Prior treatment with angiotensin receptor blocker (ARB) for hypertension is allowed. If the patient is randomized to a non-losartan containing treatment arm, the patient must be changed to an antihypertensive medication that is not in the class of angiotensin receptor blocker (ARB).\n* Human immunodeficiency virus (HIV)-infected participants on effective anti-retroviral therapy within 6 months are eligible for this trial.\n* Participants with evidence of chronic hepatitis B virus (HBV) infection on suppressive therapy, if indicated.\n* Participants with a history of hepatitis C virus (HCV) infection must have been treated and cured. Participants with HCV infection who are currently on treatment are eligible even if they do not have an undetectable HCV viral load.\n* Participants with treated brain metastases are eligible if follow-up brain imaging after central nervous system (CNS)-directed therapy shows no evidence of progression.\n* Participants with new or progressive brain metastases (active brain metastases) or leptomeningeal disease are eligible if the treating physician determines that immediate CNS specific treatment is not required and is unlikely to be required during the first cycle of therapy.\n* Participants with a prior or concurrent malignancy whose natural history or treatment does not have the potential to interfere with the safety or efficacy assessment of the investigational regimen are eligible for this trial.\n* Participants with known history or current symptoms of cardiac disease, or history of treatment with cardiotoxic agents, should have a clinical risk assessment of cardiac function using the New York Heart Association Functional Classification. To be eligible for this trial, participants should be class 2B or better.\n* The effects of treatment are harmful on the developing human fetus are unknown. For this reason, all patients of child-bearing potential must agree to use adequate contraception (hormonal or barrier method of birth control; abstinence) prior to study entry and for the duration of study participation and 9 months after completion of mFOLFIRINOX administration. Should a woman become pregnant or suspect she is pregnant while she or her partner is participating in this study, she should inform her treating physician immediately.\n* Ability to understand and the willingness to sign a written informed consent document.\n\nPatients with known history of UGT1A1 gene polymorphism detection are eligible to participate. Sites are required to follow the FDA-approved label guidance for Irinotecan when administrating as part of the FOLFIRINOX regimen.\n\nExclusion Criteria:\n\n* Any prior chemotherapy, radiation therapy, immunotherapy, biologic ('targeted') therapy or investigational therapy for pancreas adenocarcinoma. No prior adjuvant or neoadjuvant therapy for localized pancreatic adenocarcinoma is allowed.\n* Patients with deleterious or suspected deleterious germline or somatic BRCA-mutated pancreatic cancer.\n* Patients with TRK (tropomyosin receptor kinase) fusion-positive cancers.\n* Patients with deficient mismatch/microsatellite unstable or high tumor mutation burden cancers.\n* Major surgery, excluding laparoscopy, within 4 weeks of the start of study treatment, without complete recovery\n* Participation in any investigational drug study within 4 weeks preceding the start of study treatment.\n* Participants who have not recovered from adverse events due to prior anti-cancer therapy (i.e., have residual toxicities \\> Grade 1) with the exception of alopecia.\n* The investigator(s) must state a medical or scientific reason if participants who have brain metastases will be excluded from the study.\n* History of allergic reactions attributed to compounds of similar chemical composition to 9-ING-41, losartan, 5-fluorouracil, irinotecan and oxaliplatin not amenable to institutional chemotherapy desensitization protocol. Prior topical fluoropyrimidine use is allowed.\n* Patients with cardiac ventricular arrhythmias requiring antiarrhythmic therapy, or atrioventricular heart block (due to 5FU administration)\n* Known, existing uncontrolled coagulopathy. Concomitant treatment with full dose warfarin (coumadin) is NOT allowed. Patients may receive low molecular weight heparin (LMWH) (such as enoxaparin and dalteparin) and direct oral anticoagulant (DOAC) for management of deep venous thrombosis (DVT).\n* Patients taking strong inhibitors of CYP2C19, CYP3A4, and CYP1A2 or strong inducers of CYP3A4 should only be entered into the study protocol if deemed by the investigator to be in their best interest and with study medical coordinator agreement\n* Concomitant use of cimetidine, as it can decrease clearance of 5FU. Another H2-blocker or proton pump inhibitor may be substituted before study entry.\n* Participants with uncontrolled intercurrent illness.\n* Participants with uncontrolled seizures, central nervous system disorders or psychiatric illness/social situations that would limit compliance with study requirements.\n* Known history of active TB (Mycobacterium Tuberculosis).\n* Has received a live vaccine within 30 days of planned start of study therapy. Note: Seasonal influenza vaccines for injection are generally inactivated flu vaccines and are allowed; however intranasal influenza vaccines (e.g., Flu-Mist®) are live attenuated vaccines, and are not allowed. COVID non-live vaccines are allowed.",
   "enrollment": 70,
   "has_results": false,
@@ -79,26 +79,39 @@
   "locations_kr": [],
   "match": {
    "biomarkers_excluded": [
-    "BRCA_PALB2"
+    "BRCA_PALB2",
+    "MSI_H",
+    "NTRK",
+    "TMB_high"
    ],
    "biomarkers_required": [],
    "ecog_max": 1,
-   "key_exclusions_ko": [],
-   "max_prior_lines": null,
+   "key_exclusions_ko": [
+    "이전에 췌장암 치료(항암제, 방사선, 면역치료, 수술 전후 보조요법)를 받은 적이 있는 경우",
+    "BRCA 변이, TRK 융합, MSI-H/dMMR, TMB-high 유전자 변이가 있는 경우",
+    "치료 시작 4주 이내에 주요 수술을 받았거나 회복되지 않은 경우",
+    "투여 약물 성분에 중증 알레르기가 있거나 치료가 필요한 심장 부정맥이 있는 경우"
+   ],
+   "max_prior_lines": 0,
    "measurable_required": true,
-   "min_prior_lines": 1,
-   "notes_ko": "",
+   "min_prior_lines": 0,
+   "notes_ko": "이전에 전신 치료를 받은 적이 없는 전이성 췌장암 환자를 위한 2상 임상시험입니다.",
    "prior_excluded": [
+    "gemcitabine",
+    "FOLFIRINOX",
+    "platinum",
     "fluoropyrimidine",
-    "immunotherapy"
+    "irinotecan",
+    "taxane",
+    "immunotherapy",
+    "KRAS_inhibitor",
+    "radiotherapy"
    ],
-   "prior_required": [
-    "FOLFIRINOX"
-   ],
+   "prior_required": [],
    "setting": [
     "metastatic"
    ],
-   "source": "rules"
+   "source": "llm"
   },
   "max_age": null,
   "min_age": "18 Years",
