@@ -16,12 +16,74 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 687건 · 최근 30일 313건
+전체 692건 · 최근 30일 304건
 
 월별 보기: [2026-12](basic/2026-12.md) · [2026-11](basic/2026-11.md) · [2026-10](basic/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43193842"></a>
+#### [원발성 및 전이성 췌관선암에서 KRAS 변이와 임상적으로 관련된 동반 변이의 연관성](https://pubmed.ncbi.nlm.nih.gov/43193842/)
+<small>Association of KRAS alteration with clinically relevant co-alterations in primary and metastatic pancreatic ductal adenocarcinoma</small>
+
+`논문` `관찰연구` `기초연구` `진단·조기발견` `신약·치료제` `치료 전반` · 2026-12-15 · PubMed · Cancer Biol Ther · 중요도 0.77
+
+이 연구는 원발성 및 전이성 췌관선암(PDAC) 검체를 대상으로 치료 가능한 유전적 변이의 양상을 분석하기 위한 후향적 연구입니다. 총 441개의 PDAC 검체 분석 결과, KRAS 변이는 84.8%, TP53은 70%, CDKN2A는 26%, ARID1A는 10%의 빈도를 보였습니다. KRAS G12D는 원발성 검체에서, KRAS G12V는 전이성 검체에서 더 흔하게 나타났습니다. KRAS가 변이되지 않은(non-KRAS-altered) 검체에서는 BRAF 변이 및 융합, NRG1 융합을 포함한 7가지 바이오마커가 풍부하게 관찰되었습니다.
+
+- 분석 대상은 총 441개의 췌관선암(PDAC) 검체였으며 이 중 54.4%가 전이 부위에서 유래했습니다.
+- 가장 흔한 유전자 변이는 KRAS(84.8%), TP53(70%), CDKN2A(26%), ARID1A(10%) 순이었습니다.
+- KRAS 변이 음성(non-KRAS-altered) 검체에서는 BRAF 변이 및 융합, NRG1 융합 등이 풍부하게 나타났습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43193842/) · [DOI](https://doi.org/10.1080/15384047.2026.2763184) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43193842)</small>
+
+---
+<a id="pmid-43195821"></a>
+#### [종양 진화의 관점에서 췌장암 조기 발견 재고하기](https://pubmed.ncbi.nlm.nih.gov/43195821/)
+<small>Rethinking early detection in pancreatic cancer through the lens of tumour evolution</small>
+
+`논문` `종설` `진단·조기발견` `기초연구` · 2026-12-02 · PubMed · eGastroenterology · 중요도 0.68
+
+이 문헌은 췌장암(PDAC, pancreatic ductal adenocarcinoma)의 조기 발견 한계를 극복하기 위해 종양 진화 관점을 제안하는 리뷰 논문입니다. 현재의 조기 발견 전략은 췌장의 해부학적 위치, 낮은 유병률, 초기 질병에서의 종양 유래 물질 방출 제한, 생물학적 이질성 등으로 인해 제약을 받고 있습니다. 저자들은 단일 바이오마커를 넘어 분자적, 구조적 유전체, 조직 수준, 전신 신호를 종합하는 시간 및 생물학적 정보 기반의 프레임워크를 제안합니다. 이를 통해 '결과적 악성(consequential malignancy)' 상태를 식별하기 위한 종단적이고 다중 모달 평가로 나아가야 한다고 밝혔습니다.
+
+- 대부분의 췌관선암(PDAC) 환자는 완치 기회를 놓친 후에 진단되어 높은 사망률을 보입니다.
+- 현재의 감시 전략은 형태학적 특징이나 액체 생검의 단일 드라이버 변이만으로는 진행된 병변을 구분하기 어렵습니다.
+- 본 논문은 조기 발견을 단순한 종양 인식이 아닌 종양 진화의 문제로 재정의합니다.
+- 분자적, 구조적 유전체, 조직 수준, 전신 신호를 상호 보완적인 질병 진행 층위로 해석하는 프레임워크를 제안합니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43195821/) · [DOI](https://doi.org/10.1136/egastro-2026-100683) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13872062/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43195821)</small>
+
+---
+<a id="pmid-43194490"></a>
+#### [췌장암에서 조절 세포 사멸 경로의 연구 진전과 표적 치료적 시사점](https://pubmed.ncbi.nlm.nih.gov/43194490/)
+<small>Research Advances in Regulated Cell Death Pathways and Their Targeted Therapeutic Implications for Pancreatic Cancer</small>
+
+`논문` `종설` `기초연구` `치료 전반` · 2026-01-01 · PubMed · Biomed Res Int · 중요도 0.62
+
+이 논문은 췌장암 치료를 위한 새로운 전략으로 조절 세포 사멸(RCD) 경로를 조명하는 문헌 고찰입니다. 췌장암 세포의 생존, 세포사멸(apoptosis), 철화사멸(ferroptosis), 파이로토시스(pyroptosis), 자가포식(autophagy), 괴사화사멸(necroptosis)의 역할을 검토했습니다. 이를 통해 잠재적인 치료 표적과 관련 바이오마커를 강조하고 췌장암 임상 치료의 새로운 방향을 모색했습니다.
+
+- 조절 세포 사멸(RCD)은 췌장암 세포의 생존과 세포사멸뿐만 아니라 종양 미세환경과 면역 반응을 조절합니다.
+- 이 리뷰는 췌장암 진행에서 아포토시스, 페로토시스, 파이로토시스, 자가포식, 네크로토시스의 역할을 검토했습니다.
+- 초록에 명시되지 않음
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43194490/) · [DOI](https://doi.org/10.1155/bmri/1835446) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43194490)</small>
+
+---
+<a id="pmid-43193648"></a>
+#### [핵 내 이소로이신 대사가 히스톤 프로피오닐화와 암 관련 전사를 조절합니다](https://pubmed.ncbi.nlm.nih.gov/43193648/)
+<small>Nuclear isoleucine catabolism controls histone propionylation and cancer-associated transcription</small>
+
+`논문` `전임상` `기초연구` `신약·치료제` `치료 전반` · 2026-12-15 · PubMed · Nat Metab · 중요도 0.52
+
+본 연구는 췌장암 세포에서 핵 내 이소로이신(isoleucine) 대사가 히스톤 프로피오닐화(histone propionylation, Kpr)를 조절하여 유전자 발현에 영향을 미친다는 사실을 밝혔습니다. 연구진은 이소로이신 대사 효소들이 암세포 핵에 국소화되어 다단계 대사를 지원하며 H3K18pr 농축을 유도함을 발견했습니다. 이러한 핵 내 대사 구획화는 쥐의 전암성 병변과 인간 췌장암에서 관찰되었으나 건강한 췌장이나 기질에서는 관찰되지 않았습니다. 또한 이소로이신 대사 조절 유전자 서명이 췌장암 종양에서 풍부하게 나타나고 불량한 임상 결과와 연관됨을 확인했습니다.
+
+- 히스톤 프로피오닐화(Kpr)는 췌장암 세포의 핵 내 이소로이신 대사에 의존합니다.
+- 이소로이신 대사 효소들은 암세포 핵에 존재하여 촉매 활성을 갖고 다단계 이소로이신 대사를 지원합니다.
+- 핵 내 브랜치드체인 알파케토산 탈수소효소 복합체(BCKDC) 구성 요소인 DBT의 핵 배제는 프로피오닐-CoA 풍부도를 낮추고 Kpr 및 관련 유전자 발현을 약화시킵니다.
+- 이소로이신 대사 조절 유전자 서명은 췌장암 종양에서 농축되어 있으며 불량한 임상 결과와 연관됩니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43193648/) · [DOI](https://doi.org/10.1038/s42255-026-01664-z) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43193648)</small>
+
+---
 <a id="pmid-43190499"></a>
 #### [당뇨병 표현형에 따른 췌관선암 환자의 종양 주변 췌도 임상적 특성 및 병리학적 변화](https://pubmed.ncbi.nlm.nih.gov/43190499/)
 <small>Clinical Characteristics and Pathological Changes of Paratumoral Islets in Patients With Pancreatic Ductal Adenocarcinoma and Different Diabetes Phenotypes</small>
@@ -53,6 +115,22 @@ search:
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43193122/) · [DOI](https://doi.org/10.1136/jitc-2026-015771) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43193122)</small>
 
 ---
+<a id="pmid-43191835"></a>
+#### [분자 조립체를 이용한 세포 S-아실화 탈취로 췌장암 세포 사멸을 위한 암호호성 신호 재배선](https://pubmed.ncbi.nlm.nih.gov/43191835/)
+<small>Hijacking Cellular S-Acylation With Molecular Assemblies Rewires Oncogenic Signaling for Killing Pancreatic Cancer Cells</small>
+
+`논문` `전임상` `기초연구` `신약·치료제` · 2026-12-28 · PubMed · Chembiochem · 중요도 0.56
+
+본 연구는 KRAS 변이 췌장암 세포(PANC-1)에서 내생적 지방화 기전(endogenous lipidation machinery)을 활용해 신호전달을 교란하고 암세포를 사멸하는 새로운 접근법을 조사했습니다. 티오에스터(thioester) 기반 펩타이드 전구체인 화합물 1(Stb-DPhe-DPhe-SAc)은 PANC-1 세포의 생존력을 강력하게 감소시켰습니다. 형광 유사체 2는 골지체(Golgi)에 축적되었으며, 화합물 1은 세포막 연관 KRAS 염색과 ERK/AKT 인산화를 증가시키고 LC3B 및 p62 리모델링을 유도했습니다. 이러한 결과는 세포 S-아실화가 소기관에 국한된 분자 조립을 유도하여 암 신호전달을 교란함을 보여줍니다.
+
+- 티오에스터 기반 펩타이드 전구체 화합물 1은 PANC-1 세포의 생존력을 강력하게 감소시켰습니다.
+- 화합물 1은 세포막 연관 KRAS 염색과 ERK/AKT 인산화를 증가시켰습니다.
+- 화합물 1은 뚜렷한 LC3B 및 p62 리모델링을 유도했습니다.
+- 팔미토일화(palmitoylation) 억제는 골지체 축적을 억제하고 세포 생존력을 회복시켰습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43191835/) · [DOI](https://doi.org/10.1002/cbic.70640) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13873025/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43191835)</small>
+
+---
 <a id="pmid-43189059"></a>
 #### [식단 유도 비만은 CX3CL1/CX3CR1 경로를 통해 췌장관선암의 간 전이를 촉진합니다 논문 정오표](https://pubmed.ncbi.nlm.nih.gov/43189059/)
 <small>Correction to &quot;Diet-Induced Obesity Promotes Liver Metastasis of Pancreatic Ductal Adenocarcinoma via CX3CL1/CX3CR1 Axis&quot;</small>
@@ -80,15 +158,6 @@ search:
 - 다변량 콕스 비례 위험 분석에서 종양 세포 비율은 남성 성별, 종양 크기와 함께 독립적인 예후 인자로 확인되었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43186725/) · [DOI](https://doi.org/10.1016/j.modpat.2026.101133) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43186725)</small>
-
----
-<a id="pmid-43186768"></a>
-#### [Spatially Resolved Profiling of the Glycolytic Enzyme Landscape at Single-Cell Resolution in Pancreatic Ductal Adenocarcinoma](https://pubmed.ncbi.nlm.nih.gov/43186768/)
-`논문` `기타` `기초연구` · 2026-12-14 · PubMed · Mol Cell Proteomics · 중요도 0.70
-
-Pancreatic ductal adenocarcinoma (PDAC) is a highly lethal malignancy characterized by aberrant glucose metabolism and a heterogeneous desmoplastic stroma. However, the spatial organization of glycolytic enzymes at the single-cell level and its relationship to the tumor microenvironment (TME) remain poorly defined.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43186768/) · [DOI](https://doi.org/10.1016/j.mcpro.2026.101723) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43186768)</small>
 
 ---
 <a id="pmid-43184271"></a>
@@ -136,6 +205,22 @@ Pancreatic ductal adenocarcinoma (PDAC) is a highly lethal malignancy characteri
 - HH01 단독 치료는 gemcitabine, FOLFIRINOX, anti-PD-1 단독 요법보다 더 큰 항종양 효과를 보였습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43181930/) · [DOI](https://doi.org/10.1186/s40364-026-01054-3) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13866145/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43181930)</small>
+
+---
+<a id="pmid-43186768"></a>
+#### [췌장관선암종에서 단일 세포 해상도로 본 해당 효소 환경의 공간적 프로파일링](https://pubmed.ncbi.nlm.nih.gov/43186768/)
+<small>Spatially Resolved Profiling of the Glycolytic Enzyme Landscape at Single-Cell Resolution in Pancreatic Ductal Adenocarcinoma</small>
+
+`논문` `전임상` `기초연구` · 2026-12-14 · PubMed · Mol Cell Proteomics · 중요도 0.64
+
+본 연구는 췌장관선암종(PDAC) 환자의 조직 18쌍(총 36개 샘플)을 대상으로 총 855,668개의 세포를 분석하여 해당(glycolytic) 효소의 공간적 분포를 단일 세포 수준에서 조사했습니다. 연구진은 30개 항체 패널을 이용한 이미징 질량 세포측정법(IMC)을 활용해 종양 미세환경(TME) 내 세포 유형별 효소 발현 양상을 확인했습니다. 그 결과, TPI, GAPDH, HK1 등의 효소가 세포 계통에 따라 다르게 발현되었으며, 특히 triosephosphate isomerase(TPI)는 밀도가 높은 형태의 췌장관선암종 내 암관련섬유아세포(CAFs)에서 선택적으로 과발현되었습니다. 이번 연구는 췌장관선암종의 미세환경 대사 이질성을 보여주는 단일 세포 해당 지도를 제공합니다.
+
+- 총 18쌍의 췌장관선암종 및 인접 조직에서 855,668개의 세포를 정량화했습니다.
+- TPI, GAPDH, HK1 등의 효소가 아세포, 섬세포, 관상 상피세포, 섬유아세포 등 다양한 세포군에서 체계적으로 조직되어 발현됨을 확인했습니다.
+- 밀도가 높은 형태의 종양은 면역세포와 내피세포의 비율이 더 높았으며, 느슨한 형태의 종양은 기질 및 면역 성분이 더 낮았습니다.
+- triosephosphate isomerase(TPI)는 밀도가 높은 췌장관선암종의 암관련섬유아세포(CAFs)에서 선택적으로 과발현되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43186768/) · [DOI](https://doi.org/10.1016/j.mcpro.2026.101723) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43186768)</small>
 
 ---
 <a id="pmid-43187387"></a>
@@ -2222,81 +2307,5 @@ Haldar와 연구진이 개발한 다중 펩타이드 변이 KRAS 백신(mKRAS-VA
 - 페로토시스 억제제인 ferrostatin-1을 통해 세포 생존력이 회복되어, 철-의존적 세포 사멸(ferroptosis) 경로가 관여함을 시사했습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43109246/) · [DOI](https://doi.org/10.1039/d6dt02541b) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43109246)</small>
-
----
-<a id="pmid-43106888"></a>
-#### [저소득 및 중소득 국가에서 췌장암의 경제적 복지 부담](https://pubmed.ncbi.nlm.nih.gov/43106888/)
-<small>Economic welfare burden of pancreatic cancer in low- and middle-income countries</small>
-
-`논문` `관찰연구` `기초연구` `지지요법·삶의질` `치료 전반` · 2026-11-20 · PubMed · iScience · 중요도 0.68
-
-저소득 및 중소득 국가(LMIC)에서 췌장암이 초래하는 건강 손실과 경제적 복지 부담을 측정하기 위해 연구를 진행했습니다. 2023년 기준 췌장암은 122개 저소득 및 중소득 국가에서 647만 건의 장애보정생존연수(DALY)와 7,720억 달러의 손실 복지 가치(VLW)를 발생시켰습니다. 상위 중소득 국가가 절대적 손실 복지 가치의 88.3%를 기여했습니다. 2050년까지 주요 시나리오에 따르면 DALY는 1,088만 건, 손실 복지 가치는 1조 2,000억 달러에 이를 것으로 전망되었습니다.
-
-- 2023년 췌장암은 122개 저소득 및 중소득 국가에서 6.47 million DALYs(장애보정생존연수)를 발생시켰습니다.
-- 2023년 소득 탄력성(IE) = 1.0 기준 손실 복지 가치(VLW)는 US$772 billion으로 전체 GDP의 0.80%에 달했습니다.
-- 상위 중소득 국가는 절대적 손실 복지 가치의 88.3%를 차지했습니다.
-- 2050년에는 10.88 million DALYs와 US$1.20 trillion의 손실 복지 가치(VLW)에 도달할 것으로 전망되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43106888/) · [DOI](https://doi.org/10.1016/j.isci.2026.118312) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13815196/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43106888)</small>
-
----
-<a id="pmid-43098952"></a>
-#### [췌장암 수술 후 단기 생존자와 장기 생존자의 종양 분자 및 전사체 특성 규명](https://pubmed.ncbi.nlm.nih.gov/43098952/)
-<small>Defining tumour molecular and transcriptomic characteristics of short-term and long-term survivors after pancreatic cancer surgery</small>
-
-`논문` `관찰연구` `수술` `기초연구` `치료 전반` · 2026-12-01 · PubMed · Clin Transl Med · 중요도 0.75
-
-췌장암 수술을 받은 환자 중 단기 생존자(1.5년 미만)와 장기 생존자(3년 초과)의 종양 조직을 전장 엑솜(WES) 및 RNA 시퀀싱으로 분석했습니다. 바로 수술을 받은 140명과 선행보조항암화학요법 후 수술을 받은 45명을 나누어 종양의 생물학적 특성을 비교했습니다. 분석 결과 바로 수술받은 장기 생존자의 종양은 클래식(classical) 아형 및 면역 세포가 풍부한 미세환경을 보인 반면, 단기 생존자는 기저양(basal-like) 아형 및 섬유화 미세환경 특성을 나타냈습니다. 또한 S100A2, S100A3, HMGA2, A2ML1 유전자의 과발현이 짧은 전체 생존기간(OS)과 연관되어 있음을 독립된 코호트에서 확인했습니다.
-
-- 바로 수술을 받은 140명(단기 생존 81명, 장기 생존 59명)과 선행항암 후 수술을 받은 45명(단기 생존 29명, 장기 생존 16명)을 비교 분석했습니다.
-- 장기 생존자는 클래식 아형과 면역 풍부 미세환경을 보였고, 단기 생존자는 기저양 아형과 섬유화 및 기질 세포 관련 유전자 발현이 높았습니다.
-- S100A2, S100A3, HMGA2, A2ML1 유전자의 높은 발현은 짧은 전체 생존기간과 유의하게 연관되어 잠재적 예후 바이오마커로 확인되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43098952/) · [DOI](https://doi.org/10.1002/ctm2.70912) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13811855/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43098952)</small>
-
----
-<a id="pmid-43105805"></a>
-#### [조기 발병 췌장암: 뚜렷한 종양 아형에 대한 근거 - 체계적 문헌고찰 및 메타분석](https://pubmed.ncbi.nlm.nih.gov/43105805/)
-<small>Early-onset pancreatic cancer: evidence for a distinct tumor subtype-a systematic review and meta-analysis</small>
-
-`논문` `종설` `진단·조기발견` `기초연구` `신약·치료제` `제약사·규제` · 2026-11-18 · PubMed · ESMO Gastrointest Oncol · 중요도 0.68
-
-55세 이하에서 발생하는 조기 발병 췌장암(EOPC)과 일반 발병 췌장암(AOPC)의 특성을 비교 분석한 체계적 문헌고찰 및 메타분석 연구입니다. 총 25개의 관찰 연구에서 조기 발병 환자 18,366명과 일반 발병 환자 295,317명의 데이터를 종합 분석했습니다. 연구 결과 조기 발병 췌장암은 남성과 흡연자에서 더 흔하게 발생했습니다. 또한 일반 발병 환자에 비해 KRAS, TP53, CDKN2A, SMAD4 등 주요 유전자 변이의 빈도가 더 낮았습니다.
-
-- 조기 발병 췌장암은 남성(교차비 1.38)과 흡연자(교차비 1.52)에서 발생 비율이 더 높았습니다.
-- 조기 발병 환자군은 일반 발병 환자군에 비해 KRAS 유전자 변이 빈도가 유의하게 낮았습니다(교차비 0.54, 95% 신뢰구간 0.46-0.65).
-- TP53, CDKN2A, SMAD4 등 주요 체세포 드라이버 유전자 변이 비율도 조기 발병 환자에서 더 낮게 보고되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43105805/) · [DOI](https://doi.org/10.1016/j.esmogo.2026.100432) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13813825/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43105805)</small>
-
----
-<a id="pmid-43098970"></a>
-#### [장내 미생물 불균형 및 뷰티레이트 결핍이 췌장암의 간 전이 전 미세환경 형성 및 간 전이를 촉진함](https://pubmed.ncbi.nlm.nih.gov/43098970/)
-<small>Gut Microbiota Dysbiosis and Butyrate Deficiency Promote Hepatic Pre-Metastatic Niche Formation and Liver Metastasis in Pancreatic Cancer</small>
-
-`논문` `전임상` `기초연구` `치료 전반` · 2026-11-26 · PubMed · Adv Sci (Weinh) · 중요도 0.64
-
-췌관선암(PDAC) 환자에서 발생하는 장내 미생물 불균형이 단쇄지방산인 뷰티레이트(butyrate)의 결핍을 유발하여 간 전이 전 미세환경(pre-metastatic niche) 형성과 간 전이를 촉진한다는 사실이 마우스 모델 및 임상 검체 분석을 통해 확인되었습니다. 연구진이 락토바실러스 존소니(Lactobacillus johnsonii) 균주를 공급하거나 뷰티레이트 나트륨(sodium butyrate)을 투여하여 뷰티레이트를 보충했을 때, 간 내 면역세포 침윤과 간 성상세포 활성화가 억제되고 간 전이 부담이 감소했습니다. 이러한 결과는 실제 췌관선암 환자 코호트의 상관관계 분석에서도 일치하는 양상을 보였습니다. 장내 미생물 불균형을 교정하거나 미생물 유래 대사 기능을 회복시키는 방식이 췌장암의 간 전이를 억제하는 잠재적인 치료 전략이 될 수 있음을 시사합니다.
-
-- 췌관선암과 관련된 장내 미생물 불균형은 뷰티레이트 결핍을 유도하여 마우스 모델에서 간 전이 전 미세환경 형성과 간 전이를 촉진했습니다.
-- Lactobacillus johnsonii 균주 투여 또는 뷰티레이트 나트륨 보충을 통해 간 내 면역세포 침윤과 간 성상세포 활성화를 억제하고 간 전이 병변을 감소시켰습니다.
-- 실제 췌관선암 환자 코호트 분석에서도 전임상 동물실험과 부합하는 상관관계가 확인되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43098970/) · [DOI](https://doi.org/10.1002/advs.79012) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13811987/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43098970)</small>
-
----
-<a id="pmid-43103497"></a>
-#### [강력한 항췌장암 활성제로서 Trioxacarcin A의 발굴](https://pubmed.ncbi.nlm.nih.gov/43103497/)
-<small>Identification of Trioxacarcin A as a potent anti-pancreatic adenocarcinoma agent</small>
-
-`논문` `전임상` `기초연구` `신약·치료제` · 2026-11-27 · PubMed · Bioorg Med Chem Lett · 중요도 0.64
-
-본 연구는 췌관선암(PDAC)에 효과적인 저분자 화합물을 찾기 위해 세포 기반 표현형 스크리닝을 진행했습니다. 그 결과 Trioxacarcin A(Txn-A)가 여러 PDAC 세포주에서 나노몰 범위의 세포 증식 억제 활성을 보이는 유망한 선도 물질로 확인되었습니다. 기능적 분석에서 Txn-A는 PK59 췌장암 세포의 콜로니 형성 생존을 억제하고 용량 의존적 세포 자멸사(apoptosis)를 유발했습니다. 또한, 열 단백질 프로파일링(TPP)과 세포 열 전환(CETSA) 분석을 통해 Txn-A가 keratin 18(KRT18)을 특이적으로 안정화한다는 사실을 밝혔습니다.
-
-- Trioxacarcin A(Txn-A)는 여러 췌관선암(PDAC) 세포주에서 나노몰 범위의 세포 증식 억제 활성을 보였습니다.
-- Txn-A는 PK59 췌장암 세포에서 콜로니 형성 생존을 억제하고 용량 의존적인 세포 자멸사(apoptosis)를 유발했습니다.
-- 열 단백질 프로파일링(TPP) 분석 결과, Txn-A는 keratin 18(KRT18)을 특이적으로 안정화하는 것으로 나타났습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43103497/) · [DOI](https://doi.org/10.1016/j.bmcl.2026.130822) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43103497)</small>
 
 ---

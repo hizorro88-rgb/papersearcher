@@ -26,7 +26,7 @@ search:
 | [SURGIMEDIA: 수술 동의서 작성 과정의 이해도 향상을 위한 멀티미디어 활용](../trials/NCT07494994.md) | 해당 없음 | 일시 중단 | - |
 | [췌장두부암에 대한 전체 췌장간막 절제술의 예후 결과 평가 임상시험](../trials/NCT07232810.md) | 해당 없음 | 모집 중 | - |
 | [췌장십이지장절제술 시 췌장 실질 내 N-butyl-2-cyanoacrylate 주입의 효과](../trials/NCT07230509.md) | 2상 | 모집 중 | - |
-| [췌십이지장절제술 시 살레 기법(췌장 실질 내 N-butyl-2-cyanoacrylate 주입)의 안전성 및 유효성 평가](../trials/NCT07132541.md) | 1상 | 모집 중 | - |
+| [췌십이지장절제술 시 췌장 실질 내 N-butyl-2-cyanoacrylate 주입(Saleh 기법)의 안전성과 유효성 평가](../trials/NCT07132541.md) | 1상 | 모집 중 | - |
 | [수술 가능 췌장암 및 주유두부암 환자를 대상으로 한 선행화학요법과 즉각 수술의 비교](../trials/NCT07081360.md) | 3상 | 모집 중 | - |
 | [췌장십이지장절제술 후 췌장루 발생 예측 위험 요인](../trials/NCT07022015.md) | 해당 없음 | 모집 중 | - |
 | [복강경 췌십이지장절제술](../trials/NCT07009119.md) | 해당 없음 | 모집 중 | - |
@@ -39,15 +39,38 @@ search:
 | [수술 가능 췌장선암 환자에서 수술 전 mFOLFIRINOX와 경구 하이드록시클로로퀸 병용 임상시험](../trials/NCT04911816.md) | 1상/2상 | 모집 중 | - |
 | [췌담도 부위 암 환자에서의 최소침습 췌십이지장절제술과 개복 췌십이지장절제술의 비교](../trials/NCT04763642.md) | 해당 없음 | 완료 | - |
 
-## 타임라인 (60)
+## 타임라인 (61)
 
+<a id="pmid-43197111"></a>
+#### [국소 진행성 췌장암에서 폐쇄된 상장간막정맥의 재건 없는 절제: 측부 정맥 순환을 통한 수술 전략](https://pubmed.ncbi.nlm.nih.gov/43197111/)
+<small>Resection Without Reconstruction of the Occluded Superior Mesenteric Vein in Locally Advanced Pancreatic Cancer: A Surgical Strategy Enabled by Collateral Venous Drainage</small>
+
+`논문` `증례` `수술` `치료 전반` `지지요법·삶의질` `진단·조기발견` · 2026-12-16 · PubMed · Ann Surg Oncol · 중요도 0.64
+
+이 논문은 상장간막정맥(SMV)이 완전히 폐쇄된 국소 진행성 췌관선암(LA-PDAC) 환자에서 정맥 재건 없이 종양 절제를 시행한 증례를 보고합니다. 60세 남성 환자는 유도 항암화학요법(FOLFIRINOX) 후 CA 19-9 수치가 현저히 감소하였고, 장의 정맥 배출을 담당하는 측부 정맥을 보존하여 정맥 재건 없이 췌십이지장절제술을 성공적으로 마쳤습니다. 수술 후 3개월 차 추적 관찰에서 장의 정맥 울혈 없이 정맥 배출이 잘 유지되는 것을 확인했습니다. 초록에 명시되지 않은 장기 생존율이나 대규모 환자군 결과는 초록에 명시되지 않음으로 처리합니다.
+
+- 60세 남성 국소 진행성 췌관선암(LA-PDAC) 환자에게 유도 FOLFIRINOX 치료 후 수술을 시행했습니다.
+- CA 19-9 수치가 767에서 12.7 U/mL로 감소했습니다.
+- 상장간막정맥(SMV)을 완전히 절제하면서도 발달한 측부 정맥을 보존하여 정맥 재건 없이 수술을 마쳤습니다.
+- 수술 후 3개월 차 CT 검사에서 장의 울혈 없이 양호한 정맥 배출이 유지되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43197111/) · [DOI](https://doi.org/10.1245/s10434-026-21067-4) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43197111)</small>
+
+---
 <a id="pmid-43182142"></a>
-#### [Diagnostic accuracy of fluorodeoxyglucose-positron emission tomography/computed tomography for regional lymph node metastases in pancreatic head ductal adenocarcinoma: A retrospective cohort study](https://pubmed.ncbi.nlm.nih.gov/43182142/)
-`논문` `가이드라인` `진단·조기발견` `수술` `치료 전반` · 2026-12-14 · PubMed · Ann Hepatobiliary Pancreat Surg · 중요도 0.95
+#### [췌장두부 췌관선암에서 지역 림프절 전이에 대한 불소데옥시글루코스 양전자방출단층촬영/컴퓨터단층촬영(FDG-PET/CT)의 진단 정확도: 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43182142/)
+<small>Diagnostic accuracy of fluorodeoxyglucose-positron emission tomography/computed tomography for regional lymph node metastases in pancreatic head ductal adenocarcinoma: A retrospective cohort study</small>
 
-BACKGROUNDS/AIMS: This study aimed to evaluate the diagnostic accuracy of fluorodeoxyglucose-positron emission tomography/computed tomography (FDG-PET/CT) for determining regional lymph node status in patients with head of pancreas ductal adenocarcinoma (HOP-PDAC), with histology as the reference standard. METHODS: In compliance with the STROCSS guideline, a retrospective cohort study was conducted at a tertiary Hepato-Pancreato-Biliary centre.
+`논문` `관찰연구` `진단·조기발견` `수술` `치료 전반` · 2026-12-14 · PubMed · Ann Hepatobiliary Pancreat Surg · 중요도 0.77
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43182142/) · [DOI](https://doi.org/10.14701/ahbps.26-232) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43182142)</small>
+이 연구는 췌장두부 췌관선암(HOP-PDAC) 환자를 대상으로 수술 전 시행한 불소데옥시글루코스 양전자방출단층촬영/컴퓨터단층촬영(FDG-PET/CT)의 지역 림프절 전이 진단 정확도를 평가했습니다. 조직학적 결과를 기준 삼아 143명의 환자를 대상으로 민감도, 특이도, 양성예측도, 음성예측도, 정확도를 분석했습니다. 연구 결과 수술 전 FDG-PET/CT는 지역 림프절 양성을 발견하는 데 낮은 진단 성능을 보였습니다. 따라서 수술 전 FDG-PET/CT 결과만으로 림프절 절제 범위를 결정해서는 안 됩니다.
+
+- 총 143명의 환자가 연구에 포함되었습니다.
+- FDG-PET/CT의 림프절 전이 진단 민감도는 10.20%, 특이도는 91.11%였습니다.
+- 양성예측도는 71.43%, 음성예측도는 31.78%, 전체 정확도는 35.66%였습니다.
+- 수술 전후 항암 치료 여부와 상관없이 진단 성능은 저조했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43182142/) · [DOI](https://doi.org/10.14701/ahbps.26-232) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43182142)</small>
 
 ---
 <a id="pmid-43187405"></a>

@@ -1,0 +1,63 @@
+{
+ "abstract": "BACKGROUND: Hereditary breast and ovarian cancer syndrome (HBOC) is caused by germline BRCA1/2 pathogenic variants and is associated with increased risks of breast, ovarian, pancreatic, and prostate cancers. Recent genomic studies have suggested possible associations with additional digestive cancers. However, real-world incidence data in clinically diagnosed HBOC cohorts remain limited, and evidence-based gastrointestinal surveillance strategies have not been established.\nMETHODS: We retrospectively analyzed 407 patients with HBOC from the National Hospital Organization Hokkaido Cancer Center (n = 305) and Sapporo Medical University (n = 102), with a total of 1772.49 person-years of follow-up. Incidence proportions were calculated with exact 95% confidence intervals (CIs) using the Clopper-Pearson method. Standardized incidence ratios (SIRs) were estimated using sex-specific incidence rates from the Japanese National Cancer Registry.\nRESULTS: No cases of gastric, esophageal, or biliary tract cancer were identified in the cohort (median age 51 years; 94.3% female). There was one case of colorectal cancer (0.25%; 95% CI 0.006%-1.36%) and five cases of pancreatic cancer (1.23%; 95% CI 0.40%-2.84%). The descriptive pancreatic cancer SIR was 7.93 (including four cases diagnosed before genetic testing). After excluding these four cases, one incident pancreatic cancer was observed, with an SIR of 1.60 (95% CI 0.04-8.89). The cohort consisted mainly of younger to middle-aged women with low rates of smoking and drinking, and H. pylori status was unknown in 76.9% of patients.\nCONCLUSION: Gastric, esophageal, and biliary tract cancers were not observed in this real-world Japanese HBOC cohort, and our findings did not provide sufficient evidence to support routine endoscopic surveillance for these cancers in all HBOC carriers. Although the descriptive pancreatic cancer SIR was elevated, the incident-only sensitivity analysis was imprecise, highlighting the importance of applying established high-risk criteria for pancreatic surveillance.",
+ "authors": [
+  "Hirakawa M",
+  "Okagawa Y",
+  "Mueller S",
+  "Mariya T",
+  "Kawamura K",
+  "Yokoyama R",
+  "Kawano Y",
+  "Nagashima H"
+ ],
+ "categories": [
+  "diagnosis",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-17",
+ "history": [
+  {
+   "date": "2026-12-17",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43194781",
+ "importance": 0.62,
+ "key_points_ko": [
+  "총 407명의 HBOC 환자 코호트에서 위암, 식도암, 담도암은 전혀 관찰되지 않았습니다.",
+  "췌장암은 총 5건(1.23%) 발생하였으며, 기술적 표준화 발생비(SIR)는 7.93이었습니다.",
+  "유전적 검사 전 진단된 4건을 제외한 신규 발생 췌장암의 SIR은 1.60(95% 신뢰구간 0.04-8.89)이었습니다.",
+  "대장암은 1건(0.25%, 95% 신뢰구간 0.006%-1.36%)이 확인되었습니다."
+ ],
+ "last_updated": "2026-12-17",
+ "links": {
+  "doi": "10.1002/cam4.72561",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43194781"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Med",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43194781/"
+ },
+ "summary_ko": "이 연구는 유전성 유방암·난소암 증후군(HBOC) 환자 407명을 대상으로 실제 소화기암 발생률을 후향적으로 분석했습니다. 총 1772.49 인년(person-years)의 추적 관찰 기간 동안 위암, 식도암, 담도암은 관찰되지 않았습니다. 대장암은 1건(0.25%), 췌장암은 5건(1.23%)이 확인되었습니다. 연구진은 모든 HBOC 환자에게 정기적인 소화기 내시경 검사를 일률적으로 권고하기에는 근거가 부족하다고 결론지었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Real-World Incidence of Digestive Cancers in the Hereditary Breast and Ovarian Cancer Population: Implications for Risk-Adapted Surveillance",
+ "title_ko": "유전성 유방암·난소암 증후군 환자에서의 소화기암 실제 발생률: 위험도 기반 추적 관찰을 위한 시사점",
+ "trial": null,
+ "type": "paper"
+}

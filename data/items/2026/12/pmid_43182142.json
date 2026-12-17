@@ -17,7 +17,7 @@
  "entities": [
   "whipple"
  ],
- "evidence": "guideline",
+ "evidence": "observational",
  "first_seen": "2026-12-15",
  "history": [
   {
@@ -27,8 +27,13 @@
   }
  ],
  "id": "pmid:43182142",
- "importance": 0.95,
- "key_points_ko": [],
+ "importance": 0.77,
+ "key_points_ko": [
+  "총 143명의 환자가 연구에 포함되었습니다.",
+  "FDG-PET/CT의 림프절 전이 진단 민감도는 10.20%, 특이도는 91.11%였습니다.",
+  "양성예측도는 71.43%, 음성예측도는 31.78%, 전체 정확도는 35.66%였습니다.",
+  "수술 전후 항암 치료 여부와 상관없이 진단 성능은 저조했습니다."
+ ],
  "last_updated": "2026-12-15",
  "links": {
   "doi": "10.14701/ahbps.26-232",
@@ -50,11 +55,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43182142/"
  },
- "summary_ko": "BACKGROUNDS/AIMS: This study aimed to evaluate the diagnostic accuracy of fluorodeoxyglucose-positron emission tomography/computed tomography (FDG-PET/CT) for determining regional lymph node status in patients with head of pancreas ductal adenocarcinoma (HOP-PDAC), with histology as the reference standard. METHODS: In compliance with the STROCSS guideline, a retrospective cohort study was conducted at a tertiary Hepato-Pancreato-Biliary centre.",
- "summary_source": "excerpt",
+ "summary_ko": "이 연구는 췌장두부 췌관선암(HOP-PDAC) 환자를 대상으로 수술 전 시행한 불소데옥시글루코스 양전자방출단층촬영/컴퓨터단층촬영(FDG-PET/CT)의 지역 림프절 전이 진단 정확도를 평가했습니다. 조직학적 결과를 기준 삼아 143명의 환자를 대상으로 민감도, 특이도, 양성예측도, 음성예측도, 정확도를 분석했습니다. 연구 결과 수술 전 FDG-PET/CT는 지역 림프절 양성을 발견하는 데 낮은 진단 성능을 보였습니다. 따라서 수술 전 FDG-PET/CT 결과만으로 림프절 절제 범위를 결정해서는 안 됩니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Diagnostic accuracy of fluorodeoxyglucose-positron emission tomography/computed tomography for regional lymph node metastases in pancreatic head ductal adenocarcinoma: A retrospective cohort study",
- "title_ko": null,
+ "title_ko": "췌장두부 췌관선암에서 지역 림프절 전이에 대한 불소데옥시글루코스 양전자방출단층촬영/컴퓨터단층촬영(FDG-PET/CT)의 진단 정확도: 후향적 코호트 연구",
  "trial": null,
  "type": "paper"
 }

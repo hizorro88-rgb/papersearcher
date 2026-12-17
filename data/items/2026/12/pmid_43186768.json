@@ -14,7 +14,7 @@
   "basic"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "preclinical",
  "first_seen": "2026-12-15",
  "history": [
   {
@@ -24,8 +24,13 @@
   }
  ],
  "id": "pmid:43186768",
- "importance": 0.7,
- "key_points_ko": [],
+ "importance": 0.64,
+ "key_points_ko": [
+  "총 18쌍의 췌장관선암종 및 인접 조직에서 855,668개의 세포를 정량화했습니다.",
+  "TPI, GAPDH, HK1 등의 효소가 아세포, 섬세포, 관상 상피세포, 섬유아세포 등 다양한 세포군에서 체계적으로 조직되어 발현됨을 확인했습니다.",
+  "밀도가 높은 형태의 종양은 면역세포와 내피세포의 비율이 더 높았으며, 느슨한 형태의 종양은 기질 및 면역 성분이 더 낮았습니다.",
+  "triosephosphate isomerase(TPI)는 밀도가 높은 췌장관선암종의 암관련섬유아세포(CAFs)에서 선택적으로 과발현되었습니다."
+ ],
  "last_updated": "2026-12-15",
  "links": {
   "doi": "10.1016/j.mcpro.2026.101723",
@@ -47,11 +52,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43186768/"
  },
- "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) is a highly lethal malignancy characterized by aberrant glucose metabolism and a heterogeneous desmoplastic stroma. However, the spatial organization of glycolytic enzymes at the single-cell level and its relationship to the tumor microenvironment (TME) remain poorly defined.",
- "summary_source": "excerpt",
+ "summary_ko": "본 연구는 췌장관선암종(PDAC) 환자의 조직 18쌍(총 36개 샘플)을 대상으로 총 855,668개의 세포를 분석하여 해당(glycolytic) 효소의 공간적 분포를 단일 세포 수준에서 조사했습니다. 연구진은 30개 항체 패널을 이용한 이미징 질량 세포측정법(IMC)을 활용해 종양 미세환경(TME) 내 세포 유형별 효소 발현 양상을 확인했습니다. 그 결과, TPI, GAPDH, HK1 등의 효소가 세포 계통에 따라 다르게 발현되었으며, 특히 triosephosphate isomerase(TPI)는 밀도가 높은 형태의 췌장관선암종 내 암관련섬유아세포(CAFs)에서 선택적으로 과발현되었습니다. 이번 연구는 췌장관선암종의 미세환경 대사 이질성을 보여주는 단일 세포 해당 지도를 제공합니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Spatially Resolved Profiling of the Glycolytic Enzyme Landscape at Single-Cell Resolution in Pancreatic Ductal Adenocarcinoma",
- "title_ko": null,
+ "title_ko": "췌장관선암종에서 단일 세포 해상도로 본 해당 효소 환경의 공간적 프로파일링",
  "trial": null,
  "type": "paper"
 }

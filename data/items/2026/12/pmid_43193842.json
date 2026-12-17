@@ -1,0 +1,64 @@
+{
+ "abstract": "PURPOSE: To analyze the landscape of therapeutically actionable alterations in primary and metastatic pancreatic ductal adenocarcinoma (PDAC) samples.\nMETHODS: This was a retrospective study of a PDAC cohort that underwent whole-exome and whole-transcriptome profiling to identify therapeutically actionable alterations. Co-alteration analyses were performed based on KRAS alteration status. Pathway-level analyses were conducted for MAPK and DNA damage repair (DDR). No clinical treatment or outcomes data were available.\nRESULTS: The analysis cohort comprised 441 PDAC samples, with 54.4% from a metastatic site. KRAS (84.8%), TP53 (70%), CDKN2A (26%), and ArId1A (10%) were the most frequent alterations. KRAS G12D was enriched in primary samples, whereas KRAS G12V was enriched in metastatic samples. KRAS was amplified in 4 samples, always coincident with KRAS mutation. Co-alteration analysis identified enrichment of TP53 alterations in KRAS-altered samples. In non-KRAS-altered samples, seven biomarkers were enriched, including BRAF mutations and fusions and NRG1 fusions. STK11 alteration, high microsatellite instability, and high tumor mutational burden were enriched in DDR-altered samples. TP53 alterations were associated with DDR proficiency.\nCONCLUSION: This study confirmed known mutational landscapes and enrichment of gene fusions and BRAF V600E in non-KRAS-altered samples. Our data identify an inverse relationship between TP53 alterations and DDR deficiency and suggest that Wnt signaling may be relevant for non-KRAS-altered PDACs.",
+ "authors": [
+  "De La O JP",
+  "Hoag JR",
+  "Basu GD",
+  "Deem AK",
+  "Starodynov A",
+  "Gatalica Z",
+  "Baehner FL",
+  "Abdelrahim M"
+ ],
+ "categories": [
+  "basic",
+  "diagnosis",
+  "drug",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-17",
+ "history": [
+  {
+   "date": "2026-12-17",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43193842",
+ "importance": 0.77,
+ "key_points_ko": [
+  "분석 대상은 총 441개의 췌관선암(PDAC) 검체였으며 이 중 54.4%가 전이 부위에서 유래했습니다.",
+  "가장 흔한 유전자 변이는 KRAS(84.8%), TP53(70%), CDKN2A(26%), ARID1A(10%) 순이었습니다.",
+  "KRAS 변이 음성(non-KRAS-altered) 검체에서는 BRAF 변이 및 융합, NRG1 융합 등이 풍부하게 나타났습니다."
+ ],
+ "last_updated": "2026-12-17",
+ "links": {
+  "doi": "10.1080/15384047.2026.2763184",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43193842"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-15",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Biol Ther",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43193842/"
+ },
+ "summary_ko": "이 연구는 원발성 및 전이성 췌관선암(PDAC) 검체를 대상으로 치료 가능한 유전적 변이의 양상을 분석하기 위한 후향적 연구입니다. 총 441개의 PDAC 검체 분석 결과, KRAS 변이는 84.8%, TP53은 70%, CDKN2A는 26%, ARID1A는 10%의 빈도를 보였습니다. KRAS G12D는 원발성 검체에서, KRAS G12V는 전이성 검체에서 더 흔하게 나타났습니다. KRAS가 변이되지 않은(non-KRAS-altered) 검체에서는 BRAF 변이 및 융합, NRG1 융합을 포함한 7가지 바이오마커가 풍부하게 관찰되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Association of KRAS alteration with clinically relevant co-alterations in primary and metastatic pancreatic ductal adenocarcinoma",
+ "title_ko": "원발성 및 전이성 췌관선암에서 KRAS 변이와 임상적으로 관련된 동반 변이의 연관성",
+ "trial": null,
+ "type": "paper"
+}

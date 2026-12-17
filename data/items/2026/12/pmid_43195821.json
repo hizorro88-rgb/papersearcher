@@ -1,0 +1,60 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) causes a disproportionate burden of cancer mortality because most patients are diagnosed only after the opportunity for curative intervention has substantially narrowed. Current early-detection strategies remain constrained by the anatomical concealment of the pancreas, the low prevalence of PDAC, limited shedding of tumour-derived material in early disease and the marked biological heterogeneity of pancreatic precursor lesions. These limitations are particularly evident in surveillance settings, where morphological features and individual driver mutations from liquid biopsies often fail to distinguish long-standing indolent abnormalities from lesions approaching high-grade dysplasia or invasion. This review reframes early detection as a problem of tumour evolution rather than simple tumour recognition. We propose a time- and biology-informed framework in which (i) molecular, (ii) structural genomic, (iii) tissue-level and (iv) systemic signals are interpreted as complementary layers of disease progression. Early detection should therefore move beyond isolated biomarkers and fixed thresholds towards longitudinal, multimodal assessment for identifying a 'consequential malignancy' state.",
+ "authors": [
+  "Dou M",
+  "Grandi J",
+  "Semaan A",
+  "Felsenstein M"
+ ],
+ "categories": [
+  "diagnosis",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-17",
+ "history": [
+  {
+   "date": "2026-12-17",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43195821",
+ "importance": 0.68,
+ "key_points_ko": [
+  "대부분의 췌관선암(PDAC) 환자는 완치 기회를 놓친 후에 진단되어 높은 사망률을 보입니다.",
+  "현재의 감시 전략은 형태학적 특징이나 액체 생검의 단일 드라이버 변이만으로는 진행된 병변을 구분하기 어렵습니다.",
+  "본 논문은 조기 발견을 단순한 종양 인식이 아닌 종양 진화의 문제로 재정의합니다.",
+  "분자적, 구조적 유전체, 조직 수준, 전신 신호를 상호 보완적인 질병 진행 층위로 해석하는 프레임워크를 제안합니다."
+ ],
+ "last_updated": "2026-12-17",
+ "links": {
+  "doi": "10.1136/egastro-2026-100683",
+  "nct": [],
+  "pmcid": "PMC13872062",
+  "pmid": "43195821"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-02",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "eGastroenterology",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43195821/"
+ },
+ "summary_ko": "이 문헌은 췌장암(PDAC, pancreatic ductal adenocarcinoma)의 조기 발견 한계를 극복하기 위해 종양 진화 관점을 제안하는 리뷰 논문입니다. 현재의 조기 발견 전략은 췌장의 해부학적 위치, 낮은 유병률, 초기 질병에서의 종양 유래 물질 방출 제한, 생물학적 이질성 등으로 인해 제약을 받고 있습니다. 저자들은 단일 바이오마커를 넘어 분자적, 구조적 유전체, 조직 수준, 전신 신호를 종합하는 시간 및 생물학적 정보 기반의 프레임워크를 제안합니다. 이를 통해 '결과적 악성(consequential malignancy)' 상태를 식별하기 위한 종단적이고 다중 모달 평가로 나아가야 한다고 밝혔습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Rethinking early detection in pancreatic cancer through the lens of tumour evolution",
+ "title_ko": "종양 진화의 관점에서 췌장암 조기 발견 재고하기",
+ "trial": null,
+ "type": "paper"
+}

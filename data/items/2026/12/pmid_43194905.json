@@ -1,0 +1,60 @@
+{
+ "abstract": "PURPOSE: People following pancreatic cancer surgery commonly experience malnutrition and inflammation, which may compromise recovery and quality of life. Although anti-inflammatory dietary approaches may provide clinical benefits, little is known about how this population understands such diets or incorporates them into daily life. This study explored the perspectives of people following pancreatic cancer surgery on anti-inflammatory diets and, guided by the Social Ecological Model, identified multilevel factors influencing dietary practices to inform sustainable and targeted nursing dietary support strategies.\nMETHODS: This qualitative study used semi-structured, face-to-face interviews. Fourteen people who had undergone pancreatic cancer surgery were recruited through purposive sampling, which continued until data saturation was achieved. Data were analyzed using thematic analysis. The interview guide and analytical framework were informed by the Social Ecological Model.\nRESULTS: The 14 participants ranged in age from 44 to 74 years, comprising eight male and six female participants. The time since radical surgery for pancreatic cancer ranged from 8 to 185 days. Four levels encompassing seven themes were identified: (1) the intrapersonal level, including health literacy and information needs, health status and treatment-related influences, health beliefs and behavioral habits, and financial factors; (2) the interpersonal level, reflecting the dual influence of family dietary patterns; (3) the organizational level, including medical guidance and support; (4) the community level, concerning resources and environment constraints.\nCONCLUSIONS: Dietary decision-making about anti-inflammatory diets after pancreatic cancer surgery is shaped by complex, multilevel determinants that interact dynamically. Understanding these factors can inform targeted interventions and ongoing support systems that strengthen family-based collaboration and continuity of care. These findings may also support the development of more practical and contextually adaptable anti-inflammatory dietary strategies to promote long-term, sustainable healthy eating behaviors in this population.",
+ "authors": [
+  "Zhou L",
+  "Dong Y",
+  "Liu L",
+  "Chen M"
+ ],
+ "categories": [
+  "supportive",
+  "treatment",
+  "industry"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-17",
+ "history": [
+  {
+   "date": "2026-12-17",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43194905",
+ "importance": 0.72,
+ "key_points_ko": [
+  "췌장암 수술 후 항염증 식단에 영향을 미치는 요인으로 14명의 환자가 참여했습니다.",
+  "참가자들의 연령은 44세에서 74세 사이였으며, 남성 8명과 여성 6명이었습니다.",
+  "수술 후 경과 시간은 8일에서 185일 사이였습니다.",
+  "개인, 대인관계, 조직, 지역사회 수준의 4가지 차원에서 7가지 주제가 식별되었습니다."
+ ],
+ "last_updated": "2026-12-17",
+ "links": {
+  "doi": "10.3389/fnut.2026.2031910",
+  "nct": [],
+  "pmcid": "PMC13869527",
+  "pmid": "43194905"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Nutr",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43194905/"
+ },
+ "summary_ko": "이 연구는 췌장암 수술 후 항염증 식단에 대한 환자들의 인식과 일상 속 실천에 영향을 미치는 다면적 요인을 탐색했습니다. 췌장암 수술을 받은 14명을 대상으로 반구조화된 대면 인터뷰를 진행하여 질적 주제 분석을 수행했습니다. 분석 결과, 개인 수준(건강 리터러시, 건강 상태, 신념, 경제적 요인), 대인관계 수준(가족 식습관), 조직 수준(의학적 지도), 지역사회 수준(자원 및 환경)의 네 가지 수준에서 7가지 주제가 도출되었습니다. 이러한 결과는 환자의 장기적이고 지속 가능한 건강 식습관을 돕는 맞춤형 영양 지원 전략 개발의 기초 자료를 제공합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Factors influencing anti-inflammatory diet decision-making among people following pancreatic cancer surgery: a qualitative study",
+ "title_ko": "췌장암 수술 환자의 항염증 식단 의사결정에 영향을 미치는 요인: 질적 연구",
+ "trial": null,
+ "type": "paper"
+}

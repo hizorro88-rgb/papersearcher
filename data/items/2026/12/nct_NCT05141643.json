@@ -19,11 +19,11 @@
  "id": "nct:NCT05141643",
  "importance": 0.81,
  "key_points_ko": [
-  "치료 전 18F-FAC PET 검사를 통해 표준 항암제의 암 조직 내 흡수 정도를 평가하는 연구입니다.",
-  "조직학적으로 확진된 18세 이상의 췌관선암 환자 30명을 대상으로 수행됩니다.",
-  "영상 촬영을 통해 치료 반응 예측 가능성을 확인하는 조기 임상시험입니다."
+  "목표 인원은 30명입니다.",
+  "실험용 영상 추적자 18F-FAC를 이용한 PET 스캔을 평가합니다.",
+  "초록에 효과, 생존기간, 반응률 등의 수치는 명시되지 않았습니다."
  ],
- "last_updated": "2026-12-15",
+ "last_updated": "2026-12-17",
  "links": {
   "doi": null,
   "nct": [
@@ -46,7 +46,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT05141643"
  },
- "summary_ko": "이 연구는 췌관선암(PDAC) 환자를 대상으로 치료 전 18F-FAC PET 검사를 시행하여 표준 화학요법(항암치료) 약물이 암 조직에 얼마나 흡수되는지 확인하는 조기 1상 임상시험입니다. 실험용 영상 추적자(tracer)인 18F-FAC를 활용한 양전구출촬영(PET) 검사의 유용성을 평가합니다. 총 30명의 환자를 대상으로 진행됩니다.",
+ "summary_ko": "이 연구는 실험용 영상 추적자인 18F-FAC를 이용한 치료 전 PET 스캔이 췌관선암(PDAC) 표준 항암제를 암이 얼마나 흡수하는지 보여줄 수 있는지 확인하기 위해 진행됩니다. 대상 질환은 췌장암 및 췌관선암입니다. 목표 인원은 30명이며, 중재 방법은 PET 스캔입니다. 초록에 치료 효과나 생존기간 등은 명시되지 않았습니다.",
  "summary_source": "llm",
  "tags": [
   "Pancreatic Cancer",
@@ -56,14 +56,14 @@
   "21-442"
  ],
  "title": "Imaging Study of 18F-FAC PET Scans to Assess Standard Treatment in People With Pancreatic Cancer",
- "title_ko": "췌장암 환자의 표준 치료 반응 평가를 위한 18F-FAC PET 영상 연구",
+ "title_ko": "췌장암 환자의 표준 치료 평가를 위한 18F-FAC PET 스캔 영상 연구",
  "trial": {
   "conditions": [
    "Pancreatic Cancer",
    "Pancreatic Ductal Adenocarcinoma"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n• 조직학적으로 확진된 췌관선암 환자\n• 만 18세 이상\n• CT 또는 MRI 상 측정 또는 평가 가능한 고형 병변이 있는 환자\n• 카르노프스키 수행능력 평가(KPS) 점수 70% 이상\n• 기대 수명이 3개월 이상인 환자\n• 임신 가능성이 있는 여성의 경우 1주일 이내 임신 반응 검사 음성\n\n제외 기준:\n• 체중 제한, 폐쇄공포증 등으로 PET/CT 검사를 받지 못하는 환자\n• 임신 중이거나 수유 중인 여성",
+  "eligibility_ko": "선정 기준:\n- 조직학적으로 확진된 췌관선암(PDAC) 환자\n- 18세 이상 환자\n- 기관생명윤리위원회(IRB)가 승인한 동의서 서명\n- CT 또는 MRI상 RECIST v1.1 기준 측정 가능 또는 평가 가능한 고형 병변\n- Karnofsky 수행 상태(KPS) 70% 이상\n- 기대 여명 3개월 이상\n- 가임기 여성의 경우 시술 1주일 이내 혈청 임신 테스트 음성\n\n제외 기준:\n- 체중 제한이나 폐쇄공포증 등으로 인해 PET/CT 스캔을 받을 수 없는 환자\n- 임신 중이거나 모유 수유 중인 여성",
   "eligibility_text": "Inclusion Criteria:\n\n* Patients with histologically-confirmed (confirmed at MSKCC) PDAC\n* Patients must be ≥ 18 years old\n* Signed, written Institutional Review Board (IRB)-approved Informed Consent Form (ICF).\n* Measurable or evaluable solid disease on computed tomography (CT) or magnetic resonance imaging (MRI) scan per RECIST v1.1.\n* Karnofsky Performance Status ≥70%.\n* Life expectancy ≥3 months.\n* A negative serum pregnancy test, within 1 week of the procedure, if the patient is female of reproductive potential.\n\nExclusion Criteria:\n\n* Patients who cannot undergo PET/CT scanning (i.e. because of weight limits, claustrophobia).\n* Women who are pregnant or breast-feeding.",
   "enrollment": 30,
   "has_results": false,
@@ -80,13 +80,13 @@
    "biomarkers_required": [],
    "ecog_max": null,
    "key_exclusions_ko": [
-    "체중 제한이나 폐쇄공포증 등으로 PET/CT 검사를 받을 수 없는 경우",
-    "임신 중이거나 수유 중인 여성"
+    "체중 제한이나 폐쇄공포증 등으로 PET/CT 스캔을 받을 수 없는 경우",
+    "임신 중이거나 모유 수유 중인 여성"
    ],
    "max_prior_lines": null,
    "measurable_required": true,
    "min_prior_lines": null,
-   "notes_ko": "표준 항암치료 시행 전 18F-FAC PET 검사를 통해 약물 흡수도를 평가받는 췌관선암 환자",
+   "notes_ko": "조직학적으로 확진된 췌관선암 환자를 위한 영상 연구 임상시험입니다.",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [],

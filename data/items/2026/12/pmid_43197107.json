@@ -1,0 +1,63 @@
+{
+ "abstract": "BACKGROUND: Pancreatic neuroendocrine tumors (pNETs) can rarely present at a locally advanced stage due to vascular invasion. Treatment is usually multimodal despite not standardized. However, emergent complications may require challenging surgery and high expertise in vascular reconstructions.\nMETHODS: In this multimedia article, a detailed description of the clinical presentation, preoperative planning, and surgical technique of an emergency pancreatectomy for a bleeding locally advanced pNET is provided, including a novel technique for venous reconstruction combining interposition graft and peritoneal patch after meso-caval shunting.\nRESULTS: A 33-year-old man presented with a locally advanced, well-differentiated pNET with mesenteric cavernoma and uncontrollable duodenal bleeding. A two-stage, spleen-preserving total pancreatectomy with right hemicolectomy and antrectomy was performed. The mesenteric venous drainage was temporarily shunted to the inferior vena cava using a prosthetic conduit to allow safe resection with mesenteric arterial divestment and sacrifice of venous collaterals. Finally, the spleno-portal confluence was reconstructed by using an autologous falciform patch and anastomosed to the mesenteric vein through the same interposition graft used for the shunt. The patient is alive with patent graft at 12 months follow-up.\nCONCLUSIONS: Several complex vascular techniques, part of a toolbox usually reserved for locally advanced pancreatic cancer, were combined to allow emergency life-saving resection of a bleeding locally advanced pNET.",
+ "authors": [
+  "Perri G",
+  "Marchetti A",
+  "Lazzari S",
+  "Bassi D",
+  "Marchegiani G",
+  "Cillo U"
+ ],
+ "categories": [
+  "surgery",
+  "treatment",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "case",
+ "first_seen": "2026-12-17",
+ "history": [
+  {
+   "date": "2026-12-17",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43197107",
+ "importance": 0.54,
+ "key_points_ko": [
+  "33세 남성 환자가 출혈을 동반한 국소 진행성 췌장 신경내분비종양(pNET)으로 응급 수술을 받았습니다.",
+  "장간막 정맥 배액을 하대정맥으로 일시적으로 단락시키는 수술 기법이 사용되었습니다.",
+  "수술 후 12개월 추적 관찰에서 이식편이 개방된 상태로 환자는 생존해 있습니다."
+ ],
+ "last_updated": "2026-12-17",
+ "links": {
+  "doi": "10.1245/s10434-026-21079-0",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43197107"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-16",
+ "relevance": 0.54,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Ann Surg Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43197107/"
+ },
+ "summary_ko": "이 논문은 출혈이 발생한 국소 진행성 췌장 신경내분비종양(pNET) 환자를 대상으로 한 응급 수술 방법을 보고합니다. 33세 남성 환자에게 비장 보존 전췌장절제술, 우측 반결장절제술, 위동절제술을 시행했습니다. 혈관 재건을 위해 장간막-하대정맥 단락술(meso-caval shunt)과 자가 겸상인대 패치, 인공 이식편을 결합한 새로운 정맥 재건 기법을 적용했습니다. 환자는 수술 후 12개월 추적 관찰 시점에 이식편이 유지된 상태로 생존해 있습니다.",
+ "summary_source": "llm",
+ "tags": [
+  "신경내분비종양"
+ ],
+ "title": "Emergency Pancreatectomy for Locally Advanced Neuroendocrine Tumor with Mesenteric Cavernoma: Combining Interposition Graft and Peritoneal Patch Reconstruction After Meso-caval Shunt",
+ "title_ko": "장간막 해면종을 동반한 국소 진행성 췌장 신경내분비종양에 대한 응급 췌장절제술: 장간막-하대정맥 단락술 후 이식편과 복막 패치 재건술 병용",
+ "trial": null,
+ "type": "paper"
+}

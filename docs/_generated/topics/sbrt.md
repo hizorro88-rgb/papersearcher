@@ -49,12 +49,19 @@ search:
 ## 타임라인 (13)
 
 <a id="pmid-43190684"></a>
-#### [Survival and local disease control after salvage radiotherapy for locally recurrent pancreatic ductal adenocarcinoma](https://pubmed.ncbi.nlm.nih.gov/43190684/)
-`논문` `관찰연구` `치료 전반` · 2026-12-15 · PubMed · Strahlenther Onkol · 중요도 0.71
+#### [국소 재발성 췌관선암에서 구제 방사선치료 후의 생존율 및 국소 질환 조절](https://pubmed.ncbi.nlm.nih.gov/43190684/)
+<small>Survival and local disease control after salvage radiotherapy for locally recurrent pancreatic ductal adenocarcinoma</small>
 
-PURPOSE: Evidence for salvage radiotherapy (RT) in isolated locally recurrent pancreatic ductal adenocarcinoma (PDAC) is limited. We characterized outcomes and toxicity after salvage RT and explored outcomes after chemoradiotherapy (CRT) and stereotactic body radiotherapy (SBRT).
+`논문` `관찰연구` `치료 전반` `수술` · 2026-12-15 · PubMed · Strahlenther Onkol · 중요도 0.71
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43190684/) · [DOI](https://doi.org/10.1007/s00066-026-02626-w) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43190684)</small>
+이 연구는 수술 후 국소 재발한 췌관선암(PDAC) 환자 22명을 대상으로 구제 방사선치료(RT)의 생존 결과와 독성을 후향적으로 분석했습니다. 환자들은 항암방사선치료(CRT) 또는 정위체부방사선치료(SBRT)를 받았습니다. 전체 코호트의 중앙 전체 생존기간(OS)은 32.7개월이었고, 중앙 국소 무진행 생존기간(LPFS)은 13.9개월이었습니다. 주로 1~2등급의 부작용이 관찰되어 비교적 양호한 안전성을 보였습니다.
+
+- 전체 코호트(22명)의 중앙 전체 생존기간(OS)은 32.7개월, 중앙 국소 무진행 생존기간(LPFS)은 13.9개월이었습니다.
+- 1년 및 2년 전체 생존율(OS)은 각각 81.1%, 66.2%였습니다.
+- 항암방사선치료(CRT) 후 중앙 전체 생존기간(OS)은 25.4개월, 정위체부방사선치료(SBRT) 후에는 53.8개월이었습니다.
+- 부작용은 주로 1~2등급이었으며, 3등급 백혈구감소증이 CRT 환자 1명에게서 발생했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43190684/) · [DOI](https://doi.org/10.1007/s00066-026-02626-w) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43190684)</small>
 
 ---
 <a id="pmid-43084717"></a>

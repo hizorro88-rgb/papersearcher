@@ -12,14 +12,15 @@ search:
 
 | 소스 | 마지막 실행 | 결과 | 건수 |
 |---|---|---|---|
-| pubmed | 2026-12-16T09:22:55+00:00 | 정상 | 42 |
-| clinicaltrials | 2026-12-16T09:22:55+00:00 | 정상 | 26 |
-| europepmc | 2026-12-16T09:22:56+00:00 | 실패: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%28TITLE%3A%22pancreatic+cancer%22+OR+TITLE%3A%22pancreatic+adenocarcinoma%22+OR+TITLE%3APDAC+OR+TITLE%3A%22pancreatic+ductal%22%29+AND+%28SRC%3APPR%29%29+AND+%28FIRST_PDATE%3A%5B2026-12-13+TO+2026-12-16%5D%29&format=json&resultType=core&pageSize=100&sort=P_PDATE_D+desc' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503 | 0 |
+| pubmed | 2026-12-17T01:39:44+00:00 | 정상 | 41 |
+| clinicaltrials | 2026-12-17T01:39:44+00:00 | 정상 | 34 |
+| europepmc | 2026-12-17T01:40:18+00:00 | 실패: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%28TITLE%3A%22pancreatic+cancer%22+OR+TITLE%3A%22pancreatic+adenocarcinoma%22+OR+TITLE%3APDAC+OR+TITLE%3A%22pancreatic+ductal%22%29+AND+%28SRC%3APPR%29%29+AND+%28FIRST_PDATE%3A%5B2026-12-14+TO+2026-12-17%5D%29&format=json&resultType=core&pageSize=100&sort=P_PDATE_D+desc' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503 | 0 |
 
 ## 최근 실행
 
 | 날짜 | 신규 | 갱신 | 누적 | LLM | 성공/실패 | 토큰(입력/출력) |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | 14 | 1 | 1883 | gemini-3.5-flash-lite | 44/0 | 90726/33593 |
 | 2026-12-16 | 6 | 0 | 1869 | gemini-3.6-flash | 42/8 | 89875/31046 |
 | 2026-12-15 | 30 | 2 | 1863 | gemini-3.5-flash-lite | 18/37 | 31583/11199 |
 | 2026-12-14 | 11 | 0 | 1833 | gemini-3.8-flash | 11/12 | 21555/8008 |
@@ -49,6 +50,5 @@ search:
 | 2026-11-20 | 19 | 0 | 1342 | gemini-3.5-flash-lite | 53/5 | 134963/43022 |
 | 2026-11-19 | 31 | 0 | 1323 | gemini-3.5-flash-lite | 67/4 | 159700/50542 |
 | 2026-11-18 | 24 | 2 | 1292 | gemini-3.5-flash-lite | 34/5 | 70395/23320 |
-| 2026-11-17 | 20 | 5 | 1268 | gemini-3.8-flash | 25/0 | 51098/17597 |
 
-요약 상태: AI 1861 · 발췌 8 · 수동 0 · 대기 0
+요약 상태: AI 1883 · 발췌 0 · 수동 0 · 대기 0

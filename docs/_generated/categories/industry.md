@@ -16,12 +16,28 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 73건 · 최근 30일 34건
+전체 74건 · 최근 30일 33건
 
 월별 보기: [2026-12](industry/2026-12.md) · [2026-11](industry/2026-11.md) · [2026-10](industry/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43194905"></a>
+#### [췌장암 수술 환자의 항염증 식단 의사결정에 영향을 미치는 요인: 질적 연구](https://pubmed.ncbi.nlm.nih.gov/43194905/)
+<small>Factors influencing anti-inflammatory diet decision-making among people following pancreatic cancer surgery: a qualitative study</small>
+
+`논문` `관찰연구` `지지요법·삶의질` `치료 전반` `제약사·규제` · 2026-12-01 · PubMed · Front Nutr · 중요도 0.72
+
+이 연구는 췌장암 수술 후 항염증 식단에 대한 환자들의 인식과 일상 속 실천에 영향을 미치는 다면적 요인을 탐색했습니다. 췌장암 수술을 받은 14명을 대상으로 반구조화된 대면 인터뷰를 진행하여 질적 주제 분석을 수행했습니다. 분석 결과, 개인 수준(건강 리터러시, 건강 상태, 신념, 경제적 요인), 대인관계 수준(가족 식습관), 조직 수준(의학적 지도), 지역사회 수준(자원 및 환경)의 네 가지 수준에서 7가지 주제가 도출되었습니다. 이러한 결과는 환자의 장기적이고 지속 가능한 건강 식습관을 돕는 맞춤형 영양 지원 전략 개발의 기초 자료를 제공합니다.
+
+- 췌장암 수술 후 항염증 식단에 영향을 미치는 요인으로 14명의 환자가 참여했습니다.
+- 참가자들의 연령은 44세에서 74세 사이였으며, 남성 8명과 여성 6명이었습니다.
+- 수술 후 경과 시간은 8일에서 185일 사이였습니다.
+- 개인, 대인관계, 조직, 지역사회 수준의 4가지 차원에서 7가지 주제가 식별되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43194905/) · [DOI](https://doi.org/10.3389/fnut.2026.2031910) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13869527/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43194905)</small>
+
+---
 <a id="pmid-43186077"></a>
 #### [정정: 간 전이가 있는 4기 췌장암의 수술적 결과 현황 및 향후 방향: 수술적 절제에 관한 계통적 문헌고찰 및 메타분석 정정](https://pubmed.ncbi.nlm.nih.gov/43186077/)
 <small>Correction: Clements et al. Surgical Outcomes in Stage IV Pancreatic Cancer with Liver Metastasis Current Evidence and Future Directions: A Systematic Review and Meta-Analysis of Surgical Resection. Cancers 2025, 17, 688</small>
@@ -507,35 +523,5 @@ Revolution Medicines가 개발한 경구용 다중선택적 비공유 결합 RAS
 - 절제면 음성(R0) 절제율은 80%(136/171명)였으며, 보고된 수술 후 중앙 생존기간은 8~20개월, 최고 5년 생존율은 21%였습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43037855/) · [DOI](https://doi.org/10.1245/s10434-026-20922-8) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43037855)</small>
-
----
-<a id="pmid-43026779"></a>
-#### [천식과 췌장암의 연관성: 체계적 문헌고찰](https://pubmed.ncbi.nlm.nih.gov/43026779/)
-<small>The Association Between Asthma and Pancreatic Cancer: A Systematic Review</small>
-
-`논문` `종설` `진단·조기발견` `제약사·규제` `치료 전반` · 2026-10-26 · PubMed · Cancers (Basel) · 중요도 0.68
-
-본 연구는 면역 질환인 천식과 췌장암 발생 및 사망률 사이의 연관성을 규명하기 위해 진행된 체계적 문헌고찰(Systematic Review)입니다. 연구진은 1978년부터 2025년 12월까지 발표된 총 27편(환자-대조군 연구 14편, 코호트 연구 13편)의 비교 연구를 종합적으로 분석했습니다. 분석 결과, 일부 연구에서는 천식이 췌장암 위험을 낮추는 보호 효과가 보고되었으나, 다른 연구에서는 연관성이 없거나 오히려 위험이 증가하는 등 상반된 결과가 나타났습니다. 연구진은 연구 설계, 천식 진단 방식, 교란 요인 보정의 차이로 인해 결과가 불일치하므로 명확한 결론을 내리기 위해 추가 연구가 필요하다고 평가했습니다.
-
-- 총 27편(환자-대조군 연구 14편, 코호트 연구 13편)의 문헌을 분석하여 천식과 췌장암의 상관관계를 평가했습니다.
-- 기존 연구들 사이에서 천식이 췌장암 위험을 감소시킨다는 보고와 위험 증가 또는 유의미한 영향이 없다는 보고가 공존하여 결과가 일관되지 않았습니다.
-- 연구 설계의 차이, 천식 확인 기준의 다양성, 교란 변수 통제 미흡이 결과 불일치의 주요 요인으로 분석되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43026779/) · [DOI](https://doi.org/10.3390/cancers18213457) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13761428/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43026779)</small>
-
----
-<a id="pmid-43028035"></a>
-#### [췌장암 미세환경의 새로운 치료적 기회 및 주요 조절자로서의 세마포린과 플렉신](https://pubmed.ncbi.nlm.nih.gov/43028035/)
-<small>Changing Course: Semaphorins and Plexins as Novel Therapeutic Opportunities and Key Regulators of Pancreatic Cancer Microenvironment</small>
-
-`논문` `종설` `기초연구` `신약·치료제` `치료 전반` `제약사·규제` · 2026-10-31 · PubMed · Int J Mol Sci · 중요도 0.64
-
-췌장관선암(PDAC)은 섬유화, 혈관 형성 부족, 면역세포 침윤 부족 및 조밀한 신경망으로 구성된 종양 미세환경을 특징으로 합니다. 본 종설 논문은 세마포린(Semaphorin)과 수용체인 플렉신(Plexin), 신경필린(Neuropilin)이 종양 미세환경 상호작용을 조절하는 핵심 기전을 설명합니다. 세마포린 축이 기질 활성화, 면역 배제, 병리적 혈관신생 및 신경 리모델링을 조절하며, 향후 예후 예측 바이오마커 및 표적 치료제로서 갖는 임상적 가능성을 제시합니다.
-
-- 세마포린(Semaphorin)과 플렉신(Plexin) 신호전달축은 췌장암의 기질 활성화, 면역 배제, 혈관신생 및 신경 리모델링을 조절합니다.
-- 암세포, 섬유아세포, 대식세포, 혈관 내피세포, 신경세포 간의 상호작용을 매개하는 핵심 인자로 확인되었습니다.
-- 췌장암의 예후 및 치료 반응을 예측하는 바이오마커이자 새로운 치료 타깃으로 연구되고 있습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43028035/) · [DOI](https://doi.org/10.3390/ijms27219788) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13762728/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43028035)</small>
 
 ---

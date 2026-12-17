@@ -1,0 +1,127 @@
+{
+ "abstract": "To determine the safety and tolerability of adding durvalumab to mFOLFIRINOX prior to surgery in patients with resectable or borderline resectable pancreatic adenocarcinoma.\n\nDespite curative surgery, pancreatic cancer patients have five-year survival rates of 20%. Adjuvant chemotherapy has improved survival in resected pancreatic cancer patients but only 10-15% are suitable for surgery and 30% of the resected pancreatic cancer patients miss out on adjuvant chemotherapy due to postoperative complications.\n\nNeoadjuvant chemotherapy has improved the resection rates in the patients with non-metastatic pancreatic cancer. There is a growing interest to combine chemotherapy with checkpoint inhibitors to improve disease control in the early stage of pancreas cancer. The investigators propose a pilot study to evaluate the feasibility and safety of combining modified FOLFIRINOX (mFOLFIRINOX) with durvalumab (MEDI4736) in patients with resectable or borderline resectable pancreatic adenocarcinoma.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "drug",
+  "treatment",
+  "surgery"
+ ],
+ "entities": [
+  "folfirinox"
+ ],
+ "evidence": "phase2",
+ "first_seen": "2026-12-17",
+ "history": [
+  {
+   "date": "2026-12-17",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT06094140",
+ "importance": 0.87,
+ "key_points_ko": [
+  "수술 가능 또는 경계성 수술 가능한 췌장선암 환자 20명을 대상으로 수술 전 mFOLFIRINOX와 durvalumab(더발루맙) 병용 투여의 안전성을 평가했습니다.",
+  "췌장암 수술 환자의 30%가 수술 후 합병증 때문에 보조 항암치료를 받지 못하는 문제를 극복하기 위해 수술 전 선행 치료 방식을 연구했습니다.",
+  "선행 항암요법에 면역항암제를 추가하여 수술 전 조기 질환 제어 효과를 높이고자 했습니다."
+ ],
+ "last_updated": "2026-12-17",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT06094140"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:PHASE2"
+ ],
+ "published_at": "2023-10-23",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Australasian Gastro-Intestinal Trials Group",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT06094140"
+ },
+ "summary_ko": "수술 가능 또는 경계성 수술 가능한 췌장선암 환자를 대상으로 수술 전 변형된 폴피리녹스(mFOLFIRINOX)와 면역관문억제제(checkpoint inhibitor)인 durvalumab(더발루맙)을 병용 투여하는 치료의 안전성과 내약성을 평가한 2상 임상시험입니다. 췌장암은 근치적 수술을 받더라도 5년 생존율이 20% 수준이며, 절제 수술을 받은 환자의 약 30%는 수술 후 합병증으로 보조 항암치료를 받지 못합니다. 본 연구는 수술 전 선행 항암면역치료를 통해 질병 제어율을 높이고 절제 가능성을 개선하기 위해 기획되었습니다. 총 20명의 환자를 대상으로 임상시험을 진행했습니다.",
+ "summary_source": "llm",
+ "tags": [
+  "Resectable",
+  "Border-line",
+  "Pancreas"
+ ],
+ "title": "NEO-adjuvant Chemo-immunotherapy in Pancreatic Cancer",
+ "title_ko": "수술 가능한 췌장암 환자를 대상으로 한 수술 전 mFOLFIRINOX와 더발루맙 병용요법의 2상 임상시험",
+ "trial": {
+  "conditions": [
+   "Pancreatic Cancer"
+  ],
+  "contacts": [],
+  "eligibility_ko": "선정 기준:\n- 18세 이상으로 조직학적 또는 세포학적으로 진단된 수술 가능 또는 경계성 수술 가능한 췌장선암 환자\n- ECOG 수행능력 평가 점수 0~1점\n- 적절한 장기 기능 및 골수 기능을 가진 환자\n- 체중 30kg 초과 및 예상 수명이 12주 이상인 환자\n- 등록 후 14일 이내 치료 시작이 가능한 환자\n\n제외 기준:\n- 국소 진행성 또는 전이성 췌장선암 환자\n- 췌장 신경내분비암 환자\n- 췌장암에 대한 이전 치료 이력이 있는 환자 (단, 최대 1주기의 선행 mFOLFIRINOX 치료는 허용)\n- 활동성 자가면역 질환 또는 염증성 질환 병력이 있는 환자\n- 뇌수막 전이, 장기 이식, 활동성 감염(HIV, B형/C형 간염, 활성 결핵 등)이 있는 환자",
+  "eligibility_text": "Inclusion Criteria:\n\n1. Adults, aged 18 years and older, with cytologically or histologically proven resectable or borderline resectable pancreatic adenocarcinoma as per Australasian Gastro-Intestinal Trials Group (AGITG) consensus guidelines. Those in whom cytology is suspicious for pancreatic adenocarcinoma but not diagnostic may be allowed on study following discussion with the study chair (or their representative).\n2. ECOG 0-1\n3. Adequate normal organ and marrow function as defined below:\n\n   * Haemoglobin ≥9.0 g/dL\n   * Absolute neutrophil count (ANC) ≥1.5 × 109 /L\n   * Platelet count ≥100× 109/L\n   * Serum bilirubin ≤1.5 x institutional upper limit of normal (ULN). \\[This will not apply to patients with confirmed Gilbert's syndrome (persistent or recurrent hyperbilirubinemia that is predominantly unconjugated in the absence of hemolysis or hepatic pathology), who will be allowed only in consultation with their physician.\\]\n   * AST (SGOT)/ALT (SGPT) ≤2.5 x institutional ULN unless;\n\n     o There has been recent biliary drainage in the past 30 days, in which case it must be ≤5 x ULN\n   * Measured creatinine clearance (CL) \\>50 mL/min or Calculated creatinine CL \\>50 mL/min by the Cockcroft-Gault formula (Cockcroft and Gault 1976) or by 24-hour urine collection for determination of creatinine clearance: Males: Creatinine CL (mL/min) = Weight (kg) x (140 - Age) / 72 x serum creatinine (mg/dL) Females: Creatinine CL (mL/min) = Weight (kg) x (140 - Age) x 0.85 / 72 x serum creatinine (mg/dL)\n4. Study treatment both planned and able to start within 14 days of registration.\n5. Body weight \\>30 kg.\n6. Patient is willing and able to comply with the protocol for the duration of the study including undergoing treatment and scheduled visits and examinations including follow up.\n7. Must have a life expectancy of at least 12 weeks.\n8. Tumor assessment by computed tomography (CT) scan or magnetic resonance imaging (MRI) must be performed within 28 days prior to first study treatment.\n9. Signed, written informed consent.\n\nExclusion Criteria:\n\n1. Locally advanced or metastatic pancreatic adenocarcinoma.\n2. Neuroendocrine pancreatic carcinoma.\n3. Prior treatment for pancreatic cancer including chemotherapy, checkpoint inhibitor or investigational treatments, the exception of a maximum of 1 cycle of neoadjuvant intent mFOLFIRINOX.\n4. Participation in another clinical study with an investigational product during the last 30 days.\n5. Concurrent enrolment in another clinical study, unless it is an observational (non-interventional) clinical study or enrolment occurs during the follow-up period.\n6. Any concurrent chemotherapy, IP, biologic, or hormonal therapy for cancer treatment. Concurrent use of hormonal therapy for non-cancer-related conditions (e.g., hormone replacement therapy) is acceptable.\n7. Major surgical procedure (as defined by the Investigator) within 28 days prior to the first dose of IP.\n8. History of allogenic organ transplantation.\n9. Active or prior documented autoimmune or inflammatory disorders (including inflammatory bowel disease \\[e.g., colitis or Crohn's disease\\], diverticulitis \\[with the exception of diverticulosis\\], systemic lupus erythematosus, Sarcoidosis syndrome, or Wegener syndrome \\[granulomatosis with polyangiitis, Graves' disease, rheumatoid arthritis, hypophysitis, uveitis, etc\\]). The following are exceptions to this criterion:\n\n   1. Patients with vitiligo or alopecia.\n   2. Patients with hypothyroidism (e.g., following Hashimoto syndrome) stable on hormone replacement.\n   3. Any chronic skin condition that does not require systemic therapy.\n   4. Patients without active disease in the last 5 years may be included but only after consultation with the study physician.\n   5. Patients with coeliac disease controlled by diet alone.\n10. Uncontrolled intercurrent illness, including but not limited to, ongoing or active infection, active infection requiring systemic therapy within 14 days before the first dose of study drug, symptomatic congestive heart failure, uncontrolled hypertension, unstable angina pectoris, cardiac arrhythmia, interstitial lung disease, serious chronic gastrointestinal conditions associated with diarrhea, or psychiatric illness/social situations that would limit compliance with study requirement, substantially increase risk of incurring AEs or compromise the ability of the patient to give written informed consent.\n11. History of another primary malignancy except for:\n\n    1. Malignancy treated with curative intent and with no known active disease ≥5 years before the first dose of IP and of low potential risk for recurrence.\n    2. Adequately treated non-melanoma skin cancer or lentigo maligna without evidence of disease.\n    3. Adequately treated carcinoma in situ without evidence of disease.\n12. History of leptomeningeal carcinomatosis.\n13. History of active primary immunodeficiency.\n14. Active infection including:\n\n    1. Positive test for human immunodeficiency virus (HIV) (positive HIV 1/2 antibodies)\n    2. Active tuberculosis infection (clinical evaluation that may include clinical history, physical examination and radiographic findings, or tuberculosis testing in line with local practice)\n    3. Active hepatitis infection, positive hepatitis C virus (HCV) antibody, hepatitis B virus (HBV) surface antigen (HBsAg) or HBV core antibody (HBcAb or anti-HBc), at screening. Participants with a past or resolved HBV infection (defined as the presence of HBcAb or anti HBc and absence of HBsAg) are eligible. Participants positive for HCV antibody are eligible only if polymerase chain reaction is negative for HCV RNA\n15. Current or prior use of immunosuppressive medication within 14 days before the first dose of durvalumab. The following are exceptions to this criterion:\n\n    1. Intranasal, inhaled, topical steroids, or local steroid injections (e.g., intra articular injection).\n    2. Systemic corticosteroids at physiologic doses not to exceed 10 mg/day of prednisone or its equivalent.\n    3. Steroids as premedication for hypersensitivity reactions (e.g., CT scan premedication).\n    4. For patients enrolling after receipt of 1 cycle of mFOLFIRINOX, steroids given pre and post chemotherapy as part of routine care.\n16. Receipt of live attenuated vaccine within 30 days prior to the first dose of IP. Note: Patients, if enrolled, should not receive live vaccine whilst receiving IP and up to 30 days after the last dose of IP.\n17. Female patients who are pregnant or breastfeeding or male or female patients of reproductive potential who are not willing to employ effective birth control from screening to 90 days after the last dose of durvalumab.\n18. Known allergy or hypersensitivity to any of the study drugs or any of the study drug excipients.\n19. Prior randomisation or treatment in a previous durvalumab clinical study regardless of treatment arm assignment.\n20. Judgment by the investigator that the patient is unsuitable to participate in the study and the patient is unlikely to comply with study procedures, restrictions and requirements.",
+  "enrollment": 20,
+  "has_results": false,
+  "interventions": [
+   "Durvalumab",
+   "Oxaliplatin",
+   "Irinotecan",
+   "Calcium folinate (leucovorin)",
+   "Fluorouracil",
+   "Pegylated G-CSF"
+  ],
+  "last_update_posted": "2026-12-16",
+  "location_countries": [
+   "Australia"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [],
+   "ecog_max": 1,
+   "key_exclusions_ko": [
+    "국소 진행성 또는 전이성 췌장암 환자",
+    "이전 항암치료, 방사선치료, 면역치료 이력이 있는 환자 (최대 1주기 선행 mFOLFIRINOX 제외)",
+    "활동성 자가면역 질환 또는 염증성 질환 환자",
+    "HIV, B형/C형 간염, 결핵 등 활동성 감염 환자"
+   ],
+   "max_prior_lines": 0,
+   "measurable_required": true,
+   "min_prior_lines": 0,
+   "notes_ko": "이전 치료 이력이 없고 수술이 가능하거나 경계성 수술이 가능한 췌장선암 환자",
+   "prior_excluded": [
+    "gemcitabine",
+    "FOLFIRINOX",
+    "platinum",
+    "fluoropyrimidine",
+    "irinotecan",
+    "taxane",
+    "immunotherapy",
+    "radiotherapy"
+   ],
+   "prior_required": [],
+   "setting": [
+    "resectable",
+    "neoadjuvant"
+   ],
+   "source": "llm"
+  },
+  "max_age": null,
+  "min_age": "18 Years",
+  "n_locations": 3,
+  "nct_id": "NCT06094140",
+  "phase": "PHASE2",
+  "primary_completion_date": "2026-08-10",
+  "sex": "ALL",
+  "sponsor": "Australasian Gastro-Intestinal Trials Group",
+  "start_date": "2022-05-20",
+  "status": "COMPLETED",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

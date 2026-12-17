@@ -20,11 +20,11 @@
  "id": "nct:NCT06349408",
  "importance": 0.84,
  "key_points_ko": [
-  "대상 질환에는 췌장관선암(PDAC)이 포함됩니다.",
-  "연구의 주요 목적은 IBI3001의 최대내용량(MTD) 또는 제2상 권장용량(RP2D)을 확인하는 것입니다.",
-  "목표 환자 수는 166명이며, 초록에 구체적인 반응률이나 생존기간은 명시되지 않았습니다."
+  "대상 질환에는 췌관선암(PDAC)을 포함한 수술 불가 국소 진행성 또는 전이성 고형암이 포함됩니다.",
+  "연구의 주요 목적은 IBI3001의 최대 용량 허용치(MTD) 또는 제2상 권장 용량(RP2D)을 찾는 것입니다.",
+  "전체 목표 참여 인원은 166명입니다."
  ],
- "last_updated": "2026-12-16",
+ "last_updated": "2026-12-17",
  "links": {
   "doi": null,
   "nct": [
@@ -47,11 +47,11 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT06349408"
  },
- "summary_ko": "이 연구는 절제 불가능한 국소 진행성 또는 전이성 고형암(췌장관선암 포함) 환자를 대상으로 신약 IBI3001을 평가하는 제1상 다기관 공개 임상시험입니다. 연구의 목적은 IBI3001의 최대내용량(MTD) 또는 제2상 권장용량(RP2D)을 확인하고 초기 항종양 활성을 평가하는 것입니다. 목표 환자 수는 166명이며, 국내 기관은 포함되지 않았습니다. 초록에 세부 생존기간이나 반응률 수치는 명시되지 않았습니다.",
+ "summary_ko": "이 연구는 수술이 불가능한 국소 진행성 또는 전이성 고형암 환자를 대상으로 IBI3001을 평가하는 다기관, 공개형, 제1상 최초 인체 투여(first-in-human) 임상시험입니다. 췌관선암(Pancreatic Ductal Adenocarcinoma, PDAC)을 포함한 다양한 고형암 환자가 대상에 포함됩니다. 연구의 목적은 IBI3001의 최대 용량 허용치(MTD) 또는 제2상 권장 용량(RP2D)을 확인하고 예비 항종양 활성을 평가하는 것입니다. 목표 참여 인원은 166명입니다.",
  "summary_source": "llm",
  "tags": [],
  "title": "IBI3001 in Participants With Unresectable, Locally Advanced or Metastatic Solid Tumors",
- "title_ko": "절제 불가능한 국소 진행성 또는 전이성 고형암 환자를 대상으로 하는 IBI3001 제1상 임상시험",
+ "title_ko": "수술 불가 국소 진행성 또는 전이성 고형암 환자를 대상으로 하는 IBI3001 제1상 임상시험",
  "trial": {
   "conditions": [
    "Head and Neck Squamous Cell Carcinoma (HNSCC)",
@@ -67,7 +67,7 @@
     "phone": "650-370-0985"
    }
   ],
-  "eligibility_ko": "선정 기준:\n1. 만 18세 이상의 남성 또는 여성\n2. ECOG 수행능력(PS) 0 또는 1\n3. 예상 여명 12주 이상\n4. 골수 및 장기 기능이 적절한 환자\n5. RECIST v1.1 기준에 따른 평가 가능한 병변 1개 이상(용량 증량) 또는 측정 가능한 병변 1개 이상(용량 확장)\n6. 표준 치료에 불응성 또는 불내성이거나 표준 치료가 없는 절제 불가능한 국소 진행성 또는 전이성 고형암\n\n제외 기준:\n1. 엑사테칸(exatecan) 유도체 토포이소머라제 I 저해제 항체-약물 복합체(ADC) 치료 후 진행 또는 불내성\n2. 연구 중 다른 항종양 치료 예정인 환자\n3. 유문 협착 및/또는 지속적인 재발성 구토\n4. 최근 6개월 이내 위장관 천공 및/또는 누공 병력\n5. 증상이 있는 중추신경계(CNS) 전이",
+  "eligibility_ko": "선정 기준:\n- 18세 이상의 남성 또는 여성\n- 동유럽종양학협력그룹(ECOG) 수행능력 평가(PS) 0 또는 1\n- 예상 기대여명이 12주 이상\n- 적절한 골수 및 장기 기능 보유\n- 용량 증량 단계에서는 RECIST v1.1 기준 평가 가능한 병변 1개 이상, 용량 확장 단계에서는 측정 가능한 병변 1개 이상\n- 표준 치료에 불응하거나 불내성이거나 표준 치료가 없는 조직학적/세포학적으로 확진된 수술 불가 국소 진행성 또는 전이성 고형암\n\n제외 기준:\n- 엑사테칸(Exatecan) 유도체 토포이소머라제 I 억제제가 포함된 항체-약물 접합체(ADC)에 진행 또는 불응하였거나 불내성인 경우\n- 연구 기간 동안 다른 항종양 치료를 받을 계획이 있는 경우\n- 유문 폐쇄 및/또는 지속적인 재발성 구토\n- 최근 6개월 이내 위장관 천공 및/또는 누관 병력\n- 증상이 있는 중추신경계(CNS) 전이 병력",
   "eligibility_text": "Key Inclusion Criteria:\n\n1. Male or female participants ≥ 18 years old;\n2. Has an Eastern Cooperative Oncology Group (ECOG) performance status (PS) of 0 or 1;\n3. Has an anticipated life expectancy of ≥ 12 weeks;\n4. Adequate bone marrow and organ function:\n5. At least 1 evaluable lesion according to Response Evaluation Criteria in Solid Tumors (RECIST) Version 1.1. for dose escalation , and 1 measurable lesion for dose expansion.\n6. Has a documented (histologically- or cytologically-proven), unresectable, locally advanced or metastatic solid tumor that is refractory to or intolerable with standard treatment, or for which no standard treatment is available; participants who refuse standard therapy, or are able to suspend standard therapy without major risks.\n\nKey Exclusion Criteria:\n\n1. Progressed or refractory to an ADC that consists of an Exatecan derivative that is a topoisomerase I inhibitor or intolerable with an ADC that consists of Exatecan;\n2. Plan to receive other antitumor therapy during the study excluding palliative radiotherapy for the purpose of symptom (like pain) relief that must also not have an impact on tumor assessment throughout the study;\n3. Pyloric obstruction and/or persistent recurrent vomiting (≥ 3 times in 24 hours);\n4. Gastrointestinal perforation and/or fistula within 6 months prior to first administration of the study drug, and not recovered after surgical treatment;\n5. Known symptomatic central nervous system (CNS) metastases.\n6. History of pneumonia requiring corticosteroids therapy, or history of clinically significant lung diseases; Uncontrolled diseases;\n7. History of endotracheal or gastrointestinal stent implantation;\n8. Ascites, pleural effusion, or pericardial effusion with symptoms and requiring intervention;\n9. Esophageal or gastric varices requiring immediate intervention;\n10. Not eligible to participate in this study at the discretion of the investigator;\n11. Do not have adequate treatment washout period before study drug administration. -",
   "enrollment": 166,
   "has_results": false,
@@ -86,15 +86,15 @@
    "biomarkers_required": [],
    "ecog_max": 1,
    "key_exclusions_ko": [
-    "증상이 있는 중추신경계(CNS) 전이",
-    "위장관 천공 또는 누공 병력",
-    "조절되지 않는 질환 또는 유의미한 폐 질환 병력",
-    "다른 항종양 치료 계획"
+    "증상이 있는 뇌전이 병력",
+    "위장관 천공 및/또는 누관 병력",
+    "유문 폐쇄 및/또는 지속적인 구토",
+    "조절되지 않는 질환 또는 임상적으로 유의미한 폐 질환 병력"
    ],
    "max_prior_lines": null,
    "measurable_required": true,
    "min_prior_lines": 1,
-   "notes_ko": "표준 치료에 불응하거나 대안이 없는 국소 진행성 또는 전이성 췌장관선암 환자",
+   "notes_ko": "표준 치료에 불응하거나 가용한 표준 치료가 없는 수술 불가 국소 진행성 또는 전이성 췌장암 환자",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [

@@ -17,18 +17,18 @@ search:
 - 종류: 요법
 - 별칭: FOLFIRINOX, mFOLFIRINOX, 폴피리녹스
 
-## 관련 임상시험 (84)
+## 관련 임상시험 (85)
 
 | 시험 | 단계 | 상태 | 국내 |
 |---|---|---|---|
 | [국소 진행성 췌장암 환자에서 전신 항암화학요법과 정위적 자기공명유도 적응방사선치료(SMART)를 비교하는 제3상 임상시험(M…](../trials/NCT07983924.md) | 3상 | 모집 예정 | - |
-| [새로 진단된 KRAS G12D 변이 전이성 췌관선암 환자를 대상으로 한 VS-7375의 3상 임상시험](../trials/NCT07963059.md) | 3상 | 모집 중 | - |
+| [새로 진단된 전이성 췌관선암 환자를 대상으로 VS-7375를 평가하는 3상 임상시험](../trials/NCT07963059.md) | 3상 | 모집 중 | - |
 | [췌장 췌관선암 환자의 췌십이지장절제술 시 전중췌장절제술의 효과를 평가하는 임상시험](../trials/NCT07946380.md) | 해당 없음 | 모집 중 | - |
 | [MTAP 결손 췌장암 환자에서 수술 전후 navlimetostat와 변형 FOLFIRINOX 병용요법에 대한 연구](../trials/NCT07905131.md) | 1상/2상 | 모집 예정 | - |
 | [췌장암 치료를 위한 항말라리아제 메플로퀸(Mefloquine) 약물 재창출 1상 임상시험](../trials/NCT07875907.md) | 1상 | 모집 예정 | - |
 | [국소진행성 췌장암에서 유도 항암화학요법, MR-LINAC 방사선치료, 수술적 탐색술을 통한 절제율 향상 제2상 임상시험](../trials/NCT07871461.md) | 2상 | 모집 예정 | - |
 | [췌장암 환자의 근육량 유지와 항암 치료 내성을 돕는 영양 보조제 임상시험](../trials/NCT07870421.md) | 해당 없음 | 모집 예정 | - |
-| [KRAS G12D 변이 진행성 또는 전이성 췌관선암 및 대장암 환자를 대상으로 GDC-7035 병용요법의 안전성 및 활성을…](../trials/NCT07859085.md) | 1상 | 모집 예정 | - |
+| [KRAS G12D 변이 진행성·전이성 췌장암 및 대장암 환자에서 GDC-7035의 안전성과 활성을 평가하는 임상시험](../trials/NCT07859085.md) | 1상 | 모집 예정 | - |
 | [진행성 및 전이성 췌장암에서 변형 FOLFIRINOX와 펜타미딘 병용 임상 1상](../trials/NCT07829185.md) | 1상 | 모집 중 | - |
 | [췌관선암 환자를 대상으로 한 선행요법 avutometinib, defactinib 및 mFOLFIRINOX 병용요법 1/2상…](../trials/NCT07824960.md) | 1상/2상 | 모집 중 | - |
 | [수술 가능 및 경계성 수술 가능 췌관선암 환자를 위한 SMAD4 맞춤형 선행 치료 임상시험 (SMART-PANC)](../trials/NCT07748611.md) | 2상 | 모집 중 | - |
@@ -73,9 +73,10 @@ search:
 | [절제 가능 및 경계성 절제 가능 췌장암 환자를 위한 수술 전 선행치료 삼중 요법(PREOPANC-5)](../trials/NCT06384560.md) | 1상/2상 | 모집 중 | - |
 | [경계선 수술 가능 췌장암 환자를 대상으로 한 NALIRIFOX 단독 대비 정위 체부 방사선 치료 후 NALIRIFOX 비교…](../trials/NCT06259058.md) | 1상/2상 | 모집 예정 | - |
 | [CA19-9이 상승한 진행성 췌장암 환자에 대한 방사선치료 임상시험](../trials/NCT06250972.md) | 3상 | 모집 중 | - |
-| [수술 가능한 췌장암 환자에서 수술 전후 NP137과 FOLFIRINOX 병용요법 연구](../trials/NCT06203821.md) | 1상 | 철회 | - |
+| [수술 가능 췌장암 환자에서 수술 전후 NP137과 FOLFIRINOX 병용 요법 연구](../trials/NCT06203821.md) | 1상 | 철회 | - |
 | [진행성 췌장암 환자에서 Trilaciclib와 mFOLFIRINOX 병용 치료에 관한 연구](../trials/NCT06151262.md) | 2상 | 모집 중 | - |
 | [PLATINUM 임상시험: BRCA1/2 또는 PALB2 변이 전이성 췌장암의 2차 치료를 위한 항암화학요법 최적화](../trials/NCT06115499.md) | 2상/3상 | 진행 중(모집 종료) | - |
+| [수술 가능한 췌장암 환자를 대상으로 한 수술 전 mFOLFIRINOX와 더발루맙 병용요법의 2상 임상시험](../trials/NCT06094140.md) | 2상 | 완료 | - |
 | [진행성 췌장암 환자에서 OT-101과 mFOLFIRINOX 병용요법을 평가하는 임상시험](../trials/NCT06079346.md) | 2상/3상 | 모집 중 | - |
 | [국소 췌장관선암 환자에서 수술 전 면역항암제와 방사선 치료 병용 임상시험](../trials/NCT06048484.md) | 2상 | 모집 중 | - |
 | [수술을 받은 췌장관선암 환자에서 보조요법으로서 autogene cevumeran, atezolizumab, mFOLFIRIN…](../trials/NCT05968326.md) | 2상 | 진행 중(모집 종료) | 5 |
@@ -106,8 +107,24 @@ search:
 | [진행성 췌장선암 치료에서 항암화학요법과 비가역적 전기천공법(IRE)](../trials/NCT03484299.md) | 1상 | 모집 중 | - |
 | [경계성 절제 가능 췌장암 환자에서 방사선치료와 병용한 수술 전 선행치료로서 CAN-2409의 2상 임상시험](../trials/NCT02446093.md) | 2상 | 완료 | - |
 
-## 타임라인 (35)
+## 타임라인 (36)
 
+<a id="pmid-43197111"></a>
+#### [국소 진행성 췌장암에서 폐쇄된 상장간막정맥의 재건 없는 절제: 측부 정맥 순환을 통한 수술 전략](https://pubmed.ncbi.nlm.nih.gov/43197111/)
+<small>Resection Without Reconstruction of the Occluded Superior Mesenteric Vein in Locally Advanced Pancreatic Cancer: A Surgical Strategy Enabled by Collateral Venous Drainage</small>
+
+`논문` `증례` `수술` `치료 전반` `지지요법·삶의질` `진단·조기발견` · 2026-12-16 · PubMed · Ann Surg Oncol · 중요도 0.64
+
+이 논문은 상장간막정맥(SMV)이 완전히 폐쇄된 국소 진행성 췌관선암(LA-PDAC) 환자에서 정맥 재건 없이 종양 절제를 시행한 증례를 보고합니다. 60세 남성 환자는 유도 항암화학요법(FOLFIRINOX) 후 CA 19-9 수치가 현저히 감소하였고, 장의 정맥 배출을 담당하는 측부 정맥을 보존하여 정맥 재건 없이 췌십이지장절제술을 성공적으로 마쳤습니다. 수술 후 3개월 차 추적 관찰에서 장의 정맥 울혈 없이 정맥 배출이 잘 유지되는 것을 확인했습니다. 초록에 명시되지 않은 장기 생존율이나 대규모 환자군 결과는 초록에 명시되지 않음으로 처리합니다.
+
+- 60세 남성 국소 진행성 췌관선암(LA-PDAC) 환자에게 유도 FOLFIRINOX 치료 후 수술을 시행했습니다.
+- CA 19-9 수치가 767에서 12.7 U/mL로 감소했습니다.
+- 상장간막정맥(SMV)을 완전히 절제하면서도 발달한 측부 정맥을 보존하여 정맥 재건 없이 수술을 마쳤습니다.
+- 수술 후 3개월 차 CT 검사에서 장의 울혈 없이 양호한 정맥 배출이 유지되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43197111/) · [DOI](https://doi.org/10.1245/s10434-026-21067-4) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43197111)</small>
+
+---
 <a id="pmid-43193122"></a>
 #### [종양 내 알테르나리아 진균 표적을 통한 덱틴-1 축 억제 및 췌장암 면역억제·항암제 내성 극복](https://pubmed.ncbi.nlm.nih.gov/43193122/)
 <small>Targeting an intratumoral Alternaria blocks the Dectin-1 axis to reverse immunosuppression and chemoresistance in pancreatic cancer</small>

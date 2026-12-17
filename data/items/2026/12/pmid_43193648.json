@@ -1,0 +1,64 @@
+{
+ "abstract": "Metabolism is extensively reprogrammed in cancer and influences gene expression through metabolite-driven chromatin modifications. Yet, whether spatial reorganization of metabolic pathways contributes to epigenetic regulation remains poorly understood. Here we show that histone propionylation (Kpr) is dependent on nuclear isoleucine catabolism in pancreatic cancer cells. Genome-wide profiling reveals H3K18pr enrichment at gene promoters and enhancers, where it is regulated by isoleucine catabolism and associated with transcriptional activity. Although canonically mitochondrial, isoleucine metabolic enzymes localize to cancer cell nuclei, where they are catalytically active and support multi-step isoleucine catabolism. Nuclear exclusion of the branched-chain α-ketoacid dehydrogenase complex component DBT reduces nuclear propionyl-CoA abundance, attenuates isoleucine-dependent Kpr and associated gene expression and impairs clonogenic growth. This nuclear metabolic compartmentalization is observed across mouse pre-malignant lesions and human pancreatic tumours, but not in healthy pancreas or tumour-surrounding stroma. Moreover, an isoleucine catabolism-regulated gene signature is enriched in pancreatic tumours and associated with poor clinical outcomes. These findings unveil a spatially reprogrammed isoleucine catabolism pathway, coupling cancer cell metabolism to chromatin regulation.",
+ "authors": [
+  "Demetriadou C",
+  "Noji MC",
+  "Mitchell-Velasquez E",
+  "Venkatesh S",
+  "Good AL",
+  "Kantner DS",
+  "Marcinkiewicz MM",
+  "Chatoff A"
+ ],
+ "categories": [
+  "basic",
+  "drug",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-17",
+ "history": [
+  {
+   "date": "2026-12-17",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43193648",
+ "importance": 0.52,
+ "key_points_ko": [
+  "히스톤 프로피오닐화(Kpr)는 췌장암 세포의 핵 내 이소로이신 대사에 의존합니다.",
+  "이소로이신 대사 효소들은 암세포 핵에 존재하여 촉매 활성을 갖고 다단계 이소로이신 대사를 지원합니다.",
+  "핵 내 브랜치드체인 알파케토산 탈수소효소 복합체(BCKDC) 구성 요소인 DBT의 핵 배제는 프로피오닐-CoA 풍부도를 낮추고 Kpr 및 관련 유전자 발현을 약화시킵니다.",
+  "이소로이신 대사 조절 유전자 서명은 췌장암 종양에서 농축되어 있으며 불량한 임상 결과와 연관됩니다."
+ ],
+ "last_updated": "2026-12-17",
+ "links": {
+  "doi": "10.1038/s42255-026-01664-z",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43193648"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-15",
+ "relevance": 0.4,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Nat Metab",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43193648/"
+ },
+ "summary_ko": "본 연구는 췌장암 세포에서 핵 내 이소로이신(isoleucine) 대사가 히스톤 프로피오닐화(histone propionylation, Kpr)를 조절하여 유전자 발현에 영향을 미친다는 사실을 밝혔습니다. 연구진은 이소로이신 대사 효소들이 암세포 핵에 국소화되어 다단계 대사를 지원하며 H3K18pr 농축을 유도함을 발견했습니다. 이러한 핵 내 대사 구획화는 쥐의 전암성 병변과 인간 췌장암에서 관찰되었으나 건강한 췌장이나 기질에서는 관찰되지 않았습니다. 또한 이소로이신 대사 조절 유전자 서명이 췌장암 종양에서 풍부하게 나타나고 불량한 임상 결과와 연관됨을 확인했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Nuclear isoleucine catabolism controls histone propionylation and cancer-associated transcription",
+ "title_ko": "핵 내 이소로이신 대사가 히스톤 프로피오닐화와 암 관련 전사를 조절합니다",
+ "trial": null,
+ "type": "paper"
+}
