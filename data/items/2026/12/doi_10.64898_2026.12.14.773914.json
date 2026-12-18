@@ -1,0 +1,52 @@
+{
+ "abstract": "Intratumoral bacteria have been proposed as prognostic markers in pancreatic ductal adenocarcinoma (PDAC), but tumor tissue carries little microbial biomass, and several prominent tumor-microbiome findings have not held up under reanalysis. In the public 16S rRNA gene dataset of Riquelme  et al. (PRJNA542615), four of 121 filtered amplicon sequence variants (ASVs), assigned to  Saccharopolyspora ,  Collinsella ,  Corynebacterium and  Staphylococcus , passed two nomination screens. Chloroplast-assigned reads tracked survival group: all 21 MD Anderson long-term survivors carried them, against 8 of 21 short-term survivors (Fisher’s exact  p = 1.6 × 10  −5 ), and the pattern held within collection eras and at Johns Hopkins (13 of 15 against 2 of 9). With chloroplast fraction entered on a log scale, a form adopted after a linear form had been fitted, and with collection date, no candidate’s centered log-ratio term remained nominally significant in Cox models (  Saccharopolyspora hazard ratio 0.847, 95% CI 0.704 to 1.020,  p = 0.080; others  p = 0.29 to 0.38).  Saccharopolyspora remains unresolved: its estimate depended on how chloroplast content and the taxon were coded, and an exploratory penalized logistic model of survival group kept a nominal association (  p = 0.017). In 44 spatial transcriptomics sections from 13 patients, only one candidate-section pair could be tested. We organize this evidence with PDAC-EcoMap, an accounting framework that records which of seven evidence streams could be assessed; in this cohort its scores restate the nomination evidence and summarize coverage rather than add independent support. Independent support for any candidate remains largely unassessed.",
+ "authors": [
+  "Lagad R",
+  "Modha N",
+  "Goswami A."
+ ],
+ "categories": [
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-18",
+ "history": [
+  {
+   "date": "2026-12-18",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.64898/2026.12.14.773914",
+ "importance": 0.69,
+ "key_points_ko": [],
+ "last_updated": "2026-12-18",
+ "links": {
+  "doi": "10.64898/2026.12.14.773914",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-16",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "bioRxiv",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1395993"
+ },
+ "summary_ko": "Intratumoral bacteria have been proposed as prognostic markers in pancreatic ductal adenocarcinoma (PDAC), but tumor tissue carries little microbial biomass, and several prominent tumor-microbiome findings have not held up under reanalysis. In the public 16S rRNA gene dataset of Riquelme  et al.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "PDAC-EcoMap: plastid-associated variation and model sensitivity in survival inference for tumor bacteria in a public pancreatic cancer cohort",
+ "title_ko": null,
+ "trial": null,
+ "type": "preprint"
+}

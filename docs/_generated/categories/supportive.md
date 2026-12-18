@@ -16,61 +16,60 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 324건 · 최근 30일 142건
+전체 323건 · 최근 30일 138건
 
 월별 보기: [2026-12](supportive/2026-12.md) · [2026-11](supportive/2026-11.md) · [2026-10](supportive/2026-10.md)
 
 ## 최근 30일
 
-<a id="nct-nct07132541"></a>
-#### [췌십이지장절제술 시 췌장 실질 내 N-butyl-2-cyanoacrylate 주입(Saleh 기법)의 안전성과 유효성 평가](https://clinicaltrials.gov/study/NCT07132541)
-<small>Saleh&#x27;s Technique for Pancreaticojejunostomy (Pancreatic Parenchymal Injection of N-butyl-2-cyanoacrylate)</small>
+<a id="nct-nct07949578"></a>
+#### [고위험군을 위한 DNA 메틸화 기반 다암종 조기 검사](https://clinicaltrials.gov/study/NCT07949578)
+<small>DNA Methylation-Based Testing for High Risk Populations</small>
 
-`임상시험` `1상` `수술` `치료 전반` `지지요법·삶의질` · 2025-08-20 · ClinicalTrials.gov · Minia University · 중요도 0.84
+`임상시험` `기타` `진단·조기발견` `지지요법·삶의질` · 2026-11-19 · ClinicalTrials.gov · University of Colorado, Denver · 중요도 0.79
 
-**NCT07132541** · 1상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07132541.md)
+**NCT07949578** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07949578.md)
 
-본 연구는 췌십이지장절제술(PD)을 받는 환자를 대상으로 췌장 실질 내에 조직 접착제인 N-butyl-2-cyanoacrylate(Histoacryl®)를 주입하여 췌장공장문합술(PJ)의 안전성을 높이고 수술 후 췌장 누출(POPF) 발생률을 줄이는지 평가합니다. 췌장암, 팽대부주위암 등의 악성 병변으로 수술을 받는 30명의 환자가 등록될 예정입니다. 수술 전, 중, 후의 데이터를 수집하여 임상적으로 유의미한 POPF 발생률에 미치는 영향과 안전성, 타당성을 분석합니다.
+이 연구는 암 발병 고위험군을 대상으로 다암종 조기 검사(MCED, multi-cancer early detection)인 Galleri 검사의 타당성을 평가합니다. 유전성 암 관련 유전자 변이 보유자(코호트 A)와 고위험 췌장낭종 환자(코호트 B)를 대상으로 합니다. 참여자들은 검사를 받고 불안감 및 표준 선별검사 순응도를 평가하기 위한 설문조사를 완료합니다. 연구의 목표 인원은 176명입니다.
 
-- 목표 인원은 30명이며 췌십이지장절제술을 받는 환자를 대상으로 합니다.
-- N-butyl-2-cyanoacrylate(Histoacryl®)를 췌장 실질에 주입하여 수술 후 췌장 누출(POPF) 감소 효과를 평가합니다.
-- 부드러운 췌장 질감과 작은 주췌관 직경(<3 mm)을 가진 환자를 대상으로 합니다.
+- 대상 질환은 유전적 암 소인 및 췌장낭종성 신생물(pancreatic cystic neoplasm)입니다.
+- 중재 방법은 Galleri 다암종 조기 검사(MCED)입니다.
+- 목표 등록 환자 수는 176명입니다.
 
-<small>[원문](https://clinicaltrials.gov/study/NCT07132541) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07132541)</small>
+<small>[원문](https://clinicaltrials.gov/study/NCT07949578) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07949578)</small>
 
 ---
 <a id="nct-nct07124611"></a>
 #### [췌장암 선행치료 중 감정적 안녕을 개선하기 위한 단기 심리적 중재 연구](https://clinicaltrials.gov/study/NCT07124611)
 <small>A Brief Psychological Intervention to Improve Emotional Well-Being During Neoadjuvant Therapy for Pancreatic Cancer</small>
 
-`임상시험` `기타` `지지요법·삶의질` `수술` `치료 전반` · 2025-08-15 · ClinicalTrials.gov · Ohio State University Comprehensive Cancer Center · 중요도 0.74
+`임상시험` `기타` `지지요법·삶의질` `치료 전반` `수술` · 2025-08-15 · ClinicalTrials.gov · Ohio State University Comprehensive Cancer Center · 중요도 0.74
 
 **NCT07124611** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07124611.md)
 
-이 임상시험은 전이되지 않은 국소 췌장암(localized pancreatic cancer) 환자를 대상으로 선행치료(neoadjuvant therapy) 기간 동안 정신사회적 종양학 중재(psychosocial oncology intervention)의 효과를 시험합니다. 환자들은 4주 동안 매주 40분씩 원격 의료 세션을 통해 심리학자와 만나며 표준 물리치료 및 영양치료 연계를 받습니다. 연구의 주요 목적은 이러한 심리적 중재의 타당성, 수용성 및 삶의 질, 스트레스, 불안에 미치는 예비 효능을 측정하는 것입니다. 목표 인원은 25명이며 오하이오 주립대학교 종합암센터(Ohio State University Comprehensive Cancer Center)에서 진행 중입니다.
+이 임상시험은 다른 곳으로 전이되지 않은 국소 췌장암 환자를 대상으로 선행치료(neoadjuvant therapy) 기간 동안 정신사회적 종양학 중재(psychosocial oncology intervention)의 효과를 시험합니다. 환자들은 연구 기간 동안 4주 동안 주 1회 40분씩 원격 의료 세션을 통해 심리학자와 만나는 심리적 중재에 참여합니다. 또한 표준 신체 치료(physical therapy)와 영양 치료(nutritional therapy) 의뢰도 함께 받습니다. 주요 목적은 선행치료를 받는 췌장암 환자에게 정신사회적 중재를 도입하는 것의 타당성과 수용 가능성을 시험하고 삶의 질과 스트레스 및 불안에 미치는 예비 효능을 측정하는 것입니다.
 
-- 국소 췌장암 환자의 선행치료 기간 동안 정신사회적 심리 중재의 타당성과 수용성을 평가합니다.
-- 4주 동안 주 1회 40분씩 원격으로 심리 상담을 진행하며 표준 물리치료 및 영양치료를 병행합니다.
-- 삶의 질과 스트레스, 불안에 미치는 예비 효능(preliminary efficacy)을 측정합니다.
-- 목표 등록 환자 수는 25명입니다.
+- 목표 인원은 25명입니다.
+- 원격 의료 세션을 통해 주 1회 40분씩 총 4주간 심리적 중재를 진행합니다.
+- 선행치료(neoadjuvant therapy)를 앞둔 국소 췌장암(localized pancreatic ductal adenocarcinoma) 환자가 대상입니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07124611) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07124611)</small>
 
 ---
-<a id="pmid-43195553"></a>
-#### [췌장암 수술 후 당뇨병 자기관리: 임상 및 심리사회적 요인과 이후 삶의 질 및 혈당 조절과의 연관성](https://pubmed.ncbi.nlm.nih.gov/43195553/)
-<small>Diabetes self-care after pancreatic cancer surgery: Clinical and psychosocial correlates and associations with subsequent quality of life and glycemic control</small>
+<a id="pmid-43194781"></a>
+#### [유전성 유방암·난소암 증후군 환자에서의 소화기암 실제 발생률: 위험도 기반 추적 관찰을 위한 시사점](https://pubmed.ncbi.nlm.nih.gov/43194781/)
+<small>Real-World Incidence of Digestive Cancers in the Hereditary Breast and Ovarian Cancer Population: Implications for Risk-Adapted Surveillance</small>
 
-`논문` `관찰연구` `지지요법·삶의질` `치료 전반` · 2026-11-28 · PubMed · Asia Pac J Oncol Nurs · 중요도 0.72
+`논문` `관찰연구` `진단·조기발견` `지지요법·삶의질` · 2026-12-01 · PubMed · Cancer Med · 중요도 0.62
 
-이 연구는 췌장암 수술을 받은 당뇨병 환자 70명을 대상으로 12개월 동안 5개 시점에 걸쳐 당뇨병 자기관리와 관련 요인, 삶의 질, 혈당 조절의 연관성을 조사했습니다. 종단적 코호트 연구 결과, 우울 증상이 심할수록 건강한 식습관을 덜 실천했으며, 당뇨병 치료 접근성이 좋을수록 혈당을 더 자주 스스로 모니터링했습니다. 그러나 당뇨병 자기관리와 이후의 삶의 질 또는 당화혈색소(HbA1c) 수치 간에는 통계적으로 유의미한 연관성이 나타나지 않았습니다. 초록에 명시되지 않은 세부 내용은 초록에 명시되지 않았습니다.
+이 연구는 유전성 유방암·난소암 증후군(HBOC) 환자 407명을 대상으로 실제 소화기암 발생률을 후향적으로 분석했습니다. 총 1772.49 인년(person-years)의 추적 관찰 기간 동안 위암, 식도암, 담도암은 관찰되지 않았습니다. 대장암은 1건(0.25%), 췌장암은 5건(1.23%)이 확인되었습니다. 연구진은 모든 HBOC 환자에게 정기적인 소화기 내시경 검사를 일률적으로 권고하기에는 근거가 부족하다고 결론지었습니다.
 
-- 총 70명의 췌장암 수술 후 당뇨병 환자가 연구에 참여했습니다.
-- 우울 증상 점수가 높을수록 건강한 식습관 실천 빈도가 낮아졌습니다(β = -0.05, 95% CI -0.08 ~ -0.02, P = 0.002).
-- 당뇨병 치료 접근성은 혈당 자가 측정 빈도 증가와 연관되었습니다(β = 1.20, 95% CI 0.06 ~ 2.34, P = 0.040).
-- 당뇨병 자기관리 행동과 삶의 질 또는 당화혈색소(HbA1c) 수치 사이에는 통계적으로 유의미한 연관성이 관찰되지 않았습니다.
+- 총 407명의 HBOC 환자 코호트에서 위암, 식도암, 담도암은 전혀 관찰되지 않았습니다.
+- 췌장암은 총 5건(1.23%) 발생하였으며, 기술적 표준화 발생비(SIR)는 7.93이었습니다.
+- 유전적 검사 전 진단된 4건을 제외한 신규 발생 췌장암의 SIR은 1.60(95% 신뢰구간 0.04-8.89)이었습니다.
+- 대장암은 1건(0.25%, 95% 신뢰구간 0.006%-1.36%)이 확인되었습니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43195553/) · [DOI](https://doi.org/10.1016/j.apjon.2026.101075) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13871268/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43195553)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43194781/) · [DOI](https://doi.org/10.1002/cam4.72561) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13875053/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43194781)</small>
 
 ---
 <a id="pmid-43194905"></a>
@@ -87,6 +86,22 @@ search:
 - 개인, 대인관계, 조직, 지역사회 수준의 4가지 차원에서 7가지 주제가 식별되었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43194905/) · [DOI](https://doi.org/10.3389/fnut.2026.2031910) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13869527/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43194905)</small>
+
+---
+<a id="pmid-43195553"></a>
+#### [췌장암 수술 후 당뇨병 자기관리: 임상 및 심리사회적 요인과 이후 삶의 질 및 혈당 조절과의 연관성](https://pubmed.ncbi.nlm.nih.gov/43195553/)
+<small>Diabetes self-care after pancreatic cancer surgery: Clinical and psychosocial correlates and associations with subsequent quality of life and glycemic control</small>
+
+`논문` `관찰연구` `지지요법·삶의질` `치료 전반` · 2026-11-28 · PubMed · Asia Pac J Oncol Nurs · 중요도 0.72
+
+이 연구는 췌장암 수술을 받은 당뇨병 환자 70명을 대상으로 12개월 동안 5개 시점에 걸쳐 당뇨병 자기관리와 관련 요인, 삶의 질, 혈당 조절의 연관성을 조사했습니다. 종단적 코호트 연구 결과, 우울 증상이 심할수록 건강한 식습관을 덜 실천했으며, 당뇨병 치료 접근성이 좋을수록 혈당을 더 자주 스스로 모니터링했습니다. 그러나 당뇨병 자기관리와 이후의 삶의 질 또는 당화혈색소(HbA1c) 수치 간에는 통계적으로 유의미한 연관성이 나타나지 않았습니다. 초록에 명시되지 않은 세부 내용은 초록에 명시되지 않았습니다.
+
+- 총 70명의 췌장암 수술 후 당뇨병 환자가 연구에 참여했습니다.
+- 우울 증상 점수가 높을수록 건강한 식습관 실천 빈도가 낮아졌습니다(β = -0.05, 95% CI -0.08 ~ -0.02, P = 0.002).
+- 당뇨병 치료 접근성은 혈당 자가 측정 빈도 증가와 연관되었습니다(β = 1.20, 95% CI 0.06 ~ 2.34, P = 0.040).
+- 당뇨병 자기관리 행동과 삶의 질 또는 당화혈색소(HbA1c) 수치 사이에는 통계적으로 유의미한 연관성이 관찰되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43195553/) · [DOI](https://doi.org/10.1016/j.apjon.2026.101075) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13871268/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43195553)</small>
 
 ---
 <a id="nct-nct07990736"></a>
@@ -120,22 +135,6 @@ search:
 - 수술 후 3개월 차 CT 검사에서 장의 울혈 없이 양호한 정맥 배출이 유지되었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43197111/) · [DOI](https://doi.org/10.1245/s10434-026-21067-4) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43197111)</small>
-
----
-<a id="pmid-43194781"></a>
-#### [유전성 유방암·난소암 증후군 환자에서의 소화기암 실제 발생률: 위험도 기반 추적 관찰을 위한 시사점](https://pubmed.ncbi.nlm.nih.gov/43194781/)
-<small>Real-World Incidence of Digestive Cancers in the Hereditary Breast and Ovarian Cancer Population: Implications for Risk-Adapted Surveillance</small>
-
-`논문` `관찰연구` `진단·조기발견` `지지요법·삶의질` · 2026-12-01 · PubMed · Cancer Med · 중요도 0.62
-
-이 연구는 유전성 유방암·난소암 증후군(HBOC) 환자 407명을 대상으로 실제 소화기암 발생률을 후향적으로 분석했습니다. 총 1772.49 인년(person-years)의 추적 관찰 기간 동안 위암, 식도암, 담도암은 관찰되지 않았습니다. 대장암은 1건(0.25%), 췌장암은 5건(1.23%)이 확인되었습니다. 연구진은 모든 HBOC 환자에게 정기적인 소화기 내시경 검사를 일률적으로 권고하기에는 근거가 부족하다고 결론지었습니다.
-
-- 총 407명의 HBOC 환자 코호트에서 위암, 식도암, 담도암은 전혀 관찰되지 않았습니다.
-- 췌장암은 총 5건(1.23%) 발생하였으며, 기술적 표준화 발생비(SIR)는 7.93이었습니다.
-- 유전적 검사 전 진단된 4건을 제외한 신규 발생 췌장암의 SIR은 1.60(95% 신뢰구간 0.04-8.89)이었습니다.
-- 대장암은 1건(0.25%, 95% 신뢰구간 0.006%-1.36%)이 확인되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43194781/) · [DOI](https://doi.org/10.1002/cam4.72561) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43194781)</small>
 
 ---
 <a id="nct-nct06184867"></a>
@@ -1884,23 +1883,6 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43058631/) · [DOI](https://doi.org/10.1186/s12893-026-04153-y) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13786892/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43058631)</small>
 
 ---
-<a id="nct-nct07949578"></a>
-#### [고위험군을 대상으로 한 DNA 메틸화 기반 다중암 조기 진단 검사의 실효성 평가 임상연구](https://clinicaltrials.gov/study/NCT07949578)
-<small>DNA Methylation-Based Testing for High Risk Populations</small>
-
-`임상시험` `기타` `진단·조기발견` `지지요법·삶의질` · 2026-11-19 · ClinicalTrials.gov · University of Colorado, Denver · 중요도 0.66
-
-**NCT07949578** · 해당 없음 · 모집 예정 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07949578.md)
-
-이 연구는 암 발생 위험이 높은 고위험군을 대상으로 다중암 조기 진단(MCED) 검사인 Galleri 검사의 실행 가능성을 평가하는 연구입니다. 암 관련 유전자의 병원성 변이를 가진 참가자와 고위험 췌장 낭종을 가진 참가자 총 176명을 대상으로 진행됩니다. 참여자는 다중암 조기 진단 검사를 받고, 검사 후 불안감 및 표준 암 검진 준수율을 평가하는 설문조사를 완료하게 됩니다.
-
-- 유전적 암 고위험군 및 고위험 췌장 낭종 환자 176명을 대상으로 다중암 조기 진단(MCED) 검사의 실용성을 평가합니다.
-- 검사 시행 후 환자의 심리적 불안 정도와 기존 표준 검진 준수 여부에 미치는 영향을 조사합니다.
-- 만 40세 이상의 성인을 대상으로 진행되는 조기 발견 및 감시 연구입니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07949578) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07949578)</small>
-
----
 <a id="pmid-43063789"></a>
 #### [다중 오믹스 및 실험 분석을 통한 췌관선암종의 세포외 기질 리모델링 및 조절 T세포 매개 면역 억제 관련 IGF2BP3-MMP7 패턴 규명](https://pubmed.ncbi.nlm.nih.gov/43063789/)
 <small>Integrated multi-omics and experimental analyses characterize an IGF2BP3-MMP7-associated pattern in extracellular matrix remodeling and Treg-associated immune suppression in pancreatic adenocarcinoma</small>
@@ -2199,50 +2181,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 섬유아세포 활성화 단백질 억제제 PET/CT는 섬유성 종양에서 종양과 배경 조직 간의 대조도를 개선할 수 있습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43039502/) · [DOI](https://doi.org/10.1016/j.mric.2026.09.003) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43039502)</small>
-
----
-<a id="pmid-43037855"></a>
-#### [상장간막동맥 절제를 동반한 췌장절제술의 결과: 체계적 문헌고찰](https://pubmed.ncbi.nlm.nih.gov/43037855/)
-<small>Outcomes of Pancreatectomy with Superior Mesenteric Artery Resection: A Systematic Review</small>
-
-`논문` `메타분석` `수술` `치료 전반` `제약사·규제` `지지요법·삶의질` · 2026-11-16 · PubMed · Ann Surg Oncol · 중요도 0.95
-
-상장간막동맥(SMA) 침범이 있는 국소 진행성 췌장암 환자에서 동맥 절제를 동반한 췌장절제술의 결과를 평가한 12개 연구(총 320명)를 분석한 체계적 문헌고찰 연구입니다. 환자의 97%에서 정맥 절제가 동시에 시행되었으며, 63%는 췌장전절제술을 받았습니다. 수술 후 주요 합병증 발생률은 31%, 90일 사망률은 8%로 나타났습니다. 완전 절제율(R0 절제율)은 80%였으며, 수술 후 중앙 생존기간은 8개월에서 20개월 사이로 보고되었습니다.
-
-- 동맥 절제를 동반한 췌장절제술을 받은 320명의 환자 중 주요 합병증 발생률은 31%(88/284명), 90일 사망률은 8%(27/320명)였습니다.
-- 동반된 주요 합병증으로는 췌장절제술 후 출혈이 19%(39/202명), 장간막 허혈이 3%(6/202명)에서 발생했습니다.
-- 절제면 음성(R0) 절제율은 80%(136/171명)였으며, 보고된 수술 후 중앙 생존기간은 8~20개월, 최고 5년 생존율은 21%였습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43037855/) · [DOI](https://doi.org/10.1245/s10434-026-20922-8) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43037855)</small>
-
----
-<a id="pmid-43038365"></a>
-#### [외래 및 입원 환경에서의 대변 엘라스타제 검사 완료 예측 인자: 단일 기관 후향적 분석](https://pubmed.ncbi.nlm.nih.gov/43038365/)
-<small>Predictors of Fecal Elastase Testing Completion in Outpatient and Inpatient Settings: A Single Center Retrospective Analysis</small>
-
-`논문` `관찰연구` `지지요법·삶의질` `진단·조기발견` `치료 전반` · 2026-11-16 · PubMed · Pancreas · 중요도 0.67
-
-본 연구는 대변 엘라스타제-1(FE-1) 검사의 완료율과 비정상 결과 관련 요인, 그리고 검사 미완료가 미치는 임상적 영향을 평가한 후향적 코호트 연구입니다. 2017년부터 2022년까지 FE-1 검사가 처방된 23,422건의 진단 사례 중 실제 검사가 완료된 비율은 50.5%였습니다. 검사 결과가 비정상(FE-1 ≤200 µg/g)으로 나온 비율은 췌장암 환자에서 60.1%, 췌장 수술 후 환자에서 79.5%로 매우 높았습니다. 검사를 완료한 환자는 췌장 외분비 기능부전(EPI) 진단 및 췌장 효소 대체요법(PERT) 처방을 받을 가능성이 2배 이상 높았습니다.
-
-- 처방된 대변 엘라스타제-1(FE-1) 검사 중 실제 검사가 완료된 비율은 50.5%(11,834건)에 불과했습니다.
-- FE-1 수치가 200 µg/g 이하로 떨어진 외분비 기능부전 비율은 췌장암 환자에서 60.1%, 췌장 수술 후 환자에서 79.5%였습니다.
-- 검사를 정상 완료했을 때 새로운 췌장 외분비 기능부전 진단율은 2.27배, 췌장 소화효소제 치료 시작률은 2.20배 높았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43038365/) · [DOI](https://doi.org/10.1097/MPA.0000000000002738) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43038365)</small>
-
----
-<a id="doi-10.64898-2026.11.13.766453"></a>
-#### [췌관선암 유발 악액질에서 MyoAAV 기반 OPA1 과발현 또는 BNIP3 억제를 통한 미토콘드리아 동역학 조절 연구](https://europepmc.org/article/PPR/PPR1368705)
-<small>Mitochondrial Dynamics Modulation via MyoAAV-Mediated OPA1 Overexpression or BNIP3 Knockdown in Pancreatic Ductal Adenocarcinoma (PDAC)-Induced Cachexia</small>
-
-`프리프린트` `전임상` `지지요법·삶의질` `기초연구` · 2026-11-16 · Europe PMC (preprint) · bioRxiv · 중요도 0.56
-
-본 연구는 췌장암에 동반되는 근육 소모(암 악액질) 동물 모델에서 근육 내 미토콘드리아 조절을 통한 근육 보존 효과를 평가한 전임상 연구입니다. 연구진은 췌관선암(KPC) 마우스 모델의 근육에 바이러스 전달체(MyoAAV)를 주입하여 OPA1을 과발현시키거나 BNIP3를 억제했습니다. 두 방법 모두 전신 체중 감소를 완전히 막지는 못했으나, 특정 근육의 질량 손실을 완화하거나 근력(토크) 저하 및 근피로도를 개선하는 효과를 보였습니다.
-
-- 근육 국소 유전자 조절은 전신적인 악액질 자체를 막지는 못했으나 근육의 기능적 측면을 개선했습니다.
-- 수컷 마우스에서 OPA1 과발현은 근육량 감소를 부분적으로 완화하고 근력 저하를 개선했습니다.
-- 수컷 마우스에서 BNIP3 억제는 근력을 뚜렷하게 향상시키고 피로 저항력을 회복시켰습니다.
-
-<small>[원문](https://europepmc.org/article/PPR/PPR1368705) · [DOI](https://doi.org/10.64898/2026.11.13.766453) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.11.13.766453)</small>
 
 ---

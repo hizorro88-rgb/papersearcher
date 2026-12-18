@@ -18,11 +18,11 @@
  "id": "nct:NCT07995429",
  "importance": 0.72,
  "key_points_ko": [
-  "목표 인원은 총 90명입니다.",
-  "중재 방법은 99mTc-DFT의 정맥 주사(intravenous injection)입니다.",
-  "난소암, 췌장암, 위장관 종양 등을 포함한 엽산 수용체 발현 악성 종양 환자를 대상으로 합니다."
+  "중재 방법으로 99mTc-DFT 정맥 주사를 사용합니다.",
+  "췌장암을 포함한 여러 엽산 수용체 발현 악성 종양 환자를 대상으로 합니다.",
+  "목표 인원은 90명이며 연령은 18세부터 85세까지입니다."
  ],
- "last_updated": "2026-12-17",
+ "last_updated": "2026-12-18",
  "links": {
   "doi": null,
   "nct": [
@@ -45,7 +45,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT07995429"
  },
- "summary_ko": "본 연구는 방사성의약품(radiopharmaceutical)의 표적 물질로 엽산 수용체(folate receptor, FR)를 이용하여 난소암, 췌장암을 포함한 다양한 악성 종양에서 99mTc-DFT의 진단 유효성을 평가합니다. 18세 이상이며 췌장암을 포함한 대상 질환이 진단되었거나 강하게 의심되는 환자 90명을 대상으로 합니다. 연구를 통해 악성 종양의 조기 진단, 정확한 병기 설정, 재발 탐지 등을 위한 새로운 방법을 제공하고자 합니다. 현재 환자 모집 전 단계(not yet recruiting)에 있습니다.",
+ "summary_ko": "본 연구는 엽산 수용체(FR)를 표적하는 방사성의약품인 99mTc-DFT의 진단 효능을 평가하기 위한 임상시험입니다. 췌장암을 포함하여 난소암, 자궁경부암, 자궁내막암, 신장암, 폐암 등 엽산 수용체가 발현하는 악성 종양 환자를 대상으로 합니다. 악성 종양의 조기 진단, 정확한 병기 설정, 재발 검출, 치료 결정 및 예후 평가를 위한 새로운 방법을 제공하는 것을 목표로 합니다. 목표 참여 인원은 90명입니다.",
  "summary_source": "llm",
  "tags": [],
  "title": "99mTc-DFT Imaging for Diagnosing Folate Receptor-Positive Solid Tumors",
@@ -65,7 +65,7 @@
    "Parathyroid Neoplasms"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n* 난소암, 자궁경부암, 자궁내막암, 신장암, 유방암, 폐암, 교종, 위장관 종양, 췌장암, 골육종, 부갑상선 종양 등이 진단되었거나 강력히 의심되며, 통상적인 18F-FDG PET/CT 검사를 받은 환자(치료 경험이 없거나 치료 후 재발이 의심되는 환자 포함)\n* 만 18세 이상이며, 연구를 온전히 이해하고 자발적으로 서면 동의서에 서명한 자\n\n제외 기준:\n* 연구 목적에 방해되거나 안전성 및 순응도를 저해할 수 있는 중증 비악성 질환(정신질환, 감염성 질환, 자가면역질환, 대사질환 등)이 있는 환자\n* 임산부 또는 수유부\n* 검사 절차를 이해하지 못하거나 협조할 수 없는 자",
+  "eligibility_ko": "선정 기준:\n* 난소암, 자궁경부암, 자궁내막암, 신장암, 유방암, 폐암, 교모세포종(glioma), 위장관 종양, 췌장암, 골육종, 부갑상선 종양 등의 악성 종양이 진단되었거나 강하게 의심되며, 통상적인 18F-FDG PET/CT 검사를 받았던 환자 (치료 전 환자 또는 치료 후 재발 의심 환자 포함)\n* 18세 이상이며, 연구를 온전히 이해하고 자발적으로 서면 동의를 한 환자\n\n제외 기준:\n* 연구 목적을 방해하거나 환자의 안전 및 순응도를 저해할 수 있는 심각한 비악성 질환(정신질환, 감염성 질환, 자가면역질환, 대사질환 등)이 있는 환자\n* 임산부 또는 수유부\n* 검사 절차를 이해하지 못하거나 협조할 수 없는 환자",
   "eligibility_text": "Inclusion Criteria:\n\n* Patients diagnosed with or highly suspected of having malignancies such as ovarian cancer, cervical cancer, endometrial cancer, renal cancer, breast cancer, lung cancer, glioma, gastrointestinal tumors, pancreatic tumors, osteosarcoma, or parathyroid tumors, who have undergone routine ¹⁸F-FDG PET/CT examination, including treatment-naïve patients or those suspected of recurrence after treatment.\n* Subjects must be 18 years of age or older, able to fully understand the study, and voluntarily participate with signed informed consent.\n\nExclusion Criteria:\n\n* Presence of severe non-malignant diseases that may interfere with the study objectives or compromise subject safety or compliance (such as psychiatric disorders, infectious diseases, autoimmune diseases, or metabolic diseases); pregnant or lactating women; and those unable to understand the examination procedure or unable to cooperate.",
   "enrollment": 90,
   "has_results": false,
@@ -80,14 +80,14 @@
    "biomarkers_required": [],
    "ecog_max": null,
    "key_exclusions_ko": [
-    "중증 비악성 질환(정신질환, 감염성 질환, 자가면역질환, 대사질환 등)",
+    "심각한 비악성 질환(정신질환, 감염성 질환, 자가면역질환, 대사질환 등)",
     "임산부 또는 수유부",
-    "검사 절차를 이해하지 못하거나 협조할 수 없는 자"
+    "검사 절차를 이해하지 못하거나 협조할 수 없는 환자"
    ],
    "max_prior_lines": 0,
    "measurable_required": null,
    "min_prior_lines": null,
-   "notes_ko": "췌장암을 포함한 엽산 수용체 발현 고형암 환자를 대상으로 99mTc-DFT 진단 유효성을 평가하는 임상시험입니다.",
+   "notes_ko": "췌장암을 포함한 엽산 수용체 발현 고형암 환자",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [

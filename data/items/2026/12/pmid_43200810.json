@@ -1,0 +1,63 @@
+{
+ "abstract": "The class IV sirtuins SIRT6 and SIRT7 are epigenetic protein lysine deacylases identified as targets for cancer treatment, including pancreatic ductal adenocarcinoma (PDAC). However, small molecules to study their regulatory roles or modulate their function in disease remain scarce. A major reason is that class IV sirtuins require nucleosomal substrates to be active, and current peptide-based assays therefore fail as tools for activity profiling and inhibitor development. Here, we develop a translatable kinetic assay platform by engineering a fluorescence-based activity sensor directly into semi-synthetic nucleosomes. This enables activity profiling and screening of modulators of epigenetic eraser enzymes. For both SIRT6 and SIRT7, we measure enzyme kinetics in real time, yielding an assay with nanomolar Michaelis-Menten substrate constants and Z' values over 0.8. For SIRT7, we provide a mechanistic model of nucleosomal substrate selectivity and activity regulation, and for SIRT6, we use the platform to assay hits selected from an in-cell DNA-encoded library screening campaign. As a result, we identify vpc03898 as a cell-permeable competitive inhibitor of SIRT6 with activity against PDAC cell migration at single-digit µM concentration. Together, this work establishes a translatable strategy for kinetic screening of nucleosome-targeting eraser enzymes toward cancer therapeutic development.",
+ "authors": [
+  "Moreno-Yruela C",
+  "Calvino-Sanles E",
+  "Raouf YS",
+  "Hansen TN",
+  "Foteva PN",
+  "Petersen LK",
+  "Larsen LK",
+  "Taranta A"
+ ],
+ "categories": [
+  "drug",
+  "basic",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-18",
+ "history": [
+  {
+   "date": "2026-12-18",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43200810",
+ "importance": 0.49,
+ "key_points_ko": [
+  "반합성 뉴클레오솜 기반 형광 센서를 개발하여 SIRT6 및 SIRT7의 실시간 효소 동태를 나노몰 수준에서 정밀하게 측정했습니다.",
+  "세포 내 DNA 부호화 라이브러리 스크리닝을 통해 세포 침투성 경쟁적 SIRT6 억제제 vpc03898을 선별했습니다.",
+  "vpc03898은 한 자릿수 µM 농도에서 췌장암(PDAC) 세포의 이동을 억제하는 활성을 나타냈습니다."
+ ],
+ "last_updated": "2026-12-18",
+ "links": {
+  "doi": "10.1002/anie.5363111",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43200810"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-17",
+ "relevance": 0.3,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Angew Chem Int Ed Engl",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43200810/"
+ },
+ "summary_ko": "본 연구는 췌장암 치료 표적인 SIRT6와 SIRT7 효소의 활성을 측정하고 억제제를 발굴하기 위한 형광 뉴클레오솜 분석 플랫폼을 개발했습니다. 기존 펩타이드 기반 분석의 한계를 극복하고 반합성 뉴클레오솜에 형광 센서를 도입하여 실시간 효소 동태를 정밀 측정했습니다. 연구진은 이 플랫폼을 통해 세포 침투성 SIRT6 억제제인 vpc03898을 발굴했으며, 이 물질은 한 자릿수 미크로몰(µM) 농도에서 췌장암 세포의 이동을 억제했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "A Fluorescent Nucleosome Platform for High-Throughput Sirtuin Kinetic Analysis and Inhibitor Discovery",
+ "title_ko": "고속 시르투인 동태 분석 및 억제제 발굴을 위한 형광 뉴클레오솜 플랫폼",
+ "trial": null,
+ "type": "paper"
+}

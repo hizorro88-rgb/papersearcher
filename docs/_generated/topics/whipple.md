@@ -26,7 +26,7 @@ search:
 | [SURGIMEDIA: 수술 동의서 작성 과정의 이해도 향상을 위한 멀티미디어 활용](../trials/NCT07494994.md) | 해당 없음 | 일시 중단 | - |
 | [췌장두부암에 대한 전체 췌장간막 절제술의 예후 결과 평가 임상시험](../trials/NCT07232810.md) | 해당 없음 | 모집 중 | - |
 | [췌장십이지장절제술 시 췌장 실질 내 N-butyl-2-cyanoacrylate 주입의 효과](../trials/NCT07230509.md) | 2상 | 모집 중 | - |
-| [췌십이지장절제술 시 췌장 실질 내 N-butyl-2-cyanoacrylate 주입(Saleh 기법)의 안전성과 유효성 평가](../trials/NCT07132541.md) | 1상 | 모집 중 | - |
+| [췌십이지장절제술 시 췌장 실질 내 N-butyl-2-cyanoacrylate 주입을 통한 췌장공장문합술의 살레 기법(Sale…](../trials/NCT07132541.md) | 1상 | 모집 중 | - |
 | [수술 가능 췌장암 및 주유두부암 환자를 대상으로 한 선행화학요법과 즉각 수술의 비교](../trials/NCT07081360.md) | 3상 | 모집 중 | - |
 | [췌장십이지장절제술 후 췌장루 발생 예측 위험 요인](../trials/NCT07022015.md) | 해당 없음 | 모집 중 | - |
 | [복강경 췌십이지장절제술](../trials/NCT07009119.md) | 해당 없음 | 모집 중 | - |
@@ -39,7 +39,7 @@ search:
 | [수술 가능 췌장선암 환자에서 수술 전 mFOLFIRINOX와 경구 하이드록시클로로퀸 병용 임상시험](../trials/NCT04911816.md) | 1상/2상 | 모집 중 | - |
 | [췌담도 부위 암 환자에서의 최소침습 췌십이지장절제술과 개복 췌십이지장절제술의 비교](../trials/NCT04763642.md) | 해당 없음 | 완료 | - |
 
-## 타임라인 (61)
+## 타임라인 (62)
 
 <a id="pmid-43197111"></a>
 #### [국소 진행성 췌장암에서 폐쇄된 상장간막정맥의 재건 없는 절제: 측부 정맥 순환을 통한 수술 전략](https://pubmed.ncbi.nlm.nih.gov/43197111/)
@@ -146,6 +146,21 @@ search:
 - 췌장관선암 환자의 1년 및 3년 무병 생존율은 종양학적 벤치마크 기준을 초과했습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43123262/) · [DOI](https://doi.org/10.1007/s13304-026-02982-3) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43123262)</small>
+
+---
+<a id="pmid-43200941"></a>
+#### [간 전이를 동반한 최초 수술 불가능 췌장암에서 AG 요법 및 신틸리맙 전환 치료 후 원발암의 병리학적 완치 증례](https://pubmed.ncbi.nlm.nih.gov/43200941/)
+<small>Pathological complete response of the primary tumor after conversion therapy with AG regimen plus sintilimab in initially unresectable pancreatic cancer with liver metastasis: a case report</small>
+
+`논문` `증례` `신약·치료제` `치료 전반` `수술` · 2026-12-02 · PubMed · Front Oncol · 중요도 0.59
+
+간 전이가 확인된 56세 수술 불가능 췌장암 환자에게 AG 요법(gemcitabine 및 nab-paclitaxel)과 면역항암제 sintilimab(신틸리맙) 병용 전환 치료를 시행했습니다. 환자는 면역항암제 반응이 낮은 pMMR/MSS 표현형이었으나 치료 후 부분 반응을 보여 절제 수술을 받았습니다. 수술 후 조직 검사에서 원발 췌장암 병변의 병리학적 완전 반응(pCR)과 간 전이 부위의 완전 반응에 가까운 효과 및 R0 절제를 확인했습니다.
+
+- pMMR/MSS 표현형의 간 전이 췌장암 환자 1명에서 AG 요법과 sintilimab(신틸리맙) 병용 치료 후 원발암의 병리학적 완전 반응(pCR)을 달성했습니다.
+- 9주기 치료 후 수술을 진행하여 원발암 pCR 및 R0 절제(ypT0N0M1)를 확인했습니다.
+- 단일 환자 대상의 1차 치료 증례이므로 신틸리맙 추가에 따른 명확한 이점은 향후 대규모 연구를 통한 검증이 필요합니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43200941/) · [DOI](https://doi.org/10.3389/fonc.2026.1952157) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13873584/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43200941)</small>
 
 ---
 <a id="pmid-43132712"></a>

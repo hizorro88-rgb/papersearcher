@@ -1,0 +1,61 @@
+{
+ "abstract": null,
+ "authors": [
+  "Yu W",
+  "Wang B",
+  "Meng F",
+  "Ren X",
+  "Zhou D",
+  "Wei H",
+  "Yang Z",
+  "Sun H"
+ ],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-18",
+ "history": [
+  {
+   "date": "2026-12-18",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43199513",
+ "importance": 0.6,
+ "key_points_ko": [
+  "Oncogene 저널에 게재된 췌장암 기초 연구 논문에 대한 정정 고지입니다.",
+  "상세 수정 내용 및 구체적인 연구 결과 수치는 초록에 명시되지 않았습니다."
+ ],
+ "last_updated": "2026-12-18",
+ "links": {
+  "doi": "10.1038/s41388-026-04098-9",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43199513"
+ },
+ "pub_types": [
+  "Published Erratum"
+ ],
+ "published_at": "2026-12-16",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Oncogene",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43199513/"
+ },
+ "summary_ko": "본 출판물은 Oncogene 저널에 게재된 췌장암 지방산 산화 관련 대사 연구 논문에 대한 정정 고지(Published Erratum)입니다. 해당 논문은 프로피오닐-CoA(Propionyl-CoA) 분해 대사의 역할을 다루었습니다. 자세한 정정 이유 및 논문 수정 사항의 세부 내용은 초록에 명시되지 않았습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Correction: Propionyl-CoA catabolism is a metabolic gatekeeper for fatty acid oxidation in pancreatic cancer",
+ "title_ko": "정정: 프로피오닐-CoA 분해 대사는 췌장암에서 지방산 산화의 대사 문지기 역할을 합니다",
+ "trial": null,
+ "type": "paper"
+}

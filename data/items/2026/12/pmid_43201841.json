@@ -1,0 +1,57 @@
+{
+ "abstract": "Arming oncolytic adenoviruses with therapeutic transgenes to boost a bystander effect is a key strategy to improve their antitumor activity. Here we describe the implementation of an enzyme/prodrug system based on the expression of the purine nucleoside 2'-deoxyribosyltransferase (PDT) from Leishmania mexicana inserted as a late gene into the AdNuPAR oncolytic backbone (AdNuPAR-PDT) in combination with the prodrug 2'-deoxy-2-fluoroadenosine (dFAdo). Three viruses armed with different codon-optimized PDT transgenes were evaluated, and AdNuPAR-wtPDT demonstrated the most favorable profile, showing the best combined effect on transgene expression and viral production. We observed that AdNuPAR-wtPDT/dFAdo expands the killing capacity through local production of the cytotoxic compound 2-fluoroadenine (2-FAde) that diffuses to nearby non-infected cancer cells generating a potent bystander effect. Preclinical assessment of AdNuPAR-wtPDT/dFAdo therapy demonstrated significantly superior antitumor efficacy to AdNuPAR-wtPDT monotherapy in both MIAPaCa-2 pancreatic xenografts and the immunocompetent pancreatic KPC-I tumor model. Prodrug administration did not adversely affect viral replication in any in vivo setting. Notably, analysis of resected KPC-I tumors demonstrated significantly increased infiltration of tumor-specific CD8+ T cells and a reduction in myeloid cell populations in the AdNuPAR-wtPDT/dFAdo group, suggesting induction of antitumor immunity. This work highlights the potential of AdNuPAR-wtPDT/dFAdo for future development in pancreatic cancer treatment.",
+ "authors": [
+  "Parés M",
+  "Pérez-Izquierdo E",
+  "Núñez-Manchón E",
+  "Giménez-Roig J",
+  "Bianchi A",
+  "Folch A",
+  "Fiol P",
+  "Estrany F"
+ ],
+ "categories": [
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-18",
+ "history": [
+  {
+   "date": "2026-12-18",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43201841",
+ "importance": 0.51,
+ "key_points_ko": [],
+ "last_updated": "2026-12-18",
+ "links": {
+  "doi": "10.1016/j.omton.2026.201387",
+  "nct": [],
+  "pmcid": "PMC13875363",
+  "pmid": "43201841"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-19",
+ "relevance": 0.3,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Mol Ther Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43201841/"
+ },
+ "summary_ko": "Arming oncolytic adenoviruses with therapeutic transgenes to boost a bystander effect is a key strategy to improve their antitumor activity. Here we describe the implementation of an enzyme/prodrug system based on the expression of the purine nucleoside 2'-deoxyribosyltransferase (PDT) from Leishmania mexicana inserted as a late gene into the AdNuPAR oncolytic backbone (AdNuPAR-PDT) in combination with the prodrug 2'-deoxy-2-fluoroadenosine (dFAdo).",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Oncolytic adenoviruses AdNuPAR-PDT activate nucleoside prodrugs to induce bystander killing and trigger anticancer effects",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

@@ -76,7 +76,7 @@ search:
 | [수술 가능 췌장암 환자에서 수술 전후 NP137과 FOLFIRINOX 병용 요법 연구](../trials/NCT06203821.md) | 1상 | 철회 | - |
 | [진행성 췌장암 환자에서 Trilaciclib와 mFOLFIRINOX 병용 치료에 관한 연구](../trials/NCT06151262.md) | 2상 | 모집 중 | - |
 | [PLATINUM 임상시험: BRCA1/2 또는 PALB2 변이 전이성 췌장암의 2차 치료를 위한 항암화학요법 최적화](../trials/NCT06115499.md) | 2상/3상 | 진행 중(모집 종료) | - |
-| [수술 가능한 췌장암 환자를 대상으로 한 수술 전 mFOLFIRINOX와 더발루맙 병용요법의 2상 임상시험](../trials/NCT06094140.md) | 2상 | 완료 | - |
+| [수술 가능 췌장암 환자 대상 수술 전 mFOLFIRINOX 및 더발루맙 병용요법 2상 임상시험](../trials/NCT06094140.md) | 2상 | 완료 | - |
 | [진행성 췌장암 환자에서 OT-101과 mFOLFIRINOX 병용요법을 평가하는 임상시험](../trials/NCT06079346.md) | 2상/3상 | 모집 중 | - |
 | [국소 췌장관선암 환자에서 수술 전 면역항암제와 방사선 치료 병용 임상시험](../trials/NCT06048484.md) | 2상 | 모집 중 | - |
 | [수술을 받은 췌장관선암 환자에서 보조요법으로서 autogene cevumeran, atezolizumab, mFOLFIRIN…](../trials/NCT05968326.md) | 2상 | 진행 중(모집 종료) | 5 |
@@ -137,7 +137,7 @@ search:
 - 알테르나리아는 면역억제 세포인 MDSC 및 M2 대식세포를 유도하여 면역 회피와 종양 진행을 촉진했습니다.
 - 알테르나리아 억제제 JND3229와 FOLFIRINOX의 병용 치료는 동물 모델에서 췌장암 성장을 억제하고 생존기간을 유의미하게 연장했습니다(위험비 HR=0.158).
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43193122/) · [DOI](https://doi.org/10.1136/jitc-2026-015771) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43193122)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43193122/) · [DOI](https://doi.org/10.1136/jitc-2026-015771) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13875391/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43193122)</small>
 
 ---
 <a id="pmid-43181930"></a>

@@ -1,0 +1,56 @@
+{
+ "abstract": "<title>Abstract</title>  <p>We quantitatively characterised a signalling network derived from a previously proposed multi-target therapeutic hypothesis in non-small cell lung cancer (NSCLC) and pancreatic ductal adenocarcinoma (PDAC), using bulk, longitudinal, single-cell and single-nucleus transcriptomic data. In 994 untreated NSCLC tumours, 12 predefined genes formed two linked co-expression modules. All eight replicated positive PDAC gene pairs were positively correlated in NSCLC. Across 66 pairs, NSCLC and PDAC consensus topologies showed significant correspondence (Pearson r = 0.392, empirical P = 0.0054; Spearman ρ = 0.416, P = 0.0030). In reconstructed NSCLC data, histology-adjusted Pearson similarity was 0.478 (95% bootstrap CI, 0.338–0.552). A separate matched-panel benchmark showed unusually strong within-tumour co-expression, but not exceptional cross-tumour conservation. Across four EGFR-mutant NSCLC cell lines, a five-gene expression score rose from 1.00 in controls to 5.44 during osimertinib persistence and remained elevated during drug-free regrowth (4.66). KDR, PTGS2 and ACKR3 increased in all four persister models. In PANC-1 cells, at least one of nine network genes was detectable in 11.47% of controls, 14.51% after 24 h of gemcitabine and 75.66% of resistant cells profiled on a different platform. Treated PDAC tumours showed higher fibroblast EGFR and AXL, lower malignant-cell PTK2 and lower endothelial CXCR4 expression (all q < 0.05). These findings identify a partially conserved co-expression architecture with treatment- and compartment-dependent regulation of its components. They extend the molecular rationale of a previously investigated multi-target strategy and provide a testable framework for assessing whether adaptation to mechanistically distinct therapies converges on complementary network pathways.</p>",
+ "authors": [
+  "Langhammer S."
+ ],
+ "categories": [
+  "basic",
+  "drug",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-18",
+ "history": [
+  {
+   "date": "2026-12-18",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.21203/rs.3.rs-12126636/v1",
+ "importance": 0.56,
+ "key_points_ko": [
+  "비소세포폐암과 췌관선암의 66개 유전자 쌍 합의 구조에서 유의미한 상관관계가 확인되었습니다(피어슨 r=0.392, P=0.0054).",
+  "PANC-1 췌장암 세포주에서 네트워크 유전자 검출률은 대조군 11.47%에서 gemcitabine 노출(14.51%)을 거쳐 내성 세포주에서 75.66%까지 증가했습니다.",
+  "치료받은 췌관선암 종양 조직의 섬유아세포에서 EGFR 및 AXL 발현이 유의하게 증가했습니다(모두 q<0.05)."
+ ],
+ "last_updated": "2026-12-18",
+ "links": {
+  "doi": "10.21203/rs.3.rs-12126636/v1",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-16",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Research Square",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1395249"
+ },
+ "summary_ko": "본 연구는 비소세포폐암(NSCLC)과 췌관선암(PDAC)에서 다중 표적 치료 전략을 규명하기 위해 대량 및 단일세포 전사체 데이터를 정량적으로 분석했습니다. 췌관선암과 비소세포폐암 전사체 데이터에서 주요 유전자들의 상호 공발현 네트워크가 유의미하게 일치함을 확인했습니다. 췌장암 세포주(PANC-1) 실험에서 네트워크 유전자 발현율은 대조군 11.47%, 젬시타빈(gemcitabine) 투여 24시간 후 14.51%, 내성 세포에서 75.66%로 증가했습니다. 또한 치료받은 췌관선암 종양 조직에서 섬유아세포의 EGFR 및 AXL 발현 증가, 악성 종양 세포의 PTK2 감소 등이 확인되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Breaking the Crosstalk of the Cellular Tumorigenic Network: A Multi-Cohort Transcriptomic Analysis of Adaptation to Distinct Therapies in NSCLC and PDAC",
+ "title_ko": "세포 발암 네트워크 상호작용의 차단: 비소세포폐암 및 췌관선암에서 서로 다른 치료에 대한 적응 과정의 다중 코호트 전사체 분석",
+ "trial": null,
+ "type": "preprint"
+}

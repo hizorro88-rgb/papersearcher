@@ -1,0 +1,66 @@
+{
+ "abstract": "Mucinous cystic neoplasms (MCNs) of the pancreas are rare cyst-forming epithelial neoplasms that occur predominantly in women and are defined by ovarian-type stroma. MCNs arising during pregnancy are uncommon and present diagnostic and management challenges because of interval growth, uncertain malignant potential, and the need to balance maternal and fetal safety. The overt decidualization of ovarian-type stroma in pancreatic MCN appears to be exceptionally rare. We report a 20-30-year-old pregnant woman with a large pancreatic tail cystic lesion identified before conception that enlarged during gestation. Pre-pregnancy imaging measured the lesion at 9.2-10.6 cm, and follow-up magnetic resonance cholangiopancreatography (MRCP) at 16 weeks showed growth to 12.5 cm without definite pancreatic duct communication or a solid nodular component. Given interval enlargement and uncertain malignant potential, she underwent open distal pancreatectomy with splenectomy because of dense adhesions and tumor size. Gross examination revealed a 14.0 cm cystic lesion. Histology showed MCN with low-grade dysplasia and extensive decidualized ovarian-type stroma. Immunohistochemistry supported findings of ovarian-type stroma. We performed a literature review of previously reported pregnancy-associated MCNs to contextualize the clinicopathologic features, management, and outcomes of this case. The postoperative course was uncomplicated, and the patient delivered a healthy infant at term. This case expands the histopathologic spectrum of pregnancy-associated pancreatic MCN and, to the best of our knowledge, is the first report of extensive stromal decidualization in MCN. In enlarging or symptomatic lesions during pregnancy, multidisciplinary evaluation and second-trimester resection can result in favorable maternal and fetal outcomes.",
+ "authors": [
+  "Spinak J",
+  "Kent T",
+  "Carbone J",
+  "Ayata G",
+  "Deshpande V",
+  "Felicelli C",
+  "Chornenkyy Y"
+ ],
+ "categories": [
+  "surgery",
+  "treatment",
+  "diagnosis"
+ ],
+ "entities": [
+  "distal-pancreatectomy"
+ ],
+ "evidence": "case",
+ "first_seen": "2026-12-18",
+ "history": [
+  {
+   "date": "2026-12-18",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43202256",
+ "importance": 0.54,
+ "key_points_ko": [
+  "임신 전 9.2~10.6 cm 크기의 췌장 낭종이 임신 16주 검사에서 12.5 cm로 증가했습니다.",
+  "임신 중기(second-trimester)에 개복 원위부 췌장 절제술 및 비장 절제술을 시행하여 14.0 cm 종양을 완전 절제했습니다.",
+  "병리 검사상 저등급 이형성과 췌장 점액성 낭성 종양에서는 드문 광범위한 탈락막화 난소형 기질이 확인되었습니다.",
+  "수술 후 경과가 양호하여 산모와 태아 모두 안전하게 만삭 출산에 성공했습니다."
+ ],
+ "last_updated": "2026-12-18",
+ "links": {
+  "doi": "10.7759/cureus.119771",
+  "nct": [],
+  "pmcid": "PMC13877044",
+  "pmid": "43202256"
+ },
+ "pub_types": [
+  "Case Reports",
+  "Journal Article"
+ ],
+ "published_at": "2026-11-16",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cureus",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43202256/"
+ },
+ "summary_ko": "본 연구는 임신 중 크기가 급격히 커진 췌장의 점액성 낭성 종양(MCN) 산모의 치료 사례를 보고했습니다. 임신 전 9.2~10.6 cm였던 낭종이 임신 16주에 12.5 cm로 커져 임신 중기에 개복 원위부 췌장 절제술 및 비장 절제술을 시행했습니다. 병리 검사 결과 저등급 이형성을 동반한 점액성 낭성 종양 및 광범위한 탈락막화 난소형 기질로 확인되었습니다. 수술 후 합병증 없이 산모는 만삭에 건강한 아기를 출산했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Mucinous Cystic Neoplasm of the Pancreas With Extensive Decidualized Ovarian-Type Stroma During Pregnancy: A Case Report and Review of Literature",
+ "title_ko": "임신 중 광범위한 탈락막화 난소형 기질을 동반한 췌장의 점액성 낭성 종양: 증례 보고 및 문헌 고찰",
+ "trial": null,
+ "type": "paper"
+}

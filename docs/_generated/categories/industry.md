@@ -16,12 +16,21 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 74건 · 최근 30일 33건
+전체 75건 · 최근 30일 33건
 
 월별 보기: [2026-12](industry/2026-12.md) · [2026-11](industry/2026-11.md) · [2026-10](industry/2026-10.md)
 
 ## 최근 30일
 
+<a id="doi-10.64898-2026.12.14.26370433"></a>
+#### [Multi-omics profiling of pancreatic cancer in South African patients](https://europepmc.org/article/PPR/PPR1395834)
+`프리프린트` `기타` `제약사·규제` · 2026-12-16 · Europe PMC (preprint) · medRxiv · 중요도 0.63
+
+<h4>Background: </h4> Pancreatic ductal adenocarcinoma (PDAC) remains under-characterised in African populations, and integrated multi-omics data from African patients are scarce. We profiled archival formalin-fixed paraffin-embedded (FFPE) tissues from South African patients and integrated genomics, transcriptomics and proteomics profiles to characterise tumour biology.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1395834) · [DOI](https://doi.org/10.64898/2026.12.14.26370433) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.14.26370433)</small>
+
+---
 <a id="pmid-43194905"></a>
 #### [췌장암 수술 환자의 항염증 식단 의사결정에 영향을 미치는 요인: 질적 연구](https://pubmed.ncbi.nlm.nih.gov/43194905/)
 <small>Factors influencing anti-inflammatory diet decision-making among people following pancreatic cancer surgery: a qualitative study</small>
@@ -508,20 +517,5 @@ Revolution Medicines가 개발한 경구용 다중선택적 비공유 결합 RAS
 - 적어도 한 가지 이전 전신 항암 치료를 받았거나 다약제 전신 치료 대상이 아닌 환자가 대상입니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43040186/) · [DOI](https://doi.org/10.1007/s40265-026-02414-x) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43040186)</small>
-
----
-<a id="pmid-43037855"></a>
-#### [상장간막동맥 절제를 동반한 췌장절제술의 결과: 체계적 문헌고찰](https://pubmed.ncbi.nlm.nih.gov/43037855/)
-<small>Outcomes of Pancreatectomy with Superior Mesenteric Artery Resection: A Systematic Review</small>
-
-`논문` `메타분석` `수술` `치료 전반` `제약사·규제` `지지요법·삶의질` · 2026-11-16 · PubMed · Ann Surg Oncol · 중요도 0.95
-
-상장간막동맥(SMA) 침범이 있는 국소 진행성 췌장암 환자에서 동맥 절제를 동반한 췌장절제술의 결과를 평가한 12개 연구(총 320명)를 분석한 체계적 문헌고찰 연구입니다. 환자의 97%에서 정맥 절제가 동시에 시행되었으며, 63%는 췌장전절제술을 받았습니다. 수술 후 주요 합병증 발생률은 31%, 90일 사망률은 8%로 나타났습니다. 완전 절제율(R0 절제율)은 80%였으며, 수술 후 중앙 생존기간은 8개월에서 20개월 사이로 보고되었습니다.
-
-- 동맥 절제를 동반한 췌장절제술을 받은 320명의 환자 중 주요 합병증 발생률은 31%(88/284명), 90일 사망률은 8%(27/320명)였습니다.
-- 동반된 주요 합병증으로는 췌장절제술 후 출혈이 19%(39/202명), 장간막 허혈이 3%(6/202명)에서 발생했습니다.
-- 절제면 음성(R0) 절제율은 80%(136/171명)였으며, 보고된 수술 후 중앙 생존기간은 8~20개월, 최고 5년 생존율은 21%였습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43037855/) · [DOI](https://doi.org/10.1245/s10434-026-20922-8) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43037855)</small>
 
 ---

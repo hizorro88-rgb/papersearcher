@@ -1,0 +1,58 @@
+{
+ "abstract": "BACKGROUND: Early-onset pancreatic ductal adenocarcinoma (EO-PDAC), defined as diagnosis at ≤ 50 years, remains poorly characterized. We aimed to compare clinical outcomes and molecular features between EO-PDAC and average-onset PDAC (AO-PDAC).\nMETHODS: In this multicenter retrospective study, 572 patients diagnosed between 2010 and 2024 across six Italian centers were included. Patients were classified as EO-PDAC (≤50 years) or AO-PDAC (>50 years). Clinical, pathological, and molecular data were collected. Outcomes included overall survival (OS), progression-free survival (PFS), objective response rate (ORR), and disease control rate (DCR). Molecular analyses focused on KRAS, BRCA1, and BRCA2.\nRESULTS: Among 572 patients, 142 (24.8%) had EO-PDAC. Median OS was shorter in EO-PDAC (11 vs 14 months; p = 0.030; HR 1.29), as was median PFS (6 vs 7 months; p = 0.032; HR 1.28). ORR was similar (26.9% vs 23.9%; p = 0.60), while DCR was lower in EO-PDAC (70.0% vs 80.1%; p = 0.038). Molecular data were available in a subset. BRCA1 mutations were observed only in EO-PDAC, whereas BRCA2 and KRAS alterations were detected in both groups. The association between early-onset disease and poorer overall survival persisted after multivariable adjustment and propensity score matching, including in a sensitivity analysis restricted to patients diagnosed from 2015 onwards.\nCONCLUSIONS: In this multicenter cohort of advanced PDAC, early-onset disease was associated with inferior survival despite younger age. Exploratory molecular findings suggest potential differences warranting validation in larger, uniformly profiled cohorts.",
+ "authors": [
+  "Pretta A",
+  "Nasca V",
+  "Giampieri R",
+  "Trovato G",
+  "Procaccio L",
+  "Salani F",
+  "Rapposelli IG",
+  "Ziranu P"
+ ],
+ "categories": [
+  "treatment",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-18",
+ "history": [
+  {
+   "date": "2026-12-18",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43204480",
+ "importance": 0.77,
+ "key_points_ko": [],
+ "last_updated": "2026-12-18",
+ "links": {
+  "doi": "10.1093/oncolo/oyag491",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43204480"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-17",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Oncologist",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43204480/"
+ },
+ "summary_ko": "BACKGROUND: Early-onset pancreatic ductal adenocarcinoma (EO-PDAC), defined as diagnosis at ≤ 50 years, remains poorly characterized. We aimed to compare clinical outcomes and molecular features between EO-PDAC and average-onset PDAC (AO-PDAC).",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "\"Clinical Outcomes and Molecular Features of Early-Onset Pancreatic Ductal Adenocarcinoma: Evidence for a Distinct Clinical Phenotype\"",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

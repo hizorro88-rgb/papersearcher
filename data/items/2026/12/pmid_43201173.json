@@ -1,0 +1,57 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is characterized by a progressive desmoplastic reaction in which collagen type I accumulation remodels the extracellular matrix (ECM) and profoundly influences tumor-stroma interactions. However, the specific contributions of matrix mechanics and composition to stromal activation and cancer cell behavior remain poorly understood. Here, we developed a mechanically tunable collagen type I-based organotypic platform to investigate how ECM composition and mechanics regulate reciprocal interactions between pancreatic stellate cells (PSCs) and cancer cells during PDAC progression. Hydrogels with increasing collagen content were mechanically characterized (complex modulus ranging from approximately 16 to 154 Pa) and used to establish mono- and co-cultures of PSCs with AsPC-1 and PANC-1 cells. Progressive collagen enrichment promoted coordinated nuclear and cytoskeletal remodeling in PSCs together with increased α-SMA expression. The two pancreatic cancer cell lines displayed distinct responses, reflecting their phenotypic heterogeneity, while co-culture enhanced tumor-stroma crosstalk and promoted a pro-tumorigenic secretory profile. Comparison with mechanically matched Matrigel cultures demonstrated that matrix stiffness alone was insufficient to reproduce the coordinated remodeling observed in collagen hydrogels, revealing that collagen type I-specific biochemical cues drive the structural adaptation of PDAC cells. YAP localization and conditioned medium experiments further distinguished the roles of mechanotransduction and paracrine signaling. Overall, this study establishes a simple, reproducible, and mechanically tunable organotypic platform that recapitulates key features of PDAC desmoplasia and provides a versatile in vitro model for mechanistic studies and therapeutic screening.",
+ "authors": [
+  "Carnevali F",
+  "Forciniti S",
+  "Siciliano AC",
+  "Onesto V",
+  "Bove R",
+  "Delle Cave D",
+  "Gigli G",
+  "Lonardo E"
+ ],
+ "categories": [
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-18",
+ "history": [
+  {
+   "date": "2026-12-18",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43201173",
+ "importance": 0.59,
+ "key_points_ko": [],
+ "last_updated": "2026-12-18",
+ "links": {
+  "doi": "10.1016/j.mtadv.2026.101040",
+  "nct": [],
+  "pmcid": "PMC13873881",
+  "pmid": "43201173"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Mater Today Adv",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43201173/"
+ },
+ "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) is characterized by a progressive desmoplastic reaction in which collagen type I accumulation remodels the extracellular matrix (ECM) and profoundly influences tumor-stroma interactions. However, the specific contributions of matrix mechanics and composition to stromal activation and cancer cell behavior remain poorly understood.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Collagen stiffness shapes the stromal microenvironment architecture in pancreatic cancer in vitro models",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,61 @@
+{
+ "abstract": "AIM: The aim of this study was to investigate the association between [18F]fluorodeoxyglucose PET/computed tomography ([18F]FDG PET/CT)-derived metabolic parameters [maximum standardized uptake value (SUVmax), peak standardized uptake value (SUVpeak), metabolic tumor volume (MTV), and total lesion glycolysis (TLG)] and systemic inflammatory indices [C-reactive protein-to-albumin ratio (CAR), neutrophil-to-lymphocyte ratio (NLR), platelet-to-lymphocyte ratio (PLR), and lymphocyte-to-monocyte ratio (LMR)] and to evaluate their prognostic significance for overall survival (OS), along with serum carbohydrate antigen 19-9 (CA19-9) levels, in patients with pancreatic ductal adenocarcinoma (PDAC).\nMATERIALS AND METHODS: This retrospective single-center study included 118 patients with histopathologically or cytologically confirmed PDAC who underwent baseline [18F]FDG PET/CT. Patients who received any oncologic treatment before PET/CT or had active infection, inflammatory/autoimmune disease, concurrent malignancy, or incomplete laboratory data were excluded. PET/CT-derived metabolic parameters, including SUVmax, SUVpeak, MTV, and TLG, were obtained from the primary pancreatic tumor. Systemic inflammatory indices (CAR, NLR, PLR, and LMR) and serum CA19-9 levels were extracted from laboratory records. Associations between metabolic parameters and inflammatory markers were assessed using correlation analysis, and prognostic factors for OS were evaluated using Cox proportional hazards regression analyses.\nRESULTS: A total of 118 patients with PDAC were included. SUVmax and SUVpeak showed significant positive correlations with CAR, whereas MTV and TLG were positively correlated with NLR and PLR and negatively correlated with LMR (all P < 0.05). In univariable Cox regression analysis, higher values of CAR, NLR, CA19-9, SUVmax, SUVpeak, MTV, and TLG were associated with shorter OS. In multivariable analyses, SUVmax [hazard ratio: 1.829, 95% confidence interval (CI): 1.165-2.873; P = 0.009] and MTV (hazard ratio: 1.922, 95% CI: 1.034-3.573; P = 0.039) remained independent prognostic factors for OS.\nCONCLUSION: [18F]FDG PET/CT-derived metabolic parameters, particularly SUVmax and MTV, may provide potentially useful prognostic information in patients with PDAC. The relationship observed between metabolic tumor burden and systemic inflammatory markers may reflect a link between tumor biology and host inflammatory response. Integration of PET-derived metabolic parameters with systemic biomarkers may have potential prognostic value, although its contribution to improved risk stratification requires validation in independent cohorts.",
+ "authors": [
+  "Güzel F",
+  "Altun Tuzcu Ş",
+  "Argin E",
+  "Güzel E",
+  "Çetinkaya E",
+  "Geneş Kaya D",
+  "Canpolat Erkan RE"
+ ],
+ "categories": [
+  "diagnosis",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-18",
+ "history": [
+  {
+   "date": "2026-12-18",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43202446",
+ "importance": 0.77,
+ "key_points_ko": [
+  "치료 전 118명의 췌관선암 환자를 분석한 결과, 종양 대사 지표는 전신 염증 지표들과 유의미한 상관관계를 나타냈습니다.",
+  "다변량 분석에서 높은 SUVmax(위험비 1.829, P=0.009)와 높은 MTV(위험비 1.922, P=0.039)는 짧은 전체 생존기간과 독립적으로 연관되었습니다.",
+  "종양의 대사적 부담과 전신 염증 지표를 함께 평가하는 것이 예후 예측에 도움이 될 수 있음을 시사했습니다."
+ ],
+ "last_updated": "2026-12-18",
+ "links": {
+  "doi": "10.1097/MNM.0000000000002288",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43202446"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-17",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Nucl Med Commun",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43202446/"
+ },
+ "summary_ko": "이 연구는 췌관선암(PDAC) 환자 118명을 대상으로 치료 전 시행한 [18F]FDG PET/CT 대사 지표와 전신 염증 지표 사이의 연관성 및 전체 생존기간(OS)에 미치는 예후적 가치를 후향적으로 분석했습니다. 대사 지표인 SUVmax, SUVpeak, MTV, TLG는 혈액 내 다양한 염증 지표(CAR, NLR, PLR, LMR)와 유의미한 상관관계를 보였습니다. 다변량 분석 결과, 높은 SUVmax와 MTV가 불량한 전체 생존기간을 독립적으로 예측하는 인자로 확인되었습니다. 연구진은 PET/CT 대사 지표가 종양 생물학과 환자의 면역·염증 반응을 반영하며 유용한 예후 정보를 제공할 수 있다고 보고했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Association of [18F]FDG PET/CT-derived metabolic parameters with systemic inflammatory markers and their prognostic implications in pancreatic ductal adenocarcinoma",
+ "title_ko": "췌관선암 환자에서 [18F]FDG PET/CT 대사 지표와 전신 염증 지표의 연관성 및 예후적 의의",
+ "trial": null,
+ "type": "paper"
+}

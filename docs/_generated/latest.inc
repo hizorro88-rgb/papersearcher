@@ -1,39 +1,39 @@
-<div class="ps-stats"><div class="ps-stat"><b>1,883</b><span>누적 수집<br><small>논문·소식 1,206 · 임상시험 677</small></span></div><div class="ps-stat"><b>+14</b><span>오늘 신규<br><small>갱신 22건</small></span></div><div class="ps-stat"><b>33</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
+<div class="ps-stats"><div class="ps-stat"><b>1,906</b><span>누적 수집<br><small>논문·소식 1,229 · 임상시험 677</small></span></div><div class="ps-stat"><b>+23</b><span>오늘 신규<br><small>갱신 23건</small></span></div><div class="ps-stat"><b>33</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
 
-최근 수집일: [2026-12-17](_generated/daily/2026/12/17.md)
+최근 수집일: [2026-12-18](_generated/daily/2026/12/18.md)
 
-<a id="nct-nct06989437"></a>
-#### [전이성 췌장암 및 악액질 환자를 위한 ponsegromab 평가 제2b/3상 임상시험](https://clinicaltrials.gov/study/NCT06989437)
-<small>A Study to Learn About the Medicine Ponsegromab in Adults With Cancer of the Pancreas Which Has Spread and Caused Significant Body Weight Loss and Fatigue</small>
-
-`임상시험` `3상` `신약·치료제` `치료 전반` `지지요법·삶의질` · 2025-05-25 · ClinicalTrials.gov · Pfizer · 중요도 1.00
-
-**NCT06989437** · 2상/3상 · 모집 중 · 국내 10곳 · [참여 조건·기관 보기](_generated/trials/NCT06989437.md)
-
-이 임상시험은 체중 감소와 피로를 동반한 전이성 췌관선암(metastatic pancreatic ductal adenocarcinoma, mPDAC) 및 악액질(cachexia) 성인 환자를 대상으로 1차 전신 항암화학요법과 병용하여 ponsegromab의 유효성, 안전성, 내인성을 평가합니다. 환자들은 1차 항암치료(nab-paclitaxel plus gemcitabine 또는 FOLFIRINOX)를 일정 기간 마친 후 무작위 배정되어 ponsegromab 또는 위약(placebo)을 투여받습니다. 연구는 제2b상과 제3상으로 나누어 진행되며, 이중 맹검 기간 이후 공개 연장 기간이 제공될 수 있습니다. 총 목표 인원은 982명이며, 국내 10곳의 기관이 참여합니다.
-
-- 목표 대상 인원은 총 982명이며 국내 10개 기관이 참여합니다.
-- 1차 항암화학요법(nab-paclitaxel plus gemcitabine 또는 FOLFIRINOX)과 병용하여 ponsegromab 또는 위약을 평가합니다.
-- 제2b상 및 제3상 무작위 배정 연구로 진행됩니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT06989437) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06989437)</small>
-
----
 <a id="nct-nct07562152"></a>
-#### [전이성 췌장 선암 환자의 1차 치료로서 Atebimetinib과 GnP 병용 요법](https://clinicaltrials.gov/study/NCT07562152)
+#### [전이성 췌장관선암 환자의 1차 치료로서 아테비메티닙(atebimetinib)과 GnP 병용요법에 대한 3상 임상시험](https://clinicaltrials.gov/study/NCT07562152)
 <small>Atebimetinib + GnP as a First Line Treatment in Patients With Metastatic Pancreatic Adenocarcinoma</small>
 
 `임상시험` `3상` `신약·치료제` `치료 전반` `진단·조기발견` · 2026-05-01 · ClinicalTrials.gov · Immuneering Corporation · 중요도 1.00
 
 **NCT07562152** · 3상 · 모집 중 · 국내 1곳 · [참여 조건·기관 보기](_generated/trials/NCT07562152.md)
 
-이 임상시험은 전이성 췌장 선암(metastatic pancreatic adenocarcinoma) 환자 570명을 대상으로 1차 치료에서 atebimetinib과 변형된 gemcitabine 및 nab-paclitaxel(GnP) 병용 요법의 안전성과 유효성을 평가합니다. 무작위 배정, 공개, 제3상 글로벌 임상시험으로 진행됩니다. 대조군은 표준 GnP 단독 요법입니다. 주요 평가지표는 전체 생존기간(OS) 개선 여부입니다.
+이전에 전신 항암 치료를 받은 적이 없는 전이성 췌장관선암(PDAC) 환자를 대상으로 진행되는 3상 임상시험입니다. 아테비메티닙(atebimetinib)과 용량 변경 젬시타빈(gemcitabine)+나브파클리탁셀(nab-paclitaxel, mGnP) 병용요법을 표준 GnP 단독 요법과 비교합니다. 전체 570명의 환자를 무작위 배정하여 치료 효과와 전체 생존기간(OS) 개선 여부, 안전성을 평가합니다.
 
-- 목표 인원은 570명이며 전 세계적으로 진행됩니다.
-- 1차 치료를 받지 않은 전이성 췌장 선암 환자를 대상으로 합니다.
-- Atebimetinib과 변형된 GnP 병용 투여군과 표준 GnP 단독 투여군의 효과를 비교합니다.
+- 전이성 췌장관선암 환자 570명을 대상으로 수행되는 다국가 3상 임상시험입니다.
+- 이전 전신 항암 치료 경험이 없는 1차 치료 환자만을 대상으로 합니다.
+- 아테비메티닙 및 mGnP 병용군과 표준 GnP 단독 치료군을 비교합니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07562152) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07562152)</small>
+
+---
+<a id="nct-nct07621718"></a>
+#### [전이성 KRAS G12D 변이 췌관선암 환자의 1차 치료로서 졸돈라십(Zoldonrasib) + 연구자 선택 항암화학요법 대 위약 + 연구자 선택 항암화학요법을 비교하는 3상 임상시험 (RASolute 305)](https://clinicaltrials.gov/study/NCT07621718)
+<small>Study of Zoldonrasib + Chemo of Investigator&#x27;s Choice vs Placebo + Chemo of Investigator&#x27;s Choice as First-line Treatment in Metastatic KRAS G12D-mutated Pancreatic Adenocarcinoma ( RASolute 305 )</small>
+
+`임상시험` `3상` `신약·치료제` `치료 전반` `진단·조기발견` · 2026-06-02 · ClinicalTrials.gov · Revolution Medicines, Inc. · 중요도 1.00
+
+**NCT07621718** · 3상 · 모집 중 · 국내 7곳 · [참여 조건·기관 보기](_generated/trials/NCT07621718.md)
+
+이 연구는 이전 전신 치료 경험이 없는 KRAS G12D 변이 전이성 췌관선암(PDAC) 환자를 대상으로 진행하는 글로벌 3상 임상시험입니다. 임상시험용 RAS(ON) 억제제인 zoldonrasib(졸돈라십)과 연구자 선택 항암화학요법의 병용 치료 효과를 위약 병용군과 비교 평가합니다. 연구자 선택 항암화학요법으로는 변형 FOLFIRINOX(mFFX) 또는 젬시타빈+나브-파클리탁셀(GnP)이 사용됩니다. 주요 목표는 무진행 생존기간(PFS)과 전체 생존기간(OS)의 개선을 확인하는 것입니다.
+
+- KRAS G12D 변이가 확인된 1차 전이성 췌장암 환자 총 670명을 대상으로 시행되는 무작위 배정, 이중눈가림 3상 임상시험입니다.
+- 환자들은 zoldonrasib + 항암화학요법 투여군 또는 위약 + 항암화학요법 투여군으로 1:1 무작위 배정됩니다.
+- 한국 국내 7개 기관을 포함하여 전 세계 다기관에서 환자를 모집하고 있습니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT07621718) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07621718)</small>
 
 ---
 <a id="pmid-43188849"></a>
@@ -51,21 +51,6 @@
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43188849/) · [DOI](https://doi.org/10.1002/cncr.70717) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43188849)</small>
 
 ---
-<a id="pmid-43156276"></a>
-#### [전이성 췌관선암 환자에서 질병 안정 또는 진행 시 파리칼시톨 추가 투여에 관한 1차 항암화학요법 2상 파일럿 임상시험 (PINBALL)](https://pubmed.ncbi.nlm.nih.gov/43156276/)
-<small>Phase II Pilot Trial of Frontline Chemotherapy with Paricalcitol Addition Upon Stable or Progressive Disease in Metastatic Pancreatic Ductal Adenocarcinoma (PINBALL)</small>
-
-`논문` `2상` `신약·치료제` `임상시험` `치료 전반` · 2026-12-08 · PubMed · Cancer Res Commun · 중요도 0.86
-
-전이성 췌관선암(PDAC) 환자를 대상으로 1차 젬시타빈(gemcitabine) 기반 항암화학요법 중 질병 안정(SD) 또는 질병 진행(PD) 상태가 되었을 때 비타민 D 유사체인 paricalcitol(파리칼시톨) 정맥 투여를 추가하는 2상 임상시험 결과입니다. 총 34명의 환자가 등록되었으며, 그 중 16명이 파리칼시톨 투여를 시작했습니다. 파리칼시톨 추가 투여는 안전성 면에서 양호했으나 임상적 이점은 거의 관찰되지 않았습니다.
-
-- 파리칼시톨 투여 후 평가 가능한 환자 15명에서 객관적 반응률(ORR)은 0%였습니다.
-- 파리칼시톨 시작 후 무진행 생존기간(PFS) 중앙값은 1.6개월이었습니다.
-- 파리칼시톨 시작 후 전체 생존기간(OS) 중앙값은 4.8개월이었고, 연구 등록 기준 OS 중앙값은 10.5개월이었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43156276/) · [DOI](https://doi.org/10.1158/2767-9764.CRC-26-0639) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43156276)</small>
-
----
 <a id="pmid-43166370"></a>
 #### [췌장암 환자를 위한 자기공명영상 유도 적응형 체성 정밀 방사선 치료(SMART)의 체계적 문헌고찰 및 단일군 비율 메타분석](https://pubmed.ncbi.nlm.nih.gov/43166370/)
 <small>Stereotactic Magnetic Resonance-Guided Adaptive Radiotherapy (SMART) for Pancreatic Cancer: A Systematic Review and Single-Arm Proportional Meta-Analysis</small>
@@ -79,5 +64,21 @@
 - 치료 과정 중 일일 온라인 적응형 계획 수립은 전체 분할 조사 횟수의 93%~100%에서 시행되었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43166370/) · [DOI](https://doi.org/10.1016/j.clon.2026.104367) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43166370)</small>
+
+---
+<a id="pmid-43180345"></a>
+#### [[68Ga]Ga-FAPI-46 PET을 이용한 췌장관선암의 전신 질환 매핑: 체계적 문헌고찰 및 메타분석](https://pubmed.ncbi.nlm.nih.gov/43180345/)
+<small>Systemic disease mapping in pancreatic ductal adenocarcinoma with [68Ga]Ga-FAPI-46 PET: A systematic review and meta-analysis</small>
+
+`논문` `메타분석` `진단·조기발견` `제약사·규제` · 2026-12-09 · PubMed · Pancreatology · 중요도 0.85
+
+췌장관선암(PDA)에서 기존 영상 검사로 발견되지 않는 전이는 수술 후 조기 재발의 주요 원인입니다. 암 연관 섬유아세포(CAF)를 표적으로 하는 [68Ga]Ga-FAPI-46 양전자 방출 단층촬영(PET)의 유용성을 평가하기 위해 체계적 문헌고찰 및 메타분석을 진행했습니다. 총 171명의 환자가 포함된 8개 연구를 분석한 결과, [68Ga]Ga-FAPI-46 PET/CT는 기존 [18F]FDG PET/CT보다 복막 및 임파선 전이를 더 뛰어나게 발견했습니다. 검사 결과로 인해 전체 환자의 28.1%에서 치료 방침이 변경되었습니다.
+
+- 췌장관선암 환자 171명이 포함된 8개 연구를 메타분석했습니다.
+- [68Ga]Ga-FAPI-46 PET의 환자 단위 민감도(sensitivity)는 97.4%, 부위 단위 민감도는 97.5%로 높게 나타났습니다.
+- 기존 [18F]FDG PET/CT와 비교했을 때 복막 및 임파선 전이 부위를 더 잘 진단했습니다.
+- 검사 결과에 따라 전체 환자의 28.1%에서 실제 치료 방침이 변경되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43180345/) · [DOI](https://doi.org/10.1016/j.pan.2026.12.004) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43180345)</small>
 
 ---

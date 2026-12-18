@@ -1,0 +1,62 @@
+{
+ "abstract": "The association between dystroglycan-1 (DAG1) expression and pancreatic ductal adenocarcinoma (PDAC) development is emerging; however, the exact role of DAG1 in PDAC progression is poorly explored. To define its role in vitro and in vivo, we employed functional genomics to induce DAG1 overexpression and knockdown in mouse PDAC cells. DAG1 overexpression caused significant suppression of colony formation in PDAC cells and delayed tumor formation markedly in orthotopic mouse models. To explore the therapeutic value of DAG1, we developed a DAG1-encoding AAV8 virus under the control of the tumor-specific COX2 minimal promoter. Administration of AAV8-DAG1 therapy caused significant tumor suppression and demonstrated potential synergy with chemotherapy in mouse cell- and human cell-induced xenografts. IHC analysis revealed increased apoptosis, reduced proliferation, and diminished vascularization following AAV8-DAG1 therapy treatment. Bulk RNA sequencing analysis identified GREM1 and CXCL5 genes as DEGs in DAG1-modulated cells. Validation experiments and single-nucleus RNA sequencing analysis showed that DAG1 is negatively correlated with GREM1 and CXCL5, suggesting the role of DAG1 in stroma remodeling and immune modulation. Together, our comprehensive studies provide robust preclinical evidence that designates DAG1 as a promising target for PDAC treatment.",
+ "authors": [
+  "Olaoba OT",
+  "Pandey R",
+  "Li S",
+  "Mishra S",
+  "Bartlett CA",
+  "Hill BM",
+  "Englander R",
+  "Ananda H"
+ ],
+ "categories": [
+  "drug",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-18",
+ "history": [
+  {
+   "date": "2026-12-18",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.64898/2026.12.12.773569",
+ "importance": 0.56,
+ "key_points_ko": [
+  "마우스 췌장암 세포에서 DAG1 과발현 시 콜로니 형성이 억제되고 생쥐 모델에서 종양 형성이 현저히 지연되었습니다.",
+  "AAV8-DAG1 치료를 통해 생쥐 이식 모델에서 종양 억제 및 항암화학요법과의 병용 시너지 가능성을 확인했습니다.",
+  "AAV8-DAG1 치료 후 종양 조직에서 세포 사멸 증가, 세포 증식 감소, 혈관 형성 감소가 나타났습니다."
+ ],
+ "last_updated": "2026-12-18",
+ "links": {
+  "doi": "10.64898/2026.12.12.773569",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-15",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "bioRxiv",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1393692"
+ },
+ "summary_ko": "본 연구는 췌장관선암(PDAC) 세포 및 생쥐 모델에서 디스트로글리칸-1(DAG1)의 역할을 평가한 전임상 연구입니다. 연구진은 DAG1을 과발현시켰을 때 세포 콜로니 형성 및 종양 형성이 현저히 지연됨을 확인했습니다. 또한 종양 특이적 프로모터를 활용한 AAV8-DAG1 유전자 치료제를 개발하여 종양 억제와 항암화학요법과의 시너지 효과를 입증했습니다. 이는 DAG1이 췌장암 치료를 위한 유망한 표적이 될 수 있음을 보여줍니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Dystroglycan-1 (DAG-1) restoration suppresses pancreatic cancer and remodels the tumor microenvironment",
+ "title_ko": "디스트로글리칸-1(DAG-1) 복원을 통한 췌장암 억제 및 종양 미세환경 리모델링 효과",
+ "trial": null,
+ "type": "preprint"
+}

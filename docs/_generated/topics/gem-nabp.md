@@ -34,7 +34,7 @@ search:
 | [국소 진행성 또는 전이성 췌장암의 1차 치료로서 대변 미생물 이식(FMT) 및 SHR-1701과 냅-파클리탁셀/젬시타빈 병용…](../trials/NCT07845565.md) | 2상 | 모집 예정 | - |
 | [췌장암에 대한 알부민 결합 파클리탁셀 기반 병용 요법 임상시험](../trials/NCT07828756.md) | 2상 | 모집 예정 | - |
 | [수술 불가 췌장암 환자의 1차 치료로서 Retlirafusp Alfa, Famitinib, Nab-Paclitaxel, Ge…](../trials/NCT07814859.md) | 2상 | 모집 예정 | - |
-| [전이성 KRAS G12D 변이 췌장암 1차 치료로서 zoldonrasib 및 daraxonrasib 병용요법과 젬시타빈+냅-…](../trials/NCT07805954.md) | 3상 | 모집 중 | - |
+| [KRAS G12D 변이 전이성 췌관선암 환자의 1차 치료로서 zoldonrasib(졸돈라십) 및 daraxonrasib(다락…](../trials/NCT07805954.md) | 3상 | 모집 중 | - |
 | [전이성 췌관선암 환자의 1차 치료로서 젬시타빈/나브-파클리탁셀(GnP)과 SHR-1701 및 아파티닙(Apatinib) 병용…](../trials/NCT07802184.md) | 1상/2상 | 모집 중 | - |
 | [췌장암 항암화학요법 환자의 심리적 고통 완화를 위한 자오류주 오행 음악 치료 임상시험](../trials/NCT07796906.md) | 해당 없음 | 모집 중 | - |
 | [진행성 췌장암 환자를 대상으로 하는 GKL-006 주사제에 대한 연구](../trials/NCT07777211.md) | 1상/2상 | 모집 중 | - |
@@ -46,11 +46,11 @@ search:
 | [국소 진행성 췌장암 환자를 대상으로 한 SBRT 후 ipilimumab N01, sintilimab, nab-paclitax…](../trials/NCT07683221.md) | 2상 | 모집 중 | - |
 | [전이성 기저형 췌장암 환자를 위한 samuraciclib와 gemcitabine/nab-paclitaxel 병용 임상시험](../trials/NCT07665684.md) | 1상/2상 | 모집 예정 | - |
 | [KRAS 유전자 변이가 있는 전이성 췌관선암 환자를 대상으로 JAB-23E73과 항암화학요법을 병용하는 연구](../trials/NCT07640295.md) | 1상/2상 | 모집 중 | - |
-| [전이성 KRAS G12D 변이 췌장암 1차 치료로서 zoldonrasib과 항암화학요법 병용요법에 대한 3상 임상시험](../trials/NCT07621718.md) | 3상 | 모집 중 | 7 |
+| [전이성 KRAS G12D 변이 췌관선암 환자의 1차 치료로서 졸돈라십(Zoldonrasib) + 연구자 선택 항암화학요법 대…](../trials/NCT07621718.md) | 3상 | 모집 중 | 7 |
 | [경계성 수술 가능 췌관선암 환자를 위한 유전자 서명 기반 맞춤형 선행 항암화학요법 임상시험](../trials/NCT07616362.md) | 2상 | 모집 중 | - |
 | [이전 치료를 받지 않은 진행성 췌장암 환자를 위한 새로운 치료 전략 평가 임상시험](../trials/NCT07578337.md) | 2상 | 모집 예정 | - |
 | [ODM-212에 대한 제1/2상 공개 임상시험](../trials/NCT07563738.md) | 1상/2상 | 모집 중 | - |
-| [전이성 췌장 선암 환자의 1차 치료로서 Atebimetinib과 GnP 병용 요법](../trials/NCT07562152.md) | 3상 | 모집 중 | 1 |
+| [전이성 췌장관선암 환자의 1차 치료로서 아테비메티닙(atebimetinib)과 GnP 병용요법에 대한 3상 임상시험](../trials/NCT07562152.md) | 3상 | 모집 중 | 1 |
 | [경계성 절제 가능 또는 절제 불능 췌장암 환자를 위한 종양 내 MMR 백신 주사 임상시험](../trials/NCT07539155.md) | 1상/2상 | 모집 중 | - |
 | [전이성 췌장암 환자의 1차 치료로서 daraxonrasib 단독요법 또는 daraxonrasib + GnP 병용요법 연구](../trials/NCT07491445.md) | 3상 | 모집 중 | 6 |
 | [KRAS 변이가 있는 진행성 고형암 환자를 대상으로 한 KST-6051의 1상 용량 상승 및 확장 임상시험](../trials/NCT07458347.md) | 1상 | 모집 중 | - |
@@ -142,7 +142,7 @@ search:
 | [진행성 췌장관선암 환자를 위한 Gemcitabine, Nab-paclitaxel, PEGPH20 및 Rivaroxaban 병…](../trials/NCT02921022.md) | 해당 없음 | 진행 중(모집 종료) | - |
 | [수술 불가 췌장암 환자에서 젬시타빈, 냅-파클리탁셀, 메트포르민 및 표준화된 식이 보충제 병용 요법의 1상 임상시험](../trials/NCT02336087.md) | 1상 | 진행 중(모집 종료) | - |
 
-## 타임라인 (37)
+## 타임라인 (38)
 
 <a id="pmid-43152637"></a>
 #### [이전 치료 경험이 있는 진행성 췌장 선편평세포암 환자를 대상으로 한 Minnelide 2상 임상시험](https://pubmed.ncbi.nlm.nih.gov/43152637/)
@@ -203,6 +203,21 @@ search:
 - 이 경로를 차단하면 항암 치료의 이점을 유지하면서 휴면 췌장암 세포의 재발을 막는 전략이 될 수 있습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43121118/) · [DOI](https://doi.org/10.1158/0008-5472.CAN-26-4218) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43121118)</small>
+
+---
+<a id="pmid-43200941"></a>
+#### [간 전이를 동반한 최초 수술 불가능 췌장암에서 AG 요법 및 신틸리맙 전환 치료 후 원발암의 병리학적 완치 증례](https://pubmed.ncbi.nlm.nih.gov/43200941/)
+<small>Pathological complete response of the primary tumor after conversion therapy with AG regimen plus sintilimab in initially unresectable pancreatic cancer with liver metastasis: a case report</small>
+
+`논문` `증례` `신약·치료제` `치료 전반` `수술` · 2026-12-02 · PubMed · Front Oncol · 중요도 0.59
+
+간 전이가 확인된 56세 수술 불가능 췌장암 환자에게 AG 요법(gemcitabine 및 nab-paclitaxel)과 면역항암제 sintilimab(신틸리맙) 병용 전환 치료를 시행했습니다. 환자는 면역항암제 반응이 낮은 pMMR/MSS 표현형이었으나 치료 후 부분 반응을 보여 절제 수술을 받았습니다. 수술 후 조직 검사에서 원발 췌장암 병변의 병리학적 완전 반응(pCR)과 간 전이 부위의 완전 반응에 가까운 효과 및 R0 절제를 확인했습니다.
+
+- pMMR/MSS 표현형의 간 전이 췌장암 환자 1명에서 AG 요법과 sintilimab(신틸리맙) 병용 치료 후 원발암의 병리학적 완전 반응(pCR)을 달성했습니다.
+- 9주기 치료 후 수술을 진행하여 원발암 pCR 및 R0 절제(ypT0N0M1)를 확인했습니다.
+- 단일 환자 대상의 1차 치료 증례이므로 신틸리맙 추가에 따른 명확한 이점은 향후 대규모 연구를 통한 검증이 필요합니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43200941/) · [DOI](https://doi.org/10.3389/fonc.2026.1952157) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13873584/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43200941)</small>
 
 ---
 <a id="doi-10.21203-rs.3.rs-11642295-v1"></a>

@@ -1,0 +1,58 @@
+{
+ "abstract": "Objective: To develop and validate a prediction model based on contrast-enhanced CT radiomics for the deserted stromal subtype in patients with pancreatic ductal adenocarcinoma (PDAC). Methods: Patients who underwent surgical resection and had pathologically confirmed PDAC between January 2015 and December 2021 at Xiangya Hospital, Central South University (Center 1), Henan Cancer Hospital (Center 2), the Second Affiliated Hospital of Soochow University (Center 3), and Northern Jiangsu People's Hospital (Center 4) were retrospectively included. By simple randomization, patients from Centers 1-3 were randomly divided into a training set (n=246) and an internal test set (n=106) at a ratio of 7∶3. A radiomics model for predicting the deserted stromal subtype was developed using portal venous phase CT images with logistic regression combined with five-fold cross-validation. Its generalizability was evaluated in an external test set comprising 132 patients from Center 4. Model performance was assessed using the area under the receiver operating characteristic curve (AUC), and calibration was evaluated using calibration curves. Multivariable Cox proportional hazards regression was used to assess the association between the model-predicted stromal subtype and survival outcomes. Results: A total of 484 patients (median age 64 years, interquartile range 56-70 years; 279 men) were included. Histopathological assessment identified the deserted stromal subtype in 101 (41.1%), 44 (41.5%), and 40 (30.3%) patients in the training, internal test, and external test sets, respectively. The AUC of the deserted stromal subtype prediction model in the training set, internal test set, and external test set were 0.75 (95%CI: 0.69-0.82), 0.77 (95%CI: 0.68-0.86), and 0.73 (95%CI: 0.64-0.83), respectively. The corresponding sensitivities were 70.30%, 84.09%, and 52.50%, and the specificities were 73.79%, 66.13%, and 85.87%, respectively. Calibration curves showed good consistency between predicted and observed probabilities across all datasets. In the multivariate Cox regression, the stromal subtype predicted by the model was an independent prognostic predictor for DFS (HR=0.62, 95%CI: 0.47-0.83) and OS (HR=0.56, 95%CI: 0.40-0.77). Conclusions: A radiomics model for predicting stromal subtypes in patients with PDAC was developed and validated. Patients classified by the model as having the deserted stromal subtype had better prognosis.",
+ "authors": [
+  "Cao BY",
+  "Zhao B",
+  "Chang D",
+  "Xiao ZX",
+  "Li YM",
+  "Duan YW",
+  "Ye J",
+  "Long XY"
+ ],
+ "categories": [
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-18",
+ "history": [
+  {
+   "date": "2026-12-18",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43199222",
+ "importance": 0.75,
+ "key_points_ko": [],
+ "last_updated": "2026-12-18",
+ "links": {
+  "doi": "10.3760/cma.j.cn112137-20260425-01127",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43199222"
+ },
+ "pub_types": [
+  "English Abstract",
+  "Journal Article"
+ ],
+ "published_at": "2026-12-15",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Zhonghua Yi Xue Za Zhi",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43199222/"
+ },
+ "summary_ko": "Objective: To develop and validate a prediction model based on contrast-enhanced CT radiomics for the deserted stromal subtype in patients with pancreatic ductal adenocarcinoma (PDAC). Methods: Patients who underwent surgical resection and had pathologically confirmed PDAC between January 2015 and December 2021 at Xiangya Hospital, Central South University (Center 1), Henan Cancer Hospital (Center 2), the Second Affiliated Hospital of Soochow University (Center 3), and Northern Jiangsu People's …",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "[Construction and validation of a prediction model for stromal subtypes in pancreatic ductal adenocarcinoma patients based on contrast-enhanced CT radiomics]",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

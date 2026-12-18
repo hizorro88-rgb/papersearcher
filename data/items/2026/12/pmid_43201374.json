@@ -1,0 +1,54 @@
+{
+ "abstract": "BACKGROUND: Stem-like tumor-cell states are associated with metastatic progression in pancreatic ductal adenocarcinoma (PDAC), but their heterogeneity, prognostic relevance, and transcriptional regulation in liver metastases remain incompletely defined.\nMETHODS: Single-cell RNA sequencing data from 18 primary PDAC and nine liver metastasis samples were analysed using copy-number inference, stemness scoring and pathway analysis. A machine learning-derived stemness signature (MLSS) was developed in The Cancer Genome Atlas pancreatic adenocarcinoma cohort and evaluated retrospectively in four Gene Expression Omnibus datasets. BHLHE40 function was investigated using cell-based assays and an experimental hepatic colonization model. SNAI1 regulation and functional mediation were examined using RNA sequencing, chromatin immunoprecipitation-PCR, promoter-reporter assays with binding-site mutations, and reciprocal loss-of-function and rescue experiments.\nRESULTS: Malignant epithelial cluster 2 constituted a larger fraction of pooled tumour cells in liver metastases than in primary tumours (20.3% versus 15.0%) and exhibited higher stemness- and epithelial-mesenchymal transition-associated scores. High MLSS was associated with poorer survival and differences in immune-related expression and metabolic programs. BHLHE40 positively regulated stemness-associated marker expression and promoted invasion and migration without detectably affecting proliferation. BHLHE40 knockdown reduced hepatic metastatic burden in vivo. Mechanistically, BHLHE40 activated SNAI1 transcription through two promoter regulatory elements. SNAI1 depletion abolished BHLHE40-induced increases in invasion and migration, whereas SNAI1 re-expression restored these phenotypes in BHLHE40-depleted cells.\nCONCLUSION: This study links a liver-metastasis-associated stemness transcriptional state to an exploratory prognostic signature and supports a BHLHE40-SNAI1 transcriptional axis that promotes PDAC cell invasion and migration.",
+ "authors": [
+  "Zhang J",
+  "Shi T",
+  "Li C",
+  "Du Y",
+  "Mao F"
+ ],
+ "categories": [
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-18",
+ "history": [
+  {
+   "date": "2026-12-18",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43201374",
+ "importance": 0.72,
+ "key_points_ko": [],
+ "last_updated": "2026-12-18",
+ "links": {
+  "doi": "10.3389/fcell.2026.1995688",
+  "nct": [],
+  "pmcid": "PMC13874293",
+  "pmid": "43201374"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-02",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Cell Dev Biol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43201374/"
+ },
+ "summary_ko": "BACKGROUND: Stem-like tumor-cell states are associated with metastatic progression in pancreatic ductal adenocarcinoma (PDAC), but their heterogeneity, prognostic relevance, and transcriptional regulation in liver metastases remain incompletely defined. METHODS: Single-cell RNA sequencing data from 18 primary PDAC and nine liver metastasis samples were analysed using copy-number inference, stemness scoring and pathway analysis.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Integrated single-cell and machine-learning analyses identify a metastasis-associated stemness program and a candidate BHLHE40-SNAI1 regulatory connection in pancreatic ductal adenocarcinoma",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

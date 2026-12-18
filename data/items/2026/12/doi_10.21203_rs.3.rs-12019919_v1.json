@@ -1,0 +1,53 @@
+{
+ "abstract": "<title>Abstract</title>  <p>Background: Pancreatic ductal adenocarcinoma (PDAC) is characterized by treatment resistance and an immunosuppressive tumor microenvironment (TME). We previously proposed a triple natural killer (NK) biomarker framework integrating tumor-intrinsic, TME-associated, and NK-cell-related biomarkers. This exploratory pilot study investigated the feasibility of experimentally applying this framework in metastatic PDAC. <h4>Methods:</h4> Five candidate genes (SMO, FASLG, IFNG, NCAM1, and NCR1) were evaluated using reverse-transcription quantitative polymerase chain reaction (RT-qPCR) in archived formalin-fixed paraffin-embedded liver-metastatic PDAC specimens from four eligible patients, comprising three long-term survivors (LTS) and one short-term survivor (STS). CD56 immunohistochemistry (IHC) was performed to provide histological context for transcript-level findings. Analyses were descriptive and included a sensitivity analysis addressing a discordant reference-gene technical replicate. <h4>Results:</h4> SMO and IFNG expression remained higher in all three LTS samples relative to the STS reference following sensitivity analysis. FASLG expression was higher in all three LTS samples in the primary analysis, although this pattern was not robust to sensitivity analysis. NCR1 expression was heterogeneous. NCAM1 transcripts were detected despite the absence of clear CD56-positive lymphocytic infiltration, and CD56-positive cells displayed morphology consistent with epithelial cells. <h4>Conclusions:</h4> This exploratory pilot study supports the technical feasibility of applying an integrated tumor–TME–NK biomarker framework in metastatic PDAC and highlights the limitations of interpreting bulk gene-expression data without cellular localization. These preliminary findings are hypothesis-generating and warrant validation in larger independent cohorts using spatially and cell-type-resolved approaches.</p>",
+ "authors": [
+  "Fanijavadi S",
+  "Lindebjerg J."
+ ],
+ "categories": [
+  "diagnosis",
+  "treatment",
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-18",
+ "history": [
+  {
+   "date": "2026-12-18",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.21203/rs.3.rs-12019919/v1",
+ "importance": 0.63,
+ "key_points_ko": [],
+ "last_updated": "2026-12-18",
+ "links": {
+  "doi": "10.21203/rs.3.rs-12019919/v1",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-15",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Research Square",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1393110"
+ },
+ "summary_ko": "<title>Abstract</title>  <p>Background: Pancreatic ductal adenocarcinoma (PDAC) is characterized by treatment resistance and an immunosuppressive tumor microenvironment (TME). We previously proposed a triple natural killer (NK) biomarker framework integrating tumor-intrinsic, TME-associated, and NK-cell-related biomarkers.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "First Experimental Evaluation of the Triple NK Biomarker Framework in Metastatic Pancreatic Ductal Adenocarcinoma: An Exploratory Pilot Study",
+ "title_ko": null,
+ "trial": null,
+ "type": "preprint"
+}

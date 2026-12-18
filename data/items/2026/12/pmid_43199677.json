@@ -1,0 +1,60 @@
+{
+ "abstract": "BACKGROUND: We herein report the case of a patient with pancreatic ductal adenocarcinoma who presented a rare molecular event characterized by concurrent somatic KRAS and BRAF mutations.\nCASE REPORT: A 65-year-old Moroccan male chronic smoker was diagnosed with stage II moderately differentiated ductal adenocarcinoma of the pancreas, harboring concurrent KRAS (G12V) and BRAF (V600E) mutations confirmed by Real-Time PCR. Despite receiving no adjuvant chemotherapy after curative-intent surgery, the patient achieved an overall survival of 34 months.\nCONCLUSION: The concurrent detection of KRAS G12V and BRAF V600E mutations in this PDAC case highlights the molecular complexity of the disease and challenges the assumption that activating alterations within the MAPK pathway are invariably mutually exclusive. This case highlights the potential value of broader molecular testing to better characterize pancreatic adenocarcinoma, and identify genetic alterations with potential therapeutic relevance.",
+ "authors": [
+  "El Agy F",
+  "Toughrai I",
+  "Mouaqit O",
+  "Benbrahim Z",
+  "Chbani L"
+ ],
+ "categories": [
+  "treatment",
+  "basic",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "case",
+ "first_seen": "2026-12-18",
+ "history": [
+  {
+   "date": "2026-12-18",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43199677",
+ "importance": 0.61,
+ "key_points_ko": [
+  "65세 2기 췌관선암 환자에서 KRAS G12V 변이와 BRAF V600E 변이가 동시에 발견되었습니다.",
+  "수술 후 보조 항암치료 없이 34개월의 전체 생존기간을 달성했습니다.",
+  "MAPK 경로 내 유전자 변이가 서로 배타적이라는 기존 개념과 달리 광범위한 분자 검사의 필요성을 시사합니다."
+ ],
+ "last_updated": "2026-12-18",
+ "links": {
+  "doi": "10.1007/s12029-026-01654-0",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43199677"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-16",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Gastrointest Cancer",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43199677/"
+ },
+ "summary_ko": "본 연구는 췌관선암(PDAC) 환자에서 KRAS 변이와 BRAF 변이가 동시에 발견된 희귀 증례를 보고합니다. 65세 2기 췌장암 환자에서 실시간 중합효소연쇄반응(Real-Time PCR) 검사를 통해 KRAS(G12V) 및 BRAF(V600E) 변이가 함께 확인되었습니다. 환자는 근치적 수술 후 보조 항암치료를 받지 않았음에도 34개월의 전체 생존기간(OS)을 보였습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Concurrent KRAS G12V and BRAF V600E Mutations in Pancreatic Ductal Adenocarcinoma: A Rare Molecular Profile",
+ "title_ko": "췌관선암종에서 KRAS G12V 및 BRAF V600E 변이의 동시 발견: 희귀한 분자 프로필",
+ "trial": null,
+ "type": "paper"
+}

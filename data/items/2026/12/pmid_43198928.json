@@ -1,0 +1,60 @@
+{
+ "abstract": null,
+ "authors": [
+  "Fukuba N",
+  "Ando E",
+  "Ohmachi T",
+  "Kodama Y",
+  "Onoe M",
+  "Shibagaki K",
+  "Ishihara S"
+ ],
+ "categories": [
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "case",
+ "first_seen": "2026-12-18",
+ "history": [
+  {
+   "date": "2026-12-18",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43198928",
+ "importance": 0.64,
+ "key_points_ko": [
+  "수술 후 잔여 췌장에 발생한 경계가 불분명한 췌장암의 조직 진단 방법을 다루었습니다.",
+  "조영증강 내시경 초음파(EUS)를 활용하여 목표 병변의 조직 채취를 시행했습니다.",
+  "상세한 환자 수, 진단 성공률 및 합병증 등의 수치는 초록에 명시되지 않았습니다."
+ ],
+ "last_updated": "2026-12-18",
+ "links": {
+  "doi": "10.1055/a-3016-6581",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43198928"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-16",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Endoscopy",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43198928/"
+ },
+ "summary_ko": "본 논문은 췌장 절제술 후 남아 있는 잔여 췌장에 발생하여 일반 검사상 경계가 불분명한 췌장암 병변을 조영증강 내시경 초음파(EUS) 유도하에 조직을 채취한 사례 또는 기법을 다룹니다. 구체적인 환자 수, 연구 디자인 및 세부 결과는 초록에 명시되지 않았습니다. 조영증강 기술을 활용해 잔여 췌장 내 의심 병변의 시각화와 정확한 조직 진단을 시도했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Contrast-enhanced endoscopic ultrasound-guided sampling of poorly delineated pancreatic cancer in the remnant pancreas",
+ "title_ko": "잔여 췌장에 발생한 경계가 불분명한 췌장암의 조영증강 내시경 초음파 유도하 조직 채취",
+ "trial": null,
+ "type": "paper"
+}

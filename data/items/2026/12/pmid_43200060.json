@@ -1,0 +1,59 @@
+{
+ "abstract": "BACKGROUND: Mesothelin (MSLN)-targeted chimeric antigen receptor T-cell (CAR-T) therapy is a promising strategy for pancreatic ductal adenocarcinoma (PDAC), but its efficacy is limited by insufficient persistence, progressive exhaustion, and metabolic dysfunction within the tumor microenvironment. We investigated whether CAR-T-cell-derived Fc-fused IL-2(C125S) could enhance the functional persistence, metabolic fitness, and antitumor activity of MSLN-targeted CAR-T cells.\nMETHODS: Second-generation MSLN CAR-T cells were engineered to secrete an IgG1 Fc-fused IL-2(C125S) variant (MSLN-IL2m CAR-T cells). CAR-T cells generated from five independent healthy donors were evaluated using PDAC cell lines with different levels of MSLN expression, serial antigen-stimulation assays, suppressive-stress models, phenotypic and functional analyses, and metabolic-flux assays. The contribution of IL-2Rα-STAT5 signaling was assessed using pharmacological STAT5 inhibition and IL-2Rα blockade. Antitumor efficacy and tolerability were further evaluated in an AsPC-1 xenograft model.\nRESULTS: MSLN-IL2m CAR-T cells showed enhanced expansion and STAT5 activation while maintaining comparable CAR expression and viability. Compared with conventional MSLN CAR-T cells, they exhibited stronger antigen-dependent cytotoxicity, proliferation, cytokine production, and functional persistence during repeated antigen stimulation, together with reduced expression of exhaustion-associated markers and preservation of memory-associated phenotypes. Under PDAC-associated suppressive conditions, MSLN-IL2m CAR-T cells maintained greater mitochondrial membrane potential, spare respiratory capacity, ATP production, and expression of PPARGC1A and CPT1A, while displaying a lower mitochondrial superoxide-associated signal. STAT5 inhibition or IL-2Rα blockade partially attenuated these functional, phenotypic, and metabolic advantages, supporting an important but non-exclusive contribution of IL-2Rα-STAT5 signaling. In vivo, MSLN-IL2m CAR-T cells showed greater intratumoral accumulation, improved tumor control, reduced bioluminescent tumor burden, and prolonged survival compared with conventional MSLN CAR-T cells, without major abnormalities in the evaluated hepatic, renal, hematologic, or body-weight parameters.\nCONCLUSIONS: CAR-encoded Fc-fused IL-2(C125S) enhanced the persistence, metabolic fitness, and antitumor activity of MSLN-targeted CAR-T cells in preclinical PDAC models. These findings provide proof-of-concept support for localized cytokine delivery as a strategy to improve CAR-T-cell efficacy in solid tumors, while further validation in clinically relevant models and comprehensive safety assessment are required.",
+ "authors": [
+  "Quan H",
+  "Yao J",
+  "Zhang Y",
+  "Zhan F",
+  "Wang Y"
+ ],
+ "categories": [
+  "basic",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-18",
+ "history": [
+  {
+   "date": "2026-12-18",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43200060",
+ "importance": 0.44,
+ "key_points_ko": [
+  "Fc 융합 IL-2(C125S)를 분비하는 CAR-T 세포는 반복적인 항원 자극에서도 T세포 소진 표지의 발현이 적고 기억 T세포 특성을 유지했습니다.",
+  "미토콘드리아 막 전위, 호흡 예비 능력, ATP 생산을 증대시켜 췌장암 미세환경에서의 대사적 적응도를 개선했습니다.",
+  "AsPC-1 췌장암 종양 마우스 모델에서 주요 간·신장·혈액독성 없이 종양 축소 및 생존 기간 연장 효과를 보였습니다."
+ ],
+ "last_updated": "2026-12-18",
+ "links": {
+  "doi": "10.1186/s12967-026-09016-x",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43200060"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-09-28",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Transl Med",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43200060/"
+ },
+ "summary_ko": "본 연구는 췌장관선암(PDAC) 치료를 위해 메소스텔린(MSLN) 표적 키메라 항원 수용체 T세포(CAR-T) 세포가 Fc 융합 IL-2(C125S) 변이체를 분비하도록 공학적으로 설계한 전임상 연구입니다. 세포 및 마우스 모델 실험 결과, MSLN-IL2m CAR-T 세포는 종양 억제 환경에서도 대사 기능과 항암 활성을 유지했습니다. 이식 모델 마우스 실험에서 기존 CAR-T 세포 대비 우수한 종양 제어 능력과 생존 기간 연장을 나타냈습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Fc-fused IL-2(C125S) improves MSLN-targeted CAR-T cell persistence, metabolic fitness, and antitumor activity",
+ "title_ko": "Fc 융합 IL-2(C125S)를 통한 메소스텔린(MSLN) 표적 CAR-T 세포의 지속성, 대사 적응도 및 항암 효과 향상",
+ "trial": null,
+ "type": "paper"
+}

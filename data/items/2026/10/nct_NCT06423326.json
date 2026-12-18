@@ -26,7 +26,7 @@
   "치료는 28일 주기로 1일 차와 15일에 nab-paclitaxel, cisplatin, gemcitabine을 정맥 투여하는 방식으로 최대 4사이클 진행됩니다.",
   "연구의 1차 목적은 해당 수술 전 치료법(GCN)의 임상 반응률을 확인하는 것입니다."
  ],
- "last_updated": "2026-12-17",
+ "last_updated": "2026-12-18",
  "links": {
   "doi": null,
   "nct": [
@@ -49,8 +49,8 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT06423326"
  },
- "summary_ko": "이 2상 임상시험은 수술이 가능한(resectable) 또는 경계성 수술 가능한(borderline resectable) 췌장암 환자 36명을 대상으로 수술 전(neoadjuvant) 2주 간격의 gemcitabine(젬시타빈), cisplatin(시스플라틴), nab-paclitaxel(냅-파클리탁셀) 병용 치료의 효과를 평가합니다. 주요 목표는 임상 반응률을 확인하는 것이며, 부수적으로 종양 내 림프구 침윤 증가가 항종양 면역 반응에 미치는 영향을 평가합니다. 환자들은 최대 4주 주기로 최대 4사이클 동안 치료를 받으며, 질병 진행이나 허용 불가능한 독성이 없는 경우 수술적 절제를 받습니다.",
- "summary_source": "llm",
+ "summary_ko": "This phase II trial tests how well gemcitabine, cisplatin and nab-paclitaxel given before surgery (neoadjuvant) works in treating patients with pancreatic cancer that can be removed by surgery (resectable) or that is borderline resectable. The standard treatment for resectable and borderline resectable pancreatic cancer is a combination of surgery and chemotherapy.",
+ "summary_source": "excerpt",
  "tags": [],
  "title": "Gemcitabine, Cisplatin and Nab-Paclitaxel as Neoadjuvant Treatment for Patients With Resectable or Borderline Resectable Pancreatic Cancer",
  "title_ko": "수술 가능 또는 경계성 수술 가능 췌장암 환자를 위한 수술 전 젬시타빈, 시스플라틴, 냅-파클리탁셀 치료",
@@ -92,23 +92,22 @@
    "biomarkers_excluded": [],
    "biomarkers_required": [],
    "ecog_max": 1,
-   "key_exclusions_ko": [
-    "2등급 이상의 말초 신경병증",
-    "조절되지 않는 심각한 내과적 질환",
-    "임신 또는 수유 중인 경우",
-    "지난 5년 이내 다른 암 병력"
-   ],
-   "max_prior_lines": 0,
+   "key_exclusions_ko": [],
+   "max_prior_lines": null,
    "measurable_required": null,
-   "min_prior_lines": 0,
-   "notes_ko": "이전 치료를 받지 않은 수술 가능 또는 경계성 수술 가능한 췌장암 환자",
+   "min_prior_lines": null,
+   "notes_ko": "",
    "prior_excluded": [],
-   "prior_required": [],
-   "setting": [
-    "locally_advanced",
-    "resectable"
+   "prior_required": [
+    "gemcitabine",
+    "platinum",
+    "taxane"
    ],
-   "source": "llm"
+   "setting": [
+    "resectable",
+    "neoadjuvant"
+   ],
+   "source": "rules"
   },
   "max_age": null,
   "min_age": "18 Years",

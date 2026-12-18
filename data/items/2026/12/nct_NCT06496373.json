@@ -21,10 +21,10 @@
  "importance": 0.81,
  "key_points_ko": [
   "대상 환자: 수술 후 항암화학요법을 견디지 못하는 췌장암 환자 16명",
-  "평가 항목: 안전성, 내독성, T세포 활성화 수준, 무재발 생존기간(RFS), 전체 생존기간(OS)",
-  "중재 방법: 고정된 신항원 종양 백신, 개인 맞춤형 신항원 종양 백신, PD-1 억제제"
+  "평가 중재: 개인 맞춤형 mRNA 종양 백신 및 고정 신생항원 종양 백신과 PD-1 억제제 병용",
+  "주요 평가 목표: 안전성, 내인성, T세포 활성화 수준, 무재발 생존기간(RFS), 전체 생존기간(OS)"
  ],
- "last_updated": "2026-12-17",
+ "last_updated": "2026-12-18",
  "links": {
   "doi": null,
   "nct": [
@@ -47,7 +47,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT06496373"
  },
- "summary_ko": "이 연구는 근치적 췌장암 수술 후 항암화학요법을 견디지 못하는 환자들을 대상으로, 종자 신항원(neoantigen)을 코딩하는 XP-004 개인 맞춤형 mRNA 백신과 PD-1 억제제(PD-1 inhibitor) 병용 요법의 안전성과 내독성을 평가합니다. 2차 목적으로는 XP-004가 유도하는 항원 특이적 CD4+/CD8+ T세포 활성화 수준, 무재발 생존기간(RFS), 전체 생존기간(OS)을 통한 예비 유효성을 평가합니다. 목표 환자 수는 16명이며, 루이진 병원(Ruijin Hospital)에서 진행합니다.",
+ "summary_ko": "이 연구는 근치적 췌장암 절제술 후 항암화학요법을 견디지 못하는 환자들을 대상으로 개인 맞춤형 mRNA 백신(XP-004)과 PD-1 억제제(PD-1 inhibitor) 병용 요법의 안전성과 내인성을 평가합니다. 16명의 환자를 목표로 하며, 2차 목적으로는 항원 특이적 T 세포 활성화 수준, 무재발 생존기간(RFS), 전체 생존기간(OS)을 평가합니다. 초록에 명시된 구체적인 생존기간 수치는 아직 없습니다.",
  "summary_source": "llm",
  "tags": [
   "Personalized",
@@ -56,14 +56,14 @@
   "Postoperative adjuvant therapy"
  ],
  "title": "Clinical Study of mRNA Vaccine Combined With PD-1 Inhibitor as Adjuvant Therapy for Postoperative Pancreatic Cancer",
- "title_ko": "수술 후 췌장암 환자를 위한 보조 치료로서 mRNA 백신과 PD-1 억제제 병용에 대한 임상 연구",
+ "title_ko": "수술 후 췌장암 환자에서 보조치료로서 PD-1 억제제와 결합된 mRNA 백신의 임상 연구",
  "trial": {
   "conditions": [
    "Pancreatic Cancer Resectable",
    "Chemotherapy-intolerant"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n- 18세 이상이며 자발적으로 서면 동의서를 작성한 환자\n- 병리학적으로 췌장 악성 종양이 확인되었고, 근치적 수술을 받은 지 1~3개월이 지난 환자\n- 유전자 시퀀싱 결과 HLA 관련 유전자 및 염색체 부위에서 복제 수 변이(CNV)나 이형접합성 소실(LOH)이 없는 환자\n- WES 및 RNA-seq 분석을 통해 KRAS 또는 TP53 변이 유래를 포함하여 환자의 HLA 유형으로 제시될 수 있는 유효한 신항원이 적어도 하나 확인된 환자\n- 연구자의 평가에 따라 ECOG 수행능력 점수 ≥ 2점 등으로 항암화학요법을 견디지 못하는 환자\n\n제외 기준:\n- 첫 투여 전 4주 이내에 항암화학요법, 항종양 적응증이 있는 한방 치료, 또는 충돌한다고 판단되는 기타 항종양 치료를 받은 적이 있는 환자\n- 간질성 폐질환(ILD) 또는 폐섬유증 병력이 있는 환자\n- 백신, PD-1 억제제 성분 등에 대한 중증 약물 알레르기 병력이나 면역결핍 질환(HIV 양성 등)이 있는 환자\n- 연구자가 임상시험 참여에 부적합하다고 판단하는 기타 사유가 있는 환자",
+  "eligibility_ko": "선정 기준:\n- 만 18세 이상이며 자발적으로 서면 동의를 완료한 환자\n- 병리학적으로 췌장 악성 종양으로 확진되고 1~3개월 전에 근치적 수술을 받은 환자\n- 유전자 서열 분석을 통해 HLA 관련 유전자 및 염색체 부위에서 복제 수 변이(CNV)나 이형접합성 소실(LOH)이 발견되지 않은 환자\n- KRAS 또는 TP53 변이를 포함하여 HLA 유형에 의해 제시되는 적어도 하나의 신생항원이 확인된 환자\n- 연구자의 평가에 따라 ECOG 점수 2점 이상 등으로 항암화학요법을 견디지 못하는 환자\n\n제외 기준:\n- 첫 투여 전 4주 이내에 항암화학요법, 항암 한방치료, 또는 상충되는 기타 항암 치료를 받은 병력이 있는 환자\n- 간질성 폐질환(ILD) 또는 폐섬유화증 병력이 있는 환자\n- 심각한 약물 알레르기, 면역결핍증(HIV 양성 등)을 포함한 기타 심각하거나 조절되지 않는 질환이 있는 환자",
   "eligibility_text": "Inclusion Criteria:\n\n1. Subjects voluntarily signed written informed consent files,Able to comply with the study protocol, in the investigator's judgment\n2. Subjects must be \\>/= 18 years of age at time of informed consent, regardless of gender\n3. Patients who have been confirmed by pathology to have pancreatic malignant tumors and have undergone radical surgery for pancreatic malignant tumors for 1-3 months\n4. No copy number variations (CNVs) or loss of heterozygosity (Loss-of heterozygosity, LOH) were found in HLA-related genes and chromosomal regions by gene sequencing\n5. Histologically confirmed pancreatic cancer samples underwent WES and RNA-seq analyses. Bioinformatics prediction identified at least one neoantigen effectively presented by the patient's HLA type, including those derived from KRAS or TP53 mutations.\n6. According to the investigator's assessment, the patient is unable to tolerate chemotherapy, such as the score of the Eastern Cooperative Oncology Group (ECOG) Performance Scale ≥ 2 points\n\nExclusion Criteria:\n\n1. Has had chemotherapy, traditional Chinese medicine with antitumor indications, or other antitumor therapies deemed to conflict with the current treatment by the investigator within 4 weeks prior to the first administration of the study drug\n2. History of interstitial lung disease (ILD), pulmonary fibrosis\n3. Other serious and/or uncontrollable diseases, which may affect the subject's participation in this study, include but not limited to a) a history of severe drug allergy, or is known to be allergic to any tumor vaccine and PD-1 inhibitor formulation components or has had severe allergic reactions to other monoclonal antibodies in the past, b) A history of immunodeficiency, including HIV positive or other acquired or congenital immunodeficiency diseases\n4. Researchers believe that there are other reasons that are not suitable for participating in clinical trials",
   "enrollment": 16,
   "has_results": false,
@@ -79,19 +79,17 @@
   "locations_kr": [],
   "match": {
    "biomarkers_excluded": [],
-   "biomarkers_required": [
-    "other"
-   ],
+   "biomarkers_required": [],
    "ecog_max": 2,
    "key_exclusions_ko": [
-    "간질성 폐질환 또는 폐섬유증 병력",
-    "중증 약물 알레르기 또는 면역결핍 질환 병력",
-    "최근 4주 이내 항암 치료 경험"
+    "간질성 폐질환 또는 폐섬유화증 병력",
+    "심각한 약물 알레르기 또는 백신 성분 알레르기",
+    "HIV 양성 등 면역결핍증 병력"
    ],
-   "max_prior_lines": 0,
+   "max_prior_lines": null,
    "measurable_required": null,
-   "min_prior_lines": 0,
-   "notes_ko": "수술 후 항암화학요법을 견디지 못하는 췌장암 환자를 위한 맞춤형 mRNA 백신 및 PD-1 억제제 임상시험.",
+   "min_prior_lines": null,
+   "notes_ko": "수술 후 항암치료를 견디지 못하는 췌장암 환자를 위한 mRNA 백신 및 PD-1 억제제 임상시험",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [

@@ -1,0 +1,57 @@
+{
+ "abstract": "<h4>Background: </h4> Pancreatic ductal adenocarcinoma (PDAC) remains under-characterised in African populations, and integrated multi-omics data from African patients are scarce. We profiled archival formalin-fixed paraffin-embedded (FFPE) tissues from South African patients and integrated genomics, transcriptomics and proteomics profiles to characterise tumour biology. <h4>Methods:</h4> Matched tumour and normal FFPE tissues from 11 patients with PDAC of the pancreatic head underwent whole-exome sequencing, RNA sequencing and data-independent acquisition-parallel accumulation-serial fragmentation proteomics. Proteomic profiling was extended to 19 paired PDAC patients, including these 11. Three periampullary tumours were analysed as an exploratory comparison group. The three layers were integrated with Multi-Omics Factor Analysis (MOFA+) and compared with The Cancer Genome Atlas pancreatic adenocarcinoma (TCGA PAAD) cohort. <h4>Results:</h4> KRAS hotspot mutations were detected in 5 of 11 PDAC tumours, all of which were microsatellite stable, and two tumours showed intermediate microsatellite instability (MSI). Length-aware paired DESeq2 analysis identified 485 differentially expressed genes, and upregulated genes were enriched for extracellular matrix (ECM) organisation, ECM-receptor interaction and focal adhesion. Immune deconvolution showed nominally lower lymphoid and higher fibroblast-associated signals, but no feature remained significant after false discovery rate correction. In the 19-patient proteomics cohort, 97 proteins were dysregulated. Reactome enrichment of the complete significant protein lists identified FDR-significant ECM organisation, elastic fibre formation and collagen-related pathways among upregulated proteins, and immune and platelet pathways among downregulated proteins. MOFA+ resolved five latent factors and two exploratory patient groups that were sensitive to sample exclusion, and no loading-ranked candidate was shared by all three layers. In an exploratory comparison, five FDR-significant pathway terms derived from recurrently mutated genes were shared with TCGA-PAAD, all related to ECM, collagen and laminin biology. No KRAS hotspot variant was detected in the three periampullary tumours, which showed hypothesis-generating mucin-related expression terms. <h4>Conclusions:</h4> This exploratory multi-omics study of South African patients describes ECM-associated transcriptomic and proteomic changes and heterogeneous immune estimates in a small PDAC cohort. These results lay the groundwork for further ancestry-diverse research to confirm potential genetic characteristics and elucidate their clinical significance.",
+ "authors": [
+  "Dubazana S",
+  "Ngwenya S",
+  "Nangammbi N",
+  "Mpangase P",
+  "Elebo N",
+  "Naicker P",
+  "Cardeano J",
+  "Ojo D"
+ ],
+ "categories": [
+  "industry"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-18",
+ "history": [
+  {
+   "date": "2026-12-18",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.64898/2026.12.14.26370433",
+ "importance": 0.63,
+ "key_points_ko": [],
+ "last_updated": "2026-12-18",
+ "links": {
+  "doi": "10.64898/2026.12.14.26370433",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-16",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "medRxiv",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1395834"
+ },
+ "summary_ko": "<h4>Background: </h4> Pancreatic ductal adenocarcinoma (PDAC) remains under-characterised in African populations, and integrated multi-omics data from African patients are scarce. We profiled archival formalin-fixed paraffin-embedded (FFPE) tissues from South African patients and integrated genomics, transcriptomics and proteomics profiles to characterise tumour biology.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Multi-omics profiling of pancreatic cancer in South African patients",
+ "title_ko": null,
+ "trial": null,
+ "type": "preprint"
+}

@@ -1,0 +1,54 @@
+{
+ "abstract": "<h4>Background: </h4> Although pancreatic cancer accounts for a small proportion of cancer diagnoses in Brazil, it is responsible for one of the highest mortality rates among malignant neoplasms because of its aggressive nature and frequently delayed diagnosis. Pancreatic ductal adenocarcinoma, the most common subtype, has a low survival rate and a limited response to currently available therapies. <h4>Objective:</h4> To analyze temporal trends in pancreatic cancer in Brazil between 2013 and 2023. <h4>Methods:</h4> This quantitative epidemiological study was based on secondary data from DATASUS. The analysis included incidence by region, age group and sex, disease stage, treatment modality, and time to treatment initiation. Data were exported to GraphPad Prism for statistical analysis. <h4>Results:</h4> The results indicate a progressive increase in pancreatic cancer cases and deaths, revealing regional inequalities in access to and quality of cancer care. <h4>Conclusion:</h4> The study reinforces the need for public policies aimed at early detection, expansion of specialized care, and reduction of regional disparities in pancreatic cancer treatment.",
+ "authors": [
+  "Almeida Rabêlo ME",
+  "Rezende Porto G",
+  "Gomes Marques EV",
+  "Gomes Moreira LI",
+  "Vieira Moura ML."
+ ],
+ "categories": [
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-18",
+ "history": [
+  {
+   "date": "2026-12-18",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.20944/preprints202612.1540.v1",
+ "importance": 0.63,
+ "key_points_ko": [],
+ "last_updated": "2026-12-18",
+ "links": {
+  "doi": "10.20944/preprints202612.1540.v1",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-15",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Preprints.org",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1395040"
+ },
+ "summary_ko": "<h4>Background: </h4> Although pancreatic cancer accounts for a small proportion of cancer diagnoses in Brazil, it is responsible for one of the highest mortality rates among malignant neoplasms because of its aggressive nature and frequently delayed diagnosis. Pancreatic ductal adenocarcinoma, the most common subtype, has a low survival rate and a limited response to currently available therapies.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Temporal Trends in Pancreatic Cancer in Brazil: An Epidemiological Analysis (2013–2023)",
+ "title_ko": null,
+ "trial": null,
+ "type": "preprint"
+}

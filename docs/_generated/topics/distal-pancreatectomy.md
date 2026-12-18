@@ -25,7 +25,7 @@ search:
 | [국소 진행성 절제 불능 췌장암에서 선행화학요법 후 수술적 절제 결과를 평가하는 임상시험](../trials/NCT06132087.md) | 해당 없음 | 진행 중(모집 종료) | - |
 | [췌장 수술 전 사전 재활(Prehabilitation) 임상시험](../trials/NCT06069297.md) | 해당 없음 | 진행 중(모집 종료) | - |
 
-## 타임라인 (24)
+## 타임라인 (25)
 
 <a id="pmid-43147507"></a>
 #### [췌장 신경내분비종양을 모방하며 완만한 경과를 보인 SMARCB1 결핍 췌장 선암종: 내시경 초음파 하 조직 검사 시 진단적 고려사항](https://pubmed.ncbi.nlm.nih.gov/43147507/)
@@ -86,6 +86,22 @@ search:
 - 수술 후 사망률은 6.4%, R0 절제율(암세포가 남지 않게 절제된 비율)은 56%를 기록했습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43040170/) · [DOI](https://doi.org/10.1245/s10434-026-20910-y) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43040170)</small>
+
+---
+<a id="pmid-43202256"></a>
+#### [임신 중 광범위한 탈락막화 난소형 기질을 동반한 췌장의 점액성 낭성 종양: 증례 보고 및 문헌 고찰](https://pubmed.ncbi.nlm.nih.gov/43202256/)
+<small>Mucinous Cystic Neoplasm of the Pancreas With Extensive Decidualized Ovarian-Type Stroma During Pregnancy: A Case Report and Review of Literature</small>
+
+`논문` `증례` `수술` `치료 전반` `진단·조기발견` · 2026-11-16 · PubMed · Cureus · 중요도 0.54
+
+본 연구는 임신 중 크기가 급격히 커진 췌장의 점액성 낭성 종양(MCN) 산모의 치료 사례를 보고했습니다. 임신 전 9.2~10.6 cm였던 낭종이 임신 16주에 12.5 cm로 커져 임신 중기에 개복 원위부 췌장 절제술 및 비장 절제술을 시행했습니다. 병리 검사 결과 저등급 이형성을 동반한 점액성 낭성 종양 및 광범위한 탈락막화 난소형 기질로 확인되었습니다. 수술 후 합병증 없이 산모는 만삭에 건강한 아기를 출산했습니다.
+
+- 임신 전 9.2~10.6 cm 크기의 췌장 낭종이 임신 16주 검사에서 12.5 cm로 증가했습니다.
+- 임신 중기(second-trimester)에 개복 원위부 췌장 절제술 및 비장 절제술을 시행하여 14.0 cm 종양을 완전 절제했습니다.
+- 병리 검사상 저등급 이형성과 췌장 점액성 낭성 종양에서는 드문 광범위한 탈락막화 난소형 기질이 확인되었습니다.
+- 수술 후 경과가 양호하여 산모와 태아 모두 안전하게 만삭 출산에 성공했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43202256/) · [DOI](https://doi.org/10.7759/cureus.119771) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13877044/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43202256)</small>
 
 ---
 <a id="pmid-43047778"></a>
