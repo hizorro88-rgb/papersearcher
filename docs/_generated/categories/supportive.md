@@ -16,44 +16,75 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 323건 · 최근 30일 138건
+전체 325건 · 최근 30일 135건
 
 월별 보기: [2026-12](supportive/2026-12.md) · [2026-11](supportive/2026-11.md) · [2026-10](supportive/2026-10.md)
 
 ## 최근 30일
 
 <a id="nct-nct07949578"></a>
-#### [고위험군을 위한 DNA 메틸화 기반 다암종 조기 검사](https://clinicaltrials.gov/study/NCT07949578)
+#### [고위험군을 위한 DNA 메틸화 기반 다중 암 조기 검사](https://clinicaltrials.gov/study/NCT07949578)
 <small>DNA Methylation-Based Testing for High Risk Populations</small>
 
 `임상시험` `기타` `진단·조기발견` `지지요법·삶의질` · 2026-11-19 · ClinicalTrials.gov · University of Colorado, Denver · 중요도 0.79
 
 **NCT07949578** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07949578.md)
 
-이 연구는 암 발병 고위험군을 대상으로 다암종 조기 검사(MCED, multi-cancer early detection)인 Galleri 검사의 타당성을 평가합니다. 유전성 암 관련 유전자 변이 보유자(코호트 A)와 고위험 췌장낭종 환자(코호트 B)를 대상으로 합니다. 참여자들은 검사를 받고 불안감 및 표준 선별검사 순응도를 평가하기 위한 설문조사를 완료합니다. 연구의 목표 인원은 176명입니다.
+이 연구는 암 발병 고위험군을 대상으로 다중 암 조기 검사(MCED)의 타당성을 평가합니다. 유전성 암 관련 유전자 변이 보유자(코호트 A)와 고위험 췌장낭종(pancreatic cyst) 환자(코호트 B)를 대상으로 합니다. 참여자들은 검사를 받고 불안감 및 표준 선별검사 순응도를 평가하기 위한 설문지를 작성합니다.
 
-- 대상 질환은 유전적 암 소인 및 췌장낭종성 신생물(pancreatic cystic neoplasm)입니다.
-- 중재 방법은 Galleri 다암종 조기 검사(MCED)입니다.
-- 목표 등록 환자 수는 176명입니다.
+- 목표 연구 대상 인원은 총 176명입니다.
+- 40세 이상의 성인을 대상으로 합니다.
+- Galleri Multi-Cancer Early Detection(MCED) 검사를 중재로 사용합니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07949578) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07949578)</small>
 
 ---
 <a id="nct-nct07124611"></a>
-#### [췌장암 선행치료 중 감정적 안녕을 개선하기 위한 단기 심리적 중재 연구](https://clinicaltrials.gov/study/NCT07124611)
+#### [췌장암 수술 전 치료 기간 동안 정서적 안녕을 개선하기 위한 단기 심리 중재 연구](https://clinicaltrials.gov/study/NCT07124611)
 <small>A Brief Psychological Intervention to Improve Emotional Well-Being During Neoadjuvant Therapy for Pancreatic Cancer</small>
 
 `임상시험` `기타` `지지요법·삶의질` `치료 전반` `수술` · 2025-08-15 · ClinicalTrials.gov · Ohio State University Comprehensive Cancer Center · 중요도 0.74
 
 **NCT07124611** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07124611.md)
 
-이 임상시험은 다른 곳으로 전이되지 않은 국소 췌장암 환자를 대상으로 선행치료(neoadjuvant therapy) 기간 동안 정신사회적 종양학 중재(psychosocial oncology intervention)의 효과를 시험합니다. 환자들은 연구 기간 동안 4주 동안 주 1회 40분씩 원격 의료 세션을 통해 심리학자와 만나는 심리적 중재에 참여합니다. 또한 표준 신체 치료(physical therapy)와 영양 치료(nutritional therapy) 의뢰도 함께 받습니다. 주요 목적은 선행치료를 받는 췌장암 환자에게 정신사회적 중재를 도입하는 것의 타당성과 수용 가능성을 시험하고 삶의 질과 스트레스 및 불안에 미치는 예비 효능을 측정하는 것입니다.
+이 임상시험은 다른 부위로 전이되지 않은 국소 췌장암(localized pancreatic ductal adenocarcinoma) 환자들을 대상으로 수술 전 선행치료(neoadjuvant therapy) 기간 동안 정신사회적 종양학 중재(psychosocial oncology intervention)의 타당성과 수용성을 평가합니다. 참여자들은 원격 의료 세션을 통해 4주 동안 주 1회 40분씩 심리학자와 만나는 심리 중재를 받으며 표준 신체 치료 및 영양 치료 연계를 받습니다. 주요 목적은 삶의 질과 스트레스/불안에 미치는 예비적 효과를 측정하는 것입니다. 목표 인원은 25명이며 현재 환자를 모집 중입니다.
 
-- 목표 인원은 25명입니다.
-- 원격 의료 세션을 통해 주 1회 40분씩 총 4주간 심리적 중재를 진행합니다.
-- 선행치료(neoadjuvant therapy)를 앞둔 국소 췌장암(localized pancreatic ductal adenocarcinoma) 환자가 대상입니다.
+- 국소 췌장암 환자를 대상으로 수술 전 치료 기간 중 정신사회적 중재의 효과를 평가합니다.
+- 참여자들은 4주 동안 주 1회 40분씩 원격 화상 세션을 통한 심리 상담을 받습니다.
+- 표준 신체 치료 및 영양 치료 연계가 함께 제공됩니다.
+- 목표 환자 수는 25명입니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07124611) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07124611)</small>
+
+---
+<a id="pmid-43207678"></a>
+#### [수술 전 염증-면역-영양 지표와 췌관선암 수술 후 생물학적 R2 절제 간의 연관성: 단일 기관 후향적 탐색 연구](https://pubmed.ncbi.nlm.nih.gov/43207678/)
+<small>Preoperative inflammatory-immuno-nutritional index and its association with biological R2 resection after pancreatic ductal adenocarcinoma surgery: a single-center retrospective exploratory study</small>
+
+`논문` `관찰연구` `수술` `진단·조기발견` `지지요법·삶의질` · 2026-12-03 · PubMed · Front Oncol · 중요도 0.72
+
+췌관선암(PDAC) 수술 후 90일 이내에 조기 재발하는 '생물학적 R2 절제(BR2)'를 예측하기 위해 수술 전 염증-면역-영양 지표(PII)를 개발하고 평가한 연구입니다. 2013년부터 2025년까지 근치적 절제술을 받은 췌장암 환자 184명을 대상으로 후향적 분석을 진행했습니다. 분석 결과 184명 중 26명(14.1%)에서 생물학적 R2 절제가 발생했으며, PII와 나이, 종양 크기, ALT/AST 비율이 조기 재발의 독립적인 위험 인자로 확인되었습니다. 연구진이 구축한 예측 모델(노모그램)은 곡선하면적(AUC) 0.809의 성능을 나타내어 수술 전 고위험군을 선별하는 데 유용할 가능성을 보였습니다.
+
+- 근치적 절제술을 받은 췌관선암 환자 184명 중 14.1%(26명)가 수술 후 90일 이내에 재발하는 생물학적 R2 절제(BR2)를 겪었습니다.
+- 다변량 분석 결과 수술 전 염증-면역-영양 지표(PII, 교차비 1.534), 종양 크기(교차비 1.728), ALT/AST 비율(교차비 2.532), 나이(교차비 1.069)가 조기 재발의 독립적 위험 요인이었습니다.
+- 임상 변수와 PII를 결합한 예측 모델은 곡선하면적(AUC) 0.809로 양호한 예측력과 임상적 유용성을 확인했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43207678/) · [DOI](https://doi.org/10.3389/fonc.2026.2007707) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13877380/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43207678)</small>
+
+---
+<a id="pmid-43206572"></a>
+#### [췌장암 악액질은 PTHrP에 의한 지방 조직의 신규 지방합성 장애로 유발됩니다](https://pubmed.ncbi.nlm.nih.gov/43206572/)
+<small>Pancreatic cancer cachexia is mediated by PTHrP-driven disruption of adipose de novo lipogenesis</small>
+
+`논문` `전임상` `기초연구` `지지요법·삶의질` · 2026-12-16 · PubMed · Nat Cancer · 중요도 0.61
+
+췌장암 환자에서 흔하게 발생하는 악액질(cachexia)의 새로운 발생 기전을 밝힌 전임상 연구입니다. 연구진은 췌장암 세포에서 분비되는 부갑상선 호르몬 관련 단백질(PTHrP)이 지방세포의 신규 지방합성(DNL)을 억제하여 악액질을 유발함을 확인했습니다. 동물 모델 실험에서 PTHrP 신호를 차단하거나 항PTHrP 치료를 적용했을 때 악액질 체중 감소가 억제되고 생존 기간이 연장되었습니다. 이는 종양과 지방 조직 간의 대사 교류를 차단하는 치료법이 췌장암 악액질 억제에 효과적일 수 있음을 시사합니다.
+
+- 췌장관선암(PDAC) 환자 및 마우스 모델에서 종양 유래 PTHrP 수치 증가가 악액질 체중 감소와 직접 연관됨을 밝혔습니다.
+- PTHrP는 지방세포의 신규 지방합성(DNL)을 억제하여 지방 대사를 악액질 유발 방향으로 변형시킵니다.
+- 항PTHrP 치료 또는 DNL 복원 치료를 통해 PTHrP-PTH1R-DNL 신호축을 차단하면 악액질 억제 및 생존 기간 연장 효과가 관찰되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43206572/) · [DOI](https://doi.org/10.1038/s43018-026-01277-1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43206572)</small>
 
 ---
 <a id="pmid-43194781"></a>
@@ -2104,82 +2135,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - curcumin(an.)은 분자 도킹 분석에서 gefitinib보다 더 강한 EGFR 결합력을 보였습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43046161/) · [DOI](https://doi.org/10.1177/15578100261505563) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43046161)</small>
-
----
-<a id="pmid-43041262"></a>
-#### [1,641건의 췌담도 내시경초음파 유도하 세침흡인(EUS-FNA) 검체의 진단 스펙트럼 및 세포형태학적 특징: 5년 간의 후향적 연구](https://pubmed.ncbi.nlm.nih.gov/43041262/)
-<small>Diagnostic spectrum and cytomorphological features of 1,641 pancreatobiliary EUS-FNA specimens: a five-year retrospective study from a central cytopathology laboratory serving 14 hospitals</small>
-
-`논문` `관찰연구` `진단·조기발견` `지지요법·삶의질` `치료 전반` · 2026-11-02 · PubMed · Front Med (Lausanne) · 중요도 0.72
-
-이 연구는 14개 병원에서 수집된 1,641건의 췌담도 내시경초음파 유도하 세침흡인(EUS-FNA) 검체를 분석하여 실제 임상 진단 스펙트럼과 세포학적 범주의 분포를 확인했습니다. 연구 결과 전체 검체의 91.9%에서 임상적으로 유용한 정보가 확인되었으며, 비진단적 검체 비율은 8.1%였습니다. 가장 흔한 진단은 췌장암(pancreatic ductal adenocarcinoma)으로 17.7%를 차지했습니다.
-
-- 총 1,641건의 EUS-FNA 검체 중 진단 수율은 91.9%(1,508/1,641)였으며, 비진단적 검체는 8.1%(133/1,641)였습니다.
-- 가장 흔한 진단은 췌장암(pancreatic ductal adenocarcinoma)으로 291례(17.7%)였습니다.
-- 기타 주요 진단으로는 췌장 신경내분비 종양(pancreatic neuroendocrine neoplasms) 51례(3.1%), 가성낭종(pseudocysts) 79례(4.8%), 염증성 병변 149례(9.1%) 등이 포함되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43041262/) · [DOI](https://doi.org/10.3389/fmed.2026.1956324) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13770920/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43041262)</small>
-
----
-<a id="pmid-43041696"></a>
-#### [간담췌암의 조기 진단 및 차단: 내시경 영상, 액체 생검, 그리고 새롭게 부각되는 분자 생체표지자](https://pubmed.ncbi.nlm.nih.gov/43041696/)
-<small>Early detection and interception in hepato-pancreatic-biliary cancers: endoscopic imaging, liquid biopsy, and emerging molecular biomarkers</small>
-
-`논문` `종설` `진단·조기발견` `기초연구` `치료 전반` `지지요법·삶의질` · 2026-11-02 · PubMed · Front Oncol · 중요도 0.66
-
-이 논문은 간담췌암의 조기 진단 전략을 다룬 문헌 고찰(review)입니다. 고위험군, 전구 병변, 이용 가능한 검체 등을 바탕으로 내시경 영상, 조직 획득 방법, 순환 및 병변 유래 생체표지자(biomarker)를 검토했습니다. 췌장암의 경우 유전적·가족성 위험군을 대상으로 내시경 초음파(endoscopic ultrasonography)와 자기공명영상(MRI)이 상호 보완적으로 쓰이며, 액체 생검(liquid biopsy) 등은 조직병리학적 진단을 대체하기보다는 보완하는 역할을 합니다.
-
-- 간담췌암은 장기별로 고위험군과 전구 병변이 달라 서로 다른 조기 진단 전략이 필요합니다.
-- 췌장 감시(surveillance)에서는 내시경 초음파와 자기공명영상이 상호 보완적으로 사용됩니다.
-- 췌장 낭종(cyst)의 경우 낭종액 분석 등을 통해 관리를 정교화할 수 있으나 단독으로 고등급 이형성증을 확실히 판별하는 표지자는 아직 초록에 명시되지 않았습니다.
-- 액체 생검은 조직병리학적 진단을 대체하기보다는 보완하는 역할을 합니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43041696/) · [DOI](https://doi.org/10.3389/fonc.2026.1993861) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13771491/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43041696)</small>
-
----
-<a id="pmid-43038906"></a>
-#### [의사의 시각을 넘어: 다학제 및 이행과학 접근법을 통한 췌장선암 환자의 동시 치료 발전](https://pubmed.ncbi.nlm.nih.gov/43038906/)
-<small>Beyond physician perspectives: advancing simultaneous care in pancreatic adenocarcinoma through multidisciplinary and implementation science approaches</small>
-
-`논문` `종설` `치료 전반` `지지요법·삶의질` · 2026-11-16 · PubMed · J Nutr Health Aging · 중요도 0.62
-
-이 논문은 췌장선암(pancreatic adenocarcinoma) 환자를 위한 동시 치료(simultaneous care)를 발전시키기 위해 다학제적 및 이행과학적 접근법의 필요성을 다룹니다. 초록에 명시된 구체적인 임상 결과나 환자 수, 생존기간 수치는 없습니다. 의사의 관점을 넘어선 다학제적 접근의 중요성을 강조하고 있습니다. 세부적인 연구 결과는 초록에 명시되지 않았습니다.
-
-- 초록에 명시된 구체적인 환자 수나 생존기간 수치는 없습니다.
-- 췌장선암 환자를 위한 다학제 및 이행과학적 접근법의 필요성을 다룹니다.
-- 구체적인 임상시험 결과는 초록에 명시되지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43038906/) · [DOI](https://doi.org/10.1016/j.jnha.2026.101035) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43038906)</small>
-
----
-<a id="pmid-43040550"></a>
-#### [긴장성 담도기흉에 의한 비전형적 담도 폐쇄를 동반한 췌장관선암: 증례 보고](https://pubmed.ncbi.nlm.nih.gov/43040550/)
-<small>Pancreatic ductal adenocarcinoma with atypical biliary obstruction secondary to tension pneumobilia: a case report</small>
-
-`논문` `증례` `수술` `치료 전반` `지지요법·삶의질` `진단·조기발견` · 2026-11-02 · PubMed · J Med Case Rep · 중요도 0.59
-
-이 논문은 경계성 절제 가능한 췌장두부암을 진단받은 63세 여성 환자의 증례를 보고합니다. 환자는 내역상 적절한 담도 스텐트 삽입술(ERCP)을 받았음에도 불구하고, 스텐트 기능 장애나 담도 확장 없이 진행성 고빌리루빈혈증을 겪었습니다. 영상 검사를 통해 이는 갇힌 긴장성 담도기흉에 의한 기능적 폐쇄로 확인되었습니다. 경피적 담낭루술을 통한 배액으로 빌리루빈 수치가 정상화되었으며, 환자는 mFOLFIRINOX 항암 치료와 휘플 수술을 성공적으로 마친 후 암 없는 상태를 유지하고 있습니다.
-
-- 63세 여성 환자가 경계성 절제 가능한 췌장두부암 진단 후 담도 스텐트 삽입술을 시행받았습니다.
-- 담도 스텐트가 정상적임에도 불구하고 긴장성 담도기흉으로 인한 비전형적 담도 폐쇄가 발생했습니다.
-- 경피적 담낭루술을 통한 공기 배액으로 빌리루빈 수치가 정상화되었습니다.
-- 이후 mFOLFIRINOX 선행화학요법과 췌십이지장절제술(휘플 수술)을 완료하고 현재 암이 없는 상태입니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43040550/) · [DOI](https://doi.org/10.1186/s13256-026-06715-3) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13772258/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43040550)</small>
-
----
-<a id="pmid-43039502"></a>
-#### [간세포암 및 췌장담도 종양에서의 양전자방출단층촬영(PET)](https://pubmed.ncbi.nlm.nih.gov/43039502/)
-<small>Hepatocellular Carcinoma and Pancreaticobiliary Tumors</small>
-
-`논문` `종설` `진단·조기발견` `지지요법·삶의질` `수술` `치료 전반` · 2026-10-08 · PubMed · Magn Reson Imaging Clin N Am · 중요도 0.57
-
-이 문헌은 간담췌 종양 진단 및 평가에서 PET 영상의 역할과 과제를 다룬 리뷰 논문입니다. 다중시기 컴퓨터단층촬영(CT)과 자기공명영상(MRI)이 진단과 수술 가능성 평가의 주된 방법입니다. 18F-fluorodeoxyglucose(FDG) PET/CT는 생물학적 위험 평가, 숨은 전이 병기 설정, 선행치료 후 대사적 반응 평가 등에 보조적으로 사용됩니다. 섬유아세포 활성화 단백질 억제제(fibroblast activation protein inhibitor) PET/CT는 섬유성 종양에서 대조도를 높일 수 있습니다.
-
-- 다중시기 CT와 MR 영상이 진단, 국소 병기 설정, 수술 가능성 평가의 주요 양상입니다.
-- 18F-FDG PET/CT는 수술 가능한 췌관선암(pancreatic ductal adenocarcinoma)에서 숨은 전이 병기 설정 등에 보조적 역할을 합니다.
-- 섬유아세포 활성화 단백질 억제제 PET/CT는 섬유성 종양에서 종양과 배경 조직 간의 대조도를 개선할 수 있습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43039502/) · [DOI](https://doi.org/10.1016/j.mric.2026.09.003) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43039502)</small>
 
 ---

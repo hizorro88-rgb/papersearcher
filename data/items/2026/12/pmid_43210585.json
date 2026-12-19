@@ -1,0 +1,58 @@
+{
+ "abstract": "RATIONALE: Single-port robotic surgery represents an emerging minimally invasive technique with potential advantages in cosmetic outcomes and postoperative recovery. However, its application in complex upper abdominal procedures, particularly pancreatic surgery, remains uncommon. This report describes the use of the SHURUI single-port (SR-SP) robotic system for distal pancreatectomy with splenectomy combined with hepatic cyst fenestration and cholecystectomy in a severely obese patient.\nPATIENT CONCERNS: A 64-year-old woman with a body mass index of 37.2 kg/m2 was admitted with recurrent upper abdominal discomfort. Imaging revealed a 3.5-cm cystic lesion in the pancreatic tail, a 5-cm segment IV hepatic cyst, and gallstones.\nDIAGNOSES: The patient was diagnosed with a pancreatic tail cystic lesion, a segment IV hepatic cyst, and cholelithiasis with chronic cholecystitis.\nINTERVENTIONS: Single-port robotic distal pancreatectomy with splenectomy, hepatic cyst fenestration, and cholecystectomy was performed using the SR-SP robotic platform through a 3-cm periumbilical incision with one additional 10-mm assistant trocar. The procedure was completed without intraoperative complications.\nOUTCOMES: The patient had no major postoperative complications and was discharged on postoperative day 28. Histopathology confirmed a pancreatic serous cystadenoma with low-grade pancreatic intraepithelial neoplasia.\nLESSONS: This case illustrates the technical feasibility of performing complex multi-organ upper abdominal surgery using the SHURUI single-port robotic system in a severely obese patient, with a favorable short-term outcome. Further clinical experience is required to evaluate the safety and broader applicability of this approach in pancreatic surgery.",
+ "authors": [
+  "Wang Y",
+  "Liu W",
+  "Ma Y",
+  "Yang Y",
+  "Tian X"
+ ],
+ "categories": [
+  "surgery",
+  "diagnosis"
+ ],
+ "entities": [
+  "distal-pancreatectomy"
+ ],
+ "evidence": "case",
+ "first_seen": "2026-12-19",
+ "history": [
+  {
+   "date": "2026-12-19",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43210585",
+ "importance": 0.64,
+ "key_points_ko": [],
+ "last_updated": "2026-12-19",
+ "links": {
+  "doi": "10.1097/MD.0000000000051856",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43210585"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Case Reports"
+ ],
+ "published_at": "2026-12-18",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Medicine (Baltimore)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43210585/"
+ },
+ "summary_ko": "RATIONALE: Single-port robotic surgery represents an emerging minimally invasive technique with potential advantages in cosmetic outcomes and postoperative recovery. However, its application in complex upper abdominal procedures, particularly pancreatic surgery, remains uncommon.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "SHURUI single-port robotic distal pancreatectomy with splenectomy, concomitant hepatic cyst fenestration and cholecystectomy: A case report",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,62 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma harbors an immunosuppressive tumor microenvironment (TME) where neutrophil extracellular traps (NETs) form barriers that suppress T cell function. Here, we identified a novel strategy to enhance the anti-pancreatic cancer efficacy of Claudin18.2-targeted CAR-T therapy via inhibition of PAD4. The anticancer cytotoxicity of Claudin18.2 CAR-T cells was markedly suppressed by NETs, as manifested by reduced killing efficiency of pancreatic cancer cells, diminished cytokine secretion, and increased expression of T cell exhaustion markers. In contrast, the novel small-molecule PAD4 inhibitor HH9429 effectively blocked NET formation, increased the anticancer cytotoxicity of CAR-T cells, and attenuated NET-induced CAR-T cell exhaustion. In vivo experiments showed that HH9429 elevated the antitumor effects of CAR-T cells. Bulk RNA-seq analyses revealed that HH9429 treatment significantly downregulated the reactive oxygen species (ROS) and NET formation pathways in tumor tissues, indicating that HH9429 exerts its function by suppressing the ROS-NETs axis. We found a reduction in tumor-associated neutrophil infiltration and NET deposition and an alleviation of tumor-associated fibrosis, which may in turn promote CAR-T cell infiltration and expansion while alleviating their exhaustion. Moreover, the combination therapy attenuated serum IL-6 and TNF-α levels and alleviated lung injury induced by CAR-T cell infusion. In summary, the PAD4 inhibitor HH9429 enhances the antitumor efficacy of CLDN18.2 CAR-T cells by inhibiting NET formation and remodeling the TME, providing a novel combinatorial strategy and a foundation for the immunotherapy of CLDN18.2-positive pancreatic cancers.",
+ "authors": [
+  "Wang Y",
+  "Zhang S",
+  "Li P",
+  "Wang H",
+  "Zhao Y",
+  "Guo Z",
+  "Zhao D",
+  "Xia M"
+ ],
+ "categories": [
+  "basic",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-19",
+ "history": [
+  {
+   "date": "2026-12-19",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43205515",
+ "importance": 0.61,
+ "key_points_ko": [
+  "호중구 세포외 덫(NETs)은 Claudin18.2 CAR-T 세포의 암세포 살상 능력을 떨어뜨리고 T세포 소진을 유도했습니다.",
+  "신규 PAD4 억제제 HH9429는 활성산소(ROS) 및 NET 형성 경로를 억제하여 종양 내 CAR-T 침윤을 증가시키고 항종양 효과를 높였습니다.",
+  "HH9429 병용 투여는 혈청 내 IL-6 및 TNF-α 수치를 낮추고 CAR-T 세포 주입으로 유발된 폐 손상을 완화했습니다."
+ ],
+ "last_updated": "2026-12-19",
+ "links": {
+  "doi": "10.1016/j.bbadis.2026.168563",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43205515"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-17",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Biochim Biophys Acta Mol Basis Dis",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43205515/"
+ },
+ "summary_ko": "췌관선암의 면역억제 종양 미세환경에서 형성되는 호중구 세포외 덫(NETs)은 T세포 기능을 저하시킵니다. 본 전임상 연구에서는 PAD4 억제제 HH9429를 이용해 NET 형성을 차단함으로써 Claudin18.2 표적 CAR-T 세포의 항암 효과를 높이는 전략을 조사했습니다. 연구 결과, HH9429는 NET 형성과 섬유화를 줄여 종양 내 CAR-T 세포 침윤을 돕고 세포 소진을 완화하여 항종양 효과를 증대시켰습니다. 또한 CAR-T 세포 주입 시 발생하는 염증성 사이토카인 수치와 폐 손상을 완화하는 것으로 나타났습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "PAD4 inhibitor remodels the tumor microenvironment and enhances the efficacy of Claudin18.2 CAR-T cells against pancreatic cancer",
+ "title_ko": "PAD4 억제제를 통한 종양 미세환경 재구성 및 췌장암에 대한 Claudin18.2 CAR-T 세포 치료 효과 향상",
+ "trial": null,
+ "type": "paper"
+}

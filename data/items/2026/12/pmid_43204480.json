@@ -12,6 +12,8 @@
  ],
  "categories": [
   "treatment",
+  "basic",
+  "diagnosis",
   "drug"
  ],
  "entities": [],
@@ -26,7 +28,12 @@
  ],
  "id": "pmid:43204480",
  "importance": 0.77,
- "key_points_ko": [],
+ "key_points_ko": [
+  "조기 발병 췌장암(EO-PDAC) 환자의 중앙 전체 생존기간(OS)은 11개월로 평균 발병군(14개월)보다 짧았습니다(HR 1.29, p=0.030).",
+  "중앙 무진행 생존기간(PFS)은 조기 발병군이 6개월, 평균 발병군이 7개월이었습니다(HR 1.28, p=0.032).",
+  "질병 통제율(DCR)은 조기 발병군에서 70.0%로 평균 발병군(80.1%)보다 낮았습니다(p=0.038).",
+  "BRCA1 변이는 조기 발병 췌장암 환자군에서만 관찰되었습니다."
+ ],
  "last_updated": "2026-12-18",
  "links": {
   "doi": "10.1093/oncolo/oyag491",
@@ -48,11 +55,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43204480/"
  },
- "summary_ko": "BACKGROUND: Early-onset pancreatic ductal adenocarcinoma (EO-PDAC), defined as diagnosis at ≤ 50 years, remains poorly characterized. We aimed to compare clinical outcomes and molecular features between EO-PDAC and average-onset PDAC (AO-PDAC).",
- "summary_source": "excerpt",
+ "summary_ko": "50세 이하에 진단된 조기 발병 췌장관선암(EO-PDAC) 환자와 50세 초과 환자의 임상 경과 및 분자적 특징을 비교한 이탈리아 6개 기관의 후향적 연구입니다. 총 572명의 진행성 췌장암 환자 중 142명이 조기 발병 환자군에 해당했습니다. 더 젊은 나이임에도 불구하고 조기 발병 환자군은 전체 생존기간(OS)과 무진행 생존기간(PFS)이 평균 발병군에 비해 상대적으로 짧았습니다. 객관적 반응률(ORR)은 차이가 없었으나 질병 통제율(DCR)은 낮았으며, BRCA1 변이가 조기 발병군에서만 관찰되는 등 분자적 특성의 차이가 확인되었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "\"Clinical Outcomes and Molecular Features of Early-Onset Pancreatic Ductal Adenocarcinoma: Evidence for a Distinct Clinical Phenotype\"",
- "title_ko": null,
+ "title_ko": "조기 발병 췌장관선암의 임상적 결과 및 분자적 특징: 고유한 임상 표현형에 대한 증거",
  "trial": null,
  "type": "paper"
 }

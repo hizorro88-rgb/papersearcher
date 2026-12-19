@@ -29,7 +29,7 @@
   "수술 후 보조 항암치료 없이 34개월의 전체 생존기간을 달성했습니다.",
   "MAPK 경로 내 유전자 변이가 서로 배타적이라는 기존 개념과 달리 광범위한 분자 검사의 필요성을 시사합니다."
  ],
- "last_updated": "2026-12-18",
+ "last_updated": "2026-12-19",
  "links": {
   "doi": "10.1007/s12029-026-01654-0",
   "nct": [],
@@ -37,7 +37,8 @@
   "pmid": "43199677"
  },
  "pub_types": [
-  "Journal Article"
+  "Journal Article",
+  "Case Reports"
  ],
  "published_at": "2026-12-16",
  "relevance": 0.9,

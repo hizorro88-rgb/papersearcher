@@ -22,11 +22,12 @@
  "id": "nct:NCT06094140",
  "importance": 0.87,
  "key_points_ko": [
-  "수술 가능 또는 경계성 수술 가능 췌장선암 환자 20명을 대상으로 수술 전 mFOLFIRINOX와 durvalumab(더발루맙) 병용의 안전성을 평가했습니다.",
-  "수술 후 보조항암치료 누락을 줄이고 초기 질환 제어율을 높이기 위한 선행 화학면역요법 연구입니다.",
-  "구체적인 주요 수치(생존기간, 반응률 등) 결과는 초록에 명시되지 않았습니다."
+  "대상 질환: 수술 가능 또는 경계성 수술 가능 췌관선암 환자입니다.",
+  "치료 방법: 수술 전 mFOLFIRINOX 항암화학요법과 durvalumab 병용 치료입니다.",
+  "연구 배경: 절제된 췌장암 환자의 5년 생존율은 20%이며, 수술 후 30%는 보조항암치료를 받지 못합니다.",
+  "목표 인원: 20명의 환자를 대상으로 안전성과 타당성을 평가합니다."
  ],
- "last_updated": "2026-12-18",
+ "last_updated": "2026-12-19",
  "links": {
   "doi": null,
   "nct": [
@@ -49,7 +50,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT06094140"
  },
- "summary_ko": "수술 가능 또는 경계성 수술 가능 췌장선암 환자를 대상으로 수술 전 mFOLFIRINOX(변형 펄피리녹스) 및 durvalumab(더발루맙) 병용요법의 안전성과 내약성을 평가한 2상 임상시험입니다. 췌장암은 절제 수술을 받은 환자의 약 30%가 수술 후 합병증으로 보조 항암치료를 받지 못하는 한계가 있습니다. 이를 극복하기 위해 수술 전에 항암치료와 면역관문억제제를 병용하여 초기에 암을 제어하고 수술 성과를 높이고자 했습니다. 구체적인 효능 결과는 초록에 명시되지 않았습니다.",
+ "summary_ko": "이 연구는 수술 가능 또는 경계성 수술 가능 췌관선암(pancreatic adenocarcinoma) 환자를 대상으로 수술 전 변형 FOLFIRINOX(mFOLFIRINOX) 항암화학요법에 durvalumab(듀발루맙)을 병용 투여하는 임상 2상 시험입니다. 초록에 따르면 근치적 수술 후에도 5년 생존율은 20%에 불과하며, 수술 후 합병증으로 인해 보조항암치료를 받지 못하는 환자가 많습니다. 이에 따라 초기 단계의 췌장암 환자에게 면역관문억제제와 항암화학요법을 결합하여 질병 조절 효과를 높이고 수술 전 절제율을 개선하기 위한 타당성과 안전성을 평가하고자 합니다. 목표 인원은 20명이며 Australasian Gastro-Intestinal Trials Group에서 진행했습니다.",
  "summary_source": "llm",
  "tags": [
   "Resectable",
@@ -57,13 +58,13 @@
   "Pancreas"
  ],
  "title": "NEO-adjuvant Chemo-immunotherapy in Pancreatic Cancer",
- "title_ko": "수술 가능 췌장암 환자 대상 수술 전 mFOLFIRINOX 및 더발루맙 병용요법 2상 임상시험",
+ "title_ko": "췌장암에서 수술 전 선행화학면역요법",
  "trial": {
   "conditions": [
    "Pancreatic Cancer"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준: • 18세 이상의 수술 가능 또는 경계성 수술 가능 췌장선암 환자 • ECOG 수행능력 평가 점수 0~1점 • 적절한 장기 및 골수 기능 유지 • 등록 후 14일 이내 치료 시작 가능 및 체중 30kg 초과 • 기대 여명이 12주 이상인 환자 제외 기준: • 국소 진행성 또는 전이성 췌장선암 • 췌장 신경내분비암 • 이전 췌장암 치료 이력 (최대 1주기의 수술 전 mFOLFIRINOX는 예외) • 활동성 자가면역 질환 또는 염증성 질환 병력 • 조절되지 않는 감염, 심장질환, 간질성 폐질환 등 심각한 동반 질환",
+  "eligibility_ko": "선정 기준:\n- 18세 이상이며 세포학적 또는 조직학적으로 진단된 수술 가능 또는 경계성 수술 가능 췌관선암 환자\n- ECOG 수행능력 0~1\n- 적절한 골수 및 장기 기능을 가진 환자\n- 등록 후 14일 이내에 연구 치료를 시작할 수 있는 환자\n- 체중 30 kg 초과\n\n제외 기준:\n- 국소 진행성 또는 전이성 췌장암 환자\n- 췌장 신경내분비암 환자\n- mFOLFIRINOX 1주기를 초과하는 이전 췌장암 치료 이력이 있는 환자\n- 자가면역 질환 또는 염증성 질환의 병력이 있는 환자\n- 조절되지 않는 동반 질환 또는 활동성 감염이 있는 환자",
   "eligibility_text": "Inclusion Criteria:\n\n1. Adults, aged 18 years and older, with cytologically or histologically proven resectable or borderline resectable pancreatic adenocarcinoma as per Australasian Gastro-Intestinal Trials Group (AGITG) consensus guidelines. Those in whom cytology is suspicious for pancreatic adenocarcinoma but not diagnostic may be allowed on study following discussion with the study chair (or their representative).\n2. ECOG 0-1\n3. Adequate normal organ and marrow function as defined below:\n\n   * Haemoglobin ≥9.0 g/dL\n   * Absolute neutrophil count (ANC) ≥1.5 × 109 /L\n   * Platelet count ≥100× 109/L\n   * Serum bilirubin ≤1.5 x institutional upper limit of normal (ULN). \\[This will not apply to patients with confirmed Gilbert's syndrome (persistent or recurrent hyperbilirubinemia that is predominantly unconjugated in the absence of hemolysis or hepatic pathology), who will be allowed only in consultation with their physician.\\]\n   * AST (SGOT)/ALT (SGPT) ≤2.5 x institutional ULN unless;\n\n     o There has been recent biliary drainage in the past 30 days, in which case it must be ≤5 x ULN\n   * Measured creatinine clearance (CL) \\>50 mL/min or Calculated creatinine CL \\>50 mL/min by the Cockcroft-Gault formula (Cockcroft and Gault 1976) or by 24-hour urine collection for determination of creatinine clearance: Males: Creatinine CL (mL/min) = Weight (kg) x (140 - Age) / 72 x serum creatinine (mg/dL) Females: Creatinine CL (mL/min) = Weight (kg) x (140 - Age) x 0.85 / 72 x serum creatinine (mg/dL)\n4. Study treatment both planned and able to start within 14 days of registration.\n5. Body weight \\>30 kg.\n6. Patient is willing and able to comply with the protocol for the duration of the study including undergoing treatment and scheduled visits and examinations including follow up.\n7. Must have a life expectancy of at least 12 weeks.\n8. Tumor assessment by computed tomography (CT) scan or magnetic resonance imaging (MRI) must be performed within 28 days prior to first study treatment.\n9. Signed, written informed consent.\n\nExclusion Criteria:\n\n1. Locally advanced or metastatic pancreatic adenocarcinoma.\n2. Neuroendocrine pancreatic carcinoma.\n3. Prior treatment for pancreatic cancer including chemotherapy, checkpoint inhibitor or investigational treatments, the exception of a maximum of 1 cycle of neoadjuvant intent mFOLFIRINOX.\n4. Participation in another clinical study with an investigational product during the last 30 days.\n5. Concurrent enrolment in another clinical study, unless it is an observational (non-interventional) clinical study or enrolment occurs during the follow-up period.\n6. Any concurrent chemotherapy, IP, biologic, or hormonal therapy for cancer treatment. Concurrent use of hormonal therapy for non-cancer-related conditions (e.g., hormone replacement therapy) is acceptable.\n7. Major surgical procedure (as defined by the Investigator) within 28 days prior to the first dose of IP.\n8. History of allogenic organ transplantation.\n9. Active or prior documented autoimmune or inflammatory disorders (including inflammatory bowel disease \\[e.g., colitis or Crohn's disease\\], diverticulitis \\[with the exception of diverticulosis\\], systemic lupus erythematosus, Sarcoidosis syndrome, or Wegener syndrome \\[granulomatosis with polyangiitis, Graves' disease, rheumatoid arthritis, hypophysitis, uveitis, etc\\]). The following are exceptions to this criterion:\n\n   1. Patients with vitiligo or alopecia.\n   2. Patients with hypothyroidism (e.g., following Hashimoto syndrome) stable on hormone replacement.\n   3. Any chronic skin condition that does not require systemic therapy.\n   4. Patients without active disease in the last 5 years may be included but only after consultation with the study physician.\n   5. Patients with coeliac disease controlled by diet alone.\n10. Uncontrolled intercurrent illness, including but not limited to, ongoing or active infection, active infection requiring systemic therapy within 14 days before the first dose of study drug, symptomatic congestive heart failure, uncontrolled hypertension, unstable angina pectoris, cardiac arrhythmia, interstitial lung disease, serious chronic gastrointestinal conditions associated with diarrhea, or psychiatric illness/social situations that would limit compliance with study requirement, substantially increase risk of incurring AEs or compromise the ability of the patient to give written informed consent.\n11. History of another primary malignancy except for:\n\n    1. Malignancy treated with curative intent and with no known active disease ≥5 years before the first dose of IP and of low potential risk for recurrence.\n    2. Adequately treated non-melanoma skin cancer or lentigo maligna without evidence of disease.\n    3. Adequately treated carcinoma in situ without evidence of disease.\n12. History of leptomeningeal carcinomatosis.\n13. History of active primary immunodeficiency.\n14. Active infection including:\n\n    1. Positive test for human immunodeficiency virus (HIV) (positive HIV 1/2 antibodies)\n    2. Active tuberculosis infection (clinical evaluation that may include clinical history, physical examination and radiographic findings, or tuberculosis testing in line with local practice)\n    3. Active hepatitis infection, positive hepatitis C virus (HCV) antibody, hepatitis B virus (HBV) surface antigen (HBsAg) or HBV core antibody (HBcAb or anti-HBc), at screening. Participants with a past or resolved HBV infection (defined as the presence of HBcAb or anti HBc and absence of HBsAg) are eligible. Participants positive for HCV antibody are eligible only if polymerase chain reaction is negative for HCV RNA\n15. Current or prior use of immunosuppressive medication within 14 days before the first dose of durvalumab. The following are exceptions to this criterion:\n\n    1. Intranasal, inhaled, topical steroids, or local steroid injections (e.g., intra articular injection).\n    2. Systemic corticosteroids at physiologic doses not to exceed 10 mg/day of prednisone or its equivalent.\n    3. Steroids as premedication for hypersensitivity reactions (e.g., CT scan premedication).\n    4. For patients enrolling after receipt of 1 cycle of mFOLFIRINOX, steroids given pre and post chemotherapy as part of routine care.\n16. Receipt of live attenuated vaccine within 30 days prior to the first dose of IP. Note: Patients, if enrolled, should not receive live vaccine whilst receiving IP and up to 30 days after the last dose of IP.\n17. Female patients who are pregnant or breastfeeding or male or female patients of reproductive potential who are not willing to employ effective birth control from screening to 90 days after the last dose of durvalumab.\n18. Known allergy or hypersensitivity to any of the study drugs or any of the study drug excipients.\n19. Prior randomisation or treatment in a previous durvalumab clinical study regardless of treatment arm assignment.\n20. Judgment by the investigator that the patient is unsuitable to participate in the study and the patient is unlikely to comply with study procedures, restrictions and requirements.",
   "enrollment": 20,
   "has_results": false,
@@ -85,23 +86,16 @@
    "biomarkers_required": [],
    "ecog_max": 1,
    "key_exclusions_ko": [
-    "국소 진행성 또는 전이성 췌장선암 환자",
-    "췌장 신경내분비암 환자",
-    "이전 췌장암 치료 이력이 있는 환자 (최대 1주기 수술 전 mFOLFIRINOX 예외)",
-    "활동성 자가면역 질환 또는 염증성 장질환 병력이 있는 환자",
-    "5년 이내 다른 악성 종양 병력이 있는 환자"
+    "국소 진행성 또는 전이성 췌장암",
+    "활동성 자가면역 질환 또는 염증성 질환",
+    "조절되지 않는 감염 또는 동반 질환",
+    "다른 원발성 암 병력"
    ],
    "max_prior_lines": 0,
-   "measurable_required": true,
+   "measurable_required": null,
    "min_prior_lines": 0,
-   "notes_ko": "이전 치료를 받지 않은 수술 가능 또는 경계성 수술 가능 췌장선암 환자를 위한 수술 전 항암면역 병용요법 시험입니다.",
+   "notes_ko": "수술 전 치료가 필요한 수술 가능 또는 경계성 수술 가능 췌장암 환자를 위한 시험입니다.",
    "prior_excluded": [
-    "gemcitabine",
-    "FOLFIRINOX",
-    "platinum",
-    "fluoropyrimidine",
-    "irinotecan",
-    "taxane",
     "immunotherapy",
     "radiotherapy"
    ],

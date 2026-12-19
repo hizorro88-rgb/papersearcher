@@ -1,0 +1,63 @@
+{
+ "abstract": "OBJECTIVE: Pancreatic ductal adenocarcinoma (PDAC) has poor survival and limited durable treatment options. Optimal outcomes are achieved with high-resolution imaging, neoadjuvant chemotherapy (NAC), and surgery as indicated by resection margin status (RMS). This study aimed to develop and validate an integrative radiomics model (IRM) combining clinical, radiologic, and computed tomography (CT)-based radiomics features to predict RMS in PDAC patients following NAC.\nMATERIALS AND METHODS: This study retrospectively analyzed 137 pathologically confirmed PDAC patients at our single institution who underwent NAC from January 2009 to December 2021 with assigned RMS labels. Radiomics features were extracted from pre- and post-NAC tumor segmentations, with calculated delta radiomics that capture treatment-induced tumor changes. Predictive models used individual feature groups evaluated against the IRM to determine RMS, with diagnostic performance assessed using receiver operating characteristic curves and area under the receiver operating characteristic curve (AUC) metrics averaged across bootstrapped cross-validation iterations.\nRESULTS: Within the cohort, 61 males aged 65.0 ± 9.1 years (mean ± standard deviation) and 76 females aged 63.0 ± 7.3 years were evaluated. The optimized post-NAC IRM achieved significantly higher AUC compared against the clinical-only model (0.92 versus 0.69; p < 0.001) and pre-NAC IRM (0.92 versus 0.72; p < 0.001) and demonstrated performance comparable to the radiomics-only model (0.92 versus 0.91; p = 0.776). The delta feature subsets' impact on our post-NAC IRM (0.90 versus 0.91 versus 0.92) did not reveal significant differences.\nCONCLUSION: Our post-NAC IRM integrating clinical, radiological, and radiomics features outperformed the clinical-only and pre-NAC models, demonstrating potential for preoperative RMS risk prediction stratification pending further external validation.\nKEY POINTS: Question Current methods to predict pancreatic ductal adenocarcinoma resection margin status following neoadjuvant chemotherapy are inadequate, highlighting the need for improved preoperative risk assessment. Findings An integrative radiomics model incorporating clinical and CT-based delta radiomics features outperformed clinical-only and pre-NAC approaches, achieving superior resection margin prediction (AUC = 0.92). Relevance statement By integrating multimodal feature sets that include treatment-induced tumor changes with CT-based delta radiomics, this study demonstrates improved preoperative resection margin status prediction in pancreatic ductal adenocarcinoma, supporting better patient selection and risk stratification for patients who underwent neoadjuvant chemotherapy.",
+ "authors": [
+  "Naim S",
+  "Ye L",
+  "Miao Q",
+  "Sonni I",
+  "Surawech C",
+  "Bassir A",
+  "Kortam Y",
+  "Hernandez A"
+ ],
+ "categories": [
+  "surgery",
+  "diagnosis",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-19",
+ "history": [
+  {
+   "date": "2026-12-19",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43210384",
+ "importance": 0.77,
+ "key_points_ko": [
+  "선행항암요법을 받은 췌관선암 환자 137명을 대상으로 수술 전 절제연 음성 여부 등 절제연 상태를 예측하는 통합 머신러닝 모델을 검증했습니다.",
+  "선행항암요법 후 통합 라디오믹스 모델은 AUC 0.92를 달성하여 임상 단독 모델(AUC 0.69) 및 선행항암요법 전 모델(AUC 0.72) 대비 유의하게 우수한 성능을 보였습니다(p < 0.001).",
+  "치료로 인한 종양 변화를 반영하는 델타 라디오믹스 기법을 활용해 수술 전 위험도 평가 및 환자 선별의 개선 가능성을 확인했습니다."
+ ],
+ "last_updated": "2026-12-19",
+ "links": {
+  "doi": "10.1186/s41747-026-00872-2",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43210384"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-18",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Eur Radiol Exp",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43210384/"
+ },
+ "summary_ko": "선행항암요법(NAC)을 받은 췌관선암(PDAC) 환자를 대상으로 수술 전 절제연 상태(RMS)를 예측하기 위해 임상 정보와 CT 기반 라디오믹스(radiomics)를 결합한 통합 모델을 개발하고 평가한 연구입니다. 2009년부터 2021년까지 단일 기관에서 선행항암요법을 받은 환자 137명의 데이터를 후향적으로 분석했습니다. 분석 결과 선행항암요법 후 통합 라디오믹스 모델(IRM)은 곡선하면적(AUC) 0.92를 기록하여 기존 임상 정보 단독 모델보다 유의하게 높은 예측 성능을 나타냈습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Preoperative resection margin status prediction in pancreatic ductal adenocarcinoma: a multi-modal integrative machine learning approach",
+ "title_ko": "췌관선암에서 수술 전 절제연 상태 예측: 다중 모달 통합 머신러닝 접근법",
+ "trial": null,
+ "type": "paper"
+}

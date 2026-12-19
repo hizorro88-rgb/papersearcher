@@ -22,7 +22,7 @@ search:
 | 시험 | 단계 | 상태 | 국내 |
 |---|---|---|---|
 | [CLDN18.2 양성 진행성 췌장암 1차 치료로서 IBI343과 항암화학요법 병용요법 임상 3상 연구](../trials/NCT07973394.md) | 3상 | 모집 예정 | - |
-| [새로 진단된 전이성 췌관선암 환자를 대상으로 VS-7375를 평가하는 3상 임상시험](../trials/NCT07963059.md) | 3상 | 모집 중 | - |
+| [새로 진단된 전이성 췌장관선암 환자를 대상으로 VS-7375를 평가하는 3상 임상시험](../trials/NCT07963059.md) | 3상 | 모집 중 | - |
 | [국소 진행성 췌장암 환자를 대상으로 한 nimotuzumab, serplulimab 및 항암화학요법 병용 임상 2상 시험](../trials/NCT07961447.md) | 2상 | 모집 예정 | - |
 | [젬시타빈 및 냅-파클리탁셀과 병행하는 변조 전기고주파온열치료(mEHT)의 2/3상 임상시험](../trials/NCT07952802.md) | 2상/3상 | 철회 | - |
 | [국소진행성 췌장암 환자의 1차 치료로서 QL1706(iparomlimab 및 tuvonralimab 주사)과 항암화학요법(A…](../trials/NCT07938658.md) | 2상 | 진행 중(모집 종료) | - |
@@ -50,9 +50,9 @@ search:
 | [경계성 수술 가능 췌관선암 환자를 위한 유전자 서명 기반 맞춤형 선행 항암화학요법 임상시험](../trials/NCT07616362.md) | 2상 | 모집 중 | - |
 | [이전 치료를 받지 않은 진행성 췌장암 환자를 위한 새로운 치료 전략 평가 임상시험](../trials/NCT07578337.md) | 2상 | 모집 예정 | - |
 | [ODM-212에 대한 제1/2상 공개 임상시험](../trials/NCT07563738.md) | 1상/2상 | 모집 중 | - |
-| [전이성 췌장관선암 환자의 1차 치료로서 아테비메티닙(atebimetinib)과 GnP 병용요법에 대한 3상 임상시험](../trials/NCT07562152.md) | 3상 | 모집 중 | 1 |
+| [전이성 췌장암 환자의 1차 치료로서 atebimetinib 및 GnP 병용 요법](../trials/NCT07562152.md) | 3상 | 모집 중 | 1 |
 | [경계성 절제 가능 또는 절제 불능 췌장암 환자를 위한 종양 내 MMR 백신 주사 임상시험](../trials/NCT07539155.md) | 1상/2상 | 모집 중 | - |
-| [전이성 췌장암 환자의 1차 치료로서 daraxonrasib 단독요법 또는 daraxonrasib + GnP 병용요법 연구](../trials/NCT07491445.md) | 3상 | 모집 중 | 6 |
+| [전이성 췌장암 환자에서 1차 치료로서 daraxonrasib 단독요법 및 daraxonrasib + GnP 병용요법을 평가하…](../trials/NCT07491445.md) | 3상 | 모집 중 | 6 |
 | [KRAS 변이가 있는 진행성 고형암 환자를 대상으로 한 KST-6051의 1상 용량 상승 및 확장 임상시험](../trials/NCT07458347.md) | 1상 | 모집 중 | - |
 | [CLDN18.2 양성 국소 진행성 절제 불가능 또는 전이성 췌장암 환자를 위한 화학요법과 병용한 ANO31905 1/2상 임…](../trials/NCT07444541.md) | 1상/2상 | 모집 중 | - |
 | [국소 진행성 췌장암 환자에서 전환 치료(conversion therapy)로서 HRS-4642와 AG(nab-paclitax…](../trials/NCT07438106.md) | 2상 | 모집 중 | - |
@@ -96,7 +96,7 @@ search:
 | [진행성 췌장암 1차 치료로서 리포조말 이리노테칸, 켑시타빈/ nab-paclitaxel, gemcitabine 병용요법에 대…](../trials/NCT06513455.md) | 1상/2상 | 모집 예정 | - |
 | [기저형 췌장암(Basal-like PDAC) 환자를 대상으로 젬시타빈(Gemcitabine), 엘로티닙(Erlotinib),…](../trials/NCT06483555.md) | 1상/2상 | 모집 중 | - |
 | [KRAS 유전자 변이가 있는 진행성 고형암 환자를 대상으로 PF-07934040 단독 또는 다른 항암제와의 병용 요법을 평가…](../trials/NCT06447662.md) | 1상 | 조기 종료 | - |
-| [수술 가능 또는 경계성 수술 가능 췌장암 환자를 위한 수술 전 젬시타빈, 시스플라틴, 냅-파클리탁셀 치료](../trials/NCT06423326.md) | 2상 | 모집 중 | - |
+| [수술 가능 또는 경계성 수술 가능 췌장암 환자를 위한 선행보조요법으로서 gemcitabine, cisplatin, nab-p…](../trials/NCT06423326.md) | 2상 | 모집 중 | - |
 | [전이성 췌장암 1차 치료에서 surufatinib(수루파티닙), camrelizumab(캄렐리주맙), nab-paclitax…](../trials/NCT06361888.md) | 2상/3상 | 모집 중 | - |
 | [국소 진행성 및 국소 재발 췌장암 환자에서 PD-1 항체, 화학요법, PULSAR 방사선 치료 병용 요법의 2상 임상시험](../trials/NCT06359275.md) | 2상 | 모집 중 | - |
 | [국소 진행성 절제 불가능 또는 전이성 췌관선암 환자에서 1차 치료로서 gemcitabine/nab-paclitaxel과 병용…](../trials/NCT06261359.md) | 2상 | 모집 중 | - |
@@ -142,8 +142,23 @@ search:
 | [진행성 췌장관선암 환자를 위한 Gemcitabine, Nab-paclitaxel, PEGPH20 및 Rivaroxaban 병…](../trials/NCT02921022.md) | 해당 없음 | 진행 중(모집 종료) | - |
 | [수술 불가 췌장암 환자에서 젬시타빈, 냅-파클리탁셀, 메트포르민 및 표준화된 식이 보충제 병용 요법의 1상 임상시험](../trials/NCT02336087.md) | 1상 | 진행 중(모집 종료) | - |
 
-## 타임라인 (38)
+## 타임라인 (39)
 
+<a id="pmid-43211148"></a>
+#### [간접 치료 비교 및 대조군 예측을 위해 환자 수준 모델을 집계된 임상시험 증거로 보정하기: 췌장암 및 대장암의 사례 연구](https://pubmed.ncbi.nlm.nih.gov/43211148/)
+<small>Calibrating Patient-Level Models to Aggregate Trial Evidence for Indirect Treatment Comparisons and Control Arm Forecasts: Case Studies in Pancreatic and Colorectal Cancer</small>
+
+`논문` `기타` `치료 전반` `임상시험` `신약·치료제` · 2026-12-18 · PubMed · JCO Clin Cancer Inform · 중요도 0.64
+
+본 연구는 직접 비교 임상시험이 없는 치료법을 간접적으로 비교하고 역사적 대조군 수치를 예측하기 위해 FRESH라는 분석 프레임워크를 개발했습니다. 환자 수준의 데이터와 출판된 임상결과를 융합하여 환자군 특성 차이에 따른 왜곡을 시뮬레이션으로 보정했습니다. 전이성 췌장암 1차 치료제인 FOLFIRINOX(폴피리녹스)와 gemcitabine(젬시타빈) 플러스 nab-paclitaxel(나브-팍리탁셀) 요법의 핵심 임상시험에 이 모델을 적용하여 비교 분석을 수행했습니다.
+
+- 췌장암에서 FOLFIRINOX와 gemcitabine+nab-paclitaxel 요법 간 전체 생존기간(OS) 격차 중 약 3분의 1은 두 임상시험 간 환자군 특성 차이에 기인했습니다.
+- 환자군 차이를 보정한 후 남은 잔여 치료 효과는 FOLFIRINOX에 다소 유리했으나(위험비 0.867, 95% 신뢰구간 0.709~1.077), 통계적으로 유의미한 수준은 아니었습니다.
+- 대장암 임상시험 대조군 예측 사례에서도 실제 관찰된 중앙 전체 생존기간(15.7개월 대 실제 15.1개월)을 정확하게 재현했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43211148/) · [DOI](https://doi.org/10.1200/CCI-26-00225) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43211148)</small>
+
+---
 <a id="pmid-43152637"></a>
 #### [이전 치료 경험이 있는 진행성 췌장 선편평세포암 환자를 대상으로 한 Minnelide 2상 임상시험](https://pubmed.ncbi.nlm.nih.gov/43152637/)
 <small>Phase II study of Minnelide in patients with advanced previously treated adenosquamous carcinoma of the pancreas</small>

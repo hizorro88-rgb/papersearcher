@@ -25,8 +25,17 @@ search:
 | [국소 진행성 절제 불능 췌장암에서 선행화학요법 후 수술적 절제 결과를 평가하는 임상시험](../trials/NCT06132087.md) | 해당 없음 | 진행 중(모집 종료) | - |
 | [췌장 수술 전 사전 재활(Prehabilitation) 임상시험](../trials/NCT06069297.md) | 해당 없음 | 진행 중(모집 종료) | - |
 
-## 타임라인 (25)
+## 타임라인 (26)
 
+<a id="pmid-43210585"></a>
+#### [SHURUI single-port robotic distal pancreatectomy with splenectomy, concomitant hepatic cyst fenestration and cholecystectomy: A case report](https://pubmed.ncbi.nlm.nih.gov/43210585/)
+`논문` `증례` `수술` `진단·조기발견` · 2026-12-18 · PubMed · Medicine (Baltimore) · 중요도 0.64
+
+RATIONALE: Single-port robotic surgery represents an emerging minimally invasive technique with potential advantages in cosmetic outcomes and postoperative recovery. However, its application in complex upper abdominal procedures, particularly pancreatic surgery, remains uncommon.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43210585/) · [DOI](https://doi.org/10.1097/MD.0000000000051856) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43210585)</small>
+
+---
 <a id="pmid-43147507"></a>
 #### [췌장 신경내분비종양을 모방하며 완만한 경과를 보인 SMARCB1 결핍 췌장 선암종: 내시경 초음파 하 조직 검사 시 진단적 고려사항](https://pubmed.ncbi.nlm.nih.gov/43147507/)
 <small>An indolent SMARCB1-deficient pancreatic adenocarcinoma mimicking pancreatic neuroendocrine tumor: diagnostic considerations in endoscopic ultrasound-guided tissue acquisition</small>

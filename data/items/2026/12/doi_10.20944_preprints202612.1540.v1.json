@@ -8,10 +8,11 @@
   "Vieira Moura ML."
  ],
  "categories": [
+  "basic",
   "diagnosis"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "observational",
  "first_seen": "2026-12-18",
  "history": [
   {
@@ -21,8 +22,12 @@
   }
  ],
  "id": "doi:10.20944/preprints202612.1540.v1",
- "importance": 0.63,
- "key_points_ko": [],
+ "importance": 0.69,
+ "key_points_ko": [
+  "2013년부터 2023년까지 브라질에서 췌장암 발생 사례와 사망이 점진적으로 증가했습니다.",
+  "암 치료 접근성과 품질에서 지역적 불평등이 확인되었습니다.",
+  "조기 발견과 전문 치료 확대 및 지역 격차 감소를 위한 공중보건 정책이 필요합니다."
+ ],
  "last_updated": "2026-12-18",
  "links": {
   "doi": "10.20944/preprints202612.1540.v1",
@@ -44,11 +49,11 @@
   "name": "Europe PMC (preprint)",
   "url": "https://europepmc.org/article/PPR/PPR1395040"
  },
- "summary_ko": "<h4>Background: </h4> Although pancreatic cancer accounts for a small proportion of cancer diagnoses in Brazil, it is responsible for one of the highest mortality rates among malignant neoplasms because of its aggressive nature and frequently delayed diagnosis. Pancreatic ductal adenocarcinoma, the most common subtype, has a low survival rate and a limited response to currently available therapies.",
- "summary_source": "excerpt",
+ "summary_ko": "이 연구는 2013년부터 2023년까지 브라질의 췌장암 역학적 추세를 분석했습니다. 브라질 DATASUS의 2차 데이터를 활용하여 지역, 연령대, 성별에 따른 발생률, 질병 병기, 치료 양식, 치료 시작까지의 소요 시간을 조사했습니다. 분석 결과, 췌장암 환자 수와 사망률이 점진적으로 증가했으며 암 치료 접근성과 품질에서 지역 불평등이 나타났습니다. 연구진은 조기 발견, 전문 진료 확대, 지역 격차 해소를 위한 공중보건 정책의 필요성을 강조했습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Temporal Trends in Pancreatic Cancer in Brazil: An Epidemiological Analysis (2013–2023)",
- "title_ko": null,
+ "title_ko": "브라질의 췌장암 시간적 추세: 역학적 분석 (2013-2023)",
  "trial": null,
  "type": "preprint"
 }

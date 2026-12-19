@@ -1,0 +1,58 @@
+{
+ "abstract": "BACKGROUND: Intraductal papillary mucinous neoplasms (IPMNs) are detectable precursors of pancreatic adenocarcinoma, yet the mechanisms initiating their development remain poorly defined. Although KRAS mutations are pervasive in human IPMNs, KRAS activation in pancreatic ductal cells alone fails to recapitulate IPMN development in murine models, indicating that additional tumour-suppressive mechanisms must be overcome.\nOBJECTIVE: The objective was to determine whether loss of the transcription factor HNF1B predisposes to IPMN.\nDESIGN: We assessed HNF1B expression and HNF1B-locus methylation in resected human IPMN specimens. To model IPMN initiation, we generated mice with ductal-specific (Sox9-CreER) inactivation of Hnf1b, alone (HC mice) or combined with KRASG12D (KHC mice). Ductal organoids and RNA-sequencing were used to investigate molecular mechanisms. Transcriptomic analyses were also performed on human IPMN surgical specimens. MRI from germline HNF1B mutation/deletion carriers was re-evaluated for IPMN prevalence.\nRESULTS: Human IPMNs showed loss of HNF1B by immunochemistry, with enrichment to HNF1B-locus methylation that increased with dysplasia grade. The KHC model recapitulated features of IPMN-like lesions development including ductal dilatation, high proliferation, papillary architecture and mucin production similar to human IPMNs. Loss of Hnf1b together with Kras activation induced functional rewiring of the pancreatic duct epithelium, loss of primary cilia, cellular reprogramming and engaged oncogenic YAP and Wnt/β-catenin signalling. Moreover, germline HNF1B carriers showed an increased prevalence of radiologically diagnosed branch-duct IPMNs.\nCONCLUSION: HNF1B functions as a tumour-suppressive gatekeeper of pancreatic ductal cells. These findings highlight HNF1B inactivation as a potential biomarker and therapeutic entry point for early interception of IPMN-driven pancreatic cancer. They may also inform surveillance in HNF1B syndrome.",
+ "authors": [
+  "Lorenzo D",
+  "Marstrand-Daucé L",
+  "Chassac A",
+  "Aguilera Munoz L",
+  "Nicole P",
+  "Auwercx J",
+  "Meng L",
+  "Heidet L"
+ ],
+ "categories": [
+  "diagnosis",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-19",
+ "history": [
+  {
+   "date": "2026-12-19",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43206103",
+ "importance": 0.64,
+ "key_points_ko": [],
+ "last_updated": "2026-12-19",
+ "links": {
+  "doi": "10.1136/gutjnl-2025-337589",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43206103"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-17",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Gut",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43206103/"
+ },
+ "summary_ko": "BACKGROUND: Intraductal papillary mucinous neoplasms (IPMNs) are detectable precursors of pancreatic adenocarcinoma, yet the mechanisms initiating their development remain poorly defined. Although KRAS mutations are pervasive in human IPMNs, KRAS activation in pancreatic ductal cells alone fails to recapitulate IPMN development in murine models, indicating that additional tumour-suppressive mechanisms must be overcome.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Loss of HNF1B drives pancreatic intraductal papillary and mucinous neoplasms (IPMN) initiation",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

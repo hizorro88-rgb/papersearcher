@@ -1,0 +1,63 @@
+{
+ "abstract": "PURPOSE: In oncology, many indications have multiple standard-of-care regimens, each established separately and often not compared head-to-head, so treatment choices may rely on indirect evidence. Similarly, trial designers forecasting standard-of-care outcomes for a control arm or single-arm comparator often rely on historical trials whose populations may differ. Both tasks are confounded by differences in eligibility, baseline characteristics, and follow-up. We present fusion of recent evidence and subject histories (FRESH), a framework that calibrates a patient-level generative model to published trial evidence, producing simulated cohorts that can be compared or projected onto a common population.\nMETHODS: Using a minimal, information-geometric perturbation of the model, FRESH reweights simulated patients to match a trial's published population and then adjusts their outcomes to match its reported survival. We first applied FRESH to first-line folinic acid, fluorouracil, irinotecan, oxaliplatin (FOLFIRINOX [FX]) versus gemcitabine plus nab-paclitaxel (GN) in metastatic pancreatic adenocarcinoma, calibrating to each regimen's pivotal trial and transporting one cohort to the other's population. Second, we forecast the control arm of BREAKWATER, a metastatic BRAF V600E-mutant colorectal cancer trial, from two historical trials in unselected disease, holding out its outcomes as a benchmark.\nRESULTS: In pancreatic cancer, FRESH decomposed the overall survival (OS) gap between FX and GN into population-mismatch and within-population treatment effect components, with about one third attributable to population differences. The residual effect favored FX (hazard ratio, 0.867 [95% CI, 0.709 to 1.077]) but was not statistically decisive once uncertainty was propagated. In colorectal cancer, the BREAKWATER forecast reproduced the heldout median readouts: OS 15.7 months (14.5 to 16.8) versus published 15.1 (13.7 to 17.7); progression-free survival 8.1 (7.8 to 8.5) versus 7.1 (6.8 to 8.5).\nCONCLUSION: FRESH is a model-agnostic framework for fusing patient-level data with aggregate trial evidence, enabling indirect treatment comparisons and control arm forecasts.",
+ "authors": [
+  "Liang SI",
+  "Fuller FD",
+  "Bertolini D",
+  "Christopher JW",
+  "Smith AM"
+ ],
+ "categories": [
+  "treatment",
+  "trial",
+  "drug"
+ ],
+ "entities": [
+  "folfirinox",
+  "gem-nabp"
+ ],
+ "evidence": "other",
+ "first_seen": "2026-12-19",
+ "history": [
+  {
+   "date": "2026-12-19",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43211148",
+ "importance": 0.64,
+ "key_points_ko": [
+  "췌장암에서 FOLFIRINOX와 gemcitabine+nab-paclitaxel 요법 간 전체 생존기간(OS) 격차 중 약 3분의 1은 두 임상시험 간 환자군 특성 차이에 기인했습니다.",
+  "환자군 차이를 보정한 후 남은 잔여 치료 효과는 FOLFIRINOX에 다소 유리했으나(위험비 0.867, 95% 신뢰구간 0.709~1.077), 통계적으로 유의미한 수준은 아니었습니다.",
+  "대장암 임상시험 대조군 예측 사례에서도 실제 관찰된 중앙 전체 생존기간(15.7개월 대 실제 15.1개월)을 정확하게 재현했습니다."
+ ],
+ "last_updated": "2026-12-19",
+ "links": {
+  "doi": "10.1200/CCI-26-00225",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43211148"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-18",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "JCO Clin Cancer Inform",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43211148/"
+ },
+ "summary_ko": "본 연구는 직접 비교 임상시험이 없는 치료법을 간접적으로 비교하고 역사적 대조군 수치를 예측하기 위해 FRESH라는 분석 프레임워크를 개발했습니다. 환자 수준의 데이터와 출판된 임상결과를 융합하여 환자군 특성 차이에 따른 왜곡을 시뮬레이션으로 보정했습니다. 전이성 췌장암 1차 치료제인 FOLFIRINOX(폴피리녹스)와 gemcitabine(젬시타빈) 플러스 nab-paclitaxel(나브-팍리탁셀) 요법의 핵심 임상시험에 이 모델을 적용하여 비교 분석을 수행했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Calibrating Patient-Level Models to Aggregate Trial Evidence for Indirect Treatment Comparisons and Control Arm Forecasts: Case Studies in Pancreatic and Colorectal Cancer",
+ "title_ko": "간접 치료 비교 및 대조군 예측을 위해 환자 수준 모델을 집계된 임상시험 증거로 보정하기: 췌장암 및 대장암의 사례 연구",
+ "trial": null,
+ "type": "paper"
+}

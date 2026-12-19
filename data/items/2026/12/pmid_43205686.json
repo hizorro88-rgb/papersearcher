@@ -1,0 +1,62 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is characterized by a dense desmoplastic stroma and immunosuppressive tumor microenvironments (TME) that impede therapeutic efficacy. We found a predominance of protumorigenic M2-polarized macrophages and increased matrix metalloproteinase expression in the PDAC TME. To address these barriers, we developed a bacterial cocktail comprising attenuated Salmonella typhimurium strains delivering flagellin B (FlaB) and tissue inhibitor of metalloproteinases 2 (TIMP2). The strategy combines the antitumor properties of the bacterial vector with the immunostimulatory activity of FlaB and the metalloproteinase-inhibitory activity of TIMP2. The cocktail suppressed tumors in several PDAC models, including a model based on Pahz-1R1, a newly established patient-derived cell line. Combined treatment inhibited tumor growth more effectively than either single-payload treatment, without notable systemic toxicity. Treatment was associated with reduced cell proliferation, a shift toward an M1-like macrophage phenotype, increased TNF-α and IL-1β levels, and increased CD8+ T cell infiltration. Collectively, this Salmonella-based platform effectively integrated stromal modulation with immune activation, offering a compelling therapeutic intervention for advanced pancreatic cancer. STATEMENT OF SIGNIFICANCE: Pancreatic ductal adenocarcinoma (PDAC) presents stromal and immune barriers that limit effective therapy. Here, we developed a modular bacterial cocktail comprising attenuated Salmonella strains delivering flagellin B (FlaB) and tissue inhibitor of metalloproteinases 2 (TIMP2). In preclinical PDAC models, the combined treatment was associated with reduced stromal markers, changes in macrophage phenotypes, increased CD8+ T cell infiltration, and greater tumor inhibition than either single-payload treatment. Evaluation included a patient-derived PDAC cell line established in this study. By combining stromal modulation and immune activation in one formulation, this approach provides a basis for further preclinical development of bacterial immunotherapy for PDAC.",
+ "authors": [
+  "Fan X",
+  "Liu H",
+  "Ni C",
+  "Cheng M",
+  "Qin F",
+  "Tan S",
+  "Liu Z",
+  "Tan W"
+ ],
+ "categories": [
+  "basic",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-19",
+ "history": [
+  {
+   "date": "2026-12-19",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43205686",
+ "importance": 0.64,
+ "key_points_ko": [
+  "면역자극 물질인 FlaB와 기질 억제제인 TIMP2를 전달하는 약독화 살모넬라 기반의 박테리아 칵테일을 개발했습니다.",
+  "환자 유래 세포주(Pahz-1R1)를 포함한 췌장암 모델에서 두 성분의 병용 전달이 단일 전달 대비 우수한 종양 억제 효과를 나타냈습니다.",
+  "종양 미세환경 내 암 촉진성 M2 대식세포를 M1 유사 표현형으로 전환시키고 CD8+ T 세포 침윤 및 염증성 사이토카인(TNF-α, IL-1β)을 증가시켰습니다."
+ ],
+ "last_updated": "2026-12-19",
+ "links": {
+  "doi": "10.1016/j.actbio.2026.12.044",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43205686"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-17",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Acta Biomater",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43205686/"
+ },
+ "summary_ko": "췌관선암(PDAC)의 치밀한 기질과 면역억제 미세환경을 극복하기 위해 약독화 살모넬라균(Salmonella typhimurium)을 전달체로 하는 박테리아 칵테일을 개발했습니다. 이 칵테일은 면역을 자극하는 플라젤린 B(FlaB)와 기질 금속단백분해효소를 억제하는 TIMP2를 동시에 종양 부위로 전달합니다. 환자 유래 세포주 모델을 포함한 전임상 췌장암 모델에서 병용 처리는 단일 성분 전달군 대비 유의한 전신 독성 없이 종양 성장을 더 효과적으로 억제했습니다. 또한 면역억제성 대식세포를 항암 대식세포로 전환시키고 CD8+ T 세포 침윤을 증가시켰습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "A Bacterial Cocktail for Targeted Reprogramming of the Immunosuppressive Microenvironment Elicits Anticancer Activity in Pancreatic Cancer",
+ "title_ko": "면역억제 미세환경 재프로그래밍을 위한 박테리아 칵테일의 췌장암 항암 효과",
+ "trial": null,
+ "type": "paper"
+}

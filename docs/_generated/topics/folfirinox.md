@@ -22,7 +22,7 @@ search:
 | 시험 | 단계 | 상태 | 국내 |
 |---|---|---|---|
 | [국소 진행성 췌장암 환자에서 전신 항암화학요법과 정위적 자기공명유도 적응방사선치료(SMART)를 비교하는 제3상 임상시험(M…](../trials/NCT07983924.md) | 3상 | 모집 예정 | - |
-| [새로 진단된 전이성 췌관선암 환자를 대상으로 VS-7375를 평가하는 3상 임상시험](../trials/NCT07963059.md) | 3상 | 모집 중 | - |
+| [새로 진단된 전이성 췌장관선암 환자를 대상으로 VS-7375를 평가하는 3상 임상시험](../trials/NCT07963059.md) | 3상 | 모집 중 | - |
 | [췌장 췌관선암 환자의 췌십이지장절제술 시 전중췌장절제술의 효과를 평가하는 임상시험](../trials/NCT07946380.md) | 해당 없음 | 모집 중 | - |
 | [MTAP 결손 췌장암 환자에서 수술 전후 navlimetostat와 변형 FOLFIRINOX 병용요법에 대한 연구](../trials/NCT07905131.md) | 1상/2상 | 모집 예정 | - |
 | [췌장암 치료를 위한 항말라리아제 메플로퀸(Mefloquine) 약물 재창출 1상 임상시험](../trials/NCT07875907.md) | 1상 | 모집 예정 | - |
@@ -76,7 +76,7 @@ search:
 | [수술 가능 췌장암 환자에서 수술 전후 NP137과 FOLFIRINOX 병용 요법 연구](../trials/NCT06203821.md) | 1상 | 철회 | - |
 | [진행성 췌장암 환자에서 Trilaciclib와 mFOLFIRINOX 병용 치료에 관한 연구](../trials/NCT06151262.md) | 2상 | 모집 중 | - |
 | [PLATINUM 임상시험: BRCA1/2 또는 PALB2 변이 전이성 췌장암의 2차 치료를 위한 항암화학요법 최적화](../trials/NCT06115499.md) | 2상/3상 | 진행 중(모집 종료) | - |
-| [수술 가능 췌장암 환자 대상 수술 전 mFOLFIRINOX 및 더발루맙 병용요법 2상 임상시험](../trials/NCT06094140.md) | 2상 | 완료 | - |
+| [췌장암에서 수술 전 선행화학면역요법](../trials/NCT06094140.md) | 2상 | 완료 | - |
 | [진행성 췌장암 환자에서 OT-101과 mFOLFIRINOX 병용요법을 평가하는 임상시험](../trials/NCT06079346.md) | 2상/3상 | 모집 중 | - |
 | [국소 췌장관선암 환자에서 수술 전 면역항암제와 방사선 치료 병용 임상시험](../trials/NCT06048484.md) | 2상 | 모집 중 | - |
 | [수술을 받은 췌장관선암 환자에서 보조요법으로서 autogene cevumeran, atezolizumab, mFOLFIRIN…](../trials/NCT05968326.md) | 2상 | 진행 중(모집 종료) | 5 |
@@ -107,8 +107,23 @@ search:
 | [진행성 췌장선암 치료에서 항암화학요법과 비가역적 전기천공법(IRE)](../trials/NCT03484299.md) | 1상 | 모집 중 | - |
 | [경계성 절제 가능 췌장암 환자에서 방사선치료와 병용한 수술 전 선행치료로서 CAN-2409의 2상 임상시험](../trials/NCT02446093.md) | 2상 | 완료 | - |
 
-## 타임라인 (36)
+## 타임라인 (37)
 
+<a id="pmid-43211148"></a>
+#### [간접 치료 비교 및 대조군 예측을 위해 환자 수준 모델을 집계된 임상시험 증거로 보정하기: 췌장암 및 대장암의 사례 연구](https://pubmed.ncbi.nlm.nih.gov/43211148/)
+<small>Calibrating Patient-Level Models to Aggregate Trial Evidence for Indirect Treatment Comparisons and Control Arm Forecasts: Case Studies in Pancreatic and Colorectal Cancer</small>
+
+`논문` `기타` `치료 전반` `임상시험` `신약·치료제` · 2026-12-18 · PubMed · JCO Clin Cancer Inform · 중요도 0.64
+
+본 연구는 직접 비교 임상시험이 없는 치료법을 간접적으로 비교하고 역사적 대조군 수치를 예측하기 위해 FRESH라는 분석 프레임워크를 개발했습니다. 환자 수준의 데이터와 출판된 임상결과를 융합하여 환자군 특성 차이에 따른 왜곡을 시뮬레이션으로 보정했습니다. 전이성 췌장암 1차 치료제인 FOLFIRINOX(폴피리녹스)와 gemcitabine(젬시타빈) 플러스 nab-paclitaxel(나브-팍리탁셀) 요법의 핵심 임상시험에 이 모델을 적용하여 비교 분석을 수행했습니다.
+
+- 췌장암에서 FOLFIRINOX와 gemcitabine+nab-paclitaxel 요법 간 전체 생존기간(OS) 격차 중 약 3분의 1은 두 임상시험 간 환자군 특성 차이에 기인했습니다.
+- 환자군 차이를 보정한 후 남은 잔여 치료 효과는 FOLFIRINOX에 다소 유리했으나(위험비 0.867, 95% 신뢰구간 0.709~1.077), 통계적으로 유의미한 수준은 아니었습니다.
+- 대장암 임상시험 대조군 예측 사례에서도 실제 관찰된 중앙 전체 생존기간(15.7개월 대 실제 15.1개월)을 정확하게 재현했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43211148/) · [DOI](https://doi.org/10.1200/CCI-26-00225) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43211148)</small>
+
+---
 <a id="pmid-43197111"></a>
 #### [국소 진행성 췌장암에서 폐쇄된 상장간막정맥의 재건 없는 절제: 측부 정맥 순환을 통한 수술 전략](https://pubmed.ncbi.nlm.nih.gov/43197111/)
 <small>Resection Without Reconstruction of the Occluded Superior Mesenteric Vein in Locally Advanced Pancreatic Cancer: A Surgical Strategy Enabled by Collateral Venous Drainage</small>

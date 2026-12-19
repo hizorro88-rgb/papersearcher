@@ -1,0 +1,59 @@
+{
+ "abstract": "OBJECTIVE: Some patients with pancreatic ductal adenocarcinoma (PDAC) still experience recurrence within 90 days after R0 resection, suggesting the presence of occult micro metastases before surgery, a condition termed \"biological R2 resection\" (BR2). This study aimed to construct a preoperative inflammatory-immuno-nutritional index (PII) by integrating the neutrophil-to-lymphocyte ratio (NLR), systemic immune-inflammation index (SII), and prognostic nutritional index (PNI) using principal component analysis (PCA), and to evaluate its predictive value for BR2 after PDAC surgery.\nMETHODS: A total of 184 PDAC patients who underwent radical resection at Beijing Hospital between 2013 and 2025 were retrospectively enrolled. BR2 was defined as recurrence within 90 days after surgery. PCA was used to reduce the dimensionality of NLR, SII, and PNI to construct the composite variable PII. Independent risk factors were identified by univariate and multivariate logistic regression, and a nomogram prediction model was established. Model performance was assessed using receiver operating characteristic (ROC) curves, calibration curves, and decision curve analysis (DCA), with internal validation performed by Bootstrap resampling and leave-one-out cross-validation (LOOCV).\nRESULTS: Of the 184 patients, 26 (14.1%) developed BR2. PCA extracted the first principal component with a variance contribution rate of 72.19%, yielding the equation: PII = 2.386 + 0.1432×NLR + 0.0008×SII - 0.0734×PNI. Multivariate logistic regression identified age (OR = 1.069, 95% CI: 1.017-1.124, P = 0.013), tumor size (OR = 1.728, 95% CI: 1.283-2.327, P < 0.001), ALT/AST ratio (OR = 2.532, 95% CI: 1.148-5.584, P = 0.021), and PII (OR = 1.534, 95% CI: 1.157-2.033, P = 0.003) as independent risk factors for BR2. The combined model incorporating PII and clinical variables achieved an AUC of 0.809 (95% CI: 0.708-0.901). The calibration curve demonstrated good fit (Hosmer-Lemeshow P = 0.344, Brier Score = 0.092), and DCA indicated clinical net benefit. Risk stratification based on a nomogram total score cutoff of 135 showed a significant difference in cumulative recurrence curves between the high- and low-risk groups (Bootstrap log-rank P < 0.001).\nCONCLUSION: The PCA-derived preoperative PII is an independent predictor of BR2 after PDAC surgery. The nomogram combining PII with clinical variables demonstrates favorable predictive performance and clinical utility, and may serve as an aid for risk stratification in patients who are already being considered as candidates for resection, facilitating preoperative identification of high-risk patients and optimization of perioperative treatment strategies. Prospective validation in unselected preoperative cohorts is warranted.",
+ "authors": [
+  "Ge Y",
+  "Zhang W",
+  "Xu J",
+  "Song J"
+ ],
+ "categories": [
+  "surgery",
+  "diagnosis",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-19",
+ "history": [
+  {
+   "date": "2026-12-19",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43207678",
+ "importance": 0.72,
+ "key_points_ko": [
+  "근치적 절제술을 받은 췌관선암 환자 184명 중 14.1%(26명)가 수술 후 90일 이내에 재발하는 생물학적 R2 절제(BR2)를 겪었습니다.",
+  "다변량 분석 결과 수술 전 염증-면역-영양 지표(PII, 교차비 1.534), 종양 크기(교차비 1.728), ALT/AST 비율(교차비 2.532), 나이(교차비 1.069)가 조기 재발의 독립적 위험 요인이었습니다.",
+  "임상 변수와 PII를 결합한 예측 모델은 곡선하면적(AUC) 0.809로 양호한 예측력과 임상적 유용성을 확인했습니다."
+ ],
+ "last_updated": "2026-12-19",
+ "links": {
+  "doi": "10.3389/fonc.2026.2007707",
+  "nct": [],
+  "pmcid": "PMC13877380",
+  "pmid": "43207678"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-03",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43207678/"
+ },
+ "summary_ko": "췌관선암(PDAC) 수술 후 90일 이내에 조기 재발하는 '생물학적 R2 절제(BR2)'를 예측하기 위해 수술 전 염증-면역-영양 지표(PII)를 개발하고 평가한 연구입니다. 2013년부터 2025년까지 근치적 절제술을 받은 췌장암 환자 184명을 대상으로 후향적 분석을 진행했습니다. 분석 결과 184명 중 26명(14.1%)에서 생물학적 R2 절제가 발생했으며, PII와 나이, 종양 크기, ALT/AST 비율이 조기 재발의 독립적인 위험 인자로 확인되었습니다. 연구진이 구축한 예측 모델(노모그램)은 곡선하면적(AUC) 0.809의 성능을 나타내어 수술 전 고위험군을 선별하는 데 유용할 가능성을 보였습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Preoperative inflammatory-immuno-nutritional index and its association with biological R2 resection after pancreatic ductal adenocarcinoma surgery: a single-center retrospective exploratory study",
+ "title_ko": "수술 전 염증-면역-영양 지표와 췌관선암 수술 후 생물학적 R2 절제 간의 연관성: 단일 기관 후향적 탐색 연구",
+ "trial": null,
+ "type": "paper"
+}

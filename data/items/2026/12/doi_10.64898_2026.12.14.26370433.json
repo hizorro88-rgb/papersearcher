@@ -11,10 +11,11 @@
   "Ojo D"
  ],
  "categories": [
+  "basic",
   "industry"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "preclinical",
  "first_seen": "2026-12-18",
  "history": [
   {
@@ -24,8 +25,12 @@
   }
  ],
  "id": "doi:10.64898/2026.12.14.26370433",
- "importance": 0.63,
- "key_points_ko": [],
+ "importance": 0.56,
+ "key_points_ko": [
+  "11명의 PDAC 환자 중 5명에서 KRAS 핫스팟 변이가 검출되었습니다.",
+  "차등 발현 유전자 분석 결과 세포외기질(ECM) 조직화 및 관련 경로가 상향 조절되었습니다.",
+  "19명의 단백질체 코호트에서 97개의 단백질이 조절 장애를 보였습니다."
+ ],
  "last_updated": "2026-12-18",
  "links": {
   "doi": "10.64898/2026.12.14.26370433",
@@ -47,11 +52,11 @@
   "name": "Europe PMC (preprint)",
   "url": "https://europepmc.org/article/PPR/PPR1395834"
  },
- "summary_ko": "<h4>Background: </h4> Pancreatic ductal adenocarcinoma (PDAC) remains under-characterised in African populations, and integrated multi-omics data from African patients are scarce. We profiled archival formalin-fixed paraffin-embedded (FFPE) tissues from South African patients and integrated genomics, transcriptomics and proteomics profiles to characterise tumour biology.",
- "summary_source": "excerpt",
+ "summary_ko": "이 연구는 남아프리카공화국의 췌장관선암(PDAC) 환자들을 대상으로 유전체학, 전사체학, 단백질체학 데이터를 통합하여 종양 생물학을 특성 분석했습니다. 췌장두부암 환자 11명의 종양 및 정상 조직을 대상으로 전엑솜 시퀀싱(WES), RNA 시퀀싱, 단백질체 분석을 수행했습니다. 분석 결과 세포외기질(ECM) 관련 경로가 상향 조절되었으며, 5명의 환자에서 KRAS 핫스팟 변이가 검출되었습니다. 본 연구는 소규모 PDAC 코호트에서 ECM 관련 변화와 면역 추정치의 이질성을 기술했습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Multi-omics profiling of pancreatic cancer in South African patients",
- "title_ko": null,
+ "title_ko": "남아프리카공화국 췌장암 환자에 대한 다중오믹스 프로파일링",
  "trial": null,
  "type": "preprint"
 }

@@ -3,26 +3,6 @@
   {
    "date": "2026-10-20",
    "llm": {
-    "attempted": 14,
-    "cache_read_tokens": 0,
-    "errors": [],
-    "failed": 0,
-    "input_tokens": 29131,
-    "model": "gemini-3.8-flash",
-    "models_used": {
-     "gemini-3.8-flash": 14
-    },
-    "output_tokens": 10921,
-    "provider": "gemini",
-    "succeeded": 14
-   },
-   "new": 11,
-   "total": 673,
-   "updated": 0
-  },
-  {
-   "date": "2026-10-20",
-   "llm": {
     "attempted": 46,
     "cache_read_tokens": 1529,
     "errors": [],
@@ -1641,24 +1621,58 @@
    "new": 23,
    "total": 1906,
    "updated": 1
+  },
+  {
+   "date": "2026-12-19",
+   "llm": {
+    "attempted": 46,
+    "cache_read_tokens": 469,
+    "errors": [
+     "nct:NCT02754726: ReadTimeout: The read operation timed out",
+     "pmid:43205125: ReadTimeout: The read operation timed out",
+     "pmid:43205019: ReadTimeout: The read operation timed out",
+     "pmid:43206103: ReadTimeout: The read operation timed out",
+     "pmid:43210585: ReadTimeout: The read operation timed out",
+     "doi:10.64898/2026.12.13.773601: ReadTimeout: The read operation timed out",
+     "pmid:43210860: ReadTimeout: The read operation timed out",
+     "pmid:43207962: ReadTimeout: The read operation timed out",
+     "pmid:43199970: ReadTimeout: The read operation timed out",
+     "nct:NCT05859750: ReadTimeout: The read operation timed out"
+    ],
+    "failed": 10,
+    "input_tokens": 69374,
+    "model": "gemini-3.5-flash-lite",
+    "models_used": {
+     "gemini-3.5-flash-lite": 22,
+     "gemini-3.6-flash": 8,
+     "gemini-3.7-flash": 3,
+     "gemini-3.8-flash": 3
+    },
+    "output_tokens": 23680,
+    "provider": "gemini",
+    "succeeded": 36
+   },
+   "new": 20,
+   "total": 1926,
+   "updated": 0
   }
  ],
  "sources": {
   "clinicaltrials": {
-   "at": "2026-12-18T00:02:14+00:00",
-   "count": 24,
+   "at": "2026-12-19T00:00:05+00:00",
+   "count": 21,
    "error": null,
    "ok": true
   },
   "europepmc": {
-   "at": "2026-12-18T00:02:15+00:00",
-   "count": 7,
+   "at": "2026-12-19T00:00:07+00:00",
+   "count": 5,
    "error": null,
    "ok": true
   },
   "pubmed": {
-   "at": "2026-12-18T00:02:14+00:00",
-   "count": 46,
+   "at": "2026-12-19T00:00:04+00:00",
+   "count": 50,
    "error": null,
    "ok": true
   }

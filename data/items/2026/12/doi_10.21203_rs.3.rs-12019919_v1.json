@@ -5,12 +5,13 @@
   "Lindebjerg J."
  ],
  "categories": [
+  "basic",
   "diagnosis",
   "treatment",
   "surgery"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "preclinical",
  "first_seen": "2026-12-18",
  "history": [
   {
@@ -20,8 +21,12 @@
   }
  ],
  "id": "doi:10.21203/rs.3.rs-12019919/v1",
- "importance": 0.63,
- "key_points_ko": [],
+ "importance": 0.56,
+ "key_points_ko": [
+  "장기 생존자 3명의 검체에서 SMO와 IFNG 유전자 발현이 단기 생존자에 비해 높게 유지되었습니다.",
+  "총 4명의 환자(장기 생존자 3명, 단기 생존자 1명)의 간 전이 조직 검체가 분석되었습니다.",
+  "세포 국소화 정보가 없는 대량 유전자 발현 데이터 해석의 한계가 확인되었습니다."
+ ],
  "last_updated": "2026-12-18",
  "links": {
   "doi": "10.21203/rs.3.rs-12019919/v1",
@@ -43,11 +48,11 @@
   "name": "Europe PMC (preprint)",
   "url": "https://europepmc.org/article/PPR/PPR1393110"
  },
- "summary_ko": "<title>Abstract</title>  <p>Background: Pancreatic ductal adenocarcinoma (PDAC) is characterized by treatment resistance and an immunosuppressive tumor microenvironment (TME). We previously proposed a triple natural killer (NK) biomarker framework integrating tumor-intrinsic, TME-associated, and NK-cell-related biomarkers.",
- "summary_source": "excerpt",
+ "summary_ko": "이 연구는 전이성 췌장관선암(PDAC) 환자의 간 전이 조직을 바탕으로 종양, 종양 미세환경, 자연살해(NK) 세포 관련 바이오마커를 통합한 삼중 NK 바이오마커 체계의 적용 가능성을 조사했습니다. 장기 생존자 3명과 단기 생존자 1명의 검체를 대상으로 RT-qPCR과 면역조직화학(IHC) 검사를 시행했습니다. 분석 결과, SMO와 IFNG 유전자 발현은 장기 생존자 검체에서 더 높게 나타났습니다. 이 탐색적 파일럿 연구는 전이성 췌장관선암에서 통합 바이오마커 체계 적용의 기술적 타당성을 보여주었으나, 추가적인 대규모 연구가 필요합니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "First Experimental Evaluation of the Triple NK Biomarker Framework in Metastatic Pancreatic Ductal Adenocarcinoma: An Exploratory Pilot Study",
- "title_ko": null,
+ "title_ko": "전이성 췌장관선암에서 삼중 NK 바이오마커 체계의 최초 실험적 평가: 탐색적 파일럿 연구",
  "trial": null,
  "type": "preprint"
 }

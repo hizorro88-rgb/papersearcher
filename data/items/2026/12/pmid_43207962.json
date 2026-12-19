@@ -1,0 +1,58 @@
+{
+ "abstract": "BACKGROUND: Emerging evidence suggests that commonly prescribed medications, including antibiotics, proton-pump inhibitors (PPI), metformin, and statins, may influence chemotherapy-related toxicity via possible modulation of the gut microbiota. In particular, interference with bacterial β-glucuronidase, which reactivates irinotecan's inactive metabolite SN-38G to active SN-38, may alter the risk of irinotecan-related diarrhea.\nOBJECTIVES: This study aimed to evaluate the association between co-medication use, that potentially modulates the gut microbiota, and irinotecan-related diarrhea in colorectal and pancreatic cancer patients.\nDESIGN: An observational, retrospective, multicenter, cohort study.\nMETHODS: Patients were included if diagnosed with colorectal or pancreatic cancer and treated with irinotecan-containing chemotherapy between 2017-2024. Patients using antibiotics, PPI, metformin, or statins within 30 days prior to the first cycle of irinotecan were compared with non-users. The primary endpoint was severe diarrhea. Secondary analyses assessed progression-free survival in palliative patients using univariable and multivariable Cox regression per tumor type.\nRESULTS: In the primary analysis, 954 patients were included. Severe diarrhea was more frequent in PPI users than non-users (18.6%vs.11.4%, p=0.002), but not significantly different for antibiotic, metformin, or statin users. PPI use was associated with worse PFS in univariable analysis in colorectal cancer patients (HR 1.37, 95%CI 1.11-1.70, p=0.004), but not multivariable analysis. Statin use was associated with worse PFS in pancreatic cancer patients in multivariable analysis (HR 1.44, 95%CI 1.04-1.99, p=0.029). Antibiotics and metformin were not significantly associated with PFS.\nCONCLUSION: PPI use may increase the risk of diarrhea experienced in patients treated with irinotecan-based chemotherapy regimens. No significant associations were observed for antibiotic, metformin, or statin use with severe irinotecan-related diarrhea.",
+ "authors": [
+  "Böhm D",
+  "Peeters SLJ",
+  "Heersche N",
+  "Böhringer S",
+  "Oomens G",
+  "Joosse M",
+  "Guiljam R",
+  "van Hellemond IEG"
+ ],
+ "categories": [
+  "treatment",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-19",
+ "history": [
+  {
+   "date": "2026-12-19",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43207962",
+ "importance": 0.58,
+ "key_points_ko": [],
+ "last_updated": "2026-12-19",
+ "links": {
+  "doi": "10.1177/17588359261500097",
+  "nct": [],
+  "pmcid": "PMC13877983",
+  "pmid": "43207962"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-06",
+ "relevance": 0.3,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Ther Adv Med Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43207962/"
+ },
+ "summary_ko": "BACKGROUND: Emerging evidence suggests that commonly prescribed medications, including antibiotics, proton-pump inhibitors (PPI), metformin, and statins, may influence chemotherapy-related toxicity via possible modulation of the gut microbiota. In particular, interference with bacterial β-glucuronidase, which reactivates irinotecan's inactive metabolite SN-38G to active SN-38, may alter the risk of irinotecan-related diarrhea.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "The association between co-medication and severe diarrhea in cancer patients treated with irinotecan-containing chemotherapy: A retrospective, multicenter study",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

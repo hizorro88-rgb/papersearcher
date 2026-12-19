@@ -11,10 +11,12 @@
   "Estrany F"
  ],
  "categories": [
+  "basic",
+  "drug",
   "treatment"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "preclinical",
  "first_seen": "2026-12-18",
  "history": [
   {
@@ -24,8 +26,12 @@
   }
  ],
  "id": "pmid:43201841",
- "importance": 0.51,
- "key_points_ko": [],
+ "importance": 0.45,
+ "key_points_ko": [
+  "AdNuPAR-wtPDT와 전구약물 dFAdo의 병용 치료는 국소적으로 세포독성 물질을 생성하여 감염되지 않은 주변 세포까지 사멸시키는 강력한 방관자 효과(bystander effect)를 나타냈습니다.",
+  "MIAPaCa-2 및 KPC-I 췌장암 동물 모델에서 AdNuPAR-wtPDT/dFAdo 병용 요법은 단독 요법 대비 유의하게 우수한 항암 효능을 입증했습니다.",
+  "치료 후 종양 조직 분석 결과, 종양 특이적 CD8+ T 세포의 침윤이 크게 증가하고 항암 면역 반응이 유도되는 양상을 보였습니다."
+ ],
  "last_updated": "2026-12-18",
  "links": {
   "doi": "10.1016/j.omton.2026.201387",
@@ -47,11 +53,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43201841/"
  },
- "summary_ko": "Arming oncolytic adenoviruses with therapeutic transgenes to boost a bystander effect is a key strategy to improve their antitumor activity. Here we describe the implementation of an enzyme/prodrug system based on the expression of the purine nucleoside 2'-deoxyribosyltransferase (PDT) from Leishmania mexicana inserted as a late gene into the AdNuPAR oncolytic backbone (AdNuPAR-PDT) in combination with the prodrug 2'-deoxy-2-fluoroadenosine (dFAdo).",
- "summary_source": "excerpt",
+ "summary_ko": "이 연구는 리슈마니아 멕시카나(Leishmania mexicana)에서 유래한 퓨린 뉴클레오사이드 2'-데옥시리보실전이효소(PDT) 유전자를 탑재한 종양용해성 아데노바이러스(oncolytic adenovirus) AdNuPAR-PDT와 전구약물 2'-데옥시-2-플루오로아데노신(dFAdo)의 병용 치료 효과를 평가했습니다. MIAPaCa-2 췌장암 이식편과 면역 기능이 유지된 KPC-I 췌장암 모델을 이용한 전임상 평가에서 AdNuPAR-wtPDT와 dFAdo의 병용 요법은 단독 요법에 비해 현저히 우수한 항암 효능을 보였습니다. 또한, AdNuPAR-wtPDT/dFAdo 치료군은 종양 내 종양 특이적 CD8+ T 세포의 침윤이 유의하게 증가하고 골수성 세포 집단은 감소하는 결과를 보였습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Oncolytic adenoviruses AdNuPAR-PDT activate nucleoside prodrugs to induce bystander killing and trigger anticancer effects",
- "title_ko": null,
+ "title_ko": "종양용해성 아데노바이러스 AdNuPAR-PDT는 뉴클레오사이드 전구약물을 활성화하여 방관자 사멸을 유도하고 항암 효과를 발휘합니다",
  "trial": null,
  "type": "paper"
 }

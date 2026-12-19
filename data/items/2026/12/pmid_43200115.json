@@ -1,0 +1,60 @@
+{
+ "abstract": "BACKGROUND: Intraductal papillary mucinous neoplasms (IPMNs) of the pancreas are cystic epithelial tumors with variable malignant potential. Mixed-type IPMNs, which involve both the main pancreatic duct (MPD) and branch ducts, are associated with a greater risk of high-grade dysplasia and invasive carcinoma. Intraductal oncocytic papillary neoplasm (IOPN) is a rare histologic subtype. The coexistence of multifocal IOPN and signet-ring cell carcinoma within a mixed-type IPMN is exceptionally rare.\nCASE PRESENTATION: A 42-year-old woman from southern Iran, presented in March 2025 with vague epigastric discomfort and weight loss. Cross-sectional imaging demonstrated diffuse dilation of the main pancreatic duct with enhancing mural nodules and a branch-duct cystic lesion in the pancreatic tail. Total pancreatectomy with splenectomy was performed. Histopathological examination revealed mixed-type IPMN with multifocal oncocytic architecture and invasive signet-ring cell carcinoma arising in an intestinal-type component. Ten of 34 resected lymph nodes contained metastatic carcinoma. The postoperative course was uneventful, and no recurrence was detected during six months of follow-up.\nCONCLUSION: This case highlights the aggressive potential of mixed-type IPMN with oncocytic and signet-ring cell features. Comprehensive imaging assessment and timely surgical resection are essential for achieving optimal oncologic outcomes.",
+ "authors": [
+  "Moradi A",
+  "Malekee H",
+  "Fakhari MS",
+  "Salahshour F"
+ ],
+ "categories": [
+  "diagnosis",
+  "surgery",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "case",
+ "first_seen": "2026-12-19",
+ "history": [
+  {
+   "date": "2026-12-19",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43200115",
+ "importance": 0.44,
+ "key_points_ko": [
+  "췌관 내 유두상 점액 종양(IPMN) 내에 호산성 췌관 내 유두상 종양(IOPN)과 침윤성 반지고리 세포 암종이 동반된 매우 드문 사례입니다.",
+  "췌전절제술 및 비장절제술을 시행하였으며, 절제된 림프절 34개 중 10개에서 전이가 확인되었습니다.",
+  "수술 후 6개월간의 추적 관찰 동안 재발 없이 경과가 양호했습니다."
+ ],
+ "last_updated": "2026-12-19",
+ "links": {
+  "doi": "10.1186/s13256-026-06642-3",
+  "nct": [],
+  "pmcid": "PMC13879275",
+  "pmid": "43200115"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Case Reports"
+ ],
+ "published_at": "2026-09-28",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Med Case Rep",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43200115/"
+ },
+ "summary_ko": "42세 여성 환자에서 호산성 구조와 침윤성 반지고리 세포 암종 특징이 함께 나타난 혼합형 췌관 내 유두상 점액 종양(IPMN) 증례입니다. 환자는 상복부 불편감과 체중 감소 증상으로 내원하여 췌전절제술 및 비장절제술을 받았습니다. 절제된 림프절 34개 중 10개에서 암 전이가 확인되었으며 수술 후 6개월 추적 관찰 동안 재발은 발견되지 않았습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Mixed-type intraductal papillary mucinous neoplasm with oncocytic and signet-ring features: a case report",
+ "title_ko": "호산성 및 반지고리 세포 특징을 동반한 혼합형 췌관 내 유두상 점액 종양: 증례 보고",
+ "trial": null,
+ "type": "paper"
+}

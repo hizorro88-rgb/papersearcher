@@ -1,0 +1,58 @@
+{
+ "abstract": "KRAS is the defining oncogenic driver of pancreatic ductal adenocarcinoma (PDAC), mutated in > 90% of tumors, predominantly at codons 12, 13, and 61. Rather than acting as a simple proliferative switch, KRAS functions as a signaling hub integrating the mitogen-activated protein kinase (MAPK), phosphoinositide 3‑kinase-protein kinase B (PI3K-AKT), and nuclear factor κB (NF-κB) pathways with metabolic and microenvironmental programs driving tumor initiation, plasticity, immune evasion, and resistance. KRAS activation is an early event in both microscopic and macroscopic precancers, although only a minority of precursor lesions progresses to invasive cancer. In established PDAC, the effects of KRAS are shaped by the variant, allelic configuration, and mutant gene dosage: distinct variants engage divergent programs, whereas increased mutant dosage is associated with poor differentiation, metastatic dissemination, and aggressive behavior. In genetically engineered mouse models, KRAS is required to maintain neoplastic growth. This evolutionary centrality has made KRAS a compelling therapeutic target. Recently discovered druggable protein surfaces have enabled the development of mutation-selective inhibitors, molecular glues, pan-RAS inhibitors, and targeted degraders, transforming KRAS into an actionable vulnerability. The development of resistance remains a major obstacle, underscoring the need for molecular monitoring and rational synergistic strategies. In parallel, vaccines targeting mutant KRAS are emerging as immune-interception tools. KRAS therefore embodies a dual, Janus-like role in pancreatic cancer: an oncogene driving both initiation and progression, but also a therapeutically exploitable vulnerability of premalignant lesions to advanced disease.",
+ "authors": [
+  "Luchini C",
+  "Hruban RH"
+ ],
+ "categories": [
+  "drug",
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-19",
+ "history": [
+  {
+   "date": "2026-12-19",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43210331",
+ "importance": 0.71,
+ "key_points_ko": [
+  "KRAS 유전자 변이는 췌관선암 환자의 90% 이상(주로 코돈 12, 13, 61번)에서 발생하는 핵심 발암 인자입니다.",
+  "변이 유전자 복제수 증가와 특정 변이 유형은 암의 분화도 저하, 전이, 공격적인 진행과 밀접하게 연관됩니다.",
+  "돌연변이 선택적 억제제, 범-RAS(pan-RAS) 억제제, 표적 분해제, 변이 KRAS 표적 백신 등 정밀 치료 전략이 개발되고 있습니다."
+ ],
+ "last_updated": "2026-12-19",
+ "links": {
+  "doi": "10.1007/s00292-026-01644-w",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43210331"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-18",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Pathologie (Heidelb)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43210331/"
+ },
+ "summary_ko": "KRAS 변이는 췌관선암(PDAC)의 90% 이상에서 발견되는 핵심 발암 요인입니다. KRAS는 단순한 증식 신호 스위치가 아니라 대사, 미세환경, 면역 회피 및 치료 내성을 조절하는 신호 허브 역할을 합니다. 최근 약물 결합 부위의 발견으로 돌연변이 선택적 억제제, 분자 접착제, 범-RAS(pan-RAS) 억제제, 표적 단백질 분해제 및 백신 개발이 활발히 진행되고 있습니다. 그러나 약제 내성 극복을 위한 분자 모니터링과 합리적인 병용 치료 전략이 여전히 중요한 과제로 남아 있습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "KRAS in pancreatic cancer evolution: from pathology to precision oncology",
+ "title_ko": "췌장암 진화에서의 KRAS: 병리학에서 정밀 종양학까지",
+ "trial": null,
+ "type": "paper"
+}

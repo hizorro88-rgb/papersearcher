@@ -6,10 +6,11 @@
   "Goswami A."
  ],
  "categories": [
+  "basic",
   "treatment"
  ],
  "entities": [],
- "evidence": "observational",
+ "evidence": "preclinical",
  "first_seen": "2026-12-18",
  "history": [
   {
@@ -19,8 +20,12 @@
   }
  ],
  "id": "doi:10.64898/2026.12.14.773914",
- "importance": 0.69,
- "key_points_ko": [],
+ "importance": 0.56,
+ "key_points_ko": [
+  "장기 생존자 21명 전원과 단기 생존자 21명 중 8명에서 엽록체 할당 리드가 검출되었습니다 (p = 1.6 × 10^-5).",
+  "Saccharopolyspora의 콕스 모델 위험비(hazard ratio)는 0.847 (95% 신뢰구간 0.704 ~ 1.020, p = 0.080)이었습니다.",
+  "나머지 후보 세균들의 p값은 0.29에서 0.38 사이로 유의하지 않았습니다."
+ ],
  "last_updated": "2026-12-18",
  "links": {
   "doi": "10.64898/2026.12.14.773914",
@@ -42,11 +47,11 @@
   "name": "Europe PMC (preprint)",
   "url": "https://europepmc.org/article/PPR/PPR1395993"
  },
- "summary_ko": "Intratumoral bacteria have been proposed as prognostic markers in pancreatic ductal adenocarcinoma (PDAC), but tumor tissue carries little microbial biomass, and several prominent tumor-microbiome findings have not held up under reanalysis. In the public 16S rRNA gene dataset of Riquelme  et al.",
- "summary_source": "excerpt",
+ "summary_ko": "본 연구는 공개된 췌관선암(PDAC) 코호트 데이터를 바탕으로 종양 내 세균이 예후 예측 인자인지 재분석했습니다. 초기에 후보로 지목된 세균들은 엽록체(chloroplast) 오염 및 분석 모델의 변수 설정 방식에 따라 통계적 유의성이 달라졌습니다. 콕스 모델(Cox model) 분석 결과, 후보 세균들의 생존율에 대한 독립적인 연관성은 명확하지 않았습니다. 연구진은 이러한 분석 결과를 정리하기 위해 PDAC-EcoMap 체계를 제시했습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "PDAC-EcoMap: plastid-associated variation and model sensitivity in survival inference for tumor bacteria in a public pancreatic cancer cohort",
- "title_ko": null,
+ "title_ko": "췌장암 종양 내 세균과 생존율 연관성 분석에 대한 재검토",
  "trial": null,
  "type": "preprint"
 }

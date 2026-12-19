@@ -25,7 +25,12 @@
  ],
  "id": "pmid:43201173",
  "importance": 0.59,
- "key_points_ko": [],
+ "key_points_ko": [
+  "콜라겐 I형 기반의 기계적으로 조절 가능한 오가노이드 플랫폼을 개발했습니다.",
+  "하이드로겔의 복합 모듈러스(complex modulus)는 약 16에서 154 Pa 범위였습니다.",
+  "콜라겐 농도가 증가하면서 췌장 성상세포(PSC)의 α-SMA 발현이 증가했습니다.",
+  "기질 강직성 단독으로는 콜라겐 하이드로겔에서 관찰된 리모델링을 재현하기에 충분하지 않았습니다."
+ ],
  "last_updated": "2026-12-18",
  "links": {
   "doi": "10.1016/j.mtadv.2026.101040",
@@ -47,11 +52,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43201173/"
  },
- "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) is characterized by a progressive desmoplastic reaction in which collagen type I accumulation remodels the extracellular matrix (ECM) and profoundly influences tumor-stroma interactions. However, the specific contributions of matrix mechanics and composition to stromal activation and cancer cell behavior remain poorly understood.",
- "summary_source": "excerpt",
+ "summary_ko": "본 연구는 췌장관선암(PDAC)의 세포외기질(ECM) 내 콜라겐 축적과 강직성이 종양과 기질 간의 상호작용에 미치는 영향을 조사하기 위해 기계적으로 조절 가능한 콜라겐 I형 기반 오가노이드 플랫폼을 개발했습니다. 콜라겐 농도가 증가함에 따라 췌장 성상세포(PSC)의 핵 및 세포골격 리모델링과 알파 평활근 액틴(α-SMA) 발현이 촉진되었습니다. 또한 콜라겐 I형 특유의 생화학적 신호가 췌장암 세포의 구조적 적응을 유도함을 확인했습니다. 이번 연구는 췌장암의 섬유화(desmoplasia) 특징을 재현하는 체외 모델을 제시합니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Collagen stiffness shapes the stromal microenvironment architecture in pancreatic cancer in vitro models",
- "title_ko": null,
+ "title_ko": "콜라겐 강직성이 체외 췌장암 모델의 기질 미세환경 구조를 형성합니다",
  "trial": null,
  "type": "paper"
 }

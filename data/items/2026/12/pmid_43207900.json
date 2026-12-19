@@ -1,0 +1,61 @@
+{
+ "abstract": "BACKGROUND: Pancreatic cancer (PC) exhibits dismal clinical outcomes, and advanced chronological age is tightly associated with elevated disease risk and poor prognosis. Nevertheless, the molecular mediators linking ageing-related molecular programs to PC progression remain incompletely defined. This study aimed to identify ageing-associated genes related to PC risk and prognosis and investigate their potential biological functions.\nMETHODS: We integrated transcriptomic data from TCGA-PAAD and multiple GEO cohorts with ageing-associated gene databases to identify candidate genes. Two-sample Mendelian randomization (MR) analysis was performed to evaluate the genetic associations between ageing-associated genes and PC risk. RAD51 expression, clinicopathological associations, prognostic significance, and related biological pathways were subsequently investigated using bioinformatics analyses. The functional effects of RAD51 were further examined in PANC-1 and AsPC-1 cells through molecular and cellular assays.\nRESULTS: RAD51 was identified as an ageing-associated candidate genetically associated with PC risk. RAD51 expression was elevated in PC tissues across multiple independent cohorts and positively correlated with patient age. Higher RAD51 expression was associated with poor tumor differentiation and unfavorable patient survival. Multivariable Cox regression identified RAD51 as an independent prognostic factor, and a RAD51-incorporated nomogram demonstrated potential value in predicting overall survival. Enrichment analysis revealed that RAD51-high tumors were characterized by enhanced cell-cycle progression, chromosome segregation, and DNA damage checkpoint-related pathways. In vitro experiments showed that RAD51 knockdown aggravated DNA-damage accumulation (elevated γ-H2AX), suppressed cell viability, migration and invasion, and triggered apoptosis in PANC-1 and AsPC-1 cells.\nCONCLUSION: These findings suggest that RAD51 serves as an ageing-related prognostic biomarker, which sustains PC malignant behaviors by maintaining DNA-damage tolerance and genome stability, highlighting its potential as a therapeutic target for PC.",
+ "authors": [
+  "Luo P",
+  "Cheng Y",
+  "Wang H",
+  "Xu H",
+  "Wang T",
+  "Luo W",
+  "Xu F",
+  "Wang Z"
+ ],
+ "categories": [
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-19",
+ "history": [
+  {
+   "date": "2026-12-19",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43207900",
+ "importance": 0.51,
+ "key_points_ko": [
+  "RAD51은 노화와 연관되어 췌장암 발병 위험을 높이고 환자의 불량한 생존율을 예측하는 독립적인 예후 인자로 확인되었습니다.",
+  "RAD51 발현이 높은 췌장암 조직은 세포 주기 진행, 염색체 분리, DNA 손상 점검 관련 경로가 활성화되어 있었습니다.",
+  "세포실험(PANC-1, AsPC-1)에서 RAD51을 억제하자 DNA 손상 지표(γ-H2AX)가 증가하고 세포 생존, 이동, 침습이 감소하며 세포 사멸이 유도되었습니다."
+ ],
+ "last_updated": "2026-12-19",
+ "links": {
+  "doi": "10.3389/fcell.2026.2019463",
+  "nct": [],
+  "pmcid": "PMC13877610",
+  "pmid": "43207900"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-03",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Cell Dev Biol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43207900/"
+ },
+ "summary_ko": "본 연구는 노화와 관련된 유전체 데이터베이스 및 췌장암 환자 데이터를 분석하여 췌장암의 발병 위험과 불량한 예후에 관여하는 핵심 유전자로 RAD51을 확인했습니다. 췌장암 조직에서 RAD51의 발현은 정상보다 높았으며, 환자의 나이가 많을수록 더 높게 나타났습니다. 또한 RAD51의 발현이 높을수록 종양의 분화도가 나쁘고 전체 생존율이 불량했습니다. 췌장암 세포주 실험 결과, RAD51 유전자를 억제했을 때 DNA 손상이 축적되어 암세포 증식 및 침습이 억제되고 세포 사멸이 유도되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Ageing-related RAD51 sustains genome stability to drive malignant progression of pancreatic cancer",
+ "title_ko": "노화 연관 유전자 RAD51의 유전체 안정성 유지를 통한 췌장암 악성 진행 촉진",
+ "trial": null,
+ "type": "paper"
+}

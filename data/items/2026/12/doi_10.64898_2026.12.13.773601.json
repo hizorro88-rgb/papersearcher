@@ -1,0 +1,57 @@
+{
+ "abstract": "Oncogenic KRAS drives pancreatic cancer progression by regulating both tumor-intrinsic signaling and the surrounding tumor microenvironment. Although pharmacologic RAS inhibitors have shown therapeutic promise, whether they recapitulate the established microenvironmental effects of genetic KRAS inactivation remains unclear. Here, we generated a single cell RNA sequencing atlas of 303,045 cells from 32 mice spanning all stages of pancreatic carcinogenesis, from healthy pancreas through premalignant pancreatic intraepithelial neoplasia (PanIN), pancreatic cancer, and metastasis, with genetic and pharmacologic RAS pathway perturbations. We identified distinct fibroblast and macrophage transcriptional programs associated with disease progression and examined their responses to epithelial-specific KRAS inactivation or systemic RAS inhibition. Both interventions increased the abundance of interferon-activated  Ccr2 + macrophages but induced divergent fibroblast responses. Genetic KRAS inactivation promoted quiescent fibroblast programs, whereas pharmacologic RAS inhibition largely preserved PanIN-associated fibroblast states while expanding a biosynthesis program characterized by increased ribosome biogenesis and translation. Projection of pancreas-derived transcriptional programs onto matched distant tissues revealed this biosynthesis program was similarly enriched in lung fibroblasts following RAS inhibition, suggesting systemic stromal remodeling. Finally, analysis of metastatic lungs treated with the RAS inhibitor followed by withdrawal of treatment revealed increased tumor cell growth-associated transcriptional programs, including MYC and E2F targets, despite no evidence of restored KRAS activity, alongside expansion of inflammatory and myofibroblast programs. Together, these findings indicate that whereas pharmacologic RAS inhibition preserves PanIN-associated fibroblast states and promotes systemic stromal remodeling, genetic KRAS inactivation induces a fibroblast quiescence program. These results suggest that systemic microenvironmental responses to RAS-targeted therapies may contribute to tumor adaptation following therapeutic withdrawal, with potential implications for resistance. This study also provides a resource for investigating microenvironmental signaling following RAS perturbations throughout PDAC carcinogenesis.",
+ "authors": [
+  "Lasse Opsahl EL",
+  "Espinoza CE",
+  "Okoye JO",
+  "Giridharan T",
+  "Kumar RJ",
+  "Wang J",
+  "Shugars E",
+  "Zhang Y"
+ ],
+ "categories": [
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-19",
+ "history": [
+  {
+   "date": "2026-12-19",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.64898/2026.12.13.773601",
+ "importance": 0.63,
+ "key_points_ko": [],
+ "last_updated": "2026-12-19",
+ "links": {
+  "doi": "10.64898/2026.12.13.773601",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-16",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "bioRxiv",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1397310"
+ },
+ "summary_ko": "Oncogenic KRAS drives pancreatic cancer progression by regulating both tumor-intrinsic signaling and the surrounding tumor microenvironment. Although pharmacologic RAS inhibitors have shown therapeutic promise, whether they recapitulate the established microenvironmental effects of genetic KRAS inactivation remains unclear.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Tissue Niches Adapt Throughout PDAC Carcinogenesis and Undergo Systemic Remodeling following Genetic KRAS Inactivation and Pharmacologic RAS inhibition",
+ "title_ko": null,
+ "trial": null,
+ "type": "preprint"
+}

@@ -1,0 +1,58 @@
+{
+ "abstract": "BACKGROUND: Pancreatic ductal adenocarcinoma (PDAC) surveillance is recommended for individuals with a genetic risk of PDAC who meet gene-specific age and family history criteria. We determined the sensitivity of surveillance eligibility criteria among individuals with a genetic risk of PDAC.\nPATIENTS AND METHODS: In this retrospective cohort study, individuals with PDAC and a genetic predisposition were identified from a commercial laboratory registry cohort (n=10,917) and an oncology clinic cohort (n=1,523). Genetic predisposition to PDAC was defined as a pathogenic germline variant (PGV) in ≥1 of the following genes: ATM, BRCA1, BRCA2, PALB2, MLH1, MSH2, EPCAM, MSH6, TP53, STK11, or CDKN2A. Gene-specific age and family history criteria for surveillance eligibility were defined according to existing national guidelines.\nRESULTS: A total of 928 (8.5%) individuals with PDAC in the laboratory cohort and 148 (9.7%) in the clinic cohort carried a PGV in PDAC predisposition genes. PGV carriers were more likely to have a history of cancer and to be diagnosed with PDAC at an earlier age (median, 63 vs 66 years). Only 211 of 928 (22.7%) and 37 of 148 (25.0%) individuals in the laboratory and clinic cohorts, respectively, met gene-specific eligibility criteria. Although 792 of 928 (85.3%) and 133 of 148 (89.9%) of PGV carriers met age criteria for surveillance eligibility, only 196 of 892 (22.0%) and 35 of 143 (24.5%) met family history criteria. Among BRCA2 and ATM PGV carriers, who accounted for 63% of PGV carriers across the 2 cohorts, only 21.7% and 27.4%, respectively, met the family history criterion.\nCONCLUSIONS: Among individuals with monogenic PDAC risk, family history of PDAC is an ineffective tool for determining which individuals might benefit from pancreatic cancer surveillance. Our data suggest that family history as a criterion for PDAC surveillance eligibility should be reevaluated and support the recent removal of the family history requirement for BRCA2 and ATM PGV carriers from the NCCN Guidelines for Genetic/Familial High-Risk Assessment: Breast, Ovarian, Pancreatic, and Prostate.",
+ "authors": [
+  "Maoz A",
+  "Horiguchi M",
+  "Rosenberg D",
+  "Cahill S",
+  "Buehler R",
+  "Frucht N",
+  "Ukaegbu C",
+  "Chittenden A"
+ ],
+ "categories": [
+  "trial",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-19",
+ "history": [
+  {
+   "date": "2026-12-19",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43205019",
+ "importance": 0.77,
+ "key_points_ko": [],
+ "last_updated": "2026-12-19",
+ "links": {
+  "doi": "10.6004/jnccn.2026.7071",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43205019"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-17",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Natl Compr Canc Netw",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43205019/"
+ },
+ "summary_ko": "BACKGROUND: Pancreatic ductal adenocarcinoma (PDAC) surveillance is recommended for individuals with a genetic risk of PDAC who meet gene-specific age and family history criteria. We determined the sensitivity of surveillance eligibility criteria among individuals with a genetic risk of PDAC.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Sensitivity of Pancreatic Cancer Surveillance Eligibility Criteria Among Individuals With Hereditary Risk",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

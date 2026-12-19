@@ -1,0 +1,59 @@
+{
+ "abstract": "Chromatin-associated ubiquitin signaling coordinates repair-factor assembly at DNA double-strand breaks (DSBs). The RNF8-RNF168 cascade drives H2A-associated ubiquitin signaling, but whether additional ligases sustain this response remains unclear. We identify RNF167 as an ATM-responsive E3 ligase supporting chromatin ubiquitin signaling and DSB repair. Following DNA damage, ATM phosphorylates RNF167 at threonine 288, enabling MDC1 FHA-domain binding and recruitment to DSB-flanking chromatin. RNF167 promotes H2A K13/15-associated ubiquitin signaling, enhances BRCA1 and 53BP1 accumulation, and supports efficient repair of DSBs. Functionally, RNF167 contributes to homologous recombination and nonhomologous end joining and limits tumor sensitivity to genotoxic stress and PARP inhibition. In two independent patient-derived xenograft models with relatively high RNF167 and low RNF168 abundance, a competitive phospho-T288 cell-penetrating peptide impaired repair-factor recruitment and enhanced olaparib antitumor activity, consistent with disruption of RNF167-MDC1 engagement. These findings identify RNF167 as an ATM-responsive regulator of DSB-associated chromatin ubiquitin signaling and suggest that the RNF167-MDC1 axis may represent a candidate therapeutic vulnerability in selected tumor contexts.",
+ "authors": [
+  "Xu R",
+  "Xu X",
+  "Chen X",
+  "Huo Z",
+  "Zhai J",
+  "Lou Z",
+  "Zeng X",
+  "Deng M"
+ ],
+ "categories": [
+  "drug"
+ ],
+ "entities": [
+  "olaparib"
+ ],
+ "evidence": "other",
+ "first_seen": "2026-12-19",
+ "history": [
+  {
+   "date": "2026-12-19",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43210860",
+ "importance": 0.6,
+ "key_points_ko": [],
+ "last_updated": "2026-12-19",
+ "links": {
+  "doi": "10.1126/sciadv.aeh5971",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43210860"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-18",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Sci Adv",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43210860/"
+ },
+ "summary_ko": "Chromatin-associated ubiquitin signaling coordinates repair-factor assembly at DNA double-strand breaks (DSBs). The RNF8-RNF168 cascade drives H2A-associated ubiquitin signaling, but whether additional ligases sustain this response remains unclear.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "RNF167 reinforces DNA damage-induced chromatin ubiquitin signaling and restricts PARP inhibitor sensitivity in pancreatic cancer",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

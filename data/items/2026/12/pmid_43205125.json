@@ -1,0 +1,50 @@
+{
+ "abstract": "OBJECTIVE: To comprehensively characterize the multi-omic landscape, molecular taxonomy and tumour microenvironmental heterogeneity associated with small ubiquitin-like modifier (SUMO)-related regulators in pancreatic ductal adenocarcinoma (PDAC), and to elucidate the functional contribution of the SUMO E3 ligase NSMCE2 to PDAC malignant progression.\nMETHODS: Multi-dimensional datasets from TCGA-PAAD, GTEx, GEO cohorts and single-cell RNA sequencing platforms were integrated to delineate transcriptional alterations, genomic variations, DNA methylation patterns and clinical prognostic relevance of SUMO-related genes in PDAC. A SUMO-related transcriptomic score was established using single-sample gene set enrichment analysis (ssGSEA), followed by exploratory consensus clustering of TCGA-PAAD samples using SUMO-related genes associated with overall survival within the same cohort. Pathway enrichment and immune characteristics were compared across the identified clusters, while potential cell-cell communication patterns were explored in score-defined ductal epithelial groups. The candidate driver gene NSMCE2 was prioritized through an integrative analytical framework incorporating differential expression analysis, Cox proportional hazards modelling, LASSO regression, copy number variation profiling and correlation analyses. The biological function of NSMCE2 was experimentally validated in PANC-1 and BxPC-3 cells through loss-of-function and rescue approaches, including CCK-8 assays, colony formation assays, Transwell invasion assays and Western blot analyses.\nRESULTS: Comprehensive multi-omics profiling revealed widespread transcriptional, genomic and epigenetic alterations of SUMO-related genes in PDAC. Higher SUMO-related transcriptional scores were associated with shorter overall survival in the TCGA-PAAD cohort (P < 0.001). Exploratory consensus clustering identified three SUMO-associated transcriptomic clusters (C1-C3), with C1 exhibiting the shortest survival and prominent enrichment of E2F target programmes, G2/M checkpoint regulation, MYC target pathways, DNA repair-related programmes and PI3K-AKT-mTOR signalling. SUMO-related transcriptional scores were associated with differences in estimated immune and stromal characteristics and with the expression of immune regulatory molecules, including NT5E and CD274. Single-cell transcriptomic analysis further revealed substantial heterogeneity in SUMO-related gene-expression programmes across distinct cell populations. CellChat analysis identified exploratory differences in inferred potential ligand-receptor interaction patterns between SUMO-score-defined groups within the ductal epithelial compartment. NSMCE2 was markedly upregulated in PDAC tissues and cell lines, positively correlated with gene-level copy-number log2 ratios and SUMO-related transcriptional scores, and independently associated with inferior overall survival. Functional experiments demonstrated that NSMCE2 depletion significantly suppressed PDAC cell proliferation and clonogenic potential and reduced the number of cells traversing Matrigel-coated Transwell membranes. These changes were accompanied by reduced Cyclin B1 abundance, increased inhibitory CDK1 Tyr15 phosphorylation, decreased SUMO2/3 immunoreactive signals, and increased γH2AX and p-CHK1 levels. NSMCE2 re-expression partially reversed these molecular and phenotypic changes.\nCONCLUSION: SUMO-related transcriptional programmes are associated with molecular heterogeneity, adverse survival characteristics and tumour microenvironmental features in PDAC. NSMCE2 was identified as a candidate regulator associated with copy-number gain and unfavourable prognosis. Functional experiments supported its contribution to PDAC cell proliferation and clonogenic growth, accompanied by changes in SUMO2/3 immunoreactive signals and DNA damage/checkpoint-associated markers. Further studies are required to clarify the underlying molecular mechanisms.",
+ "authors": [
+  "Huang S"
+ ],
+ "categories": [
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-19",
+ "history": [
+  {
+   "date": "2026-12-19",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43205125",
+ "importance": 0.77,
+ "key_points_ko": [],
+ "last_updated": "2026-12-19",
+ "links": {
+  "doi": "10.1016/j.bbrc.2026.155072",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43205125"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-17",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Biochem Biophys Res Commun",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43205125/"
+ },
+ "summary_ko": "OBJECTIVE: To comprehensively characterize the multi-omic landscape, molecular taxonomy and tumour microenvironmental heterogeneity associated with small ubiquitin-like modifier (SUMO)-related regulators in pancreatic ductal adenocarcinoma (PDAC), and to elucidate the functional contribution of the SUMO E3 ligase NSMCE2 to PDAC malignant progression. METHODS: Multi-dimensional datasets from TCGA-PAAD, GTEx, GEO cohorts and single-cell RNA sequencing platforms were integrated to delineate transcr…",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Integrative transcriptomic and single-cell analyses identify NSMCE2 as a candidate SUMO-associated regulator in pancreatic ductal adenocarcinoma",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

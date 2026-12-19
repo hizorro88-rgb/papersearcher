@@ -1,0 +1,62 @@
+{
+ "abstract": "Patients with pancreatic cancer have the highest rates and most severe forms of cancer cachexia, but its underlying mechanisms remain poorly understood and therapeutically intractable. Parathyroid hormone-related protein (PTHrP) has been clinically implicated in cachexia, with circulating levels correlating with increased weight loss in patients with pancreatic ductal adenocarcinoma (PDAC). Here, we show that tumor cell PTHrP is elevated in patients with cachectic PDAC and use mouse models to functionally demonstrate that the loss of PTHrP blocks cachectic wasting, dramatically extending overall survival. The re-expression of PTHrP in lowly cachectic models is sufficient to induce wasting and reduce survival, which is reversed by the conditional deletion of the PTHrP receptor, Pth1r, in adipocytes. Mechanistically, tumor-derived PTHrP suppresses de novo lipogenesis (DNL) in adipocytes, rewiring adipose tissue metabolism to promote wasting. Lastly, the pharmacological disruption of the PTHrP-PTH1R-DNL signaling axis by anti-PTHrP therapy or DNL restoration therapy abrogates wasting, highlighting that a targeted disruption of tumor-adipose crosstalk is effective at limiting cachexia.",
+ "authors": [
+  "Bhalerao N",
+  "Johnson C",
+  "Ogoti Y",
+  "Peura J",
+  "Vo P",
+  "Berard B",
+  "Chen Q",
+  "Korobkina ED"
+ ],
+ "categories": [
+  "basic",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-19",
+ "history": [
+  {
+   "date": "2026-12-19",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43206572",
+ "importance": 0.61,
+ "key_points_ko": [
+  "췌장관선암(PDAC) 환자 및 마우스 모델에서 종양 유래 PTHrP 수치 증가가 악액질 체중 감소와 직접 연관됨을 밝혔습니다.",
+  "PTHrP는 지방세포의 신규 지방합성(DNL)을 억제하여 지방 대사를 악액질 유발 방향으로 변형시킵니다.",
+  "항PTHrP 치료 또는 DNL 복원 치료를 통해 PTHrP-PTH1R-DNL 신호축을 차단하면 악액질 억제 및 생존 기간 연장 효과가 관찰되었습니다."
+ ],
+ "last_updated": "2026-12-19",
+ "links": {
+  "doi": "10.1038/s43018-026-01277-1",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43206572"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-16",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Nat Cancer",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43206572/"
+ },
+ "summary_ko": "췌장암 환자에서 흔하게 발생하는 악액질(cachexia)의 새로운 발생 기전을 밝힌 전임상 연구입니다. 연구진은 췌장암 세포에서 분비되는 부갑상선 호르몬 관련 단백질(PTHrP)이 지방세포의 신규 지방합성(DNL)을 억제하여 악액질을 유발함을 확인했습니다. 동물 모델 실험에서 PTHrP 신호를 차단하거나 항PTHrP 치료를 적용했을 때 악액질 체중 감소가 억제되고 생존 기간이 연장되었습니다. 이는 종양과 지방 조직 간의 대사 교류를 차단하는 치료법이 췌장암 악액질 억제에 효과적일 수 있음을 시사합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Pancreatic cancer cachexia is mediated by PTHrP-driven disruption of adipose de novo lipogenesis",
+ "title_ko": "췌장암 악액질은 PTHrP에 의한 지방 조직의 신규 지방합성 장애로 유발됩니다",
+ "trial": null,
+ "type": "paper"
+}

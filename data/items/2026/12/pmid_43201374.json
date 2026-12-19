@@ -8,10 +8,11 @@
   "Mao F"
  ],
  "categories": [
+  "basic",
   "treatment"
  ],
  "entities": [],
- "evidence": "observational",
+ "evidence": "preclinical",
  "first_seen": "2026-12-18",
  "history": [
   {
@@ -21,8 +22,12 @@
   }
  ],
  "id": "pmid:43201374",
- "importance": 0.72,
- "key_points_ko": [],
+ "importance": 0.59,
+ "key_points_ko": [
+  "간 전이암에서 악성 상피 세포군 2의 비율은 20.3%로 원발암의 15.0%보다 높았습니다.",
+  "높은 기계학습 유래 줄기세포능 시그니처(MLSS)는 더 불량한 생존율과 연관되었습니다.",
+  "BHLHE40은 두 개의 프로모터 조절 요소를 통해 SNAI1 전사를 활성화하여 침습과 이동을 촉진했습니다."
+ ],
  "last_updated": "2026-12-18",
  "links": {
   "doi": "10.3389/fcell.2026.1995688",
@@ -44,11 +49,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43201374/"
  },
- "summary_ko": "BACKGROUND: Stem-like tumor-cell states are associated with metastatic progression in pancreatic ductal adenocarcinoma (PDAC), but their heterogeneity, prognostic relevance, and transcriptional regulation in liver metastases remain incompletely defined. METHODS: Single-cell RNA sequencing data from 18 primary PDAC and nine liver metastasis samples were analysed using copy-number inference, stemness scoring and pathway analysis.",
- "summary_source": "excerpt",
+ "summary_ko": "본 연구는 췌관선암(PDAC)의 간 전이 부위에서 줄기세포능(stemness)과 상피간엽전이(EMT) 성향이 높은 악성 상피 세포군이 더 큰 비율을 차지함을 밝혔습니다. TCGA 및 GEO 데이터셋을 기반으로 기계학습 유래 줄기세포능 시그니처(MLSS)를 개발하여 예후 예측과의 연관성을 평가했습니다. 세포 실험과 동물 모델을 통해 BHLHE40이 SNAI1 전사를 활성화하여 침습과 이동을 촉진한다는 사실을 규명했습니다. 초록에 명시되지 않음.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Integrated single-cell and machine-learning analyses identify a metastasis-associated stemness program and a candidate BHLHE40-SNAI1 regulatory connection in pancreatic ductal adenocarcinoma",
- "title_ko": null,
+ "title_ko": "단일세포 및 기계학습 분석을 통한 췌장암의 전이 연관 줄기세포능 프로그램 및 BHLHE40-SNAI1 조절 축 규명",
  "trial": null,
  "type": "paper"
 }

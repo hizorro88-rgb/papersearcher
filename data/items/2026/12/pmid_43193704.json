@@ -1,0 +1,64 @@
+{
+ "abstract": "Hypoxia along with N6-methyladenosine (m6A) plays crucial roles in human tumorigenesis by influencing nearly every aspect of RNA metabolism. Nevertheless, the physiological signals that regulate the equilibrium between methylation and demethylation under hypoxic conditions have yet to be elucidated. Furthermore, the role of m6A methylation-mediated adaptation to hypoxia and the resultant phenotypic shift in pancreatic neuroendocrine neoplasms (pNENs) has not been thoroughly investigated. In this study, we demonstrated a significant reduction in m6A levels in pNENs cells subjected to hypoxia, which was correlated with the advancement of pNENs. Mechanistically, hypoxia-induced downregulation of USP38 in pNENs cells led to diminished m6A levels by promoting ubiquitination-dependent degradation of METTL3 and WTAP. This reduction in m6A modification was mediated through IGF2BP3, resulting in decreased mRNA stability of TGFBI. Additionally, TGFBI was found to bind to Integrin β 1(ITGB1) and negatively regulated ITGB1, thus enhancing its expression in pNENs and promoting proliferation and metastasis via the activation of the Integrin/FAK pathway. These findings offer novel insights into the mechanisms by which tumor cells adapt to hypoxic environments and suggest potential novel therapeutic targets for pNENs.",
+ "authors": [
+  "Liu P",
+  "Lu F",
+  "Hu C",
+  "Chen J",
+  "Han X",
+  "Bao J",
+  "Sun W",
+  "Xu Y"
+ ],
+ "categories": [
+  "basic",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-19",
+ "history": [
+  {
+   "date": "2026-12-19",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43193704",
+ "importance": 0.41,
+ "key_points_ko": [
+  "저산소 환경에서 USP38 감소에 의한 METTL3 및 WTAP 분해가 pNENs 세포 내 m6A 변형 수준을 낮춤을 확인했습니다.",
+  "m6A 변형 감소는 IGF2BP3를 통해 TGFBI mRNA의 안정성을 감소시켰습니다.",
+  "TGFBI 감소로 인해 Integrin β 1(ITGB1)/FAK 신호전달 경로가 활성화되어 pNENs의 증식과 전이가 촉진되었습니다."
+ ],
+ "last_updated": "2026-12-19",
+ "links": {
+  "doi": "10.1007/s00018-026-06452-2",
+  "nct": [],
+  "pmcid": "PMC13874091",
+  "pmid": "43193704"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-09-22",
+ "relevance": 0.36,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cell Mol Life Sci",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43193704/"
+ },
+ "summary_ko": "본 연구는 저산소 환경이 췌장 신경내분비종양(pNENs)의 세포 적응 및 진행에 미치는 분자 기전을 규명했습니다. 저산소 상태에서는 USP38 감소로 인해 METTL3 및 WTAP 단백질의 분해가 촉진되어 RNA의 N6-메틸아데노신(m6A) 변형 수치가 크게 낮아졌습니다. 이는 IGF2BP3를 거쳐 TGFBI mRNA의 안정성을 낮추고, Integrin β 1(ITGB1)에 대한 억제력을 약화시켜 Integrin/FAK 신호전달 경로를 활성화했습니다. 결과적으로 이러한 분자 경로 변화는 췌장 신경내분비종양 세포의 증식과 전이를 촉진했습니다.",
+ "summary_source": "llm",
+ "tags": [
+  "신경내분비종양"
+ ],
+ "title": "Hypoxia down-regulates METTL3 and WTAP activating Integrin/FAK signaling through m6A/IGF2BP3 dependent manners in TGFBI mRNA to promote pancreatic neuroendocrine neoplasms progression",
+ "title_ko": "저산소 환경이 METTL3 및 WTAP을 감소시켜 m6A/IGF2BP3 의존성 TGFBI mRNA 조절과 Integrin/FAK 신호전달 활성화를 통해 췌장 신경내분비종양 진행을 촉진하는 기전",
+ "trial": null,
+ "type": "paper"
+}

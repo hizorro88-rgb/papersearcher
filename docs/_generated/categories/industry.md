@@ -16,19 +16,25 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 75건 · 최근 30일 33건
+전체 75건 · 최근 30일 32건
 
 월별 보기: [2026-12](industry/2026-12.md) · [2026-11](industry/2026-11.md) · [2026-10](industry/2026-10.md)
 
 ## 최근 30일
 
 <a id="doi-10.64898-2026.12.14.26370433"></a>
-#### [Multi-omics profiling of pancreatic cancer in South African patients](https://europepmc.org/article/PPR/PPR1395834)
-`프리프린트` `기타` `제약사·규제` · 2026-12-16 · Europe PMC (preprint) · medRxiv · 중요도 0.63
+#### [남아프리카공화국 췌장암 환자에 대한 다중오믹스 프로파일링](https://europepmc.org/article/PPR/PPR1395834)
+<small>Multi-omics profiling of pancreatic cancer in South African patients</small>
 
-<h4>Background: </h4> Pancreatic ductal adenocarcinoma (PDAC) remains under-characterised in African populations, and integrated multi-omics data from African patients are scarce. We profiled archival formalin-fixed paraffin-embedded (FFPE) tissues from South African patients and integrated genomics, transcriptomics and proteomics profiles to characterise tumour biology.
+`프리프린트` `전임상` `기초연구` `제약사·규제` · 2026-12-16 · Europe PMC (preprint) · medRxiv · 중요도 0.56
 
-<small>[원문](https://europepmc.org/article/PPR/PPR1395834) · [DOI](https://doi.org/10.64898/2026.12.14.26370433) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.14.26370433)</small>
+이 연구는 남아프리카공화국의 췌장관선암(PDAC) 환자들을 대상으로 유전체학, 전사체학, 단백질체학 데이터를 통합하여 종양 생물학을 특성 분석했습니다. 췌장두부암 환자 11명의 종양 및 정상 조직을 대상으로 전엑솜 시퀀싱(WES), RNA 시퀀싱, 단백질체 분석을 수행했습니다. 분석 결과 세포외기질(ECM) 관련 경로가 상향 조절되었으며, 5명의 환자에서 KRAS 핫스팟 변이가 검출되었습니다. 본 연구는 소규모 PDAC 코호트에서 ECM 관련 변화와 면역 추정치의 이질성을 기술했습니다.
+
+- 11명의 PDAC 환자 중 5명에서 KRAS 핫스팟 변이가 검출되었습니다.
+- 차등 발현 유전자 분석 결과 세포외기질(ECM) 조직화 및 관련 경로가 상향 조절되었습니다.
+- 19명의 단백질체 코호트에서 97개의 단백질이 조절 장애를 보였습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1395834) · [DOI](https://doi.org/10.64898/2026.12.14.26370433) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.14.26370433)</small>
 
 ---
 <a id="pmid-43194905"></a>
@@ -502,20 +508,5 @@ search:
 - 영양실조와 손상된 조직 치유는 각각 6%를 차지했습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43044527/) · [DOI](https://doi.org/10.1016/j.ejso.2026.112380) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43044527)</small>
-
----
-<a id="pmid-43040186"></a>
-#### [다락소나십: 최초 승인](https://pubmed.ncbi.nlm.nih.gov/43040186/)
-<small>Daraxonrasib: First Approval</small>
-
-`논문` `종설` `신약·치료제` `제약사·규제` · 2026-11-17 · PubMed · Drugs · 중요도 0.61
-
-Revolution Medicines가 개발한 경구용 다중선택적 비공유 결합 RAS(ON) 저해제인 daraxonrasib(다락소나십)이 고형암 치료제로 개발되고 있습니다. 이 약물은 전이성 췌관선암(PDAC) 성인 환자를 대상으로 2026년 8월 26일 미국에서 최초로 승인을 받았습니다. 대상 환자는 적어도 한 가지 이전 전신 항암 치료를 받았거나 다약제 전신 치료 대상이 아닌 환자들입니다. 이 기사는 전이성 PDAC에 대한 첫 승인으로 이어진 daraxonrasib의 개발 주요 단계를 요약합니다.
-
-- daraxonrasib(다락소나십)은 췌관선암(PDAC)을 포함한 고형암 치료를 위한 경구용 RAS(ON) 저해제입니다.
-- 2026년 8월 26일 미국에서 전이성 췌관선암(PDAC) 성인 환자를 대상으로 최초 승인을 받았습니다.
-- 적어도 한 가지 이전 전신 항암 치료를 받았거나 다약제 전신 치료 대상이 아닌 환자가 대상입니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43040186/) · [DOI](https://doi.org/10.1007/s40265-026-02414-x) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43040186)</small>
 
 ---
