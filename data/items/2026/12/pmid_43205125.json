@@ -4,10 +4,11 @@
   "Huang S"
  ],
  "categories": [
+  "basic",
   "treatment"
  ],
  "entities": [],
- "evidence": "observational",
+ "evidence": "preclinical",
  "first_seen": "2026-12-19",
  "history": [
   {
@@ -17,8 +18,12 @@
   }
  ],
  "id": "pmid:43205125",
- "importance": 0.77,
- "key_points_ko": [],
+ "importance": 0.64,
+ "key_points_ko": [
+  "TCGA 코호트 분석 결과, SUMO 관련 전사 점수가 높은 췌장암 환자는 전체 생존기간이 유의하게 짧았습니다(P < 0.001).",
+  "SUMO 발현 패턴에 따른 세 개 군집 중 C1 군집은 가장 예후가 나빴으며 E2F 표적, G2/M 체크포인트, MYC 경로, DNA 복구 및 PI3K-AKT-mTOR 신호가 풍부하게 나타났습니다.",
+  "췌장암 세포주에서 NSMCE2 유전자를 억제한 결과 암세포 증식 및 침습이 감소하고, DNA 손상 지표인 γH2AX 및 p-CHK1 수치가 증가했습니다."
+ ],
  "last_updated": "2026-12-19",
  "links": {
   "doi": "10.1016/j.bbrc.2026.155072",
@@ -40,11 +45,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43205125/"
  },
- "summary_ko": "OBJECTIVE: To comprehensively characterize the multi-omic landscape, molecular taxonomy and tumour microenvironmental heterogeneity associated with small ubiquitin-like modifier (SUMO)-related regulators in pancreatic ductal adenocarcinoma (PDAC), and to elucidate the functional contribution of the SUMO E3 ligase NSMCE2 to PDAC malignant progression. METHODS: Multi-dimensional datasets from TCGA-PAAD, GTEx, GEO cohorts and single-cell RNA sequencing platforms were integrated to delineate transcr…",
- "summary_source": "excerpt",
+ "summary_ko": "본 연구는 췌관선암(PDAC)에서 소형 유비퀴틴 유사 조절자(SUMO) 관련 인자들의 특성과 종양 미세환경 이질성을 다중 오믹스 및 단일 세포 전사체 데이터로 분석했습니다. SUMO 관련 전사 점수가 높은 환자군은 유의하게 짧은 전체 생존기간을 보였습니다. 연구진은 통합 분석을 통해 핵심 인자로 SUMO E3 연결효소인 NSMCE2를 도출했습니다. 세포 실험(PANC-1 및 BxPC-3) 결과, NSMCE2를 억제하면 췌장암 세포의 증식, 군집 형성, 침습 능력이 유의미하게 억제되었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Integrative transcriptomic and single-cell analyses identify NSMCE2 as a candidate SUMO-associated regulator in pancreatic ductal adenocarcinoma",
- "title_ko": null,
+ "title_ko": "통합 전사체 및 단일 세포 분석을 통한 췌관선암의 SUMO 관련 후보 조절 인자 NSMCE2 규명",
  "trial": null,
  "type": "paper"
 }

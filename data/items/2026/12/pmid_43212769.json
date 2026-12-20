@@ -1,0 +1,62 @@
+{
+ "abstract": "We characterize the clinicogenomic landscape of the AACR Project GENIE pancreatic cancer (PC) cohort. Clinicogenomic data from 1040 patients with PC were aggregated. Suspected pathogenic germline homologous recombination deficiency (HRD) variants were identified using established founder mutations. Survival analyses used risk set adjustment. KRAS was altered in 86% (N=898), followed by TP53 (70%, N=726), CDKN2A/B (34%, N=339), SMAD4 (22%, N=234), and MTAP (9.8%, N=26). KRAS most commonly co-occurred with TP53 (76.3%), CDKN2A (20.6%), and SMAD4 (19.6%) mutations, but rarely with HRD genes. KRASmut tumors were associated with shorter OS than KRASwt tumors (median: 14 vs. 20 mo, p=0.002), although OS did not differ by KRAS mutation (p=0.35). TP53 (median: 13 vs. 19 mo, p<0.001) and CDKN2A/B (median: 11 vs. 17 mo, p<0.001) mutations were also associated with worse OS, whereas the association with SMAD4 mutations was not significant. Patients with HRD mutations had longer OS than HRD wt patients (median: 24 vs. 14 mo., p=0.048. Suspected pathogenic germline HRD variants were associated with numerically longer OS (26 mo., 95% CI 22, Not Reached) than somatic HRD variants (19 mo., 95% CI 7,31) and HRD wt tumors (14 mo., 95% CI 13, 16), although not statistically significant (p=0.065). This study provides real-world evidence on the associations between driver mutations and survival, confirming findings from prior single institution studies, while offering methodological guidance for the analysis of these increasingly common real-world datasets.",
+ "authors": [
+  "Jolissaint JS",
+  "Brown S",
+  "Lavery JA",
+  "Deng Y",
+  "Schultz N",
+  "Walch H",
+  "Kehl KL",
+  "Nichols C"
+ ],
+ "categories": [
+  "treatment",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-19",
+ "history": [
+  {
+   "date": "2026-12-19",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43212769",
+ "importance": 0.69,
+ "key_points_ko": [
+  "KRAS 변이 환자의 전체 생존기간 중앙값은 14개월로, 정상형(KRAS wt) 환자의 20개월 대비 유의하게 짧았습니다(p=0.002).",
+  "TP53(13개월 대 19개월) 및 CDKN2A/B(11개월 대 17개월) 변이 역시 불량한 생존기간과 연관이 있었습니다(모두 p<0.001).",
+  "상동재조합결핍(HRD) 변이가 있는 환자의 전체 생존기간 중앙값은 24개월로 정상형 환자의 14개월 대비 길었습니다(p=0.048)."
+ ],
+ "last_updated": "2026-12-19",
+ "links": {
+  "doi": "10.1158/2767-9764.CRC-26-0190",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43212769"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-18",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Res Commun",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43212769/"
+ },
+ "summary_ko": "본 연구는 미국암연구학회(AACR) GENIE 프로젝트에 등록된 췌장암 환자 1,040명의 임상유전체 데이터를 분석했습니다. 전체 환자 중 KRAS 유전자 변이가 86%로 가장 흔했으며, TP53, CDKN2A/B, SMAD4 변이가 뒤를 이었습니다. KRAS 변이 환자의 전체 생존기간(OS) 중앙값은 14개월로, 변이가 없는 환자의 20개월보다 유의하게 짧았습니다. 반면 상동재조합결핍(HRD) 변이가 있는 환자는 중앙 생존기간 24개월로 변이가 없는 환자(14개월)에 비해 더 긴 생존기간을 보였습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Clinicogenomic Analysis and Genomic Actionability in Pancreatic Cancer: Insights from the GENIE BPC Multi-Institutional Cohort",
+ "title_ko": "췌장암의 임상유전체 분석 및 유전체 치료 표적화 가능성: GENIE BPC 다기관 코호트 연구",
+ "trial": null,
+ "type": "paper"
+}

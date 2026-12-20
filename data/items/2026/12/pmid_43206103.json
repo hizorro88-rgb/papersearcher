@@ -11,8 +11,8 @@
   "Heidet L"
  ],
  "categories": [
-  "diagnosis",
-  "basic"
+  "basic",
+  "diagnosis"
  ],
  "entities": [],
  "evidence": "preclinical",
@@ -26,7 +26,11 @@
  ],
  "id": "pmid:43206103",
  "importance": 0.64,
- "key_points_ko": [],
+ "key_points_ko": [
+  "사람의 IPMN 검체에서 HNF1B 발현 감소 및 유전자 부위 메틸화가 확인되었으며 이는 이형성증 등급이 높을수록 심해졌습니다.",
+  "Kras(KRASG12D) 변이와 Hnf1b 결손이 결합된 마우스 모델에서 도관 확장, 높은 증식, 유두상 구조, 점액 생성 등 IPMN 유사 병변이 재현되었습니다.",
+  "생식세포 HNF1B 변이 또는 결손 보유자의 MRI 영상 재평가 결과 분지췌관형 IPMN(branch-duct IPMN)의 유병률이 증가한 것으로 나타났습니다."
+ ],
  "last_updated": "2026-12-19",
  "links": {
   "doi": "10.1136/gutjnl-2025-337589",
@@ -48,11 +52,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43206103/"
  },
- "summary_ko": "BACKGROUND: Intraductal papillary mucinous neoplasms (IPMNs) are detectable precursors of pancreatic adenocarcinoma, yet the mechanisms initiating their development remain poorly defined. Although KRAS mutations are pervasive in human IPMNs, KRAS activation in pancreatic ductal cells alone fails to recapitulate IPMN development in murine models, indicating that additional tumour-suppressive mechanisms must be overcome.",
- "summary_source": "excerpt",
+ "summary_ko": "췌장 췌관내유두상점액종양(IPMN)은 췌장암의 주요 전구 병변이지만 발생 기전은 명확하지 않았습니다. 본 연구에서는 사람의 수술 검체와 마우스 모델을 통해 전사인자 HNF1B의 결손이 IPMN 발생에 미치는 영향을 조사했습니다. 연구 결과, HNF1B의 발현 소실과 유전자 부위 메틸화는 이형성증(dysplasia) 등급이 높을수록 증가했습니다. 마우스 모델에서 Kras 변이와 Hnf1b 결손이 함께 존재할 때 사람의 IPMN과 유사한 병변이 발생했으며, 생식세포 HNF1B 변이 보유자에서도 분지췌관형 IPMN의 유병률이 높게 관찰되었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Loss of HNF1B drives pancreatic intraductal papillary and mucinous neoplasms (IPMN) initiation",
- "title_ko": null,
+ "title_ko": "HNF1B 결손이 췌장 췌관내유두상점액종양(IPMN)의 발생을 유도함",
  "trial": null,
  "type": "paper"
 }

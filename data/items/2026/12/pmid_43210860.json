@@ -11,12 +11,13 @@
   "Deng M"
  ],
  "categories": [
+  "basic",
   "drug"
  ],
  "entities": [
   "olaparib"
  ],
- "evidence": "other",
+ "evidence": "preclinical",
  "first_seen": "2026-12-19",
  "history": [
   {
@@ -26,13 +27,17 @@
   }
  ],
  "id": "pmid:43210860",
- "importance": 0.6,
- "key_points_ko": [],
+ "importance": 0.54,
+ "key_points_ko": [
+  "RNF167은 ATM에 의해 활성화되어 DNA 이중가닥 절단 부위로 이동하고 손상 복구를 촉진하는 E3 유비퀴틴 연결효소로 확인되었습니다.",
+  "RNF167 활성은 DNA 복구 효율을 높여 췌장암 세포의 유전독성 스트레스 및 PARP 억제제(olaparib) 감수성을 저하시킵니다.",
+  "RNF167 발현이 높고 RNF168이 낮은 2개의 환자 유래 이종이식 모델에서 복구 결합 억제 펩타이드와 olaparib 병용 시 항암 활성이 증대되었습니다."
+ ],
  "last_updated": "2026-12-19",
  "links": {
   "doi": "10.1126/sciadv.aeh5971",
   "nct": [],
-  "pmcid": null,
+  "pmcid": "PMC13885348",
   "pmid": "43210860"
  },
  "pub_types": [
@@ -49,11 +54,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43210860/"
  },
- "summary_ko": "Chromatin-associated ubiquitin signaling coordinates repair-factor assembly at DNA double-strand breaks (DSBs). The RNF8-RNF168 cascade drives H2A-associated ubiquitin signaling, but whether additional ligases sustain this response remains unclear.",
- "summary_source": "excerpt",
+ "summary_ko": "본 연구는 DNA 이중가닥 절단(DSB) 복구 과정에서 RNF167이 염색질 유비퀴틴 신호를 강화하고 손상 복구를 돕는 기전을 규명했습니다. DNA 손상이 발생하면 ATM 단백질이 RNF167을 인산화하여 복구 부위로 모이게 하며, 이는 상동 재조합 및 비상동 말단 연결 복구를 촉진합니다. 결과적으로 RNF167은 췌장암 세포가 PARP 억제제 치료에 보이는 감수성을 제한하는 역할을 합니다. 췌장암 환자 유래 이종이식(PDX) 동물 모델에서 RNF167과 결합 파트너(MDC1) 사이의 상호작용을 차단하는 펩타이드를 투여했을 때 olaparib(올라파립)의 항암 활성이 향상되었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "RNF167 reinforces DNA damage-induced chromatin ubiquitin signaling and restricts PARP inhibitor sensitivity in pancreatic cancer",
- "title_ko": null,
+ "title_ko": "RNF167에 의한 DNA 손상 유도 염색질 유비퀴틴 신호 강화 및 췌장암의 PARP 억제제 감수성 제한 기전 규명",
  "trial": null,
  "type": "paper"
 }

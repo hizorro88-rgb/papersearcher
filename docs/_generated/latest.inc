@@ -1,37 +1,37 @@
-<div class="ps-stats"><div class="ps-stat"><b>1,926</b><span>누적 수집<br><small>논문·소식 1,248 · 임상시험 678</small></span></div><div class="ps-stat"><b>+20</b><span>오늘 신규<br><small>갱신 17건</small></span></div><div class="ps-stat"><b>33</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
+<div class="ps-stats"><div class="ps-stat"><b>1,934</b><span>누적 수집<br><small>논문·소식 1,256 · 임상시험 678</small></span></div><div class="ps-stat"><b>+28</b><span>오늘 신규<br><small>갱신 18건</small></span></div><div class="ps-stat"><b>33</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
 
 최근 수집일: [2026-12-19](_generated/daily/2026/12/19.md)
 
 <a id="nct-nct07491445"></a>
-#### [전이성 췌장암 환자에서 1차 치료로서 daraxonrasib 단독요법 및 daraxonrasib + GnP 병용요법을 평가하는 임상시험](https://clinicaltrials.gov/study/NCT07491445)
+#### [전이성 췌관선암 환자의 1차 치료로서 다락소나십(Daraxonrasib) 단독 및 GnP 병용요법에 대한 3상 임상시험](https://clinicaltrials.gov/study/NCT07491445)
 <small>Study of Daraxonrasib and Daraxonrasib + GnP as First-line Treatment in Patients With Metastatic Pancreatic Adenocarcinoma</small>
 
 `임상시험` `3상` `신약·치료제` `치료 전반` · 2026-03-24 · ClinicalTrials.gov · Revolution Medicines, Inc. · 중요도 1.00
 
 **NCT07491445** · 3상 · 모집 중 · 국내 6곳 · [참여 조건·기관 보기](_generated/trials/NCT07491445.md)
 
-이 연구는 전이성 췌장암(metastatic pancreatic adenocarcinoma) 환자를 대상으로 신약 RAS(ON) 저해제인 daraxonrasib 단독요법 또는 daraxonrasib와 gemcitabine, nab-paclitaxel(GnP) 병용요법의 안전성과 유효성을 표준 치료와 비교하여 평가하는 3상 임상시험입니다. 환자들은 daraxonrasib 단독(A군), daraxonrasib + gemcitabine + nab-paclitaxel(B군), 또는 표준 치료인 gemcitabine + nab-paclitaxel(C군)에 무작위 배정됩니다. 초록에 명시되지 않은 구체적인 생존기간이나 반응률 등의 결과는 아직 초록에 명시되지 않았습니다.
+이 임상시험은 전이성 췌관선암 환자를 대상으로 1차 치료에서 daraxonrasib(다락소나십) 단독요법 또는 젬시타빈+나브-파클리탁셀(GnP) 병용요법의 효과와 안전성을 표준 GnP 요법과 비교 평가하는 다국가 무작위 배정 3상 연구입니다. 참여 환자는 다락소나십 단독 투여군, 다락소나십과 GnP 병용 투여군, GnP 단독 투여군 등 세 군 중 하나로 무작위 배정됩니다. 목표 대상자 수는 총 900명이며, 한국 내 6개 기관을 포함하여 진행 중입니다.
 
-- 전이성 췌장암 환자를 대상으로 한 글로벌 3상 임상시험입니다.
-- daraxonrasib 단독요법, daraxonrasib와 gemcitabine 및 nab-paclitaxel 병용요법, 그리고 기존 표준 치료(gemcitabine + nab-paclitaxel)의 효과와 안전성을 비교합니다.
-- 전 세계적으로 총 900명의 환자를 목표로 모집하며 국내 6개 기관이 참여합니다.
+- 전이성 췌관선암 1차 치료 환자 900명을 대상으로 하는 글로벌 3상 임상시험입니다.
+- 신약 RAS(ON) 억제제 daraxonrasib 단독 또는 GnP 병용 요법을 표준 화학요법(GnP)과 직접 비교합니다.
+- 국내 6개 기관이 참여하여 환자를 모집 중(Recruiting)입니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07491445) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07491445)</small>
 
 ---
 <a id="nct-nct07562152"></a>
-#### [전이성 췌장암 환자의 1차 치료로서 atebimetinib 및 GnP 병용 요법](https://clinicaltrials.gov/study/NCT07562152)
+#### [전이성 췌관선암 환자의 1차 치료로서 아테비메티닙(Atebimetinib)과 GnP 병용요법의 3상 임상시험](https://clinicaltrials.gov/study/NCT07562152)
 <small>Atebimetinib + GnP as a First Line Treatment in Patients With Metastatic Pancreatic Adenocarcinoma</small>
 
 `임상시험` `3상` `신약·치료제` `치료 전반` `진단·조기발견` · 2026-05-01 · ClinicalTrials.gov · Immuneering Corporation · 중요도 1.00
 
 **NCT07562152** · 3상 · 모집 중 · 국내 1곳 · [참여 조건·기관 보기](_generated/trials/NCT07562152.md)
 
-이 연구는 전이성 췌장암(metastatic pancreatic adenocarcinoma) 환자의 1차 치료로 atebimetinib과 수정된 GnP(gemcitabine and nab-paclitaxel) 병용 요법의 안전성과 유효성을 평가합니다. 표준 치료인 GnP 단독 요법과 비교하여 전체 생존기간(overall survival)을 개선하는지 평가하기 위한 다국가, 무작위 배정, 공개, 3상 임상시험입니다. 환자들은 atebimetinib과 수정된 GnP 병용 군 또는 GnP 단독 군에 무작위로 배정됩니다.
+본 임상시험은 전이성 췌관선암 환자를 대상으로 1차 치료로서 아테비메티닙(atebimetinib)과 변형된 용량 일정을 적용한 젬시타빈(gemcitabine) 및 냅-파클리탁셀(nab-paclitaxel, GnP) 병용요법의 유효성과 안전성을 검증합니다. 이전 전신 항암 치료를 받은 적 없는 환자 570명을 대상으로 진행되는 글로벌 무작위 배정 open-label 3상 연구입니다. 치료군인 아테비메티닙+변형 GnP 병용 투여군과 대조군인 표준 GnP 투여군을 비교하여 전체 생존기간(OS) 개선 효과를 확인합니다.
 
-- 목표 환자 수는 570명이며, 전이성 췌장암 1차 치료 환자를 대상으로 합니다.
-- Atebimetinib + 수정된 GnP 병용 요법과 표준 GnP 단독 요법의 효과를 비교합니다.
-- 전체 생존기간(overall survival) 향상을 주요 목적으로 평가합니다.
+- 이전에 전신 항암 치료를 받은 적이 없는 전이성 췌관선암 환자 570명을 대상으로 합니다.
+- 아테비메티닙(atebimetinib)과 변형된 GnP 병용요법을 표준 치료인 GnP 투여군과 비교 평가합니다.
+- 표준 치료 대비 전체 생존기간(OS)을 유의미하게 향상시키는지 평가하는 것이 주요 목적입니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07562152) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07562152)</small>
 

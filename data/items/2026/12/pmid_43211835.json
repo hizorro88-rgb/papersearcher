@@ -1,0 +1,62 @@
+{
+ "abstract": "BACKGROUND & AIMS: Malnutrition is common in advanced pancreatic cancer and is associated with poor treatment outcomes. Using a two-step nutritional assessment, we evaluated the clinical significance of malnutrition confirmed by the Global Leadership Initiative on Malnutrition (GLIM) criteria and examined the association between nutritional intervention and clinical outcomes in unresectable advanced pancreatic cancer.\nMETHODS: This single-center retrospective cohort study included 178 consecutive patients. Patients were screened for nutritional risk using the Malnutrition Universal Screening Tool (MUST), and high-risk patients were assessed using the GLIM criteria. Ninety-six patients had GLIM-confirmed malnutrition, whereas 82 had no confirmed malnutrition. Among patients with GLIM-confirmed malnutrition, 44 received nutritional intervention consisting primarily of dietary counseling, whereas 52 received no nutritional intervention. Chemotherapy outcomes, changes in nutritional status and body composition, progression-free survival (PFS), and overall survival (OS) were evaluated.\nRESULTS: Of the 178 patients, 96 (54%) had GLIM-confirmed malnutrition, which was associated with lower response rates, fewer chemotherapy courses, shorter PFS (6.2 vs. 10.6 months; HR 2.14, 95% CI 1.56-2.93; P<0.001), and shorter OS (10.5 vs. 22.9 months; HR 2.97, 95% CI 2.14-4.11; P<0.001). GLIM-confirmed malnutrition remained independently associated with shorter PFS (HR 2.17, 95% CI 1.55-3.02; P<0.001) and OS (HR 3.17, 95% CI 2.23-4.49; P<0.001). In the whole-cohort sensitivity analysis, 26 of 63 patients (41.3%) classified as low or moderate risk by MUST had GLIM-defined malnutrition, corresponding to a negative predictive value of 58.7%. Within the GLIM-confirmed malnutrition group, nutritional intervention was associated with a higher disease control rate (88.6% vs. 61.5%; P=0.003), smaller decreases in albumin and skeletal muscle index at approximately 2 months, and longer PFS (7.8 vs. 4.3 months; HR 0.66, 95% CI 0.44-0.99; P=0.043). In multivariable analyses, nutritional intervention was associated with longer PFS (HR 0.55, 95% CI 0.33-0.91; P=0.021) and showed a borderline association with longer OS (HR 0.58, 95% CI 0.35-0.96; P=0.036), whereas the unadjusted association with OS was not statistically significant (HR 0.70, 95% CI 0.47-1.05; P=0.083). The statistical significance of the adjusted OS association varied across sensitivity analyses.\nCONCLUSIONS: GLIM-confirmed malnutrition identified using a two-step nutritional assessment was independently associated with poorer outcomes in unresectable advanced pancreatic cancer. Nutritional intervention was associated with smaller decreases in serum albumin and skeletal muscle index, better disease control, and longer PFS.",
+ "authors": [
+  "Uemura S",
+  "Nishimura K",
+  "Koizumi T",
+  "Shimojo K",
+  "Ohashi Y",
+  "Iwata S",
+  "Maruta A",
+  "Nakashima S"
+ ],
+ "categories": [
+  "supportive",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-19",
+ "history": [
+  {
+   "date": "2026-12-19",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43211835",
+ "importance": 0.73,
+ "key_points_ko": [
+  "GLIM 기준 영양실조 환자는 그렇지 않은 환자에 비해 전체 생존기간(10.5개월 vs 22.9개월)과 무진행 생존기간(6.2개월 vs 10.6개월)이 유의하게 짧았습니다.",
+  "영양실조 환자 중 식이 상담 등 영양 중재를 받은 군은 받지 않은 군보다 무진행 생존기간이 더 길었습니다(7.8개월 vs 4.3개월, 위험비 0.66).",
+  "영양 중재군은 비중재군에 비해 질병통제율이 높았고(88.6% vs 61.5%), 치료 약 2개월 시점의 혈청 알부민 및 골격근지수(SMI) 감소 폭이 더 적었습니다."
+ ],
+ "last_updated": "2026-12-19",
+ "links": {
+  "doi": "10.1016/j.clnesp.2026.105302",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43211835"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-18",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Clin Nutr ESPEN",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43211835/"
+ },
+ "summary_ko": "수술이 불가능한 진행성 췌장암 환자 178명을 대상으로 GLIM(Global Leadership Initiative on Malnutrition) 기준에 따른 영양실조의 예후 영향과 영양 중재의 효과를 분석한 후향적 연구입니다. 전체 환자 중 54%(96명)가 GLIM 기준 영양실조로 확인되었으며, 영양실조가 있는 환자는 생존기간과 항암 반응이 유의하게 낮았습니다. 영양실조 환자 중 식이 상담 중심의 영양 중재를 받은 환자(44명)는 받지 않은 환자(52명)에 비해 질병통제율이 높았고 근육량 감소가 적었으며 무진행 생존기간이 연장되었습니다. 연구진은 체계적인 영양 평가와 적극적인 영양 중재가 췌장암 치료 결과 개선에 도움이 될 수 있다고 보고했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Clinical Outcomes Associated with GLIM-Defined Malnutrition and Nutritional Intervention in Advanced Pancreatic Cancer: A Single-Center Retrospective Cohort Study",
+ "title_ko": "진행성 췌장암에서 GLIM 기준 영양실조 및 영양 중재가 임상 결과에 미치는 영향: 단일 기관 후향적 코호트 연구",
+ "trial": null,
+ "type": "paper"
+}

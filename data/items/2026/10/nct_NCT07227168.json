@@ -46,8 +46,8 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT07227168"
  },
- "summary_ko": "본 임상시험은 전이성 암 성인 환자를 대상으로 STRO-004의 안전성과 예비 항종양 활성을 평가하기 위한 1상(phase1) 연구입니다. 췌장관선암(Pancreatic Ductal Adenocarcinoma)을 포함한 고형암 환자를 대상으로 STRO-004 단독 요법의 용량 증량(1A부), 코호트 확장(1B부), 그리고 pembrolizumab(펨브롤리주맙)과의 병용 요법 용량 증량(1C부)을 진행합니다. 총 200명의 환자를 목표로 모집을 진행하고 있습니다.",
- "summary_source": "llm",
+ "summary_ko": "This is a study to evaluate the safety and preliminary anti-tumor activity of STRO-004 in adults with metastatic cancer. This study includes 3 parts:\n\n* Part 1A is a dose escalation study of STRO-004 monotherapy in selected tumor types known to commonly express Tissue Factor (TF).",
+ "summary_source": "excerpt",
  "tags": [
   "Tissue Factor (TF)",
   "STRO-004",
@@ -92,23 +92,18 @@
    "biomarkers_excluded": [],
    "biomarkers_required": [],
    "ecog_max": 1,
-   "key_exclusions_ko": [
-    "안구 질환",
-    "치료되지 않은 뇌전이",
-    "이전 고형 장기 또는 골수 이식 병력",
-    "다른 치료적 임상시험 동시 참여"
-   ],
+   "key_exclusions_ko": [],
    "max_prior_lines": null,
    "measurable_required": true,
    "min_prior_lines": 1,
-   "notes_ko": "췌장관선암을 포함한 전이성 또는 국소 진행성 고형암 환자를 위한 1상 임상시험입니다.",
+   "notes_ko": "",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [
     "metastatic",
     "locally_advanced"
    ],
-   "source": "llm"
+   "source": "rules"
   },
   "max_age": null,
   "min_age": "18 Years",

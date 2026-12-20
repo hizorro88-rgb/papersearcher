@@ -16,25 +16,25 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 325건 · 최근 30일 135건
+전체 327건 · 최근 30일 137건
 
 월별 보기: [2026-12](supportive/2026-12.md) · [2026-11](supportive/2026-11.md) · [2026-10](supportive/2026-10.md)
 
 ## 최근 30일
 
 <a id="nct-nct07949578"></a>
-#### [고위험군을 위한 DNA 메틸화 기반 다중 암 조기 검사](https://clinicaltrials.gov/study/NCT07949578)
+#### [암 고위험군을 대상으로 한 DNA 메틸화 기반 다중암 조기 발견 검사의 타당성 임상시험](https://clinicaltrials.gov/study/NCT07949578)
 <small>DNA Methylation-Based Testing for High Risk Populations</small>
 
 `임상시험` `기타` `진단·조기발견` `지지요법·삶의질` · 2026-11-19 · ClinicalTrials.gov · University of Colorado, Denver · 중요도 0.79
 
 **NCT07949578** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07949578.md)
 
-이 연구는 암 발병 고위험군을 대상으로 다중 암 조기 검사(MCED)의 타당성을 평가합니다. 유전성 암 관련 유전자 변이 보유자(코호트 A)와 고위험 췌장낭종(pancreatic cyst) 환자(코호트 B)를 대상으로 합니다. 참여자들은 검사를 받고 불안감 및 표준 선별검사 순응도를 평가하기 위한 설문지를 작성합니다.
+암 발생 위험이 높은 고위험군을 대상으로 다중암 조기 발견(MCED) 검사인 Galleri 검사의 임상적 타당성을 평가하는 연구입니다. 유전자 변이를 보유한 사람(코호트 A)과 고위험 췌장 낭종을 가진 환자(코호트 B)를 대상으로 합니다. 연구 참여자는 MCED 검사를 받고, 검사 후 불안감 및 표준 검진 준수도에 대한 설문조사를 수행하게 됩니다.
 
-- 목표 연구 대상 인원은 총 176명입니다.
-- 40세 이상의 성인을 대상으로 합니다.
-- Galleri Multi-Cancer Early Detection(MCED) 검사를 중재로 사용합니다.
+- 암 발생 고위험군 176명을 대상으로 다중암 조기 발견(MCED) 검사의 타당성을 평가합니다.
+- BRCA1, BRCA2, PALB2 등 암 관련 생식세포 유전자 변이 보유자 및 고위험 췌장 낭종 환자가 참여 대상입니다.
+- 검사 시행 후 환자의 심리적 불안감과 표준 암 검진 지침 준수 여부를 함께 평가합니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07949578) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07949578)</small>
 
@@ -47,14 +47,29 @@ search:
 
 **NCT07124611** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07124611.md)
 
-이 임상시험은 다른 부위로 전이되지 않은 국소 췌장암(localized pancreatic ductal adenocarcinoma) 환자들을 대상으로 수술 전 선행치료(neoadjuvant therapy) 기간 동안 정신사회적 종양학 중재(psychosocial oncology intervention)의 타당성과 수용성을 평가합니다. 참여자들은 원격 의료 세션을 통해 4주 동안 주 1회 40분씩 심리학자와 만나는 심리 중재를 받으며 표준 신체 치료 및 영양 치료 연계를 받습니다. 주요 목적은 삶의 질과 스트레스/불안에 미치는 예비적 효과를 측정하는 것입니다. 목표 인원은 25명이며 현재 환자를 모집 중입니다.
+This clinical trial tests how well a psychosocial oncology intervention during neoadjuvant therapy works for patients with pancreatic cancer that has not spread to other parts of the body (localized). Chemotherapy and/or radiation therapy is often recommended prior to surgeryf or patients with pancreatic cancer; this is known as neoadjuvant therapy (NT).
 
 - 국소 췌장암 환자를 대상으로 수술 전 치료 기간 중 정신사회적 중재의 효과를 평가합니다.
 - 참여자들은 4주 동안 주 1회 40분씩 원격 화상 세션을 통한 심리 상담을 받습니다.
 - 표준 신체 치료 및 영양 치료 연계가 함께 제공됩니다.
 - 목표 환자 수는 25명입니다.
 
-<small>[원문](https://clinicaltrials.gov/study/NCT07124611) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07124611)</small>
+<small>[원문](https://clinicaltrials.gov/study/NCT07124611) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07124611)</small>
+
+---
+<a id="pmid-43211835"></a>
+#### [진행성 췌장암에서 GLIM 기준 영양실조 및 영양 중재가 임상 결과에 미치는 영향: 단일 기관 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43211835/)
+<small>Clinical Outcomes Associated with GLIM-Defined Malnutrition and Nutritional Intervention in Advanced Pancreatic Cancer: A Single-Center Retrospective Cohort Study</small>
+
+`논문` `관찰연구` `지지요법·삶의질` `치료 전반` · 2026-12-18 · PubMed · Clin Nutr ESPEN · 중요도 0.73
+
+수술이 불가능한 진행성 췌장암 환자 178명을 대상으로 GLIM(Global Leadership Initiative on Malnutrition) 기준에 따른 영양실조의 예후 영향과 영양 중재의 효과를 분석한 후향적 연구입니다. 전체 환자 중 54%(96명)가 GLIM 기준 영양실조로 확인되었으며, 영양실조가 있는 환자는 생존기간과 항암 반응이 유의하게 낮았습니다. 영양실조 환자 중 식이 상담 중심의 영양 중재를 받은 환자(44명)는 받지 않은 환자(52명)에 비해 질병통제율이 높았고 근육량 감소가 적었으며 무진행 생존기간이 연장되었습니다. 연구진은 체계적인 영양 평가와 적극적인 영양 중재가 췌장암 치료 결과 개선에 도움이 될 수 있다고 보고했습니다.
+
+- GLIM 기준 영양실조 환자는 그렇지 않은 환자에 비해 전체 생존기간(10.5개월 vs 22.9개월)과 무진행 생존기간(6.2개월 vs 10.6개월)이 유의하게 짧았습니다.
+- 영양실조 환자 중 식이 상담 등 영양 중재를 받은 군은 받지 않은 군보다 무진행 생존기간이 더 길었습니다(7.8개월 vs 4.3개월, 위험비 0.66).
+- 영양 중재군은 비중재군에 비해 질병통제율이 높았고(88.6% vs 61.5%), 치료 약 2개월 시점의 혈청 알부민 및 골격근지수(SMI) 감소 폭이 더 적었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43211835/) · [DOI](https://doi.org/10.1016/j.clnesp.2026.105302) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43211835)</small>
 
 ---
 <a id="pmid-43207678"></a>
@@ -70,6 +85,22 @@ search:
 - 임상 변수와 PII를 결합한 예측 모델은 곡선하면적(AUC) 0.809로 양호한 예측력과 임상적 유용성을 확인했습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43207678/) · [DOI](https://doi.org/10.3389/fonc.2026.2007707) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13877380/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43207678)</small>
+
+---
+<a id="pmid-43211653"></a>
+#### [췌장 절제술 시 문맥 재건: 무엇을 고려해야 하는가?](https://pubmed.ncbi.nlm.nih.gov/43211653/)
+<small>[Portal Vein Reconstruction in Pancreatic Resection: What Do I Need to Consider?]</small>
+
+`논문` `종설` `수술` `치료 전반` `지지요법·삶의질` · 2026-12-18 · PubMed · Zentralbl Chir · 중요도 0.69
+
+췌장암에서 문맥 침범은 흔하게 관찰되며, 수술 기법의 발전으로 문맥 절제는 전문 센터를 중심으로 표준적인 수술법으로 자리 잡았습니다. 본 종설 논문은 문맥 절제의 적응증, 수술 중 전략, 국제췌장외과연구그룹(ISGPS) 분류에 따른 재건 기술 및 합병증 관리를 종합적으로 검토했습니다. 문맥 재건 시 자가 정맥이 인공 혈관보다 혈전증과 감염 위험 측면에서 우수한 것으로 나타났습니다. 또한 선행항암요법(neoadjuvant therapy)은 특히 진행성 종양에서 완전 절제(R0) 비율을 높이는 데 기여합니다.
+
+- 수술 전 영상 검사만으로는 절제 가능성을 완벽히 평가하기 어려우며 최종 절제 결정은 수술 중 소견으로 이루어집니다.
+- 혈관 재건 시 자가 정맥 이식이 인공 도관(synthetic conduit)보다 혈전증 및 감염 위험 감소 측면에서 우수합니다.
+- 선행항암치료는 진행성 종양 환자의 수술 가능성과 완전 절제(R0) 비율을 높여줍니다.
+- 적절한 환자 선택을 거치면 문맥 절제 및 재건술은 안전하게 시행될 수 있으며 종양학적으로 수용 가능한 결과를 제공합니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43211653/) · [DOI](https://doi.org/10.1055/a-3021-5247) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43211653)</small>
 
 ---
 <a id="pmid-43206572"></a>

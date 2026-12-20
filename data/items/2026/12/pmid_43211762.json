@@ -1,0 +1,66 @@
+{
+ "abstract": "Although decades of hard research, pancreatic cancer still has relatively poor prognosis when compared with other malignancies. Clinically used combination regimens such as FOLFIRINOX, and gemcitabine/nab-paclitaxel still face major challenges due to lack of the safe and ratiometric delivery of multiple drugs. Pancreatic tumor microenvironment has extensive collagenous fibers, provide multiple targets for platelet membrane-coated nanoparticles. Macropinocytosis is an intrinsic property of pancreatic cancer cells especially after autophagy inhibitor treatment. Both gemcitabine (Gem) and cisplatin (Cis) could activate the pyroptosis in pancreatic cancer cells. Both of them provide possible way to enhance drug targeting and uptake in treating pancreatic cancer via inducing pyroptosis. We found that hydroxychloroquine (HCQ) is the most effective FDA-approved autophagy inhibitor to induce macropinocytosis. Here, we reported a rationally designed mesoporous silica nanoparticle (MSN)-based platform with platelet (P) membrane for co-delivery of Gem (G) and Cis (C), named as MSNP@GC. We also exhibited that HCQ and MSNP@GC combined therapy effectively stimulated pancreatic cancer cells pyroptosis with low toxicity both in vivo and in vitro. This synergism is associated with a strategic engineering approach, in which HCQ promoted nanoparticles uptake via macropinocytosis and in situ release of Gem/Cis drugs with the goal of stimulating pyroptosis. Our platform is also rendered with additional tumor-specificity via platelet membrane-coated nanoparticles. Overall, HCQ and MSNP@GC combined therapy is promising to suppress pancreatic tumor growth and eliminate the off-target toxicities of a highly toxic chemotherapy combination.",
+ "authors": [
+  "Qin C",
+  "Sun Y",
+  "Li Z",
+  "Zhang X",
+  "Zhao B",
+  "Li T",
+  "Zhao Y",
+  "Huang L"
+ ],
+ "categories": [
+  "drug",
+  "basic",
+  "treatment"
+ ],
+ "entities": [
+  "folfirinox",
+  "gem-nabp"
+ ],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-19",
+ "history": [
+  {
+   "date": "2026-12-19",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43211762",
+ "importance": 0.64,
+ "key_points_ko": [
+  "젬시타빈과 시스플라틴을 동시에 전달하기 위해 혈소판 막을 코팅한 중형 다공성 실리카 나노입자(MSNP@GC)를 설계했습니다.",
+  "자가포식 억제제인 하이드록시클로로퀸(HCQ)이 거대음세포작용을 통해 암세포 내부로의 나노입자 흡수를 촉진함을 규명했습니다.",
+  "세포 및 동물(in vivo/in vitro) 실험에서 HCQ와 MSNP@GC 병용 요법은 낮은 독성으로 암세포의 파이롭토시스를 유도하고 종양 성장을 억제했습니다."
+ ],
+ "last_updated": "2026-12-19",
+ "links": {
+  "doi": "10.1016/j.canlet.2026.219044",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43211762"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-18",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Lett",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43211762/"
+ },
+ "summary_ko": "본 연구는 췌장암 치료를 위해 젬시타빈(gemcitabine)과 시스플라틴(cisplatin)을 동시에 전달하는 혈소판 막 코팅 실리카 나노입자(MSNP@GC)를 개발했습니다. 연구진은 자가포식 억제제인 하이드록시클로로퀸(hydroxychloroquine, HCQ)이 암세포의 거대음세포작용(macropinocytosis)을 촉진하여 나노입자 흡수를 높인다는 점을 확인했습니다. 세포 및 동물 실험에서 HCQ와 MSNP@GC 병용 요법은 낮은 독성을 보이면서 췌장암 세포의 염증성 세포사멸인 파이롭토시스(pyroptosis)를 효과적으로 유도했습니다. 이러한 병용 전략은 기존 복합 항암화학요법의 표적 외 독성을 줄이고 종양 성장을 억제하는 유망한 가능성을 제시했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Hydroxychloroquine and Platelet Membrane-Coated Nanoparticles Combined Therapy Promoted Drug Uptake via Macropinocytosis and Stimulated Pyroptosis in Pancreatic Cancer",
+ "title_ko": "하이드록시클로로퀸과 혈소판 막 코팅 나노입자 병용 요법을 통한 췌장암 약물 흡수 촉진 및 파이롭토시스 유도 연구",
+ "trial": null,
+ "type": "paper"
+}

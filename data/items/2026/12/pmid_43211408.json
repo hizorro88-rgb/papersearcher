@@ -1,0 +1,64 @@
+{
+ "abstract": "INTRODUCTION: The optimal timing of S-1 adjuvant chemotherapy after pancreatectomy remains unclear. We evaluated the feasibility and treatment delivery of very early initiation within 2 wk (≤14 d) after surgery for pancreatic cancer.\nMETHODS: We retrospectively reviewed 129 patients with pancreatic ductal adenocarcinoma who underwent curative-intent resection between January 2018 and May 2023. Among 115 patients who received postoperative S-1, the patients were classified into within 2 wk (≤14 d; n = 46), d 15-42 (n = 56), and day 43 or later (n = 13) groups.\nRESULTS: Median initiation times were postoperative days 10, 29, and 50, respectively. Relative dose intensity was 85%, 86%, and 80%, and the 6-mo completion rate was 70%, 71%, and 61%, respectively. Very early initiation did not reduce subsequent treatment delivery compared with initiation on days 15-42. In analyses of factors associated with initiation within 2 wk, neoadjuvant chemotherapy and minimally invasive surgery were positively associated with very early initiation, whereas Clavien-Dindo grade IIIa or higher complications were negatively associated. Recurrence-free survival was better in the within-2-wk group than in the day-43-or-later group (P < 0.05), whereas no clear difference in disease-specific survival was observed.\nCONCLUSIONS: S-1 adjuvant chemotherapy could be initiated within 2 wk after pancreatectomy in selected patients without reducing treatment intensity or completion. This approach may be a practical option when postoperative recovery is favorable.",
+ "authors": [
+  "Adachi T",
+  "Kinoshita A",
+  "Imamura H",
+  "Migita K",
+  "Hamada T",
+  "Fujiyoshi M",
+  "Hara T",
+  "Matsushima H"
+ ],
+ "categories": [
+  "treatment",
+  "surgery",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-19",
+ "history": [
+  {
+   "date": "2026-12-19",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43211408",
+ "importance": 0.75,
+ "key_points_ko": [
+  "S-1 투여 시작 중앙값은 각각 수술 후 10일, 29일, 50일이었습니다.",
+  "상대적 약물 투여 강도(RDI)는 각각 85%, 86%, 80%였으며, 6개월 치료 완료율은 70%, 71%, 61%로 조기 투여로 인한 치료 전달률 감소는 없었습니다.",
+  "재발 없는 생존기간(RFS)은 2주 이내 시작군이 43일 이후 시작군에 비해 유의하게 우수했습니다(P < 0.05).",
+  "선행항암화학요법과 최소침습수술은 2주 이내 조기 시작과 긍정적인 연관을 보였고, 중증 합병증(Clavien-Dindo 3a등급 이상)은 부정적 연관을 보였습니다."
+ ],
+ "last_updated": "2026-12-19",
+ "links": {
+  "doi": "10.1016/j.jss.2026.11.040",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43211408"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-18",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Surg Res",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43211408/"
+ },
+ "summary_ko": "췌장절제술 후 보조항암치료제 S-1의 최적 시작 시기를 확인하기 위해 수술 후 2주(14일) 이내 초조기 투여의 타당성을 평가한 후향적 연구입니다. 근치적 절제술을 받은 췌관선암 환자 중 S-1을 투여받은 115명을 2주 이내(46명), 15~42일(56명), 43일 이후(13명) 시작군으로 나누어 비교했습니다. 2주 이내 조기 투여군은 치료 강도 저하나 완료율 감소 없이 안전하게 치료가 유지되었습니다. 연구진은 수술 후 회복이 양호한 선별된 환자에게 수술 후 2주 이내 S-1 보조요법 시작이 현실적인 치료 옵션이 될 수 있다고 보고했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Feasibility of S-1 Adjuvant Chemotherapy Within Two Weeks After Pancreatectomy",
+ "title_ko": "췌장절제술 후 2주 이내 S-1 보조항암화학요법 시작의 타당성",
+ "trial": null,
+ "type": "paper"
+}

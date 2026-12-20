@@ -47,8 +47,8 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT06710756"
  },
- "summary_ko": "이 연구는 섬유아세포 활성화 단백질(FAP) 양성인 고형암 환자를 대상으로 방사성동위원소 치료제인 [212Pb]Pb-PSV359와 영상 유도용 [203Pb]Pb-PSV359를 평가하는 제1상 및 제2a상 임상시험입니다. 췌장관선암(Pancreatic Ductal Adenocarcinoma)을 포함한 다양한 고형암 환자 112명을 목표로 진행됩니다. 1부는 용량 증량을 통해 최대 릴레이 수용 용량(MTD)과 권장 제2상 용량(RP2D)을 찾고, 2부는 확장 코호트를 통해 유효성과 안전성을 평가합니다. [203Pb]Pb-PSV359를 이용한 선량 측정 하위 연구를 통해 체내 분포와 종양 흡수율을 확인합니다.",
- "summary_source": "llm",
+ "summary_ko": "Phase I/IIa image-guided, alpha-particle therapy study of \\[203Pb\\]Pb-PSV359 and \\[212Pb\\]Pb-PSV359 in patients with solid tumors that are known to be Fibroblast Activation Protein (FAP)-positive. This is a prospective, multi-center open label dose finding, dose expansion study of \\[212Pb\\]Pb-PSV359 in subjects with a positive Fibroblast Activation Protein (FAP) imaging scan with imaging agent.",
+ "summary_source": "excerpt",
  "tags": [
   "Fibroblast Activation Protein",
   "Solid tumor malignancy",
@@ -98,23 +98,18 @@
    "biomarkers_excluded": [],
    "biomarkers_required": [],
    "ecog_max": 1,
-   "key_exclusions_ko": [
-    "알려진 뇌전이",
-    "임신 또는 수유 중인 여성",
-    "활동성 감염",
-    "연구 전 4주 이내의 전신 항암 치료 이력"
-   ],
+   "key_exclusions_ko": [],
    "max_prior_lines": null,
    "measurable_required": null,
    "min_prior_lines": null,
-   "notes_ko": "표준치료 후 진행된 FAP 양성 전이성 또는 국소진행성 췌장암 환자",
+   "notes_ko": "",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [
     "metastatic",
     "locally_advanced"
    ],
-   "source": "llm"
+   "source": "rules"
   },
   "max_age": "90 Years",
   "min_age": "18 Years",

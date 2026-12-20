@@ -11,8 +11,8 @@
   "Chittenden A"
  ],
  "categories": [
-  "trial",
-  "diagnosis"
+  "diagnosis",
+  "trial"
  ],
  "entities": [],
  "evidence": "observational",
@@ -26,7 +26,12 @@
  ],
  "id": "pmid:43205019",
  "importance": 0.77,
- "key_points_ko": [],
+ "key_points_ko": [
+  "췌관선암(PDAC) 환자 중 병원성 생식세포 변이(PGV) 보유 비율은 검사기관 코호트 8.5%(928명), 병원 코호트 9.7%(148명)였습니다.",
+  "변이 보유자 중 기존 가이드라인의 유전자별 감시 검사 대상 기준을 충족한 비율은 각각 22.7%와 25.0%에 그쳤습니다.",
+  "연령 기준은 85% 이상이 충족했으나, 가족력 기준을 충족한 환자는 22.0~24.5%에 불과했습니다.",
+  "변이의 63%를 차지한 BRCA2 및 ATM 변이 보유자 중 가족력 기준을 충족한 비율은 각각 21.7%와 27.4%였습니다."
+ ],
  "last_updated": "2026-12-19",
  "links": {
   "doi": "10.6004/jnccn.2026.7071",
@@ -48,11 +53,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43205019/"
  },
- "summary_ko": "BACKGROUND: Pancreatic ductal adenocarcinoma (PDAC) surveillance is recommended for individuals with a genetic risk of PDAC who meet gene-specific age and family history criteria. We determined the sensitivity of surveillance eligibility criteria among individuals with a genetic risk of PDAC.",
- "summary_source": "excerpt",
+ "summary_ko": "유전적 위험 인자를 가진 췌장암 환자를 대상으로 기존 췌장암 감시 검사(조기 선별검사) 기준의 민감도를 평가한 후향적 코호트 연구입니다. 유전자 검사 기관 등록 코호트(10,917명) 및 임상 코호트(1,523명)를 분석한 결과, 병원성 유전자 변이를 보유한 췌장암 환자 중 기존 감시 기준을 충족한 비율은 22.7~25.0%에 불과했습니다. 변이 보유자의 대다수는 연령 기준(85.3~89.9%)을 충족했으나 가족력 기준은 22.0~24.5%만 충족하여 대상에서 누락되었습니다. 연구진은 단일 유전자 위험이 있는 경우 가족력 기준이 비효율적이며, 가이드라인 개정을 통해 가족력 요건을 재평가해야 한다고 결론지었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Sensitivity of Pancreatic Cancer Surveillance Eligibility Criteria Among Individuals With Hereditary Risk",
- "title_ko": null,
+ "title_ko": "유전적 위험이 있는 인구에서 췌장암 감시 검사 대상 기준의 민감도 분석",
  "trial": null,
  "type": "paper"
 }

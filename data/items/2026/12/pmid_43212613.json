@@ -1,0 +1,62 @@
+{
+ "abstract": "BACKGROUND: Pancreatic ductal adenocarcinoma (PDAC) develops within a nutrient-poor microenvironment, where pancreatic cancer stem cells (PaCSCs) can persist despite limited oxygen and nutrient availability. This resilience partially relies on mitochondrial metabolic flexibility. Serine and glycine are conditionally essential amino acids in PDAC, and many human PDAC models depend on their exogenous supply. However, whether serine/glycine metabolism and the serine synthesis pathway (SSP) contribute to PaCSC maintenance and the consequences of their deprivation for stemness remain unclear.\nMETHODS: Primary cultures from PDAC patient-derived xenografts (PDXs) were used to model CSC enrichment and adaptation to serine and/or glycine deprivation. SSP gene expression, serine/glycine metabolism, and mitochondrial function were assessed using bioinformatic analyses, RNA and protein measurements, 13C-glucose tracing, and real-time metabolic assays. Functional consequences were evaluated through in vitro and in vivo assays measuring viability, metabolism, stemness, invasion and tumorigenicity.\nRESULTS: Bioinformatic analyses showed that expression of the SSP genes PHGDH and PSAT1 was inversely correlated with stemness-related signatures in human PDAC and was reduced in CSC-enriched PDX cultures. Nevertheless, CSC-enriched cultures showed higher SSP pathway activity, inferred from a higher relative contribution of glucose-derived carbon to serine and glycine synthesis and increased resistance to acute serine or glycine deprivation. We next examined how PDAC cells adapt to long-term limited extracellular serine and/or glycine availability. Resistant cultures acquired increased mitochondrial respiratory flexibility, characterized by higher maximal respiration, spare respiratory capacity and resistance to the complex I inhibitor rotenone, but also showed reduced mitochondrial efficiency, as indicated by increased proton leak and lower mitochondrial transmembrane potential. Adaptation to single amino acid deprivation was associated with features consistent with increased fatty acid utilization, whereas resistance to combined serine and glycine deprivation was linked to greater glucose dependence. Functionally, deprivation-resistant cultures showed increased CSC frequency, migration and invasion, and in vivo tumorigenicity, although these effects were less pronounced after combined serine and glycine deprivation.\nCONCLUSION: These findings reveal a functional link between serine/glycine availability, mitochondrial plasticity and PaCSC behavior. Adaptation to serine and/or glycine deprivation promotes metabolic rewiring that enhances the stemness potential of PDAC cells, supporting the concept that amino acid metabolic flexibility contributes to PaCSC persistence under nutrient-limited conditions.",
+ "authors": [
+  "Parejo-Alonso B",
+  "Mascaraque M",
+  "Courtois S",
+  "Gordo-Ortiz A",
+  "Trasculeasa N",
+  "Jalili Kolour SM",
+  "García-Céspedes A",
+  "Criado-Alamo E"
+ ],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-19",
+ "history": [
+  {
+   "date": "2026-12-19",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43212613",
+ "importance": 0.54,
+ "key_points_ko": [
+  "암 줄기세포가 농축된 배양 모델은 포도당 유래 탄소를 통한 세린 및 글리신 합성 활성이 높았으며 급성 결핍에 저항성을 보였습니다.",
+  "장기 결핍에 적응한 세포는 최대 미토콘드리아 호흡량과 예비 능력이 증가했고 복합체 I 억제제인 rotenone(로테논)에 저항성을 나타냈습니다.",
+  "단일 아미노산 결핍 적응은 지방산 활용 증가와 관련되었고 복합 결핍 적응은 포도당 의존성 증가를 보이며 생체 내 종양 형성능을 높였습니다."
+ ],
+ "last_updated": "2026-12-19",
+ "links": {
+  "doi": "10.1186/s40170-026-00457-y",
+  "nct": [],
+  "pmcid": "PMC13884085",
+  "pmid": "43212613"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-09-18",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Metab",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43212613/"
+ },
+ "summary_ko": "췌장암 환자 유래 이종이식(PDX) 모델을 사용하여 영양 결핍 환경에서 암 줄기세포의 대사 적응 기전을 조사했습니다. 연구진은 세린 및 글리신 결핍 상태가 췌장암 줄기세포(PaCSC)의 미토콘드리아 대사와 기능에 미치는 영향을 평가했습니다. 그 결과 세린 또는 글리신 결핍에 적응한 췌장암 세포는 미토콘드리아 호흡 유연성을 획득하고 줄기세포 빈도, 침습능, 종양 형성능이 강화되었습니다. 이는 아미노산 대사 유연성이 영양 결핍 상태에서 췌장암 줄기세포의 생존을 돕는다는 점을 보여줍니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Adaptive response to serine and glycine deprivation enhances the stemness potential of pancreatic cancer cells",
+ "title_ko": "세린 및 글리신 결핍에 대한 적응 반응이 췌장암 세포의 줄기세포능을 강화함",
+ "trial": null,
+ "type": "paper"
+}

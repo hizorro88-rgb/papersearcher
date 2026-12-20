@@ -1,0 +1,61 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is managed through stage- and resectability-based pathways that incompletely capture treatment sensitivity, residual disease, competing local and systemic risks, and emerging resistance. We frame adaptive precision oncology as a longitudinal approach that integrates evolving clinical and biological information to guide treatment decisions. Preoperative therapy can inform biological selection; circulating tumor DNA may refine risk assessment; selective local therapies can address persistent local threats; and systemic treatment can be adapted according to molecular vulnerabilities, resistance, and tolerance. However, clinical readiness varies substantially, and most biomarker-triggered adaptations remain investigational. We discuss the limitations, risks, and implementation barriers of these strategies and propose prospectively defined adaptation rules to establish their clinical utility.",
+ "authors": [
+  "Zhu H",
+  "De Dosso S",
+  "Pietrantonio F",
+  "Mukherjee S",
+  "Shi S",
+  "Yu X"
+ ],
+ "categories": [
+  "treatment",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-19",
+ "history": [
+  {
+   "date": "2026-12-19",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43212144",
+ "importance": 0.67,
+ "key_points_ko": [
+  "기존의 단순 병기 및 수술 가능성 기준 분류는 환자의 치료 반응성 및 동적 위험도를 완벽히 설명하지 못합니다.",
+  "순환 종양 DNA(ctDNA) 모니터링 및 유전체 취약성에 맞춘 치료 조정 전략이 장기적인 대안으로 제시되었습니다.",
+  "대부분의 바이오마커 기반 적응형 치료 기법은 아직 연구 단계이며 실제 임상 적용을 위한 명확한 규칙 수립이 필요합니다."
+ ],
+ "last_updated": "2026-12-19",
+ "links": {
+  "doi": "10.1016/j.trecan.2026.11.008",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43212144"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-18",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Trends Cancer",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43212144/"
+ },
+ "summary_ko": "췌관선암(PDAC)은 현재 병기와 수술 가능성을 기준으로 치료 경로를 결정하지만, 이는 치료 감수성이나 잔류 질환, 내성 발생을 충분히 반영하지 못합니다. 본 논문은 치료 경과에 따라 변화하는 임상 및 생물학적 정보를 지속적으로 반영하여 치료 결정을 조정하는 '적응형 정밀 종양학' 접근법을 제시합니다. 수술 전 선행 치료를 통한 생물학적 선별, 순환 종양 DNA(ctDNA)를 활용한 위험도 평가, 분자적 취약성 및 내성에 맞춘 전신 치료 조절 등이 포함됩니다. 다만 저자들은 대부분의 바이오마커 기반 치료 변경 전략이 아직 연구 단계에 머물러 있어 임상 적용을 위한 전향적 검증이 필요하다고 지적했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Beyond resectability: adaptive precision oncology in pancreatic cancer",
+ "title_ko": "수술 가능성을 넘어: 췌장암에서의 적응형 정밀 종양학",
+ "trial": null,
+ "type": "paper"
+}

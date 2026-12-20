@@ -1,0 +1,62 @@
+{
+ "abstract": "PURPOSE: Infiltration of the portomesenteric venous axis is a common finding in pancreatic cancer. Through the standardisation of surgical techniques and multimodal treatment concepts, portal vein resection has become an established part of pancreatic surgery, but should be reserved for centres with appropriate expertise.\nMATERIALS AND METHODS: Narrative review of the current literature on indication, intraoperative strategy, reconstruction techniques according to the ISGPS classification, management of complications and oncological value of portal vein resection in pancreatic resection.\nRESULTS: Preoperative imaging provides only a partially reliable assessment of resectability; the definitive decision remains reserved for the intraoperative findings. The ISGPS classification (types 1-4) structures the reconstruction techniques from venorrhaphy through patch venoplasty to interposition grafting, with autologous veins being superior to synthetic conduits in terms of thrombosis and infection risk. For special situations such as cavernous transformation of the portal vein or concomitant arterial involvement, the bypass-graft-first strategy and temporary shunt techniques are available as special strategies whose evidence is so far limited to small series. Targeted reconstruction of the gastric outflow prevents left-sided portal hypertension. Neoadjuvant therapy increases resectability and the R0 rate, particularly in advanced tumours.\nCONCLUSION: With careful patient selection, portal vein resection can be performed safely and enables R0 resection with oncologically acceptable outcomes. The effects of the individual techniques on overall survival remain to be confirmed in prospective studies.",
+ "authors": [
+  "Salihi E",
+  "Gauer E",
+  "Loos M",
+  "Michalski C",
+  "Hank T"
+ ],
+ "categories": [
+  "surgery",
+  "treatment",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-19",
+ "history": [
+  {
+   "date": "2026-12-19",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43211653",
+ "importance": 0.69,
+ "key_points_ko": [
+  "수술 전 영상 검사만으로는 절제 가능성을 완벽히 평가하기 어려우며 최종 절제 결정은 수술 중 소견으로 이루어집니다.",
+  "혈관 재건 시 자가 정맥 이식이 인공 도관(synthetic conduit)보다 혈전증 및 감염 위험 감소 측면에서 우수합니다.",
+  "선행항암치료는 진행성 종양 환자의 수술 가능성과 완전 절제(R0) 비율을 높여줍니다.",
+  "적절한 환자 선택을 거치면 문맥 절제 및 재건술은 안전하게 시행될 수 있으며 종양학적으로 수용 가능한 결과를 제공합니다."
+ ],
+ "last_updated": "2026-12-19",
+ "links": {
+  "doi": "10.1055/a-3021-5247",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43211653"
+ },
+ "pub_types": [
+  "English Abstract",
+  "Journal Article"
+ ],
+ "published_at": "2026-12-18",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Zentralbl Chir",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43211653/"
+ },
+ "summary_ko": "췌장암에서 문맥 침범은 흔하게 관찰되며, 수술 기법의 발전으로 문맥 절제는 전문 센터를 중심으로 표준적인 수술법으로 자리 잡았습니다. 본 종설 논문은 문맥 절제의 적응증, 수술 중 전략, 국제췌장외과연구그룹(ISGPS) 분류에 따른 재건 기술 및 합병증 관리를 종합적으로 검토했습니다. 문맥 재건 시 자가 정맥이 인공 혈관보다 혈전증과 감염 위험 측면에서 우수한 것으로 나타났습니다. 또한 선행항암요법(neoadjuvant therapy)은 특히 진행성 종양에서 완전 절제(R0) 비율을 높이는 데 기여합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "[Portal Vein Reconstruction in Pancreatic Resection: What Do I Need to Consider?]",
+ "title_ko": "췌장 절제술 시 문맥 재건: 무엇을 고려해야 하는가?",
+ "trial": null,
+ "type": "paper"
+}

@@ -25,7 +25,11 @@
  ],
  "id": "pmid:43210585",
  "importance": 0.64,
- "key_points_ko": [],
+ "key_points_ko": [
+  "체질량지수(BMI) 37.2 kg/m²의 고도비만 환자에서 SHURUI 단일공 로봇 시스템을 활용해 췌장 절제 및 간 낭종, 담낭 절제술을 병합 시행했습니다.",
+  "배꼽 주변 3cm 절개창과 보조 트로카 1개만을 이용하여 수술 중 합병증 없이 완료했습니다.",
+  "주요 합병증 없이 수술 28일 후 퇴원하였으며, 최종 병리는 췌장 장액성 낭선종과 저등급 췌장 상피내종양으로 확인되었습니다."
+ ],
  "last_updated": "2026-12-19",
  "links": {
   "doi": "10.1097/MD.0000000000051856",
@@ -48,11 +52,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43210585/"
  },
- "summary_ko": "RATIONALE: Single-port robotic surgery represents an emerging minimally invasive technique with potential advantages in cosmetic outcomes and postoperative recovery. However, its application in complex upper abdominal procedures, particularly pancreatic surgery, remains uncommon.",
- "summary_source": "excerpt",
+ "summary_ko": "이 보고서는 고도비만 환자에서 SHURUI 단일공(SR-SP) 로봇 시스템을 이용해 비장 절제를 동반한 원위부 췌장 절제술과 간 낭종 개창술, 담낭 절제술을 동시에 시행한 사례를 다룹니다. 체질량지수(BMI) 37.2 kg/m²인 64세 여성 환자에서 3.5cm 크기의 췌장 미부 낭성 병변과 5cm 간 낭종, 담석이 발견되었습니다. 수술은 배꼽 부위 3cm 절개창과 10mm 보조 트로카 1개를 사용하여 진행되었으며, 수술 중 합병증 없이 성공적으로 완료되었습니다. 환자는 주요 수술 후 합병증 없이 수술 28일째에 퇴원하였고, 조직 검사 결과 췌장 장액성 낭선종 및 저등급 췌장 상피내종양으로 확인되었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "SHURUI single-port robotic distal pancreatectomy with splenectomy, concomitant hepatic cyst fenestration and cholecystectomy: A case report",
- "title_ko": null,
+ "title_ko": "SHURUI 단일공 로봇을 이용한 비장 절제 동반 원위부 췌장 절제술, 간 낭종 개창술 및 담낭 절제술 병합 수술: 증례 보고",
  "trial": null,
  "type": "paper"
 }

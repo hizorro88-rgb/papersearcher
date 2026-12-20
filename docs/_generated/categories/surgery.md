@@ -16,7 +16,7 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 515건 · 최근 30일 197건
+전체 517건 · 최근 30일 199건
 
 월별 보기: [2026-12](surgery/2026-12.md) · [2026-11](surgery/2026-11.md) · [2026-10](surgery/2026-10.md)
 
@@ -30,29 +30,28 @@ search:
 
 **NCT04858334** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04858334.md)
 
-이 2상 임상시험은 수술로 췌장암을 절제했고 BRCA1, BRCA2 또는 PALB2 유전자 변이가 있는 환자들을 대상으로 수술 및 항암화학요법 완료 후 올라파립(olaparib) 유지 치료의 효과를 평가합니다. 올라파립은 손상된 DNA 수리를 돕는 효소인 PARP를 억제하는 표적치료제입니다. 환자들은 무작위로 올라파립 군 또는 위약 군으로 배정되어 28일 주기로 최대 12주기 동안 치료를 받습니다. 주된 평가지표는 무재발 생존기간(RFS)이며, 전체 생존기간(OS) 등도 함께 평가합니다.
+This phase II trial investigates how well the addition of olaparib following completion of surgery and chemotherapy works in treating patients with pancreatic cancer that has been surgically removed (resected) and has a pathogenic mutation in BRCA1, BRCA2, or PALB2. Olaparib is an inhibitor of PARP, an enzyme that helps repair deoxyribonucleic acid (DNA) when it becomes damaged.
 
 - 목표 환자 수는 152명입니다.
 - 주요 평가 항목은 올라파립 유지 치료를 통한 무재발 생존기간(RFS) 개선 여부 확인입니다.
 - 환자들은 올라파립 또는 위약을 28일 주기로 최대 12주기 동안 경구 투여받습니다.
 
-<small>[원문](https://clinicaltrials.gov/study/NCT04858334) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04858334)</small>
+<small>[원문](https://clinicaltrials.gov/study/NCT04858334) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04858334)</small>
 
 ---
 <a id="nct-nct06094140"></a>
-#### [췌장암에서 수술 전 선행화학면역요법](https://clinicaltrials.gov/study/NCT06094140)
+#### [췌장암 환자를 대상으로 한 수술 전 선행 화학면역요법 2상 임상시험](https://clinicaltrials.gov/study/NCT06094140)
 <small>NEO-adjuvant Chemo-immunotherapy in Pancreatic Cancer</small>
 
 `임상시험` `2상` `신약·치료제` `치료 전반` `수술` · 2023-10-23 · ClinicalTrials.gov · Australasian Gastro-Intestinal Trials Group · 중요도 0.87
 
 **NCT06094140** · 2상 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT06094140.md)
 
-이 연구는 수술 가능 또는 경계성 수술 가능 췌관선암(pancreatic adenocarcinoma) 환자를 대상으로 수술 전 변형 FOLFIRINOX(mFOLFIRINOX) 항암화학요법에 durvalumab(듀발루맙)을 병용 투여하는 임상 2상 시험입니다. 초록에 따르면 근치적 수술 후에도 5년 생존율은 20%에 불과하며, 수술 후 합병증으로 인해 보조항암치료를 받지 못하는 환자가 많습니다. 이에 따라 초기 단계의 췌장암 환자에게 면역관문억제제와 항암화학요법을 결합하여 질병 조절 효과를 높이고 수술 전 절제율을 개선하기 위한 타당성과 안전성을 평가하고자 합니다. 목표 인원은 20명이며 Australasian Gastro-Intestinal Trials Group에서 진행했습니다.
+수술 가능 또는 경계성 수술 가능 췌장암 환자를 대상으로 수술 전 mFOLFIRINOX 항암요법에 더발루맙(durvalumab) 면역항암제를 추가하는 2상 임상시험입니다. 화학요법과 면역관문억제제를 병용하여 초기 췌장암의 질환 조절을 개선하고자 했습니다. 20명의 환자를 대상으로 치료의 안전성과 내약성을 평가했습니다. 구체적인 안전성 및 치료 효과 수치는 초록에 명시되지 않았습니다.
 
-- 대상 질환: 수술 가능 또는 경계성 수술 가능 췌관선암 환자입니다.
-- 치료 방법: 수술 전 mFOLFIRINOX 항암화학요법과 durvalumab 병용 치료입니다.
-- 연구 배경: 절제된 췌장암 환자의 5년 생존율은 20%이며, 수술 후 30%는 보조항암치료를 받지 못합니다.
-- 목표 인원: 20명의 환자를 대상으로 안전성과 타당성을 평가합니다.
+- 수술 가능 또는 경계성 수술 가능 췌장암 환자 20명을 대상으로 수술 전 mFOLFIRINOX와 더발루맙(durvalumab) 병용 치료의 안전성을 평가했습니다.
+- 초기 췌장암 치료에서 면역관문억제제와 항암화학요법의 병용 효과를 확인하고자 진행된 임상시험입니다.
+- 구체적인 치료 반응률 및 안전성 수치는 초록에 명시되지 않았습니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT06094140) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06094140)</small>
 
@@ -65,13 +64,13 @@ search:
 
 **NCT06496373** · 초기 1상 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT06496373.md)
 
-이 연구는 근치적 수술 후 항암치료를 견디지 못하는 췌장암 환자를 대상으로 개인 맞춤형 mRNA 백신 XP-004와 PD-1 억제제(PD-1 inhibitor) 병용 보조치료의 안전성과 내반성을 평가합니다. 2차 목표로는 백신으로 유도된 항원 특이적 CD4+/CD8+ T세포 활성화 수준, 무재발 생존기간(RFS), 전체 생존기간(OS)을 통한 예비 유효성을 평가합니다. 목표 환자 수는 16명이며 Ruijin Hospital에서 진행합니다. 초록에 명시되지 않은 구체적인 생존기간 수치는 초록에 명시되지 않았습니다.
+This study primarily aims to assess the safety and tolerability of XP-004 personalized mRNA vaccines encoding tumor neoantigens combined with PD-1 inhibitor as adjuvant therapy for chemotherapy-intolerant patients following radical pancreatic cancer resection. Secondary objectives focus on evaluating preliminary efficacy through three parameters: 1) XP-004-induced antigen-specific CD4+/CD8+ T cell activation levels, 2) recurrence-free survival (RFS), and 3) overall survival (OS) in post-operativ…
 
 - 대상 환자: 근치적 수술을 받았으나 항암치료를 견디지 못하는 췌장암 환자 16명
 - 중재 방법: 개인 맞춤형 신신생항원 종양 백신(personalized neoantigen tumor vaccine) XP-004 또는 고정형 신신생항원 종양 백신과 PD-1 억제제 병용
 - 평가 항목: 안전성, 내반성, T세포 활성화 수준, 무재발 생존기간(RFS), 전체 생존기간(OS)
 
-<small>[원문](https://clinicaltrials.gov/study/NCT06496373) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06496373)</small>
+<small>[원문](https://clinicaltrials.gov/study/NCT06496373) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06496373)</small>
 
 ---
 <a id="pmid-43210384"></a>
@@ -89,6 +88,22 @@ search:
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43210384/) · [DOI](https://doi.org/10.1186/s41747-026-00872-2) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43210384)</small>
 
 ---
+<a id="pmid-43211408"></a>
+#### [췌장절제술 후 2주 이내 S-1 보조항암화학요법 시작의 타당성](https://pubmed.ncbi.nlm.nih.gov/43211408/)
+<small>Feasibility of S-1 Adjuvant Chemotherapy Within Two Weeks After Pancreatectomy</small>
+
+`논문` `관찰연구` `치료 전반` `수술` `신약·치료제` · 2026-12-18 · PubMed · J Surg Res · 중요도 0.75
+
+췌장절제술 후 보조항암치료제 S-1의 최적 시작 시기를 확인하기 위해 수술 후 2주(14일) 이내 초조기 투여의 타당성을 평가한 후향적 연구입니다. 근치적 절제술을 받은 췌관선암 환자 중 S-1을 투여받은 115명을 2주 이내(46명), 15~42일(56명), 43일 이후(13명) 시작군으로 나누어 비교했습니다. 2주 이내 조기 투여군은 치료 강도 저하나 완료율 감소 없이 안전하게 치료가 유지되었습니다. 연구진은 수술 후 회복이 양호한 선별된 환자에게 수술 후 2주 이내 S-1 보조요법 시작이 현실적인 치료 옵션이 될 수 있다고 보고했습니다.
+
+- S-1 투여 시작 중앙값은 각각 수술 후 10일, 29일, 50일이었습니다.
+- 상대적 약물 투여 강도(RDI)는 각각 85%, 86%, 80%였으며, 6개월 치료 완료율은 70%, 71%, 61%로 조기 투여로 인한 치료 전달률 감소는 없었습니다.
+- 재발 없는 생존기간(RFS)은 2주 이내 시작군이 43일 이후 시작군에 비해 유의하게 우수했습니다(P < 0.05).
+- 선행항암화학요법과 최소침습수술은 2주 이내 조기 시작과 긍정적인 연관을 보였고, 중증 합병증(Clavien-Dindo 3a등급 이상)은 부정적 연관을 보였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43211408/) · [DOI](https://doi.org/10.1016/j.jss.2026.11.040) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43211408)</small>
+
+---
 <a id="nct-nct07124611"></a>
 #### [췌장암 수술 전 치료 기간 동안 정서적 안녕을 개선하기 위한 단기 심리 중재 연구](https://clinicaltrials.gov/study/NCT07124611)
 <small>A Brief Psychological Intervention to Improve Emotional Well-Being During Neoadjuvant Therapy for Pancreatic Cancer</small>
@@ -97,14 +112,14 @@ search:
 
 **NCT07124611** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07124611.md)
 
-이 임상시험은 다른 부위로 전이되지 않은 국소 췌장암(localized pancreatic ductal adenocarcinoma) 환자들을 대상으로 수술 전 선행치료(neoadjuvant therapy) 기간 동안 정신사회적 종양학 중재(psychosocial oncology intervention)의 타당성과 수용성을 평가합니다. 참여자들은 원격 의료 세션을 통해 4주 동안 주 1회 40분씩 심리학자와 만나는 심리 중재를 받으며 표준 신체 치료 및 영양 치료 연계를 받습니다. 주요 목적은 삶의 질과 스트레스/불안에 미치는 예비적 효과를 측정하는 것입니다. 목표 인원은 25명이며 현재 환자를 모집 중입니다.
+This clinical trial tests how well a psychosocial oncology intervention during neoadjuvant therapy works for patients with pancreatic cancer that has not spread to other parts of the body (localized). Chemotherapy and/or radiation therapy is often recommended prior to surgeryf or patients with pancreatic cancer; this is known as neoadjuvant therapy (NT).
 
 - 국소 췌장암 환자를 대상으로 수술 전 치료 기간 중 정신사회적 중재의 효과를 평가합니다.
 - 참여자들은 4주 동안 주 1회 40분씩 원격 화상 세션을 통한 심리 상담을 받습니다.
 - 표준 신체 치료 및 영양 치료 연계가 함께 제공됩니다.
 - 목표 환자 수는 25명입니다.
 
-<small>[원문](https://clinicaltrials.gov/study/NCT07124611) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07124611)</small>
+<small>[원문](https://clinicaltrials.gov/study/NCT07124611) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07124611)</small>
 
 ---
 <a id="pmid-43207678"></a>
@@ -122,13 +137,35 @@ search:
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43207678/) · [DOI](https://doi.org/10.3389/fonc.2026.2007707) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13877380/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43207678)</small>
 
 ---
+<a id="pmid-43211653"></a>
+#### [췌장 절제술 시 문맥 재건: 무엇을 고려해야 하는가?](https://pubmed.ncbi.nlm.nih.gov/43211653/)
+<small>[Portal Vein Reconstruction in Pancreatic Resection: What Do I Need to Consider?]</small>
+
+`논문` `종설` `수술` `치료 전반` `지지요법·삶의질` · 2026-12-18 · PubMed · Zentralbl Chir · 중요도 0.69
+
+췌장암에서 문맥 침범은 흔하게 관찰되며, 수술 기법의 발전으로 문맥 절제는 전문 센터를 중심으로 표준적인 수술법으로 자리 잡았습니다. 본 종설 논문은 문맥 절제의 적응증, 수술 중 전략, 국제췌장외과연구그룹(ISGPS) 분류에 따른 재건 기술 및 합병증 관리를 종합적으로 검토했습니다. 문맥 재건 시 자가 정맥이 인공 혈관보다 혈전증과 감염 위험 측면에서 우수한 것으로 나타났습니다. 또한 선행항암요법(neoadjuvant therapy)은 특히 진행성 종양에서 완전 절제(R0) 비율을 높이는 데 기여합니다.
+
+- 수술 전 영상 검사만으로는 절제 가능성을 완벽히 평가하기 어려우며 최종 절제 결정은 수술 중 소견으로 이루어집니다.
+- 혈관 재건 시 자가 정맥 이식이 인공 도관(synthetic conduit)보다 혈전증 및 감염 위험 감소 측면에서 우수합니다.
+- 선행항암치료는 진행성 종양 환자의 수술 가능성과 완전 절제(R0) 비율을 높여줍니다.
+- 적절한 환자 선택을 거치면 문맥 절제 및 재건술은 안전하게 시행될 수 있으며 종양학적으로 수용 가능한 결과를 제공합니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43211653/) · [DOI](https://doi.org/10.1055/a-3021-5247) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43211653)</small>
+
+---
 <a id="pmid-43210585"></a>
-#### [SHURUI single-port robotic distal pancreatectomy with splenectomy, concomitant hepatic cyst fenestration and cholecystectomy: A case report](https://pubmed.ncbi.nlm.nih.gov/43210585/)
+#### [SHURUI 단일공 로봇을 이용한 비장 절제 동반 원위부 췌장 절제술, 간 낭종 개창술 및 담낭 절제술 병합 수술: 증례 보고](https://pubmed.ncbi.nlm.nih.gov/43210585/)
+<small>SHURUI single-port robotic distal pancreatectomy with splenectomy, concomitant hepatic cyst fenestration and cholecystectomy: A case report</small>
+
 `논문` `증례` `수술` `진단·조기발견` · 2026-12-18 · PubMed · Medicine (Baltimore) · 중요도 0.64
 
-RATIONALE: Single-port robotic surgery represents an emerging minimally invasive technique with potential advantages in cosmetic outcomes and postoperative recovery. However, its application in complex upper abdominal procedures, particularly pancreatic surgery, remains uncommon.
+이 보고서는 고도비만 환자에서 SHURUI 단일공(SR-SP) 로봇 시스템을 이용해 비장 절제를 동반한 원위부 췌장 절제술과 간 낭종 개창술, 담낭 절제술을 동시에 시행한 사례를 다룹니다. 체질량지수(BMI) 37.2 kg/m²인 64세 여성 환자에서 3.5cm 크기의 췌장 미부 낭성 병변과 5cm 간 낭종, 담석이 발견되었습니다. 수술은 배꼽 부위 3cm 절개창과 10mm 보조 트로카 1개를 사용하여 진행되었으며, 수술 중 합병증 없이 성공적으로 완료되었습니다. 환자는 주요 수술 후 합병증 없이 수술 28일째에 퇴원하였고, 조직 검사 결과 췌장 장액성 낭선종 및 저등급 췌장 상피내종양으로 확인되었습니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43210585/) · [DOI](https://doi.org/10.1097/MD.0000000000051856) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43210585)</small>
+- 체질량지수(BMI) 37.2 kg/m²의 고도비만 환자에서 SHURUI 단일공 로봇 시스템을 활용해 췌장 절제 및 간 낭종, 담낭 절제술을 병합 시행했습니다.
+- 배꼽 주변 3cm 절개창과 보조 트로카 1개만을 이용하여 수술 중 합병증 없이 완료했습니다.
+- 주요 합병증 없이 수술 28일 후 퇴원하였으며, 최종 병리는 췌장 장액성 낭선종과 저등급 췌장 상피내종양으로 확인되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43210585/) · [DOI](https://doi.org/10.1097/MD.0000000000051856) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43210585)</small>
 
 ---
 <a id="pmid-43200115"></a>
@@ -147,21 +184,20 @@ RATIONALE: Single-port robotic surgery represents an emerging minimally invasive
 
 ---
 <a id="nct-nct05859750"></a>
-#### [진행성 췌장암 환자에서 1차 치료로서 화학요법과 병용한 AK104에 대한 연구](https://clinicaltrials.gov/study/NCT05859750)
+#### [진행성 췌장암 1차 치료로서 AK104와 항암화학요법 병용 임상 2상 시험](https://clinicaltrials.gov/study/NCT05859750)
 <small>A Study of AK104 With Chemotherapy as First-line Treatment in Patients With Advanced Pancreatic Cancer</small>
 
 `임상시험` `2상` `신약·치료제` `치료 전반` `수술` · 2023-05-16 · ClinicalTrials.gov · Akeso · 중요도 0.97
 
 **NCT05859750** · 2상 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT05859750.md)
 
-This study is a multicenter, open-label, phase II study to evaluate the safety, tolerability, pharmacokinetics (PK), immunogenicity, pharmacodynamics (PD) and anti-tumor activities of AK104，a PD-1/CTLA-4 bispecific antibody, in combination with chemotherapy as first-line therapy in subjects with advanced unresectable or metastatic pancreatic ductal adenocarcinoma.
+수술이 불가능한 국소진행성 또는 전이성 췌관선암 환자를 대상으로 진행되는 임상 2상 시험입니다. 면역관문억제제 이중항체인 AK104(PD-1/CTLA-4 표적)와 항암화학요법을 병용 투여하여 1차 치료제로서의 효과와 안전성을 평가합니다. 이전에 전신 항암 치료를 받지 않은 환자 총 78명을 모집하여 진행합니다. 약물의 체내 흡수 및 분포(약동학), 면역반응, 종양 억제 효과를 종합적으로 확인합니다.
 
-- 대상 질환은 진행성 절제 불능 또는 전이성 췌관선암(pancreatic ductal adenocarcinoma)입니다.
-- 중재 방법은 PD-1/CTLA-4 이중항체인 AK104와 여러 화학요법의 병용 1차 치료입니다.
-- 목표 인원은 78명이며, 연령 기준은 18세 이상 75세 이하입니다.
-- 초록에 명시되지 않음.
+- 수술 불가능 또는 전이성 췌관선암 환자 78명을 대상으로 하는 다기관 오픈라벨 임상 2상 시험입니다.
+- PD-1과 CTLA-4를 동시에 억제하는 이중항체 AK104를 기존 항암화학요법과 병용하여 1차 치료로 평가합니다.
+- 이전 전신 항암치료 경험이 없는 환자를 대상으로 안전성, 반응률, 무진행 생존 등을 확인합니다.
 
-<small>[원문](https://clinicaltrials.gov/study/NCT05859750) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT05859750)</small>
+<small>[원문](https://clinicaltrials.gov/study/NCT05859750) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT05859750)</small>
 
 ---
 <a id="nct-nct06423326"></a>
@@ -2340,37 +2376,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 3등급 이상의 구내염은 고용량군에서만 19% 발생했으며, S-1 감량 또는 중단 비율은 69%에 달했습니다.
 
 <small>[원문](https://europepmc.org/article/PPR/PPR1379063) · [DOI](https://doi.org/10.21203/rs.3.rs-11738670/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-11738670/v1)</small>
-
----
-<a id="pmid-43082427"></a>
-#### [췌장관선암 절제술 후 종양 내부 미세환경 및 종양 주변 CT 방사선학적 특징의 예후 가치: 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43082427/)
-<small>Prognostic Value of Intratumoral Habitat and Peritumoral CT Radiomics After Pancreatic Ductal Adenocarcinoma Resection: A Retrospective Cohort Study</small>
-
-`논문` `관찰연구` `진단·조기발견` `기초연구` `수술` `치료 전반` · 2026-10-31 · PubMed · Curr Oncol · 중요도 0.66
-
-이 연구는 췌장관선암(PDAC) 절제술 후 환자를 대상으로 종양 내부 미세환경 방사선학적 특징(habitat radiomics)과 전체 종양 및 종양 주변 방사선학적 특징이 전체 생존기간에 미치는 예후적 가치를 비교했습니다. 단일기관 후향적 연구로 315명의 환자가 훈련 코호트와 내부 검증 코호트로 나누어 분석에 참여했습니다. 연구 결과, 종양 내부 미세환경 방사선학적 모델은 훈련 코호트에서 0.781, 검증 코호트에서 0.744의 C-지수를 보여 전체 종양 방사선학적 모델보다 우수한 예측 성능을 나타냈습니다. 저자들은 수술 후 위험도 층화에 대한 추가 평가가 필요하며, 임상 적용 전 외부 검증이 필수적이라고 결론지었습니다.
-
-- 총 315명의 환자가 훈련 코호트(221명)와 내부 검증 코호트(94명)로 나누어 분석에 참여했습니다.
-- 종양 내부 미세환경(habitat) 모델의 C-지수는 훈련 코호트 0.781, 검증 코호트 0.744였습니다.
-- 이는 전체 종양 방사선학적 모델의 C-지수인 0.647 및 0.619보다 높은 수치를 보였습니다.
-- 검증 코호트에서 1년, 2년, 3년 시점의 AUC는 미세환경 모델이 각각 0.828, 0.854, 0.867이었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43082427/) · [DOI](https://doi.org/10.3390/curroncol33110664) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13801781/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43082427)</small>
-
----
-<a id="pmid-43090954"></a>
-#### [전이성 췌장암의 악성 위출구 폐쇄에서 위 분할을 동반한 위공장문합술과 일반 위공장문합술의 비교: 단일 기관 후향적 증례 대조 연구](https://pubmed.ncbi.nlm.nih.gov/43090954/)
-<small>Gastroenterostomy With or Without Gastric Partitioning for Malignant Gastric Outlet Obstruction in Metastatic Pancreatic Cancer with Locally Advanced Primary Tumors: A Single-Center Comparative Case Series with Video Technique</small>
-
-`논문` `관찰연구` `수술` `지지요법·삶의질` `치료 전반` · 2026-11-14 · PubMed · J Clin Med · 중요도 0.66
-
-이 연구는 전이성 췌장암 환자의 악성 위출구 폐쇄(GOO)에서 위 분할을 동반한 위공장문합술(GEAP)과 일반 위공장문합술(GEA)의 수술 후 초기 결과 및 기능을 비교했습니다. 총 20명의 환자(각 그룹당 10명)를 대상으로 분석을 진행했습니다. 연구 결과, GEAP 그룹은 일반 GEA 그룹에 비해 경구 식이 재개까지 걸리는 시간 단축 및 수술 후 위배출 지연(DGE) 감소 경향을 보였습니다. 그러나 표본 크기가 작고 통계적 유의성이 부족하여 추가적인 대규모 전향적 연구가 필요합니다.
-
-- 총 20명의 환자가 포함되었으며 GEA 그룹과 GEAP 그룹에 각각 10명씩 배정되었습니다.
-- 중앙값 기준 경구 식이 재개 시간은 GEA 4.5일, GEAP 1.5일이었습니다.
-- 위배출 지연(DGE)은 GEA 그룹의 40%, GEAP 그룹의 10명 중 10%(초록에 명시되지 않음, 비율상 10%)에서 발생했습니다.
-- 30일 이내 수술 후 합병증은 GEA 그룹 90%, GEAP 그룹 60%에서 발생했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43090954/) · [DOI](https://doi.org/10.3390/jcm15228921) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13803411/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43090954)</small>
 
 ---

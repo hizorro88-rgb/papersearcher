@@ -47,8 +47,8 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT06496373"
  },
- "summary_ko": "이 연구는 근치적 수술 후 항암치료를 견디지 못하는 췌장암 환자를 대상으로 개인 맞춤형 mRNA 백신 XP-004와 PD-1 억제제(PD-1 inhibitor) 병용 보조치료의 안전성과 내반성을 평가합니다. 2차 목표로는 백신으로 유도된 항원 특이적 CD4+/CD8+ T세포 활성화 수준, 무재발 생존기간(RFS), 전체 생존기간(OS)을 통한 예비 유효성을 평가합니다. 목표 환자 수는 16명이며 Ruijin Hospital에서 진행합니다. 초록에 명시되지 않은 구체적인 생존기간 수치는 초록에 명시되지 않았습니다.",
- "summary_source": "llm",
+ "summary_ko": "This study primarily aims to assess the safety and tolerability of XP-004 personalized mRNA vaccines encoding tumor neoantigens combined with PD-1 inhibitor as adjuvant therapy for chemotherapy-intolerant patients following radical pancreatic cancer resection. Secondary objectives focus on evaluating preliminary efficacy through three parameters: 1) XP-004-induced antigen-specific CD4+/CD8+ T cell activation levels, 2) recurrence-free survival (RFS), and 3) overall survival (OS) in post-operativ…",
+ "summary_source": "excerpt",
  "tags": [
   "Personalized",
   "Neoantigen",
@@ -81,22 +81,18 @@
    "biomarkers_excluded": [],
    "biomarkers_required": [],
    "ecog_max": 2,
-   "key_exclusions_ko": [
-    "간질성 폐질환 또는 폐섬유증 병력",
-    "중증 약물 알레르기 또는 백신/PD-1 억제제 성분 알레르기",
-    "HIV 양성 등 면역결핍 질환 병력",
-    "최근 4주 이내 항암 치료 이력"
-   ],
-   "max_prior_lines": 0,
+   "key_exclusions_ko": [],
+   "max_prior_lines": null,
    "measurable_required": null,
-   "min_prior_lines": 0,
-   "notes_ko": "근치적 수술을 받았으며 항암치료를 견디지 못하는 췌장암 환자",
+   "min_prior_lines": null,
+   "notes_ko": "",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [
+    "resectable",
     "adjuvant"
    ],
-   "source": "llm"
+   "source": "rules"
   },
   "max_age": null,
   "min_age": "18 Years",

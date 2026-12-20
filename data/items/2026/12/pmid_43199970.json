@@ -23,7 +23,11 @@
  ],
  "id": "pmid:43199970",
  "importance": 0.46,
- "key_points_ko": [],
+ "key_points_ko": [
+  "자연분만 3년 이상 경과 후 혈청 β-hCG 상승과 함께 폐, 간, 췌장에 다발성 전이 병변을 보인 33세 여성의 태반착상부위 융모성 종양(PSTT) 의심 4기 증례입니다.",
+  "자궁 내 명확한 종괴가 없는 상태에서 다발성 생검 및 차세대 염기서열 분석(NGS) 유전자 검사를 통해 임신 유래 종양임을 최종 감별했습니다.",
+  "환자는 EMA-EP 항암화학요법 7주기를 시행받았으며, 혈청 β-hCG가 정상화되고 18F-FDG PET/CT에서 전이 병변의 뚜렷한 퇴행과 비정상 섭취 소실을 확인했습니다."
+ ],
  "last_updated": "2026-12-19",
  "links": {
   "doi": "10.1186/s12905-026-04986-y",
@@ -46,11 +50,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43199970/"
  },
- "summary_ko": "Placental site trophoblastic tumor (PSTT) is a rare subtype of gestational trophoblastic neoplasia (GTN), originating from intermediate trophoblasts at the implantation site. Its clinical presentations are often atypical, leading to misdiagnosis and delayed diagnosis, and the clinical management of advanced metastatic cases is extremely challenging.",
- "summary_source": "excerpt",
+ "summary_ko": "자연분만 3년 후 폐, 간, 췌장 등에 다발성 전이를 동반하여 진단에 큰 어려움을 겪었던 33세 여성의 진행성 임신융모종양(GTN) 추정 태반착상부위 융모성 종양(PSTT) 증례입니다. 부인과 영상 검사에서 명확한 자궁 종괴가 보이지 않았으나, 차세대 염기서열 분석(NGS)을 통해 배우자의 유전 변이가 종양에서 확인되어 임신 기원의 종양임을 진단했습니다. 환자는 EMA-EP 항암화학요법 7주기 치료를 받았으며, 혈청 β-hCG 수치가 정상화되고 PET/CT상 전이 병변이 뚜렷하게 호전되었습니다. 본 증례는 자궁 내 뚜렷한 종괴 없이 췌장 등 다른 장기로의 전이를 초발 증상으로 보일 수 있는 비전형적 융모성 질환의 진단적 접근법을 제시합니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Advanced gestational trophoblastic neoplasm favoring placental site trophoblastic tumor, presenting with multiple metastases to the lung, pancreas, and liver as initial manifestations: a diagnosis-oriented case report",
- "title_ko": null,
+ "title_ko": "폐, 췌장 및 간의 다발성 전이를 초기 증상으로 보인 태반착상부위 융모성 종양 추정 진행성 임신융모종양: 진단 중심의 증례 보고",
  "trial": null,
  "type": "paper"
 }

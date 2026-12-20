@@ -11,10 +11,11 @@
   "Zhang Y"
  ],
  "categories": [
+  "basic",
   "drug"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "preclinical",
  "first_seen": "2026-12-19",
  "history": [
   {
@@ -24,8 +25,12 @@
   }
  ],
  "id": "doi:10.64898/2026.12.13.773601",
- "importance": 0.63,
- "key_points_ko": [],
+ "importance": 0.56,
+ "key_points_ko": [
+  "마우스 32마리에서 얻은 30만 3,045개 세포의 단일세포 전사체 분석을 통해 췌장암 진행 단계별 미세환경 변화 지도를 구축했습니다.",
+  "유전적 KRAS 차단은 섬유아세포를 휴면 상태로 전환시켰으나 약리학적 RAS 억제제는 단백질 생합성 프로그램을 확장시키는 차이를 보였습니다.",
+  "약리학적 RAS 억제제 투여를 중단했을 때 KRAS 재활성화 없이도 MYC 및 E2F 표적 등 종양 성장 프로그램과 근섬유아세포가 확장되는 현상을 발견했습니다."
+ ],
  "last_updated": "2026-12-19",
  "links": {
   "doi": "10.64898/2026.12.13.773601",
@@ -47,11 +52,11 @@
   "name": "Europe PMC (preprint)",
   "url": "https://europepmc.org/article/PPR/PPR1397310"
  },
- "summary_ko": "Oncogenic KRAS drives pancreatic cancer progression by regulating both tumor-intrinsic signaling and the surrounding tumor microenvironment. Although pharmacologic RAS inhibitors have shown therapeutic promise, whether they recapitulate the established microenvironmental effects of genetic KRAS inactivation remains unclear.",
- "summary_source": "excerpt",
+ "summary_ko": "본 연구는 정상 췌장부터 전암 단계, 췌장암 및 전이 단계에 이르는 마우스 모델 32마리(총 30만 3,045개 세포)의 단일세포 RNA 시퀀싱을 통해 질환 진행과 미세환경 변화를 분석했습니다. 유전적 KRAS 비활성화와 약리학적 RAS 억제제 투여는 모두 인터페론 활성화 Ccr2+ 대식세포를 증가시켰으나 섬유아세포에는 서로 다른 반응을 유발했습니다. 유전적 비활성화는 섬유아세포의 휴면 상태를 유도한 반면 약리학적 억제는 리보솜 생합성 및 번역 프로그램 확장을 유도했으며 이는 원발 부위뿐만 아니라 폐 섬유아세포 등 전신 기질에서도 관찰되었습니다. 또한 약리학적 RAS 억제제 투약 중단 시 KRAS 활성의 직접적 복구 없이도 MYC 및 E2F 등 종양 성장 신호와 염증성 근섬유아세포 프로그램이 증가하는 치료 적응 반응이 확인되었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Tissue Niches Adapt Throughout PDAC Carcinogenesis and Undergo Systemic Remodeling following Genetic KRAS Inactivation and Pharmacologic RAS inhibition",
- "title_ko": null,
+ "title_ko": "췌장암 발생 전반에 걸친 조직 미세환경의 적응 및 유전적 KRAS 비활성화와 약리학적 RAS 억제에 따른 전신 미세환경 리모델링",
  "trial": null,
  "type": "preprint"
 }

@@ -33,11 +33,11 @@
   "가장 흔한 유전자 변이는 KRAS(84.8%), TP53(70%), CDKN2A(26%), ARID1A(10%) 순이었습니다.",
   "KRAS 변이 음성(non-KRAS-altered) 검체에서는 BRAF 변이 및 융합, NRG1 융합 등이 풍부하게 나타났습니다."
  ],
- "last_updated": "2026-12-17",
+ "last_updated": "2026-12-19",
  "links": {
   "doi": "10.1080/15384047.2026.2763184",
   "nct": [],
-  "pmcid": null,
+  "pmcid": "PMC13885694",
   "pmid": "43193842"
  },
  "pub_types": [
