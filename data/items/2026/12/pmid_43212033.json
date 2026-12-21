@@ -1,0 +1,59 @@
+{
+ "abstract": "BACKGROUND: Hepato-pancreato-biliary cancers (HPBCs) are highly aggressive and associated with poor outcomes, posing a major global health burden.\nAIMS: This study explored how the Human Development Index (HDI) influences the incidence, mortality, and DALY rates of HPBCs worldwide.\nMETHODS: In this ecological analysis, we sourced 2021 age-standardized mortality, incidence, and DALY rates, modeled at the country level, from the Global Burden of Disease database. To assess socioeconomic disparities in these age-standardized rates (ASRs) for gallbladder/biliary tract (GBTC), pancreatic (PC), and liver (LC) cancers, we employed relative concentration indices (RCI) and concentration curves. Additionally, we categorized countries by socioeconomic status using the HDI.\nRESULTS: Countries with higher HDI rankings experienced disproportionately higher rates of GBTC incidence (RCI: 0.271), mortality (RCI: 0.182), and DALYs (RCI: 0.157) ASRs. Conversely, hepatitis B virus (HBV)-related LC DALYs (RCI: -0.310) were concentrated in low-HDI countries, while the mortality gradient (RCI: -0.133) did not reach statistical significance, and PC showed a stronger concentration in high-HDI nations (RCI for ASRs incidence, mortality, and DALYs: 0.254, 0.241, and 0.220, respectively). Hepatoblastoma mortality and DALYs (RCI: -0.257 and -0.400) were also more concentrated, though the incidence gradient (RCI: -0.041) was not statistically significant.\nCONCLUSION: Our findings reveal socioeconomic disparities in HPBC-related mortality and disease burden. As an ecological analysis based on modeled GBD estimates, these associations should be interpreted as hypothesis-generating rather than causal. To address these inequalities, targeted healthcare policies and interventions should prioritize high-burden regions.",
+ "authors": [
+  "Shahbazi F",
+  "Salehi AM",
+  "Rezaei R",
+  "Hasanzarrini M",
+  "Ebrahimi A"
+ ],
+ "categories": [
+  "basic",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-21",
+ "history": [
+  {
+   "date": "2026-12-21",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43212033",
+ "importance": 0.66,
+ "key_points_ko": [
+  "췌장암의 연령표준화 발생률(RCI 0.254), 사망률(RCI 0.241), 장애보정생존연수(DALYs, RCI 0.220) 모두 인간개발지수(HDI)가 높은 국가에 집중되었습니다.",
+  "담낭 및 담도암 또한 고HDI 국가에서 상대적으로 높은 발생률(RCI 0.271)과 사망률(RCI 0.182)을 보였습니다.",
+  "반면 B형 간염 바이러스 관련 간암의 DALYs(RCI -0.310)와 간모세포종 사망률(RCI -0.257)은 저HDI 국가에 유의하게 집중되어 상반된 양상을 나타냈습니다."
+ ],
+ "last_updated": "2026-12-21",
+ "links": {
+  "doi": "10.1002/cnr2.70808",
+  "nct": [],
+  "pmcid": "PMC13885890",
+  "pmid": "43212033"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Rep (Hoboken)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43212033/"
+ },
+ "summary_ko": "2021년 글로벌 질병부담(GBD) 연구 자료를 바탕으로 인간개발지수(HDI)에 따른 간·담도·췌장암의 발생률, 사망률 및 장애보정생존연수(DALYs) 격차를 분석한 연구입니다. 분석 결과, 췌장암은 HDI 수준이 높은 국가일수록 연령표준화 발생률과 사망률, 장애 질병 부담이 더 크게 집중되는 경향을 보였습니다. 담낭 및 담도암 역시 고개발 국가에 집중된 반면, B형 간염 관련 간암이나 간모세포종은 저개발 국가에서 더 높은 부담을 보였습니다. 연구진은 이러한 결과가 지역별 사회경제적 여건에 따른 질병 부담의 차이를 보여주며, 맞춤형 보건의료 정책 수립이 필요함을 시사한다고 밝혔습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Global Socioeconomic Inequality in Incidence, Mortality, and Disability From Hepato-Pancreato-Biliary Cancers in 2021: A Concentration Index Analysis",
+ "title_ko": "2021년 간·담도·췌장암의 발생률, 사망률 및 장애에 대한 전 세계 사회경제적 불평등: 집중 지수 분석",
+ "trial": null,
+ "type": "paper"
+}

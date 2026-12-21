@@ -19,9 +19,9 @@
  "id": "nct:NCT07227168",
  "importance": 0.84,
  "key_points_ko": [
-  "연구는 STRO-004 단독 요법 및 pembrolizumab(펨브롤리주맙)과의 병용 요법으로 나누어 진행됩니다.",
-  "목표 환자 수는 200명입니다.",
-  "국내 기관은 초록에 명시되지 않음."
+  "전이성 또는 국소 진행성 췌관선암을 포함한 고형암 환자 200명을 대상으로 진행하는 1상 임상시험입니다.",
+  "STRO-004 단독 투여의 안전성과 최적 용량을 확인하고, pembrolizumab(펨브롤리주맙) 병용 투여 시 내약성을 평가합니다.",
+  "이전 전신 치료 횟수 제한은 Part 1A 및 1C의 경우 없으며, Part 1B 코호트 확장의 경우 최대 3회로 제한됩니다."
  ],
  "last_updated": "2026-12-19",
  "links": {
@@ -46,8 +46,8 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT07227168"
  },
- "summary_ko": "This is a study to evaluate the safety and preliminary anti-tumor activity of STRO-004 in adults with metastatic cancer. This study includes 3 parts:\n\n* Part 1A is a dose escalation study of STRO-004 monotherapy in selected tumor types known to commonly express Tissue Factor (TF).",
- "summary_source": "excerpt",
+ "summary_ko": "이 임상시험은 전이성 암 성인 환자를 대상으로 STRO-004 단독요법 및 pembrolizumab(펨브롤리주맙) 병용요법의 안전성과 초기 항암 활성을 평가하는 1상 연구입니다. 조직 인자(TF)를 발현하는 고형암 및 췌관선암(PDAC) 환자를 대상으로 시행됩니다. 연구는 단독요법 용량 증량(Part 1A), 코호트 확장(Part 1B), 펨브롤리주맙 병용 용량 증량(Part 1C)의 3가지 부분으로 구성됩니다. 총 200명의 목표 환자를 대상으로 임상시험이 진행됩니다.",
+ "summary_source": "llm",
  "tags": [
   "Tissue Factor (TF)",
   "STRO-004",
@@ -75,7 +75,7 @@
     "phone": "650-801-6416"
    }
   ],
-  "eligibility_ko": "선정 기준:\n* 조직학적 또는 세포학적으로 확인된 전이성 또는 국소 진행성 고형암(췌장관선암 포함)\n* 18세 이상 성인\n* 동유럽종합암연구그룹(ECOG) 수행능력 상태 0~1\n* 이용 가능한 적절한 전신 치료를 모두 받은 환자\n* 종양 조직 제공 가능\n* RECIST 1.1 기준 측정 가능한 병변 존재\n* 적절한 장기 기능\n* 항응고제 투여 시 안정적인 용량 유지\n\n제외 기준:\n* 안구 질환\n* 치료되지 않은 뇌전이\n* 기존의 임상적으로 유의미한 안구 질환, 활동성 간질성 폐질환, 임상적으로 유의미한 심혈관 또는 뇌혈관 질환, 기타 유의미한 동반 질환\n* 이전 고형 장기 또는 골수 이식 병력\n* 다른 치료적 임상시험 동시 참여",
+  "eligibility_ko": "선정 기준:\n• 조직학적 또는 세포학적으로 확인된 전이성 또는 국소 진행성 고형암(췌관선암 포함) 환자\n• 18세 이상 성인\n• ECOG 수행능력 평가 점수 0~1점\n• 사용 가능한 모든 적절한 전신 치료를 받은 환자 (Part 1A 및 1C는 이전 치료 횟수 제한 없음, Part 1B는 최대 3회까지 허용)\n• RECIST 1.1 기준에 따른 측정 가능한 병변 보유\n• 분석을 위한 종양 조직 제출이 가능한 환자\n\n제외 기준:\n• 치료되지 않은 뇌전이\n• 임상적으로 유의미한 안구 질환\n• 활동성 간질성 폐질환, 심혈관 또는 뇌혈관 질환\n• 이전 고형 장기 또는 골수 이식 이력\n• 다른 치료 임상시험에 동시 참여 중인 환자",
   "eligibility_text": "Inclusion Criteria:\n\n* Histologically or cytologically documented metastatic or locally advanced solid tumors including: Head and Neck Squamous Cell Carcinoma, Non-small Cell Lung Cancer, Esophageal/Gastric Cancer, Colorectal Cancer, Pancreatic Ductal Adenocarcinoma, Cervical Cancer, Endometrial Cancer, and Urothelial Carcinoma\n* Age 18 years or older\n* Eastern Cooperative Oncology Group (ECOG) performance status 0 to 1\n* Received all appropriate systemic therapies that are locally available for which they are eligible. For Parts 1A and 1C, there is no limit on the number of prior therapies. For Part 1B only, up to 3 prior therapies are allowed, except for NSCLC participants with genomic alterations, who may have up to 4 prior therapies\n* Availability of tumor tissue\n* Measurable disease per RECIST 1.1\n* Adequate organ function\n* Participants receiving anticoagulants must be on a stable dose\n\nExclusion Criteria:\n\n* Eye disorders\n* Untreated brain metastases\n* Pre-existing clinically significant ocular disorders, active interstitial lung disease, clinically significant cardiac or cerebrovascular disease, or other significant concurrent, uncontrolled medical condition\n* Previous solid organ or bone marrow transplantation\n* Concurrent participation in another therapeutic treatment trial",
   "enrollment": 200,
   "has_results": false,
@@ -92,18 +92,24 @@
    "biomarkers_excluded": [],
    "biomarkers_required": [],
    "ecog_max": 1,
-   "key_exclusions_ko": [],
+   "key_exclusions_ko": [
+    "치료되지 않은 뇌전이",
+    "임상적으로 유의미한 안구 질환",
+    "활동성 간질성 폐질환",
+    "유의미한 심혈관 또는 뇌혈관 질환",
+    "이전 고형 장기 또는 골수 이식 이력"
+   ],
    "max_prior_lines": null,
    "measurable_required": true,
    "min_prior_lines": 1,
-   "notes_ko": "",
+   "notes_ko": "이전 전신 치료를 완료한 전이성 또는 국소 진행성 췌관선암 환자를 위한 1상 임상시험",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [
     "metastatic",
     "locally_advanced"
    ],
-   "source": "rules"
+   "source": "llm"
   },
   "max_age": null,
   "min_age": "18 Years",

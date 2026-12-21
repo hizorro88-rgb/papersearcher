@@ -1,0 +1,63 @@
+{
+ "abstract": "OBJECTIVES: The optimal stent selection for preoperative biliary drainage (PBD) in patients with resectable (R) and borderline resectable (BR) pancreatic cancer (PC) remains unclear in the era of neoadjuvant therapy (NAT).\nMETHODS: In this multicenter retrospective study, we analyzed consecutive patients with R/BR PC who underwent PBD prior to NAT. The primary outcome was stent-related non-event rate (NER), defined as the proportion of patients who completed surgery or progressed to unresectable disease without stent-related events. Secondary outcomes included stent-related adverse events (AEs), recurrent biliary obstruction (RBO), and cumulative incidence of RBO. Risk factors for stent-related AEs, pancreatitis, RBO, and stent migration were evaluated.\nRESULTS: A total of 206 patients were included (plastic stent [PS]: 155; 6-mm fully covered self-expandable metal stent [FCSEMS]: 17; 10-mm FCSEMS: 34). Stent-related NER was significantly lower in the PS group than in the FCSEMS groups (29.0% vs. 47.1% vs. 70.6%). Although PS was associated with fewer stent-related AEs (6.5% vs. 23.5% vs. 20.6%), both the rate (66.5% vs. 29.4% vs. 20.6%) and cumulative incidence of RBO were higher. Clinical outcomes were comparable between the 6- and 10-mm FCSEMS groups. FCSEMS was an independent risk factor for stent-related AEs, but was associated with a reduced risk of RBO. The use of 6-mm FCSEMS was associated with an increased risk of stent migration. Propensity score matching (15 patients per group) yielded generally consistent trends, although the differences were not statistically significant.\nCONCLUSIONS: FCSEMS may be preferable for PBD in patients undergoing NAT.\nTRIAL REGISTRATION: N/A.",
+ "authors": [
+  "Sato Y",
+  "Takeda T",
+  "Nakagawa H",
+  "Yamada Y",
+  "Sasaki T",
+  "Maegawa Y",
+  "Furukawa T",
+  "Mie T"
+ ],
+ "categories": [
+  "supportive",
+  "treatment",
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-21",
+ "history": [
+  {
+   "date": "2026-12-21",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43214620",
+ "importance": 0.71,
+ "key_points_ko": [
+  "스텐트 관련 무사건 비율(NER)은 10mm FCSEMS(70.6%), 6mm FCSEMS(47.1%), 플라스틱 스텐트(29.0%) 순으로 높았습니다.",
+  "재발성 담도 폐쇄(RBO) 발생률은 플라스틱 스텐트군이 66.5%로, 6mm FCSEMS(29.4%) 및 10mm FCSEMS(20.6%)군에 비해 높았습니다.",
+  "스텐트 관련 이상반응은 플라스틱 스텐트군(6.5%)이 FCSEMS군(6mm 23.5%, 10mm 20.6%)보다 적었으나, 6mm FCSEMS는 스텐트 이탈 위험 증가와 관련이 있었습니다."
+ ],
+ "last_updated": "2026-12-21",
+ "links": {
+  "doi": "10.1002/deo2.70489",
+  "nct": [],
+  "pmcid": "PMC13883847",
+  "pmid": "43214620"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-18",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "DEN Open",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43214620/"
+ },
+ "summary_ko": "수술 전 선행치료(NAT)를 받는 절제 가능 및 경계성 절제 가능 췌장암 환자 206명을 대상으로 수술 전 담즙 배액술(PBD)에 사용된 스텐트 종류를 비교 분석한 다기관 후향적 연구입니다. 플라스틱 스텐트(PS, 155명), 6mm 완전피복형 자가팽창성 금속 스텐트(FCSEMS, 17명), 10mm FCSEMS(34명)의 임상적 결과를 평가했습니다. 스텐트 관련 문제 없이 치료를 마친 비율(NER)은 10mm FCSEMS군에서 가장 높았고 플라스틱 스텐트군에서 가장 낮았습니다. 플라스틱 스텐트는 이상반응 발생률이 낮았으나 재발성 담도 폐쇄(RBO) 위험은 훨씬 높았습니다. 따라서 수술 전 선행치료를 받는 췌장암 환자에게는 FCSEMS 사용이 더 선호될 수 있습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Comparison of 6-mm and 10-mm Fully Covered Self-Expandable Metal Stents and Plastic Stents for Preoperative Biliary Drainage in Pancreatic Cancer: A Multicenter Retrospective Cohort Study",
+ "title_ko": "췌장암의 수술 전 담즙 배액술에서 6mm 및 10mm 완전피복형 자가팽창성 금속 스텐트와 플라스틱 스텐트의 비교: 다기관 후향적 코호트 연구",
+ "trial": null,
+ "type": "paper"
+}

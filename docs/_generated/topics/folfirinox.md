@@ -22,7 +22,7 @@ search:
 | 시험 | 단계 | 상태 | 국내 |
 |---|---|---|---|
 | [국소 진행성 췌장암 환자에서 전신 항암화학요법과 정위적 자기공명유도 적응방사선치료(SMART)를 비교하는 제3상 임상시험(M…](../trials/NCT07983924.md) | 3상 | 모집 예정 | - |
-| [새로 진단된 KRAS G12D 변이 전이성 췌관선암 환자를 대상으로 VS-7375를 평가하는 3상 임상시험](../trials/NCT07963059.md) | 3상 | 모집 중 | - |
+| [새로 진단된 전이성 췌관선암 환자를 대상으로 VS-7375를 평가하기 위한 3상 연구](../trials/NCT07963059.md) | 3상 | 모집 중 | - |
 | [췌장 췌관선암 환자의 췌십이지장절제술 시 전중췌장절제술의 효과를 평가하는 임상시험](../trials/NCT07946380.md) | 해당 없음 | 모집 중 | - |
 | [MTAP 결손 췌장암 환자에서 수술 전후 navlimetostat와 변형 FOLFIRINOX 병용요법에 대한 연구](../trials/NCT07905131.md) | 1상/2상 | 모집 예정 | - |
 | [췌장암 치료를 위한 항말라리아제 메플로퀸(Mefloquine) 약물 재창출 1상 임상시험](../trials/NCT07875907.md) | 1상 | 모집 예정 | - |
@@ -107,7 +107,7 @@ search:
 | [진행성 췌장선암 치료에서 항암화학요법과 비가역적 전기천공법(IRE)](../trials/NCT03484299.md) | 1상 | 모집 중 | - |
 | [경계성 절제 가능 췌장암 환자에서 방사선치료와 병용한 수술 전 선행치료로서 CAN-2409의 2상 임상시험](../trials/NCT02446093.md) | 2상 | 완료 | - |
 
-## 타임라인 (38)
+## 타임라인 (40)
 
 <a id="pmid-43211148"></a>
 #### [간접 치료 비교 및 대조군 예측을 위해 환자 수준 모델을 집계된 임상시험 증거로 보정하기: 췌장암 및 대장암의 사례 연구](https://pubmed.ncbi.nlm.nih.gov/43211148/)
@@ -168,6 +168,22 @@ search:
 - 알테르나리아 억제제 JND3229와 FOLFIRINOX의 병용 치료는 동물 모델에서 췌장암 성장을 억제하고 생존기간을 유의미하게 연장했습니다(위험비 HR=0.158).
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43193122/) · [DOI](https://doi.org/10.1136/jitc-2026-015771) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13875391/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43193122)</small>
+
+---
+<a id="pmid-43214094"></a>
+#### [췌관선암에서 선행요법 의도부터 실제 수술 절제까지: 단일기관 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43214094/)
+<small>From neoadjuvant intent to actual resection in pancreatic ductal adenocarcinoma: A single-center retrospective cohort study</small>
+
+`논문` `관찰연구` `수술` `치료 전반` · 2026-12-14 · PubMed · Ther Adv Med Oncol · 중요도 0.77
+
+수술 전 선행요법을 시행한 경계성 절제 가능(BRPC) 및 국소진행형(LAPC) 췌관선암 환자 86명을 대상으로 실제 수술 절제율과 관련 요인을 분석한 연구입니다. 전체 환자 중 수술적 탐색을 받은 비율은 40.7%(35명), 실제 종양 절제에 도달한 비율은 30.2%(26명)였습니다. 절제율은 경계성 환자가 37.3%, 국소진행 전환 목적 환자가 5.3%로 큰 차이를 보였으며, 절제를 받은 환자의 80.8%(21명)에서 현미경적 완전절제(R0)를 달성했습니다. 치료 후 CA19-9 수치의 정상화 및 영상학적 종양 반응이 실제 수술 절제 성공률을 높이는 주요 요인으로 확인되었습니다.
+
+- 선행요법 의도로 치료받은 86명 중 실제 절제에 성공한 환자는 30.2%(경계성 37.3%, 국소진행 전환 5.3%)였습니다.
+- 절제 수술을 받은 26명 중 80.8%(21명)에서 암세포가 남지 않는 완전절제(R0)를 달성했습니다.
+- 치료 후 CA19-9 수치 정상화(조정 오즈비 4.98)와 영상학적 객관적 반응(조정 오즈비 4.19)은 수술 절제 성공 확률을 높였습니다.
+- 수술 절제율은 FOLFIRINOX 기반 요법(39.5%)이 젬시타빈(gemcitabine) 기반 요법(23.9%)보다 수치상 높았습니다(p=0.157).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43214094/) · [DOI](https://doi.org/10.1177/17588359261511584) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13882278/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43214094)</small>
 
 ---
 <a id="pmid-43181930"></a>
@@ -380,6 +396,21 @@ search:
 - 치료 전 높은 ITGB1 수치는 더 긴 전체 생존기간(OS)과 연관되었습니다(위험비 0.112).
 
 <small>[원문](https://europepmc.org/article/PPR/PPR1364809) · [DOI](https://doi.org/10.64898/2026.11.06.764966) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.11.06.764966)</small>
+
+---
+<a id="pmid-43214622"></a>
+#### [빛으로 유도된 금 나노입자의 종양 구조 재조절을 통한 약물 투과성 향상](https://pubmed.ncbi.nlm.nih.gov/43214622/)
+<small>Light-Triggered Gold Nanoparticles Remodel Tumor Architecture to Enhance Drug Penetration</small>
+
+`논문` `전임상` `신약·치료제` `치료 전반` `기초연구` · 2026-11-04 · PubMed · ACS Nanosci Au · 중요도 0.40
+
+이 연구는 췌장관선암(PDAC)의 촘촘한 물리적 장벽을 극복하기 위해 금 나노입자(AuNP)를 이용한 광열 치료 전략을 조사했습니다. PANC-1 구형체(spheroid) 모델을 대상으로 국소 광열 치료가 종양 구조를 일시적으로 이완시켜 항암제(doxorubicin)의 침투 깊이와 축적을 증가시킴을 입증했습니다. 표준 치료제인 FOLFIRINOX(폴피리녹스)와 AuNP 및 레이저 치료를 병용했을 때, 구형체 생존력이 가장 크게 감소하여 치료 반응이 크게 향상되었습니다. 초록에 명시되지 않음.
+
+- 금 나노입자(AuNP)를 매개로 한 광열 치료는 PANC-1 구형체의 구조적 결집력을 낮추어 3차원 구조 내 접근성을 크게 높였습니다.
+- 구조적 이완을 통해 독소루비신(doxorubicin)의 깊이별 축적이 향상되었습니다.
+- FOLFIRINOX, 금 나노입자, 레이저 치료를 병용한 결과 단독 요법들을 뛰어넘는 향상된 생존력 감소 효과를 보였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43214622/) · [DOI](https://doi.org/10.1021/acsnanoscienceau.6c00083) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13883582/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43214622)</small>
 
 ---
 <a id="pmid-42971953"></a>

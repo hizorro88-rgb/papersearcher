@@ -11,8 +11,9 @@
   "van Hellemond IEG"
  ],
  "categories": [
+  "drug",
   "treatment",
-  "drug"
+  "supportive"
  ],
  "entities": [],
  "evidence": "observational",
@@ -26,7 +27,11 @@
  ],
  "id": "pmid:43207962",
  "importance": 0.58,
- "key_points_ko": [],
+ "key_points_ko": [
+  "총 954명의 환자 중 PPI 복용자의 중증 설사 발생률은 18.6%로 비복용자(11.4%)에 비해 유의하게 높았습니다 (p=0.002).",
+  "췌장암 환자 분석에서 스타틴 복용은 다변량 분석 시 무진행 생존기간(PFS) 악화와 유의한 연관이 있었습니다 (위험비[HR] 1.44, 95% 신뢰구간 1.04-1.99, p=0.029).",
+  "항생제, 메트포르민, 스타틴 복용은 이리노테칸 관련 중증 설사 위험 증가와 유의한 연관성이 없었습니다."
+ ],
  "last_updated": "2026-12-19",
  "links": {
   "doi": "10.1177/17588359261500097",
@@ -48,11 +53,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43207962/"
  },
- "summary_ko": "BACKGROUND: Emerging evidence suggests that commonly prescribed medications, including antibiotics, proton-pump inhibitors (PPI), metformin, and statins, may influence chemotherapy-related toxicity via possible modulation of the gut microbiota. In particular, interference with bacterial β-glucuronidase, which reactivates irinotecan's inactive metabolite SN-38G to active SN-38, may alter the risk of irinotecan-related diarrhea.",
- "summary_source": "excerpt",
+ "summary_ko": "본 연구는 이리노테칸(irinotecan) 포함 항암치료를 받은 대장암 및 췌장암 환자 954명을 대상으로 병용 약물이 중증 설사 발생 및 치료 경과에 미치는 영향을 분석했습니다. 연구 결과, 프로톤펌프억제제(PPI)를 복용한 환자군에서 비복용군 대비 중증 설사 발생 비율이 유의하게 높았습니다. 췌장암 환자에서는 스타틴(statin) 복용이 다변량 분석 시 무진행 생존기간(PFS) 악화와 연관성을 보였습니다. 반면 항생제, 메트포르민(metformin), 스타틴은 중증 설사 위험과 유의한 연관성을 나타내지 않았습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "The association between co-medication and severe diarrhea in cancer patients treated with irinotecan-containing chemotherapy: A retrospective, multicenter study",
- "title_ko": null,
+ "title_ko": "이리노테칸 포함 항암화학요법을 받는 암 환자에서 병용 약물과 중증 설사의 연관성: 다기관 후향적 연구",
  "trial": null,
  "type": "paper"
 }

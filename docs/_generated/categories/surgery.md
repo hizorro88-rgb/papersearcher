@@ -16,27 +16,118 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 517건 · 최근 30일 199건
+전체 522건 · 최근 30일 191건
 
 월별 보기: [2026-12](surgery/2026-12.md) · [2026-11](surgery/2026-11.md) · [2026-10](surgery/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43210384"></a>
+#### [췌관선암에서 수술 전 절제연 상태 예측: 다중 모달 통합 머신러닝 접근법](https://pubmed.ncbi.nlm.nih.gov/43210384/)
+<small>Preoperative resection margin status prediction in pancreatic ductal adenocarcinoma: a multi-modal integrative machine learning approach</small>
+
+`논문` `관찰연구` `수술` `진단·조기발견` `치료 전반` · 2026-12-18 · PubMed · Eur Radiol Exp · 중요도 0.77
+
+선행항암요법(NAC)을 받은 췌관선암(PDAC) 환자를 대상으로 수술 전 절제연 상태(RMS)를 예측하기 위해 임상 정보와 CT 기반 라디오믹스(radiomics)를 결합한 통합 모델을 개발하고 평가한 연구입니다. 2009년부터 2021년까지 단일 기관에서 선행항암요법을 받은 환자 137명의 데이터를 후향적으로 분석했습니다. 분석 결과 선행항암요법 후 통합 라디오믹스 모델(IRM)은 곡선하면적(AUC) 0.92를 기록하여 기존 임상 정보 단독 모델보다 유의하게 높은 예측 성능을 나타냈습니다.
+
+- 선행항암요법을 받은 췌관선암 환자 137명을 대상으로 수술 전 절제연 음성 여부 등 절제연 상태를 예측하는 통합 머신러닝 모델을 검증했습니다.
+- 선행항암요법 후 통합 라디오믹스 모델은 AUC 0.92를 달성하여 임상 단독 모델(AUC 0.69) 및 선행항암요법 전 모델(AUC 0.72) 대비 유의하게 우수한 성능을 보였습니다(p < 0.001).
+- 치료로 인한 종양 변화를 반영하는 델타 라디오믹스 기법을 활용해 수술 전 위험도 평가 및 환자 선별의 개선 가능성을 확인했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43210384/) · [DOI](https://doi.org/10.1186/s41747-026-00872-2) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13886211/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43210384)</small>
+
+---
+<a id="pmid-43214094"></a>
+#### [췌관선암에서 선행요법 의도부터 실제 수술 절제까지: 단일기관 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43214094/)
+<small>From neoadjuvant intent to actual resection in pancreatic ductal adenocarcinoma: A single-center retrospective cohort study</small>
+
+`논문` `관찰연구` `수술` `치료 전반` · 2026-12-14 · PubMed · Ther Adv Med Oncol · 중요도 0.77
+
+수술 전 선행요법을 시행한 경계성 절제 가능(BRPC) 및 국소진행형(LAPC) 췌관선암 환자 86명을 대상으로 실제 수술 절제율과 관련 요인을 분석한 연구입니다. 전체 환자 중 수술적 탐색을 받은 비율은 40.7%(35명), 실제 종양 절제에 도달한 비율은 30.2%(26명)였습니다. 절제율은 경계성 환자가 37.3%, 국소진행 전환 목적 환자가 5.3%로 큰 차이를 보였으며, 절제를 받은 환자의 80.8%(21명)에서 현미경적 완전절제(R0)를 달성했습니다. 치료 후 CA19-9 수치의 정상화 및 영상학적 종양 반응이 실제 수술 절제 성공률을 높이는 주요 요인으로 확인되었습니다.
+
+- 선행요법 의도로 치료받은 86명 중 실제 절제에 성공한 환자는 30.2%(경계성 37.3%, 국소진행 전환 5.3%)였습니다.
+- 절제 수술을 받은 26명 중 80.8%(21명)에서 암세포가 남지 않는 완전절제(R0)를 달성했습니다.
+- 치료 후 CA19-9 수치 정상화(조정 오즈비 4.98)와 영상학적 객관적 반응(조정 오즈비 4.19)은 수술 절제 성공 확률을 높였습니다.
+- 수술 절제율은 FOLFIRINOX 기반 요법(39.5%)이 젬시타빈(gemcitabine) 기반 요법(23.9%)보다 수치상 높았습니다(p=0.157).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43214094/) · [DOI](https://doi.org/10.1177/17588359261511584) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13882278/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43214094)</small>
+
+---
+<a id="pmid-43214620"></a>
+#### [췌장암의 수술 전 담즙 배액술에서 6mm 및 10mm 완전피복형 자가팽창성 금속 스텐트와 플라스틱 스텐트의 비교: 다기관 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43214620/)
+<small>Comparison of 6-mm and 10-mm Fully Covered Self-Expandable Metal Stents and Plastic Stents for Preoperative Biliary Drainage in Pancreatic Cancer: A Multicenter Retrospective Cohort Study</small>
+
+`논문` `관찰연구` `지지요법·삶의질` `치료 전반` `수술` · 2026-12-18 · PubMed · DEN Open · 중요도 0.71
+
+수술 전 선행치료(NAT)를 받는 절제 가능 및 경계성 절제 가능 췌장암 환자 206명을 대상으로 수술 전 담즙 배액술(PBD)에 사용된 스텐트 종류를 비교 분석한 다기관 후향적 연구입니다. 플라스틱 스텐트(PS, 155명), 6mm 완전피복형 자가팽창성 금속 스텐트(FCSEMS, 17명), 10mm FCSEMS(34명)의 임상적 결과를 평가했습니다. 스텐트 관련 문제 없이 치료를 마친 비율(NER)은 10mm FCSEMS군에서 가장 높았고 플라스틱 스텐트군에서 가장 낮았습니다. 플라스틱 스텐트는 이상반응 발생률이 낮았으나 재발성 담도 폐쇄(RBO) 위험은 훨씬 높았습니다. 따라서 수술 전 선행치료를 받는 췌장암 환자에게는 FCSEMS 사용이 더 선호될 수 있습니다.
+
+- 스텐트 관련 무사건 비율(NER)은 10mm FCSEMS(70.6%), 6mm FCSEMS(47.1%), 플라스틱 스텐트(29.0%) 순으로 높았습니다.
+- 재발성 담도 폐쇄(RBO) 발생률은 플라스틱 스텐트군이 66.5%로, 6mm FCSEMS(29.4%) 및 10mm FCSEMS(20.6%)군에 비해 높았습니다.
+- 스텐트 관련 이상반응은 플라스틱 스텐트군(6.5%)이 FCSEMS군(6mm 23.5%, 10mm 20.6%)보다 적었으나, 6mm FCSEMS는 스텐트 이탈 위험 증가와 관련이 있었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43214620/) · [DOI](https://doi.org/10.1002/deo2.70489) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13883847/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43214620)</small>
+
+---
+<a id="pmid-43217418"></a>
+#### [췌십이지장절제술에서 혈관 재건술의 수술 결과](https://pubmed.ncbi.nlm.nih.gov/43217418/)
+<small>Surgical outcomes of vascular reconstruction in pancreaticoduodenectomy</small>
+
+`논문` `관찰연구` `수술` `치료 전반` · 2026-12-04 · PubMed · Surg Open Sci · 중요도 0.70
+
+주요 혈관을 침범한 췌장 종양 환자에서 혈관 절제 및 재건을 동반한 췌십이지장절제술(PD)의 단기 수술 결과를 평가한 후향적 연구입니다. 2012년부터 2025년까지 근치 목적의 췌십이지장절제술을 받은 240명(단독 수술 200명, 혈관 재건 동반 40명)을 분석했습니다. 혈관 재건을 함께 시행한 환자군은 단독 수술군에 비해 출혈량이 많고 수술 시간이 길었으며 90일 사망률이 더 높았습니다. 반면 췌장루나 위배출지연, 췌장절제 후 출혈 등 주요 수술 합병증 발생률은 두 군 간에 유의한 차이가 없었습니다.
+
+- 근치 목적의 췌십이지장절제술 환자 240명 중 40명이 혈관 재건을 동반한 수술을 받았습니다.
+- 혈관 재건을 동반한 수술군은 단독 수술군에 비해 수술 중 출혈량과 수술 시간이 유의하게 증가했고 90일 사망률도 더 높았습니다.
+- 췌장루, 위배출지연, 수술 후 출혈 등 주요 수술 합병증 발생률은 두 군 간에 유의미한 차이를 보이지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43217418/) · [DOI](https://doi.org/10.1016/j.sopen.2026.11.006) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13888132/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43217418)</small>
+
+---
+<a id="pmid-43217338"></a>
+#### [장폐색의 드문 원인: 개복 췌십이지장절제술 2년 후 발생한 췌장선암의 단독 원격 결장 재발 증례](https://pubmed.ncbi.nlm.nih.gov/43217338/)
+<small>A Rare Cause of Intestinal Obstruction: An Isolated Distant Colonic Recurrence of Pancreatic Adenocarcinoma After 2 Years of Open Pancreatoduodenectomy</small>
+
+`논문` `증례` `수술` `치료 전반` `지지요법·삶의질` · 2026-12-19 · PubMed · Case Rep Surg · 중요도 0.64
+
+췌장선암(PDAC)으로 췌십이지장절제술(Whipple's operation)을 받고 보조 gemcitabine(젬시타빈) 항암치료를 진행했던 67세 여성의 증례 보고입니다. 환자는 수술 후 약 2~3년 뒤 대장 폐색 증상으로 내원하였으며, 검사 결과 직장구불결장을 막고 있는 종양이 확인되었습니다. 하트만 수술(Hartmann's operation)을 시행한 후 조직검사를 진행한 결과, 췌장암의 대장 전이로 최종 진단되었습니다. 연구진은 선별된 환자에서 단독 원격 재발 병변의 절제 수술이 증상을 완화하고 생존에 긍정적인 영향을 줄 수 있음을 시사했습니다.
+
+- 근치적 절제술(R0)을 받은 췌장암 환자에서 수술 후 약 2~3년 만에 단독 대장 전이로 인한 대장 폐색이 발생했습니다.
+- 면역조직화학검사에서 CK7 양성, CK20 음성, SMAD4 소실 소견을 보여 췌장암 전이로 확진되었습니다.
+- 선별된 고립성 전이 환자에서 전이 병변 절제술이 증상 완화 및 생존 확보를 위해 고려될 수 있음을 보여주었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43217338/) · [DOI](https://doi.org/10.1155/cris/6631398) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13887100/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43217338)</small>
+
+---
+<a id="pmid-43214019"></a>
+#### [당분해성 GARP+ 섬유아세포 표적을 통한 췌관선암의 B세포-Th2 상호작용 매개 섬유화 완화](https://pubmed.ncbi.nlm.nih.gov/43214019/)
+<small>Targeting Glycolytic GARP+ Fibroblasts Alleviates B Cell-Th2 Crosstalk-Driven Fibrosis in Pancreatic Ductal Adenocarcinoma</small>
+
+`논문` `전임상` `기초연구` `치료 전반` `수술` · 2026-12-18 · PubMed · Cancer Commun (Lond) · 중요도 0.64
+
+췌관선암(PDAC) 환자 282명의 데이터와 마우스 모델을 활용하여 면역-대사 상호작용이 형질전환성장인자-β(TGF-β) 신호 전달과 암 섬유화에 미치는 영향을 분석했습니다. 연구진은 B세포와 제2형 도움 T세포(Th2)의 상호작용으로 분비된 인터루킨-4(IL-4)가 섬유아세포의 당분해를 촉진하고 GARP+ 섬유아세포 생성을 유도함을 확인했습니다. 이 GARP+ 섬유아세포는 지속적인 TGF-β 활성을 통해 종양 섬유화를 가속화하고 진행을 촉진했습니다. 동물 모델에서 IL-4-c-Myc-당분해 축을 차단했을 때 섬유화가 완화되고 종양 성장이 유의미하게 억제되었습니다.
+
+- 췌관선암 환자 282명 코호트와 KPC 마우스 모델을 통해 GARP+ 섬유아세포가 병리적 TGF-β 활성화 및 섬유화의 핵심임을 규명했습니다.
+- B세포와 Th2 세포 축에서 분비된 IL-4가 섬유아세포의 c-Myc 및 당분해(glycolysis) 대사를 높여 GARP 발현을 유도했습니다.
+- IL-4-c-Myc-당분해 축을 억제했을 때 GARP+ 섬유아세포 분화 및 섬유화가 줄어들고 종양 성장이 억제되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43214019/) · [DOI](https://doi.org/10.34133/cancomm.0077) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13882104/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43214019)</small>
+
+---
 <a id="nct-nct04858334"></a>
-#### [수술 후 절제된 췌장암 및 BRCA1, BRCA2 또는 PALB2 변이 환자에서 올라파립 대 위약을 비교하는 무작위 2상 이중맹검 연구 (APOLLO)](https://clinicaltrials.gov/study/NCT04858334)
+#### [APOLLO: BRCA1, BRCA2 또는 PALB2 변이가 있는 절제된 췌장암 환자에서 완치 목적 치료 후 올라파립 대 위약을 비교하는 무작위 배정 2상 임상시험](https://clinicaltrials.gov/study/NCT04858334)
 <small>APOLLO: A Randomized Phase II Double-Blind Study of Olaparib Versus Placebo Following Curative Intent Therapy in Patients With Resected Pancreatic Cancer and a Pathogenic BRCA1, BRCA2 or PALB2 Mutation</small>
 
 `임상시험` `2상` `신약·치료제` `치료 전반` `수술` · 2021-04-26 · ClinicalTrials.gov · National Cancer Institute (NCI) · 중요도 0.90
 
 **NCT04858334** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04858334.md)
 
-This phase II trial investigates how well the addition of olaparib following completion of surgery and chemotherapy works in treating patients with pancreatic cancer that has been surgically removed (resected) and has a pathogenic mutation in BRCA1, BRCA2, or PALB2. Olaparib is an inhibitor of PARP, an enzyme that helps repair deoxyribonucleic acid (DNA) when it becomes damaged.
+이 2상 임상시험은 BRCA1, BRCA2 또는 PALB2 유전자 변이를 가진 췌장암 환자를 대상으로 완치 목적의 절제 수술과 항암치료를 마친 후 올라파립(olaparib) 유지요법의 무재발 생존기간(RFS) 개선 효과를 평가합니다. 대상 환자는 28일 주기로 하루 두 번 올라파립 또는 위약을 최대 12주기 동안 복용하게 됩니다. 올라파립은 손상된 DNA 복구를 막아 암세포 사멸을 유도하는 PARP 억제제 계열의 표적치료제입니다. 본 연구는 총 152명의 환자를 목표로 진행됩니다.
 
-- 목표 환자 수는 152명입니다.
-- 주요 평가 항목은 올라파립 유지 치료를 통한 무재발 생존기간(RFS) 개선 여부 확인입니다.
-- 환자들은 올라파립 또는 위약을 28일 주기로 최대 12주기 동안 경구 투여받습니다.
+- 절제 수술 및 최소 3개월(12주) 이상의 수술 전후 항암화학요법을 완료한 BRCA1, BRCA2 또는 PALB2 변이 췌장암 환자 152명을 대상으로 합니다.
+- 1차 평가변수는 올라파립 유지요법 투여군과 위약 투여군 간의 무재발 생존기간(RFS) 비교입니다.
+- 참가자는 28일 주기로 올라파립 또는 위약을 하루 두 번 12주기(약 1년) 동안 복용합니다.
 
-<small>[원문](https://clinicaltrials.gov/study/NCT04858334) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04858334)</small>
+<small>[원문](https://clinicaltrials.gov/study/NCT04858334) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04858334)</small>
 
 ---
 <a id="nct-nct06094140"></a>
@@ -57,35 +148,20 @@ This phase II trial investigates how well the addition of olaparib following com
 
 ---
 <a id="nct-nct06496373"></a>
-#### [수술 후 췌장암 보조치료로서 mRNA 백신과 PD-1 억제제 병용요법에 대한 임상 연구](https://clinicaltrials.gov/study/NCT06496373)
+#### [수술 후 췌장암 보조요법으로서 PD-1 억제제와 mRNA 백신 병용요법의 임상 연구](https://clinicaltrials.gov/study/NCT06496373)
 <small>Clinical Study of mRNA Vaccine Combined With PD-1 Inhibitor as Adjuvant Therapy for Postoperative Pancreatic Cancer</small>
 
 `임상시험` `1상` `신약·치료제` `치료 전반` `수술` · 2024-07-11 · ClinicalTrials.gov · Ruijin Hospital · 중요도 0.81
 
 **NCT06496373** · 초기 1상 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT06496373.md)
 
-This study primarily aims to assess the safety and tolerability of XP-004 personalized mRNA vaccines encoding tumor neoantigens combined with PD-1 inhibitor as adjuvant therapy for chemotherapy-intolerant patients following radical pancreatic cancer resection. Secondary objectives focus on evaluating preliminary efficacy through three parameters: 1) XP-004-induced antigen-specific CD4+/CD8+ T cell activation levels, 2) recurrence-free survival (RFS), and 3) overall survival (OS) in post-operativ…
+이 연구는 근치적 수술을 받은 췌장암 환자 중 항암화학요법을 견디기 힘든 환자를 대상으로 맞춤형 mRNA 백신(XP-004)과 PD-1 억제제 병용 보조요법의 안전성과 내약성을 평가하는 초기 1상 임상시험입니다. 이차 목표로 면역 반응 및 무재발 생존기간(RFS), 전체 생존기간(OS)을 평가합니다. 총 16명의 환자를 대상으로 진행됩니다.
 
-- 대상 환자: 근치적 수술을 받았으나 항암치료를 견디지 못하는 췌장암 환자 16명
-- 중재 방법: 개인 맞춤형 신신생항원 종양 백신(personalized neoantigen tumor vaccine) XP-004 또는 고정형 신신생항원 종양 백신과 PD-1 억제제 병용
-- 평가 항목: 안전성, 내반성, T세포 활성화 수준, 무재발 생존기간(RFS), 전체 생존기간(OS)
+- 췌장암 근치적 수술 후 1~3개월이 경과하고 항암화학요법 치료를 받기 어려운 환자를 대상으로 합니다.
+- 맞춤형 신규항원 mRNA 백신과 PD-1 억제제 병용요법의 안전성과 내약성을 주요 목적으로 평가합니다.
+- 유전체 분석(WES 및 RNA-seq)을 통해 예측된 신규항원 제시 가능 여부를 확인하여 환자를 선정합니다.
 
-<small>[원문](https://clinicaltrials.gov/study/NCT06496373) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06496373)</small>
-
----
-<a id="pmid-43210384"></a>
-#### [췌관선암에서 수술 전 절제연 상태 예측: 다중 모달 통합 머신러닝 접근법](https://pubmed.ncbi.nlm.nih.gov/43210384/)
-<small>Preoperative resection margin status prediction in pancreatic ductal adenocarcinoma: a multi-modal integrative machine learning approach</small>
-
-`논문` `관찰연구` `수술` `진단·조기발견` `치료 전반` · 2026-12-18 · PubMed · Eur Radiol Exp · 중요도 0.77
-
-선행항암요법(NAC)을 받은 췌관선암(PDAC) 환자를 대상으로 수술 전 절제연 상태(RMS)를 예측하기 위해 임상 정보와 CT 기반 라디오믹스(radiomics)를 결합한 통합 모델을 개발하고 평가한 연구입니다. 2009년부터 2021년까지 단일 기관에서 선행항암요법을 받은 환자 137명의 데이터를 후향적으로 분석했습니다. 분석 결과 선행항암요법 후 통합 라디오믹스 모델(IRM)은 곡선하면적(AUC) 0.92를 기록하여 기존 임상 정보 단독 모델보다 유의하게 높은 예측 성능을 나타냈습니다.
-
-- 선행항암요법을 받은 췌관선암 환자 137명을 대상으로 수술 전 절제연 음성 여부 등 절제연 상태를 예측하는 통합 머신러닝 모델을 검증했습니다.
-- 선행항암요법 후 통합 라디오믹스 모델은 AUC 0.92를 달성하여 임상 단독 모델(AUC 0.69) 및 선행항암요법 전 모델(AUC 0.72) 대비 유의하게 우수한 성능을 보였습니다(p < 0.001).
-- 치료로 인한 종양 변화를 반영하는 델타 라디오믹스 기법을 활용해 수술 전 위험도 평가 및 환자 선별의 개선 가능성을 확인했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43210384/) · [DOI](https://doi.org/10.1186/s41747-026-00872-2) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43210384)</small>
+<small>[원문](https://clinicaltrials.gov/study/NCT06496373) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06496373)</small>
 
 ---
 <a id="pmid-43211408"></a>
@@ -105,21 +181,20 @@ This study primarily aims to assess the safety and tolerability of XP-004 person
 
 ---
 <a id="nct-nct07124611"></a>
-#### [췌장암 수술 전 치료 기간 동안 정서적 안녕을 개선하기 위한 단기 심리 중재 연구](https://clinicaltrials.gov/study/NCT07124611)
+#### [췌장암 수술 전 선행 치료 환자를 위한 감정적 안녕 개선 단기 심리 중재 임상시험](https://clinicaltrials.gov/study/NCT07124611)
 <small>A Brief Psychological Intervention to Improve Emotional Well-Being During Neoadjuvant Therapy for Pancreatic Cancer</small>
 
 `임상시험` `기타` `지지요법·삶의질` `치료 전반` `수술` · 2025-08-15 · ClinicalTrials.gov · Ohio State University Comprehensive Cancer Center · 중요도 0.74
 
 **NCT07124611** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07124611.md)
 
-This clinical trial tests how well a psychosocial oncology intervention during neoadjuvant therapy works for patients with pancreatic cancer that has not spread to other parts of the body (localized). Chemotherapy and/or radiation therapy is often recommended prior to surgeryf or patients with pancreatic cancer; this is known as neoadjuvant therapy (NT).
+이 임상시험은 수술 전 선행 치료(neoadjuvant therapy)를 받는 국소 췌장암 환자를 대상으로 심리·사회적 중재의 타당성과 효과를 평가합니다. 참가자들은 4주 동안 주 1회 원격으로 심리학자와의 상담을 실시하며 운동 및 영양 치료 연계를 받습니다. 이를 통해 선행 치료 중 발생할 수 있는 스트레스와 불안을 완화하고 삶의 질을 개선하는 방안을 확인하고자 합니다.
 
-- 국소 췌장암 환자를 대상으로 수술 전 치료 기간 중 정신사회적 중재의 효과를 평가합니다.
-- 참여자들은 4주 동안 주 1회 40분씩 원격 화상 세션을 통한 심리 상담을 받습니다.
-- 표준 신체 치료 및 영양 치료 연계가 함께 제공됩니다.
-- 목표 환자 수는 25명입니다.
+- 수술 전 선행 치료를 받는 국소 췌장암 환자 25명을 대상으로 4주간 단기 심리 중재 치료를 시행합니다.
+- 4주 동안 주 1회 40분씩 원격(telehealth)으로 심리학자 상담을 진행합니다.
+- 전이성 췌장암 환자나 이미 2주기 이상의 항암 요법을 진행한 환자는 참가할 수 없습니다.
 
-<small>[원문](https://clinicaltrials.gov/study/NCT07124611) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07124611)</small>
+<small>[원문](https://clinicaltrials.gov/study/NCT07124611) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07124611)</small>
 
 ---
 <a id="pmid-43207678"></a>
@@ -2298,83 +2373,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 일반적인 용량의 ICG는 췌장관암(pancreatic adenocarcinoma)과 정상 췌장 조직을 명확히 구분하지 못했습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43088982/) · [DOI](https://doi.org/10.3390/diagnostics16223901) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13803125/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43088982)</small>
-
----
-<a id="nct-nct07772258"></a>
-#### [췌장암 수술 환자를 위한 웨어러블 기반 수술 전·후 재활 프로그램](https://clinicaltrials.gov/study/NCT07772258)
-<small>Wearable-Supported Prehabilitation and Rehabilitation for Patients Undergoing Surgery for Pancreatic Cancer</small>
-
-`임상시험` `기타` `지지요법·삶의질` `치료 전반` `수술` · 2026-08-19 · ClinicalTrials.gov · Manchester University NHS Foundation Trust · 중요도 0.71
-
-**NCT07772258** · 해당 없음 · 모집 예정 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07772258.md)
-
-이 임상시험은 췌장암 또는 관련 췌장/주유두부(periampullary) 질환으로 수술을 받는 성인 환자를 대상으로 웨어러블 기기를 연계한 수술 전 재활(prehabilitation) 및 수술 후 재활(rehabilitation) 경로가 회복과 수술 후 예후를 개선할 수 있는지 평가합니다. 연구진은 전향적 중재 코호트(목표 인원 60명)와 후향적 성향 점수 매칭 대조군을 비교하여 수술 후 합병증, 사망률, 재원 기간 등을 분석합니다. 참가자들은 Corsano CardioWatch 웨어러블 기기와 가정용 모니터링 장비를 사용하며 Prehab4Cancer 프로그램에 참여합니다.
-
-- 목표 인원은 총 120명이며, 그중 중재 코호트에 최대 60명이 모집됩니다.
-- Prehab4Cancer 운동, 영양 및 웰빙 지원 프로그램과 Corsano CardioWatch 원격 모니터링을 결합한 디지털 강화 재활 경로의 효과를 평가합니다.
-- 주요 평가지표는 수술 후 30일 및 90일 이내의 합병증 수치(이병률)로 표준 치료와 비교합니다.
-- 수술 후 최대 12개월 동안 추적 관찰을 진행하여 회복, 합병증, 병원 이용률, 생존율을 평가합니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07772258) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07772258)</small>
-
----
-<a id="pmid-43088136"></a>
-#### [췌관선암 근치적 수술 후 올리고전이 재발에 대한 국소 치료: 간 및 폐 재발의 통합 분석](https://pubmed.ncbi.nlm.nih.gov/43088136/)
-<small>Local Treatment for Oligometastatic Recurrence After Curative Resection for Pancreatic Ductal Adenocarcinoma: An Integrated Analysis of Liver and Lung Recurrence</small>
-
-`논문` `관찰연구` `치료 전반` `수술` · 2026-11-11 · PubMed · Cancers (Basel) · 중요도 0.70
-
-췌장암 절제 수술 후 단독 간 또는 폐 재발이 발생한 환자 269명을 대상으로 국소 치료의 생존 이점을 평가한 연구입니다. 분석 결과 폐 재발 환자는 간 재발 환자에 비해 전체 생존기간(OS)이 유의하게 길었습니다. 올리고전이(소수 전이) 재발은 다발성 재발보다 예후가 좋았으나, 국소 치료를 시행하는 것이 생존기간을 유의하게 연장시키지는 않는 것으로 나타났습니다. 단일 폐 재발 환자에서 국소 치료의 생존 연장 가능성이 관찰되었으나 시간 의존적 분석에서는 통계적 유의성에 도달하지 못했습니다.
-
-- 췌장암 수술 후 폐 재발 환자(75명)는 간 재발 환자(194명)에 비해 전체 생존기간이 유의하게 길었습니다.
-- 영상학적으로 확인된 올리고전이 재발은 다발성 재발에 비해 양호한 예후를 보였으나 국소 치료 이득을 예측하는 기준으로는 불충분했습니다.
-- 단일 폐 재발 환자에서 국소 치료와 생존 연장의 연관성이 보였으나 시간 의존적 콕스(time-dependent Cox) 분석에서는 통계적으로 유의하지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43088136/) · [DOI](https://doi.org/10.3390/cancers18223606) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13800389/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43088136)</small>
-
----
-<a id="pmid-43090988"></a>
-#### [MRI 기반 서식지 라디오믹스를 활용한 췌장암 수술 후 조기 재발 예측](https://pubmed.ncbi.nlm.nih.gov/43090988/)
-<small>MRI-Based Habitat Radiomics for Predicting Early Recurrence After Pancreatic Cancer Resection</small>
-
-`논문` `관찰연구` `진단·조기발견` `수술` · 2026-11-15 · PubMed · J Clin Med · 중요도 0.70
-
-췌관선암(PDAC)의 근치적 절제술 후 조기 재발 위험을 수술 전에 예측하기 위해 환자 260명의 다중 수퀀스 자기공명영상(MRI) 데이터를 분석했습니다. 연구진은 종양 내부를 3개의 서식지 하위 영역으로 분할하고, 임상 정보와 라디오믹스(radiomics) 특징을 결합한 임상-서식지 모델을 구축했습니다. 분석 결과, 임상-서식지 모델은 기존 임상 모델이나 전체 종양 기반 모델보다 우수한 재발 예측 성능을 나타냈습니다. 또한 이 모델을 통해 수술 후 조기 재발 위험이 높은 환자군과 낮은 환자군을 효과적으로 구분할 수 있었습니다.
-
-- 총 260명의 췌장암 환자 데이터를 분석한 결과, 임상-서식지 결합 모델은 외부 검증 집단에서 수신자 조작 특성 곡선 아래 면적(AUC) 0.886의 높은 예측 정확도를 나타냈습니다.
-- T1 강조 영상 기반 서식지 점수(T1WI-Hab-score1)가 조기 재발 예측에 가장 큰 영향을 미치는 영상 특성으로 확인되었습니다.
-- 모델에서 도출된 절단값(0.556)을 기준으로 환자를 위험도별로 분류했을 때 두 군 간 무재발 생존기간(RFS)에 통계적으로 유의미한 차이가 있었습니다(p < 0.001).
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43090988/) · [DOI](https://doi.org/10.3390/jcm15228956) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13804342/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43090988)</small>
-
----
-<a id="pmid-43088146"></a>
-#### [수술 가능한 췌장관선암 환자에서 수술 전 선행치료 대 선 수술 전략: 현재의 근거, 고위험군 위험도 분류 및 향후 방향](https://pubmed.ncbi.nlm.nih.gov/43088146/)
-<small>Perioperative Therapy Versus Surgery-First Strategy for Resectable Pancreatic Ductal Adenocarcinoma: Current Evidence, High-Risk Stratification, and Future Directions</small>
-
-`논문` `종설` `수술` `치료 전반` `진단·조기발견` · 2026-11-12 · PubMed · Cancers (Basel) · 중요도 0.68
-
-수술 가능한 췌장관선암(PDAC) 환자를 대상으로 수술 전 선행치료(NAT)와 선 수술 전략의 효과를 비교한 주요 임상시험 결과를 고찰한 종설 논문입니다. NORPACT-1 임상시험에서는 수술 전 FOLFIRINOX(폴피리녹스) 선행치료군이 선 수술군보다 전체 생존기간(OS)이 짧게 나타났습니다(중앙값 25.1개월 대 38.5개월). 반면 PREP-02/JSAP05 연구에서는 gemcitabine(젬시타빈)과 S-1 병용 선행치료가 선 수술 대비 OS를 유의하게 개선했습니다(37.0개월 대 26.6개월). 수술 가능한 췌장암에서 선행치료의 이점은 일률적이지 않으며, CA19-9 상승이나 림프절 전이 등 고위험 특성을 고려한 환자 선별이 중요합니다.
-
-- NORPACT-1 연구에서 수술 전 FOLFIRINOX 선행치료는 선 수술 대비 생존기간이 열등하게 나타났습니다(중앙 OS 25.1개월 대 38.5개월, 위험비 1.52).
-- PREP-02/JSAP05 연구에서는 gemcitabine 및 S-1 선행치료가 선 수술에 비해 OS를 개선했습니다(중앙 OS 37.0개월 대 26.6개월, 위험비 0.73).
-- PREOPANC-1 및 PREOPANC-2 연구 분석 결과, 수술 전 선행치료의 이점은 절제 불가능에 가까운 경계성 절제 가능 환자에서 주로 나타나며 절제 가능 환자 전체에 일관되게 적용되지는 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43088146/) · [DOI](https://doi.org/10.3390/cancers18223616) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13800704/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43088146)</small>
-
----
-<a id="doi-10.21203-rs.3.rs-11738670-v1"></a>
-#### [절제 가능한 췌장암 환자의 젬시타빈 및 S-1 선행보조 항암화학요법에서 S-1 용량 산출 공식의 임상적 유용성](https://europepmc.org/article/PPR/PPR1379063)
-<small>Clinical utility of the S-1 dosage formula in neoadjuvant chemotherapy with gemcitabine plus S-1 for resectable pancreatic cancer</small>
-
-`프리프린트` `관찰연구` `신약·치료제` `치료 전반` `수술` · 2026-11-26 · Europe PMC (preprint) · Research Square · 중요도 0.66
-
-수술 가능한 췌장암 환자 97명을 대상으로 선행보조 젬시타빈(gemcitabine)과 S-1 병용요법 투여 시 BBT 용량 공식 기반 S-1 투여 용량의 유용성을 분석했습니다. 연구 결과 BBT 공식에 맞춰 적정 용량을 투여받은 환자군이 저용량 또는 고용량 투여군보다 무재발 생존기간(RFS)과 전체 생존기간(OS)이 우수했습니다. 반면 고용량 투여군은 3등급 이상의 구내염(19%) 및 S-1 감량·중단 비율(69%)이 유의하게 높았습니다.
-
-- 적정 용량군의 무재발 생존기간(RFS) 중앙값은 도달하지 않았으나, 저용량군은 9.0개월, 고용량군은 19.7개월이었습니다.
-- 적정 용량군 대비 무재발 생존 위험비(HR)는 저용량군에서 3.15(P=0.01), 고용량군에서 2.10(P=0.03)으로 재발 위험이 높았습니다.
-- 3등급 이상의 구내염은 고용량군에서만 19% 발생했으며, S-1 감량 또는 중단 비율은 69%에 달했습니다.
-
-<small>[원문](https://europepmc.org/article/PPR/PPR1379063) · [DOI](https://doi.org/10.21203/rs.3.rs-11738670/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-11738670/v1)</small>
 
 ---

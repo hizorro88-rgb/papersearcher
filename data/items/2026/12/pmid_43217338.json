@@ -1,0 +1,59 @@
+{
+ "abstract": "Pancreatic adenocarcinoma (PDAC) is known to have high recurrence rates after curative resection. So far there was no strong evidence for metastatectomy in the liver, lung, or bowels. Isolated colonic metastases are extremely rare. We presented a 67-year-old female who underwent Whipple's operation for pT2N1 PDAC with R0 resection in March 2019, followed by adjuvant gemcitabine. She presented in February 2022 with large bowel obstruction; imaging suggested an obstructing rectosigmoid tumor. Hartmann's operation was performed. Pathology revealed adenocarcinoma with an immunohistochemistry profile of CK7+/CK20- and SMAD4 loss, consistent with metastatic PDAC, and it showed unusual mucosal-to-serosal invasion. Although metastatic PDAC carries a poor prognosis, this case highlights that metastatectomy for isolated distant recurrence in selected patients can be considered to relieve symptoms and achieve reasonable survival.",
+ "authors": [
+  "Tam HL",
+  "Li YJ"
+ ],
+ "categories": [
+  "surgery",
+  "treatment",
+  "supportive"
+ ],
+ "entities": [
+  "whipple"
+ ],
+ "evidence": "case",
+ "first_seen": "2026-12-21",
+ "history": [
+  {
+   "date": "2026-12-21",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43217338",
+ "importance": 0.64,
+ "key_points_ko": [
+  "근치적 절제술(R0)을 받은 췌장암 환자에서 수술 후 약 2~3년 만에 단독 대장 전이로 인한 대장 폐색이 발생했습니다.",
+  "면역조직화학검사에서 CK7 양성, CK20 음성, SMAD4 소실 소견을 보여 췌장암 전이로 확진되었습니다.",
+  "선별된 고립성 전이 환자에서 전이 병변 절제술이 증상 완화 및 생존 확보를 위해 고려될 수 있음을 보여주었습니다."
+ ],
+ "last_updated": "2026-12-21",
+ "links": {
+  "doi": "10.1155/cris/6631398",
+  "nct": [],
+  "pmcid": "PMC13887100",
+  "pmid": "43217338"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-19",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Case Rep Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43217338/"
+ },
+ "summary_ko": "췌장선암(PDAC)으로 췌십이지장절제술(Whipple's operation)을 받고 보조 gemcitabine(젬시타빈) 항암치료를 진행했던 67세 여성의 증례 보고입니다. 환자는 수술 후 약 2~3년 뒤 대장 폐색 증상으로 내원하였으며, 검사 결과 직장구불결장을 막고 있는 종양이 확인되었습니다. 하트만 수술(Hartmann's operation)을 시행한 후 조직검사를 진행한 결과, 췌장암의 대장 전이로 최종 진단되었습니다. 연구진은 선별된 환자에서 단독 원격 재발 병변의 절제 수술이 증상을 완화하고 생존에 긍정적인 영향을 줄 수 있음을 시사했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "A Rare Cause of Intestinal Obstruction: An Isolated Distant Colonic Recurrence of Pancreatic Adenocarcinoma After 2 Years of Open Pancreatoduodenectomy",
+ "title_ko": "장폐색의 드문 원인: 개복 췌십이지장절제술 2년 후 발생한 췌장선암의 단독 원격 결장 재발 증례",
+ "trial": null,
+ "type": "paper"
+}

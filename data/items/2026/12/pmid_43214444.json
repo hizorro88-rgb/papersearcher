@@ -1,0 +1,63 @@
+{
+ "abstract": "BACKGROUND: Pancreatic cancer incidence and mortality vary geographically and may reflect different underlying processes. We examined their spatial distributions and associations with county-level environmental exposures, behavioral risk-factor prevalence, and social vulnerability across the United States.\nMETHODS: County-level pancreatic cancer incidence and mortality data (2017-2022) were obtained from the NIH State Cancer Profiles and CDC Environmental Public Health Tracking Network. The initial study population comprised 3143 counties and county-equivalents, of which 1683 were retained in the final complete-case multivariable analysis. Spatial autocorrelation and hotspot analyses were performed in ArcGIS Pro. Multivariable linear regression and urban-rural interaction analyses were conducted in Stata 18. Geographically weighted regression assessed regional heterogeneity.\nFINDINGS: Of 3143 U.S. counties, 1761/3143 (56.0%) had non-suppressed cancer data, and 1683 were included in the final multivariable analyses. Median age-adjusted pancreatic cancer incidence was 13.8 per 100,000 (IQR 12.4-15.3), with significant spatial clustering (Moran's I = 0.47, p < 0.001) in the Deep South, Appalachia, and Midwest. Median mortality was 7.65 per 100,000 (IQR 0.0-12.2), with significant clustering (Moran's I = 0.42, p < 0.001), particularly in the Southeast. In multivariable analyses (n = 1683), incidence was positively associated with PM2.5 (β = 0.87, 95% CI 0.62-1.12), obesity (β = 8.49, 3.29-13.68), social vulnerability index (SVI; β = 3.05, 2.10-4.00), and urban status (β = 3.27, 2.75-3.79). Mortality was positively associated with PM2.5 (β = 0.46, 0.21-0.71), obesity (β = 13.11, 3.97-22.26), binge drinking (β = 13.59, 2.72-24.46), SVI (β = 5.18, 3.84-6.52), and urban status (β = 3.25, 2.64-3.87). Models explained 16-18% of geographic variation.\nINTERPRETATION: Pancreatic cancer incidence and mortality cluster in distinct regions and demonstrate differing associations with county-level environmental, behavioral, and social factors.\nFUNDING: No funding was received for this article.",
+ "authors": [
+  "Swaminathan N",
+  "Ahmed A",
+  "Arain HA",
+  "Chen D",
+  "Rademacher N",
+  "Chen H",
+  "Bhatia S",
+  "Rose JB"
+ ],
+ "categories": [
+  "basic",
+  "diagnosis",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-21",
+ "history": [
+  {
+   "date": "2026-12-21",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43214444",
+ "importance": 0.7,
+ "key_points_ko": [
+  "미국 1,683개 군 분석에서 연령 표준화 췌장암 발생률 중앙값은 10만 명당 13.8명, 사망률 중앙값은 10만 명당 7.65명이었습니다.",
+  "초미세먼지(PM2.5), 비만, 사회취약지수(SVI), 도시 거주는 췌장암 발생률 및 사망률 증가와 모두 유의하게 연관되어 있었습니다.",
+  "폭음(binge drinking)은 췌장암 사망률과 유의한 양의 상관관계(β = 13.59, 95% CI 2.72-24.46)를 보였습니다."
+ ],
+ "last_updated": "2026-12-21",
+ "links": {
+  "doi": "10.1016/j.lana.2026.101723",
+  "nct": [],
+  "pmcid": "PMC13883099",
+  "pmid": "43214444"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-08",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Lancet Reg Health Am",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43214444/"
+ },
+ "summary_ko": "미국 전역의 군(county) 단위를 대상으로 환경적 노출, 행동 위험 요인, 사회적 취약성이 췌장암 발생률 및 사망률에 미치는 영향을 분석한 관찰 연구입니다. 2017년부터 2022년까지의 데이터를 활용하여 완전한 정보를 가진 1,683개 군을 다변량 분석에 포함했습니다. 연구 결과 췌장암 발생률과 사망률 모두 특정 지역(남부, 아팔라치아, 중서부 등)에 집중되는 공간적 군집을 보였습니다. 초미세먼지(PM2.5), 비만, 사회취약지수(SVI), 도시 거주는 발생률과 사망률 모두와 유의한 양의 상관관계를 나타냈으며, 폭음은 사망률과 추가적인 연관성을 보였습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Mapping the hidden burden: a geospatial analysis of environmental and social determinants and their association with pancreatic cancer incidence and mortality in the United States",
+ "title_ko": "숨겨진 부담 매핑: 미국의 환경 및 사회적 결정요인과 췌장암 발생률 및 사망률의 연관성에 관한 지리공간적 분석",
+ "trial": null,
+ "type": "paper"
+}

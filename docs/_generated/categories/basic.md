@@ -16,12 +16,117 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 724건 · 최근 30일 322건
+전체 731건 · 최근 30일 307건
 
 월별 보기: [2026-12](basic/2026-12.md) · [2026-11](basic/2026-11.md) · [2026-10](basic/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43216064"></a>
+#### [췌관선암 관련 당뇨병 환자의 타액 세포외 입자 마커: 제2형 당뇨병과의 탐색적 비교](https://pubmed.ncbi.nlm.nih.gov/43216064/)
+<small>Salivary extracellular particle markers in pancreatic ductal adenocarcinoma-associated diabetes: an exploratory comparison with type 2 diabetes</small>
+
+`논문` `관찰연구` `진단·조기발견` `기초연구` `지지요법·삶의질` · 2026-12-19 · PubMed · Endocrine · 중요도 0.77
+
+췌관선암(PDAC) 환자에서 새로 발생한 당뇨병(RODM)과 일반 제2형 당뇨병(T2D) 환자의 타액 세포외 입자(EPs) 특성을 비교한 탐색적 연구입니다. 연구진은 췌관선암 관련 당뇨 환자 12명과 나이 및 성별을 맞춘 제2형 당뇨 환자 12명의 타액 검체를 수집하여 입자 크기와 표면 마커를 분석했습니다. 분석 결과 췌관선암 관련 당뇨군에서 100~200 nm 크기의 입자 비율과 CD9 양성률이 유의하게 더 높게 나타났습니다. 이 결과는 가설 제시 단계이며 향후 대규모 코호트 연구를 통한 검증이 필요합니다.
+
+- 췌관선암 관련 신규 당뇨 환자 12명과 일반 제2형 당뇨 환자 12명을 대상으로 타액 세포외 입자를 비교 분석했습니다.
+- 췌관선암 관련 당뇨군에서 100~200 nm 크기의 입자 비율이 63.5%로 일반 제2형 당뇨군(49.2%)보다 유의하게 높았습니다(p < 0.001).
+- CD9 마커 양성률 역시 췌관선암 관련 당뇨군에서 10.7%로 대조군(7.3%)보다 유의하게 높게 측정되었습니다(p = 0.002).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43216064/) · [DOI](https://doi.org/10.1007/s12020-026-04855-6) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43216064)</small>
+
+---
+<a id="pmid-43217511"></a>
+#### [췌장암에서 암줄기세포 유래 엑소좀과 공학적 나노소포체: 현재의 근거, 중개 연구의 과제 및 향후 방향](https://pubmed.ncbi.nlm.nih.gov/43217511/)
+<small>Cancer Stem Cell-Derived Exosomes and Engineered Nanovesicles in Pancreatic Cancer: Current Evidence, Translational Challenges, and Future Directions</small>
+
+`논문` `종설` `기초연구` `신약·치료제` `진단·조기발견` `치료 전반` · 2026-12-15 · PubMed · Int J Nanomedicine · 중요도 0.71
+
+췌장관선암(PDAC)에서 암줄기세포(CSC) 유래 엑소좀(exosome)의 역할과 이를 활용한 치료용 나노 전달 기술을 고찰한 종설 논문입니다. 암줄기세포가 분비하는 소포체가 종양 미세환경(TME) 상호작용, 면역 조절, 전이 환경 형성에 미치는 영향을 평가했습니다. 공학적으로 조작된 세포외 소포체(EV)와 하이브리드 리포좀 시스템 등의 최신 약물 전달 전략도 함께 분석했습니다. 다만 엑소좀의 표준화된 분리, 췌장암 특유의 두꺼운 섬유성 기질 투과, 대량 생산 공정 확립 등 임상 중개를 위해 해결해야 할 과제가 많음을 지적했습니다.
+
+- 암줄기세포 유래 엑소좀은 종양의 치료 저항성, 전이 환경 형성, 면역 조절에 관여하는 핵심 소포체로 주목받고 있습니다.
+- 조작된 세포외 소포체(EV), 세포 유래 나노소포체, 엑소좀-리포좀 융합체 등이 새로운 치료제 전달 플랫폼으로 연구되고 있습니다.
+- 정밀한 엑소좀 분리, 섬유성 기질 통과 전달, 대량 제조 공정 및 체계적인 생체 안전성 검증이 주요 과제로 남아 있습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43217511/) · [DOI](https://doi.org/10.2147/IJN.S670677) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13888362/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43217511)</small>
+
+---
+<a id="pmid-43214444"></a>
+#### [숨겨진 부담 매핑: 미국의 환경 및 사회적 결정요인과 췌장암 발생률 및 사망률의 연관성에 관한 지리공간적 분석](https://pubmed.ncbi.nlm.nih.gov/43214444/)
+<small>Mapping the hidden burden: a geospatial analysis of environmental and social determinants and their association with pancreatic cancer incidence and mortality in the United States</small>
+
+`논문` `관찰연구` `기초연구` `진단·조기발견` `치료 전반` · 2026-12-08 · PubMed · Lancet Reg Health Am · 중요도 0.70
+
+미국 전역의 군(county) 단위를 대상으로 환경적 노출, 행동 위험 요인, 사회적 취약성이 췌장암 발생률 및 사망률에 미치는 영향을 분석한 관찰 연구입니다. 2017년부터 2022년까지의 데이터를 활용하여 완전한 정보를 가진 1,683개 군을 다변량 분석에 포함했습니다. 연구 결과 췌장암 발생률과 사망률 모두 특정 지역(남부, 아팔라치아, 중서부 등)에 집중되는 공간적 군집을 보였습니다. 초미세먼지(PM2.5), 비만, 사회취약지수(SVI), 도시 거주는 발생률과 사망률 모두와 유의한 양의 상관관계를 나타냈으며, 폭음은 사망률과 추가적인 연관성을 보였습니다.
+
+- 미국 1,683개 군 분석에서 연령 표준화 췌장암 발생률 중앙값은 10만 명당 13.8명, 사망률 중앙값은 10만 명당 7.65명이었습니다.
+- 초미세먼지(PM2.5), 비만, 사회취약지수(SVI), 도시 거주는 췌장암 발생률 및 사망률 증가와 모두 유의하게 연관되어 있었습니다.
+- 폭음(binge drinking)은 췌장암 사망률과 유의한 양의 상관관계(β = 13.59, 95% CI 2.72-24.46)를 보였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43214444/) · [DOI](https://doi.org/10.1016/j.lana.2026.101723) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13883099/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43214444)</small>
+
+---
+<a id="pmid-43212033"></a>
+#### [2021년 간·담도·췌장암의 발생률, 사망률 및 장애에 대한 전 세계 사회경제적 불평등: 집중 지수 분석](https://pubmed.ncbi.nlm.nih.gov/43212033/)
+<small>Global Socioeconomic Inequality in Incidence, Mortality, and Disability From Hepato-Pancreato-Biliary Cancers in 2021: A Concentration Index Analysis</small>
+
+`논문` `관찰연구` `기초연구` `지지요법·삶의질` · 2026-12-01 · PubMed · Cancer Rep (Hoboken) · 중요도 0.66
+
+2021년 글로벌 질병부담(GBD) 연구 자료를 바탕으로 인간개발지수(HDI)에 따른 간·담도·췌장암의 발생률, 사망률 및 장애보정생존연수(DALYs) 격차를 분석한 연구입니다. 분석 결과, 췌장암은 HDI 수준이 높은 국가일수록 연령표준화 발생률과 사망률, 장애 질병 부담이 더 크게 집중되는 경향을 보였습니다. 담낭 및 담도암 역시 고개발 국가에 집중된 반면, B형 간염 관련 간암이나 간모세포종은 저개발 국가에서 더 높은 부담을 보였습니다. 연구진은 이러한 결과가 지역별 사회경제적 여건에 따른 질병 부담의 차이를 보여주며, 맞춤형 보건의료 정책 수립이 필요함을 시사한다고 밝혔습니다.
+
+- 췌장암의 연령표준화 발생률(RCI 0.254), 사망률(RCI 0.241), 장애보정생존연수(DALYs, RCI 0.220) 모두 인간개발지수(HDI)가 높은 국가에 집중되었습니다.
+- 담낭 및 담도암 또한 고HDI 국가에서 상대적으로 높은 발생률(RCI 0.271)과 사망률(RCI 0.182)을 보였습니다.
+- 반면 B형 간염 바이러스 관련 간암의 DALYs(RCI -0.310)와 간모세포종 사망률(RCI -0.257)은 저HDI 국가에 유의하게 집중되어 상반된 양상을 나타냈습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43212033/) · [DOI](https://doi.org/10.1002/cnr2.70808) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13885890/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43212033)</small>
+
+---
+<a id="pmid-43214019"></a>
+#### [당분해성 GARP+ 섬유아세포 표적을 통한 췌관선암의 B세포-Th2 상호작용 매개 섬유화 완화](https://pubmed.ncbi.nlm.nih.gov/43214019/)
+<small>Targeting Glycolytic GARP+ Fibroblasts Alleviates B Cell-Th2 Crosstalk-Driven Fibrosis in Pancreatic Ductal Adenocarcinoma</small>
+
+`논문` `전임상` `기초연구` `치료 전반` `수술` · 2026-12-18 · PubMed · Cancer Commun (Lond) · 중요도 0.64
+
+췌관선암(PDAC) 환자 282명의 데이터와 마우스 모델을 활용하여 면역-대사 상호작용이 형질전환성장인자-β(TGF-β) 신호 전달과 암 섬유화에 미치는 영향을 분석했습니다. 연구진은 B세포와 제2형 도움 T세포(Th2)의 상호작용으로 분비된 인터루킨-4(IL-4)가 섬유아세포의 당분해를 촉진하고 GARP+ 섬유아세포 생성을 유도함을 확인했습니다. 이 GARP+ 섬유아세포는 지속적인 TGF-β 활성을 통해 종양 섬유화를 가속화하고 진행을 촉진했습니다. 동물 모델에서 IL-4-c-Myc-당분해 축을 차단했을 때 섬유화가 완화되고 종양 성장이 유의미하게 억제되었습니다.
+
+- 췌관선암 환자 282명 코호트와 KPC 마우스 모델을 통해 GARP+ 섬유아세포가 병리적 TGF-β 활성화 및 섬유화의 핵심임을 규명했습니다.
+- B세포와 Th2 세포 축에서 분비된 IL-4가 섬유아세포의 c-Myc 및 당분해(glycolysis) 대사를 높여 GARP 발현을 유도했습니다.
+- IL-4-c-Myc-당분해 축을 억제했을 때 GARP+ 섬유아세포 분화 및 섬유화가 줄어들고 종양 성장이 억제되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43214019/) · [DOI](https://doi.org/10.34133/cancomm.0077) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13882104/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43214019)</small>
+
+---
+<a id="pmid-43214511"></a>
+#### [드러내고 무력화하기: 췌관선암에서 항원 제시 복원 및 TGFβ 차단을 통한 공학적 T 세포 강화](https://pubmed.ncbi.nlm.nih.gov/43214511/)
+<small>Revealing and Disarming: Restoring antigen presentation and blocking TGFβ to empower engineered T cells in PDAC</small>
+
+`논문` `기타` `치료 전반` `기초연구` · 2026-12-08 · PubMed · Mol Ther Oncol · 중요도 0.55
+
+본 소식은 췌관선암(PDAC) 치료를 위해 공학적 T 세포의 효과를 향상시키는 접근법을 소개합니다. 항원 제시(antigen presentation)를 복원하고 TGFβ를 차단하여 T 세포의 암세포 사멸 능력을 강화하는 전략을 다룹니다. 구체적인 실험 데이터 및 임상 수치는 초록에 명시되지 않았습니다.
+
+- 췌관선암에서 항원 제시 복원과 TGFβ 차단을 통한 공학적 T 세포 강화 방안을 다룹니다.
+- 면역 세포 치료의 효과를 극복하고 강화하기 위한 연구 전략을 소개합니다.
+- 구체적인 임상 수치 및 연구 결과는 초록에 명시되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43214511/) · [DOI](https://doi.org/10.1016/j.omton.2026.201405) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13883192/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43214511)</small>
+
+---
+<a id="pmid-43214622"></a>
+#### [빛으로 유도된 금 나노입자의 종양 구조 재조절을 통한 약물 투과성 향상](https://pubmed.ncbi.nlm.nih.gov/43214622/)
+<small>Light-Triggered Gold Nanoparticles Remodel Tumor Architecture to Enhance Drug Penetration</small>
+
+`논문` `전임상` `신약·치료제` `치료 전반` `기초연구` · 2026-11-04 · PubMed · ACS Nanosci Au · 중요도 0.40
+
+이 연구는 췌장관선암(PDAC)의 촘촘한 물리적 장벽을 극복하기 위해 금 나노입자(AuNP)를 이용한 광열 치료 전략을 조사했습니다. PANC-1 구형체(spheroid) 모델을 대상으로 국소 광열 치료가 종양 구조를 일시적으로 이완시켜 항암제(doxorubicin)의 침투 깊이와 축적을 증가시킴을 입증했습니다. 표준 치료제인 FOLFIRINOX(폴피리녹스)와 AuNP 및 레이저 치료를 병용했을 때, 구형체 생존력이 가장 크게 감소하여 치료 반응이 크게 향상되었습니다. 초록에 명시되지 않음.
+
+- 금 나노입자(AuNP)를 매개로 한 광열 치료는 PANC-1 구형체의 구조적 결집력을 낮추어 3차원 구조 내 접근성을 크게 높였습니다.
+- 구조적 이완을 통해 독소루비신(doxorubicin)의 깊이별 축적이 향상되었습니다.
+- FOLFIRINOX, 금 나노입자, 레이저 치료를 병용한 결과 단독 요법들을 뛰어넘는 향상된 생존력 감소 효과를 보였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43214622/) · [DOI](https://doi.org/10.1021/acsnanoscienceau.6c00083) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13883582/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43214622)</small>
+
+---
 <a id="pmid-43193842"></a>
 #### [원발성 및 전이성 췌관선암에서 KRAS 변이와 임상적으로 관련된 동반 변이의 연관성](https://pubmed.ncbi.nlm.nih.gov/43193842/)
 <small>Association of KRAS alteration with clinically relevant co-alterations in primary and metastatic pancreatic ductal adenocarcinoma</small>
@@ -2185,114 +2290,5 @@ gemcitabine(젬시타빈) 항암제의 낮은 종양 표적성과 전신 독성 
 - 섬유화 수준이 낮은 세포 유래 이종이식(CDX) 모델에서는 대조 물질과 종양 섭취율에 현저한 차이가 없었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43131494/) · [DOI](https://doi.org/10.1021/acs.molpharmaceut.6c01110) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43131494)</small>
-
----
-<a id="doi-10.21203-rs.3.rs-11443400-v1"></a>
-#### [JAK1/STAT3 신호전달 경로 촉진을 통한 TRIM19의 췌관선암 증식 및 전이 촉진 작용](https://europepmc.org/article/PPR/PPR1384671)
-<small>TRIM19 Promotes Proliferation and Metastasis of Pancreatic Ductal Adenocarcinoma Progression by Promoting JAK1/STAT3 Signaling</small>
-
-`프리프린트` `전임상` `기초연구` `치료 전반` · 2026-12-03 · Europe PMC (preprint) · Research Square · 중요도 0.56
-
-이 연구는 췌관선암(PDAC)에서 TRIM19 단백질의 역할과 작용 기전을 규명한 연구입니다. 췌장암 조직에서 TRIM19가 정상 조직에 비해 과다 발현되어 있었으며, TRIM19 발현이 높은 환자는 예후가 좋지 않은 것으로 나타났습니다. 세포 및 동물 실험 결과, TRIM19는 JAK1/STAT3 신호전달 경로를 활성화하여 암세포의 증식과 전이를 촉진했습니다.
-
-- TRIM19 단백질은 정상 췌장 조직보다 췌관선암 조직에서 현저히 높게 발현되었습니다.
-- TRIM19의 높은 발현 수준은 췌장암 환자의 좋지 않은 예후와 유의한 연관성을 보였습니다.
-- TRIM19는 JAK1/STAT3 신호전달을 활성화하고 상피간엽전환(EMT) 과정을 조절하여 암세포의 증식과 전이 능력을 촉진했습니다.
-
-<small>[원문](https://europepmc.org/article/PPR/PPR1384671) · [DOI](https://doi.org/10.21203/rs.3.rs-11443400/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-11443400/v1)</small>
-
----
-<a id="pmid-43127588"></a>
-#### [단백질 잔여 세포외기질 N-당사슬화는 췌관선암에서 조성 분석을 거친 근섬유아세포형 암섬유아세포(myCAF)가 풍부한 기질 상태를 규명합니다](https://pubmed.ncbi.nlm.nih.gov/43127588/)
-<small>Protein-residual ECM N-glycosylation delineates a composition-resolved myCAF-enriched stromal state in pancreatic ductal adenocarcinoma</small>
-
-`논문` `전임상` `기초연구` `제약사·규제` · 2026-09-11 · PubMed · J Transl Med · 중요도 0.54
-
-이 연구는 췌관선암(PDAC)의 단백질 양을 넘어선 세포외기질(ECM) N-당사슬화(N-glycosylation)가 근섬유아세포형 암섬유아세포(myCAF)와 관련된 기질 생물학을 반영하는지 확인했습니다. 135개의 PDAC 종양에서 얻은 CPTAC-PDAC N-당단백질체학 데이터를 단백질 발현량과 통합하여 단백질 잔여 ECM N-당사슬화 점수를 산출했습니다. 분석 결과, 잔여 ECM N-당단백질 점수는 단백질체 기질 점수와 기질 분획을 보정한 후에도 전통적인 myCAF 및 기질 표현형과 유의한 연관성을 보였습니다. 특히 고만노스(high-mannose) 당형태가 가장 강한 myCAF 관련 효과를 나타냈으며, 해당 후보 프로그램은 공간 전사체 분석에서 myCAF가 풍부한 부위에 국한되었습니다.
-
-- 135개의 PDAC 종양 데이터를 활용하여 단백질 잔여 ECM N-당사슬화 점수를 도출했습니다.
-- 잔여 ECM N-당단백질 점수는 단백질 발현량을 보정한 후에도 myCAF 표현형과 양의 상관관계(조정된 베타=0.426 및 0.425)를 보였습니다.
-- 조성으로 정의된 고만노스 당형태는 가장 강한 myCAF 관련 효과(베타=0.552 및 0.549)를 나타냈습니다.
-- 후보 유전자 프로그램은 20명의 환자 모두에서 상피 영역보다 GeoMx CAF 영역에서 더 높게 나타났습니다 (평균 쌍별 차이=1.234, p=9.57×10-5).
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43127588/) · [DOI](https://doi.org/10.1186/s12967-026-08974-6) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13825820/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43127588)</small>
-
----
-<a id="pmid-43126790"></a>
-#### [고위험군 사전 진단 영상에서 고도 이형성증 또는 췌장암 검출을 위한 다중 모달 인공지능](https://pubmed.ncbi.nlm.nih.gov/43126790/)
-<small>Multimodal artificial intelligence for detection of high-grade dysplasia or pancreatic cancer in prediagnostic imaging of high-risk individuals</small>
-
-`논문` `관찰연구` `진단·조기발견` `기초연구` · 2026-11-27 · PubMed · Pancreatology · 중요도 0.75
-
-유전적 소인으로 췌관선암(pancreatic ductal adenocarcinoma) 위험이 증가한 고위험군 환자들을 대상으로 고도 이형성증(HGD) 또는 암을 조기에 검출하기 위한 인공지능 모델을 개발했습니다. 연구진은 임상적 위험 요인과 내시경 초음파(EUS), 자기공명영상(MRI)의 질감 특성을 결합한 적응형 부스팅(Adaptive Boosting) 모델을 분석했습니다. 총 56명의 환자를 분석한 결과, EUS와 MRI 특징 및 임상 데이터를 통합한 다중 모달 모델이 곡선 아래 면적(AUC) 0.92, 민감도 86%, 특이도 89%로 가장 우수한 성능을 보였습니다. 이는 임상 데이터 단독 모델에 비해 통계적으로 유의하게 향상된 결과입니다.
-
-- 총 56명의 고위험군 환자(저등급 신생물 55.4%, 고도 이형성증/췌장암 44.6%)를 대상으로 연구를 진행했습니다.
-- 임상 데이터 단독 모델의 곡선 아래 면적(AUC)은 0.7이었습니다.
-- EUS와 MRI 특징 및 임상 데이터를 통합한 모델은 AUC 0.92, 민감도 86%, 특이도 89%를 기록했습니다.
-- 다중 모달 모델은 임상 단독 모델에 비해 유의하게 우수한 성능을 보였습니다(p = 0.007).
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43126790/) · [DOI](https://doi.org/10.1016/j.pan.2026.11.010) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43126790)</small>
-
----
-<a id="pmid-43129025"></a>
-#### [췌장 질환에서 칼슘 펌프 활성화: 당뇨병, 췌장염, 췌장암 간의 삼자 상호작용](https://pubmed.ncbi.nlm.nih.gov/43129025/)
-<small>Fuelling the calcium pumps in pancreatic diseases; the tripartite interaction between diabetes, pancreatitis and pancreatic cancer</small>
-
-`논문` `종설` `기초연구` `치료 전반` `지지요법·삶의질` · 2026-11-18 · PubMed · Front Physiol · 중요도 0.68
-
-이 논문은 당뇨병, 췌장염, 췌장암이라는 세 가지 주요 췌장 질환 사이의 양방향 삼자 연관성을 검토했습니다. 대사와 세포질 내 칼슘 농도 조절이 이 질환들을 연결하는 핵심 고리임을 밝혔습니다. 췌장암 세포는 해당 효소를 상향 조절하여 세포막 칼슘 아데노신삼인산효소(PMCA)에 ATP를 공급하고 세포 사멸을 회피합니다. 반면 인슐린은 급성 췌장염에서 유사한 기전을 통해 췌장 선방 세포를 보호합니다. 이러한 기전은 췌장암과 급성 췌장염 치료를 위한 서로 다른 치료적 개입 기회를 제공합니다.
-
-- 당뇨병, 췌장염, 췌장암 사이에는 복잡한 삼자 연관성이 존재합니다.
-- 췌장암 세포는 해당 작용을 통해 얻은 ATP를 세포막 칼슘 펌프(PMCA)에 공급하여 세포 사멸에 저항합니다.
-- 인슐린은 해당 작용을 유도하여 PMCA에 ATP를 공급함으로써 급성 췌장염 시 세포의 괴사성 사멸을 방지합니다.
-- PMCA나 해당 과정을 차단하는 것은 췌장암 치료에 응용될 수 있으며, 인슐린 유사체는 급성 췌장염 치료에 응용될 수 있습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43129025/) · [DOI](https://doi.org/10.3389/fphys.2026.1970430) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13824979/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43129025)</small>
-
----
-<a id="pmid-43129364"></a>
-#### [췌관선암 미세환경에서의 사이토카인 네트워크](https://pubmed.ncbi.nlm.nih.gov/43129364/)
-<small>Cytokine networks in the pancreatic ductal adenocarcinoma microenvironment</small>
-
-`논문` `종설` `기초연구` `치료 전반` · 2026-11-18 · PubMed · Front Med (Lausanne) · 중요도 0.68
-
-이 문헌은 췌관선암(PDAC)의 복잡한 종양 미세환경(TME)에서 사이토카인 네트워크와 면역 동태, 기질 신호전달의 상호작용을 검토했습니다. 미국의 췌장암 5년 상대 생존율은 13%(원격 병기 3%)로 매우 낮습니다. 다양한 사이토카인과 성장 인자, 케모카인은 섬유화와 면역 억제를 유도하여 치료 효과를 떨어뜨립니다. 본 리뷰 논문은 미세환경을 재조정하여 임상적 결과를 개선하기 위한 새로운 치료 접근법을 조명했습니다.
-
-- 미국의 췌장암 5년 상대 생존율은 13%이며 원격 병기인 경우 3%입니다.
-- 인터루킨 등의 주요 사이토카인은 섬유화와 종양 성장을 촉진합니다.
-- 케모카인은 면역 세포의 이동과 전이를 조절하여 면역 억제 환경을 조성합니다.
-- 새로운 치료 전략은 사이토카인 억제, 기질 재프로그래밍, 면역 체크포인트 조절을 통해 TME 관련 경로를 차단하는 것을 목표로 합니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43129364/) · [DOI](https://doi.org/10.3389/fmed.2026.1994644) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13824679/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43129364)</small>
-
----
-<a id="pmid-43120082"></a>
-#### [순환 세포 유리 DNA 단편학을 통한 췌장암과 비악성 질환의 감별](https://pubmed.ncbi.nlm.nih.gov/43120082/)
-<small>Circulating cell-free DNA fragmentomics distinguishes pancreatic ductal adenocarcinoma from non-malignant conditions</small>
-
-`논문` `관찰연구` `진단·조기발견` `기초연구` · 2026-09-11 · PubMed · Langenbecks Arch Surg · 중요도 0.67
-
-이 연구는 순환 세포 유리 DNA(cfDNA) 단편학적 특성이 췌장관선암(PDAC)을 만성 췌장염(CP) 및 건강한 대조군과 구별할 수 있는지 평가했습니다. 총 83명의 참가자(PDAC 56명, CP 12명, 건강한 대조군 15명)를 대상으로 혈장 cfDNA 농도와 단편 길이를 분석했습니다. 수신자 작업 특성(ROC) 곡선 분석 결과, cfDNA 단편 길이와 농도는 중등도의 진단 정확도를 보였습니다. 결론적으로 짧은 cfDNA 단편 길이와 높은 농도는 최소 침습적 진단 도구로서 cfDNA 단편학의 추가 연구를 뒷받침합니다.
-
-- PDAC 환자의 cfDNA 단편 길이는 165 bp로 건강한 대조군의 169 bp보다 유의하게 짧았습니다.
-- cfDNA 농도는 PDAC 환자에서 45.6 ng/mL로 CP 환자의 21.8 ng/mL 및 건강한 대조군의 20.2 ng/mL보다 유의하게 높았습니다.
-- ROC 분석에서 단편 길이는 AUC 0.778, 농도는 AUC 0.737-0.796의 진단 정확도를 보였습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43120082/) · [DOI](https://doi.org/10.1007/s00423-026-04267-0) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13823845/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43120082)</small>
-
----
-<a id="pmid-43120491"></a>
-#### [통합 네트워크 약리학, 인실리코, 인트로 분석을 통한 Tithonia diversifolia 잎의 췌관선암 항암 작용 기전 규명](https://pubmed.ncbi.nlm.nih.gov/43120491/)
-<small>Deciphering the anti-pancreatic ductal adenocarcinoma mechanisms of Tithonia diversifolia leaves through integrated network pharmacology, in silico, and in vitro analyses</small>
-
-`논문` `전임상` `기초연구` `신약·치료제` · 2026-12-02 · PubMed · BMC Complement Med Ther · 중요도 0.64
-
-본 연구는 전통 약용 식물인 Tithonia diversifolia 잎 추출물이 췌관선암(PDAC) 세포주에 미치는 항암 효과와 분자적 기전을 조사했습니다. 액체 크로마토그래피-탠덤 질량분석법(LC-MS/MS), 네트워크 약리학, 분자 도킹, 그리고 KPC, PANC-1, MIA PaCa-2 세포주를 이용한 실험실 내(in vitro) 세포 생존력 및 세포 사멸 분석이 수행되었습니다. 연구 결과, 디클로로메탄 분획(DF)이 가장 강력한 세포 독성을 보였으며, 특히 MIA PaCa-2 세포에서 0.5 μg/mL의 IC50 값을 나타냈습니다. 또한 DF는 세포 사멸(apoptosis) 유도 효과와 함께 PI3K-AKT 신호전달 경로를 포함한 여러 종양 관련 경로와의 관련성을 보였습니다.
-
-- Tithonia diversifolia 잎의 디클로로메탄 분획(DF)은 MIA PaCa-2 세포주에 대해 0.5 μg/mL의 IC50 값으로 가장 강한 세포 독성을 나타냈습니다.
-- DF 처리 후 Annexin V 양성 세포 증가와 caspase-3 절단 현상이 관찰되어 세포 사멸 유도가 확인되었습니다.
-- 네트워크 약리학 분석을 통해 AKT1, STAT3, EGFR, CASP3가 중심 허브 단백질로 확인되었으며, PI3K-AKT 신호전달 경로 등이 예측되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43120491/) · [DOI](https://doi.org/10.1186/s12906-026-05684-w) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13825551/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43120491)</small>
 
 ---

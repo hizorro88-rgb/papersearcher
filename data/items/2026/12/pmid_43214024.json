@@ -1,0 +1,60 @@
+{
+ "abstract": "Difficulty in swallowing, dysphagia, is caused by several etiologies. It can rarely be caused by pancreatic pathology, such as pancreatitis with a collection or pancreatic cancer extension causing esophageal compression, as described in the literature. We hereby describe a case of dysphagia due to a pancreatico-esophageal fistula. A 42-year-old male without any comorbidities presented with sudden-onset difficulty in swallowing and chest pain of 2 days' duration. He had mild epigastric tenderness on examination. ECG was normal, as was troponin-I. Serum amylase was elevated (560 IU/mL). Abdominal ultrasound showed features of acute pancreatitis. Since he had significant alcohol intake, acute pancreatitis due to alcohol consumption was considered. Endoscopy revealed a smooth esophageal bulge with luminal narrowing. Since it appeared to be an extrinsic compression, on-table EUS was performed, which showed changes of pancreatitis with a collection containing thick contents extending into the submucosal space of the esophageal wall across the gastroesophageal (GE) junction. MRI showed similar findings of changes of pancreatitis with a collection tracking into the esophageal wall. He was managed conservatively with analgesics and a liquid diet. He showed gradual resolution of symptoms and was tolerating a regular diet at early follow-up. This case was an unusual presentation of pancreatitis with chest pain and dysphagia. Since the dysphagia was due to pancreatitis and a collection entering the esophageal wall, it may aptly be termed \"dysphagia pancreatica.\" Six months later, he presented to the ED with fever, dyspnea, and chest pain. Clinically, he was noted to have a fever, tachypnea, and tachycardia. A massive left pleural effusion was suspected due to absent breath sounds. Chest X-ray confirmed a massive pleural effusion, and CT of the chest with abdominal cuts showed a pancreatic collection communicating with the left pleural cavity, with a massive pleural effusion. An intercostal drain (ICD) was immediately placed into the left chest, and he was continued on oxygen supplementation along with broad-spectrum antibiotics and octreotide. On further questioning, the patient admitted to having another episode of binge drinking, which could explain the recurrence of pancreatitis with complications. Pleural fluid amylase was >10,000 IU/mL, supporting a pancreatico-pleural fistula (PPF). Despite ICD placement and antibiotics, persistent drainage of 500 mL-1 L/day necessitated EUS-guided pancreatic collection drainage by cystogastrostomy. Following EUS-guided cystogastrostomy, the drainage volume gradually decreased, and the ICD was removed after five days. After documenting the resolution of the pleural effusion and pancreatic collection on follow-up, the cystogastrostomy stents were removed, and he subsequently made a complete recovery within six weeks. This index case is an unusual presentation of pancreatitis with dysphagia due to a collection entering the esophageal wall, i.e., a pancreatico-esophageal fistula, which has not been reported yet. Previously, cases of pancreatic collections/pseudocysts in the mediastinum compressing the esophagus and causing dysphagia have been reported. As there was intramural extension of pancreatic fluid causing dysphagia, the term \"dysphagia pancreatica\" may be apt. A multimodal approach helped manage this critically ill patient with a good outcome.",
+ "authors": [
+  "Reddy V",
+  "Yerrolla S",
+  "Marda S",
+  "Balla L"
+ ],
+ "categories": [
+  "treatment",
+  "diagnosis",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "case",
+ "first_seen": "2026-12-21",
+ "history": [
+  {
+   "date": "2026-12-21",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43214024",
+ "importance": 0.54,
+ "key_points_ko": [
+  "42세 남성 환자가 급성 췌장염으로 혈청 아밀라아제(amylase) 수치가 560 IU/mL로 상승하며 식도 내강이 좁아지는 삼킴곤란을 보였습니다.",
+  "6개월 후 췌장염 재발 시 흉수 아밀라아제 수치가 10,000 IU/mL 이상으로 확인되어 췌장-흉막 누공이 진단되었습니다.",
+  "하루 500 mL~1 L의 배액이 지속되었으나 EUS 유도하 낭종위연결술 시행 후 배액이 줄어 5일 뒤 배액관을 제거하였습니다."
+ ],
+ "last_updated": "2026-12-21",
+ "links": {
+  "doi": "10.7759/cureus.119852",
+  "nct": [],
+  "pmcid": "PMC13882027",
+  "pmid": "43214024"
+ },
+ "pub_types": [
+  "Case Reports",
+  "Journal Article"
+ ],
+ "published_at": "2026-11-17",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cureus",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43214024/"
+ },
+ "summary_ko": "본 증례 보고는 췌장-식도 누공(pancreatico-esophageal fistula)으로 인해 삼킴곤란(dysphagia)이 발생한 42세 남성 환자의 사례를 다룹니다. 음주 후 발생한 급성 췌장염(acute pancreatitis) 체액이 식도 벽 내로 침범하여 급성 삼킴곤란과 가슴 통증을 유발했습니다. 환자는 초기 보존적 치료 후 호전되었으나 6개월 후 췌장-흉막 누공(PPF)에 의한 대량 흉수(pleural effusion)가 발생했습니다. 내시경초음파(EUS) 유도하 낭종위연결술(cystogastrostomy)을 포함한 다학제 치료를 통해 6주 이내에 완치되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "An Unusual Case of Dysphagia Due to a Pancreatic Cause: Can We Call It \"Dysphagia Pancreatica\"?",
+ "title_ko": "췌장 원인으로 발생한 삼킴곤란의 이례적 증례: '췌장성 삼킴곤란'이라 부를 수 있는가?",
+ "trial": null,
+ "type": "paper"
+}

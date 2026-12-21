@@ -16,12 +16,87 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 327건 · 최근 30일 137건
+전체 333건 · 최근 30일 133건
 
 월별 보기: [2026-12](supportive/2026-12.md) · [2026-11](supportive/2026-11.md) · [2026-10](supportive/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43216064"></a>
+#### [췌관선암 관련 당뇨병 환자의 타액 세포외 입자 마커: 제2형 당뇨병과의 탐색적 비교](https://pubmed.ncbi.nlm.nih.gov/43216064/)
+<small>Salivary extracellular particle markers in pancreatic ductal adenocarcinoma-associated diabetes: an exploratory comparison with type 2 diabetes</small>
+
+`논문` `관찰연구` `진단·조기발견` `기초연구` `지지요법·삶의질` · 2026-12-19 · PubMed · Endocrine · 중요도 0.77
+
+췌관선암(PDAC) 환자에서 새로 발생한 당뇨병(RODM)과 일반 제2형 당뇨병(T2D) 환자의 타액 세포외 입자(EPs) 특성을 비교한 탐색적 연구입니다. 연구진은 췌관선암 관련 당뇨 환자 12명과 나이 및 성별을 맞춘 제2형 당뇨 환자 12명의 타액 검체를 수집하여 입자 크기와 표면 마커를 분석했습니다. 분석 결과 췌관선암 관련 당뇨군에서 100~200 nm 크기의 입자 비율과 CD9 양성률이 유의하게 더 높게 나타났습니다. 이 결과는 가설 제시 단계이며 향후 대규모 코호트 연구를 통한 검증이 필요합니다.
+
+- 췌관선암 관련 신규 당뇨 환자 12명과 일반 제2형 당뇨 환자 12명을 대상으로 타액 세포외 입자를 비교 분석했습니다.
+- 췌관선암 관련 당뇨군에서 100~200 nm 크기의 입자 비율이 63.5%로 일반 제2형 당뇨군(49.2%)보다 유의하게 높았습니다(p < 0.001).
+- CD9 마커 양성률 역시 췌관선암 관련 당뇨군에서 10.7%로 대조군(7.3%)보다 유의하게 높게 측정되었습니다(p = 0.002).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43216064/) · [DOI](https://doi.org/10.1007/s12020-026-04855-6) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43216064)</small>
+
+---
+<a id="pmid-43214620"></a>
+#### [췌장암의 수술 전 담즙 배액술에서 6mm 및 10mm 완전피복형 자가팽창성 금속 스텐트와 플라스틱 스텐트의 비교: 다기관 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43214620/)
+<small>Comparison of 6-mm and 10-mm Fully Covered Self-Expandable Metal Stents and Plastic Stents for Preoperative Biliary Drainage in Pancreatic Cancer: A Multicenter Retrospective Cohort Study</small>
+
+`논문` `관찰연구` `지지요법·삶의질` `치료 전반` `수술` · 2026-12-18 · PubMed · DEN Open · 중요도 0.71
+
+수술 전 선행치료(NAT)를 받는 절제 가능 및 경계성 절제 가능 췌장암 환자 206명을 대상으로 수술 전 담즙 배액술(PBD)에 사용된 스텐트 종류를 비교 분석한 다기관 후향적 연구입니다. 플라스틱 스텐트(PS, 155명), 6mm 완전피복형 자가팽창성 금속 스텐트(FCSEMS, 17명), 10mm FCSEMS(34명)의 임상적 결과를 평가했습니다. 스텐트 관련 문제 없이 치료를 마친 비율(NER)은 10mm FCSEMS군에서 가장 높았고 플라스틱 스텐트군에서 가장 낮았습니다. 플라스틱 스텐트는 이상반응 발생률이 낮았으나 재발성 담도 폐쇄(RBO) 위험은 훨씬 높았습니다. 따라서 수술 전 선행치료를 받는 췌장암 환자에게는 FCSEMS 사용이 더 선호될 수 있습니다.
+
+- 스텐트 관련 무사건 비율(NER)은 10mm FCSEMS(70.6%), 6mm FCSEMS(47.1%), 플라스틱 스텐트(29.0%) 순으로 높았습니다.
+- 재발성 담도 폐쇄(RBO) 발생률은 플라스틱 스텐트군이 66.5%로, 6mm FCSEMS(29.4%) 및 10mm FCSEMS(20.6%)군에 비해 높았습니다.
+- 스텐트 관련 이상반응은 플라스틱 스텐트군(6.5%)이 FCSEMS군(6mm 23.5%, 10mm 20.6%)보다 적었으나, 6mm FCSEMS는 스텐트 이탈 위험 증가와 관련이 있었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43214620/) · [DOI](https://doi.org/10.1002/deo2.70489) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13883847/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43214620)</small>
+
+---
+<a id="pmid-43212033"></a>
+#### [2021년 간·담도·췌장암의 발생률, 사망률 및 장애에 대한 전 세계 사회경제적 불평등: 집중 지수 분석](https://pubmed.ncbi.nlm.nih.gov/43212033/)
+<small>Global Socioeconomic Inequality in Incidence, Mortality, and Disability From Hepato-Pancreato-Biliary Cancers in 2021: A Concentration Index Analysis</small>
+
+`논문` `관찰연구` `기초연구` `지지요법·삶의질` · 2026-12-01 · PubMed · Cancer Rep (Hoboken) · 중요도 0.66
+
+2021년 글로벌 질병부담(GBD) 연구 자료를 바탕으로 인간개발지수(HDI)에 따른 간·담도·췌장암의 발생률, 사망률 및 장애보정생존연수(DALYs) 격차를 분석한 연구입니다. 분석 결과, 췌장암은 HDI 수준이 높은 국가일수록 연령표준화 발생률과 사망률, 장애 질병 부담이 더 크게 집중되는 경향을 보였습니다. 담낭 및 담도암 역시 고개발 국가에 집중된 반면, B형 간염 관련 간암이나 간모세포종은 저개발 국가에서 더 높은 부담을 보였습니다. 연구진은 이러한 결과가 지역별 사회경제적 여건에 따른 질병 부담의 차이를 보여주며, 맞춤형 보건의료 정책 수립이 필요함을 시사한다고 밝혔습니다.
+
+- 췌장암의 연령표준화 발생률(RCI 0.254), 사망률(RCI 0.241), 장애보정생존연수(DALYs, RCI 0.220) 모두 인간개발지수(HDI)가 높은 국가에 집중되었습니다.
+- 담낭 및 담도암 또한 고HDI 국가에서 상대적으로 높은 발생률(RCI 0.271)과 사망률(RCI 0.182)을 보였습니다.
+- 반면 B형 간염 바이러스 관련 간암의 DALYs(RCI -0.310)와 간모세포종 사망률(RCI -0.257)은 저HDI 국가에 유의하게 집중되어 상반된 양상을 나타냈습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43212033/) · [DOI](https://doi.org/10.1002/cnr2.70808) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13885890/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43212033)</small>
+
+---
+<a id="pmid-43217338"></a>
+#### [장폐색의 드문 원인: 개복 췌십이지장절제술 2년 후 발생한 췌장선암의 단독 원격 결장 재발 증례](https://pubmed.ncbi.nlm.nih.gov/43217338/)
+<small>A Rare Cause of Intestinal Obstruction: An Isolated Distant Colonic Recurrence of Pancreatic Adenocarcinoma After 2 Years of Open Pancreatoduodenectomy</small>
+
+`논문` `증례` `수술` `치료 전반` `지지요법·삶의질` · 2026-12-19 · PubMed · Case Rep Surg · 중요도 0.64
+
+췌장선암(PDAC)으로 췌십이지장절제술(Whipple's operation)을 받고 보조 gemcitabine(젬시타빈) 항암치료를 진행했던 67세 여성의 증례 보고입니다. 환자는 수술 후 약 2~3년 뒤 대장 폐색 증상으로 내원하였으며, 검사 결과 직장구불결장을 막고 있는 종양이 확인되었습니다. 하트만 수술(Hartmann's operation)을 시행한 후 조직검사를 진행한 결과, 췌장암의 대장 전이로 최종 진단되었습니다. 연구진은 선별된 환자에서 단독 원격 재발 병변의 절제 수술이 증상을 완화하고 생존에 긍정적인 영향을 줄 수 있음을 시사했습니다.
+
+- 근치적 절제술(R0)을 받은 췌장암 환자에서 수술 후 약 2~3년 만에 단독 대장 전이로 인한 대장 폐색이 발생했습니다.
+- 면역조직화학검사에서 CK7 양성, CK20 음성, SMAD4 소실 소견을 보여 췌장암 전이로 확진되었습니다.
+- 선별된 고립성 전이 환자에서 전이 병변 절제술이 증상 완화 및 생존 확보를 위해 고려될 수 있음을 보여주었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43217338/) · [DOI](https://doi.org/10.1155/cris/6631398) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13887100/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43217338)</small>
+
+---
+<a id="pmid-43214024"></a>
+#### [췌장 원인으로 발생한 삼킴곤란의 이례적 증례: '췌장성 삼킴곤란'이라 부를 수 있는가?](https://pubmed.ncbi.nlm.nih.gov/43214024/)
+<small>An Unusual Case of Dysphagia Due to a Pancreatic Cause: Can We Call It &quot;Dysphagia Pancreatica&quot;?</small>
+
+`논문` `증례` `치료 전반` `진단·조기발견` `지지요법·삶의질` · 2026-11-17 · PubMed · Cureus · 중요도 0.54
+
+본 증례 보고는 췌장-식도 누공(pancreatico-esophageal fistula)으로 인해 삼킴곤란(dysphagia)이 발생한 42세 남성 환자의 사례를 다룹니다. 음주 후 발생한 급성 췌장염(acute pancreatitis) 체액이 식도 벽 내로 침범하여 급성 삼킴곤란과 가슴 통증을 유발했습니다. 환자는 초기 보존적 치료 후 호전되었으나 6개월 후 췌장-흉막 누공(PPF)에 의한 대량 흉수(pleural effusion)가 발생했습니다. 내시경초음파(EUS) 유도하 낭종위연결술(cystogastrostomy)을 포함한 다학제 치료를 통해 6주 이내에 완치되었습니다.
+
+- 42세 남성 환자가 급성 췌장염으로 혈청 아밀라아제(amylase) 수치가 560 IU/mL로 상승하며 식도 내강이 좁아지는 삼킴곤란을 보였습니다.
+- 6개월 후 췌장염 재발 시 흉수 아밀라아제 수치가 10,000 IU/mL 이상으로 확인되어 췌장-흉막 누공이 진단되었습니다.
+- 하루 500 mL~1 L의 배액이 지속되었으나 EUS 유도하 낭종위연결술 시행 후 배액이 줄어 5일 뒤 배액관을 제거하였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43214024/) · [DOI](https://doi.org/10.7759/cureus.119852) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13882027/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43214024)</small>
+
+---
 <a id="nct-nct07949578"></a>
 #### [암 고위험군을 대상으로 한 DNA 메틸화 기반 다중암 조기 발견 검사의 타당성 임상시험](https://clinicaltrials.gov/study/NCT07949578)
 <small>DNA Methylation-Based Testing for High Risk Populations</small>
@@ -40,21 +115,20 @@ search:
 
 ---
 <a id="nct-nct07124611"></a>
-#### [췌장암 수술 전 치료 기간 동안 정서적 안녕을 개선하기 위한 단기 심리 중재 연구](https://clinicaltrials.gov/study/NCT07124611)
+#### [췌장암 수술 전 선행 치료 환자를 위한 감정적 안녕 개선 단기 심리 중재 임상시험](https://clinicaltrials.gov/study/NCT07124611)
 <small>A Brief Psychological Intervention to Improve Emotional Well-Being During Neoadjuvant Therapy for Pancreatic Cancer</small>
 
 `임상시험` `기타` `지지요법·삶의질` `치료 전반` `수술` · 2025-08-15 · ClinicalTrials.gov · Ohio State University Comprehensive Cancer Center · 중요도 0.74
 
 **NCT07124611** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07124611.md)
 
-This clinical trial tests how well a psychosocial oncology intervention during neoadjuvant therapy works for patients with pancreatic cancer that has not spread to other parts of the body (localized). Chemotherapy and/or radiation therapy is often recommended prior to surgeryf or patients with pancreatic cancer; this is known as neoadjuvant therapy (NT).
+이 임상시험은 수술 전 선행 치료(neoadjuvant therapy)를 받는 국소 췌장암 환자를 대상으로 심리·사회적 중재의 타당성과 효과를 평가합니다. 참가자들은 4주 동안 주 1회 원격으로 심리학자와의 상담을 실시하며 운동 및 영양 치료 연계를 받습니다. 이를 통해 선행 치료 중 발생할 수 있는 스트레스와 불안을 완화하고 삶의 질을 개선하는 방안을 확인하고자 합니다.
 
-- 국소 췌장암 환자를 대상으로 수술 전 치료 기간 중 정신사회적 중재의 효과를 평가합니다.
-- 참여자들은 4주 동안 주 1회 40분씩 원격 화상 세션을 통한 심리 상담을 받습니다.
-- 표준 신체 치료 및 영양 치료 연계가 함께 제공됩니다.
-- 목표 환자 수는 25명입니다.
+- 수술 전 선행 치료를 받는 국소 췌장암 환자 25명을 대상으로 4주간 단기 심리 중재 치료를 시행합니다.
+- 4주 동안 주 1회 40분씩 원격(telehealth)으로 심리학자 상담을 진행합니다.
+- 전이성 췌장암 환자나 이미 2주기 이상의 항암 요법을 진행한 환자는 참가할 수 없습니다.
 
-<small>[원문](https://clinicaltrials.gov/study/NCT07124611) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07124611)</small>
+<small>[원문](https://clinicaltrials.gov/study/NCT07124611) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07124611)</small>
 
 ---
 <a id="pmid-43211835"></a>
@@ -116,6 +190,21 @@ This clinical trial tests how well a psychosocial oncology intervention during n
 - 항PTHrP 치료 또는 DNL 복원 치료를 통해 PTHrP-PTH1R-DNL 신호축을 차단하면 악액질 억제 및 생존 기간 연장 효과가 관찰되었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43206572/) · [DOI](https://doi.org/10.1038/s43018-026-01277-1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43206572)</small>
+
+---
+<a id="pmid-43207962"></a>
+#### [이리노테칸 포함 항암화학요법을 받는 암 환자에서 병용 약물과 중증 설사의 연관성: 다기관 후향적 연구](https://pubmed.ncbi.nlm.nih.gov/43207962/)
+<small>The association between co-medication and severe diarrhea in cancer patients treated with irinotecan-containing chemotherapy: A retrospective, multicenter study</small>
+
+`논문` `관찰연구` `신약·치료제` `치료 전반` `지지요법·삶의질` · 2026-12-06 · PubMed · Ther Adv Med Oncol · 중요도 0.58
+
+본 연구는 이리노테칸(irinotecan) 포함 항암치료를 받은 대장암 및 췌장암 환자 954명을 대상으로 병용 약물이 중증 설사 발생 및 치료 경과에 미치는 영향을 분석했습니다. 연구 결과, 프로톤펌프억제제(PPI)를 복용한 환자군에서 비복용군 대비 중증 설사 발생 비율이 유의하게 높았습니다. 췌장암 환자에서는 스타틴(statin) 복용이 다변량 분석 시 무진행 생존기간(PFS) 악화와 연관성을 보였습니다. 반면 항생제, 메트포르민(metformin), 스타틴은 중증 설사 위험과 유의한 연관성을 나타내지 않았습니다.
+
+- 총 954명의 환자 중 PPI 복용자의 중증 설사 발생률은 18.6%로 비복용자(11.4%)에 비해 유의하게 높았습니다 (p=0.002).
+- 췌장암 환자 분석에서 스타틴 복용은 다변량 분석 시 무진행 생존기간(PFS) 악화와 유의한 연관이 있었습니다 (위험비[HR] 1.44, 95% 신뢰구간 1.04-1.99, p=0.029).
+- 항생제, 메트포르민, 스타틴 복용은 이리노테칸 관련 중증 설사 위험 증가와 유의한 연관성이 없었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43207962/) · [DOI](https://doi.org/10.1177/17588359261500097) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13877983/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43207962)</small>
 
 ---
 <a id="pmid-43194781"></a>
@@ -2006,165 +2095,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 마우스 모델에서 C1qa를 제거하자 근육 위축이 차단되고 악력이 개선되었으며 종양 내 CD8⁺ T세포 밀도 및 그랜자임 B(Granzyme B) 생성이 증가했습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43059975/) · [DOI](https://doi.org/10.21203/rs.3.rs-11516792/v1) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13778993/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43059975)</small>
-
----
-<a id="nct-nct07826780"></a>
-#### [췌장암 환자를 위한 STRONG 영양 지원 연구](https://clinicaltrials.gov/study/NCT07826780)
-<small>The STRONG Nutrition Support Study for People With Pancreatic Cancer</small>
-
-`임상시험` `기타` `지지요법·삶의질` · 2026-09-17 · ClinicalTrials.gov · UNC Lineberger Comprehensive Cancer Center · 중요도 0.71
-
-**NCT07826780** · 해당 없음 · 모집 예정 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07826780.md)
-
-이 단일기관 파일럿 무작위 대조 임상시험은 전신 항암 치료 및 방사선 치료를 시작하는 췌관선암(pancreatic ductal adenocarcinoma) 성인 환자를 대상으로 디지털 영양 지원 앱(STRONG intervention App)과 원격 영양사 상담의 타당성과 수용성을 평가합니다. 약 80명의 참가자가 1:1로 무작위 배정되어 영양사 상담과 함께 STRONG 앱 또는 인쇄된 영양 교육 자료를 제공받습니다. 주요 결과 측정 항목에는 타당성, 수용성, 영양 상태, 삶의 질, 의료 이용률, 치료 전달, 보호자 결과 및 생존율이 포함됩니다. 본 연구 결과는 향후 앱 기반 맞춤형 영양 지원이 전통적인 영양 교육에 비해 결과를 개선하는지 평가하는 대규모 임상시험 설계의 근거가 됩니다.
-
-- 목표 인원은 약 80명이며 1:1 무작위 배정으로 진행됩니다.
-- 참가자는 영양사 상담과 함께 STRONG 앱 또는 인쇄된 영양 교육 자료를 제공받습니다.
-- 평가 항목에는 타당성, 수용성, 영양 상태, 삶의 질, 의료 이용, 치료 전달, 보호자 결과, 생존율이 포함됩니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07826780) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07826780)</small>
-
----
-<a id="nct-nct07627191"></a>
-#### [전이성 췌장암, 대장암, 간세포암 환자의 1차 치료에서 GLP-1 수용체 작용제와 표준 화학요법 병용의 안전성 및 타당성 평가 임상시험](https://clinicaltrials.gov/study/NCT07627191)
-<small>GLP-1 RA Plus SOC Treatment in First-line, Metastatic Pancreatic, Colorectal, or Hepatocellular Cancer</small>
-
-`임상시험` `1상` `신약·치료제` `치료 전반` `지지요법·삶의질` · 2026-06-04 · ClinicalTrials.gov · University of Arizona · 중요도 0.84
-
-**NCT07627191** · 초기 1상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07627191.md)
-
-이 임상시험은 전이성 췌장암, 대장암, 간세포암 환자의 1차 치료에서 표준 치료 화학요법과 GLP-1 수용체 작용제(semaglutide, 세마글루타이드) 병용 투여의 안전성, 내뢰성, 예비 효능을 평가하기 위해 진행됩니다. 최근 위장관 암 환자 중 GLP-1 수용체 작용제를 동시에 투여받는 환자가 증가하고 있으나, 전이성 설정에서 화학요법 중 GLP-1 수용체 작용제 사용의 안전성을 확립한 임상 데이터는 아직 없습니다. 목표 환자 수는 30명이며, 미국 애리조나 대학교에서 환자를 모집하고 있습니다. 본 연구는 대사 조절, 인슐린 저항성 감소, 잠재적 항염증 효과 등을 통한 부수적 대사 치료의 가능성을 조사합니다.
-
-- 대상 질환은 전이성 췌장암, 대장암, 간세포암이며 1차 치료 환자를 대상으로 합니다.
-- 중재 치료로 표준 화학요법과 함께 GLP-1 수용체 작용제(semaglutide)를 병용합니다.
-- 목표 환자 수는 총 30명입니다.
-- 연구의 주요 목적은 병용 치료의 안전성, 내뢰성 및 예비 효능을 평가하는 것입니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07627191) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07627191)</small>
-
----
-<a id="pmid-43046782"></a>
-#### [수술 가능한 췌장관선암 환자에서 수술 전 조절 영양 상태 점수의 예후 예측 가치: 다기관 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43046782/)
-<small>Incremental Prognostic Value of the Preoperative Controlling Nutritional Status Score in Patients Undergoing Surgery for Resectable Pancreatic Ductal Adenocarcinoma: A Multicenter Cohort Study</small>
-
-`논문` `관찰연구` `수술` `치료 전반` `지지요법·삶의질` · 2026-11-18 · PubMed · World J Surg · 중요도 0.77
-
-수술 절제가 가능한 췌장관선암(PDAC) 환자 287명을 대상으로 수술 전 조절 영양 상태(CONUT) 점수의 예후 예측 가치를 평가한 다기관 소급 연구입니다. 수술 전 CONUT 점수가 높은 환자일수록 수술 후 전체 생존기간(OS) 및 무재발 생존기간(RFS)이 유의하게 짧았습니다. CONUT 점수 5점 이상인 고위험군 환자의 5년 생존율은 18.6%로 0~1점 군의 51.5%에 비해 현저히 낮았습니다. 수술 전 CONUT 점수 측정은 환자의 수술 후 재발 및 생존 위험을 사전에 정밀하게 평가하는 데 유용합니다.
-
-- 수술 전 CONUT 점수 0~1점, 2~4점, 5점 이상 환자의 5년 전체 생존율(OS)은 각각 51.5%, 31.5%, 18.6%였습니다.
-- CONUT 점수 5점 이상인 환자군은 0~1점군에 비해 전체 생존 위험비(HR)가 2.410, 무재발 생존 위험비(RFS HR)가 2.006으로 사망 및 재발 위험이 높았습니다.
-- 수술 전 CONUT 점수가 5점 이상으로 높을 경우 수술 후 췌장암 재발 위험비가 1.780으로 유의하게 증가했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43046782/) · [DOI](https://doi.org/10.1002/wjs.70693) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43046782)</small>
-
----
-<a id="nct-nct02511821"></a>
-#### [위장관 암 수술 환자의 환자 중심 돌봄 개선을 위한 환자 보고 결과 및 기능 전자 모니터링 장치 연구](https://clinicaltrials.gov/study/NCT02511821)
-<small>Electronic Monitoring Device of Patient-Reported Outcomes and Function in Improving Patient-Centered Care in Patients With Gastrointestinal Cancer Undergoing Surgery</small>
-
-`임상시험` `기타` `지지요법·삶의질` `수술` `치료 전반` · 2015-07-30 · ClinicalTrials.gov · City of Hope Medical Center · 중요도 0.71
-
-**NCT02511821** · 해당 없음 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT02511821.md)
-
-본 파일럿 임상시험은 수술을 받는 위장관 암(위암, 대장암, 간암, 췌장암) 환자를 대상으로 환자 보고 결과(PROs) 및 기능을 평가하는 전자 모니터링 장치의 타당성을 평가합니다. 온라인 설문조사와 활동 추적 시계(Vivofit watch)를 활용하여 삶의 질, 증상, 활동 수준을 수술 전후로 모니터링합니다. 초록에 세부 생존기간이나 반응률 수치는 명시되지 않았습니다.
-
-- 목표 인원은 22명입니다.
-- 환자들은 수술 전후로 온라인 설문조사를 완료하고 손목밴드 장치를 착용합니다.
-- 초록에 생존율, 반응률 등의 효과 수치는 명시되지 않았습니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT02511821) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT02511821)</small>
-
----
-<a id="pmid-43044527"></a>
-#### [췌장암 절제술 후 근감소증과 불리한 예후를 연결하는 기전에 관한 체계적 문헌고찰](https://pubmed.ncbi.nlm.nih.gov/43044527/)
-<small>Mechanisms linking sarcopenia to adverse outcomes following pancreatic cancer resection: A systematic review</small>
-
-`논문` `종설` `수술` `치료 전반` `지지요법·삶의질` `제약사·규제` · 2026-11-13 · PubMed · Eur J Surg Oncol · 중요도 0.71
-
-본 연구는 췌장암 수술 환자에게 흔히 발생하는 근감소증(sarcopenia)이 수술 후 나쁜 예후로 이어지는 원인 기전을 체계적으로 종합하고 평가했습니다. Embase, Scopus, PubMed 등을 통해 3944건의 기록을 검색하여 최종 38개의 연구를 분석했습니다. 주요 기전으로는 만성 전신 염증(23%), 공격적인 종양 생물학 및 진행된 병기(17%), 면역 기능 장애(17%), 대사 이상 및 고이화 상태(14%) 등이 확인되었습니다. 연구진은 대부분의 연구가 생존 결과를 보고했으나 수술 후 합병증을 조사한 경우는 상대적으로 적었다고 밝혔습니다.
-
-- 총 3944건의 기록 중 38개의 연구가 선정 기준을 충족했습니다.
-- 가장 빈도가 높게 보고된 기전은 만성 전신 염증(23%)이었으며, 공격적인 종양 생물학 또는 진행된 병기(17%), 면역 기능 장애(17%)가 뒤를 이었습니다.
-- 대사 이상 및 고이화 상태는 14%, 감소된 기능적 예비능은 11%, 근육 유래 내분비 신호 전달 변화는 7%로 나타났습니다.
-- 영양실조와 손상된 조직 치유는 각각 6%를 차지했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43044527/) · [DOI](https://doi.org/10.1016/j.ejso.2026.112380) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43044527)</small>
-
----
-<a id="pmid-43044530"></a>
-#### [췌장암 및 식도암 환자에서 악액질과 관련된 의료 이용 및 경제적 부담](https://pubmed.ncbi.nlm.nih.gov/43044530/)
-<small>Healthcare utilization and economic burden associated with cachexia in pancreatic and esophageal cancer</small>
-
-`논문` `관찰연구` `지지요법·삶의질` `치료 전반` · 2026-11-12 · PubMed · Eur J Surg Oncol · 중요도 0.71
-
-이 연구는 췌장암 또는 식도암 환자를 대상으로 진단 후 1년 이내에 발생한 악액질(cachexia)이 의료 비용과 이용에 미치는 영향을 분석한 청구 데이터 기반 코호트 연구입니다. 총 3,763명의 환자(악액질 환자 1,356명, 비악액질 환자 2,407명)를 대상으로 360일 동안의 결과를 비교했습니다. 연구 결과, 악액질이 있는 환자군은 악액질이 없는 환자군에 비해 조정된 12개월 총 의료 비용이 유의하게 더 높았습니다. 또한 악액질 환자군은 입원 횟수, 입원 일수, 외래 방문 횟수 및 전반적인 의료 접촉 부담이 모두 증가했습니다.
-
-- 조정된 12개월 총 의료 비용은 악액질 환자군이 185,579달러로, 악액질이 없는 환자군의 96,023달러보다 유의하게 높았습니다(조정된 차이 89,556달러, P < 0.001).
-- 입원 횟수는 악액질 환자군이 평균 1.37회로, 비악액질 환자군의 0.71회보다 많았습니다.
-- 입원 일수는 악액질 환자군이 평균 9.81일로, 비악액질 환자군의 4.84일보다 길었습니다.
-- 외래 방문 횟수는 악액질 환자군이 평균 49.98회로, 비악액질 환자군의 26.58회보다 많았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43044530/) · [DOI](https://doi.org/10.1016/j.ejso.2026.112375) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43044530)</small>
-
----
-<a id="pmid-43050208"></a>
-#### [대한민국에서 장애가 췌장암 진단 및 치료에 미치는 영향: 국가 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43050208/)
-<small>The Effect of Disability on the Diagnosis and Treatment of Pancreatic Cancer in the Republic of Korea: A National Retrospective Cohort Study</small>
-
-`논문` `관찰연구` `치료 전반` `지지요법·삶의질` `진단·조기발견` · 2026-11-18 · PubMed · Cancer Control · 중요도 0.69
-
-이 연구는 장애의 심각도와 유형에 따른 췌장암(pancreatic cancer, PC)의 진단, 치료, 예후를 평가했습니다. 국민장애인등록 데이터베이스, 중앙암등록본부, 건강보험 청구 데이터를 활용하여 성별과 연령이 일치하는 후향적 코호트를 구축했습니다. 총 12,402명의 췌장암 환자가 포함되었으며, 장애인은 비장애인에 비해 진단율이 낮고 수술이나 항암화학요법을 받을 확률이 낮았습니다. 또한 장애인은 비장애인보다 전체 사망률과 암 특이 사망률이 더 높았습니다.
-
-- 장애인의 췌장암 진단율은 비장애인보다 낮았습니다 (10.2명 vs 11.5명/10만 명, P<0.0001).
-- 중증 장애인은 비장애인에 비해 수술을 받을 확률이 낮았습니다 (수정 오즈비[aOR] 0.63, 95% 신뢰구간[CI] 0.50-0.79).
-- 중증 장애인은 비장애인에 비해 항암화학요법을 받을 확률이 낮았습니다 (수정 오즈비[aOR] 0.50, 95% 신뢰구간[CI] 0.42-0.59).
-- 장애인의 전체 사망률(수정 위험비[aHR] 1.09)과 암 특이 사망률(수정 위험비[aHR] 1.08)은 비장애인보다 더 높았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43050208/) · [DOI](https://doi.org/10.1177/10732748261509885) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43050208)</small>
-
----
-<a id="pmid-43041110"></a>
-#### [췌담도 종양 환자의 수술 전 담도 배액술](https://pubmed.ncbi.nlm.nih.gov/43041110/)
-<small>Preoperative Biliary Drainage for Pancreatobiliary Tumor</small>
-
-`논문` `종설` `수술` `치료 전반` `진단·조기발견` `지지요법·삶의질` · 2026-11-16 · PubMed · J Korean Med Sci · 중요도 0.67
-
-이 논문은 췌담도 종양으로 인한 폐쇄성 황달 환자에서 수술 전 담도 배액술(Preoperative Biliary Drainage, PBD)의 적응증, 방법, 시기 및 논란에 대한 종합적인 문헌 고찰입니다. PBD는 수술 전 위험을 낮추고 선행치료와 수술을 안전하게 시행하기 위해 시행됩니다. 그러나 배액술 관련 합병증의 위험이 이득보다 큰지에 대해서는 여전히 논란이 있습니다. 환자의 임상 상태와 치료 계획에 맞춘 개별화된 접근이 필요합니다.
-
-- 수술 전 담도 배액술(PBD)은 담관염, 심한 황달, 장기 기능 이상, 선행치료를 위한 간 기능 최적화 필요성이 있을 때 적응증이 됩니다.
-- 내시경적 담도 배액술(Endoscopic biliary drainage)은 경피경간 담도 배액술(PTBD)에 비해 종양학적 위험과 환자 불편감이 적어 일반적으로 선호됩니다.
-- 완전 피복형 자가 팽창형 금속 스텐트(Fully covered self-expandable metal stents)는 개존성이 우수하지만 췌장염, 담낭염 등의 위험을 높일 수 있습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43041110/) · [DOI](https://doi.org/10.3346/jkms.2026.41.e349) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13774083/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43041110)</small>
-
----
-<a id="pmid-43047778"></a>
-#### [췌장절제술 후 반복되는 수술 후 출혈로 진단된 후천성 혈우병 A: 2례 보고](https://pubmed.ncbi.nlm.nih.gov/43047778/)
-<small>Acquired Hemophilia A Diagnosed after Repeated Postoperative Bleeding Following Pancreatectomy: A Report of Two Cases</small>
-
-`논문` `증례` `진단·조기발견` `지지요법·삶의질` `수술` · 2026-11-12 · PubMed · Surg Case Rep · 중요도 0.64
-
-이 논문은 췌장절제술(pancreatectomy)을 받은 환자에서 발생한 드문 자가면역 출혈 질환인 후천성 혈우병 A(acquired hemophilia A, AHA)의 2가지 증례를 보고합니다. 80세 남성과 83세 남성 환자가 수술 후 반복적인 출혈과 활성화 부분 트롬보플라스틴 시간(APTT)의 지속적인 연장 증상을 보였습니다. 제8응고인자(factor VIII) 활성도 감소와 제8응고인자 억제제(factor VIII inhibitor) 확인을 통해 AHA가 진단되었습니다. 첫 번째 환자는 거듭된 출혈과 패혈증으로 사망하였으나, 두 번째 환자는 조기 진단 후 면역억제 치료를 받아 퇴원했습니다.
-
-- 80세 남성 환자는 십이지장유두부암으로 췌십이지장절제술(pancreaticoduodenectomy) 후 반복적인 출혈을 겪다 수술 후 13일째 AHA로 진단되었고 수술 후 34일째 사망했습니다.
-- 83세 남성 환자는 국소 진행성 췌장암으로 원위부 췌장절제술(distal pancreatectomy) 후 수술 후 8일째 AHA로 진단되었으며 프레드니솔론(prednisolone) 치료 후 퇴원했습니다.
-- 수술 후 APTT 연장이 지속되고 수혈로 교정되지 않으며 반복적인 출혈이 발생할 때 AHA를 의심해야 합니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43047778/) · [DOI](https://doi.org/10.70352/scrj.cr.26-0506) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13774973/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43047778)</small>
-
----
-<a id="pmid-43046161"></a>
-#### [당뇨병과 췌장암 간의 잠재적 분자 교차작용에 대한 통합적 전산 분석: Nisha-Amalaki의 네트워크 약리학 연구](https://pubmed.ncbi.nlm.nih.gov/43046161/)
-<small>Integrative Computational Analysis of the Putative Molecular Crosstalk Between Diabetes Mellitus and Pancreatic Cancer: A Network Pharmacology Study of Nisha-Amalaki</small>
-
-`논문` `전임상` `기초연구` `신약·치료제` `지지요법·삶의질` · 2026-11-17 · PubMed · OMICS · 중요도 0.56
-
-본 연구는 인도 전통 아유르베다 제제인 Nisha-Amalaki(NA)의 식물성 화학 물질이 당뇨병(diabetes mellitus)과 췌장암(pancreatic cancer)에 미치는 동시 항당뇨 및 항암 효과의 분자적 표적을 규명하기 위해 통합적 전산 분석(integrative computational approaches)을 수행했습니다. 311개의 NA 식물성 화학 물질 중 curcumin, divanillalaceton, caffeic acid가 주요 물질로 도출되었습니다. 네트워크 분석 결과 IL-6/JAK/STAT3, 정점 접합(apical junction), 세포사멸(apoptosis) 경로 등이 관여하는 것으로 나타났습니다. 분자 도킹(molecular docking) 및 동역학 분석에서 curcumine(an.)은 gefitinib보다 더 강한 EGFR 결합력을 보였습니다. 본 연구는 NA가 염증, 대사 및 접합 경로 조절을 통해 췌장암과 당뇨병 치료에 잠재력이 있음을 시사하는 전산학적 근거를 제공합니다.
-
-- 311개의 Nisha-Amalaki(NA) 식물성 화학 물질 중 curcumin, divanillalaceton, caffeic acid가 주요 물질로 확인되었습니다.
-- 14개의 핵심 유전자 모두 췌장암 조직에서 발현이 증가했으며, 높은 EGFR 및 MMP1 발현은 더 나쁜 생존율과 상관관계를 보였습니다.
-- curcumin(an.)은 분자 도킹 분석에서 gefitinib보다 더 강한 EGFR 결합력을 보였습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43046161/) · [DOI](https://doi.org/10.1177/15578100261505563) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43046161)</small>
 
 ---

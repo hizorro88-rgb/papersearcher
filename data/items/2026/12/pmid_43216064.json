@@ -1,0 +1,63 @@
+{
+ "abstract": "PURPOSE: Pancreatic ductal adenocarcinoma (PDAC) is frequently diagnosed at advanced stages and has poor prognosis. Recent-onset diabetes mellitus (RODM) may represent a paraneoplastic manifestation. We compared the size distribution and marker positivity of salivary extracellular particles (EPs) in individuals with PDAC-associated RODM and type 2 diabetes (T2D) in an exploratory analysis.\nMETHODS: Twelve individuals with PDAC-associated RODM and 12 age- and sex-matched individuals with T2D were included. Saliva was collected preoperatively in the PDAC-associated RODM group. Salivary EPs were enriched by automated CL-4B size exclusion chromatography (SEC) and characterized by nanoparticle tracking analysis and nano-flow cytometry for annexin V, CD9, CD63, and CD81 positivity. P-values were nominal and exploratory; a complementary post hoc false discovery rate (FDR) analysis was performed.\nRESULTS: The PDAC-associated RODM group showed a higher proportion of EPs sized 100 to 200 nm (63.5% vs. 49.2%; p < 0.001); lower annexin V (11.5% vs. 20.7%; p = 0.039), CD63 (0.15% vs. 0.22%; p = 0.035), and CD81 (2.6% vs. 6.0%; p = 0.044), and higher CD9 positivity (10.7% vs. 7.3%; p = 0.002). Among annexin V-positive EPs, CD63 was also lower in PDAC-associated RODM (2.8% vs. 4.0%; p = 0.044). Two associations persisted after FDR correction: the proportion of 100-200 nm particles (q = 0.003) and CD9 positivity (q = 0.011).\nCONCLUSION: Salivary EPs showed differences in marker profiles between PDAC-associated RODM and T2D. As the groups were not clinically matched beyond age and sex, the observed profile cannot be attributed specifically to PDAC-associated diabetes or to tumor biology. These hypothesis-generating findings require confirmation in larger cohorts.",
+ "authors": [
+  "Reis AA",
+  "Matheus LHG",
+  "Machado MCC",
+  "Machado MAC",
+  "Torrecilhas AC",
+  "Nunes VS",
+  "Oba-Shinjo S",
+  "Palmisano G"
+ ],
+ "categories": [
+  "diagnosis",
+  "basic",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-21",
+ "history": [
+  {
+   "date": "2026-12-21",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43216064",
+ "importance": 0.77,
+ "key_points_ko": [
+  "췌관선암 관련 신규 당뇨 환자 12명과 일반 제2형 당뇨 환자 12명을 대상으로 타액 세포외 입자를 비교 분석했습니다.",
+  "췌관선암 관련 당뇨군에서 100~200 nm 크기의 입자 비율이 63.5%로 일반 제2형 당뇨군(49.2%)보다 유의하게 높았습니다(p < 0.001).",
+  "CD9 마커 양성률 역시 췌관선암 관련 당뇨군에서 10.7%로 대조군(7.3%)보다 유의하게 높게 측정되었습니다(p = 0.002)."
+ ],
+ "last_updated": "2026-12-21",
+ "links": {
+  "doi": "10.1007/s12020-026-04855-6",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43216064"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-19",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Endocrine",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43216064/"
+ },
+ "summary_ko": "췌관선암(PDAC) 환자에서 새로 발생한 당뇨병(RODM)과 일반 제2형 당뇨병(T2D) 환자의 타액 세포외 입자(EPs) 특성을 비교한 탐색적 연구입니다. 연구진은 췌관선암 관련 당뇨 환자 12명과 나이 및 성별을 맞춘 제2형 당뇨 환자 12명의 타액 검체를 수집하여 입자 크기와 표면 마커를 분석했습니다. 분석 결과 췌관선암 관련 당뇨군에서 100~200 nm 크기의 입자 비율과 CD9 양성률이 유의하게 더 높게 나타났습니다. 이 결과는 가설 제시 단계이며 향후 대규모 코호트 연구를 통한 검증이 필요합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Salivary extracellular particle markers in pancreatic ductal adenocarcinoma-associated diabetes: an exploratory comparison with type 2 diabetes",
+ "title_ko": "췌관선암 관련 당뇨병 환자의 타액 세포외 입자 마커: 제2형 당뇨병과의 탐색적 비교",
+ "trial": null,
+ "type": "paper"
+}

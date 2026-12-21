@@ -1,0 +1,56 @@
+{
+ "abstract": "Serial computed tomography (CT) can reveal muscle and fat loss before pancreatic ductal adenocarcinoma (PDAC) is diagnosed. We reviewed studies published through September 30, 2026, to determine when those changes could first have been recognized. Most studies reconstructed tissue changes in people who subsequently received a diagnosis. In the largest analysis of within-person change, 464 of 581 cases (79.9%) contributed a scan at diagnosis. Two reports shared 1690 cases. No study in this review showed that a CT body-composition trajectory identified during care for an unrelated indication in a patient without suspected PDAC led to earlier diagnosis or improved clinical outcomes. A prospective evaluation should count how many patients undergoing routine abdominal CT have a comparable prior scan and measure the additional cancers and false-positive investigations attributable to tissue measurements beyond pancreas-focused assessment.",
+ "authors": [
+  "Salman A",
+  "Awwad A"
+ ],
+ "categories": [
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-21",
+ "history": [
+  {
+   "date": "2026-12-21",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43214272",
+ "importance": 0.71,
+ "key_points_ko": [
+  "개인 내 체성분 변화를 분석한 가장 큰 연구에서는 대상 환자 581명 중 464명(79.9%)이 진단 시점의 스캔 데이터를 제공했습니다.",
+  "포함된 연구 중 2건의 보고에서 총 1,690명의 췌장암 사례가 공유되었습니다.",
+  "무관한 질환으로 촬영한 CT의 체성분 변화를 통해 췌장암의 조기 진단이나 치료 결과 개선을 입증한 연구는 아직 없었습니다."
+ ],
+ "last_updated": "2026-12-21",
+ "links": {
+  "doi": "10.5662/wjm.129823",
+  "nct": [],
+  "pmcid": "PMC13882754",
+  "pmid": "43214272"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-20",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "World J Methodol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43214272/"
+ },
+ "summary_ko": "본 논문은 췌관선암(PDAC) 진단 전에 연속 컴퓨터단층촬영(CT)을 통해 나타나는 근육 및 지방 감소를 최초로 인지할 수 있는 시점을 조사한 문헌 고찰 연구입니다. 분석된 대부분의 연구는 진단을 받은 환자를 대상으로 사후에 조직 변화를 재구성한 방식이었습니다. 검토된 연구 중 다른 질환 진료 중 우연히 확인된 CT 체성분 변화를 바탕으로 췌장암을 조기에 진단하거나 임상 경과를 개선했음을 입증한 연구는 없었습니다. 저자들은 일반 복부 CT 검사에서 이러한 조직 측정이 유발할 수 있는 추가적인 암 발견 및 위양성 검사를 평가하는 전향적 연구가 필요하다고 제언했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Artificial intelligence and prediagnostic computed tomography body composition in pancreatic cancer: An unresolved early-warning interval",
+ "title_ko": "췌장암에서 인공지능과 진단 전 컴퓨터단층촬영 체성분 분석: 아직 규명되지 않은 조기 경고 간격",
+ "trial": null,
+ "type": "paper"
+}

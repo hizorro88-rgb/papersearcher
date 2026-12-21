@@ -1,0 +1,64 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) remains one of the most lethal malignancies, owing to its aggressive biology, pronounced tumor heterogeneity, desmoplastic tumor microenvironment (TME), and limited response to conventional therapies. Cancer stem cells (CSCs) contribute to tumor maintenance, cellular plasticity, therapeutic resistance, and disease recurrence. Their secreted extracellular vesicles (EVs), particularly exosomes, may participate in intercellular communication and influence tumor-stroma interactions, immune responses, and metastatic progression. However, the extent to which these effects are specifically attributable to CSC-derived exosomes (CSC-exo), rather than EVs released by other tumor or stromal populations, remains incompletely established. This review critically examines the potential roles of CSC-exo in PDAC progression, focusing on EV heterogeneity, molecular cargo, TME crosstalk, immune modulation, metastatic niche formation, and desmoplastic remodeling. It also discusses emerging therapeutic delivery strategies, including engineered EVs, cell-derived nanovesicles, and hybrid exosome-liposome systems, with emphasis on their engineering approaches, potential applications, and limitations. Machine-learning approaches may support nanoparticle formulation design and the analysis of EV-related data, whereas the application of AI to CSC-specific nanovesicle design in PDAC remains an emerging concept requiring experimental validation. Patient-derived organoids (PDOs) may provide complementary platforms for functional assessment and investigation of interpatient variability. Major evidence gaps include the limited direct characterization of CSC-exo, uncertainty regarding their distinct biological functions, and insufficient demonstration of CSC-selective targeting. Key translational challenges include reproducible EV isolation and characterization, effective delivery across the desmoplastic stroma, scalable manufacturing, biosafety assessment, and validation in clinically relevant models. Integrating CSC biology, rigorous EV characterization, nanovesicle engineering, computational approaches, and complementary preclinical models may support future therapeutic development; however, substantial experimental and clinical validation remains necessary.",
+ "authors": [
+  "Zarinkhat A",
+  "Mohamadi Z",
+  "Ahmadi Jouybari T",
+  "Yavari P",
+  "Lotfi M",
+  "Rostaminasab G",
+  "Rahmati S"
+ ],
+ "categories": [
+  "basic",
+  "drug",
+  "diagnosis",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-21",
+ "history": [
+  {
+   "date": "2026-12-21",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43217511",
+ "importance": 0.71,
+ "key_points_ko": [
+  "암줄기세포 유래 엑소좀은 종양의 치료 저항성, 전이 환경 형성, 면역 조절에 관여하는 핵심 소포체로 주목받고 있습니다.",
+  "조작된 세포외 소포체(EV), 세포 유래 나노소포체, 엑소좀-리포좀 융합체 등이 새로운 치료제 전달 플랫폼으로 연구되고 있습니다.",
+  "정밀한 엑소좀 분리, 섬유성 기질 통과 전달, 대량 제조 공정 및 체계적인 생체 안전성 검증이 주요 과제로 남아 있습니다."
+ ],
+ "last_updated": "2026-12-21",
+ "links": {
+  "doi": "10.2147/IJN.S670677",
+  "nct": [],
+  "pmcid": "PMC13888362",
+  "pmid": "43217511"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-15",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Int J Nanomedicine",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43217511/"
+ },
+ "summary_ko": "췌장관선암(PDAC)에서 암줄기세포(CSC) 유래 엑소좀(exosome)의 역할과 이를 활용한 치료용 나노 전달 기술을 고찰한 종설 논문입니다. 암줄기세포가 분비하는 소포체가 종양 미세환경(TME) 상호작용, 면역 조절, 전이 환경 형성에 미치는 영향을 평가했습니다. 공학적으로 조작된 세포외 소포체(EV)와 하이브리드 리포좀 시스템 등의 최신 약물 전달 전략도 함께 분석했습니다. 다만 엑소좀의 표준화된 분리, 췌장암 특유의 두꺼운 섬유성 기질 투과, 대량 생산 공정 확립 등 임상 중개를 위해 해결해야 할 과제가 많음을 지적했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Cancer Stem Cell-Derived Exosomes and Engineered Nanovesicles in Pancreatic Cancer: Current Evidence, Translational Challenges, and Future Directions",
+ "title_ko": "췌장암에서 암줄기세포 유래 엑소좀과 공학적 나노소포체: 현재의 근거, 중개 연구의 과제 및 향후 방향",
+ "trial": null,
+ "type": "paper"
+}

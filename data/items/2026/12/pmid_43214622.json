@@ -1,0 +1,63 @@
+{
+ "abstract": "Pancreatic Ductal Adenocarcinoma (PDAC) is characterized by a dense \"physical fortress\" of robust intercellular adhesion, which severely limits the accessibility of chemotherapeutics, including nanomedicines. This transport barrier hampers the even accumulation of therapeutic agents throughout the whole of the tumor, where sublethal concentrations drive resistance and recurrence. To address this, we report a strategy using gold nanoparticle (AuNP)-mediated transient photothermal treatment to mechanically modulate the 3D tumor architecture of PANC-1 spheroids. By utilizing AuNPs as localized photothermal transducers, we demonstrate that controlled AuNP-mediated hyperthermia remodels the architecture of PANC-1 spheroids, resulting in reduced structural cohesion. This transient structural relaxation significantly increases accessibility within the 3D spheroid architecture and enhances the depth-resolved accumulation of doxorubicin. Unlike traditional thermal ablation, this priming approach focuses on permeabilizing the tumor ecosystem to enhance delivery. While the standard-of-care FOLFIRINOX chemotherapeutic regimen displays limited efficacy in these dense spheroids, AuNP-assisted irradiation significantly enhances the therapeutic response. The combined FOLFIRINOX + AuNPs + laser treatment produces an enhanced reduction in spheroid viability, outperforming all individual modalities. Our findings highlight AuNP-mediated photothermal priming as a powerful adjunctive tool to transiently modulate the physical barriers of PDAC, potentially improving accessibility to therapeutic molecules.",
+ "authors": [
+  "Valente R",
+  "Serôdio D",
+  "Cabete C",
+  "Loura-Marques S",
+  "Fernandes AR",
+  "Baptista PV"
+ ],
+ "categories": [
+  "drug",
+  "treatment",
+  "basic"
+ ],
+ "entities": [
+  "folfirinox"
+ ],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-21",
+ "history": [
+  {
+   "date": "2026-12-21",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43214622",
+ "importance": 0.4,
+ "key_points_ko": [
+  "금 나노입자(AuNP)를 매개로 한 광열 치료는 PANC-1 구형체의 구조적 결집력을 낮추어 3차원 구조 내 접근성을 크게 높였습니다.",
+  "구조적 이완을 통해 독소루비신(doxorubicin)의 깊이별 축적이 향상되었습니다.",
+  "FOLFIRINOX, 금 나노입자, 레이저 치료를 병용한 결과 단독 요법들을 뛰어넘는 향상된 생존력 감소 효과를 보였습니다."
+ ],
+ "last_updated": "2026-12-21",
+ "links": {
+  "doi": "10.1021/acsnanoscienceau.6c00083",
+  "nct": [],
+  "pmcid": "PMC13883582",
+  "pmid": "43214622"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-04",
+ "relevance": 0.3,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "ACS Nanosci Au",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43214622/"
+ },
+ "summary_ko": "이 연구는 췌장관선암(PDAC)의 촘촘한 물리적 장벽을 극복하기 위해 금 나노입자(AuNP)를 이용한 광열 치료 전략을 조사했습니다. PANC-1 구형체(spheroid) 모델을 대상으로 국소 광열 치료가 종양 구조를 일시적으로 이완시켜 항암제(doxorubicin)의 침투 깊이와 축적을 증가시킴을 입증했습니다. 표준 치료제인 FOLFIRINOX(폴피리녹스)와 AuNP 및 레이저 치료를 병용했을 때, 구형체 생존력이 가장 크게 감소하여 치료 반응이 크게 향상되었습니다. 초록에 명시되지 않음.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Light-Triggered Gold Nanoparticles Remodel Tumor Architecture to Enhance Drug Penetration",
+ "title_ko": "빛으로 유도된 금 나노입자의 종양 구조 재조절을 통한 약물 투과성 향상",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,63 @@
+{
+ "abstract": "Background: Fibrosis constitutes a defining feature of pancreatic ductal adenocarcinoma (PDAC), predominantly driven by the aberrant activation of transforming growth factor-β (TGF-β) signaling. How the TGF-β signaling pathway is precisely regulated to promote this PDAC-specific hallmark remains to be clarified. PDAC displays unique immune and metabolic characteristics distinct from those of other tumor types. We aimed to elucidate the influence of immune-metabolic crosstalk on TGF-β signaling and the desmoplastic environment of PDAC. Methods: Six cohorts of 282 PDAC patients were enrolled. Single-cell RNA sequencing, spatial transcriptomic analysis, and bulk RNA sequencing were integrated to reveal the immune-metabolic regulation of TGF-β signaling and glycoprotein A repetitions predominant (GARP)+ fibroblasts. Western blotting, real-time polymerase chain reaction, and flow cytometry were applied to reveal the regulatory mechanisms. KrasLSL-G12D/+; Trp53LSL-R172H/+; Pdx1-Cre (KPC)-PDAC mouse models were established to determine in vivo crosstalk between B cells, T helper 2 (Th2) cells, and fibroblasts. Results: Canonical TGF-β ligands failed to dictate local TGF-β signaling activity. We identified GARP+ fibroblasts, which exhibited the highest TGF-β signaling activity and served as key determinant of pathogenic TGF-β activation. Th2-derived interleukin-4 (IL-4) enhanced c-Myc-elicited glycolysis in fibroblasts, which subsequently supported zinc finger E-box binding homeobox 1 (ZEB1) to directly induce GARP transcription. Notably, IL-4-producing Th2 cells were expanded by B cells under the influence of the PDAC-specific IL-33-enriched milieu. Functionally, GARP+ fibroblasts sustained TGF-β signaling to drive their activation and differentiation into myofibroblastic cancer-associated fibroblasts, which accelerated tumor fibrosis and progression. Targeting the IL-4-c-Myc-glycolysis axis effectively impaired GARP+ fibroblast differentiation, attenuated fibrosis, and markedly suppressed tumor growth. Conclusions: Our results uncover a metabolic-immune crosstalk governing fibroblast regulation and highlight potential therapeutic targets for mitigating fibrosis in PDAC.",
+ "authors": [
+  "Mahabati M",
+  "Cao WJ",
+  "Jian ZW",
+  "Feng YH",
+  "Ren YZ",
+  "Wu YY",
+  "Jiang HF",
+  "Wu RQ"
+ ],
+ "categories": [
+  "basic",
+  "treatment",
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-21",
+ "history": [
+  {
+   "date": "2026-12-21",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43214019",
+ "importance": 0.64,
+ "key_points_ko": [
+  "췌관선암 환자 282명 코호트와 KPC 마우스 모델을 통해 GARP+ 섬유아세포가 병리적 TGF-β 활성화 및 섬유화의 핵심임을 규명했습니다.",
+  "B세포와 Th2 세포 축에서 분비된 IL-4가 섬유아세포의 c-Myc 및 당분해(glycolysis) 대사를 높여 GARP 발현을 유도했습니다.",
+  "IL-4-c-Myc-당분해 축을 억제했을 때 GARP+ 섬유아세포 분화 및 섬유화가 줄어들고 종양 성장이 억제되었습니다."
+ ],
+ "last_updated": "2026-12-21",
+ "links": {
+  "doi": "10.34133/cancomm.0077",
+  "nct": [],
+  "pmcid": "PMC13882104",
+  "pmid": "43214019"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-18",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Commun (Lond)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43214019/"
+ },
+ "summary_ko": "췌관선암(PDAC) 환자 282명의 데이터와 마우스 모델을 활용하여 면역-대사 상호작용이 형질전환성장인자-β(TGF-β) 신호 전달과 암 섬유화에 미치는 영향을 분석했습니다. 연구진은 B세포와 제2형 도움 T세포(Th2)의 상호작용으로 분비된 인터루킨-4(IL-4)가 섬유아세포의 당분해를 촉진하고 GARP+ 섬유아세포 생성을 유도함을 확인했습니다. 이 GARP+ 섬유아세포는 지속적인 TGF-β 활성을 통해 종양 섬유화를 가속화하고 진행을 촉진했습니다. 동물 모델에서 IL-4-c-Myc-당분해 축을 차단했을 때 섬유화가 완화되고 종양 성장이 유의미하게 억제되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Targeting Glycolytic GARP+ Fibroblasts Alleviates B Cell-Th2 Crosstalk-Driven Fibrosis in Pancreatic Ductal Adenocarcinoma",
+ "title_ko": "당분해성 GARP+ 섬유아세포 표적을 통한 췌관선암의 B세포-Th2 상호작용 매개 섬유화 완화",
+ "trial": null,
+ "type": "paper"
+}

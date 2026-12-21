@@ -39,8 +39,23 @@ search:
 | [수술 가능 췌장선암 환자에서 수술 전 mFOLFIRINOX와 경구 하이드록시클로로퀸 병용 임상시험](../trials/NCT04911816.md) | 1상/2상 | 모집 중 | - |
 | [췌담도 부위 암 환자에서의 최소침습 췌십이지장절제술과 개복 췌십이지장절제술의 비교](../trials/NCT04763642.md) | 해당 없음 | 완료 | - |
 
-## 타임라인 (62)
+## 타임라인 (64)
 
+<a id="pmid-43217338"></a>
+#### [장폐색의 드문 원인: 개복 췌십이지장절제술 2년 후 발생한 췌장선암의 단독 원격 결장 재발 증례](https://pubmed.ncbi.nlm.nih.gov/43217338/)
+<small>A Rare Cause of Intestinal Obstruction: An Isolated Distant Colonic Recurrence of Pancreatic Adenocarcinoma After 2 Years of Open Pancreatoduodenectomy</small>
+
+`논문` `증례` `수술` `치료 전반` `지지요법·삶의질` · 2026-12-19 · PubMed · Case Rep Surg · 중요도 0.64
+
+췌장선암(PDAC)으로 췌십이지장절제술(Whipple's operation)을 받고 보조 gemcitabine(젬시타빈) 항암치료를 진행했던 67세 여성의 증례 보고입니다. 환자는 수술 후 약 2~3년 뒤 대장 폐색 증상으로 내원하였으며, 검사 결과 직장구불결장을 막고 있는 종양이 확인되었습니다. 하트만 수술(Hartmann's operation)을 시행한 후 조직검사를 진행한 결과, 췌장암의 대장 전이로 최종 진단되었습니다. 연구진은 선별된 환자에서 단독 원격 재발 병변의 절제 수술이 증상을 완화하고 생존에 긍정적인 영향을 줄 수 있음을 시사했습니다.
+
+- 근치적 절제술(R0)을 받은 췌장암 환자에서 수술 후 약 2~3년 만에 단독 대장 전이로 인한 대장 폐색이 발생했습니다.
+- 면역조직화학검사에서 CK7 양성, CK20 음성, SMAD4 소실 소견을 보여 췌장암 전이로 확진되었습니다.
+- 선별된 고립성 전이 환자에서 전이 병변 절제술이 증상 완화 및 생존 확보를 위해 고려될 수 있음을 보여주었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43217338/) · [DOI](https://doi.org/10.1155/cris/6631398) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13887100/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43217338)</small>
+
+---
 <a id="pmid-43197111"></a>
 #### [국소 진행성 췌장암에서 폐쇄된 상장간막정맥의 재건 없는 절제: 측부 정맥 순환을 통한 수술 전략](https://pubmed.ncbi.nlm.nih.gov/43197111/)
 <small>Resection Without Reconstruction of the Occluded Superior Mesenteric Vein in Locally Advanced Pancreatic Cancer: A Surgical Strategy Enabled by Collateral Venous Drainage</small>
@@ -131,6 +146,21 @@ search:
 - 비만(체질량지수 30 이상)과 고령은 이상적 결과 달성 실패의 주요 위험 요인으로 확인되었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43137789/) · [DOI](https://doi.org/10.1007/s00464-026-13542-6) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43137789)</small>
+
+---
+<a id="pmid-43217418"></a>
+#### [췌십이지장절제술에서 혈관 재건술의 수술 결과](https://pubmed.ncbi.nlm.nih.gov/43217418/)
+<small>Surgical outcomes of vascular reconstruction in pancreaticoduodenectomy</small>
+
+`논문` `관찰연구` `수술` `치료 전반` · 2026-12-04 · PubMed · Surg Open Sci · 중요도 0.70
+
+주요 혈관을 침범한 췌장 종양 환자에서 혈관 절제 및 재건을 동반한 췌십이지장절제술(PD)의 단기 수술 결과를 평가한 후향적 연구입니다. 2012년부터 2025년까지 근치 목적의 췌십이지장절제술을 받은 240명(단독 수술 200명, 혈관 재건 동반 40명)을 분석했습니다. 혈관 재건을 함께 시행한 환자군은 단독 수술군에 비해 출혈량이 많고 수술 시간이 길었으며 90일 사망률이 더 높았습니다. 반면 췌장루나 위배출지연, 췌장절제 후 출혈 등 주요 수술 합병증 발생률은 두 군 간에 유의한 차이가 없었습니다.
+
+- 근치 목적의 췌십이지장절제술 환자 240명 중 40명이 혈관 재건을 동반한 수술을 받았습니다.
+- 혈관 재건을 동반한 수술군은 단독 수술군에 비해 수술 중 출혈량과 수술 시간이 유의하게 증가했고 90일 사망률도 더 높았습니다.
+- 췌장루, 위배출지연, 수술 후 출혈 등 주요 수술 합병증 발생률은 두 군 간에 유의미한 차이를 보이지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43217418/) · [DOI](https://doi.org/10.1016/j.sopen.2026.11.006) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13888132/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43217418)</small>
 
 ---
 <a id="pmid-43123262"></a>

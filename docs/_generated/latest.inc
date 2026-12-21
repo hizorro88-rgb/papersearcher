@@ -1,20 +1,20 @@
-<div class="ps-stats"><div class="ps-stat"><b>1,934</b><span>누적 수집<br><small>논문·소식 1,256 · 임상시험 678</small></span></div><div class="ps-stat"><b>+28</b><span>오늘 신규<br><small>갱신 18건</small></span></div><div class="ps-stat"><b>33</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
+<div class="ps-stats"><div class="ps-stat"><b>1,948</b><span>누적 수집<br><small>논문·소식 1,270 · 임상시험 678</small></span></div><div class="ps-stat"><b>+14</b><span>오늘 신규<br><small>갱신 5건</small></span></div><div class="ps-stat"><b>33</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
 
-최근 수집일: [2026-12-19](_generated/daily/2026/12/19.md)
+최근 수집일: [2026-12-21](_generated/daily/2026/12/21.md)
 
 <a id="nct-nct07491445"></a>
-#### [전이성 췌관선암 환자의 1차 치료로서 다락소나십(Daraxonrasib) 단독 및 GnP 병용요법에 대한 3상 임상시험](https://clinicaltrials.gov/study/NCT07491445)
+#### [전이성 췌관선암 환자의 1차 치료로서 daraxonrasib 단독 및 daraxonrasib + GnP 병용요법에 대한 3상 연구](https://clinicaltrials.gov/study/NCT07491445)
 <small>Study of Daraxonrasib and Daraxonrasib + GnP as First-line Treatment in Patients With Metastatic Pancreatic Adenocarcinoma</small>
 
 `임상시험` `3상` `신약·치료제` `치료 전반` · 2026-03-24 · ClinicalTrials.gov · Revolution Medicines, Inc. · 중요도 1.00
 
 **NCT07491445** · 3상 · 모집 중 · 국내 6곳 · [참여 조건·기관 보기](_generated/trials/NCT07491445.md)
 
-이 임상시험은 전이성 췌관선암 환자를 대상으로 1차 치료에서 daraxonrasib(다락소나십) 단독요법 또는 젬시타빈+나브-파클리탁셀(GnP) 병용요법의 효과와 안전성을 표준 GnP 요법과 비교 평가하는 다국가 무작위 배정 3상 연구입니다. 참여 환자는 다락소나십 단독 투여군, 다락소나십과 GnP 병용 투여군, GnP 단독 투여군 등 세 군 중 하나로 무작위 배정됩니다. 목표 대상자 수는 총 900명이며, 한국 내 6개 기관을 포함하여 진행 중입니다.
+이 연구는 이전 치료 경험이 없는 전이성 췌장암(췌관선암) 환자를 대상으로 daraxonrasib(다락소나십) 단독요법 또는 젬시타빈/나브-팍리탁셀(GnP) 병용요법의 효과와 안전성을 기존 표준 치료법(GnP 단독)과 비교 평가하는 무작위 배정, 공개 3상 임상시험입니다. 환자들은 다락소나십 단독(Arm A), 다락소나십과 GnP 병용(Arm B), GnP 단독(Arm C)의 세 그룹 중 하나로 무작위 배정됩니다. 전 세계 900명의 환자를 대상으로 진행하며, 국내 6개 기관이 참여합니다.
 
-- 전이성 췌관선암 1차 치료 환자 900명을 대상으로 하는 글로벌 3상 임상시험입니다.
-- 신약 RAS(ON) 억제제 daraxonrasib 단독 또는 GnP 병용 요법을 표준 화학요법(GnP)과 직접 비교합니다.
-- 국내 6개 기관이 참여하여 환자를 모집 중(Recruiting)입니다.
+- 이전 전신 항암 치료 경험이 없는 전이성 췌장암 환자 900명을 대상으로 하는 글로벌 3상 임상시험입니다.
+- 새로운 RAS(ON) 억제제인 daraxonrasib(다락소나십) 단독 및 chemotherapy(항암화학요법) 병용의 효과를 표준치료와 비교합니다.
+- 국내 6개 의료기관에서 대상 환자를 모집 중입니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07491445) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07491445)</small>
 
@@ -67,19 +67,19 @@
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43180345/) · [DOI](https://doi.org/10.1016/j.pan.2026.12.004) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43180345)</small>
 
 ---
-<a id="pmid-43165171"></a>
-#### [당뇨 전 단계에서의 혈당 변화 궤적과 췌장암 발생 위험의 연관성](https://pubmed.ncbi.nlm.nih.gov/43165171/)
-<small>Glycemic Trajectories in Prediabetes and Pancreatic Cancer Risk</small>
+<a id="pmid-43187745"></a>
+#### [진행성 고형암 및 췌장암 환자를 대상으로 한 조직인자 표적 항체-약물 접합체 MRG004A의 1a/b상 임상시험: 안전성, 약동학 및 항종양 활성](https://pubmed.ncbi.nlm.nih.gov/43187745/)
+<small>MRG004A, an antibody-drug conjugate targeting tissue factor, in advanced solid tumors and pancreatic cancer: safety, pharmacokinetics and antitumor activity of a phase Ia/b study</small>
 
-`논문` `관찰연구` `진단·조기발견` `지지요법·삶의질` · 2026-12-10 · PubMed · JAMA Oncol · 중요도 0.81
+`논문` `1상` `신약·치료제` `임상시험` `치료 전반` · 2026-12-14 · PubMed · Nat Cancer · 중요도 0.79
 
-홍콩 및 영국 바이오뱅크(UK Biobank)의 의료 데이터를 활용한 대규모 후향적 코호트(cohort) 연구입니다. 236만 6,603명의 성인을 대상으로 혈당 상태에 따른 췌장암 발생 위험을 장기 추적 관찰했습니다. 분석 결과, 당뇨 전 단계(prediabetes) 환자는 정상 혈당군에 비해 췌장암 발생 위험이 유의하게 높았습니다. 특히 당뇨 전 단계에서 3년 이내에 정상 혈당으로 회복된 환자군은 췌장암 위험 증가가 관찰되지 않았습니다.
+진행성 고형암 및 췌관선암(PDAC) 환자를 대상으로 조직인자(TF) 표적 항체-약물 접합체(ADC)인 MRG004A의 안전성과 치료 효과를 평가한 1a/b상 임상시험 결과입니다. 총 161명의 환자가 참여하였으며 이 중 89명의 췌장암 환자가 3주마다 2.0 또는 2.4mg/kg 용량으로 투여받았습니다. 연구 결과 2상 권장 용량(RP2D)은 2.0mg/kg으로 결정되었습니다. 2.0mg/kg 용량을 투여받은 탐색적 2차 치료 췌장암 소집단(10명)에서 객관적 반응률(ORR) 20.0%, 중앙 무진행 생존기간(PFS) 5.8개월, 중앙 전체 생존기간(OS) 13.2개월을 나타냈습니다.
 
-- 총 2,366,603명의 참여자 중 중앙값 7.5년의 추적 기간 동안 4,796명(0.2%)에서 췌장암이 발생했습니다.
-- 추적 관찰 첫 3년 이내에는 당뇨 전 단계(조정 위험비 1.96)와 당뇨병(조정 위험비 4.39) 모두 췌장암 위험을 유의하게 높였습니다.
-- 당뇨 전 단계 환자 중 3년 후 정상 혈당으로 회복된 경우 췌장암 위험이 유의하게 증가하지 않았습니다(조정 위험비 1.12).
-- 당뇨 전 단계가 지속되거나(조정 위험비 1.42) 당뇨병으로 진행된 경우(조정 위험비 1.58) 췌장암 발생 위험이 높게 유지되었습니다.
+- 전체 161명 중 89명의 췌장암 환자가 참여했으며 2상 권장 용량(RP2D)은 2.0mg/kg으로 확인되었습니다.
+- 3등급 이상의 치료 관련 부작용(TRAE)은 37.9%의 환자에서 발생했고 안구 및 피부 관련 부작용은 대부분 경증으로 조절 가능했습니다.
+- 2.0mg/kg 용량을 투여받은 2차 치료 췌장암 환자 10명에서 확정 객관적 반응률(ORR)은 20.0%였습니다.
+- 해당 2차 치료 소집단의 중앙 무진행 생존기간(PFS)은 5.8개월, 중앙 전체 생존기간(OS)은 13.2개월이었습니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43165171/) · [DOI](https://doi.org/10.1001/jamaoncol.2026.5288) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13856736/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43165171)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43187745/) · [DOI](https://doi.org/10.1038/s43018-026-01281-5) · [NCT04843709](https://clinicaltrials.gov/study/NCT04843709) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43187745)</small>
 
 ---

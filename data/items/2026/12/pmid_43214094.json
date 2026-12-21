@@ -1,0 +1,65 @@
+{
+ "abstract": "BACKGROUND: Neoadjuvant therapy aims to improve margin-negative resection and select patients with favorable tumor biology in borderline resectable pancreatic ductal adenocarcinoma (PDAC). However, resection outcomes in routine practice remain heterogeneous.\nOBJECTIVES: To assess resection rates and associated factors after neoadjuvant-intent treatment in routine practice.\nDESIGN: Retrospective, single-center observational cohort study.\nMETHODS: Consecutive patients with PDAC discussed in a multidisciplinary tumor board and treated with preoperative systemic therapy between 2014 and 2026 were retrospectively included. Based on committee assessment, patients were classified as borderline resectable pancreatic cancer (BRPC) or selected locally advanced pancreatic cancer (LAPC) treated with conversion intent. The primary endpoint was actual tumor resection, defined as pancreatic tumor removal; exploratory laparotomy without resection was classified as non-resection.\nRESULTS: Among 86 patients, 67 (77.9%) were classified as borderline resectable (BRPC) and 19 (22.1%) received conversion-intent treatment. Thirty-five patients (40.7%) underwent surgical exploration and 26 (30.2%) achieved resection (37.3% vs 5.3%, respectively). R0 margins were achieved in 21/26 resected patients (80.8%). Persistent locoregional unresectability or progression accounted for 58.3% of non-resections. In the overall adjusted analysis, CA19-9 normalization was associated with higher odds of resection (adjusted OR 4.98, 95% CI 1.38-17.95), whereas arterial and venous involvement were associated with lower odds. Within BRPC, arterial involvement (adjusted OR 0.24, 95% CI 0.06-0.93) and objective radiological response (adjusted OR 4.19, 95% CI 1.08-16.29) remained associated with resection. Resection was numerically more frequent after FOLFIRINOX-based than gemcitabine-based treatment (39.5% versus 23.9%; p=0.157). Observed survival was longer among resected patients.\nCONCLUSION: Actual tumor resection was achieved in a minority of patients, particularly among those treated with conversion intent. Persistent locoregional unresectability or progression was the main barrier. Vascular involvement and documented treatment response were associated with resection. These findings support response-adapted multidisciplinary reassessment and careful expectation-setting, particularly for conversion strategies.",
+ "authors": [
+  "Capdevila P",
+  "Vidal D",
+  "Augustín C",
+  "Salazar R",
+  "Carrasco C",
+  "Montalva Oron E",
+  "Gimenez Ortiz A",
+  "Aparicio J"
+ ],
+ "categories": [
+  "surgery",
+  "treatment"
+ ],
+ "entities": [
+  "folfirinox"
+ ],
+ "evidence": "observational",
+ "first_seen": "2026-12-21",
+ "history": [
+  {
+   "date": "2026-12-21",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43214094",
+ "importance": 0.77,
+ "key_points_ko": [
+  "선행요법 의도로 치료받은 86명 중 실제 절제에 성공한 환자는 30.2%(경계성 37.3%, 국소진행 전환 5.3%)였습니다.",
+  "절제 수술을 받은 26명 중 80.8%(21명)에서 암세포가 남지 않는 완전절제(R0)를 달성했습니다.",
+  "치료 후 CA19-9 수치 정상화(조정 오즈비 4.98)와 영상학적 객관적 반응(조정 오즈비 4.19)은 수술 절제 성공 확률을 높였습니다.",
+  "수술 절제율은 FOLFIRINOX 기반 요법(39.5%)이 젬시타빈(gemcitabine) 기반 요법(23.9%)보다 수치상 높았습니다(p=0.157)."
+ ],
+ "last_updated": "2026-12-21",
+ "links": {
+  "doi": "10.1177/17588359261511584",
+  "nct": [],
+  "pmcid": "PMC13882278",
+  "pmid": "43214094"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-14",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Ther Adv Med Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43214094/"
+ },
+ "summary_ko": "수술 전 선행요법을 시행한 경계성 절제 가능(BRPC) 및 국소진행형(LAPC) 췌관선암 환자 86명을 대상으로 실제 수술 절제율과 관련 요인을 분석한 연구입니다. 전체 환자 중 수술적 탐색을 받은 비율은 40.7%(35명), 실제 종양 절제에 도달한 비율은 30.2%(26명)였습니다. 절제율은 경계성 환자가 37.3%, 국소진행 전환 목적 환자가 5.3%로 큰 차이를 보였으며, 절제를 받은 환자의 80.8%(21명)에서 현미경적 완전절제(R0)를 달성했습니다. 치료 후 CA19-9 수치의 정상화 및 영상학적 종양 반응이 실제 수술 절제 성공률을 높이는 주요 요인으로 확인되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "From neoadjuvant intent to actual resection in pancreatic ductal adenocarcinoma: A single-center retrospective cohort study",
+ "title_ko": "췌관선암에서 선행요법 의도부터 실제 수술 절제까지: 단일기관 후향적 코호트 연구",
+ "trial": null,
+ "type": "paper"
+}

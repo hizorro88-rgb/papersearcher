@@ -1,0 +1,58 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) frequently develops liver metastases, but the links between metastatic microenvironments and aggressive epithelial states remain incompletely understood. We integrated single-cell and spatial transcriptomics, clinical tissue analyses, macrophage-tumor-cell experiments, genetic perturbation, and experimental hepatic colonization to investigate elongin B (ELOB; formerly TCEB2). An ELOB-enriched epithelial state was prominent in liver metastatic profiles and exhibited migration-, invasion-, and epithelial-mesenchymal transition (EMT)-associated programs. Elevated ELOB protein and an epithelial-state signature were associated with shorter overall survival in separate cohorts; adjusted hazard ratios in the supplementary analyses were 1.57 (95% CI, 1.11-2.23) and 1.54 (95% CI, 1.08-2.20), respectively. ELOB depletion impaired PDAC cell growth and motility, whereas overexpression enhanced these phenotypes. Co-immunoprecipitation and functional perturbation experiments supported the association of SPP1 with the αvβ6 integrin complex and the contributions of ITGAV, ITGB6, CD44, and ERK to SPP1-responsive ELOB expression. SPP1 neutralization attenuated ELOB induction by primary human macrophage-conditioned medium. SNAI1 overexpression partially restored motility and attenuated gemcitabine-associated apoptosis following ELOB depletion. In cultured cells, ELOB depletion was associated with lower gemcitabine IC₅₀, while in gemcitabine-treated mice it was associated with reduced hepatic tumor outgrowth. These findings support ELOB as a candidate effector of macrophage-associated SPP1 signaling, without establishing direct receptor binding, a strictly linear signaling cascade, or spontaneous metastatic dissemination.",
+ "authors": [
+  "Zhang T",
+  "Meng X",
+  "Guo Y",
+  "Liu J",
+  "Jiang H",
+  "Tang H",
+  "Duan W",
+  "Wang Y"
+ ],
+ "categories": [
+  "drug",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-21",
+ "history": [
+  {
+   "date": "2026-12-21",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43216704",
+ "importance": 0.66,
+ "key_points_ko": [],
+ "last_updated": "2026-12-21",
+ "links": {
+  "doi": "10.1016/j.cellsig.2026.113083",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43216704"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-19",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cell Signal",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43216704/"
+ },
+ "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) frequently develops liver metastases, but the links between metastatic microenvironments and aggressive epithelial states remain incompletely understood. We integrated single-cell and spatial transcriptomics, clinical tissue analyses, macrophage-tumor-cell experiments, genetic perturbation, and experimental hepatic colonization to investigate elongin B (ELOB; formerly TCEB2).",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "ELOB (TCEB2) promotes aggressive phenotypes in pancreatic ductal adenocarcinoma and is regulated by SPP1-responsive receptor signaling",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

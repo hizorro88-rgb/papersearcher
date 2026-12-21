@@ -1,0 +1,62 @@
+{
+ "abstract": "BACKGROUND: For pancreatic tumours involving arterial and venous structures, pancreaticoduodenectomy(PD) with vascular resection is the potential treatment strategy. This study aimed to evaluate the short-term results of this surgical approach.\nMETHODS: This retrospective study reviewed 240 cases of curative-intent PD, performed with or without vascular resection between 1 January 2012 and 31 May 2025. All demographic and operative parameters were analysed.\nRESULTS: Among 240 patients, 200 underwent PD alone, while 40 underwent PD with vascular reconstruction(PD + V). The reported vascular resection procedures included 17 lateral venorrhaphies, 14 end-to-end anastomoses, 6 autologous vein grafts, 1 primary repair of the right hepatic artery and 2 concomitant artery and venous resections and reconstructions. The PD + V group had greater intraoperative blood loss, longer operative time and more frequent vascular complications than the PD alone group. The 90-day mortality was also higher in the PD + V group than in the PD alone group. Nevertheless, the incidence of major complications, pancreatic fistula, delayed gastric emptying and post-pancreatectomy haemorrhage showed no significant differences between such groups.\nCONCLUSIONS: PD + V had a higher 90-day mortality rate than PD alone and major complications were numerically more frequent, with substantial uncertainty. Confounding, incomplete outcome ascertainment and small subgroups preclude conclusions of equivalent morbidity, technique superiority or oncological benefit, particularly for arterial reconstruction.",
+ "authors": [
+  "Asavachaisuvikom A",
+  "Tangtawee P",
+  "Mingphruedhi S",
+  "Rungsakulkij N",
+  "Suragul W",
+  "Muangkaew P"
+ ],
+ "categories": [
+  "surgery",
+  "treatment"
+ ],
+ "entities": [
+  "whipple"
+ ],
+ "evidence": "observational",
+ "first_seen": "2026-12-21",
+ "history": [
+  {
+   "date": "2026-12-21",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43217418",
+ "importance": 0.7,
+ "key_points_ko": [
+  "근치 목적의 췌십이지장절제술 환자 240명 중 40명이 혈관 재건을 동반한 수술을 받았습니다.",
+  "혈관 재건을 동반한 수술군은 단독 수술군에 비해 수술 중 출혈량과 수술 시간이 유의하게 증가했고 90일 사망률도 더 높았습니다.",
+  "췌장루, 위배출지연, 수술 후 출혈 등 주요 수술 합병증 발생률은 두 군 간에 유의미한 차이를 보이지 않았습니다."
+ ],
+ "last_updated": "2026-12-21",
+ "links": {
+  "doi": "10.1016/j.sopen.2026.11.006",
+  "nct": [],
+  "pmcid": "PMC13888132",
+  "pmid": "43217418"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-04",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Surg Open Sci",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43217418/"
+ },
+ "summary_ko": "주요 혈관을 침범한 췌장 종양 환자에서 혈관 절제 및 재건을 동반한 췌십이지장절제술(PD)의 단기 수술 결과를 평가한 후향적 연구입니다. 2012년부터 2025년까지 근치 목적의 췌십이지장절제술을 받은 240명(단독 수술 200명, 혈관 재건 동반 40명)을 분석했습니다. 혈관 재건을 함께 시행한 환자군은 단독 수술군에 비해 출혈량이 많고 수술 시간이 길었으며 90일 사망률이 더 높았습니다. 반면 췌장루나 위배출지연, 췌장절제 후 출혈 등 주요 수술 합병증 발생률은 두 군 간에 유의한 차이가 없었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Surgical outcomes of vascular reconstruction in pancreaticoduodenectomy",
+ "title_ko": "췌십이지장절제술에서 혈관 재건술의 수술 결과",
+ "trial": null,
+ "type": "paper"
+}

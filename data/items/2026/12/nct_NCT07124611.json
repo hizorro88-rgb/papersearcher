@@ -20,10 +20,9 @@
  "id": "nct:NCT07124611",
  "importance": 0.74,
  "key_points_ko": [
-  "국소 췌장암 환자를 대상으로 수술 전 치료 기간 중 정신사회적 중재의 효과를 평가합니다.",
-  "참여자들은 4주 동안 주 1회 40분씩 원격 화상 세션을 통한 심리 상담을 받습니다.",
-  "표준 신체 치료 및 영양 치료 연계가 함께 제공됩니다.",
-  "목표 환자 수는 25명입니다."
+  "수술 전 선행 치료를 받는 국소 췌장암 환자 25명을 대상으로 4주간 단기 심리 중재 치료를 시행합니다.",
+  "4주 동안 주 1회 40분씩 원격(telehealth)으로 심리학자 상담을 진행합니다.",
+  "전이성 췌장암 환자나 이미 2주기 이상의 항암 요법을 진행한 환자는 참가할 수 없습니다."
  ],
  "last_updated": "2026-12-19",
  "links": {
@@ -48,11 +47,11 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT07124611"
  },
- "summary_ko": "This clinical trial tests how well a psychosocial oncology intervention during neoadjuvant therapy works for patients with pancreatic cancer that has not spread to other parts of the body (localized). Chemotherapy and/or radiation therapy is often recommended prior to surgeryf or patients with pancreatic cancer; this is known as neoadjuvant therapy (NT).",
- "summary_source": "excerpt",
+ "summary_ko": "이 임상시험은 수술 전 선행 치료(neoadjuvant therapy)를 받는 국소 췌장암 환자를 대상으로 심리·사회적 중재의 타당성과 효과를 평가합니다. 참가자들은 4주 동안 주 1회 원격으로 심리학자와의 상담을 실시하며 운동 및 영양 치료 연계를 받습니다. 이를 통해 선행 치료 중 발생할 수 있는 스트레스와 불안을 완화하고 삶의 질을 개선하는 방안을 확인하고자 합니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "A Brief Psychological Intervention to Improve Emotional Well-Being During Neoadjuvant Therapy for Pancreatic Cancer",
- "title_ko": "췌장암 수술 전 치료 기간 동안 정서적 안녕을 개선하기 위한 단기 심리 중재 연구",
+ "title_ko": "췌장암 수술 전 선행 치료 환자를 위한 감정적 안녕 개선 단기 심리 중재 임상시험",
  "trial": {
   "conditions": [
    "Localized Pancreatic Ductal Adenocarcinoma",
@@ -67,7 +66,7 @@
     "phone": "800-293-5066"
    }
   ],
-  "eligibility_ko": "선정 기준:\n* 18세 이상의 성인\n* 오하이오 주립대학교 웩스너 암센터(OSUMC-CCC)를 방문한 국소 췌관선암(PDAC) 신규 진단 환자\n* 수술적 절제 전 선행치료(neoadjuvant therapy)를 시작할 계획이 있는 환자\n* 선행치료 및 수술은 다른 기관에서 진행될 수도 있음\n\n제외 기준:\n* 수감자\n* 동의를 제공할 수 없는 사람\n* 해부학적 또는 수행 상태 고려 시 선행치료 후 수술적 절제를 받을 가능성이 낮은 환자\n* 전이성 질환이 확인되었거나 추정되는 환자\n* 이미 2주기 이상의 항암화학요법을 받은 환자",
+  "eligibility_ko": "선정 기준: • 만 18세 이상 성인 • 오하이오 주립대 종합암센터에 신규 진단된 국소 췌관선암(PDAC) 환자 • 수술 전 선행 치료(항암 화학요법 및/또는 방사선 치료) 시작 예정인 환자  제외 기준: • 전이성 췌장암 환자(확인 또는 추정) • 이미 2주기 이상의 항암 화학요법을 받은 환자 • 해부학적 요인이나 수행능력 문제로 선행 치료 후 수술이 불가능할 것으로 판단되는 환자 • 동의 제공이 불가능한 자 또는 수감자",
   "eligibility_text": "Inclusion Criteria:\n\n* Adults ≥ 18 years of age\n* Patient:\n\n  * Newly diagnosed patients with localized pancreatic ductal adenocarcinoma (PDAC) presenting to Ohio State University Wexner Medical Center-Comprehensive Cancer Center (OSUMC-CCC)\n  * Plans to initiate neoadjuvant therapy prior to surgical resection\n  * Neoadjuvant therapy (NT) and/or surgery may occur at another facility\n\nExclusion Criteria:\n\n* Prisoners\n* Persons unable to provide consent\n* Patients unlikely to undergo surgical resection following NT based on anatomical or performance status considerations\n* Confirmed or presumed metastatic disease\n* Already received ≥ 2 cycles of chemotherapy",
   "enrollment": 25,
   "has_results": false,
@@ -87,17 +86,22 @@
    "biomarkers_excluded": [],
    "biomarkers_required": [],
    "ecog_max": null,
-   "key_exclusions_ko": [],
-   "max_prior_lines": null,
+   "key_exclusions_ko": [
+    "전이성 췌장암 환자",
+    "이미 2주기 이상의 항암 화학요법을 받은 환자",
+    "선행 치료 후 수술 진행이 불가능할 것으로 예상되는 환자"
+   ],
+   "max_prior_lines": 0,
    "measurable_required": null,
-   "min_prior_lines": null,
-   "notes_ko": "",
+   "min_prior_lines": 0,
+   "notes_ko": "수술 전 선행 항암/방사선 치료를 받을 예정인 국소 췌장암 환자",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [
+    "resectable",
     "neoadjuvant"
    ],
-   "source": "rules"
+   "source": "llm"
   },
   "max_age": null,
   "min_age": "18 Years",
