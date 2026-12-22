@@ -60,7 +60,7 @@ search:
 | [진행성 췌장암 환자를 위한 맞춤형 종양 신항원 mRNA 치료제](../trials/NCT06888648.md) | 1상/2상 | 모집 예정 | - |
 | [국소 진행성 췌장암 치료를 위한 화학요법 병용 음향 군집 요법(ACT)](../trials/NCT06850623.md) | 2상 | 모집 중 | - |
 | [국소진행성 췌장암 환자를 위한 Ivonescimab, 정위체부방사선치료(SBRT) 및 항암화학요법 병용 1/2상 임상시험](../trials/NCT06844422.md) | 1상/2상 | 모집 중 | - |
-| [KRAS 변이가 있는 진행성 고형암 성인 환자를 대상으로 연구 약물 ALTA3263을 평가하는 연구](../trials/NCT06835569.md) | 1상 | 모집 중 | - |
+| [KRAS 변이가 있는 진행성 고형암 성인 환자를 대상으로 한 연구 약물 ALTA3263에 대한 연구](../trials/NCT06835569.md) | 1상 | 모집 중 | - |
 | [국소 진행성 췌장암 치료를 위한 알파 방사선 방출 기기(DaRT) 임상시험](../trials/NCT06755359.md) | 해당 없음 | 모집 중 | - |
 | [진행성 췌장암 환자에서 초음파 내시경 유도하 고주파 절제술과 FOLFIRINOX 병용 요법에 대한 파일럿 연구(RadioFA…](../trials/NCT06743386.md) | 해당 없음 | 모집 중 | - |
 | [경계성 및 국소진행성 췌장암에서 수술 전 선행화학요법의 표준 기간 대 연장 기간 비교 3상 임상시험](../trials/NCT06714604.md) | 3상 | 모집 중 | - |
@@ -107,8 +107,23 @@ search:
 | [진행성 췌장선암 치료에서 항암화학요법과 비가역적 전기천공법(IRE)](../trials/NCT03484299.md) | 1상 | 모집 중 | - |
 | [경계성 절제 가능 췌장암 환자에서 방사선치료와 병용한 수술 전 선행치료로서 CAN-2409의 2상 임상시험](../trials/NCT02446093.md) | 2상 | 완료 | - |
 
-## 타임라인 (40)
+## 타임라인 (42)
 
+<a id="pmid-43222386"></a>
+#### [진행성 췌장암에서 병원 규모가 항암화학요법 사용 및 생존율에 미치는 영향: 전국 인구 기반 연구](https://pubmed.ncbi.nlm.nih.gov/43222386/)
+<small>Impact of hospital volume on chemotherapy utilization and survival in advanced pancreatic cancer: a nationwide population-based study</small>
+
+`논문` `관찰연구` `치료 전반` · 2026-12-21 · PubMed · Jpn J Clin Oncol · 중요도 0.69
+
+국내 국민건강보험공단과 중앙암등록본부 자료를 바탕으로 2016년부터 2019년까지 1차 항암화학요법을 받은 진행성 췌장암 환자 6,248명을 분석한 연구입니다. 연간 치료 환자 수가 많은 대형 병원(HVH)일수록 젬시타빈+나브-파클리탁셀(GnP)이나 폴피리녹스(FOLFIRINOX) 같은 최신 표준 항암 요법을 더 자주 사용했습니다. 전체 생존기간(OS)은 국소진행성 및 전이성 췌장암 모두에서 대형 병원 치료 환자가 중소형 병원에 비해 더 길었습니다. 그러나 동일한 최신 표준 항암 요법을 받은 환자들 내에서는 병원 규모에 따른 생존기간 차이가 대부분 유의하지 않았습니다.
+
+- 중앙 전체 생존기간(OS)은 국소진행성 암에서 대형 16개월, 중형 12개월, 소형 12개월이었고, 전이성 암에서는 각각 11개월, 9개월, 8개월이었습니다.
+- 나이와 동반질환 등을 보정한 사망 위험비는 중소형 병원에 비해 대형 병원에서 유의하게 낮았습니다.
+- 동일하게 GnP 또는 FOLFIRINOX 요법을 투여받은 환자군에서는 전이성 암의 GnP 치료군을 제외하고 병원 규모에 따른 생존율 차이가 대부분 사라졌습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43222386/) · [DOI](https://doi.org/10.1093/jjco/hyag229) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43222386)</small>
+
+---
 <a id="pmid-43211148"></a>
 #### [간접 치료 비교 및 대조군 예측을 위해 환자 수준 모델을 집계된 임상시험 증거로 보정하기: 췌장암 및 대장암의 사례 연구](https://pubmed.ncbi.nlm.nih.gov/43211148/)
 <small>Calibrating Patient-Level Models to Aggregate Trial Evidence for Indirect Treatment Comparisons and Control Arm Forecasts: Case Studies in Pancreatic and Colorectal Cancer</small>
@@ -153,6 +168,15 @@ search:
 - 수술 후 3개월 차 CT 검사에서 장의 울혈 없이 양호한 정맥 배출이 유지되었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43197111/) · [DOI](https://doi.org/10.1245/s10434-026-21067-4) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43197111)</small>
+
+---
+<a id="pmid-43222479"></a>
+#### [Chemotherapy-Associated Microsatellite Instability Status Shift in Metastatic Pancreatic Adenocarcinoma: A Case Report](https://pubmed.ncbi.nlm.nih.gov/43222479/)
+`논문` `증례` `치료 전반` `신약·치료제` · 2026-12-16 · PubMed · Oncology (Williston Park) · 중요도 0.64
+
+Microsatellite instability-high (MSI-H) status is rare in pancreatic ductal adenocarcinoma (PDAC), occurring in approximately 0.5% to 2% of cases, yet it represents a clinically actionable biomarker predictive of response to immune checkpoint inhibitors. PDAC is typically microsatellite stable (MSS), a status considered static once established by tissue-based testing.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43222479/) · [DOI](https://doi.org/10.46883/2026.25921251) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43222479)</small>
 
 ---
 <a id="pmid-43193122"></a>

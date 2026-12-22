@@ -34,7 +34,7 @@ search:
 | [국소 진행성 또는 전이성 췌장암의 1차 치료로서 대변 미생물 이식(FMT) 및 SHR-1701과 냅-파클리탁셀/젬시타빈 병용…](../trials/NCT07845565.md) | 2상 | 모집 예정 | - |
 | [췌장암에 대한 알부민 결합 파클리탁셀 기반 병용 요법 임상시험](../trials/NCT07828756.md) | 2상 | 모집 예정 | - |
 | [수술 불가 췌장암 환자의 1차 치료로서 Retlirafusp Alfa, Famitinib, Nab-Paclitaxel, Ge…](../trials/NCT07814859.md) | 2상 | 모집 예정 | - |
-| [KRAS G12D 변이 전이성 췌관선암 환자의 1차 치료로서 zoldonrasib(졸돈라십) 및 daraxonrasib(다락…](../trials/NCT07805954.md) | 3상 | 모집 중 | - |
+| [전이성 KRAS G12D 변이 췌장암 1차 치료로서 Zoldonrasib(RMC-9805) + Daraxonrasib(RMC…](../trials/NCT07805954.md) | 3상 | 모집 중 | - |
 | [전이성 췌관선암 환자의 1차 치료로서 젬시타빈/나브-파클리탁셀(GnP)과 SHR-1701 및 아파티닙(Apatinib) 병용…](../trials/NCT07802184.md) | 1상/2상 | 모집 중 | - |
 | [췌장암 항암화학요법 환자의 심리적 고통 완화를 위한 자오류주 오행 음악 치료 임상시험](../trials/NCT07796906.md) | 해당 없음 | 모집 중 | - |
 | [진행성 췌장암 환자를 대상으로 하는 GKL-006 주사제에 대한 연구](../trials/NCT07777211.md) | 1상/2상 | 모집 중 | - |
@@ -81,7 +81,7 @@ search:
 | [국소 진행성 췌장암 환자에서 AG 요법과 nimotuzumab 병용 후 비가역적 전기천공술(IRE) Ablation 순차 치료](../trials/NCT06938503.md) | 2상 | 모집 예정 | - |
 | [췌장암 및 비소세포폐암 환자에서 TNG462 병용 투여의 안전성, 내인성, 약동학 및 유효성을 평가하기 위한 임상시험](../trials/NCT06922591.md) | 1상/2상 | 모집 중 | - |
 | [진행성 췌장암 1차 치료 후 젬시타빈+냅-파클리탁셀 유지치료와 mFOLFIRINOX 지속치료를 비교하는 3상 임상시험](../trials/NCT06897644.md) | 3상 | 모집 중 | - |
-| [KRAS 변이가 있는 진행성 고형암 성인 환자를 대상으로 연구 약물 ALTA3263을 평가하는 연구](../trials/NCT06835569.md) | 1상 | 모집 중 | - |
+| [KRAS 변이가 있는 진행성 고형암 성인 환자를 대상으로 한 연구 약물 ALTA3263에 대한 연구](../trials/NCT06835569.md) | 1상 | 모집 중 | - |
 | [진행성 췌장암 환자의 1차 치료를 위한 HRS-4642, nimotuzumab 및 화학요법 병용 임상시험](../trials/NCT06770452.md) | 2상 | 모집 중 | - |
 | [전이성 췌장암 환자를 대상으로 한 주사용 파클리탁셀 고분자 미셀 3상 임상시험](../trials/NCT06752811.md) | 3상 | 모집 중 | - |
 | [EGFR 양성 췌장암에서 수술 후 님오투주맙과 냅파클리탁셀+젬시타빈 병용 보조치료 연구](../trials/NCT06722911.md) | 2상 | 모집 중 | - |
@@ -142,8 +142,23 @@ search:
 | [진행성 췌장관선암 환자를 위한 Gemcitabine, Nab-paclitaxel, PEGPH20 및 Rivaroxaban 병…](../trials/NCT02921022.md) | 해당 없음 | 진행 중(모집 종료) | - |
 | [수술 불가 췌장암 환자에서 젬시타빈, 냅-파클리탁셀, 메트포르민 및 표준화된 식이 보충제 병용 요법의 1상 임상시험](../trials/NCT02336087.md) | 1상 | 진행 중(모집 종료) | - |
 
-## 타임라인 (40)
+## 타임라인 (42)
 
+<a id="pmid-43222386"></a>
+#### [진행성 췌장암에서 병원 규모가 항암화학요법 사용 및 생존율에 미치는 영향: 전국 인구 기반 연구](https://pubmed.ncbi.nlm.nih.gov/43222386/)
+<small>Impact of hospital volume on chemotherapy utilization and survival in advanced pancreatic cancer: a nationwide population-based study</small>
+
+`논문` `관찰연구` `치료 전반` · 2026-12-21 · PubMed · Jpn J Clin Oncol · 중요도 0.69
+
+국내 국민건강보험공단과 중앙암등록본부 자료를 바탕으로 2016년부터 2019년까지 1차 항암화학요법을 받은 진행성 췌장암 환자 6,248명을 분석한 연구입니다. 연간 치료 환자 수가 많은 대형 병원(HVH)일수록 젬시타빈+나브-파클리탁셀(GnP)이나 폴피리녹스(FOLFIRINOX) 같은 최신 표준 항암 요법을 더 자주 사용했습니다. 전체 생존기간(OS)은 국소진행성 및 전이성 췌장암 모두에서 대형 병원 치료 환자가 중소형 병원에 비해 더 길었습니다. 그러나 동일한 최신 표준 항암 요법을 받은 환자들 내에서는 병원 규모에 따른 생존기간 차이가 대부분 유의하지 않았습니다.
+
+- 중앙 전체 생존기간(OS)은 국소진행성 암에서 대형 16개월, 중형 12개월, 소형 12개월이었고, 전이성 암에서는 각각 11개월, 9개월, 8개월이었습니다.
+- 나이와 동반질환 등을 보정한 사망 위험비는 중소형 병원에 비해 대형 병원에서 유의하게 낮았습니다.
+- 동일하게 GnP 또는 FOLFIRINOX 요법을 투여받은 환자군에서는 전이성 암의 GnP 치료군을 제외하고 병원 규모에 따른 생존율 차이가 대부분 사라졌습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43222386/) · [DOI](https://doi.org/10.1093/jjco/hyag229) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43222386)</small>
+
+---
 <a id="pmid-43211148"></a>
 #### [간접 치료 비교 및 대조군 예측을 위해 환자 수준 모델을 집계된 임상시험 증거로 보정하기: 췌장암 및 대장암의 사례 연구](https://pubmed.ncbi.nlm.nih.gov/43211148/)
 <small>Calibrating Patient-Level Models to Aggregate Trial Evidence for Indirect Treatment Comparisons and Control Arm Forecasts: Case Studies in Pancreatic and Colorectal Cancer</small>
@@ -172,6 +187,15 @@ search:
 - 세포 및 동물(in vivo/in vitro) 실험에서 HCQ와 MSNP@GC 병용 요법은 낮은 독성으로 암세포의 파이롭토시스를 유도하고 종양 성장을 억제했습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43211762/) · [DOI](https://doi.org/10.1016/j.canlet.2026.219044) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43211762)</small>
+
+---
+<a id="pmid-43222479"></a>
+#### [Chemotherapy-Associated Microsatellite Instability Status Shift in Metastatic Pancreatic Adenocarcinoma: A Case Report](https://pubmed.ncbi.nlm.nih.gov/43222479/)
+`논문` `증례` `치료 전반` `신약·치료제` · 2026-12-16 · PubMed · Oncology (Williston Park) · 중요도 0.64
+
+Microsatellite instability-high (MSI-H) status is rare in pancreatic ductal adenocarcinoma (PDAC), occurring in approximately 0.5% to 2% of cases, yet it represents a clinically actionable biomarker predictive of response to immune checkpoint inhibitors. PDAC is typically microsatellite stable (MSS), a status considered static once established by tissue-based testing.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43222479/) · [DOI](https://doi.org/10.46883/2026.25921251) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43222479)</small>
 
 ---
 <a id="pmid-43152637"></a>

@@ -16,12 +16,95 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 792건 · 최근 30일 288건
+전체 796건 · 최근 30일 271건
 
 월별 보기: [2026-12](diagnosis/2026-12.md) · [2026-11](diagnosis/2026-11.md) · [2026-10](diagnosis/2026-10.md)
 
 ## 최근 30일
 
+<a id="nct-nct04172532"></a>
+#### [국소 진행성 췌장암 환자에서 방사선 치료와 새로운 항암제 M3814(페포세르팁) 병용 투여 연구](https://clinicaltrials.gov/study/NCT04172532)
+<small>Testing the Addition of a New Anti-cancer Drug, M3814 (Peposertib), to the Usual Radiotherapy in Patients With Locally Advanced Pancreatic Cancer</small>
+
+`임상시험` `2상` `신약·치료제` `치료 전반` `진단·조기발견` · 2019-11-21 · ClinicalTrials.gov · National Cancer Institute (NCI) · 중요도 0.97
+
+**NCT04172532** · 1상/2상 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04172532.md)
+
+이 1상 및 2상 임상시험은 국소 진행성 췌장암(locally advanced pancreatic adenocarcinoma) 환자를 대상으로 방사선 치료에 신약인 M3814(peposertib)를 추가했을 때의 안전성, 부작용, 최적 용량 및 치료 효과를 평가합니다. 1상에서는 방사선 치료와 M3814 병용 투여의 안전성과 내성을 평가하며, 2상에서는 무진행 생존기간(PFS) 등의 지표를 방사선 치료 단독 요법과 비교합니다. 환자들은 2주 동안 저분할 방사선 치료(hypofractionated radiation therapy)를 받으며, M3814 또는 위약을 경구 투여받습니다.
+
+- 국소 진행성 췌장암 환자 92명을 목표로 진행되는 1/2상 임상시험입니다.
+- 방사선 치료와 M3814(peposertib) 병용 투여의 안전성 및 무진행 생존기간(PFS)을 평가합니다.
+- 2상에서는 M3814 병용군과 위약(방사선 단독)군의 무진행 생존기간과 2년 전체 생존율(OS) 등을 비교합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT04172532) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04172532)</small>
+
+---
+<a id="nct-nct08004295"></a>
+#### [Study of Pidnarulex (CX-5461) Plus Tislelizumab in Advanced or Metastatic Solid Tumors](https://clinicaltrials.gov/study/NCT08004295)
+`임상시험` `2상` `신약·치료제` `치료 전반` `진단·조기발견` · 2026-12-21 · ClinicalTrials.gov · Senhwa Biosciences, Inc. · 중요도 0.87
+
+**NCT08004295** · 1상/2상 · 모집 예정 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT08004295.md)
+
+This is a Phase 1b/2a, adaptive design study to evaluate the safety, tolerability, pharmacokinetics (PK), pharmacodynamics (PD), and preliminary antitumor activity of CX-5461 in combination with tislelizumab, a humanized anti-PD-1 monoclonal antibody, in patients with advanced solid tumors associated with limited or short-lived responses to PD-1-directed therapies.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT08004295) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT08004295)</small>
+
+---
+<a id="pmid-43216064"></a>
+#### [췌관선암 관련 당뇨병 환자의 타액 세포외 입자 마커: 제2형 당뇨병과의 탐색적 비교](https://pubmed.ncbi.nlm.nih.gov/43216064/)
+<small>Salivary extracellular particle markers in pancreatic ductal adenocarcinoma-associated diabetes: an exploratory comparison with type 2 diabetes</small>
+
+`논문` `관찰연구` `진단·조기발견` `기초연구` `지지요법·삶의질` · 2026-12-19 · PubMed · Endocrine · 중요도 0.77
+
+췌관선암(PDAC) 환자에서 새로 발생한 당뇨병(RODM)과 일반 제2형 당뇨병(T2D) 환자의 타액 세포외 입자(EPs) 특성을 비교한 탐색적 연구입니다. 연구진은 췌관선암 관련 당뇨 환자 12명과 나이 및 성별을 맞춘 제2형 당뇨 환자 12명의 타액 검체를 수집하여 입자 크기와 표면 마커를 분석했습니다. 분석 결과 췌관선암 관련 당뇨군에서 100~200 nm 크기의 입자 비율과 CD9 양성률이 유의하게 더 높게 나타났습니다. 이 결과는 가설 제시 단계이며 향후 대규모 코호트 연구를 통한 검증이 필요합니다.
+
+- 췌관선암 관련 신규 당뇨 환자 12명과 일반 제2형 당뇨 환자 12명을 대상으로 타액 세포외 입자를 비교 분석했습니다.
+- 췌관선암 관련 당뇨군에서 100~200 nm 크기의 입자 비율이 63.5%로 일반 제2형 당뇨군(49.2%)보다 유의하게 높았습니다(p < 0.001).
+- CD9 마커 양성률 역시 췌관선암 관련 당뇨군에서 10.7%로 대조군(7.3%)보다 유의하게 높게 측정되었습니다(p = 0.002).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43216064/) · [DOI](https://doi.org/10.1007/s12020-026-04855-6) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13888574/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43216064)</small>
+
+---
+<a id="pmid-43222161"></a>
+#### [Imaging pancreatic cancer in 2050: from detection to risk stratification and interception](https://pubmed.ncbi.nlm.nih.gov/43222161/)
+`논문` `종설` `진단·조기발견` `제약사·규제` · 2026-12-21 · PubMed · Eur Radiol Exp · 중요도 0.72
+
+Pancreatic ductal adenocarcinoma remains a paradigmatic failure of late diagnosis: conventional imaging is optimised for established structural abnormalities rather than tissue states that precede a visible mass. We propose a five-component preventive imaging ecosystem that separates current practice from preliminary evidence and future hypotheses, trying to outline the perspective of pancreatic cancer imaging in the next decades.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43222161/) · [DOI](https://doi.org/10.1186/s41747-026-00886-w) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43222161)</small>
+
+---
+<a id="pmid-43217823"></a>
+#### [췌관선암의 복합 내시경 치료에서 내시경 초음파의 역할: EUS와 ERCP의 통합](https://pubmed.ncbi.nlm.nih.gov/43217823/)
+<small>[The role of endoscopic ultrasound in the complex endoscopic management of pancreatic adenocarcinoma: the integration of EUS and ERCP.]</small>
+
+`논문` `종설` `진단·조기발견` `지지요법·삶의질` `치료 전반` · 2026-11-05 · PubMed · Magy Onkol · 중요도 0.55
+
+이 논문은 췌장암의 진단과 병기 설정, 조직 검사 및 치료 중재술에서 내시경 초음파(EUS)의 핵심적인 역할을 다룬 종설입니다. 단면 영상 검사 후 EUS를 우선 시행하고 내시경 역행 담췌관 조영술(ERCP)과 통합하면 진단과 담도 배액(황달 해결을 위한 스텐트 삽입)을 한 번의 시술로 마칠 수 있어 항암 치료 전 불필요한 시술 횟수를 줄일 수 있습니다. 또한 조영증강 기술, 탄성초음파, 인공지능(AI)과의 접목을 통해 진단 정확도가 한층 더 향상되고 있습니다. 나아가 EUS는 담도 배액술, 복강신경총 차단술(통증 완화), 위위장문합술 등 수술을 대체할 수 있는 최소 침습 치료 중재술로도 널리 활용되고 있습니다.
+
+- EUS를 통한 조직 채취와 ERCP를 통한 담도 배액술을 한 번의 내시경 시술 과정으로 통합하여 항암 치료 전 시술 횟수를 크게 줄일 수 있습니다.
+- 현장 즉시 세포평가(ROSE)를 결합한 EUS 검사로 악성 여부를 확인하고 첫 ERCP 시술 시 즉시 금속 스텐트를 삽입할 수 있습니다.
+- EUS는 진단 목적 외에도 EUS 유도 담도 배액술, 복강신경총 차단술(통증 조절), 위위장문합술 등 다양한 치료적 중재술에 활용됩니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43217823/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43217823)</small>
+
+---
+<a id="pmid-43213963"></a>
+#### [췌장 고형 가유두상 종양과 동반된 항amphiphysin 및 항SOX1 이중 항체 양성 자가면역성 뇌염 증례 보고](https://pubmed.ncbi.nlm.nih.gov/43213963/)
+<small>Case Report: Autoimmune encephalitis with dual anti-amphiphysin and anti SOX1 antibodies associated with pancreatic solid pseudopapillary neoplasm</small>
+
+`논문` `증례` `기초연구` `지지요법·삶의질` `진단·조기발견` · 2026-12-04 · PubMed · Front Immunol · 중요도 0.53
+
+이 논문은 췌장 고형 가유두상 종양(SPN)과 연관된 드문 부종양성 자가면역성 뇌염 환자 1명의 임상 양상과 치료 경과를 보고했습니다. 16세 여성 환자에게서 만성 두통, 감정 조절 장애, 인지적 피로 등이 나타났으며 혈청과 뇌척수액에서 항체들이 검출되었습니다. 종양 절제술 단독으로는 증상이나 항체 양성 반응이 해결되지 않았으나, 스테로이드, 혈장교환술, 면역억제제 치료를 통해 임상적 관해와 항체 역가 감소를 보였습니다. 단일세포 및 T세포 수용체(TCR) 분석 결과 종양과 혈액 간에 공유되는 TCR 클론형이 확인되었습니다.
+
+- 16세 여성 환자에게서 췌장 고형 가유두상 종양(SPN)과 연관된 부종양성 자가면역성 뇌염이 발생했습니다.
+- 혈청에서 anti-amphiphysin 및 anti-SOX1 항체가 검출되었고, 뇌척수액에서 anti-SOX1 항체가 검출되었습니다.
+- 종양 절제술 단독으로는 증상이 호전되지 않았으나, 스테로이드, 혈장교환술, 면역억제제 등의 면역 치료를 통해 임상적 관해에 이르렀습니다.
+- 단일세포 RNA 시퀀싱 및 TCR 분석을 통해 세포독성 CD8+ T세포 내에서 종양과 혈액이 공유하는 TCR 클론형이 확인되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43213963/) · [DOI](https://doi.org/10.3389/fimmu.2026.1918817) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13881834/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43213963)</small>
+
+---
 <a id="nct-nct02754726"></a>
 #### [치료받지 않은 전이성 췌관선암 환자를 위한 병용 요법 임상시험](https://clinicaltrials.gov/study/NCT02754726)
 <small>Combination Therapy for Patients With Untreated Metastatic Pancreatic Ductal Adenocarcinoma</small>
@@ -55,19 +138,19 @@ search:
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43210384/) · [DOI](https://doi.org/10.1186/s41747-026-00872-2) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13886211/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43210384)</small>
 
 ---
-<a id="pmid-43216064"></a>
-#### [췌관선암 관련 당뇨병 환자의 타액 세포외 입자 마커: 제2형 당뇨병과의 탐색적 비교](https://pubmed.ncbi.nlm.nih.gov/43216064/)
-<small>Salivary extracellular particle markers in pancreatic ductal adenocarcinoma-associated diabetes: an exploratory comparison with type 2 diabetes</small>
+<a id="pmid-43214272"></a>
+#### [췌장암에서 인공지능과 진단 전 컴퓨터단층촬영 체성분 분석: 아직 규명되지 않은 조기 경고 간격](https://pubmed.ncbi.nlm.nih.gov/43214272/)
+<small>Artificial intelligence and prediagnostic computed tomography body composition in pancreatic cancer: An unresolved early-warning interval</small>
 
-`논문` `관찰연구` `진단·조기발견` `기초연구` `지지요법·삶의질` · 2026-12-19 · PubMed · Endocrine · 중요도 0.77
+`논문` `종설` `진단·조기발견` · 2026-12-20 · PubMed · World J Methodol · 중요도 0.71
 
-췌관선암(PDAC) 환자에서 새로 발생한 당뇨병(RODM)과 일반 제2형 당뇨병(T2D) 환자의 타액 세포외 입자(EPs) 특성을 비교한 탐색적 연구입니다. 연구진은 췌관선암 관련 당뇨 환자 12명과 나이 및 성별을 맞춘 제2형 당뇨 환자 12명의 타액 검체를 수집하여 입자 크기와 표면 마커를 분석했습니다. 분석 결과 췌관선암 관련 당뇨군에서 100~200 nm 크기의 입자 비율과 CD9 양성률이 유의하게 더 높게 나타났습니다. 이 결과는 가설 제시 단계이며 향후 대규모 코호트 연구를 통한 검증이 필요합니다.
+본 논문은 췌관선암(PDAC) 진단 전에 연속 컴퓨터단층촬영(CT)을 통해 나타나는 근육 및 지방 감소를 최초로 인지할 수 있는 시점을 조사한 문헌 고찰 연구입니다. 분석된 대부분의 연구는 진단을 받은 환자를 대상으로 사후에 조직 변화를 재구성한 방식이었습니다. 검토된 연구 중 다른 질환 진료 중 우연히 확인된 CT 체성분 변화를 바탕으로 췌장암을 조기에 진단하거나 임상 경과를 개선했음을 입증한 연구는 없었습니다. 저자들은 일반 복부 CT 검사에서 이러한 조직 측정이 유발할 수 있는 추가적인 암 발견 및 위양성 검사를 평가하는 전향적 연구가 필요하다고 제언했습니다.
 
-- 췌관선암 관련 신규 당뇨 환자 12명과 일반 제2형 당뇨 환자 12명을 대상으로 타액 세포외 입자를 비교 분석했습니다.
-- 췌관선암 관련 당뇨군에서 100~200 nm 크기의 입자 비율이 63.5%로 일반 제2형 당뇨군(49.2%)보다 유의하게 높았습니다(p < 0.001).
-- CD9 마커 양성률 역시 췌관선암 관련 당뇨군에서 10.7%로 대조군(7.3%)보다 유의하게 높게 측정되었습니다(p = 0.002).
+- 개인 내 체성분 변화를 분석한 가장 큰 연구에서는 대상 환자 581명 중 464명(79.9%)이 진단 시점의 스캔 데이터를 제공했습니다.
+- 포함된 연구 중 2건의 보고에서 총 1,690명의 췌장암 사례가 공유되었습니다.
+- 무관한 질환으로 촬영한 CT의 체성분 변화를 통해 췌장암의 조기 진단이나 치료 결과 개선을 입증한 연구는 아직 없었습니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43216064/) · [DOI](https://doi.org/10.1007/s12020-026-04855-6) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43216064)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43214272/) · [DOI](https://doi.org/10.5662/wjm.129823) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13882754/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43214272)</small>
 
 ---
 <a id="pmid-43217511"></a>
@@ -83,21 +166,6 @@ search:
 - 정밀한 엑소좀 분리, 섬유성 기질 통과 전달, 대량 제조 공정 및 체계적인 생체 안전성 검증이 주요 과제로 남아 있습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43217511/) · [DOI](https://doi.org/10.2147/IJN.S670677) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13888362/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43217511)</small>
-
----
-<a id="pmid-43214272"></a>
-#### [췌장암에서 인공지능과 진단 전 컴퓨터단층촬영 체성분 분석: 아직 규명되지 않은 조기 경고 간격](https://pubmed.ncbi.nlm.nih.gov/43214272/)
-<small>Artificial intelligence and prediagnostic computed tomography body composition in pancreatic cancer: An unresolved early-warning interval</small>
-
-`논문` `종설` `진단·조기발견` · 2026-12-20 · PubMed · World J Methodol · 중요도 0.71
-
-본 논문은 췌관선암(PDAC) 진단 전에 연속 컴퓨터단층촬영(CT)을 통해 나타나는 근육 및 지방 감소를 최초로 인지할 수 있는 시점을 조사한 문헌 고찰 연구입니다. 분석된 대부분의 연구는 진단을 받은 환자를 대상으로 사후에 조직 변화를 재구성한 방식이었습니다. 검토된 연구 중 다른 질환 진료 중 우연히 확인된 CT 체성분 변화를 바탕으로 췌장암을 조기에 진단하거나 임상 경과를 개선했음을 입증한 연구는 없었습니다. 저자들은 일반 복부 CT 검사에서 이러한 조직 측정이 유발할 수 있는 추가적인 암 발견 및 위양성 검사를 평가하는 전향적 연구가 필요하다고 제언했습니다.
-
-- 개인 내 체성분 변화를 분석한 가장 큰 연구에서는 대상 환자 581명 중 464명(79.9%)이 진단 시점의 스캔 데이터를 제공했습니다.
-- 포함된 연구 중 2건의 보고에서 총 1,690명의 췌장암 사례가 공유되었습니다.
-- 무관한 질환으로 촬영한 CT의 체성분 변화를 통해 췌장암의 조기 진단이나 치료 결과 개선을 입증한 연구는 아직 없었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43214272/) · [DOI](https://doi.org/10.5662/wjm.129823) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13882754/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43214272)</small>
 
 ---
 <a id="pmid-43213321"></a>
@@ -2332,81 +2400,5 @@ search:
 - 질병 진행(PD) 누적 발생률은 점수군 간에 유의한 차이가 있었으나(p=0.017), 전환 수술(CS) 시행률은 통계적으로 유의한 차이를 보이지 않았습니다(p=0.286).
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43132561/) · [DOI](https://doi.org/10.21873/anticanres.18507) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43132561)</small>
-
----
-<a id="pmid-43131086"></a>
-#### [CA19-9의 E-세렉틴 매개 내피세포 부착을 통한 췌장암 모델에서의 간 전이 촉진 작용](https://pubmed.ncbi.nlm.nih.gov/43131086/)
-<small>CA19-9 promotes liver metastasis in pancreatic cancer models through E-selectin-mediated endothelial adhesion</small>
-
-`논문` `전임상` `기초연구` `신약·치료제` `진단·조기발견` `치료 전반` · 2026-12-10 · PubMed · J Clin Invest · 중요도 0.64
-
-본 연구는 췌관선암(PDAC)의 주요 혈액 종양표지자인 CA19-9가 췌장암의 간 전이를 직접적으로 촉진하는 원인을 분석했습니다. 마우스 모델 실험 결과, CA19-9는 E-세렉틴(E-selectin)과의 상호작용을 통해 혈관 내피세포 부착을 증대시키고 간 전이 세포의 착상과 증식을 촉진했습니다. 또한 CA19-9 중화 항체 치료 시 전이 후 간 전이 부담이 유의하게 감소하는 것을 확인했습니다. 연구진은 CA19-9가 단순한 바이오마커를 넘어 췌장암 전이의 기능적 매개체이자 치료 타깃이 될 수 있음을 제시했습니다.
-
-- CA19-9 발현은 E-세렉틴(E-selectin) 매개 내피세포 부착을 촉진하여 마우스 췌장암 모델에서 간 전이 착상 및 성장을 유의하게 증가시켰습니다.
-- CA19-9 또는 E-세렉틴 중화 항체를 투여하거나 E-세렉틴을 유전자 결손시킨 경우 암세포의 전이 착상과 간 전이 부담이 감소했습니다.
-- CA19-9는 췌장암 세포 및 간 전이 부위에서 AKT 신호 전달 경로 활성화를 유도하는 것으로 나타났습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43131086/) · [DOI](https://doi.org/10.1172/JCI207067) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43131086)</small>
-
----
-<a id="pmid-43131160"></a>
-#### [구브 췌장염으로 오인된 췌장 머리 부분 선암: 진단적 함정과 증상 악화 시 재평가의 중요성](https://pubmed.ncbi.nlm.nih.gov/43131160/)
-<small>Pancreatic Head Adenocarcinoma Masquerading as Groove Pancreatitis: Diagnostic Pitfalls and the Importance of Re-Evaluation in Progressive Failure to Thrive</small>
-
-`논문` `증례` `진단·조기발견` `지지요법·삶의질` · 2026-12-03 · PubMed · Am J Case Rep · 중요도 0.64
-
-65세 남성 환자가 식후 구토, 복부 팽만감 등의 증상으로 내원하여 초기에 구브 췌장염(Groove pancreatitis)으로 진단받았습니다. 보존적 치료에도 불구하고 증상이 지속적으로 악화하여 재검사를 시행한 결과 1.9×1.5×1.6 cm 크기의 췌장 머리 부분 선암이 발견되었습니다. 환자는 복막 전이가 동반된 4기(T1N0M1) 췌장암으로 최종 진단되었으며 CA 19-9 수치가 크게 상승되어 있었습니다. 만성 췌장염 소견을 보이더라도 치료에 반응하지 않고 쇠약해지는 환자는 췌장암 가능성을 재평가해야 합니다.
-
-- 초기 컴퓨터단층촬영(CT) 상 구브 췌장염 소견이었으나, 증상 악화 후 재검사에서 1.9×1.5×1.6 cm 크기의 췌장선암이 발견되었습니다.
-- 내시경 초음파(EUS) 유도 하 생검을 통해 복막 전이가 확인된 T1N0M1 병기의 췌장선암으로 최종 진단되었습니다.
-- 환자는 종양 표지자 CA 19-9 수치가 현저히 상승했으며 악성 유문 협착이 동반되어 진단 3개월 후 사망했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43131160/) · [DOI](https://doi.org/10.12659/AJCR.953847) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43131160)</small>
-
----
-<a id="pmid-43132672"></a>
-#### [췌관선암의 수송체: 대사 적응, 항암제 내성, 치료 기회](https://pubmed.ncbi.nlm.nih.gov/43132672/)
-<small>Transporters in pancreatic ductal adenocarcinoma: Metabolic adaptation, chemoresistance, and therapeutic opportunities</small>
-
-`논문` `종설` `기초연구` `치료 전반` `신약·치료제` `진단·조기발견` · 2026-11-27 · PubMed · Adv Biol Regul · 중요도 0.64
-
-본 문헌은 췌관선암(PDAC)에서 용질 운반체(SLC)와 ATP-결합 카세트(ABC) 수송체의 역할을 검토한 서사적 문헌고찰(narrative review)입니다. SLC 수송체는 영양분 흡수, 젖산 교환, 산화환원 균형 및 pH 항상성을 조절하여 종양 성장과 철사멸(ferroptosis) 저항성을 지원합니다. ABC 수송체는 약물 내성에 기여하며 내인성 지질 수송과 세포내 신호 전달을 조절합니다. 전임상 및 임상 증거를 바탕으로 대사 수송 억제, 약물 흡수 회복, 면역관문 억제제 병용 등의 전략이 논의되었습니다.
-
-- SLC 수송체는 췌관선암(PDAC)의 영양분 획득, 젖산 교환, 산화환원 균형, pH 항상성을 조절합니다.
-- ABC 수송체는 약물 내성에 기여하고 내인성 지질 수송 및 세포내 신호 전달을 조절합니다.
-- 인간 평형형 뉴클레오사이드 수송체 1(human equilibrative nucleoside transporter 1)은 보조 젬시타빈(gemcitabine) 치료 환자군에서 예측 잠재력을 보였으나 임상적 일관성이 부족합니다.
-- 수송체 억제, 대사 보상, 억제제 선택성 등의 요인으로 인해 임상 적용에는 한계가 존재합니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43132672/) · [DOI](https://doi.org/10.1016/j.jbior.2026.101196) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43132672)</small>
-
----
-<a id="pmid-43131494"></a>
-#### [췌장암 치료를 위한 새로운 FAP 표적 및 효소 활성화 일체형 프로드러그의 설계, 합성 및 PET 평가](https://pubmed.ncbi.nlm.nih.gov/43131494/)
-<small>Design, Construction and PET Evaluation of a Novel FAP-Targeted, Enzyme-Activated All-in-One Prodrug for Pancreatic Cancer</small>
-
-`논문` `전임상` `신약·치료제` `기초연구` `진단·조기발견` · 2026-12-03 · PubMed · Mol Pharm · 중요도 0.61
-
-gemcitabine(젬시타빈) 항암제의 낮은 종양 표적성과 전신 독성 한계를 극복하기 위해 암연관 섬유아세포(CAF)에 과발현되는 섬유아세포 활성화 단백질(FAP)을 표적으로 하는 일체형 프로드러그 DOTA-GG-FAPI를 개발했습니다. 방사성 동위원소 68Ga을 표지한 [68Ga]DOTA-GG-FAPI는 FAP 과발현 세포 및 췌장암 환자 유래 이종이식(PDX) 동물 모델에서 우수한 종양 집적 및 체류 시간을 나타냈습니다. 본 전임상 연구는 섬유화가 심한 췌장암의 정밀 진단과 표적 화학요법을 결합한 새로운 치료 전략 가능성을 보여줍니다.
-
-- FAP 과발현 세포(HT-1080)에서 IC50 값 10.20 nM으로 높은 표적 특이성을 확인했습니다.
-- 섬유화 수준이 높은 췌장암 환자 유래 이종이식(PDX) 모델에서 기존 대조 물질([68Ga]DOTA-FAPI-04) 대비 높은 종양 축적과 긴 체류 시간을 보였습니다.
-- 섬유화 수준이 낮은 세포 유래 이종이식(CDX) 모델에서는 대조 물질과 종양 섭취율에 현저한 차이가 없었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43131494/) · [DOI](https://doi.org/10.1021/acs.molpharmaceut.6c01110) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43131494)</small>
-
----
-<a id="pmid-43132493"></a>
-#### [췌관선암에서 병리학적 완전 반응: 순환 종양 DNA 기반 분자 잔류 질환이 향후 수술 후 관리를 안내할 수 있는가?](https://pubmed.ncbi.nlm.nih.gov/43132493/)
-<small>Pathological complete response in pancreatic ductal adenocarcinoma: Could circulating tumour DNA-defined molecular residual disease guide future postoperative management?</small>
-
-`논문` `기타` `진단·조기발견` `치료 전반` `수술` · 2026-12-04 · PubMed · Ann Hepatobiliary Pancreat Surg · 중요도 0.60
-
-본 문헌은 췌관선암(PDAC) 환자에서 병리학적 완전 반응(pCR) 및 순환 종양 DNA(ctDNA) 기반 분자 잔류 질환(MRD)이 수술 후 환자 관리에 활용될 수 있는지를 다룬 서간입니다. 세부 결과 및 연구 데이터는 원문에 명시되지 않았습니다. 순환 종양 DNA 분석을 통한 잔류 질환 평가의 임상적 가능성에 대해 질문을 던지고 있습니다.
-
-- 췌관선암 환자의 병리학적 완전 반응(pCR)과 순환 종양 DNA(ctDNA) 기반 분자 잔류 질환(MRD)에 대한 서간입니다.
-- 수술 후 치료 관리에 순환 종양 DNA 평가를 적용할 수 있는지에 대한 개념을 다룹니다.
-- 세부 연구 수치 및 결론은 원문에 명시되지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43132493/) · [DOI](https://doi.org/10.14701/ahbps.26-221) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43132493)</small>
 
 ---

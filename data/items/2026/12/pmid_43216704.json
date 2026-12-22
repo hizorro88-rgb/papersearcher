@@ -11,11 +11,12 @@
   "Wang Y"
  ],
  "categories": [
+  "basic",
   "drug",
   "treatment"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "preclinical",
  "first_seen": "2026-12-21",
  "history": [
   {
@@ -25,8 +26,12 @@
   }
  ],
  "id": "pmid:43216704",
- "importance": 0.66,
- "key_points_ko": [],
+ "importance": 0.6,
+ "key_points_ko": [
+  "ELOB 단백질 상승과 상피 상태 시그니처는 각각 조정된 위험비(HR) 1.57(95% CI, 1.11-2.23) 및 1.54(95% CI, 1.08-2.20)로 더 짧은 전체 생존기간과 연관되었습니다.",
+  "배양 세포에서 ELOB 억제는 젬시타빈 IC₅₀ 감소와 연관되었습니다.",
+  "젬시타빈을 투여한 마우스 모델에서 ELOB 억제는 간 종양 성장을 감소시켰습니다."
+ ],
  "last_updated": "2026-12-21",
  "links": {
   "doi": "10.1016/j.cellsig.2026.113083",
@@ -48,11 +53,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43216704/"
  },
- "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) frequently develops liver metastases, but the links between metastatic microenvironments and aggressive epithelial states remain incompletely understood. We integrated single-cell and spatial transcriptomics, clinical tissue analyses, macrophage-tumor-cell experiments, genetic perturbation, and experimental hepatic colonization to investigate elongin B (ELOB; formerly TCEB2).",
- "summary_source": "excerpt",
+ "summary_ko": "본 연구는 췌장관선암(PDAC)의 간 전이 미세환경에서 elongin B(ELOB)의 역할을 규명하기 위해 단일세포 및 공간 전사체 분석, 임상 조직 분석 등을 수행했습니다. 분석 결과, ELOB 단백질의 과발현과 상피 상태 시그니처는 더 짧은 전체 생존기간(OS)과 연관되었습니다. 세포 실험에서 ELOB 억제는 세포 성장과 이동을 저해하고 젬시타빈(gemcitabine) IC₅₀를 낮췄으며, 마우스 실험에서 간 종양 성장을 줄였습니다. 연구진은 ELOB가 대식세포 관련 SPP1 신호전달의 후보 효과자임을 확인했습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "ELOB (TCEB2) promotes aggressive phenotypes in pancreatic ductal adenocarcinoma and is regulated by SPP1-responsive receptor signaling",
- "title_ko": null,
+ "title_ko": "ELOB(TCEB2)는 췌장관선암의 공격적 표현형을 촉진하며 SPP1 반응성 수용체 신호전달에 의해 조절됩니다",
  "trial": null,
  "type": "paper"
 }

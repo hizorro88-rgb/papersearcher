@@ -1,0 +1,57 @@
+{
+ "abstract": "Microsatellite instability-high (MSI-H) status is rare in pancreatic ductal adenocarcinoma (PDAC), occurring in approximately 0.5% to 2% of cases, yet it represents a clinically actionable biomarker predictive of response to immune checkpoint inhibitors. PDAC is typically microsatellite stable (MSS), a status considered static once established by tissue-based testing. We describe a 57-year-old woman with metastatic PDAC whose initial comprehensive genomic profiling revealed MSS disease. She was treated with gemcitabine and nab-paclitaxel, achieving partial biomarker and radiographic responses, followed by modified FOLFIRINOX, and subsequently by irinotecan and fluorouracil for progressive disease and toxicity. After multiple lines of therapy over 9 months, repeat circulating tumor DNA testing revealed MSI-H status with a high tumor fraction. This rendered her eligible for pembrolizumab; however, she died shortly after initiation because of complications from metastatic disease. This case highlights the potential evolution of MSI status in PDAC. Possible explanations include clonal expansion of a previously undetected MSI-H subclone under chemotherapy pressure, spatial tumor heterogeneity not captured by prior biopsies, and technical differences between tissue- and plasma-based assays. These findings suggest MSI status may not be static in PDAC and support serial, multimodal molecular profiling in patients with evolving disease biology.",
+ "authors": [
+  "Yumna Khalid Mbbs",
+  "Sree Manasa Puttamreddy Mbbs",
+  "Martin Barnes Md"
+ ],
+ "categories": [
+  "treatment",
+  "drug"
+ ],
+ "entities": [
+  "folfirinox",
+  "gem-nabp"
+ ],
+ "evidence": "case",
+ "first_seen": "2026-12-22",
+ "history": [
+  {
+   "date": "2026-12-22",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43222479",
+ "importance": 0.64,
+ "key_points_ko": [],
+ "last_updated": "2026-12-22",
+ "links": {
+  "doi": "10.46883/2026.25921251",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43222479"
+ },
+ "pub_types": [
+  "Case Reports",
+  "Journal Article"
+ ],
+ "published_at": "2026-12-16",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Oncology (Williston Park)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43222479/"
+ },
+ "summary_ko": "Microsatellite instability-high (MSI-H) status is rare in pancreatic ductal adenocarcinoma (PDAC), occurring in approximately 0.5% to 2% of cases, yet it represents a clinically actionable biomarker predictive of response to immune checkpoint inhibitors. PDAC is typically microsatellite stable (MSS), a status considered static once established by tissue-based testing.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Chemotherapy-Associated Microsatellite Instability Status Shift in Metastatic Pancreatic Adenocarcinoma: A Case Report",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

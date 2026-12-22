@@ -23,7 +23,7 @@ search:
 
 | 시험 | 단계 | 상태 | 국내 |
 |---|---|---|---|
-| [KRAS G12D 변이 전이성 췌관선암 환자의 1차 치료로서 zoldonrasib(졸돈라십) 및 daraxonrasib(다락…](../trials/NCT07805954.md) | 3상 | 모집 중 | - |
+| [전이성 KRAS G12D 변이 췌장암 1차 치료로서 Zoldonrasib(RMC-9805) + Daraxonrasib(RMC…](../trials/NCT07805954.md) | 3상 | 모집 중 | - |
 | [전이성 KRAS G12D 변이 췌관선암 환자의 1차 치료로서 졸돈라십(Zoldonrasib) + 연구자 선택 항암화학요법 대…](../trials/NCT07621718.md) | 3상 | 모집 중 | 7 |
 | [췌장암 및 비소세포폐암 환자에서 TNG462 병용 투여의 안전성, 내인성, 약동학 및 유효성을 평가하기 위한 임상시험](../trials/NCT06922591.md) | 1상/2상 | 모집 중 | - |
 

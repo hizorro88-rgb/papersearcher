@@ -16,12 +16,21 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 75건 · 최근 30일 31건
+전체 76건 · 최근 30일 32건
 
 월별 보기: [2026-12](industry/2026-12.md) · [2026-11](industry/2026-11.md) · [2026-10](industry/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43222161"></a>
+#### [Imaging pancreatic cancer in 2050: from detection to risk stratification and interception](https://pubmed.ncbi.nlm.nih.gov/43222161/)
+`논문` `종설` `진단·조기발견` `제약사·규제` · 2026-12-21 · PubMed · Eur Radiol Exp · 중요도 0.72
+
+Pancreatic ductal adenocarcinoma remains a paradigmatic failure of late diagnosis: conventional imaging is optimised for established structural abnormalities rather than tissue states that precede a visible mass. We propose a five-component preventive imaging ecosystem that separates current practice from preliminary evidence and future hypotheses, trying to outline the perspective of pancreatic cancer imaging in the next decades.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43222161/) · [DOI](https://doi.org/10.1186/s41747-026-00886-w) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43222161)</small>
+
+---
 <a id="doi-10.64898-2026.12.14.26370433"></a>
 #### [남아프리카공화국 췌장암 환자에 대한 다중오믹스 프로파일링](https://europepmc.org/article/PPR/PPR1395834)
 <small>Multi-omics profiling of pancreatic cancer in South African patients</small>

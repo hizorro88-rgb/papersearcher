@@ -1,0 +1,60 @@
+{
+ "abstract": "Endoscopic ultrasound (EUS) has become a central modality in the diagnosis and management of pancreaticobiliary tumors, with a key role in staging, tissue acquisition, and selected therapeutic interventions. Following cross-sectional imaging, the \"EUS-first\" approach and multidisciplinary decision-making significantly improve diagnostic accuracy and optimize patient pathways. EUS-guided sampling ensures high diagnostic yield, while same-session integration with ERCP allows efficient biliary drainage. Therefore, the number of interventions prior to oncologic therapy can be substantiallyreduced, potentially consolidated into a single endoscopic session, as EUS combined with rapid on-site cytology evaluation enables immediate biliary metal stent placement during the first ERCP procedure. Recent technological advances, such as contrast-enhanced EUS, elastography, and fusion imaging, have transformed EUS into a functional and quantitative imaging platform. The integration of artificial intelligence further enhances lesion detection, characterization, and procedural guidance. Although currently a decision-support tool, AI is expected to play an increasing role in personalized endoscopic care. In addition to its diagnostic value, EUS has evolved into a versatile interventional tool, including EUS-guided biliary drainage, celiac plexus neurolysis, and gastroenterostomy as a minimally invasive alternative to surgery.",
+ "authors": [
+  "Lőrinczi C",
+  "Tarpay Á",
+  "Szmola R"
+ ],
+ "categories": [
+  "diagnosis",
+  "supportive",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-22",
+ "history": [
+  {
+   "date": "2026-12-22",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43217823",
+ "importance": 0.55,
+ "key_points_ko": [
+  "EUS를 통한 조직 채취와 ERCP를 통한 담도 배액술을 한 번의 내시경 시술 과정으로 통합하여 항암 치료 전 시술 횟수를 크게 줄일 수 있습니다.",
+  "현장 즉시 세포평가(ROSE)를 결합한 EUS 검사로 악성 여부를 확인하고 첫 ERCP 시술 시 즉시 금속 스텐트를 삽입할 수 있습니다.",
+  "EUS는 진단 목적 외에도 EUS 유도 담도 배액술, 복강신경총 차단술(통증 조절), 위위장문합술 등 다양한 치료적 중재술에 활용됩니다."
+ ],
+ "last_updated": "2026-12-22",
+ "links": {
+  "doi": null,
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43217823"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review",
+  "English Abstract"
+ ],
+ "published_at": "2026-11-05",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Magy Onkol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43217823/"
+ },
+ "summary_ko": "이 논문은 췌장암의 진단과 병기 설정, 조직 검사 및 치료 중재술에서 내시경 초음파(EUS)의 핵심적인 역할을 다룬 종설입니다. 단면 영상 검사 후 EUS를 우선 시행하고 내시경 역행 담췌관 조영술(ERCP)과 통합하면 진단과 담도 배액(황달 해결을 위한 스텐트 삽입)을 한 번의 시술로 마칠 수 있어 항암 치료 전 불필요한 시술 횟수를 줄일 수 있습니다. 또한 조영증강 기술, 탄성초음파, 인공지능(AI)과의 접목을 통해 진단 정확도가 한층 더 향상되고 있습니다. 나아가 EUS는 담도 배액술, 복강신경총 차단술(통증 완화), 위위장문합술 등 수술을 대체할 수 있는 최소 침습 치료 중재술로도 널리 활용되고 있습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "[The role of endoscopic ultrasound in the complex endoscopic management of pancreatic adenocarcinoma: the integration of EUS and ERCP.]",
+ "title_ko": "췌관선암의 복합 내시경 치료에서 내시경 초음파의 역할: EUS와 ERCP의 통합",
+ "trial": null,
+ "type": "paper"
+}

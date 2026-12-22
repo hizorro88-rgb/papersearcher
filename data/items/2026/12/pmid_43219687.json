@@ -1,0 +1,55 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is characterised by a highly complex tumour microenvironment, in which cancer cells interact extensively with stromal components, driving disease progression, therapeutic resistance and metastasis. Although multicellular human-relevant in vitro models have advanced significantly, the spatial organisation of cellular and biochemical components remains largely overlooked. Most current models emphasise cellular composition rather than architectural control, despite the critical role of spatial arrangement in regulating tumour-stroma crosstalk. This opinion article discusses emerging studies incorporating architectural control into PDAC models and argues that spatial organisation represents an important yet underexplored building block for developing novel pancreatic cancer models with the potential for improved biomimicry.",
+ "authors": [
+  "Velliou EG"
+ ],
+ "categories": [
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-22",
+ "history": [
+  {
+   "date": "2026-12-22",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43219687",
+ "importance": 0.66,
+ "key_points_ko": [
+  "췌장암 모델 개발에서 세포 구성뿐만 아니라 세포와 생화학적 요소의 공간적 배열(구조적 제어)이 종양-기질 상호작용 규명에 필수적입니다.",
+  "현재의 체외(in vitro) 췌장암 모델 대다수는 세포 구성에만 집중하고 있으며 공간적 구조 제어는 충분히 반영되지 않았습니다.",
+  "구조적 제어 기법을 도입함으로써 인체 생체 모사도가 개선된 새로운 췌장암 연구 모델을 확립할 수 있습니다."
+ ],
+ "last_updated": "2026-12-22",
+ "links": {
+  "doi": "10.1016/j.bbiosy.2026.100158",
+  "nct": [],
+  "pmcid": "PMC13889408",
+  "pmid": "43219687"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-05",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Biomater Biosyst",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43219687/"
+ },
+ "summary_ko": "췌관선암(PDAC)은 암세포가 기질 성분과 광범위하게 상호작용하여 질병 진행과 치료 저항성 및 전이를 유발하는 복잡한 종양 미세환경을 특징으로 합니다. 최근 인간 세포를 활용한 체외 다세포 모델이 발전했으나, 세포와 생화학적 구성요소의 공간적 조직화는 여전히 간과되고 있습니다. 본 논평은 종양과 기질 간 상호작용을 정밀하게 모사하기 위해 췌장암 모델에 구조적 제어를 도입한 최신 연구들을 소개합니다. 저자들은 공간적 배열의 제어가 실제 인체 조직 모사도를 높인 새로운 췌장암 모델 개발에 핵심적인 요소라고 강조합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Architectural control in human pancreatic cancer models: A necessary yet underexplored building block",
+ "title_ko": "인간 췌장암 모델의 구조적 제어: 필수적이지만 아직 충분히 탐구되지 않은 기본 요소",
+ "trial": null,
+ "type": "paper"
+}

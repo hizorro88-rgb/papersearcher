@@ -16,12 +16,46 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 522건 · 최근 30일 191건
+전체 522건 · 최근 30일 182건
 
 월별 보기: [2026-12](surgery/2026-12.md) · [2026-11](surgery/2026-11.md) · [2026-10](surgery/2026-10.md)
 
 ## 최근 30일
 
+<a id="nct-nct04858334"></a>
+#### [APOLLO: 수술 후 절제된 췌장암 및 BRCA1, BRCA2, PALB2 변이 환자에서 올라파립 대 위약을 비교하는 무작위 2상 이중맹검 연구](https://clinicaltrials.gov/study/NCT04858334)
+<small>APOLLO: A Randomized Phase II Double-Blind Study of Olaparib Versus Placebo Following Curative Intent Therapy in Patients With Resected Pancreatic Cancer and a Pathogenic BRCA1, BRCA2 or PALB2 Mutation</small>
+
+`임상시험` `2상` `신약·치료제` `치료 전반` `수술` · 2021-04-26 · ClinicalTrials.gov · National Cancer Institute (NCI) · 중요도 0.90
+
+**NCT04858334** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04858334.md)
+
+이 2상 임상시험은 수술로 췌장암을 절제했고 BRCA1, BRCA2 또는 PALB2 유전자 변이가 있는 환자들을 대상으로 수술 및 항암화학요법 완료 후 유지 치료로서 olaparib(올라파립) 투여의 효과를 평가합니다. 올라파립은 DNA 복구를 돕는 효소인 PARP를 억제하여 종양 세포의 사멸을 유도하는 표적치료제입니다. 환자들은 무작위로 배정되어 12주기 동안 올라파립 또는 위약을 복용하게 됩니다. 주요 목적은 무재발 생존기간(RFS) 개선 여부를 확인하는 것입니다.
+
+- 목표 환자 수는 총 152명입니다.
+- 중재 치료로 PARP 억제제인 olaparib(올라파립) 또는 위약(placebo)을 28일 주기로 총 12주기 동안 경구 투여합니다.
+- 주요 평가지표는 수술 후 보조항암화학요법 완료 후 올라파립 추가에 따른 무재발 생존기간(RFS) 혜택을 확인하는 것입니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT04858334) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04858334)</small>
+
+---
+<a id="nct-nct01174121"></a>
+#### [전이성 암 환자를 위한 종양 침윤 림프구를 이용한 면역요법](https://clinicaltrials.gov/study/NCT01174121)
+<small>Immunotherapy Using Tumor Infiltrating Lymphocytes for Patients With Metastatic Cancer</small>
+
+`임상시험` `2상` `신약·치료제` `치료 전반` `수술` `신경내분비종양` · 2010-08-03 · ClinicalTrials.gov · National Cancer Institute (NCI) · 중요도 0.77
+
+**NCT01174121** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT01174121.md)
+
+이 임상시험은 표준 항암 치료에 실패한 전이성 소화기암, 담도암, 유방암, 난소암 등 환자들을 대상으로 자가 종양 침윤 림프구(TIL) 세포치료제와 pembrolizumab(펨브롤리주맙) 병용 투여의 안전성과 종양 축소 효과를 평가하는 2상 연구입니다. 환자로부터 채취한 종양에서 백혈구를 분리 및 증식시킨 뒤, 림프구 제거 화학요법과 고용량 aldesleukin(알데스류킨) 및 면역관문억제제와 함께 다시 주입합니다. 목표 인원은 최대 332명이며, 객관적 반응률 확인을 목표로 진행됩니다.
+
+- 대상 질환에는 전이성 췌장암(Metastatic Pancreatic Cancer)을 포함한 소화기암, 간담도암 등이 포함됩니다.
+- 중재 방법은 자가 종양 침윤 림프구(Young TIL), pembrolizumab(펨브롤리주맙), cyclophosphamide(시클로포스파미드), fludarabine(플루다라빈), aldesleukin(알데스류킨)의 병용입니다.
+- 목표 등록 환자 수는 최대 332명입니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT01174121) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT01174121)</small>
+
+---
 <a id="pmid-43210384"></a>
 #### [췌관선암에서 수술 전 절제연 상태 예측: 다중 모달 통합 머신러닝 접근법](https://pubmed.ncbi.nlm.nih.gov/43210384/)
 <small>Preoperative resection margin status prediction in pancreatic ductal adenocarcinoma: a multi-modal integrative machine learning approach</small>
@@ -83,21 +117,6 @@ search:
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43217418/) · [DOI](https://doi.org/10.1016/j.sopen.2026.11.006) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13888132/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43217418)</small>
 
 ---
-<a id="pmid-43217338"></a>
-#### [장폐색의 드문 원인: 개복 췌십이지장절제술 2년 후 발생한 췌장선암의 단독 원격 결장 재발 증례](https://pubmed.ncbi.nlm.nih.gov/43217338/)
-<small>A Rare Cause of Intestinal Obstruction: An Isolated Distant Colonic Recurrence of Pancreatic Adenocarcinoma After 2 Years of Open Pancreatoduodenectomy</small>
-
-`논문` `증례` `수술` `치료 전반` `지지요법·삶의질` · 2026-12-19 · PubMed · Case Rep Surg · 중요도 0.64
-
-췌장선암(PDAC)으로 췌십이지장절제술(Whipple's operation)을 받고 보조 gemcitabine(젬시타빈) 항암치료를 진행했던 67세 여성의 증례 보고입니다. 환자는 수술 후 약 2~3년 뒤 대장 폐색 증상으로 내원하였으며, 검사 결과 직장구불결장을 막고 있는 종양이 확인되었습니다. 하트만 수술(Hartmann's operation)을 시행한 후 조직검사를 진행한 결과, 췌장암의 대장 전이로 최종 진단되었습니다. 연구진은 선별된 환자에서 단독 원격 재발 병변의 절제 수술이 증상을 완화하고 생존에 긍정적인 영향을 줄 수 있음을 시사했습니다.
-
-- 근치적 절제술(R0)을 받은 췌장암 환자에서 수술 후 약 2~3년 만에 단독 대장 전이로 인한 대장 폐색이 발생했습니다.
-- 면역조직화학검사에서 CK7 양성, CK20 음성, SMAD4 소실 소견을 보여 췌장암 전이로 확진되었습니다.
-- 선별된 고립성 전이 환자에서 전이 병변 절제술이 증상 완화 및 생존 확보를 위해 고려될 수 있음을 보여주었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43217338/) · [DOI](https://doi.org/10.1155/cris/6631398) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13887100/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43217338)</small>
-
----
 <a id="pmid-43214019"></a>
 #### [당분해성 GARP+ 섬유아세포 표적을 통한 췌관선암의 B세포-Th2 상호작용 매개 섬유화 완화](https://pubmed.ncbi.nlm.nih.gov/43214019/)
 <small>Targeting Glycolytic GARP+ Fibroblasts Alleviates B Cell-Th2 Crosstalk-Driven Fibrosis in Pancreatic Ductal Adenocarcinoma</small>
@@ -113,21 +132,19 @@ search:
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43214019/) · [DOI](https://doi.org/10.34133/cancomm.0077) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13882104/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43214019)</small>
 
 ---
-<a id="nct-nct04858334"></a>
-#### [APOLLO: BRCA1, BRCA2 또는 PALB2 변이가 있는 절제된 췌장암 환자에서 완치 목적 치료 후 올라파립 대 위약을 비교하는 무작위 배정 2상 임상시험](https://clinicaltrials.gov/study/NCT04858334)
-<small>APOLLO: A Randomized Phase II Double-Blind Study of Olaparib Versus Placebo Following Curative Intent Therapy in Patients With Resected Pancreatic Cancer and a Pathogenic BRCA1, BRCA2 or PALB2 Mutation</small>
+<a id="pmid-43217338"></a>
+#### [장폐색의 드문 원인: 개복 췌십이지장절제술 2년 후 발생한 췌장선암의 단독 원격 결장 재발 증례](https://pubmed.ncbi.nlm.nih.gov/43217338/)
+<small>A Rare Cause of Intestinal Obstruction: An Isolated Distant Colonic Recurrence of Pancreatic Adenocarcinoma After 2 Years of Open Pancreatoduodenectomy</small>
 
-`임상시험` `2상` `신약·치료제` `치료 전반` `수술` · 2021-04-26 · ClinicalTrials.gov · National Cancer Institute (NCI) · 중요도 0.90
+`논문` `증례` `수술` `치료 전반` `지지요법·삶의질` · 2026-12-19 · PubMed · Case Rep Surg · 중요도 0.64
 
-**NCT04858334** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04858334.md)
+췌장선암(PDAC)으로 췌십이지장절제술(Whipple's operation)을 받고 보조 gemcitabine(젬시타빈) 항암치료를 진행했던 67세 여성의 증례 보고입니다. 환자는 수술 후 약 2~3년 뒤 대장 폐색 증상으로 내원하였으며, 검사 결과 직장구불결장을 막고 있는 종양이 확인되었습니다. 하트만 수술(Hartmann's operation)을 시행한 후 조직검사를 진행한 결과, 췌장암의 대장 전이로 최종 진단되었습니다. 연구진은 선별된 환자에서 단독 원격 재발 병변의 절제 수술이 증상을 완화하고 생존에 긍정적인 영향을 줄 수 있음을 시사했습니다.
 
-이 2상 임상시험은 BRCA1, BRCA2 또는 PALB2 유전자 변이를 가진 췌장암 환자를 대상으로 완치 목적의 절제 수술과 항암치료를 마친 후 올라파립(olaparib) 유지요법의 무재발 생존기간(RFS) 개선 효과를 평가합니다. 대상 환자는 28일 주기로 하루 두 번 올라파립 또는 위약을 최대 12주기 동안 복용하게 됩니다. 올라파립은 손상된 DNA 복구를 막아 암세포 사멸을 유도하는 PARP 억제제 계열의 표적치료제입니다. 본 연구는 총 152명의 환자를 목표로 진행됩니다.
+- 근치적 절제술(R0)을 받은 췌장암 환자에서 수술 후 약 2~3년 만에 단독 대장 전이로 인한 대장 폐색이 발생했습니다.
+- 면역조직화학검사에서 CK7 양성, CK20 음성, SMAD4 소실 소견을 보여 췌장암 전이로 확진되었습니다.
+- 선별된 고립성 전이 환자에서 전이 병변 절제술이 증상 완화 및 생존 확보를 위해 고려될 수 있음을 보여주었습니다.
 
-- 절제 수술 및 최소 3개월(12주) 이상의 수술 전후 항암화학요법을 완료한 BRCA1, BRCA2 또는 PALB2 변이 췌장암 환자 152명을 대상으로 합니다.
-- 1차 평가변수는 올라파립 유지요법 투여군과 위약 투여군 간의 무재발 생존기간(RFS) 비교입니다.
-- 참가자는 28일 주기로 올라파립 또는 위약을 하루 두 번 12주기(약 1년) 동안 복용합니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT04858334) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04858334)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43217338/) · [DOI](https://doi.org/10.1155/cris/6631398) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13887100/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43217338)</small>
 
 ---
 <a id="nct-nct06094140"></a>
@@ -308,23 +325,6 @@ search:
 - 초록에 명시되지 않음 등 구체적인 생존율이나 유효성 수치는 아직 초록에 명시되지 않았습니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07132541) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07132541)</small>
-
----
-<a id="nct-nct01174121"></a>
-#### [전이성 암 환자를 위한 종양 침윤 림프구(TIL)를 이용한 면역요법](https://clinicaltrials.gov/study/NCT01174121)
-<small>Immunotherapy Using Tumor Infiltrating Lymphocytes for Patients With Metastatic Cancer</small>
-
-`임상시험` `2상` `신약·치료제` `치료 전반` `수술` `신경내분비종양` · 2010-08-03 · ClinicalTrials.gov · National Cancer Institute (NCI) · 중요도 0.77
-
-**NCT01174121** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT01174121.md)
-
-본 임상시험은 표준 항암 치료에 실패한 전이성 암(췌장암 포함 소화기암 등) 환자들을 대상으로 자가 종양 침윤 림프구(TIL, Tumor Infiltrating Lymphocytes) 세포 치료제와 림프구 고갈 전처치, 고용량 aldesleukin, 그리고 pembrolizumab(펨브롤리주맙) 병용요법의 안전성과 종양 축소 효과를 평가하는 2상 임상시험입니다. 환자의 종양 조직에서 분리하여 배양한 TIL 세포를 림프구 고갈 항암화학요법(cyclophosphamide, fludarabine) 후에 주입하고 면역관문억제제를 병행합니다. 초기 그룹에서 임상 반응을 평가하여 목표 객관적 반응률 20%를 달성하기 위한 연구를 진행하고 있습니다.
-
-- 목표 인원은 최대 332명이며 췌장암을 포함한 전이성 상·하부 위장관, 간담도계 암 환자 등이 참여 대상입니다.
-- 자가 종양 침윤 림프구(TIL) 세포 주입과 함께 고용량 aldesleukin 및 pembrolizumab(키트루다)을 병용합니다.
-- 1차 목적은 비골수성 림프구 고갈 전처치와 TIL, aldesleukin, anti-PD-1 병용요법에 따른 종양 퇴축률을 확인하는 것입니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT01174121) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT01174121)</small>
 
 ---
 <a id="pmid-43193122"></a>

@@ -1,6 +1,6 @@
-<div class="ps-stats"><div class="ps-stat"><b>1,948</b><span>누적 수집<br><small>논문·소식 1,270 · 임상시험 678</small></span></div><div class="ps-stat"><b>+14</b><span>오늘 신규<br><small>갱신 5건</small></span></div><div class="ps-stat"><b>33</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
+<div class="ps-stats"><div class="ps-stat"><b>1,959</b><span>누적 수집<br><small>논문·소식 1,280 · 임상시험 679</small></span></div><div class="ps-stat"><b>+11</b><span>오늘 신규<br><small>갱신 7건</small></span></div><div class="ps-stat"><b>33</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
 
-최근 수집일: [2026-12-21](_generated/daily/2026/12/21.md)
+최근 수집일: [2026-12-22](_generated/daily/2026/12/22.md)
 
 <a id="nct-nct07491445"></a>
 #### [전이성 췌관선암 환자의 1차 치료로서 daraxonrasib 단독 및 daraxonrasib + GnP 병용요법에 대한 3상 연구](https://clinicaltrials.gov/study/NCT07491445)
@@ -51,22 +51,6 @@
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43188849/) · [DOI](https://doi.org/10.1002/cncr.70717) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43188849)</small>
 
 ---
-<a id="pmid-43180345"></a>
-#### [[68Ga]Ga-FAPI-46 PET을 이용한 췌장관선암의 전신 질환 매핑: 체계적 문헌고찰 및 메타분석](https://pubmed.ncbi.nlm.nih.gov/43180345/)
-<small>Systemic disease mapping in pancreatic ductal adenocarcinoma with [68Ga]Ga-FAPI-46 PET: A systematic review and meta-analysis</small>
-
-`논문` `메타분석` `진단·조기발견` `제약사·규제` · 2026-12-09 · PubMed · Pancreatology · 중요도 0.85
-
-췌장관선암(PDA)에서 기존 영상 검사로 발견되지 않는 전이는 수술 후 조기 재발의 주요 원인입니다. 암 연관 섬유아세포(CAF)를 표적으로 하는 [68Ga]Ga-FAPI-46 양전자 방출 단층촬영(PET)의 유용성을 평가하기 위해 체계적 문헌고찰 및 메타분석을 진행했습니다. 총 171명의 환자가 포함된 8개 연구를 분석한 결과, [68Ga]Ga-FAPI-46 PET/CT는 기존 [18F]FDG PET/CT보다 복막 및 임파선 전이를 더 뛰어나게 발견했습니다. 검사 결과로 인해 전체 환자의 28.1%에서 치료 방침이 변경되었습니다.
-
-- 췌장관선암 환자 171명이 포함된 8개 연구를 메타분석했습니다.
-- [68Ga]Ga-FAPI-46 PET의 환자 단위 민감도(sensitivity)는 97.4%, 부위 단위 민감도는 97.5%로 높게 나타났습니다.
-- 기존 [18F]FDG PET/CT와 비교했을 때 복막 및 임파선 전이 부위를 더 잘 진단했습니다.
-- 검사 결과에 따라 전체 환자의 28.1%에서 실제 치료 방침이 변경되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43180345/) · [DOI](https://doi.org/10.1016/j.pan.2026.12.004) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43180345)</small>
-
----
 <a id="pmid-43187745"></a>
 #### [진행성 고형암 및 췌장암 환자를 대상으로 한 조직인자 표적 항체-약물 접합체 MRG004A의 1a/b상 임상시험: 안전성, 약동학 및 항종양 활성](https://pubmed.ncbi.nlm.nih.gov/43187745/)
 <small>MRG004A, an antibody-drug conjugate targeting tissue factor, in advanced solid tumors and pancreatic cancer: safety, pharmacokinetics and antitumor activity of a phase Ia/b study</small>
@@ -81,5 +65,21 @@
 - 해당 2차 치료 소집단의 중앙 무진행 생존기간(PFS)은 5.8개월, 중앙 전체 생존기간(OS)은 13.2개월이었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43187745/) · [DOI](https://doi.org/10.1038/s43018-026-01281-5) · [NCT04843709](https://clinicaltrials.gov/study/NCT04843709) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43187745)</small>
+
+---
+<a id="pmid-43182142"></a>
+#### [췌장두부 췌관선암에서 지역 림프절 전이에 대한 불소데옥시글루코스 양전자방출단층촬영/컴퓨터단층촬영(FDG-PET/CT)의 진단 정확도: 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43182142/)
+<small>Diagnostic accuracy of fluorodeoxyglucose-positron emission tomography/computed tomography for regional lymph node metastases in pancreatic head ductal adenocarcinoma: A retrospective cohort study</small>
+
+`논문` `관찰연구` `진단·조기발견` `수술` `치료 전반` · 2026-12-14 · PubMed · Ann Hepatobiliary Pancreat Surg · 중요도 0.77
+
+이 연구는 췌장두부 췌관선암(HOP-PDAC) 환자를 대상으로 수술 전 시행한 불소데옥시글루코스 양전자방출단층촬영/컴퓨터단층촬영(FDG-PET/CT)의 지역 림프절 전이 진단 정확도를 평가했습니다. 조직학적 결과를 기준 삼아 143명의 환자를 대상으로 민감도, 특이도, 양성예측도, 음성예측도, 정확도를 분석했습니다. 연구 결과 수술 전 FDG-PET/CT는 지역 림프절 양성을 발견하는 데 낮은 진단 성능을 보였습니다. 따라서 수술 전 FDG-PET/CT 결과만으로 림프절 절제 범위를 결정해서는 안 됩니다.
+
+- 총 143명의 환자가 연구에 포함되었습니다.
+- FDG-PET/CT의 림프절 전이 진단 민감도는 10.20%, 특이도는 91.11%였습니다.
+- 양성예측도는 71.43%, 음성예측도는 31.78%, 전체 정확도는 35.66%였습니다.
+- 수술 전후 항암 치료 여부와 상관없이 진단 성능은 저조했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43182142/) · [DOI](https://doi.org/10.14701/ahbps.26-232) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43182142)</small>
 
 ---

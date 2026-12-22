@@ -16,7 +16,7 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 333건 · 최근 30일 133건
+전체 335건 · 최근 30일 132건
 
 월별 보기: [2026-12](supportive/2026-12.md) · [2026-11](supportive/2026-11.md) · [2026-10](supportive/2026-10.md)
 
@@ -34,7 +34,38 @@ search:
 - 췌관선암 관련 당뇨군에서 100~200 nm 크기의 입자 비율이 63.5%로 일반 제2형 당뇨군(49.2%)보다 유의하게 높았습니다(p < 0.001).
 - CD9 마커 양성률 역시 췌관선암 관련 당뇨군에서 10.7%로 대조군(7.3%)보다 유의하게 높게 측정되었습니다(p = 0.002).
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43216064/) · [DOI](https://doi.org/10.1007/s12020-026-04855-6) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43216064)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43216064/) · [DOI](https://doi.org/10.1007/s12020-026-04855-6) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13888574/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43216064)</small>
+
+---
+<a id="pmid-43217823"></a>
+#### [췌관선암의 복합 내시경 치료에서 내시경 초음파의 역할: EUS와 ERCP의 통합](https://pubmed.ncbi.nlm.nih.gov/43217823/)
+<small>[The role of endoscopic ultrasound in the complex endoscopic management of pancreatic adenocarcinoma: the integration of EUS and ERCP.]</small>
+
+`논문` `종설` `진단·조기발견` `지지요법·삶의질` `치료 전반` · 2026-11-05 · PubMed · Magy Onkol · 중요도 0.55
+
+이 논문은 췌장암의 진단과 병기 설정, 조직 검사 및 치료 중재술에서 내시경 초음파(EUS)의 핵심적인 역할을 다룬 종설입니다. 단면 영상 검사 후 EUS를 우선 시행하고 내시경 역행 담췌관 조영술(ERCP)과 통합하면 진단과 담도 배액(황달 해결을 위한 스텐트 삽입)을 한 번의 시술로 마칠 수 있어 항암 치료 전 불필요한 시술 횟수를 줄일 수 있습니다. 또한 조영증강 기술, 탄성초음파, 인공지능(AI)과의 접목을 통해 진단 정확도가 한층 더 향상되고 있습니다. 나아가 EUS는 담도 배액술, 복강신경총 차단술(통증 완화), 위위장문합술 등 수술을 대체할 수 있는 최소 침습 치료 중재술로도 널리 활용되고 있습니다.
+
+- EUS를 통한 조직 채취와 ERCP를 통한 담도 배액술을 한 번의 내시경 시술 과정으로 통합하여 항암 치료 전 시술 횟수를 크게 줄일 수 있습니다.
+- 현장 즉시 세포평가(ROSE)를 결합한 EUS 검사로 악성 여부를 확인하고 첫 ERCP 시술 시 즉시 금속 스텐트를 삽입할 수 있습니다.
+- EUS는 진단 목적 외에도 EUS 유도 담도 배액술, 복강신경총 차단술(통증 조절), 위위장문합술 등 다양한 치료적 중재술에 활용됩니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43217823/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43217823)</small>
+
+---
+<a id="pmid-43213963"></a>
+#### [췌장 고형 가유두상 종양과 동반된 항amphiphysin 및 항SOX1 이중 항체 양성 자가면역성 뇌염 증례 보고](https://pubmed.ncbi.nlm.nih.gov/43213963/)
+<small>Case Report: Autoimmune encephalitis with dual anti-amphiphysin and anti SOX1 antibodies associated with pancreatic solid pseudopapillary neoplasm</small>
+
+`논문` `증례` `기초연구` `지지요법·삶의질` `진단·조기발견` · 2026-12-04 · PubMed · Front Immunol · 중요도 0.53
+
+이 논문은 췌장 고형 가유두상 종양(SPN)과 연관된 드문 부종양성 자가면역성 뇌염 환자 1명의 임상 양상과 치료 경과를 보고했습니다. 16세 여성 환자에게서 만성 두통, 감정 조절 장애, 인지적 피로 등이 나타났으며 혈청과 뇌척수액에서 항체들이 검출되었습니다. 종양 절제술 단독으로는 증상이나 항체 양성 반응이 해결되지 않았으나, 스테로이드, 혈장교환술, 면역억제제 치료를 통해 임상적 관해와 항체 역가 감소를 보였습니다. 단일세포 및 T세포 수용체(TCR) 분석 결과 종양과 혈액 간에 공유되는 TCR 클론형이 확인되었습니다.
+
+- 16세 여성 환자에게서 췌장 고형 가유두상 종양(SPN)과 연관된 부종양성 자가면역성 뇌염이 발생했습니다.
+- 혈청에서 anti-amphiphysin 및 anti-SOX1 항체가 검출되었고, 뇌척수액에서 anti-SOX1 항체가 검출되었습니다.
+- 종양 절제술 단독으로는 증상이 호전되지 않았으나, 스테로이드, 혈장교환술, 면역억제제 등의 면역 치료를 통해 임상적 관해에 이르렀습니다.
+- 단일세포 RNA 시퀀싱 및 TCR 분석을 통해 세포독성 CD8+ T세포 내에서 종양과 혈액이 공유하는 TCR 클론형이 확인되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43213963/) · [DOI](https://doi.org/10.3389/fimmu.2026.1918817) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13881834/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43213963)</small>
 
 ---
 <a id="pmid-43214620"></a>
@@ -2048,52 +2079,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 약물 감수성 전산 분석 및 분자 도킹 분석을 통해 trametinib(트라메티닙)이 고위험군 췌관선암종의 추가 연구 후보 물질로 제시되었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43063789/) · [DOI](https://doi.org/10.1016/j.neo.2026.101406) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43063789)</small>
-
----
-<a id="pmid-43059951"></a>
-#### [국소 췌장암에서 거주 지역 결핍도와 혈중 순환 종양 DNA가 나타내는 독립적인 예후 신호](https://pubmed.ncbi.nlm.nih.gov/43059951/)
-<small>Neighborhood Deprivation and Circulating Tumor DNA Provide Distinct Prognostic Signals in Localized Pancreatic Cancer</small>
-
-`논문` `관찰연구` `지지요법·삶의질` `진단·조기발견` `치료 전반` · 2026-11-09 · PubMed · Res Sq · 중요도 0.72
-
-이 연구는 국소 췌관선암(PDAC) 환자 165명을 대상으로 거주 지역의 사회경제적 결핍도(ADI)와 혈중 KRAS 변이 순환 종양 DNA(ctDNA)가 생존기간에 미치는 영향을 분석했습니다. 분석 결과, 거주 지역 결핍도가 높은 환자는 결핍도가 낮은 환자에 비해 전체 생존기간(OS)이 유의하게 짧았습니다. 특히 거주 지역 결핍도가 높고 ctDNA가 검출된 환자의 생존기간은 9.8개월로 가장 짧았습니다. 연구진은 생물학적 종양 지표뿐만 아니라 사회경제적 요인도 국소 췌장암 환자의 독립적인 위험 인자라고 보고했습니다.
-
-- 지역 결핍 지표(ADI)가 높은 환자군은 낮은 환자군에 비해 전체 생존기간 중앙값이 유의하게 짧았습니다(26.7개월 대 30.5개월, 위험비 1.79, p=0.020).
-- 높은 결핍 지표와 혈중 ctDNA 양성이 동시에 나타난 환자군의 전체 생존기간은 9.8개월로 가장 불량했습니다(대조군 38.3개월, p=0.005).
-- 거주 지역 결핍도와 ctDNA는 서로 독립적으로 생존 기간 단축을 예측하는 예후 인자였습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43059951/) · [DOI](https://doi.org/10.21203/rs.3.rs-11395904/v1) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13778998/) · [NCT04616131](https://clinicaltrials.gov/study/NCT04616131) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43059951)</small>
-
----
-<a id="nct-nct04258813"></a>
-#### [팀 기반 암 환자 돌봄을 지원하기 위한 일차 진료 연계 네트워크](https://clinicaltrials.gov/study/NCT04258813)
-<small>Onco-primary Care Networking to Support TEAM-based Care</small>
-
-`임상시험` `기타` `지지요법·삶의질` `치료 전반` · 2020-02-06 · ClinicalTrials.gov · Duke University · 중요도 0.64
-
-**NCT04258813** · 해당 없음 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04258813.md)
-
-본 연구는 신규 진단된 특정 고형암 및 만성 심혈관 질환을 동반한 성인 환자 800명을 대상으로 일차 진료 제공자(PCP)와 암 전문의 간의 소통과 만성 질환 관리를 개선하기 위한 18개월 동안의 군집 무작위 대조 임상시험입니다. 환자와 일차 진료 제공자에게 정보 제공 전략(iGuide) 및 맞춤형 전략을 적용하여 치료 효과를 평가합니다. 주요 평가 변수는 혜택 및 정보 세트(HEDIS) 품질 지표, 복약 순응도, 그리고 환자-의료진 소통입니다. 초록에 췌장암에 대한 구체적인 임상시험 결과는 명시되지 않았습니다.
-
-- 목표 인원은 800명이며, 18개월 동안 군집 무작위 대조 임상시험으로 진행됩니다.
-- 일차 진료 제공자와 암 치료 팀 간의 협력을 강화하여 만성 질환 관리와 환자 소통 개선을 평가합니다.
-- 초록에 췌장암 환자를 대상으로 한 치료 효과나 생존기간 수치는 명시되지 않았습니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT04258813) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04258813)</small>
-
----
-<a id="pmid-43059975"></a>
-#### [보체 단백질 C1q에 의한 췌장암 골격근 소모 유발 기전 규명](https://pubmed.ncbi.nlm.nih.gov/43059975/)
-<small>Complement C1q drives skeletal muscle wasting in pancreatic cancer</small>
-
-`논문` `전임상` `기초연구` `지지요법·삶의질` `진단·조기발견` · 2026-11-09 · PubMed · Res Sq · 중요도 0.59
-
-췌장암(PDAC) 환자의 약 70%는 진단 시 근육이 감소하는 암 악액질(cancer cachexia)을 겪으며 이는 생존 기간을 단축시킵니다. 연구진은 보체 인자 1q(C1q)가 췌장암에 의한 골격근 소모와 종양 미세환경의 면역 억제를 유도하는 핵심 인자임을 발견했습니다. 췌장암 마우스 모델에서 C1qa 유전자를 결핍시키자 전신 염증과 근육 위축이 억제되고 근력과 활동성이 개선되었습니다. 또한 종양 내 혈관신생 및 면역 억제가 줄고 세포독성 T세포(CD8⁺ T cell) 침윤이 증가하여 C1q가 새로운 치료 표적이 될 가능성을 확인했습니다.
-
-- 췌관선암(PDAC) 환자의 약 70%가 진단 시 비자발적 골격근 손실을 겪으며 이는 독립적인 불량 예후 인자입니다.
-- 종양 조직 내 C1q 단백질 발현은 면역 억제 기전과 연관되어 환자의 불량한 생존율을 독립적으로 예측했습니다.
-- 마우스 모델에서 C1qa를 제거하자 근육 위축이 차단되고 악력이 개선되었으며 종양 내 CD8⁺ T세포 밀도 및 그랜자임 B(Granzyme B) 생성이 증가했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43059975/) · [DOI](https://doi.org/10.21203/rs.3.rs-11516792/v1) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13778993/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43059975)</small>
 
 ---

@@ -1,0 +1,61 @@
+{
+ "abstract": "Enhancer-driven gene regulatory networks (eGRNs) encode ordered transcription factor (TF)-enhancer-target gene (TG) cascades underlying cell state transitions. Cell-matched single-cell RNA sequencing (scRNA-seq) and single-cell assay for transposase-accessible chromatin sequencing (scATAC-seq) constrain these cascades across modalities, yet inference is hampered by sparse dropout-prone measurements, static time-agnostic edges, and kinetically unconstrained cross-modal integration. scDERI (discrete Dynamical Enhancer-driven gene Regulatory network Inference) reconstructs activating eGRNs from matched multi-omics through chained complementary evidence. Pseudotime-ordered cells are adaptively aggregated into metacells until retained elements meet a joint nonzero-observation floor across TF-expression, enhancer-derived TG-activity, and TG-expression, mitigating sparsity while preserving branch resolution and excluding, not imputing, unsupported elements. JASPAR2024 motif scanning and ChIP-Atlas priors define cell-type-specific initial networks. Three lagged discrete time-evolution equations grounded in Hill-type activation and homeostatic negative feedback couple the layers, fitted per branch by a hybrid genetic algorithm and gradient ascent before branch integration. Final TF-enhancer-TG triples pass a multifeature-adjusted inverse-quantile filter with connectivity rescue. Of seven competing methods, three yielded evaluable edge-level output (STREAM, scGLUE on all datasets; Pando on bone marrow). scDERI ranked first at both eGRN edge layers (TF-enhancer precision, enhancer-TG F1) on every dataset, yielding compact high-specificity networks with competitive TF coverage and recall tunable by threshold relaxation alone. In a pancreatic ductal adenocarcinoma (PDAC) cell line, with candidates anchored to The Cancer Genome Atlas (TCGA)-pancreatic adenocarcinoma (PAAD) adverse-prognosis associations, scDERI delineated disease-relevance-tiered regulons and shared-enhancer hubs CCND1, MYC, STAT1, converting enrichment into rank-ordered experimentally testable cis-regulatory hypotheses. scDERI offers an interpretable, transferable route to directed enhancer-resolved networks from matched multi-omics.",
+ "authors": [
+  "Huang T",
+  "Mi Z",
+  "Yin Z",
+  "He Q",
+  "Wei H",
+  "Guo B",
+  "Zheng Z"
+ ],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-22",
+ "history": [
+  {
+   "date": "2026-12-22",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43222541",
+ "importance": 0.4,
+ "key_points_ko": [
+  "scDERI는 7가지 경쟁 방법론과의 비교에서 모든 데이터셋의 TF-인핸서 정밀도(precision)와 인핸서-TG F1 스코어에서 1위를 차지했습니다.",
+  "췌장암(PDAC) 세포주에서 TCGA-PAAD 예후 연관성과 연계하여 CCND1, MYC, STAT1 등의 공유 인핸서 허브를 규명했습니다.",
+  "초록에 명시되지 않음: 환자 대상 임상시험 수치나 생존기간 데이터는 초록에 명시되지 않음."
+ ],
+ "last_updated": "2026-12-22",
+ "links": {
+  "doi": "10.1093/bib/bbag701",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43222541"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-02",
+ "relevance": 0.3,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Brief Bioinform",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43222541/"
+ },
+ "summary_ko": "연구진은 단일세포 RNA 시퀀싱(scRNA-seq)과 단일세포 염색질 접근성 시퀀싱(scATAC-seq) 데이터를 결합하여 활성화 인핸서 구동형 유전자 조절 네트워크(eGRN)를 재구성하는 scDERI 모델을 개발했습니다. 이 모델은 유사시간(pseudotime) 순으로 정렬된 세포를 메타세포(metacell)로 병합하고, 이산 동적 시간 진화 방정식을 적용하여 다중오믹스 계층을 결합합니다. 췌장암(췌관선암, PDAC) 세포주 분석에서 scDERI는 CCND1, MYC, STAT1 등의 공유 인핸서 허브와 질병 연관성을 규명했습니다. 이 방법론은 일치된 다중오믹스 데이터로부터 방향성이 있는 인핸서 해상도의 네트워크를 해석 가능하고 전이 가능한 방식으로 제공합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "A discrete dynamical model for activating enhancer-driven gene regulatory network inference from single-cell matched multi-omics data",
+ "title_ko": "단일세포 일치형 다중오믹스 데이터를 이용한 활성화 인핸서 구동형 유전자 조절 네트워크 추론을 위한 이산 동적 모델",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,55 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma remains a paradigmatic failure of late diagnosis: conventional imaging is optimised for established structural abnormalities rather than tissue states that precede a visible mass. We propose a five-component preventive imaging ecosystem that separates current practice from preliminary evidence and future hypotheses, trying to outline the perspective of pancreatic cancer imaging in the next decades. Clinical, genetic, and molecular information would first enrich pre-test probability. Standardised magnetic resonance imaging (MRI) and MR cholangiopancreatography would provide the non-ionising longitudinal backbone, with quantitative diffusion, relaxation, perfusion, fat, and stiffness measurements acquired where feasible. Computed-tomography (CT) radiomics, photon-counting CT, molecular imaging, and endoscopic ultrasonography would remain parallel, selective inputs rather than sequential layers. Longitudinal models would integrate patient-, organ-, regional-, and temporal-level evidence to trigger risk-adapted confirmation. Intraductal papillary mucinous neoplasm surveillance, genetically or familial high-risk cohorts, and surveillance after pancreatic cancer resection are feasible prospective test beds. Translation requires reproducible acquisition, retained metadata, biological reference standards, calibrated thresholds, patient co-design, health-economic evaluation, and trials showing clinical benefit rather than more alerts. Imaging-guided interception remains hypothetical and is not a current clinical recommendation. KEY POINTS: Question How could radiology progress from detecting established pancreatic cancer to stratifying, localising, and guiding the investigation of biologically high-risk preclinical disease? Findings A five-component framework links risk enrichment, parallel quantitative imaging inputs, longitudinal integration, adaptive surveillance, and selectively escalated confirmation or interception. Relevance statement MRI-based surveillance cohorts can test this framework now, whereas quantitative biomarkers and imaging-guided interception require prospective validation before clinical adoption.",
+ "authors": [
+  "Colarieti A",
+  "Maccioni F",
+  "Carriero A",
+  "Morana G"
+ ],
+ "categories": [
+  "diagnosis",
+  "industry"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-22",
+ "history": [
+  {
+   "date": "2026-12-22",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43222161",
+ "importance": 0.72,
+ "key_points_ko": [],
+ "last_updated": "2026-12-22",
+ "links": {
+  "doi": "10.1186/s41747-026-00886-w",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43222161"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-21",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Eur Radiol Exp",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43222161/"
+ },
+ "summary_ko": "Pancreatic ductal adenocarcinoma remains a paradigmatic failure of late diagnosis: conventional imaging is optimised for established structural abnormalities rather than tissue states that precede a visible mass. We propose a five-component preventive imaging ecosystem that separates current practice from preliminary evidence and future hypotheses, trying to outline the perspective of pancreatic cancer imaging in the next decades.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Imaging pancreatic cancer in 2050: from detection to risk stratification and interception",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

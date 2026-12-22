@@ -16,7 +16,7 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 731건 · 최근 30일 307건
+전체 737건 · 최근 30일 297건
 
 월별 보기: [2026-12](basic/2026-12.md) · [2026-11](basic/2026-11.md) · [2026-10](basic/2026-10.md)
 
@@ -34,7 +34,83 @@ search:
 - 췌관선암 관련 당뇨군에서 100~200 nm 크기의 입자 비율이 63.5%로 일반 제2형 당뇨군(49.2%)보다 유의하게 높았습니다(p < 0.001).
 - CD9 마커 양성률 역시 췌관선암 관련 당뇨군에서 10.7%로 대조군(7.3%)보다 유의하게 높게 측정되었습니다(p = 0.002).
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43216064/) · [DOI](https://doi.org/10.1007/s12020-026-04855-6) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43216064)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43216064/) · [DOI](https://doi.org/10.1007/s12020-026-04855-6) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13888574/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43216064)</small>
+
+---
+<a id="pmid-43219687"></a>
+#### [인간 췌장암 모델의 구조적 제어: 필수적이지만 아직 충분히 탐구되지 않은 기본 요소](https://pubmed.ncbi.nlm.nih.gov/43219687/)
+<small>Architectural control in human pancreatic cancer models: A necessary yet underexplored building block</small>
+
+`논문` `종설` `기초연구` · 2026-12-05 · PubMed · Biomater Biosyst · 중요도 0.66
+
+췌관선암(PDAC)은 암세포가 기질 성분과 광범위하게 상호작용하여 질병 진행과 치료 저항성 및 전이를 유발하는 복잡한 종양 미세환경을 특징으로 합니다. 최근 인간 세포를 활용한 체외 다세포 모델이 발전했으나, 세포와 생화학적 구성요소의 공간적 조직화는 여전히 간과되고 있습니다. 본 논평은 종양과 기질 간 상호작용을 정밀하게 모사하기 위해 췌장암 모델에 구조적 제어를 도입한 최신 연구들을 소개합니다. 저자들은 공간적 배열의 제어가 실제 인체 조직 모사도를 높인 새로운 췌장암 모델 개발에 핵심적인 요소라고 강조합니다.
+
+- 췌장암 모델 개발에서 세포 구성뿐만 아니라 세포와 생화학적 요소의 공간적 배열(구조적 제어)이 종양-기질 상호작용 규명에 필수적입니다.
+- 현재의 체외(in vitro) 췌장암 모델 대다수는 세포 구성에만 집중하고 있으며 공간적 구조 제어는 충분히 반영되지 않았습니다.
+- 구조적 제어 기법을 도입함으로써 인체 생체 모사도가 개선된 새로운 췌장암 연구 모델을 확립할 수 있습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43219687/) · [DOI](https://doi.org/10.1016/j.bbiosy.2026.100158) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13889408/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43219687)</small>
+
+---
+<a id="pmid-43219295"></a>
+#### [철회: "E2F7 조절을 통해 췌관선암의 이동 및 침습을 억제하는 MiR-10b"](https://pubmed.ncbi.nlm.nih.gov/43219295/)
+<small>RETRACTION: &quot;MiR-10b inhibits migration and invasion of pancreatic ductal adenocarcinoma via regulating E2F7&quot;</small>
+
+`논문` `기타` `기초연구` `치료 전반` · 2026-12-21 · PubMed · J Clin Lab Anal · 중요도 0.62
+
+본 문건은 2020년 6월 26일 발표된 췌관선암 관련 기초 연구 논문의 공식 철회 공지입니다. 출판사 조사 결과, 논문 내 세포 실험 이미지에서 부적절한 중복 사용이 확인되었습니다. 이에 따라 해당 논문의 데이터와 결론을 신뢰할 수 없다고 판단되어 편집장과 출판사의 합의 하에 논문이 철회되었습니다. 저자들에게 철회 결정이 통보되었으나 답변을 받지 못했습니다.
+
+- 출판사 조사에서 여러 이미지의 부적절한 중복 사용이 확인되었습니다.
+- 조사 결과에 따라 해당 논문의 실험 데이터와 결론은 신뢰할 수 없는 것으로 판정되었습니다.
+- 학술지 편집장 및 출판사의 합의로 해당 논문의 게재 철회가 결정되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43219295/) · [DOI](https://doi.org/10.1002/jcla.70413) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43219295)</small>
+
+---
+<a id="pmid-43213963"></a>
+#### [췌장 고형 가유두상 종양과 동반된 항amphiphysin 및 항SOX1 이중 항체 양성 자가면역성 뇌염 증례 보고](https://pubmed.ncbi.nlm.nih.gov/43213963/)
+<small>Case Report: Autoimmune encephalitis with dual anti-amphiphysin and anti SOX1 antibodies associated with pancreatic solid pseudopapillary neoplasm</small>
+
+`논문` `증례` `기초연구` `지지요법·삶의질` `진단·조기발견` · 2026-12-04 · PubMed · Front Immunol · 중요도 0.53
+
+이 논문은 췌장 고형 가유두상 종양(SPN)과 연관된 드문 부종양성 자가면역성 뇌염 환자 1명의 임상 양상과 치료 경과를 보고했습니다. 16세 여성 환자에게서 만성 두통, 감정 조절 장애, 인지적 피로 등이 나타났으며 혈청과 뇌척수액에서 항체들이 검출되었습니다. 종양 절제술 단독으로는 증상이나 항체 양성 반응이 해결되지 않았으나, 스테로이드, 혈장교환술, 면역억제제 치료를 통해 임상적 관해와 항체 역가 감소를 보였습니다. 단일세포 및 T세포 수용체(TCR) 분석 결과 종양과 혈액 간에 공유되는 TCR 클론형이 확인되었습니다.
+
+- 16세 여성 환자에게서 췌장 고형 가유두상 종양(SPN)과 연관된 부종양성 자가면역성 뇌염이 발생했습니다.
+- 혈청에서 anti-amphiphysin 및 anti-SOX1 항체가 검출되었고, 뇌척수액에서 anti-SOX1 항체가 검출되었습니다.
+- 종양 절제술 단독으로는 증상이 호전되지 않았으나, 스테로이드, 혈장교환술, 면역억제제 등의 면역 치료를 통해 임상적 관해에 이르렀습니다.
+- 단일세포 RNA 시퀀싱 및 TCR 분석을 통해 세포독성 CD8+ T세포 내에서 종양과 혈액이 공유하는 TCR 클론형이 확인되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43213963/) · [DOI](https://doi.org/10.3389/fimmu.2026.1918817) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13881834/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43213963)</small>
+
+---
+<a id="doi-10.21203-rs.3.rs-12000282-v1"></a>
+#### [다층적 분석을 통한 췌장암 내 감마델타 T세포 인식 표적으로서 뷰티로필린 대비 DNAM-1 리간드 및 메발로네이트 효소의 우선순위 규명](https://europepmc.org/article/PPR/PPR1398503)
+<small>Convergent multi-layer evidence prioritises DNAM-1 ligands and mevalonate enzymes over butyrophilins as γδ T-cell recognition targets in pancreatic cancer</small>
+
+`프리프린트` `전임상` `기초연구` `신약·치료제` · 2026-12-20 · Europe PMC (preprint) · Research Square · 중요도 0.52
+
+이 연구는 췌관선암에서 감마델타(γδ) T세포 치료를 위해 종양 세포가 실제로 발현하는 인식 표적이 무엇인지 규명하고자 진행되었습니다. 연구진은 대규모 유전체 및 단백질체 데이터를 종합적으로 분석하여 감마델타 T세포 표적 후보들을 평가했습니다. 분석 결과, DNAM-1 리간드(PVR, NECTIN2)와 메발로네이트 경로 효소(FDPS, MVD)가 종양 조직 및 악성 세포에서 일관되게 높은 발현을 보였습니다. 반면 기존에 주목받던 뷰티로필린(butyrophilin) 계열은 단백질 수준에서 유의미한 차이를 보이지 않아, 전임상 감마델타 T세포 치료제 개발 시 우선적으로 고려해야 할 표적이 제시되었습니다.
+
+- DNAM-1 리간드인 PVR, NECTIN2와 메발로네이트 경로 효소 FDPS, MVD는 mRNA, 단백질, 단일세포 전사체 전 영역에서 정상 대비 췌장암 세포에 일관되게 과발현되어 있었습니다.
+- 기존 후보였던 뷰티로필린(BTN3A1, BTN3A3, BTN2A1)은 mRNA 수준에서만 증가가 관찰되었고, 단백질 수준에서는 인접 정상 조직과 차이가 없었습니다.
+- NKG2D 리간드는 단백체 데이터에서 정량되지 않았으며, 기준 조직에 따라 예상 환자 커버리지는 큰 차이를 보였습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1398503) · [DOI](https://doi.org/10.21203/rs.3.rs-12000282/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-12000282/v1)</small>
+
+---
+<a id="pmid-43222541"></a>
+#### [단일세포 일치형 다중오믹스 데이터를 이용한 활성화 인핸서 구동형 유전자 조절 네트워크 추론을 위한 이산 동적 모델](https://pubmed.ncbi.nlm.nih.gov/43222541/)
+<small>A discrete dynamical model for activating enhancer-driven gene regulatory network inference from single-cell matched multi-omics data</small>
+
+`논문` `전임상` `기초연구` `치료 전반` · 2026-11-02 · PubMed · Brief Bioinform · 중요도 0.40
+
+연구진은 단일세포 RNA 시퀀싱(scRNA-seq)과 단일세포 염색질 접근성 시퀀싱(scATAC-seq) 데이터를 결합하여 활성화 인핸서 구동형 유전자 조절 네트워크(eGRN)를 재구성하는 scDERI 모델을 개발했습니다. 이 모델은 유사시간(pseudotime) 순으로 정렬된 세포를 메타세포(metacell)로 병합하고, 이산 동적 시간 진화 방정식을 적용하여 다중오믹스 계층을 결합합니다. 췌장암(췌관선암, PDAC) 세포주 분석에서 scDERI는 CCND1, MYC, STAT1 등의 공유 인핸서 허브와 질병 연관성을 규명했습니다. 이 방법론은 일치된 다중오믹스 데이터로부터 방향성이 있는 인핸서 해상도의 네트워크를 해석 가능하고 전이 가능한 방식으로 제공합니다.
+
+- scDERI는 7가지 경쟁 방법론과의 비교에서 모든 데이터셋의 TF-인핸서 정밀도(precision)와 인핸서-TG F1 스코어에서 1위를 차지했습니다.
+- 췌장암(PDAC) 세포주에서 TCGA-PAAD 예후 연관성과 연계하여 CCND1, MYC, STAT1 등의 공유 인핸서 허브를 규명했습니다.
+- 초록에 명시되지 않음: 환자 대상 임상시험 수치나 생존기간 데이터는 초록에 명시되지 않음.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43222541/) · [DOI](https://doi.org/10.1093/bib/bbag701) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43222541)</small>
 
 ---
 <a id="pmid-43217511"></a>
@@ -95,6 +171,21 @@ search:
 - IL-4-c-Myc-당분해 축을 억제했을 때 GARP+ 섬유아세포 분화 및 섬유화가 줄어들고 종양 성장이 억제되었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43214019/) · [DOI](https://doi.org/10.34133/cancomm.0077) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13882104/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43214019)</small>
+
+---
+<a id="pmid-43216704"></a>
+#### [ELOB(TCEB2)는 췌장관선암의 공격적 표현형을 촉진하며 SPP1 반응성 수용체 신호전달에 의해 조절됩니다](https://pubmed.ncbi.nlm.nih.gov/43216704/)
+<small>ELOB (TCEB2) promotes aggressive phenotypes in pancreatic ductal adenocarcinoma and is regulated by SPP1-responsive receptor signaling</small>
+
+`논문` `전임상` `기초연구` `신약·치료제` `치료 전반` · 2026-12-19 · PubMed · Cell Signal · 중요도 0.60
+
+본 연구는 췌장관선암(PDAC)의 간 전이 미세환경에서 elongin B(ELOB)의 역할을 규명하기 위해 단일세포 및 공간 전사체 분석, 임상 조직 분석 등을 수행했습니다. 분석 결과, ELOB 단백질의 과발현과 상피 상태 시그니처는 더 짧은 전체 생존기간(OS)과 연관되었습니다. 세포 실험에서 ELOB 억제는 세포 성장과 이동을 저해하고 젬시타빈(gemcitabine) IC₅₀를 낮췄으며, 마우스 실험에서 간 종양 성장을 줄였습니다. 연구진은 ELOB가 대식세포 관련 SPP1 신호전달의 후보 효과자임을 확인했습니다.
+
+- ELOB 단백질 상승과 상피 상태 시그니처는 각각 조정된 위험비(HR) 1.57(95% CI, 1.11-2.23) 및 1.54(95% CI, 1.08-2.20)로 더 짧은 전체 생존기간과 연관되었습니다.
+- 배양 세포에서 ELOB 억제는 젬시타빈 IC₅₀ 감소와 연관되었습니다.
+- 젬시타빈을 투여한 마우스 모델에서 ELOB 억제는 간 종양 성장을 감소시켰습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43216704/) · [DOI](https://doi.org/10.1016/j.cellsig.2026.113083) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43216704)</small>
 
 ---
 <a id="pmid-43214511"></a>
@@ -2197,98 +2288,5 @@ Molecules 저널은 XYL-1과 olaparib(올라파립)의 췌장암 성장 억제 �
 - 발레르산 농도와 재발 간의 연관성은 남성 환자에서 더 강하게 관찰되었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43130882/) · [DOI](https://doi.org/10.1245/s10434-026-20889-6) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43130882)</small>
-
----
-<a id="pmid-43132628"></a>
-#### [가족성 췌장암 가계에서의 췌장 외 악성종양: 전국 등록 데이터를 통한 계통별 양상](https://pubmed.ncbi.nlm.nih.gov/43132628/)
-<small>Extrapancreatic malignancies in familial pancreatic cancer families: lineage-specific patterns from a national registry</small>
-
-`논문` `관찰연구` `기초연구` `치료 전반` · 2026-12-03 · PubMed · Pancreatology · 중요도 0.77
-
-이 연구는 가족성 췌장암(familial pancreatic cancer, PC) 환자 1350명의 가계 데이터를 분석하여 췌장 외 악성종양(extrapancreatic malignancies, EMs)의 스펙트럼과 계통별 분포를 조사했습니다. 전체 환자의 51.3%의 가계에서 최소 한 가지 이상의 췌장 외 암이 발생했으며, 유방암, 대장암, 폐암, 전립선암이 가장 흔했습니다. 유방암은 부계와 모계에서 대칭적으로 나타났고, 자궁-난소암 및 혈액암은 모계 우세를, 폐암은 부계 우세를 보였습니다. 또한 대장암, 자궁-난소암, 혈액암 등은 일반 인구 기준보다 조기 발병 비율이 더 높았습니다.
-
-- 가족성 췌장암 환자 가계의 51.3%에서 최소 한 가지 이상의 췌장 외 악성종양이 확인되었습니다.
-- 가장 흔한 췌장 외 암은 유방암(23.3%), 대장암(14.2%), 폐암(11.5%), 전립선암(9.4%)이었습니다.
-- 유방암은 모계(7.1%)와 부계(6.3%)에서 대칭적인 양상을 보였습니다.
-- 대장암(+7.5 pp), 자궁-난소암(+6.2 pp), 혈액암(+6.7 pp)은 일반 인구 기준보다 조기 발병(<50세) 비율이 높았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43132628/) · [DOI](https://doi.org/10.1016/j.pan.2026.11.008) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43132628)</small>
-
----
-<a id="pmid-43126677"></a>
-#### [췌장암과 비코드 RNA: 후성유전학적 및 약물유전학적 영향에 대한 통찰](https://pubmed.ncbi.nlm.nih.gov/43126677/)
-<small>Pancreatic Cancer and Non-Coding RNAs: Insights Into Epigenetic and Pharmacogenetic Implications</small>
-
-`논문` `종설` `기초연구` `치료 전반` `진단·조기발견` `신약·치료제` · 2026-12-01 · PubMed · Cancer Rep (Hoboken) · 중요도 0.72
-
-이 논문은 췌장암(pancreatic cancer) 생물학 및 치료 반응에서 비코드 RNA(ncRNA)의 역할에 관한 최신 문헌을 검토한 리뷰 논문입니다. 마이크로RNA(miRNAs), 긴 비코드 RNA(lncRNAs), 원형 RNA(circRNAs) 등이 종양 진행, 전이, 그리고 gemcitabine(젬시타빈) 등의 약물 저항성에 관여함을 요약합니다. 또한, 유전적 변이가 치료 결과에 미치는 영향과 후성유전학적 조절의 관계를 다룹니다. 초록에 따르면 대부분의 근거는 전임상 연구이거나 제한된 임상 코호트에서 도출되었습니다.
-
-- miRNA, lncRNA, circRNA, piRNA 등의 비코드 RNA(ncRNAs)는 췌장암의 종양 진행, 전이, 약물 저항성을 조절합니다.
-- miR-221/222는 PTEN 연관 생존 신호전달 조절을 통해 gemcitabine 저항성과 연관되어 있습니다.
-- 국소진행성 췌장암 환자의 관찰 연구에서 gemcitabine 대사 및 수송 유전자의 유전적 변이가 치료 반응 및 중증 호중구감소증과 연관을 보였습니다.
-- 대부분의 증거는 전임상 단계이거나 제한된 임상 코호트에서 유래하여 표준 치료에 도입하기 전 추가 검증이 필요합니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43126677/) · [DOI](https://doi.org/10.1002/cnr2.70787) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13830015/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43126677)</small>
-
----
-<a id="pmid-43131086"></a>
-#### [CA19-9의 E-세렉틴 매개 내피세포 부착을 통한 췌장암 모델에서의 간 전이 촉진 작용](https://pubmed.ncbi.nlm.nih.gov/43131086/)
-<small>CA19-9 promotes liver metastasis in pancreatic cancer models through E-selectin-mediated endothelial adhesion</small>
-
-`논문` `전임상` `기초연구` `신약·치료제` `진단·조기발견` `치료 전반` · 2026-12-10 · PubMed · J Clin Invest · 중요도 0.64
-
-본 연구는 췌관선암(PDAC)의 주요 혈액 종양표지자인 CA19-9가 췌장암의 간 전이를 직접적으로 촉진하는 원인을 분석했습니다. 마우스 모델 실험 결과, CA19-9는 E-세렉틴(E-selectin)과의 상호작용을 통해 혈관 내피세포 부착을 증대시키고 간 전이 세포의 착상과 증식을 촉진했습니다. 또한 CA19-9 중화 항체 치료 시 전이 후 간 전이 부담이 유의하게 감소하는 것을 확인했습니다. 연구진은 CA19-9가 단순한 바이오마커를 넘어 췌장암 전이의 기능적 매개체이자 치료 타깃이 될 수 있음을 제시했습니다.
-
-- CA19-9 발현은 E-세렉틴(E-selectin) 매개 내피세포 부착을 촉진하여 마우스 췌장암 모델에서 간 전이 착상 및 성장을 유의하게 증가시켰습니다.
-- CA19-9 또는 E-세렉틴 중화 항체를 투여하거나 E-세렉틴을 유전자 결손시킨 경우 암세포의 전이 착상과 간 전이 부담이 감소했습니다.
-- CA19-9는 췌장암 세포 및 간 전이 부위에서 AKT 신호 전달 경로 활성화를 유도하는 것으로 나타났습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43131086/) · [DOI](https://doi.org/10.1172/JCI207067) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43131086)</small>
-
----
-<a id="pmid-43132527"></a>
-#### [칼시트리올과 온열치료의 젬시타빈 효능 강화: 췌장암 및 유방암 전임상 다각 평가](https://pubmed.ncbi.nlm.nih.gov/43132527/)
-<small>Calcitriol and Hyperthermia Potentiate Gemcitabine Efficacy: Multifactorial Preclinical Evaluation in Pancreatic and Breast Cancer</small>
-
-`논문` `전임상` `기초연구` `신약·치료제` `치료 전반` `지지요법·삶의질` · 2026-12-01 · PubMed · Anticancer Res · 중요도 0.64
-
-본 연구는 췌장암 및 유방암 전임상 모델에서 gemcitabine(젬시타빈), calcitriol(칼시트리올), 온열치료(HT) 삼중 병용요법의 효과를 평가했습니다. 젬시타빈 내성 세포주에서 저용량 젬시타빈과 칼시트리올, 온열치료 병용 시 세포 독성 시너지 효과가 나타났습니다. 췌장암 마우스 모델 실험에서도 명백한 체중 감소 독성 없이 종양 성장을 억제하고 종양 진행 미도달 비율을 약 85%로 높였습니다.
-
-- gemcitabine(젬시타빈), calcitriol(칼시트리올), 온열치료(HT) 삼중 요법은 내성 PANC-1 췌장암 세포주에서 시너지 효과를 보였습니다.
-- 췌장암 마우스 모델에서 삼중 치료는 복부 종양 부위 수를 줄이고 종양 성장을 억제했습니다.
-- 치료 마우스에서 체중 독성 없이 미리 정의된 종양 진행 기점 미도달 비율을 약 85%까지 높였습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43132527/) · [DOI](https://doi.org/10.21873/anticanres.18482) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43132527)</small>
-
----
-<a id="pmid-43132672"></a>
-#### [췌관선암의 수송체: 대사 적응, 항암제 내성, 치료 기회](https://pubmed.ncbi.nlm.nih.gov/43132672/)
-<small>Transporters in pancreatic ductal adenocarcinoma: Metabolic adaptation, chemoresistance, and therapeutic opportunities</small>
-
-`논문` `종설` `기초연구` `치료 전반` `신약·치료제` `진단·조기발견` · 2026-11-27 · PubMed · Adv Biol Regul · 중요도 0.64
-
-본 문헌은 췌관선암(PDAC)에서 용질 운반체(SLC)와 ATP-결합 카세트(ABC) 수송체의 역할을 검토한 서사적 문헌고찰(narrative review)입니다. SLC 수송체는 영양분 흡수, 젖산 교환, 산화환원 균형 및 pH 항상성을 조절하여 종양 성장과 철사멸(ferroptosis) 저항성을 지원합니다. ABC 수송체는 약물 내성에 기여하며 내인성 지질 수송과 세포내 신호 전달을 조절합니다. 전임상 및 임상 증거를 바탕으로 대사 수송 억제, 약물 흡수 회복, 면역관문 억제제 병용 등의 전략이 논의되었습니다.
-
-- SLC 수송체는 췌관선암(PDAC)의 영양분 획득, 젖산 교환, 산화환원 균형, pH 항상성을 조절합니다.
-- ABC 수송체는 약물 내성에 기여하고 내인성 지질 수송 및 세포내 신호 전달을 조절합니다.
-- 인간 평형형 뉴클레오사이드 수송체 1(human equilibrative nucleoside transporter 1)은 보조 젬시타빈(gemcitabine) 치료 환자군에서 예측 잠재력을 보였으나 임상적 일관성이 부족합니다.
-- 수송체 억제, 대사 보상, 억제제 선택성 등의 요인으로 인해 임상 적용에는 한계가 존재합니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43132672/) · [DOI](https://doi.org/10.1016/j.jbior.2026.101196) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43132672)</small>
-
----
-<a id="pmid-43131494"></a>
-#### [췌장암 치료를 위한 새로운 FAP 표적 및 효소 활성화 일체형 프로드러그의 설계, 합성 및 PET 평가](https://pubmed.ncbi.nlm.nih.gov/43131494/)
-<small>Design, Construction and PET Evaluation of a Novel FAP-Targeted, Enzyme-Activated All-in-One Prodrug for Pancreatic Cancer</small>
-
-`논문` `전임상` `신약·치료제` `기초연구` `진단·조기발견` · 2026-12-03 · PubMed · Mol Pharm · 중요도 0.61
-
-gemcitabine(젬시타빈) 항암제의 낮은 종양 표적성과 전신 독성 한계를 극복하기 위해 암연관 섬유아세포(CAF)에 과발현되는 섬유아세포 활성화 단백질(FAP)을 표적으로 하는 일체형 프로드러그 DOTA-GG-FAPI를 개발했습니다. 방사성 동위원소 68Ga을 표지한 [68Ga]DOTA-GG-FAPI는 FAP 과발현 세포 및 췌장암 환자 유래 이종이식(PDX) 동물 모델에서 우수한 종양 집적 및 체류 시간을 나타냈습니다. 본 전임상 연구는 섬유화가 심한 췌장암의 정밀 진단과 표적 화학요법을 결합한 새로운 치료 전략 가능성을 보여줍니다.
-
-- FAP 과발현 세포(HT-1080)에서 IC50 값 10.20 nM으로 높은 표적 특이성을 확인했습니다.
-- 섬유화 수준이 높은 췌장암 환자 유래 이종이식(PDX) 모델에서 기존 대조 물질([68Ga]DOTA-FAPI-04) 대비 높은 종양 축적과 긴 체류 시간을 보였습니다.
-- 섬유화 수준이 낮은 세포 유래 이종이식(CDX) 모델에서는 대조 물질과 종양 섭취율에 현저한 차이가 없었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43131494/) · [DOI](https://doi.org/10.1021/acs.molpharmaceut.6c01110) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43131494)</small>
 
 ---

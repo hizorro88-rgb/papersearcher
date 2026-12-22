@@ -1,0 +1,59 @@
+{
+ "abstract": "<title>Abstract</title>  <p>Adoptive γδ T-cell therapy is attractive in pancreatic ductal adenocarcinoma because recognition does not require classical antigen presentation, but it is unclear which of the ligand systems that γδ T cells use is actually available on pancreatic tumours. We assembled a prespecified panel covering butyrophilins, mevalonate-pathway enzymes, NKG2D ligands and DNAM-1 ligands and tested it across three paired tumour–normal bulk cohorts, a TCGA-versus-GTEx contrast, patient-paired tumour and adjacent-tissue proteomics, and two single-cell datasets in which malignant cells were identified by inferred copy-number profiles. The DNAM-1 ligands PVR and NECTIN2 and the mevalonate enzymes FDPS and MVD were the only panel members supported on every layer available to them: consistently higher messenger RNA in tumours, higher protein in paired tumour tissue, and higher expression in malignant cells than in stromal or immune cells. Butyrophilin upregulation appeared only in messenger RNA; BTN3A1, BTN3A3 and BTN2A1 protein did not differ between tumour and adjacent tissue, and butyrophilins were not enriched in malignant cells. NKG2D ligands were not quantified in the proteome. Estimated patient coverage varied widely with the reference tissue used. These observations are hypothesis-generating and define testable priorities for preclinical γδ T-cell programmes in pancreatic cancer.</p>",
+ "authors": [
+  "Zhang BB",
+  "Shen HE",
+  "Wang CW",
+  "Saito T",
+  "Hung C."
+ ],
+ "categories": [
+  "basic",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-22",
+ "history": [
+  {
+   "date": "2026-12-22",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.21203/rs.3.rs-12000282/v1",
+ "importance": 0.52,
+ "key_points_ko": [
+  "DNAM-1 리간드인 PVR, NECTIN2와 메발로네이트 경로 효소 FDPS, MVD는 mRNA, 단백질, 단일세포 전사체 전 영역에서 정상 대비 췌장암 세포에 일관되게 과발현되어 있었습니다.",
+  "기존 후보였던 뷰티로필린(BTN3A1, BTN3A3, BTN2A1)은 mRNA 수준에서만 증가가 관찰되었고, 단백질 수준에서는 인접 정상 조직과 차이가 없었습니다.",
+  "NKG2D 리간드는 단백체 데이터에서 정량되지 않았으며, 기준 조직에 따라 예상 환자 커버리지는 큰 차이를 보였습니다."
+ ],
+ "last_updated": "2026-12-22",
+ "links": {
+  "doi": "10.21203/rs.3.rs-12000282/v1",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-20",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Research Square",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1398503"
+ },
+ "summary_ko": "이 연구는 췌관선암에서 감마델타(γδ) T세포 치료를 위해 종양 세포가 실제로 발현하는 인식 표적이 무엇인지 규명하고자 진행되었습니다. 연구진은 대규모 유전체 및 단백질체 데이터를 종합적으로 분석하여 감마델타 T세포 표적 후보들을 평가했습니다. 분석 결과, DNAM-1 리간드(PVR, NECTIN2)와 메발로네이트 경로 효소(FDPS, MVD)가 종양 조직 및 악성 세포에서 일관되게 높은 발현을 보였습니다. 반면 기존에 주목받던 뷰티로필린(butyrophilin) 계열은 단백질 수준에서 유의미한 차이를 보이지 않아, 전임상 감마델타 T세포 치료제 개발 시 우선적으로 고려해야 할 표적이 제시되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Convergent multi-layer evidence prioritises DNAM-1 ligands and mevalonate enzymes over butyrophilins as γδ T-cell recognition targets in pancreatic cancer",
+ "title_ko": "다층적 분석을 통한 췌장암 내 감마델타 T세포 인식 표적으로서 뷰티로필린 대비 DNAM-1 리간드 및 메발로네이트 효소의 우선순위 규명",
+ "trial": null,
+ "type": "preprint"
+}

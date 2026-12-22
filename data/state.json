@@ -1,32 +1,6 @@
 {
  "runs": [
   {
-   "date": "2026-10-22",
-   "llm": {
-    "attempted": 47,
-    "cache_read_tokens": 1462,
-    "errors": [
-     "nct:NCT02465060: ReadTimeout: The read operation timed out",
-     "nct:NCT06958224: ReadTimeout: The read operation timed out"
-    ],
-    "failed": 2,
-    "input_tokens": 109142,
-    "model": "gemini-3.5-flash-lite",
-    "models_used": {
-     "gemini-3.5-flash-lite": 36,
-     "gemini-3.6-flash": 5,
-     "gemini-3.7-flash": 2,
-     "gemini-3.8-flash": 2
-    },
-    "output_tokens": 36570,
-    "provider": "gemini",
-    "succeeded": 45
-   },
-   "new": 10,
-   "total": 723,
-   "updated": 0
-  },
-  {
    "date": "2026-10-23",
    "llm": {
     "attempted": 65,
@@ -1666,24 +1640,51 @@
    "new": 14,
    "total": 1948,
    "updated": 0
+  },
+  {
+   "date": "2026-12-22",
+   "llm": {
+    "attempted": 18,
+    "cache_read_tokens": 0,
+    "errors": [
+     "nct:NCT08004295: ReadTimeout: The read operation timed out",
+     "pmid:43222161: ReadTimeout: The read operation timed out",
+     "pmid:43222479: ReadTimeout: The read operation timed out",
+     "pmid:43218663: ReadTimeout: The read operation timed out"
+    ],
+    "failed": 4,
+    "input_tokens": 28690,
+    "model": "gemini-3.5-flash-lite",
+    "models_used": {
+     "gemini-3.5-flash-lite": 9,
+     "gemini-3.7-flash": 1,
+     "gemini-3.8-flash": 4
+    },
+    "output_tokens": 9490,
+    "provider": "gemini",
+    "succeeded": 14
+   },
+   "new": 11,
+   "total": 1959,
+   "updated": 1
   }
  ],
  "sources": {
   "clinicaltrials": {
-   "at": "2026-12-21T00:02:13+00:00",
-   "count": 9,
+   "at": "2026-12-22T02:29:09+00:00",
+   "count": 7,
    "error": null,
    "ok": true
   },
   "europepmc": {
-   "at": "2026-12-21T00:02:14+00:00",
-   "count": 0,
+   "at": "2026-12-22T02:29:09+00:00",
+   "count": 1,
    "error": null,
    "ok": true
   },
   "pubmed": {
-   "at": "2026-12-21T00:02:13+00:00",
-   "count": 34,
+   "at": "2026-12-22T02:29:08+00:00",
+   "count": 30,
    "error": null,
    "ok": true
   }

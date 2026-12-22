@@ -1,0 +1,54 @@
+{
+ "abstract": "C. Xu and X. Qi, \"MiR-10b inhibits migration and invasion of pancreatic ductal adenocarcinoma via regulating E2F7,\" Journal of Clinical Laboratory Analysis 34, no. 10 (2020). https://doi.org/10.1002/jcla.23442. The above article, published online on 26 June 2020 in Wiley Online Library (wileyonlinelibrary.com), has been retracted following the agreement of the journal's Editor-in-Chief Rong Fu; and John Wiley & Sons Ltd. The retraction has been agreed following an investigation by the publisher, which identified multiple instances of inappropriately overlapping figures. Specifically: - Figure 4a: The image of the ASPC-1 cells in the miR-10b group appears identical to the image of the SGC-7901 cells treated with HIF-1α-shRNA+NC-vector in Figure 7 of [1]. - Figure 4b: The images of ASPC-1 and the TM34 cells at time 0 share overlapping features. As a result of the investigation, the data and conclusions of this article are considered unreliable. The authors were informed of the decision to retract the article but did not provide a response. Reference [1] J. Zhang, S. Guo, Y. Wu, Z-C. Zheng, Y. Wang, and Y. Zhao. \"P4HB, a Novel Hypoxia Target Gene Related to Gastric Cancer Invasion and Metastasis,\" BioMed Research International, no. 2019 (2019). https://doi.org/10.1155/2019/9749751.",
+ "authors": [],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-22",
+ "history": [
+  {
+   "date": "2026-12-22",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43219295",
+ "importance": 0.62,
+ "key_points_ko": [
+  "출판사 조사에서 여러 이미지의 부적절한 중복 사용이 확인되었습니다.",
+  "조사 결과에 따라 해당 논문의 실험 데이터와 결론은 신뢰할 수 없는 것으로 판정되었습니다.",
+  "학술지 편집장 및 출판사의 합의로 해당 논문의 게재 철회가 결정되었습니다."
+ ],
+ "last_updated": "2026-12-22",
+ "links": {
+  "doi": "10.1002/jcla.70413",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43219295"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Retraction Notice"
+ ],
+ "published_at": "2026-12-21",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Clin Lab Anal",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43219295/"
+ },
+ "summary_ko": "본 문건은 2020년 6월 26일 발표된 췌관선암 관련 기초 연구 논문의 공식 철회 공지입니다. 출판사 조사 결과, 논문 내 세포 실험 이미지에서 부적절한 중복 사용이 확인되었습니다. 이에 따라 해당 논문의 데이터와 결론을 신뢰할 수 없다고 판단되어 편집장과 출판사의 합의 하에 논문이 철회되었습니다. 저자들에게 철회 결정이 통보되었으나 답변을 받지 못했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "RETRACTION: \"MiR-10b inhibits migration and invasion of pancreatic ductal adenocarcinoma via regulating E2F7\"",
+ "title_ko": "철회: \"E2F7 조절을 통해 췌관선암의 이동 및 침습을 억제하는 MiR-10b\"",
+ "trial": null,
+ "type": "paper"
+}

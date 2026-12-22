@@ -1,0 +1,60 @@
+{
+ "abstract": "BACKGROUND: This study investigated the impact of hospital volume on chemotherapy utilization and survival in advanced pancreatic cancer (PC).\nMETHODS: Using National Health Insurance Service data linked to the Korea Central Cancer Registry, we included advanced PC patients receiving first-line chemotherapy in 2016-2019. Hospital volume was divided by the annual number of patients receiving chemotherapy: high-volume hospitals (HVHs; ≥30), medium-volume hospitals (MVHs; 10-29), and low-volume hospitals (LVHs; <10 patients/year). Overall survival (OS) and hazard ratios (HR) were analyzed, including subgroups for gemcitabine plus nab-paclitaxel (GnP) and 5-fluorouracil, leucovorin, irinotecan, and oxaliplatin (FOLFIRINOX).\nRESULTS: The cohort included 6248 advanced PC patients at HVHs (59.6%), MVHs (25.2%), and LVHs (15.2%). HVH patients were younger, had fewer comorbidities and higher incomes. New standard regimens (GnP or FOLFIRINOX) were more frequently used in HVHs. Median OS was longer at HVHs than at MVHs and LVHs for locally advanced PC (LAPC) (16, 12, and 12 months, respectively; P < .001) and metastatic PC (MPC) (11, 9, and 8 months, respectively; P < .001). Adjusted HRs for death at HVHs vs. MVHs and LVHs were 0.730 and 0.760 for LAPC, and 0.868 and 0.830 for MPC, respectively (all P < .01). Among GnP or FOLFIRINOX recipients, survival differences across hospital volumes became mostly non-significant, except for MPC-GnP.\nCONCLUSIONS: Patients treated at HVHs had better survival, largely driven by more frequent use of new standard regimens. Among patients receiving these same regimens, survival was largely comparable across hospital volumes. Regimen utilization differences may contribute to survival disparities across hospital volumes in advanced PC.",
+ "authors": [
+  "Park CS",
+  "Park BK",
+  "Choi YI",
+  "Son K"
+ ],
+ "categories": [
+  "treatment"
+ ],
+ "entities": [
+  "folfirinox",
+  "gem-nabp"
+ ],
+ "evidence": "observational",
+ "first_seen": "2026-12-22",
+ "history": [
+  {
+   "date": "2026-12-22",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43222386",
+ "importance": 0.69,
+ "key_points_ko": [
+  "중앙 전체 생존기간(OS)은 국소진행성 암에서 대형 16개월, 중형 12개월, 소형 12개월이었고, 전이성 암에서는 각각 11개월, 9개월, 8개월이었습니다.",
+  "나이와 동반질환 등을 보정한 사망 위험비는 중소형 병원에 비해 대형 병원에서 유의하게 낮았습니다.",
+  "동일하게 GnP 또는 FOLFIRINOX 요법을 투여받은 환자군에서는 전이성 암의 GnP 치료군을 제외하고 병원 규모에 따른 생존율 차이가 대부분 사라졌습니다."
+ ],
+ "last_updated": "2026-12-22",
+ "links": {
+  "doi": "10.1093/jjco/hyag229",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43222386"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-21",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Jpn J Clin Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43222386/"
+ },
+ "summary_ko": "국내 국민건강보험공단과 중앙암등록본부 자료를 바탕으로 2016년부터 2019년까지 1차 항암화학요법을 받은 진행성 췌장암 환자 6,248명을 분석한 연구입니다. 연간 치료 환자 수가 많은 대형 병원(HVH)일수록 젬시타빈+나브-파클리탁셀(GnP)이나 폴피리녹스(FOLFIRINOX) 같은 최신 표준 항암 요법을 더 자주 사용했습니다. 전체 생존기간(OS)은 국소진행성 및 전이성 췌장암 모두에서 대형 병원 치료 환자가 중소형 병원에 비해 더 길었습니다. 그러나 동일한 최신 표준 항암 요법을 받은 환자들 내에서는 병원 규모에 따른 생존기간 차이가 대부분 유의하지 않았습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Impact of hospital volume on chemotherapy utilization and survival in advanced pancreatic cancer: a nationwide population-based study",
+ "title_ko": "진행성 췌장암에서 병원 규모가 항암화학요법 사용 및 생존율에 미치는 영향: 전국 인구 기반 연구",
+ "trial": null,
+ "type": "paper"
+}

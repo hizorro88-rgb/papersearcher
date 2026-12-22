@@ -32,15 +32,16 @@
   "췌관선암 관련 당뇨군에서 100~200 nm 크기의 입자 비율이 63.5%로 일반 제2형 당뇨군(49.2%)보다 유의하게 높았습니다(p < 0.001).",
   "CD9 마커 양성률 역시 췌관선암 관련 당뇨군에서 10.7%로 대조군(7.3%)보다 유의하게 높게 측정되었습니다(p = 0.002)."
  ],
- "last_updated": "2026-12-21",
+ "last_updated": "2026-12-22",
  "links": {
   "doi": "10.1007/s12020-026-04855-6",
   "nct": [],
-  "pmcid": null,
+  "pmcid": "PMC13888574",
   "pmid": "43216064"
  },
  "pub_types": [
-  "Journal Article"
+  "Journal Article",
+  "Comparative Study"
  ],
  "published_at": "2026-12-19",
  "relevance": 1.0,

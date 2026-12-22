@@ -1,0 +1,58 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is highly lethal due to its aggressive biology and chemoresistance. Gemcitabine-based therapy remains a first-line backbone, yet intrinsic and acquired resistance frequently limits durable benefit and the underlying mechanisms remains poorly understood. Here, we identify the ubiquitin-specific peptidase 16 (USP16) as a key driver of gemcitabine resistance and PDAC progression. USP16 was markedly upregulated in gemcitabine-resistant PDAC and was associated with metastasis and poor prognosis. Genetic or pharmacological USP16 inhibition suppressed PDAC progression and restored gemcitabine sensitivity both in vitro and in vivo. Mechanistically, USP16 reprogrammed glycolytic metabolism by stabilizing Far Upstream Element Binding Protein 1 (FUBP1) through preferential removal of K48-linked polyubiquitin chains, thereby enhancing FUBP1-dependent transcription of lactate dehydrogenase A (LDHA). Upstream, methyltransferase-like 3 (METTL3)-mediated N6-methyladenosine(m6A) modification and Insulin-like Growth Factor 2 mRNA-Binding Protein 1 (IGF2BP1)-dependent transcript stabilization contributed to USP16 overexpression in PDAC. Collectively, these findings establish a METTL3/IGF2BP1-USP16-FUBP1-LDHA regulatory axis that drives glycolysis-dependent malignant progression and chemoresistance, and highlight USP16 as a promising biomarker and therapeutic target for overcoming gemcitabine resistance in PDAC.",
+ "authors": [
+  "Dong Y",
+  "Lin C",
+  "Fang H",
+  "Tan Z",
+  "Lu J",
+  "Liu Z",
+  "Lai S",
+  "Wang Y"
+ ],
+ "categories": [
+  "drug",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-22",
+ "history": [
+  {
+   "date": "2026-12-22",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43218663",
+ "importance": 0.6,
+ "key_points_ko": [],
+ "last_updated": "2026-12-22",
+ "links": {
+  "doi": "10.1007/s00018-026-06466-w",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43218663"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-09-28",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cell Mol Life Sci",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43218663/"
+ },
+ "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) is highly lethal due to its aggressive biology and chemoresistance. Gemcitabine-based therapy remains a first-line backbone, yet intrinsic and acquired resistance frequently limits durable benefit and the underlying mechanisms remains poorly understood.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "USP16 promotes pancreatic ductal adenocarcinoma progression and gemcitabine resistance through FUBP1/LDHA axis-mediated glycolysis",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

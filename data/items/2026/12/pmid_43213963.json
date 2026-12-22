@@ -1,0 +1,65 @@
+{
+ "abstract": "We report a rare case of paraneoplastic autoimmune encephalitis with dual anti-amphiphysin and anti-SRY-box transcription factor 1 (SOX1) antibodies associated with pancreatic solid pseudopapillary neoplasm (SPN). We reviewed the clinical course, neuroimaging, cerebrospinal fluid (CSF) and serum antibody findings, tumor pathology, immune monitoring, and treatment response in a 16-year-old female. Resected tumor and matched peripheral blood were analyzed by single-cell RNA sequencing, paired T-cell receptor (TCR) profiling, and in silico TCR-antigen prediction. The patient presented with chronic headache, affective dysregulation, cognitive fatigue, and functional decline. Serum testing detected anti-amphiphysin and anti-SOX1 antibodies, and CSF showed low-titer anti-SOX1 antibody. 18F-fluorodeoxyglucose positron emission tomography/computed tomography and abdominal magnetic resonance imaging revealed a pancreatic tail mass, confirmed as SPN. Tumor tissue expressed human antigen R (HuR) and paraneoplastic antigen Ma1 (Ma1), but not SOX1. Single-cell and TCR analyses identified shared tumor-blood TCR clonotypes, mainly within cytotoxic CD8+ T cells; computational prediction suggested potential interactions with onconeural peptides. Tumor resection alone did not resolve symptoms or antibody positivity, whereas corticosteroids, plasmapheresis, mycophenolate mofetil, and telitacicept were associated with clinical remission, reduced antibody titers, and suppression of B-cell/plasma-cell compartments. This case expands the tumor spectrum associated with high-risk paraneoplastic autoantibodies and supports a model in which SPN-primed cytotoxic T-cell responses and a possible broader immune response contribute to paraneoplastic autoimmunity. Immune therapy may be associated with sustained clinical remission.",
+ "authors": [
+  "Peng J",
+  "Chen F",
+  "Zhou C",
+  "Meng S",
+  "Niu N",
+  "Chen W",
+  "Wu F",
+  "Xue J"
+ ],
+ "categories": [
+  "basic",
+  "supportive",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "case",
+ "first_seen": "2026-12-22",
+ "history": [
+  {
+   "date": "2026-12-22",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43213963",
+ "importance": 0.53,
+ "key_points_ko": [
+  "16세 여성 환자에게서 췌장 고형 가유두상 종양(SPN)과 연관된 부종양성 자가면역성 뇌염이 발생했습니다.",
+  "혈청에서 anti-amphiphysin 및 anti-SOX1 항체가 검출되었고, 뇌척수액에서 anti-SOX1 항체가 검출되었습니다.",
+  "종양 절제술 단독으로는 증상이 호전되지 않았으나, 스테로이드, 혈장교환술, 면역억제제 등의 면역 치료를 통해 임상적 관해에 이르렀습니다.",
+  "단일세포 RNA 시퀀싱 및 TCR 분석을 통해 세포독성 CD8+ T세포 내에서 종양과 혈액이 공유하는 TCR 클론형이 확인되었습니다."
+ ],
+ "last_updated": "2026-12-22",
+ "links": {
+  "doi": "10.3389/fimmu.2026.1918817",
+  "nct": [],
+  "pmcid": "PMC13881834",
+  "pmid": "43213963"
+ },
+ "pub_types": [
+  "Case Reports",
+  "Journal Article"
+ ],
+ "published_at": "2026-12-04",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Immunol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43213963/"
+ },
+ "summary_ko": "이 논문은 췌장 고형 가유두상 종양(SPN)과 연관된 드문 부종양성 자가면역성 뇌염 환자 1명의 임상 양상과 치료 경과를 보고했습니다. 16세 여성 환자에게서 만성 두통, 감정 조절 장애, 인지적 피로 등이 나타났으며 혈청과 뇌척수액에서 항체들이 검출되었습니다. 종양 절제술 단독으로는 증상이나 항체 양성 반응이 해결되지 않았으나, 스테로이드, 혈장교환술, 면역억제제 치료를 통해 임상적 관해와 항체 역가 감소를 보였습니다. 단일세포 및 T세포 수용체(TCR) 분석 결과 종양과 혈액 간에 공유되는 TCR 클론형이 확인되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Case Report: Autoimmune encephalitis with dual anti-amphiphysin and anti SOX1 antibodies associated with pancreatic solid pseudopapillary neoplasm",
+ "title_ko": "췌장 고형 가유두상 종양과 동반된 항amphiphysin 및 항SOX1 이중 항체 양성 자가면역성 뇌염 증례 보고",
+ "trial": null,
+ "type": "paper"
+}
