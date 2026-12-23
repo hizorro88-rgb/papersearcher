@@ -1,0 +1,58 @@
+{
+ "abstract": "BACKGROUND: Prognostic factors and clinically interpretable survival prediction tools for patients with pancreatic cancer and type 2 diabetes mellitus (T2DM) remain limited. We aimed to identify factors associated with survival, compare survival prediction models, and develop an interpretable risk score for this population.\nMETHODS: This retrospective cohort study included 1,538 patients with T2DM who were diagnosed with pancreatic cancer between 2000 and 2020, using data from the Hong Kong Hospital Authority Data Collaboration Laboratory. Cox proportional hazards regression was used to identify factors associated with survival. Four survival models, including Cox proportional hazards regression, least absolute shrinkage and selection operator (LASSO)-penalized Cox regression, random survival forest (RSF), and survival tree, were developed and evaluated using a 70:30 training-test split. An interpretable risk score was subsequently developed using AutoScore-Survival.\nRESULTS: Among the 1,538 patients, 1,204 (78.28%) died during follow-up. In multivariable Cox regression, older age at cancer diagnosis, longer duration of T2DM, higher glycated haemoglobin (HbA1c), higher body mass index (BMI), and a family history of diabetes were associated with increased mortality, whereas insulin use was associated with lower mortality. Among the four models, RSF showed the highest mean time-dependent area under the receiver operating characteristic curve (AUC) of 0.886 in the test set, while its test-set concordance index (C-index) was 0.64, comparable to that of Cox proportional hazards regression (CoxPH, 0.64). The AutoScore-Survival risk scores incorporated age at cancer diagnosis, duration of T2DM, insulin use, HbA1c, creatinine, and high-density lipoprotein cholesterol (HDL-C). The tuned model achieved a test-set C-index of 0.648, with time-dependent AUCs of 0.735, 0.791, and 0.840 at 1, 3, and 5 years, respectively.\nCONCLUSIONS: Routinely available clinical and metabolic factors were associated with survival among patients with pancreatic cancer and T2DM. RSF showed the highest mean time-dependent AUC in the test set, while its test-set C-index was comparable to that of CoxPH, and the interpretable AutoScore-Survival risk score effectively stratified patients into groups with distinct survival profiles. External validation is needed before broader clinical application.",
+ "authors": [
+  "Huang J",
+  "Zhong CC",
+  "Li Z",
+  "Jiang Y",
+  "Yang Z",
+  "Yuan J",
+  "Poon J",
+  "Dou Q"
+ ],
+ "categories": [
+  "supportive",
+  "industry"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-23",
+ "history": [
+  {
+   "date": "2026-12-23",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43225112",
+ "importance": 0.63,
+ "key_points_ko": [],
+ "last_updated": "2026-12-23",
+ "links": {
+  "doi": "10.1016/j.ghrp.2026.11.001",
+  "nct": [],
+  "pmcid": "PMC13889591",
+  "pmid": "43225112"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-20",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Glob Health Res Policy",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43225112/"
+ },
+ "summary_ko": "BACKGROUND: Prognostic factors and clinically interpretable survival prediction tools for patients with pancreatic cancer and type 2 diabetes mellitus (T2DM) remain limited. We aimed to identify factors associated with survival, compare survival prediction models, and develop an interpretable risk score for this population.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Survival prediction models in patients with pancreatic cancer and type 2 diabetes using machine learning: A 20-year cohort study in Hong Kong, China",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

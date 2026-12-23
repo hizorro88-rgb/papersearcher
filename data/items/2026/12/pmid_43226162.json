@@ -1,0 +1,61 @@
+{
+ "abstract": "IntroductionThis study evaluated the association between a palonosetron-based dexamethasone (DEX)-sparing antiemetic strategy and glycemic control during gemcitabine plus nab-paclitaxel (GnP) therapy for pancreatic cancer.MethodsThis retrospective historical cohort included 95 of 161 patients initiating GnP between February 2016 and April 2026. Twenty-four received granisetron plus DEX on days 1-3 (conventional strategy); 71 received palonosetron plus DEX on day 1 only (DEX-sparing strategy). Change in HbA1c from baseline to 12 weeks (ΔHbA1c) was the primary outcome. Linear regression adjusted for age, body mass index, diabetes, baseline HbA1c, and albumin. Secondary outcomes included absolute HbA1c, recorded diabetes treatment modification, chemotherapy relative dose intensity (RDI), recorded nausea, and new rescue antiemetic prescriptions.ResultsMedian ages were 69 versus 73 years; 54.2% versus 66.2% were male, and 87.5% versus 57.7% had pre-existing diabetes. Median ΔHbA1c was 0.65 versus 0.10 percentage points (P = 0.003). The adjusted difference was -0.884 percentage points (95% CI -1.427 to -0.341; P = 0.002). Each additional 10 mg of cumulative DEX was associated with a 0.153-percentage-point greater ΔHbA1c. After exclusion of nine patients with transfusion in the defined window, the adjusted strategy difference was -0.957 (95% CI -1.525 to -0.388; P = 0.001). Recorded diabetes treatment modification (addition or intensification, including within-class switches) occurred in 54.2% versus 16.9%. No statistically significant differences in RDI, recorded nausea or new rescue prescriptions were detected.ConclusionsThe palonosetron-based DEX-sparing strategy was associated with smaller HbA1c increases. Concurrent antiemetic changes, historical controls and sparse symptom events preclude causal and non-inferiority conclusions.",
+ "authors": [
+  "Fujitani M",
+  "Koizumi Y",
+  "Tsuchimoto N",
+  "Nishii Y"
+ ],
+ "categories": [
+  "treatment",
+  "supportive",
+  "drug"
+ ],
+ "entities": [
+  "gem-nabp"
+ ],
+ "evidence": "observational",
+ "first_seen": "2026-12-23",
+ "history": [
+  {
+   "date": "2026-12-23",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43226162",
+ "importance": 0.69,
+ "key_points_ko": [
+  "덱사메타손 감량군은 기존 치료군에 비해 12주 후 당화혈색소(HbA1c) 증가 폭이 보정치 기준 0.884%p 낮았습니다(P=0.002).",
+  "당뇨병 치료 약제의 추가 및 증량 비율은 기존 치료군이 54.2%인 반면 덱사메타손 감량군은 16.9%였습니다.",
+  "항암제 상대 투여 강도(RDI), 구토 발생률, 추가 구토억제제 처방률에서는 두 그룹 간 유의미한 차이가 없었습니다."
+ ],
+ "last_updated": "2026-12-23",
+ "links": {
+  "doi": "10.1177/10781552261519237",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43226162"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-22",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Oncol Pharm Pract",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43226162/"
+ },
+ "summary_ko": "젬시타빈(gemcitabine) 및 나브-팍리탁셀(nab-paclitaxel) 병용요법을 받는 췌장암 환자를 대상으로 덱사메타손(dexamethasone) 감량 구토방지 전략이 혈당 조절에 미치는 영향을 평가한 연구입니다. 기존 3일간 덱사메타손을 투여받은 환자군(24명)과 1일만 투여받은 팔로노세트론(palonosetron) 기반 감량군(71명)을 비교 분석했습니다. 분석 결과 덱사메타손 감량군은 12주 후 당화혈색소(HbA1c) 상승 폭이 현저히 낮았으며 당뇨 약제 조정 비율도 적었습니다. 구토 증상 조절이나 항암제 투여 강도에서는 두 군 간 차이가 관찰되지 않았습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Palonosetron-based dexamethasone-sparing antiemesis and glycemic control during gemcitabine plus nab-paclitaxel for pancreatic cancer: A retrospective cohort study",
+ "title_ko": "췌장암 환자의 젬시타빈+나브-팍리탁셀 치료 중 팔로노세트론 기반 덱사메타손 감량 구토방지요법과 혈당 조절: 후향적 코호트 연구",
+ "trial": null,
+ "type": "paper"
+}

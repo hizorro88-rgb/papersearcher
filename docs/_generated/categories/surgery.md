@@ -16,44 +16,110 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 522건 · 최근 30일 182건
+전체 525건 · 최근 30일 183건
 
 월별 보기: [2026-12](surgery/2026-12.md) · [2026-11](surgery/2026-11.md) · [2026-10](surgery/2026-10.md)
 
 ## 최근 30일
 
 <a id="nct-nct04858334"></a>
-#### [APOLLO: 수술 후 절제된 췌장암 및 BRCA1, BRCA2, PALB2 변이 환자에서 올라파립 대 위약을 비교하는 무작위 2상 이중맹검 연구](https://clinicaltrials.gov/study/NCT04858334)
+#### [수술 후 절제된 췌장암 및 BRCA1, BRCA2, PALB2 변이 환자에서 올라파립 대 위약을 비교하는 무작위 2상 이중맹검 연구(APOLLO)](https://clinicaltrials.gov/study/NCT04858334)
 <small>APOLLO: A Randomized Phase II Double-Blind Study of Olaparib Versus Placebo Following Curative Intent Therapy in Patients With Resected Pancreatic Cancer and a Pathogenic BRCA1, BRCA2 or PALB2 Mutation</small>
 
 `임상시험` `2상` `신약·치료제` `치료 전반` `수술` · 2021-04-26 · ClinicalTrials.gov · National Cancer Institute (NCI) · 중요도 0.90
 
 **NCT04858334** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04858334.md)
 
-이 2상 임상시험은 수술로 췌장암을 절제했고 BRCA1, BRCA2 또는 PALB2 유전자 변이가 있는 환자들을 대상으로 수술 및 항암화학요법 완료 후 유지 치료로서 olaparib(올라파립) 투여의 효과를 평가합니다. 올라파립은 DNA 복구를 돕는 효소인 PARP를 억제하여 종양 세포의 사멸을 유도하는 표적치료제입니다. 환자들은 무작위로 배정되어 12주기 동안 올라파립 또는 위약을 복용하게 됩니다. 주요 목적은 무재발 생존기간(RFS) 개선 여부를 확인하는 것입니다.
+이 2상 임상시험은 수술로 췌장암을 제거하고 BRCA1, BRCA2 또는 PALB2 유전자 변이가 있는 환자들을 대상으로 수술 및 항암화학요법 완료 후 유지 치료로서 올라파립(olaparib) 투여의 효과를 평가합니다. 올라파립은 DNA 손상 복구를 돕는 효소인 PARP를 억제하여 종양 세포의 사멸을 유도하는 표적치료제입니다. 연구의 주요 목적은 무재발 생존기간(RFS) 개선 효과를 확인하는 것이며, 전체 생존기간(OS) 등도 함께 평가합니다. 환자들은 올라파립 또는 위약(placebo) 투여군으로 무작위 배정되어 치료를 받습니다.
 
 - 목표 환자 수는 총 152명입니다.
-- 중재 치료로 PARP 억제제인 olaparib(올라파립) 또는 위약(placebo)을 28일 주기로 총 12주기 동안 경구 투여합니다.
-- 주요 평가지표는 수술 후 보조항암화학요법 완료 후 올라파립 추가에 따른 무재발 생존기간(RFS) 혜택을 확인하는 것입니다.
+- 중재 방법으로 올라파립(olaparib) 또는 위약(placebo)을 1일 2회, 28일 주기로 최대 12주기 동안 경구 투여합니다.
+- 주요 평가변수는 올라파립 유지 치료로 인한 무재발 생존기간(RFS) 개선 효과의 확인입니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT04858334) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04858334)</small>
 
 ---
+<a id="nct-nct07748611"></a>
+#### [수술 가능 및 경계성 수술 가능 췌관선암 환자를 위한 SMAD4 맞춤형 선행치료(SMART-PANC 임상시험)](https://clinicaltrials.gov/study/NCT07748611)
+<small>SMAD4 Tailored Neoadjuvant Therapy for the Treatment of Resectable and Borderline Resectable Pancreatic Ductal Adenocarcinoma, SMART-PANC Trial</small>
+
+`임상시험` `2상` `신약·치료제` `치료 전반` `수술` · 2026-08-06 · ClinicalTrials.gov · Northwestern University · 중요도 0.90
+
+**NCT07748611** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07748611.md)
+
+이 2상 임상시험은 수술이 가능한(resectable) 또는 경계성 수술 가능한(borderline resectable) 췌관선암(PDAC) 환자를 대상으로 SMAD4 유전자 변이 여부에 따라 맞춤형 선행화학요법을 시행하는 연구입니다. SMAD4 변이 환자군(코호트 A)은 gemcitabine(젬시타빈)과 nab-paclitaxel(나브-파클리탁셀) 치료를 받고, 야생형 환자군(코호트 B)은 주치의가 선택한 항암화학요법을 받습니다. 이 연구는 R0/R1 외과적 절제율, 무진행 생존기간(PFS), 전체 생존기간(OS) 등을 평가합니다.
+
+- 목표 연구 대상 환자 수는 총 125명입니다.
+- 코호트 A(SMAD4 변이) 환자는 gemcitabine과 nab-paclitaxel 치료를 받습니다.
+- 코호트 B(SMAD4 야생형) 환자는 주치의가 선택한 항암화학요법(FOLFIRINOX 또는 gemcitabine/nab-paclitaxel 등)을 받습니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT07748611) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07748611)</small>
+
+---
+<a id="nct-nct08008832"></a>
+#### [간 전이 췌장암 환자에서 항암화학요법과 전이 부위 소작술 병용 대비 항암화학요법 단독 비교 2상 임상시험](https://clinicaltrials.gov/study/NCT08008832)
+<small>Chemotherapy Plus Metastasis Ablation vs Chemotherapy Alone for Pancreatic Cancer With Liver Metastases</small>
+
+`임상시험` `2상` `치료 전반` `수술` `진단·조기발견` · 2026-12-22 · ClinicalTrials.gov · Shanghai Zhongshan Hospital · 중요도 0.87
+
+**NCT08008832** · 2상 · 모집 예정 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT08008832.md)
+
+간으로만 전이된 췌장암 환자를 대상으로 표준 항암화학요법 단독 치료와 항암화학요법에 국소 전이 소작술(마이크로웨이브 또는 냉동소작술)을 병용하는 치료를 비교하는 무작위 배정 2상 임상시험입니다. 1차 항암치료를 2주기 시행한 후 종양이 줄어들었거나(부분관해) 안정된 상태를 유지하고 있는 환자 108명을 대상으로 합니다. 소작술 병용군 환자는 정기 평가를 통해 절제 기준을 충족할 경우 수술적 제거(전환 수술)도 고려합니다. 연구의 주요 목적은 국소 치료 추가가 18개월 생존율을 향상시키는지 확인하는 것입니다.
+
+- 간 전이 병변이 5개 이하이고 각 크기가 3cm 이하인 환자 108명을 대상으로 1:1 무작위 배정을 진행합니다.
+- 1차 항암화학요법 2주기 후 종양이 안정(SD)되거나 부분관해(PR)를 보인 환자만 참여할 수 있습니다.
+- 일차 평가변수는 18개월 시점의 생존율이며, 종양 제어율, 삶의 질, 부작용 및 치료 비용을 함께 비교합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT08008832) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT08008832)</small>
+
+---
+<a id="pmid-43224450"></a>
+#### [체계적 문헌고찰 및 메타분석에 기반한 근치적 절제술 후 췌장암 환자의 조기 재발 위험 점수화 시스템 개발 및 검증](https://pubmed.ncbi.nlm.nih.gov/43224450/)
+<small>Development and validation of a scoring system for early recurrence risk in patients with pancreatic cancer after radical resection based on systematic review and meta-analysis</small>
+
+`논문` `메타분석` `수술` `치료 전반` `진단·조기발견` `제약사·규제` · 2026-10-02 · PubMed · World J Surg Oncol · 중요도 0.83
+
+근치적 절제술을 받은 췌장암 환자 13,009명을 포함한 33개 코호트 연구의 메타분석을 바탕으로 조기 재발 위험 점수화 시스템을 구축했습니다. 연구 결과 수술 전후 CA19-9 수치 상승, 종양 크기 3cm 초과, 불량한 분화도, 림프절 전이, R1 절제면, 보조 항암치료 미시행 등이 주요 위험 인자로 확인되었습니다. 중국 단일 기관 코호트에서 진행된 외부 검증 결과 곡선하면적(AUC) 0.753으로 우수한 예측 성능을 보였습니다. 이 점수화 모델은 수술 후 환자의 맞춤형 추적 관찰 전략 수립 및 치료 결정에 유용한 도구로 평가됩니다.
+
+- 33개 코호트 연구, 13,009명의 절제술 시행 췌관선암 환자 데이터를 바탕으로 조기 재발 예측 모델을 수립했습니다.
+- 수술 전후 CA19-9 상승(>37 U/mL), 종양 크기 3cm 초과, G3-4 분화도, 미세혈관 침윤, R1 절제, 림프절 전이, 보조 항암치료 미시행, CACI 점수 4 이상이 유의한 위험 인자였습니다.
+- 외부 검증 코호트에서 수신자 조작 특성 곡선하면적(AUC)은 0.753(95% CI: 0.684-0.822)이었으며 최적 기준치 18.5에서 민감도 86.5%, 특이도 61.5%를 기록했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43224450/) · [DOI](https://doi.org/10.1186/s12957-026-04582-2) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43224450)</small>
+
+---
 <a id="nct-nct01174121"></a>
-#### [전이성 암 환자를 위한 종양 침윤 림프구를 이용한 면역요법](https://clinicaltrials.gov/study/NCT01174121)
+#### [전이성 암 환자를 위한 종양 침윤 림프구(TIL)를 이용한 면역요법](https://clinicaltrials.gov/study/NCT01174121)
 <small>Immunotherapy Using Tumor Infiltrating Lymphocytes for Patients With Metastatic Cancer</small>
 
 `임상시험` `2상` `신약·치료제` `치료 전반` `수술` `신경내분비종양` · 2010-08-03 · ClinicalTrials.gov · National Cancer Institute (NCI) · 중요도 0.77
 
 **NCT01174121** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT01174121.md)
 
-이 임상시험은 표준 항암 치료에 실패한 전이성 소화기암, 담도암, 유방암, 난소암 등 환자들을 대상으로 자가 종양 침윤 림프구(TIL) 세포치료제와 pembrolizumab(펨브롤리주맙) 병용 투여의 안전성과 종양 축소 효과를 평가하는 2상 연구입니다. 환자로부터 채취한 종양에서 백혈구를 분리 및 증식시킨 뒤, 림프구 제거 화학요법과 고용량 aldesleukin(알데스류킨) 및 면역관문억제제와 함께 다시 주입합니다. 목표 인원은 최대 332명이며, 객관적 반응률 확인을 목표로 진행됩니다.
+본 임상시험은 표준 항암 치료에 실패한 전이성 소화기암, 간담도암, 유방암, 난소암/자궁내막암, 신경내분비종양 등 환자들을 대상으로 합니다. 환자의 종양에서 채취한 종양 침윤 림프구(TIL)를 실험실에서 증식시킨 후, 면역절제 화학요법(cyclophosphamide, fludarabine), 고용량 aldesleukin(알데스루킨), 그리고 pembrolizumab(펨브롤리주맙)과 함께 투여합니다. 연구의 목적은 이 맞춤형 세포 치료법이 종양을 줄이는 효과가 있는지, 그리고 안전한지 평가하는 것입니다. 목표 인원은 최대 332명이며, 국립암연구소(NCI)에서 진행하는 2상 임상시험입니다.
 
-- 대상 질환에는 전이성 췌장암(Metastatic Pancreatic Cancer)을 포함한 소화기암, 간담도암 등이 포함됩니다.
-- 중재 방법은 자가 종양 침윤 림프구(Young TIL), pembrolizumab(펨브롤리주맙), cyclophosphamide(시클로포스파미드), fludarabine(플루다라빈), aldesleukin(알데스류킨)의 병용입니다.
-- 목표 등록 환자 수는 최대 332명입니다.
+- 표적 질환: 표준 치료에 반응하지 않는 전이성 췌장암을 포함한 소화기암, 간담도암, 유방암, 난소암 등
+- 치료 방법: 림프구 제거 화학요법(cyclophosphamide, fludarabine) 후 자가 종양 침윤 림프구(TIL) 및 고용량 aldesleukin 주입, pembrolizumab 병용
+- 목표 객관적 반응률(objective response rate): 각 코호트당 20% 목표
+- 전체 목표 환자 수: 최대 332명
 
 <small>[원문](https://clinicaltrials.gov/study/NCT01174121) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT01174121)</small>
+
+---
+<a id="pmid-43224264"></a>
+#### [주 췌관에 근접한 췌장 종양에 대한 복강경 췌장 적출술: 선택적 췌관 스텐트 절제술 경험](https://pubmed.ncbi.nlm.nih.gov/43224264/)
+<small>Laparoscopic pancreatic enucleation for tumors in close proximity to the main pancreatic duct: a high-volume center experience with selective duct stenting</small>
+
+`논문` `관찰연구` `수술` `치료 전반` `지지요법·삶의질` · 2026-10-02 · PubMed · BMC Surg · 중요도 0.67
+
+본 연구는 주 췌관(MPD)에 가깝게 위치한 양성 및 저악성도 췌장 종양 환자 64명을 대상으로 복강경 췌장 적출술(LPEn)의 안전성과 유효성을 평가한 회고적 연구입니다. 수술 대상 종양과 주 췌관 사이 거리의 중간값은 1.7mm였으며, 전체 환자의 96.9%에서 성공적으로 복강경 수술을 마쳤습니다. 수술 후 임상적으로 의미 있는 췌장 누출(CR-POPF) 비율은 56.3%로 높게 나타났으나, 사망이나 Clavien-Dindo IIIb 등급 이상의 중증 합병증은 없었습니다. 수술 후 6개월 추적 관찰 시 췌장의 내분비 및 외분비 기능은 잘 보존되었습니다.
+
+- 전체 환자 64명 중 96.9%(62명)가 개복 전환 없이 복강경 췌장 적출술을 완수했습니다.
+- 임상적으로 의미 있는 췌장 누출(CR-POPF) 발생률은 56.3%였습니다.
+- 수술 사망률은 0%였으며, Clavien-Dindo IIIb 등급 이상의 중증 합병증 사례는 없었습니다.
+- 6개월 추적 관찰 결과 새롭게 발생한 인슐린 의존성 당뇨병이나 임상적으로 유의한 외분비 기능 부전은 없었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43224264/) · [DOI](https://doi.org/10.1186/s12893-026-04246-8) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43224264)</small>
 
 ---
 <a id="pmid-43210384"></a>
@@ -1481,23 +1547,6 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 <small>[원문](https://clinicaltrials.gov/study/NCT06608927) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06608927)</small>
 
 ---
-<a id="nct-nct07748611"></a>
-#### [수술 가능 및 경계성 수술 가능 췌관선암 환자를 위한 SMAD4 맞춤형 선행 치료 임상시험 (SMART-PANC)](https://clinicaltrials.gov/study/NCT07748611)
-<small>SMAD4 Tailored Neoadjuvant Therapy for the Treatment of Resectable and Borderline Resectable Pancreatic Ductal Adenocarcinoma, SMART-PANC Trial</small>
-
-`임상시험` `2상` `신약·치료제` `치료 전반` `수술` · 2026-08-06 · ClinicalTrials.gov · Northwestern University · 중요도 0.90
-
-**NCT07748611** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07748611.md)
-
-이 2상 임상시험은 수술이 가능한(resectable) 또는 경계성 수술 가능한(borderline resectable) 췌관선암(PDAC) 환자를 대상으로 SMAD4 유전자 변이 상태에 따라 맞춤형 선행 항암 치료(neoadjuvant therapy)를 진행하여 그 영향을 평가합니다. SMAD4 변이 환자군(코호트 A)은 gemcitabine(젬시타빈)과 nab-paclitaxel(나브-파클리탁셀) 치료를 받으며, 야생형 환자군(코호트 B)은 주치의가 선택한 항암 치료를 받습니다. 주요 목적은 코호트 A 환자들의 R0/R1 외과적 절제율을 확인하고, 무진행 생존기간(PFS)과 전체 생존기간(OS) 등을 평가하는 것입니다.
-
-- 총 125명의 환자를 목표로 하는 2상 임상시험입니다.
-- SMAD4 변이 유무에 따라 코호트 A(gemcitabine/nab-paclitaxel)와 코호트 B(주치의 선택 요법)로 나누어 치료합니다.
-- 초록에 명시되지 않음
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07748611) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07748611)</small>
-
----
 <a id="nct-nct02446093"></a>
 #### [경계성 절제 가능 췌장암 환자에서 방사선치료와 병용한 수술 전 선행치료로서 CAN-2409의 2상 임상시험](https://clinicaltrials.gov/study/NCT02446093)
 <small>Neoadjuvant CAN-2409 in Combination With Chemoradiation or Stereotactic Body Radiation Therapy for Borderline Resectable Pancreatic Adenocarcinoma</small>
@@ -2328,50 +2377,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 췌장 누출(POPF), 위 배출 지연, 수술 후 출혈, 재수술률 및 입원 기간은 두 그룹 간 유의한 차이가 없었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43097075/) · [DOI](https://doi.org/10.1007/s13304-026-02952-9) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43097075)</small>
-
----
-<a id="pmid-43086040"></a>
-#### [고령 췌장암 환자의 진단, 치료 및 계층화 관리](https://pubmed.ncbi.nlm.nih.gov/43086040/)
-<small>[Diagnosis, treatment and stratified management of pancreatic cancer in elderly patients]</small>
-
-`논문` `종설` `치료 전반` `수술` `진단·조기발견` · 2026-11-26 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.72
-
-본 논문은 고령 췌장암 환자의 진단과 치료 체계, 그리고 맞춤형 계층화 관리 전략을 종합적으로 설명합니다. 고령 환자는 동반 질환과 신체 기능 저하가 많아 단순 나이보다는 포괄적 노인 평가(CGA)를 통해 환자의 신체 상태를 다각도로 평가해야 합니다. 수술 치료 시 연령 자체가 절대적인 금기 조건은 아니며, 항암화학요법 역시 치료 효과와 내약성의 균형을 맞추어 개별화해야 합니다. 다학제 진료 시스템을 통해 환자 중심의 맞춤형 치료 전략을 수립하는 것이 중요합니다.
-
-- 고령 환자의 치료 결정 시 단순 연령 대신 포괄적 노인 평가(CGA)를 활용해 신체 기능, 동반 질환, 영양 상태 등을 다각도로 평가해야 합니다.
-- 고령이라는 조건만으로 수술이 완전히 제외되지는 않으며, 선행보조요법 및 수술 후 회복(ERAS) 프로그램을 고려해 적용할 수 있습니다.
-- 전신 항암화학요법은 약물 효과와 환자의 치료 내약성 간의 균형을 고려하여 개별화하여 수립해야 합니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43086040/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20261008-00400) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43086040)</small>
-
----
-<a id="pmid-43088243"></a>
-#### [췌장 및 팽대부 주변 종양에서 총 췌장 절제술과 췌두십이지장 절제술 후 삶의 질 비교: 서술적 고찰](https://pubmed.ncbi.nlm.nih.gov/43088243/)
-<small>Quality of Life After Total Pancreatectomy Versus Pancreaticoduodenectomy for Pancreatic and Periampullary Neoplasms: A Narrative Review</small>
-
-`논문` `종설` `수술` `치료 전반` `지지요법·삶의질` · 2026-11-20 · PubMed · Cancers (Basel) · 중요도 0.72
-
-본 연구는 췌장 및 팽대부 주변 종양 환자에서 총 췌장 절제술(TP)과 췌두십이지장 절제술(PD)을 시행한 후 환자가 보고한 삶의 질(QoL)을 직접 비교한 10개 연구(총 TP 251명, PD 438명)를 분석했습니다. 분석 결과 두 수술 그룹 간의 전반적인 건강 상태에는 통계적으로 유의미한 차이가 관찰되지 않았습니다. 그러나 수술 후 첫 1년 동안 TP 환자에서 신체, 사회, 역할 기능의 저하와 피로, 불면증, 당뇨 관련 스트레스 및 저혈당 위험이 더 높은 경향을 보였습니다. 현재 연구 데이터의 근거 수준은 낮으며 추가적인 전향적 연구가 필요합니다.
-
-- 10개 비교 연구(TP 251명, PD 438명) 분석 결과, 전반적 건강 상태(QoL)에서 두 수술 간 통계적으로 유의미한 차이는 발견되지 않았습니다.
-- 수술 후 1년 이내에는 TP 환자군에서 역할·사회·신체 기능 저하 및 당뇨 관련 스트레스, 저혈당 부담이 더 높게 보고되었습니다.
-- 대부분의 연구가 소규모 단면 연구이고 근거의 확실성이 낮아, 수술 전 기준선과 반복 측정을 포함한 전향적 연구가 필요합니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43088243/) · [DOI](https://doi.org/10.3390/cancers18223714) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13800798/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43088243)</small>
-
----
-<a id="pmid-43088982"></a>
-#### [췌장두부 및 팽대부 주변 수술에서 수술 중 인도시아닌 그린 형광 영상의 활용: 주제범위 고찰](https://pubmed.ncbi.nlm.nih.gov/43088982/)
-<small>Intraoperative Indocyanine Green Fluorescence Imaging in Pancreatic Head and Periampullary Surgery: A Scoping Review</small>
-
-`논문` `종설` `수술` `치료 전반` `진단·조기발견` · 2026-11-20 · PubMed · Diagnostics (Basel) · 중요도 0.72
-
-췌장두부 및 팽대부 주변 수술 중 인도시아닌 그린(Indocyanine Green, ICG) 형광 영상의 수술 중 활용 방식과 치료 결과를 분석한 고찰 연구입니다. 총 42개 연구(환자 613명)를 검토한 결과, ICG 형광 영상은 잔여 췌장의 혈류 평가와 담도 구조 식별에 도움을 주는 것으로 나타났습니다. 췌장 잔여 부위의 혈류 저하는 수술 후 급성 췌장염 및 췌장 누공 발생을 예측하는 데 기여했습니다. 수술 중 심각한 부작용은 보고되지 않아 안전성과 시행 가능성을 확인했습니다.
-
-- 잔여 췌장의 혈류 저하는 수술 후 급성 췌장염 발생률(80% 대 16%, p = 0.011) 및 임상적으로 유의한 누공 위험(오즈비 10.0)과 관련이 있었습니다.
-- 십이지장 보존 췌장두부 절제술에서 ICG 안내를 활용했을 때 수술 중 담관 손상 비율이 낮았습니다(10% 대 60%, p = 0.009).
-- 일반적인 용량의 ICG는 췌장관암(pancreatic adenocarcinoma)과 정상 췌장 조직을 명확히 구분하지 못했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43088982/) · [DOI](https://doi.org/10.3390/diagnostics16223901) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13803125/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43088982)</small>
 
 ---

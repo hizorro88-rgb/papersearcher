@@ -1,0 +1,62 @@
+{
+ "abstract": "Pain associated with perineural invasion (PNI) is a major complication of pancreatic ductal adenocarcinoma (PDAC), yet the underlying cellular contributions remain poorly defined. Using a mouse model of PNI induced by intraneural PDAC cell injection, we show that Schwann cell membrane stretching triggers mechanical allodynia through PIEZO1 activation. PIEZO1 activation in mouse and human Schwann cells elicits intracellular calcium influx, while selective PIEZO1 silencing and genetic deletion prevent allodynia. RNA sequencing revealed that PIEZO1 activation induces fibroblast growth factor 9 (FGF9) upregulation. In human pancreatic cancer samples, FGF9 levels are higher in invaded nerves compared to non-invaded nerves, and tumor FGF9 expression correlates with pain intensity. Transcriptomic analysis of sensory neurons further indicated that FGF9-FGF receptor signaling induces carbonic anhydrase upregulation, disrupting pH homeostasis and promoting proton-dependent neuronal hyperexcitability through transient receptor potential vanilloid 1 and acid-sensing ion channels to signal pain. These findings identify a Schwann cell-sensory neuron axis driving PNI-associated pain and highlight PIEZO1-FGF9 signaling as a potential therapeutic target in PDAC.",
+ "authors": [
+  "Marini M",
+  "Bellantoni E",
+  "Chieca M",
+  "Mastricci A",
+  "Landini L",
+  "Battirossi E",
+  "Villa G",
+  "Foggi Viligiardi T"
+ ],
+ "categories": [
+  "basic",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-23",
+ "history": [
+  {
+   "date": "2026-12-23",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43224041",
+ "importance": 0.54,
+ "key_points_ko": [
+  "생쥐 및 인체 슈반 세포에서 PIEZO1 활성화가 칼슘 유입과 FGF9 발현 증가를 유발함을 확인했습니다.",
+  "실제 췌장암 환자의 조직에서 신경이 침윤된 부위는 FGF9 수치가 더 높았으며, 종양의 FGF9 발현량은 통증 강도와 상관관계를 보였습니다.",
+  "FGF9 신호전달은 감각 신경의 탄산탈수효소를 증가시켜 pH 균형을 무너뜨리고 TRPV1 및 산 감지 이온 채널(ASIC)을 통해 통증을 유발합니다."
+ ],
+ "last_updated": "2026-12-23",
+ "links": {
+  "doi": "10.1038/s41593-026-02532-5",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43224041"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-21",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Nat Neurosci",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43224041/"
+ },
+ "summary_ko": "췌장관선암(PDAC)의 신경주위 침윤(PNI)으로 인한 통증의 세포학적 발생 기전을 규명한 기초 연구입니다. 연구진은 생쥐 모델과 인체 세포를 통해 슈반 세포(Schwann cell)의 PIEZO1 단백질 활성화가 섬유아세포 성장인자 9(FGF9) 발현을 증가시킴을 확인했습니다. 증가된 FGF9은 감각 신경세포의 수용체와 결합하여 세포 내 pH 항상성을 깨뜨리고 신경 과흥분성을 유발하여 통증을 일으킵니다. 이 연구는 췌장암 환자의 신경 침윤 통증을 줄이기 위한 새로운 치료 타깃으로 PIEZO1-FGF9 신호전달 경로를 제시합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Schwann cell PIEZO1 mediates pain from tumor perineural invasion through neuronal FGF receptor signaling",
+ "title_ko": "슈반 세포의 PIEZO1이 신경 FGF 수용체 신호전달을 통해 종양 신경주위 침윤으로 인한 통증을 매개함",
+ "trial": null,
+ "type": "paper"
+}

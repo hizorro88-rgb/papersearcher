@@ -11,11 +11,12 @@
   "Wang Y"
  ],
  "categories": [
+  "basic",
   "drug",
   "treatment"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "preclinical",
  "first_seen": "2026-12-22",
  "history": [
   {
@@ -25,13 +26,17 @@
   }
  ],
  "id": "pmid:43218663",
- "importance": 0.6,
- "key_points_ko": [],
- "last_updated": "2026-12-22",
+ "importance": 0.54,
+ "key_points_ko": [
+  "USP16은 젬시타빈 저항성을 가진 췌관선암(PDAC)에서 현저히 과발현되어 있으며 전이 및 예후 불량과 연관되어 있습니다.",
+  "유전적 또는 약물학적 USP16 억제는 췌관선암(PDAC)의 진행을 억제하고 젬시타빈 감수성을 회복시켰습니다.",
+  "USP16은 FUBP1을 안정화하고 LDHA 전사를 강화하여 해당 대사를 재프로그래밍하는 것으로 나타났습니다."
+ ],
+ "last_updated": "2026-12-23",
  "links": {
   "doi": "10.1007/s00018-026-06466-w",
   "nct": [],
-  "pmcid": null,
+  "pmcid": "PMC13889864",
   "pmid": "43218663"
  },
  "pub_types": [
@@ -48,11 +53,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43218663/"
  },
- "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) is highly lethal due to its aggressive biology and chemoresistance. Gemcitabine-based therapy remains a first-line backbone, yet intrinsic and acquired resistance frequently limits durable benefit and the underlying mechanisms remains poorly understood.",
- "summary_source": "excerpt",
+ "summary_ko": "췌관선암(PDAC) 환자에서 USP16의 과발현이 종양의 진행과 젬시타빈(gemcitabine) 저항성을 유발하는 기전을 규명한 연구입니다. 연구진은 USP16이 FUBP1과 LDHA를 조절하여 해당과정(glycolysis)을 촉진하며, METTL3 및 IGF2BP1 경로가 USP16의 과발현에 기여함을 밝혔습니다. 세포 및 동물 실험에서 USP16을 억제했을 때 종양 진행이 억제되고 젬시타빈 감수성이 회복되었습니다. 초록에 환자 대상 임상시험 수치나 반응률은 명시되지 않았습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "USP16 promotes pancreatic ductal adenocarcinoma progression and gemcitabine resistance through FUBP1/LDHA axis-mediated glycolysis",
- "title_ko": null,
+ "title_ko": "USP16은 FUBP1/LDHA 축을 통한 해당과정을 매개하여 췌장관선암의 진행과 젬시타빈 저항성을 촉진합니다",
  "trial": null,
  "type": "paper"
 }

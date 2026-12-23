@@ -1,0 +1,62 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) exhibits profound tumor microenvironment heterogeneity, and conventional prognostic tools often fail to adequately quantify critical features like the lymphocyte-stroma ratio (LSR). Manual assessment of LSR is prone to variability and inefficiency, which limits its clinical utility. We developed a Vision Transformer-based model using whole-slide images (WSIs) from multiple centers for training and validation. Our model achieved high accuracy in tissue classification and demonstrated that higher LSR is significantly correlated with improved overall survival. Kaplan-Meier survival curves indicated a significantly higher risk for the LSR-low group in both development (P = 0.002) and multicenter cohorts (P < 0.001). We also built an online platform for automated WSI segmentation and quantification, providing both visualization and quantification of tissue categories. This study establishes a robust, automated LSR quantification system validated across multicenter PDAC cohorts, offering a scalable solution for precision oncology by linking computational biomarkers to therapeutic outcomes.",
+ "authors": [
+  "Li X",
+  "Lv C",
+  "Ma H",
+  "Sun Y",
+  "Hu S",
+  "Song T",
+  "Xu X",
+  "Fan Y"
+ ],
+ "categories": [
+  "diagnosis",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-23",
+ "history": [
+  {
+   "date": "2026-12-23",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43223983",
+ "importance": 0.63,
+ "key_points_ko": [
+  "비전 트랜스포머 기반 딥러닝 모델을 활용해 다기관 췌장암 환자의 전체 슬라이드 이미지(WSI) 분석을 성공적으로 수행했습니다.",
+  "림프구-간질 비율(LSR)이 높은 환자군은 LSR이 낮은 환자군에 비해 전체 생존기간(OS)이 유의하게 길었습니다.",
+  "LSR 저하군은 개발 코호트(P=0.002) 및 다기관 검증 코호트(P<0.001) 모두에서 사망 위험이 유의하게 높은 것으로 확인되었습니다."
+ ],
+ "last_updated": "2026-12-23",
+ "links": {
+  "doi": "10.1038/s41746-026-03207-y",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43223983"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-09-15",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "NPJ Digit Med",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43223983/"
+ },
+ "summary_ko": "연구진은 비전 트랜스포머(Vision Transformer) 기반 딥러닝 모델을 개발하여 췌장암 병리 전체 슬라이드 이미지(WSI)에서 림프구-간질 비율(LSR)을 자동으로 정량화했습니다. 다기관 환자 코호트 분석 결과, 높은 LSR은 환자의 전체 생존기간(OS) 향상과 유의미하게 연관되어 있었습니다. 반면 LSR이 낮은 환자군은 개발 코호트 및 다기관 검증 코호트 모두에서 사망 위험이 유의하게 높았습니다. 또한 실시간 병리 조직 분할 및 정량화를 위한 온라인 플랫폼도 함께 구축되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Automated pancreatic cancer pathology image segmentation using deep learning to quantify lymphocyte stroma ratio",
+ "title_ko": "딥러닝을 활용한 췌장암 병리 이미지 자동 분할 및 림프구-간질 비율 정량화",
+ "trial": null,
+ "type": "paper"
+}

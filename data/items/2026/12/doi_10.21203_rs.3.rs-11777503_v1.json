@@ -1,0 +1,53 @@
+{
+ "abstract": "<title>Abstract</title>  <p>  Purpose  This study aimed to investigate a molecular probe,  <sup>131</sup>  I-Caerin 1.1,  <italic>in-vivo</italic>  tumor-targeting properties in pancreatic cancer. Methods  The peptide Caerin 1.1 was radiolabeled with  <sup>131</sup>  I using the chloramine-T method, and optimal labeling conditions were determined. The labeling efficiency was analyzed using thin-layer chromatography. The stability of  <sup>131</sup>  I-Caerin 1.1 was assessed in saline and serum, whereas its lipophilicity was evaluated by calculating the lipid–water partition coefficient. The  <italic>in-vivo</italic>  targeting ability of  <sup>131</sup>  I-Caerin 1.1 was investigated in xenograft models derived from PANC-1 cell lines. Results  The radiolabeling efficiency of  <sup>131</sup>  I-Caerin 1.1 was 94.682%. In vitro stability experiments demonstrated that the radiochemical purity of the probe remained stable in both saline and serum. The lipid–water partition coefficient was 0.199 ± 0.056, indicating lipophilicity. Tumor-specific accumulation of  <sup>131</sup>  I-Caerin 1.1 was observed in tumor-bearing models 24 hours after injection. Conclusion  The molecular probe  <sup>131</sup>  I-Caerin 1.1 was demonstrated good in vitro stability and favorable lipophilic properties. In pancreatic cancer xenografts, the probe demonstrated tumor-specific accumulation.  </p>",
+ "authors": [
+  "Ma Z",
+  "lv B",
+  "Du L",
+  "Li Y."
+ ],
+ "categories": [
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-23",
+ "history": [
+  {
+   "date": "2026-12-23",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.21203/rs.3.rs-11777503/v1",
+ "importance": 0.57,
+ "key_points_ko": [],
+ "last_updated": "2026-12-23",
+ "links": {
+  "doi": "10.21203/rs.3.rs-11777503/v1",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-21",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Research Square",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1399514"
+ },
+ "summary_ko": "<title>Abstract</title>  <p>  Purpose  This study aimed to investigate a molecular probe,  <sup>131</sup>  I-Caerin 1.1,  <italic>in-vivo</italic>  tumor-targeting properties in pancreatic cancer. Methods  The peptide Caerin 1.1 was radiolabeled with  <sup>131</sup>  I using the chloramine-T method, and optimal labeling conditions were determined.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Preliminary Evaluation of 131I-Caerin 1.1 in Pancreatic Cancer Tumor Models",
+ "title_ko": null,
+ "trial": null,
+ "type": "preprint"
+}

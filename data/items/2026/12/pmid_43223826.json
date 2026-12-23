@@ -1,0 +1,62 @@
+{
+ "abstract": "BACKGROUND: Pancreatic ductal adenocarcinoma (PDAC) is one of the most lethal malignancies, and increasing evidence suggests that oral microbial dysbiosis is associated with its development. However, the contribution of the oral virome to PDAC remains poorly understood.\nMETHODS: In this study, we established a comprehensive oral virome genome database and performed an in-depth metagenomic analysis of saliva samples from 46 patients with PDAC and 223 healthy controls (HC).\nRESULTS: Although viral richness and alpha diversity showed no significant differences between groups, beta diversity analysis revealed a shift in overall oral virome composition in PDAC. A total of 264 viral operational taxonomic units (vOTUs) were differentially abundant between PDAC and HC. At the family level, the abundance of Microviridae differed significantly between the two cohorts. Virus-host association analysis further showed differences in predicted host range and host preference between groups. In particular, HC-enriched viruses were mainly linked to Streptococcus, whereas PDAC -enriched viruses were more frequently associated with Prevotella and Bulleidia. Cross-kingdom network analysis based on differentially abundant taxa showed no statistically significant differences after Holm correction. Finally, random forest models based on viral and bacterial features showed potential for distinguishing PDAC from HC. The merged model achieved the highest numerical AUC (92.18%), although none of the pairwise differences in AUC were statistically significant based on paired DeLong tests with Holm correction.\nCONCLUSIONS: Together, these findings characterize alterations in the oral virome in PDAC and highlight its potential as a source of biomarkers for PDAC detection.",
+ "authors": [
+  "Wang M",
+  "Zhang Y",
+  "Xing G",
+  "Chu T",
+  "Yan Q",
+  "Li S",
+  "Li Y"
+ ],
+ "categories": [
+  "diagnosis",
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-23",
+ "history": [
+  {
+   "date": "2026-12-23",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43223826",
+ "importance": 0.72,
+ "key_points_ko": [
+  "췌관선암 환자 46명과 건강한 대조군 223명의 타액 검체를 바탕으로 구강 바이러스군을 심층 분석했습니다.",
+  "총 264개의 바이러스 작용분류단위(vOTUs) 및 마이크로비리대(Microviridae) 과 수준에서 두 군 간 유의미한 양적 차이가 관찰되었습니다.",
+  "바이러스 및 세균 특성을 결합한 분석 모델은 최고 92.18%의 AUC 수치를 보여 췌관선암 진단 보조 가능성을 제시했습니다."
+ ],
+ "last_updated": "2026-12-23",
+ "links": {
+  "doi": "10.1016/j.pan.2026.12.002",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43223826"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-08",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Pancreatology",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43223826/"
+ },
+ "summary_ko": "본 연구는 췌관선암(PDAC) 환자 46명과 건강한 대조군 223명의 타액 검체를 이용해 구강 바이러스군(oral virome)을 분석했습니다. 분석 결과 췌관선암 환자군에서 구강 바이러스군의 전체적인 구성 차이가 확인되었습니다. 특히 건강한 대조군은 스트렙토코커스(Streptococcus) 연관 바이러스가 우세했던 반면, 췌관선암 환자는 프레보텔라(Prevotella) 및 불레이디아(Bulleidia) 연관 바이러스가 풍부했습니다. 바이러스와 세균 특성을 결합한 무작위 숲(random forest) 분석 모델은 췌관선암 구분에서 92.18%의 수신자 판단 특성 곡선 아래 면적(AUC)을 기록하여 조기 진단 바이오마커로서의 가능성을 나타냈습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Characterization of the oral virome in patients with pancreatic ductal adenocarcinoma",
+ "title_ko": "췌관선암 환자의 구강 바이러스군 특성 분석",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,60 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is characterized by a dismal prognosis and limited therapeutic options. Although retinoic acid receptor responder protein 3 (RARRES3) has been historically regarded as a tumor regulator in various malignancies, its specific role and upstream regulatory mechanisms in PDAC progression remain largely unexplored. In this study, we utilized ChIP‑qPCR together with promoter luciferase reporter assays to demonstrate that RARRES3 is a transcriptional target up‑regulated by H3K18 lactylation (H3K18la) in PDAC. Functional assays both in vitro and in vivo, combined with co-immunoprecipitation (Co-IP), ubiquitination assays, and Western blotting, were employed to investigate the regulatory axis involving RARRES3, Annexin A2 (ANXA2), and the NF-κB/STAT3 pathway, while the clinical relevance was assessed using human PDAC tissues. We found that high expression of RARRES3, driven by H3K18la, was significantly associated with poor prognosis in PDAC patients. Functionally, RARRES3 overexpression promoted PDAC cell proliferation and angiogenesis, whereas its silencing exerted opposite effects. Mechanistically, RARRES3 interfered with ANXA2 binding to TRIM21, attenuating TRIM21-mediated ubiquitination and stabilizing ANXA2 protein levels. The accumulated ANXA2 subsequently activated the NF-κB and STAT3 signaling pathways, driving malignant phenotypes. In conclusion, our study reveals that H3K18la-driven RARRES3 transcription facilitates PDAC progression by stabilizing ANXA2 via inhibiting its ubiquitination, which in turn activates the NF-κB and STAT3 pathways. These findings highlight RARRES3 as a potential prognostic biomarker and therapeutic target for pancreatic cancer.",
+ "authors": [
+  "Lu Y",
+  "Zhang Q",
+  "Yu Y",
+  "Zhang X",
+  "Cheng G",
+  "Zhang J",
+  "Zhou X"
+ ],
+ "categories": [
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-23",
+ "history": [
+  {
+   "date": "2026-12-23",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43223100",
+ "importance": 0.64,
+ "key_points_ko": [
+  "H3K18 락틸화(H3K18la)로 유도된 RARRES3의 고발현은 췌장관선암(PDAC) 환자의 나쁜 예후와 유의하게 연관되어 있습니다.",
+  "RARRES3는 ANXA2 단백질의 유비퀴틴화를 억제하여 ANXA2의 안정성을 높이고 분해를 막습니다.",
+  "축적된 ANXA2는 NF-κB 및 STAT3 신호전달 경로를 활성화하여 췌장암 세포의 증식과 혈관 신생을 촉진합니다."
+ ],
+ "last_updated": "2026-12-23",
+ "links": {
+  "doi": "10.1016/j.tice.2026.104287",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43223100"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-19",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Tissue Cell",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43223100/"
+ },
+ "summary_ko": "본 연구는 히스톤 H3 18번 리신 락틸화(H3K18la)에 의해 발현이 증가하는 RARRES3 단백질이 췌장관선암(PDAC)의 악성화에 미치는 기전을 규명했습니다. 연구진은 세포 및 동물 실험을 통해 RARRES3 발현 증가가 췌장암 환자의 불량한 예후와 연관되어 있음을 확인했습니다. RARRES3는 ANXA2 단백질의 분해를 막아 안정화하고 NF-κB 및 STAT3 신호전달 경로를 활성화하여 암세포 증식과 혈관 신생을 촉진했습니다. 결과적으로 RARRES3는 췌장암의 예후 바이오마커이자 새로운 치료 표적으로 제시되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "H3K18la-driven RARRES3 facilitates pancreatic cancer proliferation and angiogenesis via NF-κB/STAT3 pathway in ANXA2-ubiquitination reliant manner",
+ "title_ko": "H3K18la에 의해 유도된 RARRES3의 ANXA2 유비퀴틴화 조절을 통한 췌장암 증식 및 혈관 신생 촉진 기전",
+ "trial": null,
+ "type": "paper"
+}

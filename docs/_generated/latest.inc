@@ -1,6 +1,6 @@
-<div class="ps-stats"><div class="ps-stat"><b>1,959</b><span>누적 수집<br><small>논문·소식 1,280 · 임상시험 679</small></span></div><div class="ps-stat"><b>+11</b><span>오늘 신규<br><small>갱신 7건</small></span></div><div class="ps-stat"><b>33</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
+<div class="ps-stats"><div class="ps-stat"><b>1,983</b><span>누적 수집<br><small>논문·소식 1,298 · 임상시험 685</small></span></div><div class="ps-stat"><b>+24</b><span>오늘 신규<br><small>갱신 12건</small></span></div><div class="ps-stat"><b>33</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
 
-최근 수집일: [2026-12-22](_generated/daily/2026/12/22.md)
+최근 수집일: [2026-12-23](_generated/daily/2026/12/23.md)
 
 <a id="nct-nct07491445"></a>
 #### [전이성 췌관선암 환자의 1차 치료로서 daraxonrasib 단독 및 daraxonrasib + GnP 병용요법에 대한 3상 연구](https://clinicaltrials.gov/study/NCT07491445)
@@ -36,50 +36,48 @@
 <small>[원문](https://clinicaltrials.gov/study/NCT07562152) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07562152)</small>
 
 ---
-<a id="pmid-43188849"></a>
-#### [췌장암 환자의 단계적 완화의료 촉진을 위한 디지털 보완 지역사회 보건인력 주도 중재(PAL-CHW-PDAC)의 초기 효능을 평가한 무작위 대조 연구](https://pubmed.ncbi.nlm.nih.gov/43188849/)
-<small>A randomized controlled trial to evaluate the preliminary efficacy of PAL-CHW-PDAC, a digitally enhanced CHW-led intervention to facilitate stepped palliative care in patients with pancreatic cancer</small>
+<a id="pmid-43224450"></a>
+#### [체계적 문헌고찰 및 메타분석에 기반한 근치적 절제술 후 췌장암 환자의 조기 재발 위험 점수화 시스템 개발 및 검증](https://pubmed.ncbi.nlm.nih.gov/43224450/)
+<small>Development and validation of a scoring system for early recurrence risk in patients with pancreatic cancer after radical resection based on systematic review and meta-analysis</small>
 
-`논문` `무작위` `지지요법·삶의질` `치료 전반` `임상시험` · 2026-12-15 · PubMed · Cancer · 중요도 0.90
+`논문` `메타분석` `수술` `치료 전반` `진단·조기발견` `제약사·규제` · 2026-10-02 · PubMed · World J Surg Oncol · 중요도 0.83
 
-새롭게 진단받은 췌관선암(PDAC) 환자와 가족 간병인을 대상으로 지역사회 보건인력(CHW) 주도의 디지털 보완 완화의료 중재(PAL-CHW-PDAC)의 효과를 평가한 무작위 대조 임상시험입니다. 총 60명의 환자와 59명의 가족 간병인이 중재군(12주간 6회 CHW 방문)과 대조군(표준 교육 및 정기 점검)으로 1:1 무작위 배정되었습니다. 12주 후 중재군은 대조군에 비해 신체적 증상 부담 개선 경향을 보였으며 환자의 심리적 스트레스는 유의하게 감소했습니다. 또한 간병인의 돌봄 준비도가 향상되고 사전 연명의료 계획 작성률이 높아졌습니다.
+근치적 절제술을 받은 췌장암 환자 13,009명을 포함한 33개 코호트 연구의 메타분석을 바탕으로 조기 재발 위험 점수화 시스템을 구축했습니다. 연구 결과 수술 전후 CA19-9 수치 상승, 종양 크기 3cm 초과, 불량한 분화도, 림프절 전이, R1 절제면, 보조 항암치료 미시행 등이 주요 위험 인자로 확인되었습니다. 중국 단일 기관 코호트에서 진행된 외부 검증 결과 곡선하면적(AUC) 0.753으로 우수한 예측 성능을 보였습니다. 이 점수화 모델은 수술 후 환자의 맞춤형 추적 관찰 전략 수립 및 치료 결정에 유용한 도구로 평가됩니다.
 
-- 12주 시점 신체적 증상 부담 점수(NCCN/FACT)는 중재군에서 4.99점 개선된 반면 대조군에서는 0.80점 감소했습니다(조정 평균 차이 5.79점, P = .08).
-- 환자의 심리적 스트레스 점수(NCCN Distress Thermometer)는 중재군에서 2.90점 감소하여 대조군의 0.40점 감소에 비해 유의하게 크게 줄어들었습니다(P < .001).
-- 사전 연명의료 계획 완료율은 중재군이 86%로 대조군의 31%에 비해 유의하게 높았습니다(P < .001).
+- 33개 코호트 연구, 13,009명의 절제술 시행 췌관선암 환자 데이터를 바탕으로 조기 재발 예측 모델을 수립했습니다.
+- 수술 전후 CA19-9 상승(>37 U/mL), 종양 크기 3cm 초과, G3-4 분화도, 미세혈관 침윤, R1 절제, 림프절 전이, 보조 항암치료 미시행, CACI 점수 4 이상이 유의한 위험 인자였습니다.
+- 외부 검증 코호트에서 수신자 조작 특성 곡선하면적(AUC)은 0.753(95% CI: 0.684-0.822)이었으며 최적 기준치 18.5에서 민감도 86.5%, 특이도 61.5%를 기록했습니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43188849/) · [DOI](https://doi.org/10.1002/cncr.70717) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43188849)</small>
-
----
-<a id="pmid-43187745"></a>
-#### [진행성 고형암 및 췌장암 환자를 대상으로 한 조직인자 표적 항체-약물 접합체 MRG004A의 1a/b상 임상시험: 안전성, 약동학 및 항종양 활성](https://pubmed.ncbi.nlm.nih.gov/43187745/)
-<small>MRG004A, an antibody-drug conjugate targeting tissue factor, in advanced solid tumors and pancreatic cancer: safety, pharmacokinetics and antitumor activity of a phase Ia/b study</small>
-
-`논문` `1상` `신약·치료제` `임상시험` `치료 전반` · 2026-12-14 · PubMed · Nat Cancer · 중요도 0.79
-
-진행성 고형암 및 췌관선암(PDAC) 환자를 대상으로 조직인자(TF) 표적 항체-약물 접합체(ADC)인 MRG004A의 안전성과 치료 효과를 평가한 1a/b상 임상시험 결과입니다. 총 161명의 환자가 참여하였으며 이 중 89명의 췌장암 환자가 3주마다 2.0 또는 2.4mg/kg 용량으로 투여받았습니다. 연구 결과 2상 권장 용량(RP2D)은 2.0mg/kg으로 결정되었습니다. 2.0mg/kg 용량을 투여받은 탐색적 2차 치료 췌장암 소집단(10명)에서 객관적 반응률(ORR) 20.0%, 중앙 무진행 생존기간(PFS) 5.8개월, 중앙 전체 생존기간(OS) 13.2개월을 나타냈습니다.
-
-- 전체 161명 중 89명의 췌장암 환자가 참여했으며 2상 권장 용량(RP2D)은 2.0mg/kg으로 확인되었습니다.
-- 3등급 이상의 치료 관련 부작용(TRAE)은 37.9%의 환자에서 발생했고 안구 및 피부 관련 부작용은 대부분 경증으로 조절 가능했습니다.
-- 2.0mg/kg 용량을 투여받은 2차 치료 췌장암 환자 10명에서 확정 객관적 반응률(ORR)은 20.0%였습니다.
-- 해당 2차 치료 소집단의 중앙 무진행 생존기간(PFS)은 5.8개월, 중앙 전체 생존기간(OS)은 13.2개월이었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43187745/) · [DOI](https://doi.org/10.1038/s43018-026-01281-5) · [NCT04843709](https://clinicaltrials.gov/study/NCT04843709) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43187745)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43224450/) · [DOI](https://doi.org/10.1186/s12957-026-04582-2) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43224450)</small>
 
 ---
-<a id="pmid-43182142"></a>
-#### [췌장두부 췌관선암에서 지역 림프절 전이에 대한 불소데옥시글루코스 양전자방출단층촬영/컴퓨터단층촬영(FDG-PET/CT)의 진단 정확도: 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43182142/)
-<small>Diagnostic accuracy of fluorodeoxyglucose-positron emission tomography/computed tomography for regional lymph node metastases in pancreatic head ductal adenocarcinoma: A retrospective cohort study</small>
+<a id="pmid-43193842"></a>
+#### [원발성 및 전이성 췌관선암에서 KRAS 변이와 임상적으로 관련된 동반 변이의 연관성](https://pubmed.ncbi.nlm.nih.gov/43193842/)
+<small>Association of KRAS alteration with clinically relevant co-alterations in primary and metastatic pancreatic ductal adenocarcinoma</small>
 
-`논문` `관찰연구` `진단·조기발견` `수술` `치료 전반` · 2026-12-14 · PubMed · Ann Hepatobiliary Pancreat Surg · 중요도 0.77
+`논문` `관찰연구` `기초연구` `진단·조기발견` `신약·치료제` `치료 전반` · 2026-12-15 · PubMed · Cancer Biol Ther · 중요도 0.77
 
-이 연구는 췌장두부 췌관선암(HOP-PDAC) 환자를 대상으로 수술 전 시행한 불소데옥시글루코스 양전자방출단층촬영/컴퓨터단층촬영(FDG-PET/CT)의 지역 림프절 전이 진단 정확도를 평가했습니다. 조직학적 결과를 기준 삼아 143명의 환자를 대상으로 민감도, 특이도, 양성예측도, 음성예측도, 정확도를 분석했습니다. 연구 결과 수술 전 FDG-PET/CT는 지역 림프절 양성을 발견하는 데 낮은 진단 성능을 보였습니다. 따라서 수술 전 FDG-PET/CT 결과만으로 림프절 절제 범위를 결정해서는 안 됩니다.
+이 연구는 원발성 및 전이성 췌관선암(PDAC) 검체를 대상으로 치료 가능한 유전적 변이의 양상을 분석하기 위한 후향적 연구입니다. 총 441개의 PDAC 검체 분석 결과, KRAS 변이는 84.8%, TP53은 70%, CDKN2A는 26%, ARID1A는 10%의 빈도를 보였습니다. KRAS G12D는 원발성 검체에서, KRAS G12V는 전이성 검체에서 더 흔하게 나타났습니다. KRAS가 변이되지 않은(non-KRAS-altered) 검체에서는 BRAF 변이 및 융합, NRG1 융합을 포함한 7가지 바이오마커가 풍부하게 관찰되었습니다.
 
-- 총 143명의 환자가 연구에 포함되었습니다.
-- FDG-PET/CT의 림프절 전이 진단 민감도는 10.20%, 특이도는 91.11%였습니다.
-- 양성예측도는 71.43%, 음성예측도는 31.78%, 전체 정확도는 35.66%였습니다.
-- 수술 전후 항암 치료 여부와 상관없이 진단 성능은 저조했습니다.
+- 분석 대상은 총 441개의 췌관선암(PDAC) 검체였으며 이 중 54.4%가 전이 부위에서 유래했습니다.
+- 가장 흔한 유전자 변이는 KRAS(84.8%), TP53(70%), CDKN2A(26%), ARID1A(10%) 순이었습니다.
+- KRAS 변이 음성(non-KRAS-altered) 검체에서는 BRAF 변이 및 융합, NRG1 융합 등이 풍부하게 나타났습니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43182142/) · [DOI](https://doi.org/10.14701/ahbps.26-232) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43182142)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43193842/) · [DOI](https://doi.org/10.1080/15384047.2026.2763184) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13885694/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43193842)</small>
+
+---
+<a id="pmid-43202446"></a>
+#### [췌관선암 환자에서 [18F]FDG PET/CT 대사 지표와 전신 염증 지표의 연관성 및 예후적 의의](https://pubmed.ncbi.nlm.nih.gov/43202446/)
+<small>Association of [18F]FDG PET/CT-derived metabolic parameters with systemic inflammatory markers and their prognostic implications in pancreatic ductal adenocarcinoma</small>
+
+`논문` `관찰연구` `진단·조기발견` `치료 전반` · 2026-12-17 · PubMed · Nucl Med Commun · 중요도 0.77
+
+이 연구는 췌관선암(PDAC) 환자 118명을 대상으로 치료 전 시행한 [18F]FDG PET/CT 대사 지표와 전신 염증 지표 사이의 연관성 및 전체 생존기간(OS)에 미치는 예후적 가치를 후향적으로 분석했습니다. 대사 지표인 SUVmax, SUVpeak, MTV, TLG는 혈액 내 다양한 염증 지표(CAR, NLR, PLR, LMR)와 유의미한 상관관계를 보였습니다. 다변량 분석 결과, 높은 SUVmax와 MTV가 불량한 전체 생존기간을 독립적으로 예측하는 인자로 확인되었습니다. 연구진은 PET/CT 대사 지표가 종양 생물학과 환자의 면역·염증 반응을 반영하며 유용한 예후 정보를 제공할 수 있다고 보고했습니다.
+
+- 치료 전 118명의 췌관선암 환자를 분석한 결과, 종양 대사 지표는 전신 염증 지표들과 유의미한 상관관계를 나타냈습니다.
+- 다변량 분석에서 높은 SUVmax(위험비 1.829, P=0.009)와 높은 MTV(위험비 1.922, P=0.039)는 짧은 전체 생존기간과 독립적으로 연관되었습니다.
+- 종양의 대사적 부담과 전신 염증 지표를 함께 평가하는 것이 예후 예측에 도움이 될 수 있음을 시사했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43202446/) · [DOI](https://doi.org/10.1097/MNM.0000000000002288) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43202446)</small>
 
 ---

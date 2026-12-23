@@ -6,6 +6,8 @@
   "Martin Barnes Md"
  ],
  "categories": [
+  "basic",
+  "diagnosis",
   "treatment",
   "drug"
  ],
@@ -24,7 +26,12 @@
  ],
  "id": "pmid:43222479",
  "importance": 0.64,
- "key_points_ko": [],
+ "key_points_ko": [
+  "현미부수체 불안정성 고위험군(MSI-H)은 췌관선암(PDAC)에서 약 0.5%에서 2%로 드물게 나타납니다.",
+  "초기 유전체 프로파일링에서 현미부수체 안정형(MSS)이었던 57세 여성 환자가 여러 차례의 항암 치료 후 순환 종양 DNA 검사에서 MSI-H로 전환되었습니다.",
+  "상태 변화로 인해 pembrolizumab(펨브롤리주맙) 치료 대상이 되었으나, 전이성 질환의 합병증으로 사망했습니다.",
+  "항암 치료 압력에 따른 클론 확장, 공간적 종양 이질성, 검사 방식의 차이 등으로 인해 현미부수체 상태가 변화할 수 있습니다."
+ ],
  "last_updated": "2026-12-22",
  "links": {
   "doi": "10.46883/2026.25921251",
@@ -47,11 +54,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43222479/"
  },
- "summary_ko": "Microsatellite instability-high (MSI-H) status is rare in pancreatic ductal adenocarcinoma (PDAC), occurring in approximately 0.5% to 2% of cases, yet it represents a clinically actionable biomarker predictive of response to immune checkpoint inhibitors. PDAC is typically microsatellite stable (MSS), a status considered static once established by tissue-based testing.",
- "summary_source": "excerpt",
+ "summary_ko": "초치료 당시 현미부수체 안정형(MSS)이었던 57세 여성 전이성 췌관선암(PDAC) 환자의 증례를 보고합니다. 환자는 gemcitabine(젬시타빈)과 nab-paclitaxel(나브-파클리탁셀), modified FOLFIRINOX(폴피리녹스) 등 여러 차례의 항암 치료를 거쳤습니다. 9개월 후 반복한 혈장 기반 종양 유전자 DNA 검사에서 현미부수체 불안정성 고위험군(MSI-H)으로 상태가 변화한 것이 확인되었습니다. 이는 췌장암에서 현미부수체 상태가 고정되어 있지 않고 변화할 수 있음을 시사하며, 질병이 진행하는 환자에게 반복적인 분자 병리 검사의 필요성을 뒷받침합니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Chemotherapy-Associated Microsatellite Instability Status Shift in Metastatic Pancreatic Adenocarcinoma: A Case Report",
- "title_ko": null,
+ "title_ko": "전이성 췌관선암에서 항암화학요법과 관련된 현미부수체 불안정성 상태 변화: 증례 보고",
  "trial": null,
  "type": "paper"
 }

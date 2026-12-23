@@ -1,0 +1,60 @@
+{
+ "abstract": "BACKGROUND: The rising incidental detection of benign and low-grade malignant pancreatic tumors has driven a shift toward parenchyma-sparing laparoscopic local pancreatectomy (LLP). However, real-world evidence on laparoscopic pancreatic enucleation (LPEn) for lesions in close proximity to the main pancreatic duct (MPD) remains limited.\nMETHODS: We retrospectively analyzed 64 consecutive patients undergoing LPEn for benign and low-grade malignant pancreatic tumors between January 2021 and October 2025 at a single high-volume center. Demographics, operative details, perioperative outcomes, and pathological characteristics were extracted from a prospectively maintained database.\nRESULTS: The mean patient age was 51.5 ± 14.2 years, with median tumor size 25.0 mm (IQR 15.0-36.0) and a median tumor-to-MPD distance of 1.7 mm (IQR 0.83-2.6); 31.3% of lesions were located less than 1 mm from the MPD. Laparoscopic completion was achieved in 62 of 64 patients (96.9%). Two patients (3.1%) required conversion to open surgery for inadequate lesion exposure, and there was no mortality. Median operative time was 127.5 min (IQR 90.0-180.0) with median estimated blood loss of 20.0 mL (IQR 20.0-50.0). Clinically relevant postoperative pancreatic fistula (CR-POPF, ISGPS Grade B/C) was reported in 56.3% of cases. The overall postoperative morbidity within 90 days was 59.4% (38/64), and no patient developed Clavien-Dindo grade ≥ IIIb complications. No patient developed new-onset insulin-dependent diabetes or clinically significant exocrine insufficiency during 6-month follow-up.\nCONCLUSIONS: In this single-center series, LPEn for selected lesions in close proximity to the MPD was feasible, with zero mortality, no Clavien-Dindo grade ≥ IIIb morbidity, and preserved endocrine and exocrine function at 6-month follow-up, at the cost of a high rate of CR-POPF. Because MPD stents were placed selectively at the attending surgeon's discretion rather than by protocol, this study cannot establish a protective effect of stenting on fistula severity or procedural safety. The role of selective stenting warrants prospective, protocol-based evaluation.",
+ "authors": [
+  "Zhang J",
+  "Liu X",
+  "Zhuang B",
+  "Hong D"
+ ],
+ "categories": [
+  "surgery",
+  "treatment",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-23",
+ "history": [
+  {
+   "date": "2026-12-23",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43224264",
+ "importance": 0.67,
+ "key_points_ko": [
+  "전체 환자 64명 중 96.9%(62명)가 개복 전환 없이 복강경 췌장 적출술을 완수했습니다.",
+  "임상적으로 의미 있는 췌장 누출(CR-POPF) 발생률은 56.3%였습니다.",
+  "수술 사망률은 0%였으며, Clavien-Dindo IIIb 등급 이상의 중증 합병증 사례는 없었습니다.",
+  "6개월 추적 관찰 결과 새롭게 발생한 인슐린 의존성 당뇨병이나 임상적으로 유의한 외분비 기능 부전은 없었습니다."
+ ],
+ "last_updated": "2026-12-23",
+ "links": {
+  "doi": "10.1186/s12893-026-04246-8",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43224264"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-10-02",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "BMC Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43224264/"
+ },
+ "summary_ko": "본 연구는 주 췌관(MPD)에 가깝게 위치한 양성 및 저악성도 췌장 종양 환자 64명을 대상으로 복강경 췌장 적출술(LPEn)의 안전성과 유효성을 평가한 회고적 연구입니다. 수술 대상 종양과 주 췌관 사이 거리의 중간값은 1.7mm였으며, 전체 환자의 96.9%에서 성공적으로 복강경 수술을 마쳤습니다. 수술 후 임상적으로 의미 있는 췌장 누출(CR-POPF) 비율은 56.3%로 높게 나타났으나, 사망이나 Clavien-Dindo IIIb 등급 이상의 중증 합병증은 없었습니다. 수술 후 6개월 추적 관찰 시 췌장의 내분비 및 외분비 기능은 잘 보존되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Laparoscopic pancreatic enucleation for tumors in close proximity to the main pancreatic duct: a high-volume center experience with selective duct stenting",
+ "title_ko": "주 췌관에 근접한 췌장 종양에 대한 복강경 췌장 적출술: 선택적 췌관 스텐트 절제술 경험",
+ "trial": null,
+ "type": "paper"
+}

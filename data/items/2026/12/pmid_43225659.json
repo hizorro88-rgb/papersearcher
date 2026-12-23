@@ -1,0 +1,59 @@
+{
+ "abstract": "BACKGROUND AND PURPOSE: To quantify residual dose effects of interfractional anatomical variations after contour-based auto-matching in simulated non-adaptive pancreatic radiotherapy.\nMATERIAL AND METHODS: Twenty-five patients receiving 35 Gy in 5 fractions (n = 6), 42 Gy in 15 fractions (n = 7), or 48 Gy in 15 fractions (n = 12) were included (267 fractions). Daily synthetic computed tomography images and contours were registered using in-house contour-based auto-matching software, and reference plans were recalculated without reoptimization or renormalization. Target coverage and gastrointestinal organ-of-interest doses were compared with clinically used adaptive plans. A positioning trade-off analysis included three fractions per regimen with substantial dose-guidance violations. Normal tissue complication probabilities were estimated.\nRESULTS: Median post-registration Dice similarity and Szymkiewicz-Simpson coefficients were 0.96 and 1.00, respectively. Median changes in CTVp+CTVsub D98 % were -4.0, -1.7, and -1.5 percentage points in the 35-Gy, 42-Gy, and 48-Gy groups, respectively. Gastric NTCP did not differ significantly among regimens (p = 0.191), whereas duodenal NTCP was higher in the 48 Gy group than in other groups (adjusted p < 0.05). Adaptive plans showed higher median PTV35/PTV-PRVs D95 % values and fewer gastrointestinal OOI dose-guidance violations. Positioning adjustments for OOI sparing reduced target coverage in all nine fractions.\nCONCLUSIONS: Contour-based auto-matching enabled retrospective quantification of residual dosimetric effects after positioning. Target undercoverage and gastrointestinal dose-guidance violations persisted in the simulated non-adaptive workflow, while adaptive plans improved selected dosimetric endpoints. These findings highlight the limitations of rigid positioning in managing interfractional anatomical variations.",
+ "authors": [
+  "Kishigami Y",
+  "Goto A",
+  "Iwai T",
+  "Yoshimura M",
+  "Mizowaki T",
+  "Nakamura M"
+ ],
+ "categories": [
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-23",
+ "history": [
+  {
+   "date": "2026-12-23",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43225659",
+ "importance": 0.64,
+ "key_points_ko": [
+  "비적응형 치료 시뮬레이션에서 종양 치료 부위(CTV D98 %)의 선량 감소 중앙값은 35 Gy, 42 Gy, 48 Gy 그룹에서 각각 4.0%p, 1.7%p, 1.5%p였습니다.",
+  "십이지장의 정상 조직 합병증 확률(NTCP)은 48 Gy 처방 그룹에서 다른 그룹보다 유의하게 높았습니다(조정된 p < 0.05).",
+  "적응형 치료 계획은 비적응형 시뮬레이션과 비교해 종양 목표선량 전달률을 개선하고 위장관 장기 선량 초과 발생을 줄였습니다."
+ ],
+ "last_updated": "2026-12-23",
+ "links": {
+  "doi": "10.1016/j.phro.2026.101148",
+  "nct": [],
+  "pmcid": "PMC13891159",
+  "pmid": "43225659"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-04",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Phys Imaging Radiat Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43225659/"
+ },
+ "summary_ko": "본 연구는 비적응형 췌장암 방사선 치료에서 분할 치료 간 일어나는 해부학적 변화가 실제 전달되는 방사선량에 미치는 영향을 평가했습니다. 췌장암 환자 25명의 총 267개 분할 치료 데이터를 윤곽 기반 자동 맞춤(contour-based auto-matching) 소프트웨어로 분석했습니다. 비적응형 치료 계획 시뮬레이션에서는 종양 목표 선량 감소와 위장관 장기의 선량 기준 초과가 지속적으로 발견되었습니다. 반면 적응형 방사선 치료(adaptive radiotherapy) 계획은 종양 목표선량을 유지하면서 장기 부작용 위험을 감소시켰습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Dosimetric impact of interfractional anatomical variations in pancreatic radiotherapy assessed using contour-based auto-matching",
+ "title_ko": "윤곽 기반 자동 맞춤을 활용한 췌장암 방사선 치료 내 분할 간 해부학적 변화의 방사선량 영향 평가",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,62 @@
+{
+ "abstract": "BACKGROUND: Molecular subtypes of pancreatic ductal adenocarcinoma (PDAC) have prognostic relevance, but transcriptomic classification is difficult in limited biopsy material. We evaluated a four-marker immunohistochemical classifier comprising GATA6, HNF4α, KRT17, and CK5/6 in endoscopic ultrasound-guided fine-needle aspiration biopsy (EUS-FNAB) specimens.\nMETHODS: This prospective single-center cohort included 160 patients with de novo metastatic PDAC enrolled between January 2022 and December 2023. Pretreatment samples were obtained using a 22-gauge EUS-FNAB needle. Direct cytology smears were used for diagnostic assessment, whereas tissue fragments and microcores were formalin-fixed, paraffin-embedded (FFPE), and evaluated immunohistochemically using a modified Allred score. Tumors were classified as classical, transitional, or basal-like, and associations with clinicopathologic features, treatment response, progression-free survival (PFS), and overall survival (OS) were assessed.\nRESULTS: Eighty-two tumors (51.2%) were classical, 49 (30.6%) transitional, and 29 (18.1%) basal-like. Basal-like tumors were more frequently poorly differentiated (65.5%; p < 0.001), showed multisite metastasis (62.1%; p = 0.011), and had lower objective response (13.8%) and disease-control rates (37.9%). Median PFS was 6.2, 4.2, and 2.8 months (p = 0.012), and median OS was 10.5, 8.5, and 6.0 months (p = 0.003), respectively. Basal-like immunophenotype was independently associated with shorter PFS (adjusted HR, 1.89; p = 0.013) and OS (adjusted HR, 2.09; p = 0.004). Transitional immunophenotype was independently associated with shorter OS (adjusted HR, 1.57; p = 0.022), but not PFS.\nCONCLUSION: Four-marker immunophenotyping was technically applicable and highly reproducible in EUS-FNAB-derived FFPE tissue with adequate viable tumor. Basal-like PDAC was associated with adverse clinicopathologic features, reduced treatment response, and shorter survival. External validation with transcriptomic correlation is warranted.",
+ "authors": [
+  "Ahmed SA",
+  "Amgad M",
+  "Essa FS",
+  "AbdelRaouf ES",
+  "El Hendawy RI",
+  "Abdelhamid MI",
+  "Moustafa M",
+  "Mohammed MS"
+ ],
+ "categories": [
+  "diagnosis",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-23",
+ "history": [
+  {
+   "date": "2026-12-23",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43224915",
+ "importance": 0.75,
+ "key_points_ko": [
+  "중앙 전체 생존기간(OS)은 고전형 10.5개월, 이행형 8.5개월, 기저양 6.0개월로 기저양 아형의 사망 위험이 유의하게 높았습니다(조정 위험비 2.09).",
+  "중앙 무진행 생존기간(PFS)은 고전형 6.2개월, 이행형 4.2개월, 기저양 2.8개월이었습니다.",
+  "기저양 아형은 다발성 전이 비율(62.1%)이 높고 객관적 반응률(13.8%) 및 질병 조절률(37.9%)이 낮았습니다."
+ ],
+ "last_updated": "2026-12-23",
+ "links": {
+  "doi": "10.1002/dc.70241",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43224915"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-21",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Diagn Cytopathol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43224915/"
+ },
+ "summary_ko": "초음파 내시경 유도하 세침흡인생검(EUS-FNAB)으로 진단된 초기 전이성 췌관선암 환자 160명을 대상으로 4가지 면역염색 표지자를 분석했습니다. 환자들의 종양은 고전형(classical, 51.2%), 이행형(transitional, 30.6%), 기저양(basal-like, 18.1%)으로 분류되었습니다. 기저양 아형 환자는 객관적 반응률이 13.8%로 낮았고 중앙 전체 생존기간(OS)이 6.0개월로 고전형의 10.5개월에 비해 유의하게 짧았습니다. 이 검사는 작은 생검 조직에서도 예후 및 치료 반응을 예측하는 데 효과적이었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "EUS-FNAB-Based Four-Marker Immunophenotyping of De Novo Metastatic Pancreatic Ductal Adenocarcinoma Using GATA6, HNF4α, KRT17, and CK5/6: Associations With Pathologic Features, Treatment Response, and Survival",
+ "title_ko": "GATA6, HNF4α, KRT17, CK5/6 4개 표지자를 활용한 EUS-FNAB 기반 전이성 췌관선암의 면역표현형 분류: 병리학적 특징, 치료 반응 및 생존기간과의 연관성",
+ "trial": null,
+ "type": "paper"
+}

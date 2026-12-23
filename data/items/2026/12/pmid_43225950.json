@@ -1,0 +1,63 @@
+{
+ "abstract": "Pancreatic cancer (PC) is a highly aggressive malignancy with dismal prognosis, where distant metastasis and invasive growth severely limit patient survival. Chemokine-like factor (CKLF)-like marvel transmembrane domain-containing 6 (CMTM6) acts as a critical modulator of tumor progression, this study explored the regulatory role of CMTM6 in PC progression. CMTM6 expression in PC and paired adjacent normal tissues was assessed via qRT-PCR, Western blot and immunohistochemistry. Transwell, 3D invasion, tube formation, aortic ring assays and in-vivo metastasis models were applied to characterize its biological functions in PC. Co-immunoprecipitation and ubiquitination assays validated CMTM6-SEMA7A interaction, and subsequent PI3K/AKT pathway activation. CMTM6 was markedly elevated in PC tissues, and its high expression correlated with nerve invasion, postoperative metastasis and unfavorable patient prognosis. Functional assays revealed CMTM6 overexpression promoted PC cell invasion and metastasis, whereas CMTM6 knockdown had reverse effects. Mechanistically, CMTM6 expression was associated with reduced K11-linked polyubiquitination and proteasomal degradation of SEMA7A, thereby stabilizing SEMA7A protein and activating PI3K/AKT signaling to drive PC cell motility and metastasis. Collectively, these results indicate CMTM6 promotes PC invasive and metastatic phenotypes by restraining SEMA7A ubiquitination and activating PI3K/AKT signaling, identifying a previously unreported CMTM6-SEMA7A-PI3K/AKT axis and offering a candidate therapeutic target for metastatic pancreatic cancer.",
+ "authors": [
+  "Lu Y",
+  "Zhang Q",
+  "Yu Y",
+  "Zhang X",
+  "Cheng G",
+  "Zhang J",
+  "Zhou X",
+  "Weng Z"
+ ],
+ "categories": [
+  "basic",
+  "industry",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-23",
+ "history": [
+  {
+   "date": "2026-12-23",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43225950",
+ "importance": 0.57,
+ "key_points_ko": [
+  "췌장암 조직에서 CMTM6 발현이 유의하게 높았으며, 고발현은 신경 침윤, 수술 후 전이, 불량한 예후와 연관되었습니다.",
+  "CMTM6는 SEMA7A의 K11 연결 유비퀴틴화를 감소시켜 SEMA7A 단백질 분해를 억제하고 안정화했습니다.",
+  "안정화된 SEMA7A는 PI3K/AKT 신호 전달 경로를 활성화하여 췌장암 세포의 침윤과 전이를 촉진했습니다."
+ ],
+ "last_updated": "2026-12-23",
+ "links": {
+  "doi": "10.1080/07357907.2026.2778758",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43225950"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-22",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Invest",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43225950/"
+ },
+ "summary_ko": "본 연구는 췌장암(Pancreatic cancer) 진행 과정에서 CMTM6 단백질의 작용 기전을 조사했습니다. 췌장암 조직과 세포 및 동물 실험 분석 결과, CMTM6의 발현 증가는 신경 침윤, 수술 후 전이 및 좋지 않은 예후와 연관되어 있었습니다. 기전적으로 CMTM6는 SEMA7A 단백질의 K11 연결 유비퀴틴화(ubiquitination) 및 분해를 막아 SEMA7A를 안정화하고, PI3K/AKT 신호 전달 경로를 활성화하여 췌장암 전이를 촉진하는 것으로 나타났습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "CMTM6 Promotes Pancreatic Cancer Metastasis via PI3K/AKT Pathway in SEMA7A K11-Linked Ubiquitination Dependent Manner",
+ "title_ko": "CMTM6가 SEMA7A의 K11 연결 유비퀴틴화 조절 및 PI3K/AKT 경로를 통해 췌장암 전이를 촉진함을 규명",
+ "trial": null,
+ "type": "paper"
+}

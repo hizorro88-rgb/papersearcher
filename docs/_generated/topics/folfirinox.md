@@ -17,7 +17,7 @@ search:
 - 종류: 요법
 - 별칭: FOLFIRINOX, mFOLFIRINOX, 폴피리녹스
 
-## 관련 임상시험 (85)
+## 관련 임상시험 (86)
 
 | 시험 | 단계 | 상태 | 국내 |
 |---|---|---|---|
@@ -31,7 +31,7 @@ search:
 | [KRAS G12D 변이 진행성·전이성 췌장암 및 대장암 환자에서 GDC-7035의 안전성과 활성을 평가하는 임상시험](../trials/NCT07859085.md) | 1상 | 모집 예정 | - |
 | [진행성 및 전이성 췌장암에서 변형 FOLFIRINOX와 펜타미딘 병용 임상 1상](../trials/NCT07829185.md) | 1상 | 모집 중 | - |
 | [췌관선암 환자를 대상으로 한 선행요법 avutometinib, defactinib 및 mFOLFIRINOX 병용요법 1/2상…](../trials/NCT07824960.md) | 1상/2상 | 모집 중 | - |
-| [수술 가능 및 경계성 수술 가능 췌관선암 환자를 위한 SMAD4 맞춤형 선행 치료 임상시험 (SMART-PANC)](../trials/NCT07748611.md) | 2상 | 모집 중 | - |
+| [수술 가능 및 경계성 수술 가능 췌관선암 환자를 위한 SMAD4 맞춤형 선행치료(SMART-PANC 임상시험)](../trials/NCT07748611.md) | 2상 | 모집 중 | - |
 | [전이성 췌장관선암 2차 치료로서 serplulimab, bevacizumab, FOLFIRINOX 또는 NALIRIFOX 병…](../trials/NCT07733050.md) | 2상 | 모집 예정 | - |
 | [KRAS 변이 췌장암 환자를 대상으로 티스렐리주맙 병용 여부에 따른 ELI-002 7P 및 mFOLFIRINOX 치료의 안전…](../trials/NCT07671339.md) | 1상 | 모집 중 | - |
 | [경계성 수술 가능 췌관선암 환자를 위한 유전자 서명 기반 맞춤형 선행 항암화학요법 임상시험](../trials/NCT07616362.md) | 2상 | 모집 중 | - |
@@ -95,6 +95,7 @@ search:
 | [전이성 췌장암 1차 환자를 위한 Gembrax 후속 FOLFIRINOX 요법 대 FOLFIRINOX 단독 요법의 유효성 비교…](../trials/NCT05065801.md) | 2상 | 진행 중(모집 종료) | - |
 | [췌장선암 환자를 대상으로 한 수술 전후 항암화학요법과 아나킨라(Anakinra) 병용 요법 2상 임상시험](../trials/NCT04926467.md) | 2상 | 모집 중 | - |
 | [수술 가능 췌장선암 환자에서 수술 전 mFOLFIRINOX와 경구 하이드록시클로로퀸 병용 임상시험](../trials/NCT04911816.md) | 1상/2상 | 모집 중 | - |
+| [전이성 췌장암 환자에서 미타잘리맙과 항암화학요법 병용의 안전성 및 유효성 임상 1b/2상 시험](../trials/NCT04888312.md) | 1상/2상 | 완료 | - |
 | [췌장암 환자의 신체 기능 향상을 위한 원격 근력 운동 중재 연구 (PancStrength 연구)](../trials/NCT04837118.md) | 해당 없음 | 진행 중(모집 종료) | - |
 | [국소 진행성 췌장암 환자에서 GEMBRAX 및 FOLFIRINOX 순차 치료 후 자기공명영상 유도 정위적 방사선 치료](../trials/NCT04570943.md) | 2상 | 모집 중 | - |
 | [수술 전 췌장암 선행화학요법 임상시험 (PANCREAS)](../trials/NCT04452461.md) | 2상 | 모집 중 | - |
@@ -171,12 +172,19 @@ search:
 
 ---
 <a id="pmid-43222479"></a>
-#### [Chemotherapy-Associated Microsatellite Instability Status Shift in Metastatic Pancreatic Adenocarcinoma: A Case Report](https://pubmed.ncbi.nlm.nih.gov/43222479/)
-`논문` `증례` `치료 전반` `신약·치료제` · 2026-12-16 · PubMed · Oncology (Williston Park) · 중요도 0.64
+#### [전이성 췌관선암에서 항암화학요법과 관련된 현미부수체 불안정성 상태 변화: 증례 보고](https://pubmed.ncbi.nlm.nih.gov/43222479/)
+<small>Chemotherapy-Associated Microsatellite Instability Status Shift in Metastatic Pancreatic Adenocarcinoma: A Case Report</small>
 
-Microsatellite instability-high (MSI-H) status is rare in pancreatic ductal adenocarcinoma (PDAC), occurring in approximately 0.5% to 2% of cases, yet it represents a clinically actionable biomarker predictive of response to immune checkpoint inhibitors. PDAC is typically microsatellite stable (MSS), a status considered static once established by tissue-based testing.
+`논문` `증례` `기초연구` `진단·조기발견` `치료 전반` `신약·치료제` · 2026-12-16 · PubMed · Oncology (Williston Park) · 중요도 0.64
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43222479/) · [DOI](https://doi.org/10.46883/2026.25921251) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43222479)</small>
+초치료 당시 현미부수체 안정형(MSS)이었던 57세 여성 전이성 췌관선암(PDAC) 환자의 증례를 보고합니다. 환자는 gemcitabine(젬시타빈)과 nab-paclitaxel(나브-파클리탁셀), modified FOLFIRINOX(폴피리녹스) 등 여러 차례의 항암 치료를 거쳤습니다. 9개월 후 반복한 혈장 기반 종양 유전자 DNA 검사에서 현미부수체 불안정성 고위험군(MSI-H)으로 상태가 변화한 것이 확인되었습니다. 이는 췌장암에서 현미부수체 상태가 고정되어 있지 않고 변화할 수 있음을 시사하며, 질병이 진행하는 환자에게 반복적인 분자 병리 검사의 필요성을 뒷받침합니다.
+
+- 현미부수체 불안정성 고위험군(MSI-H)은 췌관선암(PDAC)에서 약 0.5%에서 2%로 드물게 나타납니다.
+- 초기 유전체 프로파일링에서 현미부수체 안정형(MSS)이었던 57세 여성 환자가 여러 차례의 항암 치료 후 순환 종양 DNA 검사에서 MSI-H로 전환되었습니다.
+- 상태 변화로 인해 pembrolizumab(펨브롤리주맙) 치료 대상이 되었으나, 전이성 질환의 합병증으로 사망했습니다.
+- 항암 치료 압력에 따른 클론 확장, 공간적 종양 이질성, 검사 방식의 차이 등으로 인해 현미부수체 상태가 변화할 수 있습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43222479/) · [DOI](https://doi.org/10.46883/2026.25921251) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43222479)</small>
 
 ---
 <a id="pmid-43193122"></a>

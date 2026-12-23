@@ -1,0 +1,59 @@
+{
+ "abstract": "PURPOSE: Interleukin-6 (IL-6) from cancer-associated fibroblasts contributes to immunotherapy resistance in pancreatic ductal adenocarcinoma (PDAC). Preclinical studies show IL-6 blockade enhances immune checkpoint inhibition through T cell-dependent mechanisms. We conducted a phase Ib/II trial evaluating siltuximab with spartalizumab in metastatic PDAC and hypothesized dual IL-6 and PD-1 blockade would be well tolerated and remodel the tumor microenvironment to overcome immunotherapy resistance.\nPATIENTS AND METHODS: In this single-center, open-label trial, 35 patients were enrolled. Phase Ib dose-escalation (n=10) established safety and the recommended phase II dose (RP2D), followed by phase II expansion (n=25) examining efficacy and immune changes after one cycle of spartalizumab alone or with siltuximab, followed by crossover. Peripheral blood and/or liver biopsies were collected at baseline and on-treatment for correlative studies.\nRESULTS: No dose-limiting toxicities were observed. Median PFS/OS were 2.0/6.2 months in dose-escalation and 1.9/2.8 months in dose-expansion. The regimen was well tolerated, with no objective responses and stable disease in 9.7% of heavily pretreated patients at RP2D. In dose-expansion, peripheral IL-9, IL-12p40, IP-10, and ENA-78/CXCL5 increased with combination therapy but not spartalizumab alone. At later time points and after crossover, circulating Tregs and B cells increased at RP2D. Paired liver biopsies showed sparse lymphocyte infiltration, minimal intratumoral T cell changes, and downward trends in CD68+ and αSMA+ cells.\nCONCLUSIONS: Dual IL-6 and PD-1 blockade was well tolerated and associated with systemic immune modulation in metastatic PDAC but showed limited clinical activity in heavily pretreated patients, supporting additional combination strategies to enhance lymphocyte recruitment and antitumor activity.",
+ "authors": [
+  "Greene E",
+  "Alese OB",
+  "Phillips MJ",
+  "Doxie DB",
+  "Coleman K",
+  "Parihar VC",
+  "Kim J",
+  "Robinson B"
+ ],
+ "categories": [
+  "drug",
+  "treatment",
+  "trial"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-23",
+ "history": [
+  {
+   "date": "2026-12-23",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43226781",
+ "importance": 0.68,
+ "key_points_ko": [],
+ "last_updated": "2026-12-23",
+ "links": {
+  "doi": "10.1158/1078-0432.CCR-26-2645",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43226781"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-22",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Clin Cancer Res",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43226781/"
+ },
+ "summary_ko": "PURPOSE: Interleukin-6 (IL-6) from cancer-associated fibroblasts contributes to immunotherapy resistance in pancreatic ductal adenocarcinoma (PDAC). Preclinical studies show IL-6 blockade enhances immune checkpoint inhibition through T cell-dependent mechanisms.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Clinical and Immunologic Effects of Combined IL-6 and PD-1 Blockade in Patients with Metastatic Pancreatic Ductal Adenocarcinoma",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

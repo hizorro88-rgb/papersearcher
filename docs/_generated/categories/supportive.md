@@ -16,12 +16,93 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 335건 · 최근 30일 132건
+전체 341건 · 최근 30일 133건
 
 월별 보기: [2026-12](supportive/2026-12.md) · [2026-11](supportive/2026-11.md) · [2026-10](supportive/2026-10.md)
 
 ## 최근 30일
 
+<a id="nct-nct04888312"></a>
+#### [전이성 췌장암 환자에서 미타잘리맙과 항암화학요법 병용의 안전성 및 유효성 임상 1b/2상 시험](https://clinicaltrials.gov/study/NCT04888312)
+<small>Safety and Efficacy of Mitazalimab in Combination With Chemotherapy in Pancreatic Cancer Patients</small>
+
+`임상시험` `2상` `신약·치료제` `치료 전반` `지지요법·삶의질` · 2021-05-17 · ClinicalTrials.gov · Alligator Bioscience AB · 중요도 0.87
+
+**NCT04888312** · 1상/2상 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04888312.md)
+
+이전에 치료받은 적이 없는 전이성 췌관선암 환자를 대상으로 CD40 표적 단클론항체인 mitazalimab(미타잘리맙)과 mFOLFIRINOX 병용요법의 안전성과 유효성을 평가한 임상 1b/2상 연구입니다. 1b상 안전성 평가를 통해 권장 2상 용량(RP2D)은 900 µg/kg으로 결정되었습니다. 2상 코호트에서는 객관적 반응률(ORR)을 1차 평가변수로 삼아 치료 효과를 확인하였으며, 450 µg/kg 투여군도 추가로 등록하여 비교 분석을 진행했습니다. 본 등록 정보 요약문에는 구체적인 반응률 및 생존기간 수치는 명시되지 않았습니다.
+
+- 치료 경험이 없는 전이성 췌관선암 환자 95명을 대상으로 진행된 임상 1b/2상 시험입니다.
+- CD40 작용제인 mitazalimab의 권장 2상 용량은 900 µg/kg으로 결정되었습니다.
+- 객관적 반응률 및 생존기간 등의 구체적인 유효성 평가 수치는 초록에 명시되지 않았습니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT04888312) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04888312)</small>
+
+---
+<a id="pmid-43224647"></a>
+#### [Exocrine pancreatic insufficiency: A fresh look at an old disease](https://pubmed.ncbi.nlm.nih.gov/43224647/)
+`논문` `종설` `진단·조기발견` `지지요법·삶의질` · 2026-12-22 · PubMed · JAAPA · 중요도 0.72
+
+Exocrine pancreatic insufficiency (EPI) is defined by the American Gastroenterological Association (AGA) as failure of the pancreas to deliver sufficient digestive enzymes, leading to maldigestion and nutrient malabsorption. Although traditionally associated with pancreatic etiologies such as chronic pancreatitis and pancreatic cancer, EPI is increasingly recognized among patients with "non‑pancreatic" conditions such as types 1 and 2 diabetes mellitus, irritable bowel syndrome, cystic fibrosis …
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43224647/) · [DOI](https://doi.org/10.1097/01.JAA.0000000000000448) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43224647)</small>
+
+---
+<a id="pmid-43226162"></a>
+#### [췌장암 환자의 젬시타빈+나브-팍리탁셀 치료 중 팔로노세트론 기반 덱사메타손 감량 구토방지요법과 혈당 조절: 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43226162/)
+<small>Palonosetron-based dexamethasone-sparing antiemesis and glycemic control during gemcitabine plus nab-paclitaxel for pancreatic cancer: A retrospective cohort study</small>
+
+`논문` `관찰연구` `치료 전반` `지지요법·삶의질` `신약·치료제` · 2026-12-22 · PubMed · J Oncol Pharm Pract · 중요도 0.69
+
+젬시타빈(gemcitabine) 및 나브-팍리탁셀(nab-paclitaxel) 병용요법을 받는 췌장암 환자를 대상으로 덱사메타손(dexamethasone) 감량 구토방지 전략이 혈당 조절에 미치는 영향을 평가한 연구입니다. 기존 3일간 덱사메타손을 투여받은 환자군(24명)과 1일만 투여받은 팔로노세트론(palonosetron) 기반 감량군(71명)을 비교 분석했습니다. 분석 결과 덱사메타손 감량군은 12주 후 당화혈색소(HbA1c) 상승 폭이 현저히 낮았으며 당뇨 약제 조정 비율도 적었습니다. 구토 증상 조절이나 항암제 투여 강도에서는 두 군 간 차이가 관찰되지 않았습니다.
+
+- 덱사메타손 감량군은 기존 치료군에 비해 12주 후 당화혈색소(HbA1c) 증가 폭이 보정치 기준 0.884%p 낮았습니다(P=0.002).
+- 당뇨병 치료 약제의 추가 및 증량 비율은 기존 치료군이 54.2%인 반면 덱사메타손 감량군은 16.9%였습니다.
+- 항암제 상대 투여 강도(RDI), 구토 발생률, 추가 구토억제제 처방률에서는 두 그룹 간 유의미한 차이가 없었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43226162/) · [DOI](https://doi.org/10.1177/10781552261519237) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43226162)</small>
+
+---
+<a id="pmid-43224264"></a>
+#### [주 췌관에 근접한 췌장 종양에 대한 복강경 췌장 적출술: 선택적 췌관 스텐트 절제술 경험](https://pubmed.ncbi.nlm.nih.gov/43224264/)
+<small>Laparoscopic pancreatic enucleation for tumors in close proximity to the main pancreatic duct: a high-volume center experience with selective duct stenting</small>
+
+`논문` `관찰연구` `수술` `치료 전반` `지지요법·삶의질` · 2026-10-02 · PubMed · BMC Surg · 중요도 0.67
+
+본 연구는 주 췌관(MPD)에 가깝게 위치한 양성 및 저악성도 췌장 종양 환자 64명을 대상으로 복강경 췌장 적출술(LPEn)의 안전성과 유효성을 평가한 회고적 연구입니다. 수술 대상 종양과 주 췌관 사이 거리의 중간값은 1.7mm였으며, 전체 환자의 96.9%에서 성공적으로 복강경 수술을 마쳤습니다. 수술 후 임상적으로 의미 있는 췌장 누출(CR-POPF) 비율은 56.3%로 높게 나타났으나, 사망이나 Clavien-Dindo IIIb 등급 이상의 중증 합병증은 없었습니다. 수술 후 6개월 추적 관찰 시 췌장의 내분비 및 외분비 기능은 잘 보존되었습니다.
+
+- 전체 환자 64명 중 96.9%(62명)가 개복 전환 없이 복강경 췌장 적출술을 완수했습니다.
+- 임상적으로 의미 있는 췌장 누출(CR-POPF) 발생률은 56.3%였습니다.
+- 수술 사망률은 0%였으며, Clavien-Dindo IIIb 등급 이상의 중증 합병증 사례는 없었습니다.
+- 6개월 추적 관찰 결과 새롭게 발생한 인슐린 의존성 당뇨병이나 임상적으로 유의한 외분비 기능 부전은 없었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43224264/) · [DOI](https://doi.org/10.1186/s12893-026-04246-8) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43224264)</small>
+
+---
+<a id="pmid-43225112"></a>
+#### [Survival prediction models in patients with pancreatic cancer and type 2 diabetes using machine learning: A 20-year cohort study in Hong Kong, China](https://pubmed.ncbi.nlm.nih.gov/43225112/)
+`논문` `관찰연구` `지지요법·삶의질` `제약사·규제` · 2026-11-20 · PubMed · Glob Health Res Policy · 중요도 0.63
+
+BACKGROUND: Prognostic factors and clinically interpretable survival prediction tools for patients with pancreatic cancer and type 2 diabetes mellitus (T2DM) remain limited. We aimed to identify factors associated with survival, compare survival prediction models, and develop an interpretable risk score for this population.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43225112/) · [DOI](https://doi.org/10.1016/j.ghrp.2026.11.001) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13889591/) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43225112)</small>
+
+---
+<a id="pmid-43224041"></a>
+#### [슈반 세포의 PIEZO1이 신경 FGF 수용체 신호전달을 통해 종양 신경주위 침윤으로 인한 통증을 매개함](https://pubmed.ncbi.nlm.nih.gov/43224041/)
+<small>Schwann cell PIEZO1 mediates pain from tumor perineural invasion through neuronal FGF receptor signaling</small>
+
+`논문` `전임상` `기초연구` `지지요법·삶의질` · 2026-12-21 · PubMed · Nat Neurosci · 중요도 0.54
+
+췌장관선암(PDAC)의 신경주위 침윤(PNI)으로 인한 통증의 세포학적 발생 기전을 규명한 기초 연구입니다. 연구진은 생쥐 모델과 인체 세포를 통해 슈반 세포(Schwann cell)의 PIEZO1 단백질 활성화가 섬유아세포 성장인자 9(FGF9) 발현을 증가시킴을 확인했습니다. 증가된 FGF9은 감각 신경세포의 수용체와 결합하여 세포 내 pH 항상성을 깨뜨리고 신경 과흥분성을 유발하여 통증을 일으킵니다. 이 연구는 췌장암 환자의 신경 침윤 통증을 줄이기 위한 새로운 치료 타깃으로 PIEZO1-FGF9 신호전달 경로를 제시합니다.
+
+- 생쥐 및 인체 슈반 세포에서 PIEZO1 활성화가 칼슘 유입과 FGF9 발현 증가를 유발함을 확인했습니다.
+- 실제 췌장암 환자의 조직에서 신경이 침윤된 부위는 FGF9 수치가 더 높았으며, 종양의 FGF9 발현량은 통증 강도와 상관관계를 보였습니다.
+- FGF9 신호전달은 감각 신경의 탄산탈수효소를 증가시켜 pH 균형을 무너뜨리고 TRPV1 및 산 감지 이온 채널(ASIC)을 통해 통증을 유발합니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43224041/) · [DOI](https://doi.org/10.1038/s41593-026-02532-5) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43224041)</small>
+
+---
 <a id="pmid-43216064"></a>
 #### [췌관선암 관련 당뇨병 환자의 타액 세포외 입자 마커: 제2형 당뇨병과의 탐색적 비교](https://pubmed.ncbi.nlm.nih.gov/43216064/)
 <small>Salivary extracellular particle markers in pancreatic ductal adenocarcinoma-associated diabetes: an exploratory comparison with type 2 diabetes</small>
@@ -2001,83 +2082,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 구체적인 대상 환자 수 및 생존율 통계 수치는 초록에 명시되지 않았습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43067639/) · [DOI](https://doi.org/10.1245/s10434-026-20932-6) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43067639)</small>
-
----
-<a id="nct-nct07700212"></a>
-#### [전이성 췌관선암 환자의 암 관련 악액질에 대한 미경골 신경 차단술의 안전성 및 초기 유효성 평가 1상 임상시험](https://clinicaltrials.gov/study/NCT07700212)
-<small>A Phase 1 Trial Of Safety And Initial Efficacy Of Vagal Nerve Blockade For Cancer-Induced Cachexia In Patients With Metastatic Pancreatic Adenocarcinoma</small>
-
-`임상시험` `1상` `지지요법·삶의질` `치료 전반` `신약·치료제` · 2026-07-13 · ClinicalTrials.gov · M.D. Anderson Cancer Center · 중요도 0.84
-
-**NCT07700212** · 1상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07700212.md)
-
-항암 화학요법을 받는 전이성 췌장암 환자를 대상으로 OnVagus 장치를 이용한 피부 경유 미경골 신경 차단술(tLFVB)의 안전성과 내약성을 평가하는 1상 임상시험입니다. 암으로 인한 체중 감소 증상인 악액질(cachexia)의 억제 효과와 무진행 생존기간(PFS) 및 전체 생존기간(OS)에 미치는 영향을 조사합니다. 전이성 단계에서 1차 항암 치료 후 질병이 진행되었으며 체중이 5% 이상 감소한 환자 10명을 대상으로 진행됩니다.
-
-- OnVagus 장치를 이용한 미경골 신경 차단술의 안전성과 내약성을 1차 목표로 평가합니다.
-- 체중 유지 또는 증가를 기준으로 악액질 억제율을 측정하고 생존기간에 미치는 영향을 분석합니다.
-- 1차 항암 치료 후 질병이 진행되고 체중이 5% 이상 감소한 전이성 췌장암 환자 10명을 모집합니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07700212) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07700212)</small>
-
----
-<a id="pmid-43062045"></a>
-#### [국소 진행성 췌장암에서 장 자가이식을 동반한 근치적 절제술에 대한 국제 전문가 합의](https://pubmed.ncbi.nlm.nih.gov/43062045/)
-<small>International expert consensus on radical resection combined with intestinal autotransplantation for locally advanced pancreatic cancer</small>
-
-`논문` `가이드라인` `수술` `치료 전반` `지지요법·삶의질` · 2026-10-31 · PubMed · Br J Surg · 중요도 0.84
-
-광범위한 장간막 혈관 침범이 있는 국소 진행성 췌장암(LAPC) 환자에게 장 자가이식을 동반한 근치적 절제술(RRCIA)이 잠재적 완치 수술법으로 부상하고 있습니다. 이에 따라 국제 다학제 전문가 패널이 델파이 기법을 활용하여 환자 선별, 수술 전 치료, 수술 전략, 주수술기 관리 등에 관한 20개의 합의 권고안을 도출했습니다. 전문가들은 충분한 선행항암요법(neoadjuvant therapy) 후 경험이 풍부한 고용량(고빈도) 병원에서 매우 선별된 환자에게만 이 수술을 시행하도록 권고했습니다. 또한 혈류가 잘 통하는 장과 회맹판을 보존하고, 항응고 요법, 영양 지원, 보조항암치료 및 체계적인 장기 추적 관찰을 개별화하여 적용할 것을 강조했습니다.
-
-- 총 20개의 합의 항목 중 권고 강도는 강력 권고 6개, 조건부 권고 14개로 구성되었습니다.
-- 장 자가이식 동반 절제술(RRCIA)은 적절한 선행항암치료와 다학제 평가를 거친 고도로 선별된 환자에게만 경험이 많은 대형 센터에서 시행하도록 권고했습니다.
-- 혈류 공급이 원활한 장과 회맹판의 보존을 강조하며, 수술 후 맞춤형 항응고 요법과 영양 공급 및 보조치료의 중요성을 제시했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43062045/) · [DOI](https://doi.org/10.1093/bjs/znag147) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13786162/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43062045)</small>
-
----
-<a id="pmid-43063546"></a>
-#### [간췌장암 수술 후 퇴원 경로에 따른 건강 결과 및 치료 비용 비교: SEER-Medicare 분석](https://pubmed.ncbi.nlm.nih.gov/43063546/)
-<small>Comparing health outcomes and costs of care by discharge disposition after hepatopancreatic cancer surgery: Insights from SEER-medicare</small>
-
-`논문` `관찰연구` `수술` `치료 전반` `지지요법·삶의질` · 2026-11-13 · PubMed · Am J Surg · 중요도 0.68
-
-본 연구는 췌관선암(PDAC) 또는 간내 담도암(iCCA)으로 수술을 받은 65세 이상 환자를 대상으로 퇴원 경로(자택, 가정간호서비스, 전문간호시설, 병원 간 전원)에 따른 예후와 비용을 분석했습니다. 총 4,646명의 환자 중 46.7%가 자택, 32.6%가 가정간호서비스(HHA), 17.2%가 전문간호시설(SNF)로 퇴원했습니다. HHA 퇴원 환자와 비교했을 때, SNF 퇴원 환자는 수술 후 보조 항암치료 및 종양학적 추적관찰을 받을 가능성이 낮았으며 90일 사망률과 재입원율이 더 높았습니다. 결론적으로 수술 후 HHA 이용이나 자택 퇴원이 전문간호시설 이동보다 양호한 회복 결과를 보였습니다.
-
-- 수술을 받은 고령 췌장암 및 간내 담도암 환자 4,646명 중 17.2%가 전문간호시설(SNF)로, 32.6%가 가정간호서비스(HHA)로 퇴원했습니다.
-- HHA 퇴원 대비 SNF 퇴원은 수술 후 보조 항암화학요법(adjuvant chemotherapy)을 받을 확률을 46% 낮추었으며(aOR 0.54), 90일 사망률을 2.06배 높였습니다.
-- 자택으로 직접 퇴원한 환자는 90일 재입원 위험이 22% 감소했습니다(aOR 0.78).
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43063546/) · [DOI](https://doi.org/10.1016/j.amjsurg.2026.117357) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43063546)</small>
-
----
-<a id="pmid-43058631"></a>
-#### [조기 췌장암과 양성 종괴의 감별: 면역-영양 지표의 진단적 우수성](https://pubmed.ncbi.nlm.nih.gov/43058631/)
-<small>Differentiating early-stage pancreatic cancer from benign masses: the diagnostic superiority of immuno-nutritional indices</small>
-
-`논문` `관찰연구` `진단·조기발견` `지지요법·삶의질` · 2026-08-27 · PubMed · BMC Surg · 중요도 0.67
-
-수술 전 조기 췌관선암(PDAC)과 양성 또는 전암성 종괴를 정확히 감별하기 위해 전신 면역-영양 지표의 진단 가치를 분석한 연구입니다. 췌장 종괴로 수술적 절제를 받은 환자 75명(조기 췌장암 21명, 양성/전암성 54명)의 수술 전 일상적인 혈액 검사 결과를 후향적으로 평가했습니다. 분석 결과 PNI, CALLY, NLR, PLR 등의 면역-영양 지표가 표준 종양표지자인 CA 19-9보다 우수한 예측 성능을 보였습니다. 연구진은 이러한 비침습적 혈액 지표가 조기 췌장암 감별 진단을 보완하는 데 유용할 수 있다고 결론지었습니다.
-
-- 예후영양지수(PNI)는 AUC 0.757로 조기 췌장암 예측에서 가장 높은 진단 정확도를 기록했습니다.
-- 조기 췌장암군에서는 양성군에 비해 호중구-림프구 비율(NLR, p=0.010)과 혈소판-림프구 비율(PLR, p=0.007)이 유의하게 높았고, PNI(p=0.001) 및 CALLY(p=0.011) 수치는 유의하게 낮았습니다.
-- 다변량 회귀분석에서 PNI(OR 0.870), CALLY(OR 0.360), NLR(OR 2.204) 및 PLR은 표준 종양표지자 CA 19-9보다 우수한 독립적 악성 예측 인자로 나타났습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43058631/) · [DOI](https://doi.org/10.1186/s12893-026-04153-y) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13786892/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43058631)</small>
-
----
-<a id="pmid-43063789"></a>
-#### [다중 오믹스 및 실험 분석을 통한 췌관선암종의 세포외 기질 리모델링 및 조절 T세포 매개 면역 억제 관련 IGF2BP3-MMP7 패턴 규명](https://pubmed.ncbi.nlm.nih.gov/43063789/)
-<small>Integrated multi-omics and experimental analyses characterize an IGF2BP3-MMP7-associated pattern in extracellular matrix remodeling and Treg-associated immune suppression in pancreatic adenocarcinoma</small>
-
-`논문` `전임상` `기초연구` `신약·치료제` `지지요법·삶의질` · 2026-11-16 · PubMed · Neoplasia · 중요도 0.56
-
-본 연구는 췌관선암종(PAAD)에서 N6-메틸아데노신(m6A) 판독 단백질인 IGF2BP3이 암 진행과 종양 면역 미세환경 리모델링에 미치는 영향을 다중 오믹스 및 세포·동물 실험으로 분석했습니다. IGF2BP3은 췌관선암종에서 유의미하게 발현이 증가되어 있었으며 불량한 예후와 관련이 있었습니다. 연구진은 IGF2BP3 및 그 하위 후보 물질인 MMP7이 조절 T세포(Treg) 침윤 및 면역 억제성 미세환경 형성과 밀접한 공간적 상관관계를 보임을 확인했습니다. 아울러 약물 감수성 분석 및 분자 도킹을 통해 trametinib(트라메티닙)이 고위험군 췌관선암종을 위한 잠재적 치료 후보 물질로 도출되었습니다.
-
-- IGF2BP3 발현은 췌관선암종 환자에서 유의하게 높았으며 불량한 예후와 연관되어 있었습니다.
-- 세포 실험에서 IGF2BP3을 억제했을 때 Panc-1 암세포의 증식, 이동 및 침습이 변화하고 MMP1, MMP7, ITGA2 전사체의 안정성이 감소했습니다.
-- 단일 세포 및 공간 전사체 분석 결과, IGF2BP3과 MMP7은 조절 T세포(Treg)가 풍부한 면역 억제 미세환경과 유의미한 공간적 상관관계를 보였습니다.
-- 약물 감수성 전산 분석 및 분자 도킹 분석을 통해 trametinib(트라메티닙)이 고위험군 췌관선암종의 추가 연구 후보 물질로 제시되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43063789/) · [DOI](https://doi.org/10.1016/j.neo.2026.101406) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43063789)</small>
 
 ---

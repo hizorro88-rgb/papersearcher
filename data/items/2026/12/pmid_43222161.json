@@ -8,6 +8,8 @@
  ],
  "categories": [
   "diagnosis",
+  "treatment",
+  "basic",
   "industry"
  ],
  "entities": [],
@@ -22,7 +24,11 @@
  ],
  "id": "pmid:43222161",
  "importance": 0.72,
- "key_points_ko": [],
+ "key_points_ko": [
+  "위험도 보강, 병렬 정량 영상 입력, 종단적 통합, 적응형 감시, 선택적 확인 또는 차단을 연결하는 5가지 구성 요소 프레임워크를 제안합니다.",
+  "표준화된 자기공명영상(MRI)과 자기공명 담췌관조영술(MR cholangiopancreatography)이 비전리 방사선 종단 백본 역할을 합니다.",
+  "MRI 기반 감시 코호트는 즉시 테스트할 수 있으나, 영상 유도 예방 조치는 현재 임상 권고사항이 아닙니다."
+ ],
  "last_updated": "2026-12-22",
  "links": {
   "doi": "10.1186/s41747-026-00886-w",
@@ -45,11 +51,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43222161/"
  },
- "summary_ko": "Pancreatic ductal adenocarcinoma remains a paradigmatic failure of late diagnosis: conventional imaging is optimised for established structural abnormalities rather than tissue states that precede a visible mass. We propose a five-component preventive imaging ecosystem that separates current practice from preliminary evidence and future hypotheses, trying to outline the perspective of pancreatic cancer imaging in the next decades.",
- "summary_source": "excerpt",
+ "summary_ko": "이 논문은 췌관선암(pancreatic ductal adenocarcinoma) 진단의 한계를 극복하기 위해 향후 수십 년간 발전할 5가지 구성 요소로 이루어진 예방적 영상 검사 생태계를 제안합니다. 임상, 유전적, 분자적 정보를 활용한 사전 확률 향상, 자기공명영상(MRI) 기반의 종단적 추적 검사, CT 방사선학적 특성 분석(radiomics), 종단적 통합 모델 등을 다룹니다. MRI 기반 감시 코호트는 현재 검증이 가능하지만, 정량적 생체표지자(biomarker)와 영상 유도 예방 치료는 임상 도입 전 전향적 검증이 필요합니다. 초록에 명시되지 않은 구체적인 환자 생존율이나 반응률 수치는 없습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Imaging pancreatic cancer in 2050: from detection to risk stratification and interception",
- "title_ko": null,
+ "title_ko": "2050년 췌장암 영상 검사: 조기 발견부터 위험 계층화 및 예방까지",
  "trial": null,
  "type": "paper"
 }

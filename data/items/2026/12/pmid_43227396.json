@@ -1,0 +1,62 @@
+{
+ "abstract": "KRAS mutations are oncogenic for a large percentage of human cancers. Here, we analyze 25 KRAS constructs and 6 PDAC-associated KRAS alleles in pancreas-specific epithelial cells using RNA-seq, phospho-antibody array's, and ELISA-based cytokine analysis. We use two non-transformed inducible epithelial monoculture systems for Multiplexed Assays of Variant Effects. Namely, the isogenic HEK293 screening platform for 25 KRAS constructs and HPNE pancreatic epithelial cells for analysis of 6 of the most common PDAC-associated alleles. We found that KRAS variants grouped along a spectrum, including highly active mutations that regulate epithelial immune-associated and stromal-associated gene expression, intermediate mutations that shift between pro- and anti-inflammatory signaling, and low-transcriptional-response constructs that included WT KRAS and mechanistically distinct dominant-negative, effector-domain variants. This spectrum extended to functional outputs, with G12D-like alleles showing stronger pro-inflammatory-associated programs and cytokine abundance, whereas G12R-like alleles showed TGF-β- and fibrosis-associated programs. Congruently phospho-antibody-array data identified allele-associated phosphorylation patterns involving MEK1/NF-κB and TGF-β/SMAD3 networks. LCK-site signals were exploratory and cannot be interpreted as T-cell receptor signaling in these models. Bulk TCGA-PAAD analyses showed partial concordance with selected expression patterns, although cellular source and causality cannot be assigned. Because KRAS protein abundance and GTP loading were not established as quantitatively equivalent across variants, intrinsic allele effects cannot be completely separated from expression-level effects. Overall, this systematic multi-omic comparison defines mutation-specific KRAS programs and links them to distinct epithelial-intrinsic immune- and stromal-associated molecular programs, providing a comparative framework for allele-associated KRAS cellular and tissue biology and mutation-stratified therapeutic hypotheses.",
+ "authors": [
+  "Zimmermann MT",
+  "Pollin G",
+  "Mathison AJ",
+  "de Assuncao TM",
+  "Li X",
+  "Leverence E",
+  "Jensen D",
+  "Valdivia Esparza GK"
+ ],
+ "categories": [
+  "basic",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-23",
+ "history": [
+  {
+   "date": "2026-12-23",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43227396",
+ "importance": 0.52,
+ "key_points_ko": [
+  "25개 KRAS 구조체와 췌장 상피세포 관련 6개 주요 KRAS 변이 대립유전자의 분자적 특성을 다중 옴닉 기법으로 비교했습니다.",
+  "KRAS G12D 변이는 강한 염증 유발 유전자 프로그램 및 사이토카인 풍부도와 연관되었습니다.",
+  "KRAS G12R 변이는 TGF-β 및 섬유화(fibrosis) 관련 프로그램과 MEK1/NF-κB 및 TGF-β/SMAD3 인산화 네트워크 특성을 나타냈습니다."
+ ],
+ "last_updated": "2026-12-23",
+ "links": {
+  "doi": "10.1158/2767-9764.CRC-26-0579",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43227396"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-22",
+ "relevance": 0.4,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Res Commun",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43227396/"
+ },
+ "summary_ko": "본 연구는 RNA 시퀀싱(RNA-seq)과 인산화 항체 어레이 등을 활용하여 25개 KRAS 구조체와 췌장암(PDAC) 관련 6개 KRAS 대립유전자를 분석했습니다. 분석 결과 KRAS 변이체들은 신호 활성도 및 면역·간질(stromal) 유전자 조절 능력에 따라 다양한 스펙트럼으로 나뉘었습니다. KRAS G12D 유사 변이는 염증 유발 사이토카인 반응이 두드러졌고, G12R 유사 변이는 변환성장인자-베타(TGF-β) 및 섬유화 관련 특성을 보였습니다. 이 결과는 KRAS 변이 유형별 맞춤 치료 가설을 수립하는 데 중요한 기초 정보를 제공합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Combined Transcriptomic and Phosphoproteomic Profiling Enables Functional Inference Across KRAS Variants",
+ "title_ko": "KRAS 변이체 전사체 및 인산화 단백질체 통합 프로파일링을 통한 기능적 추론",
+ "trial": null,
+ "type": "paper"
+}

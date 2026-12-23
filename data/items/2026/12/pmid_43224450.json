@@ -1,0 +1,63 @@
+{
+ "abstract": "BACKGROUND: Early recurrence is a major challenge for patients with pancreatic ductal adenocarcinoma (PDAC) after radical resection. Early identification of high-risk patients is crucial for formulating personalized follow-up strategies and improving prognosis.\nMETHODS: Based on a meta-analysis of 33 cohort studies involving 13,009 patients with PDAC who underwent radical resection, an early recurrence risk scoring system was established. Risk factors and their odds ratios (OR) were extracted, and only factors with statistical significance in the pooled analysis were included in the model. The validation cohort comprised patients who underwent radical resection for PDAC from a single center in China, and the optimal cutoff value was determined using the ROC curve. The Newcastle-Ottawa Scale was used to assess the risk of bias.\nRESULTS: Significant risk factors included: preoperative CA19-9 > 37 U/mL, postoperative CA19-9 > 37 U/mL, tumor size > 3.0 cm, poor tumor differentiation (G3-4), microvascular invasion, positive resection margin (R1), lymph node metastasis, no adjuvant chemotherapy, and Charlson Age-Comorbidity Index ≥ 4. The final scoring system achieved an area under the receiver operating characteristic curve of 0.753 (95% CI: 0.684-0.822) in external validation, with an optimal cutoff value of 18.5 (sensitivity 0.865, specificity 0.615). The calibration curve demonstrated good agreement between predicted probabilities and observed actual probabilities.\nCONCLUSIONS: This scoring system demonstrated preliminary predictive value in the single-center retrospective validation and is expected to serve as a reference tool to assist postoperative decision-making. However, its clinical utility still needs to be further verified in multi-center, prospective cohorts.",
+ "authors": [
+  "Bian C",
+  "Mao A",
+  "Zhou Y",
+  "Li H"
+ ],
+ "categories": [
+  "surgery",
+  "treatment",
+  "diagnosis",
+  "industry"
+ ],
+ "entities": [],
+ "evidence": "meta",
+ "first_seen": "2026-12-23",
+ "history": [
+  {
+   "date": "2026-12-23",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43224450",
+ "importance": 0.83,
+ "key_points_ko": [
+  "33개 코호트 연구, 13,009명의 절제술 시행 췌관선암 환자 데이터를 바탕으로 조기 재발 예측 모델을 수립했습니다.",
+  "수술 전후 CA19-9 상승(>37 U/mL), 종양 크기 3cm 초과, G3-4 분화도, 미세혈관 침윤, R1 절제, 림프절 전이, 보조 항암치료 미시행, CACI 점수 4 이상이 유의한 위험 인자였습니다.",
+  "외부 검증 코호트에서 수신자 조작 특성 곡선하면적(AUC)은 0.753(95% CI: 0.684-0.822)이었으며 최적 기준치 18.5에서 민감도 86.5%, 특이도 61.5%를 기록했습니다."
+ ],
+ "last_updated": "2026-12-23",
+ "links": {
+  "doi": "10.1186/s12957-026-04582-2",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43224450"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Meta-Analysis",
+  "Systematic Review",
+  "Validation Study"
+ ],
+ "published_at": "2026-10-02",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "World J Surg Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43224450/"
+ },
+ "summary_ko": "근치적 절제술을 받은 췌장암 환자 13,009명을 포함한 33개 코호트 연구의 메타분석을 바탕으로 조기 재발 위험 점수화 시스템을 구축했습니다. 연구 결과 수술 전후 CA19-9 수치 상승, 종양 크기 3cm 초과, 불량한 분화도, 림프절 전이, R1 절제면, 보조 항암치료 미시행 등이 주요 위험 인자로 확인되었습니다. 중국 단일 기관 코호트에서 진행된 외부 검증 결과 곡선하면적(AUC) 0.753으로 우수한 예측 성능을 보였습니다. 이 점수화 모델은 수술 후 환자의 맞춤형 추적 관찰 전략 수립 및 치료 결정에 유용한 도구로 평가됩니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Development and validation of a scoring system for early recurrence risk in patients with pancreatic cancer after radical resection based on systematic review and meta-analysis",
+ "title_ko": "체계적 문헌고찰 및 메타분석에 기반한 근치적 절제술 후 췌장암 환자의 조기 재발 위험 점수화 시스템 개발 및 검증",
+ "trial": null,
+ "type": "paper"
+}

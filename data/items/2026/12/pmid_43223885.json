@@ -1,0 +1,63 @@
+{
+ "abstract": "Phosphodiesterase 10 (PDE10) has been noted to be highly expressed in multiple types of cancer and is crucial for the growth and maintenance of cancer cells found in colon, lung, and ovarian cancers. Here, we studied a novel orally bioavailable PDE10 inhibitor, ADT-030, and found that it potently inhibits the proliferation and clonogenicity of KRAS-mutant pancreatic ductal adenocarcinoma (PDAC) cells at levels that block recombinant PDE10. ADT-030 also inhibited PDAC cell motility and triggered G2/M cell cycle halt and programmed cell death. These impacts were facilitated by raised cAMP/cGMP levels, activation of PKA/PKG, reduced β-catenin and RAS signaling. Notably, ADT-030 diminished the proliferation of PDAC cells with KRASG12D and KRASG12C mutations that were resistant to both allele-specific and pan-RAS inhibitors. When administered orally, ADT-030 markedly decreased tumor growth, lowered the metastasis to the lungs and liver, and enhanced survival rates without causing systemic toxicity in both syngeneic and patient-derived xenograft (PDX) models of PDAC. ADT-030 also increased chemotherapy response in orthotopic PDAC models. Immune phenotyping and single-cell RNA sequencing revealed remodeling of the tumor microenvironment by ADT-030 with a more favorable anti-tumor immune profile. The findings suggest that ADT-030 holds promise as a potential drug development candidate for treating KRAS-mutant PDAC by simultaneously targeting key oncogenic signaling pathways, resulting in tumor-intrinsic and immunomodulatory effects.",
+ "authors": [
+  "Bandi DSR",
+  "Nagaraju GP",
+  "Sarvesh S",
+  "Wang J",
+  "Foote JB",
+  "Keeton AB",
+  "Chen X",
+  "Alcantara VR"
+ ],
+ "categories": [
+  "drug",
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-23",
+ "history": [
+  {
+   "date": "2026-12-23",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43223885",
+ "importance": 0.64,
+ "key_points_ko": [
+  "ADT-030은 RAS 억제제에 내성을 가진 KRAS G12D 및 G12C 변이 췌장암 세포에서 증식 억제 효과를 나타냈습니다.",
+  "동물 모델에서 구강 투여 시 전신 독성 없이 종양 성장을 억제하고 간 및 폐 전이를 줄였으며 생존율을 높였습니다.",
+  "종양 미세환경을 항암 면역에 유리하도록 재구성하고 항암 화학요법 반응성을 향상시켰습니다."
+ ],
+ "last_updated": "2026-12-23",
+ "links": {
+  "doi": "10.1038/s41392-026-03050-3",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43223885"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-22",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Signal Transduct Target Ther",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43223885/"
+ },
+ "summary_ko": "본 연구는 구강 투여가 가능한 새로운 포스포디에스테라아제 10(PDE10) 억제제인 ADT-030의 췌장관선암(PDAC) 항암 효과를 평가했습니다. ADT-030은 KRAS 변이 췌장암 세포의 증식을 억제하고 세포 사멸을 유도했습니다. 특히 기존 RAS 억제제에 내성을 보이는 KRAS G12D 및 G12C 변이 세포에서도 세포 증식을 억제했습니다. 동종 이식 및 환자 유래 이종이식(PDX) 동물 모델에서 전신 독성 없이 종양 크기를 줄이고 생존율을 향상시켰습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "ADT-030, a novel PDE10 inhibitor, demonstrates potent antitumor activity in pancreatic ductal adenocarcinoma",
+ "title_ko": "새로운 PDE10 억제제 ADT-030의 췌장관선암종 대상 강력한 항암 활성 확인",
+ "trial": null,
+ "type": "paper"
+}

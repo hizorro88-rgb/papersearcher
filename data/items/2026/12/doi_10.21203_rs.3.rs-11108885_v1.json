@@ -1,0 +1,65 @@
+{
+ "abstract": "<title>Abstract</title>  <p>Background Pancreatic cancer (PC) has a poor prognosis, and treatment options remain limited for patients with metastatic or recurrent disease. Gemcitabine plus nab-paclitaxel (GnP) is an established chemotherapy regimen for advanced PC; however, treatment resistance remains a major clinical challenge. Plasminogen activator inhibitor-1 (PAI-1) is increasingly recognized as a regulator of the tumour microenvironment (TME) and has been implicated in cancer progression and therapeutic resistance. TM5614 is a novel oral small-molecule PAI-1 inhibitor that may modulate the TME and enhance the antitumour activity of chemotherapy. Preclinical evidence supporting the therapeutic potential of PAI-1 inhibition, together with clinical experience with TM5614, provides a rationale for evaluating TM5614 in combination with GnP in patients with metastatic or recurrent PC. Methods This is a multicentre, open-label, single-arm, investigator-initiated Phase II trial evaluating TM5614 in combination with GnP in patients with metastatic or recurrent PC. Fifty patients will be enrolled at three institutions in Japan. TM5614 will be administered orally once daily in combination with intravenous GnP for up to 48 weeks. The primary endpoint is objective response rate within 48 weeks after initiation of protocol treatment, assessed according to Response Evaluation Criteria in Solid Tumors version 1.1 by blinded independent central review. Secondary endpoints include progression-free survival, overall survival, disease control rate, and safety. Discussion This trial will investigate whether pharmacological inhibition of PAI-1 with TM5614 can enhance the antitumour activity of GnP in patients with metastatic or recurrent PC. The study may provide initial clinical evidence supporting TME modulation as a therapeutic strategy for overcoming resistance to chemotherapy in PC and inform subsequent clinical and translational development of PAI-1-targeted therapy. Trial registration Japan Registry of Clinical Trials (jRCT), jRCT2021260008. Registered 31 July 2026.</p>",
+ "authors": [
+  "Shimura M",
+  "Mizuma M",
+  "Kobayashi S",
+  "Ando M",
+  "Kashiwagi R",
+  "Umino Y",
+  "Sato H",
+  "Taniguchi H"
+ ],
+ "categories": [
+  "drug",
+  "trial",
+  "treatment"
+ ],
+ "entities": [
+  "gem-nabp"
+ ],
+ "evidence": "phase2",
+ "first_seen": "2026-12-23",
+ "history": [
+  {
+   "date": "2026-12-23",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.21203/rs.3.rs-11108885/v1",
+ "importance": 0.7,
+ "key_points_ko": [
+  "전이성 또는 재발성 췌장암 환자 50명을 대상으로 TM5614 및 젬시타빈·맙-팍리탁셀 병용요법을 평가하는 2상 임상시험입니다.",
+  "일차 평가변수는 치료 시작 후 48주 이내에 중앙 검토로 평가한 객관적 반응률(ORR)입니다.",
+  "이차 평가변수로는 무진행 생존기간(PFS), 전체 생존기간(OS), 질병 조절률(DCR) 및 안전성이 포함됩니다."
+ ],
+ "last_updated": "2026-12-23",
+ "links": {
+  "doi": "10.21203/rs.3.rs-11108885/v1",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-21",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Research Square",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1399871"
+ },
+ "summary_ko": "본 연구는 전이성 또는 재발성 췌장암 환자를 대상으로 PAI-1(플라스미노겐 활성인자 억제제-1) 억제제인 TM5614와 젬시타빈(gemcitabine) 및 맙-팍리탁셀(nab-paclitaxel) 병용요법의 효과를 평가하는 다기관 2상 임상시험 프로토콜입니다. 일본 내 3개 기관에서 총 50명의 환자를 모집할 예정입니다. 경구 약제인 TM5614를 정맥 주사제인 젬시타빈·맙-팍리탁셀과 함께 최대 48주간 투여합니다. 이 연구는 종양 미세환경(TME) 조절을 통해 항암 화학요법에 대한 내성을 극복할 수 있는지 확인하는 것을 목적으로 합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "A multicentre, open-label, single-arm, investigator-initiated Phase II trial of TM5614 in combination with gemcitabine and nab-paclitaxel for metastatic or recurrent pancreatic cancer: a study protocol",
+ "title_ko": "전이성 또는 재발성 췌장암 환자를 대상으로 한 TM5614 및 젬시타빈·맙-팍리탁셀 병용요법의 다기관 2상 임상시험 프로토콜",
+ "trial": null,
+ "type": "preprint"
+}

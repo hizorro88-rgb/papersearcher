@@ -1,0 +1,52 @@
+{
+ "abstract": "Exocrine pancreatic insufficiency (EPI) is defined by the American Gastroenterological Association (AGA) as failure of the pancreas to deliver sufficient digestive enzymes, leading to maldigestion and nutrient malabsorption. Although traditionally associated with pancreatic etiologies such as chronic pancreatitis and pancreatic cancer, EPI is increasingly recognized among patients with \"non‑pancreatic\" conditions such as types 1 and 2 diabetes mellitus, irritable bowel syndrome, cystic fibrosis transmembrane conductance regulator-related disorders, and even single episodes of acute pancreatitis. Under-recognition leaves many patients with untreated steatorrhea, fat-soluble vitamin deficiency, sarcopenia, and heightened mortality. Current guidelines endorse a tiered workup that integrates clinical presentation, nutritional assessment, cross‑sectional imaging, and indirect pancreatic function testing. Fecal elastase‑1 stool testing often serves as a pragmatic first step in evaluation. After diagnosis, pancreatic enzyme replacement therapy is strongly recommended. Along with enteric‑coated pancrelipase dosing, dietary counseling and annual micronutrient surveillance remain the cornerstones of management.",
+ "authors": [
+  "Sams D"
+ ],
+ "categories": [
+  "diagnosis",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-23",
+ "history": [
+  {
+   "date": "2026-12-23",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43224647",
+ "importance": 0.72,
+ "key_points_ko": [],
+ "last_updated": "2026-12-23",
+ "links": {
+  "doi": "10.1097/01.JAA.0000000000000448",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43224647"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-22",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "JAAPA",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43224647/"
+ },
+ "summary_ko": "Exocrine pancreatic insufficiency (EPI) is defined by the American Gastroenterological Association (AGA) as failure of the pancreas to deliver sufficient digestive enzymes, leading to maldigestion and nutrient malabsorption. Although traditionally associated with pancreatic etiologies such as chronic pancreatitis and pancreatic cancer, EPI is increasingly recognized among patients with \"non‑pancreatic\" conditions such as types 1 and 2 diabetes mellitus, irritable bowel syndrome, cystic fibrosis …",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Exocrine pancreatic insufficiency: A fresh look at an old disease",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}
