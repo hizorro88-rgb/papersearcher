@@ -1,0 +1,57 @@
+{
+ "abstract": "Pancreatic cancer exhibits extremely high malignancy and a poor prognosis. Its dense fibrotic stroma creates a formidable barrier to drug delivery and therapeutic response, challenging conventional treatment paradigms. Consequently, it is imperative to develop advanced drug delivery platforms and efficacious nanomedicines. Herein, we prepared compressively strained Pd@Pt (c-Pd@Pt) metallene, which serves as an efficient cascade nanozyme. The compressive strain and ligand effects in this metallene synergistically promote the efficient decomposition of hydrogen peroxide into oxygen and cytotoxic superoxide anions, a process significantly enhanced under ultrasound irradiation. The enzymatic catalytic reaction mechanisms of c-Pd@Pt metallene were fully elucidated by operando spectroscopy integrated with theoretical simulations. The resulting oxidative stress induces a dual cell death response, pyroptosis and oxeiptosis. Furthermore, we developed a laparoscopic intratumoral injection system that enables direct administration of c-Pd@Pt nanozymes into orthotopic pancreatic tumors using a minimally invasive approach. In vivo experiments confirmed that intratumoral administration of c-Pd@Pt followed by ultrasound treatment achieved significant tumor suppression without observable systemic toxicity. This study provides a potent and translationally promising new strategy for the spatiotemporally controllable treatment of pancreatic cancer.",
+ "authors": [
+  "Sun T",
+  "Wang X",
+  "Li J",
+  "Jiang W",
+  "Zheng X",
+  "Liu W",
+  "Li Q",
+  "Ren J"
+ ],
+ "categories": [
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-24",
+ "history": [
+  {
+   "date": "2026-12-24",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43229624",
+ "importance": 0.66,
+ "key_points_ko": [],
+ "last_updated": "2026-12-24",
+ "links": {
+  "doi": "10.1002/adhm.72164",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43229624"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-22",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Adv Healthc Mater",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43229624/"
+ },
+ "summary_ko": "Pancreatic cancer exhibits extremely high malignancy and a poor prognosis. Its dense fibrotic stroma creates a formidable barrier to drug delivery and therapeutic response, challenging conventional treatment paradigms.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Laparoscopic Delivery of Strain-Engineered Metallene Nanozyme for Dual-Death Therapy Against Pancreatic Cancer",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

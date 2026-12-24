@@ -1,0 +1,62 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is an aggressive malignancy with extremely poor prognosis. Although tissue biopsy before surgery is a common prerequisite and contributes to an initial diagnosis, it does not provide any information about the aggressiveness of the tumor, which is critical for patient management. These data can only be found on the histology report obtained later after surgery. As liquid biopsy could provide informative molecular data much faster, it represents an appropriate candidate to bridge this gap. However, the complexity of data requires the use of advanced machine learning (ML) models for accurate prediction. The present study employs a comprehensive data-driven pipeline to address this important issue. The ML-based ensemble pipeline entailed the appropriate steps for unbiased model training and testing. EV size and surface protein markers quantified via flow cytometry, as CD45, in combination with clinical and laboratory data served as input data. According to our findings, CD45 EV populations outperformed $\\text{CD45}^{+}({0.63})$ and the entire dataset with an AUC of 0.73, indicating that tumor-derived EV subpopulations are more informative than immune-derived ones. These findings highlight the feasibility of incorporating stacking analysis and prediction models into routine clinical procedures and demonstrate the potential of EV-derived features. Clinical Relevance-The integration of EV-derived biomarkers with ensemble learning techniques may enable minimally invasive assessment of PDAC aggressiveness, facilitating earlier risk stratification and personalized treatment strategies both before and after surgery.",
+ "authors": [
+  "Iosif A",
+  "Katsigiannis VE",
+  "Angelioudaki I",
+  "Kigka V",
+  "Tzingounis AG",
+  "Miloulis ST",
+  "Costopoulos M",
+  "Skreka AM"
+ ],
+ "categories": [
+  "diagnosis",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-24",
+ "history": [
+  {
+   "date": "2026-12-24",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43233171",
+ "importance": 0.63,
+ "key_points_ko": [
+  "유세포 분석으로 측정한 세포외 소포체(EV) 크기 및 단백질 마커(CD45 등)와 임상 데이터를 결합해 종양 공격성을 예측하는 머신러닝 모델을 개발했습니다.",
+  "종양 유래로 추정되는 CD45 음성 EV 하위집단 분석 모델이 곡선하면적(AUC) 0.73을 기록하여 CD45 양성(AUC 0.63) 및 전체 데이터셋보다 우수한 예측 성능을 보였습니다.",
+  "액체 생검(liquid biopsy) 기반의 앙상블 모델을 통해 수술 전 조기 위험도 계층화 및 맞춤형 치료 전략 수립 가능성을 제시했습니다."
+ ],
+ "last_updated": "2026-12-24",
+ "links": {
+  "doi": "10.1109/EMBC60369.2026.11836966",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43233171"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-07-01",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Annu Int Conf IEEE Eng Med Biol Soc",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43233171/"
+ },
+ "summary_ko": "췌관선암(PDAC)은 수술 전 조직 생검만으로는 종양의 공격성을 파악하기 어렵다는 한계가 있습니다. 본 연구는 혈액 내 세포외 소포체(EV)의 크기 및 표면 단백질 마커와 임상 데이터를 머신러닝 앙상블 기법으로 분석하는 파이프라인을 구축했습니다. 분석 결과 면역세포 유래가 아닌 종양 유래 세포외 소포체(CD45 음성) 집단이 종양 공격성을 예측하는 데 가장 유용했습니다. 이 기술은 향후 수술 전후 최소 침습적으로 질병의 위험도를 조기에 분류하는 데 기여할 가능성을 보여주었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Stacking Ensemble Learning of Extracellular Vesicle Dynamics Reveals Disease Aggressiveness in Pancreatic Cancer",
+ "title_ko": "세포외 소포체 동역학의 스태킹 앙상블 학습을 통한 췌장암 질병 공격성 규명",
+ "trial": null,
+ "type": "paper"
+}

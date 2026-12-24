@@ -1,0 +1,60 @@
+{
+ "abstract": "INTRODUCTION: Circulating biomarkers that could complement histopathological and imaging assessment of metastatic pancreatic neuroendocrineneoplasms (PNENs) remain insufficiently characterized. This study evaluated serum tissue polypeptide-specific antigen/cytokeratin18 (TPS/CY18) and cancer antigen 125 (CA125) in relation to hepatic metastases (HM) and regional or distant lymph-node metastases(LNM) in well-differentiated PNENs.\nMATERIAL AND METHODS: This prospective, single-center study included 107 patients with well-differentiated PNENs: 60 with grade 1 neuroendocrine tumors (NET G1) and 47 with NET G2. The principal comparison was between patients with and without LNMand/or HM; skeletal and other distant metastases were not included in this definition. Biomarker concentrations were comparedusing the Mann-Whitney U test with Holm correction. Discriminatory performance was assessed using receiver operatingcharacteristic curves, and factors associated with metastatic status were evaluated using multivariable logistic regression.\nRESULTS: Lymph-node metastases and/or HM were present in 42 patients and absent in 65. Tissue polypeptide-specific antigen/cytokeratin 18 concentrations were numerically higher in patients with LNM/HM (median 79.96 vs. 51.64 U/L), but the difference was not significant(Holm-adjusted p = 0.140); the area under the curve (AUC) was 0.585 [95% confidence interval (CI): 0.469-0.700]. Median CA125 concentrationwas 6.95 vs. 5.16 U/mL (raw p = 0.042; Holm-adjusted p = 0.083), with an AUC of 0.617 (95% CI: 0.502-0.726). After adjustment for age, sex, and grade, CA125 showed a weak association with LNM/HM [odds ratio (OR) per doubling = 1.54, 95% CI: 1.04-2.29, p = 0.032],whereas TPS/CY18 did not. Neuroendocrine tumor grade 2 was strongly associated with LNM/HM (OR = 7.42, 95% CI: 3.03-18.17,p < 0.001). Ki-67 and primary tumor size were independently associated with LNM and HM when analyzed separately, while neitherbiomarker independently contributed to the site-specific models.\nCONCLUSIONS: Cancer antigen 125 showed a weak and model-dependent association with LNM/HM but limited discriminatory performance. Tissue polypeptide-specific antigen/cytokeratin 18 provided no independent information. Tumor grade, Ki-67, and tumor sizewere more informative than the circulating biomarkers. These biomarkers should not replace histopathological or imaging assessment.",
+ "authors": [
+  "Rosiek V",
+  "Londzin-Olesik M",
+  "Zemczak A",
+  "Marek B",
+  "Kos-Kudła B"
+ ],
+ "categories": [
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-24",
+ "history": [
+  {
+   "date": "2026-12-24",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43230904",
+ "importance": 0.54,
+ "key_points_ko": [
+  "잘 분화된 췌장 신경내분비종양 환자 107명(1등급 60명, 2등급 47명)을 대상으로 전향적 분석을 진행했습니다.",
+  "CA125는 림프절 및 간 전이와 약한 연관성만 보였으며(오즈비 1.54), TPS/CY18은 유의한 진단 가치를 제공하지 못했습니다(AUC 0.585).",
+  "종양 등급 2등급(NET G2)은 림프절 및 간 전이 위험과 강력하게 연관되어 있었습니다(오즈비 7.42, p < 0.001)."
+ ],
+ "last_updated": "2026-12-24",
+ "links": {
+  "doi": "10.5603/ep.114445",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43230904"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-01-01",
+ "relevance": 0.36,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Endokrynol Pol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43230904/"
+ },
+ "summary_ko": "잘 분화된 췌장 신경내분비종양(PNEN) 환자 107명을 대상으로 혈청 조직 폴리펩티드 특이 항원/시토케라틴 18(TPS/CY18) 및 암 항원 125(CA125) 수치가 간 및 림프절 전이를 진단하는 데 유용한지 평가한 연구입니다. 연구 결과 CA125는 전이 상태와 약한 연관성만을 보였고 TPS/CY18은 유의한 판별 능력을 보여주지 못했습니다. 반면 종양 등급(NET G2), Ki-67 수치, 종양 크기가 전이와 더 밀접한 연관을 나타냈습니다. 따라서 이 혈청 표지자들은 기존 조직병리 검사나 영상 검사를 대체할 수 없습니다.",
+ "summary_source": "llm",
+ "tags": [
+  "신경내분비종양"
+ ],
+ "title": "Limited value of serum TPS/CY18 and CA125 for identifying hepatic and lymph-node metastases in pancreatic neuroendocrine tumors",
+ "title_ko": "췌장 신경내분비종양에서 간 및 림프절 전이 진단을 위한 혈청 TPS/CY18 및 CA125의 제한적인 유용성",
+ "trial": null,
+ "type": "paper"
+}

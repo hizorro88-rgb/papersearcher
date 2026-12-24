@@ -1,0 +1,60 @@
+{
+ "abstract": "BACKGROUND: Vascular mimicry (VM) and an immunosuppressive tumor microenvironment (TME) are important features of pancreatic cancer (PC) that cooperate to promote tumor progression and are associated with poor prognosis. Ginsenoside Rg3 has shown a regulatory role on VM and the TME in PC; however, the molecular mechanisms underlying these effects remain incompletely understood.\nMETHODS: We evaluated the effects of Rg3 on VM formation and PC progression in vitro and in vivo. Single-cell RNA sequencing (scRNA-seq), flow cytometry, real-time quantitative polymerase chain reaction (RT-qPCR), and enzyme-linked immunosorbent assay (ELISA) were used to characterize Rg3-induced changes in the TME. We investigated the role of WNT10A in VM formation using exogenous WNT10A and WNT10A-overexpressing macrophages. ScRNA-seq, transcription factor prediction, luciferase reporter assays, and ChIP-qPCR were performed to investigate the regulation of WNT10A by ETS1.\nRESULTS: Rg3 markedly inhibited VM formation and PC progression and promoted M1-like macrophage polarization. Rg3 reduced macrophage-derived WNT10A, whereas WNT10A enhanced VM formation and partially reversed the inhibitory effects of Rg3. WNT10A increased FZD5 expression in PC cells, supporting a paracrine role in VM regulation. ScRNA-seq identified ETS1 as a regulator of WNT10A in macrophages. Mechanistically, Rg3 suppressed ETS1 activity and its binding to the WNT10A promoter, thereby reducing WNT10A transcription and secretion.\nCONCLUSION: Rg3 suppresses VM in PC by reprogramming macrophage-derived paracrine signaling through ETS1-mediated repression of WNT10A. This macrophage-tumor cell communication provides a mechanistic basis for the anti-VM activity of Rg3 and highlights the therapeutic potential of targeting the tumor microenvironment to inhibit pancreatic cancer progression.",
+ "authors": [
+  "Pan F",
+  "Wang Z",
+  "Zhao T",
+  "Zhu Z",
+  "Chen H",
+  "Lin S"
+ ],
+ "categories": [
+  "basic",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-24",
+ "history": [
+  {
+   "date": "2026-12-24",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43227627",
+ "importance": 0.57,
+ "key_points_ko": [
+  "Rg3는 췌장암의 혈관모방(VM) 형성과 종양 진행을 억제하고 M1 유사 대식세포 분극화를 유도했습니다.",
+  "대식세포 유래 WNT10A는 암세포의 FZD5 발현을 증가시켜 혈관모방을 촉진했으나, Rg3에 의해 이러한 신호 전달이 차단되었습니다.",
+  "Rg3는 전사인자 ETS1이 WNT10A 프로모터에 결합하는 것을 억제하여 WNT10A의 전사 및 분비를 감소시키는 기전을 보였습니다."
+ ],
+ "last_updated": "2026-12-24",
+ "links": {
+  "doi": "10.1016/j.intimp.2026.117827",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43227627"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-22",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Int Immunopharmacol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43227627/"
+ },
+ "summary_ko": "진세노사이드 Rg3(Ginsenoside Rg3)가 췌장암의 혈관모방(vasculogenic mimicry) 및 종양 미세환경에 미치는 영향을 세포 및 동물 실험을 통해 분석한 전임상 연구입니다. 연구진은 Rg3가 대식세포에서 전사인자 ETS1의 활성을 억제하여 WNT10A의 분비를 줄이고, 췌장암의 혈관모방 형성과 종양 진행을 현저히 억제함을 규명했습니다. 또한 Rg3는 종양 미세환경 내에서 M1 유사 대식세포 분극화를 촉진하여 면역 환경을 개선했습니다. 본 연구는 대식세포와 종양세포 간의 신호 전달을 조절하여 췌장암 진행을 억제할 수 있는 기전적 근거를 제시합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Ginsenoside Rg3 suppresses vasculogenic mimicry in pancreatic cancer by inhibiting macrophage-derived ETS1-mediated WNT10A secretion",
+ "title_ko": "진세노사이드 Rg3가 대식세포의 ETS1 매개 WNT10A 분비 억제를 통해 췌장암의 혈관모방을 억제함",
+ "trial": null,
+ "type": "paper"
+}

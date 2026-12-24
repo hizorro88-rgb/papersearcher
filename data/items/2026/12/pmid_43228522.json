@@ -1,0 +1,64 @@
+{
+ "abstract": "Pancreatic tuberculosis (TB) is a rare extrapulmonary form that mimics pancreatic cancer, often causing diagnostic delays and unnecessary surgery. This series describes the presentation, diagnosis, treatment, and outcomes of seven patients with pancreatic TB who were managed with antitubercular therapy (ATT). Patients with histological evidence of pancreatic TB were followed up. Pancreatic TB affects middle-aged individuals and presents with abdominal pain and weight loss. Imaging revealed mass-forming or cystic pancreatic lesions in the head with necrotic peripancreatic lymphadenopathy. Tissue diagnosis was performed via endoscopic ultrasound-guided fine-needle aspiration (5/7) or image-guided fine-needle aspiration (2/7), with cytology showing granulomatous inflammation with or without caseous necrosis. Acid-fast bacilli were detected in five patients, and CBNAAT identified Mycobacterium tuberculosis in five. All patients received standard ATT. Six patients showed symptomatic and radiographic improvement without surgery, whereas one patient died during follow-up. These findings show that pancreatic TB can be diagnosed through minimally invasive sampling, particularly EUS-FNA with cytology and molecular testing (including AFB) and/or AFB testing, thereby enabling timely ATT.",
+ "authors": [
+  "Bagrodia A",
+  "Vaithiyam V",
+  "Kummetha LC",
+  "Sirohi N",
+  "Sonika U",
+  "Dalal A",
+  "Kumar A",
+  "Sachdeva S"
+ ],
+ "categories": [
+  "diagnosis",
+  "treatment",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "case",
+ "first_seen": "2026-12-24",
+ "history": [
+  {
+   "date": "2026-12-24",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43228522",
+ "importance": 0.54,
+ "key_points_ko": [
+  "췌장 결핵 환자 7명 중 5명은 내시경 초음파 유도 세침흡인술(EUS-FNA), 2명은 영상 유도 세침흡인술로 조직을 얻어 진단했습니다.",
+  "세포 검사에서 육아종성 염증이 확인되었으며, 항산균(AFB) 검사 및 카트리지기반 핵산증폭검사(CBNAAT)에서 각각 5명씩 결핵균이 확인되었습니다.",
+  "표준 항결핵 치료를 받은 7명 중 6명은 불필요한 췌장 수술 없이 증상과 영상학적 호전을 보였습니다(1명은 추적관찰 중 사망)."
+ ],
+ "last_updated": "2026-12-24",
+ "links": {
+  "doi": "10.1016/j.ijtb.2026.04.005",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43228522"
+ },
+ "pub_types": [
+  "Case Reports",
+  "Journal Article"
+ ],
+ "published_at": "2026-04-08",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Indian J Tuberc",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43228522/"
+ },
+ "summary_ko": "췌장 결핵(pancreatic tuberculosis)은 췌장암과 매우 유사하여 진단이 지연되거나 불필요한 수술로 이어지는 경우가 있습니다. 본 연구는 췌장 결핵으로 확인되어 항결핵 요법(ATT) 치료를 받은 환자 7명의 진단 및 치료 경과를 분석했습니다. 환자들은 복통과 체중 감소를 보였으며, 영상 검사에서 췌장 두부의 종괴 또는 낭성 병변과 괴사성 림프절 비대가 관찰되었습니다. 내시경 초음파 유도 세침흡인술(EUS-FNA) 등의 최소 침습적 조직 검사와 분자 검사를 통해 진단하였으며, 7명 중 6명은 수술 없이 항결핵제 치료만으로 증상과 영상 소견이 호전되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Diagnosis of pancreatic tuberculosis: A case series of seven patients from a high-burden setting with high diagnostic yield and avoidance of unnecessary surgery",
+ "title_ko": "췌장 결핵의 진단: 불필요한 수술을 피하고 진단율을 높인 다발 지역 환자 7명의 증례 보고",
+ "trial": null,
+ "type": "paper"
+}

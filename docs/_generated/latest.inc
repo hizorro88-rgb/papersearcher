@@ -1,6 +1,6 @@
-<div class="ps-stats"><div class="ps-stat"><b>1,983</b><span>누적 수집<br><small>논문·소식 1,298 · 임상시험 685</small></span></div><div class="ps-stat"><b>+24</b><span>오늘 신규<br><small>갱신 12건</small></span></div><div class="ps-stat"><b>33</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
+<div class="ps-stats"><div class="ps-stat"><b>1,998</b><span>누적 수집<br><small>논문·소식 1,313 · 임상시험 685</small></span></div><div class="ps-stat"><b>+15</b><span>오늘 신규<br><small>갱신 18건</small></span></div><div class="ps-stat"><b>33</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
 
-최근 수집일: [2026-12-23](_generated/daily/2026/12/23.md)
+최근 수집일: [2026-12-24](_generated/daily/2026/12/24.md)
 
 <a id="nct-nct07491445"></a>
 #### [전이성 췌관선암 환자의 1차 치료로서 daraxonrasib 단독 및 daraxonrasib + GnP 병용요법에 대한 3상 연구](https://clinicaltrials.gov/study/NCT07491445)
@@ -36,6 +36,21 @@
 <small>[원문](https://clinicaltrials.gov/study/NCT07562152) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07562152)</small>
 
 ---
+<a id="pmid-43226781"></a>
+#### [전이성 췌장암 환자에서 IL-6 및 PD-1 병용 차단의 임상적 및 면역학적 효과](https://pubmed.ncbi.nlm.nih.gov/43226781/)
+<small>Clinical and Immunologic Effects of Combined IL-6 and PD-1 Blockade in Patients with Metastatic Pancreatic Ductal Adenocarcinoma</small>
+
+`논문` `2상` `신약·치료제` `임상시험` `치료 전반` · 2026-12-22 · PubMed · Clin Cancer Res · 중요도 0.84
+
+전이성 췌장관선암(PDAC) 환자를 대상으로 인터루킨-6(IL-6) 억제제인 siltuximab(실툭시맙)과 PD-1 억제제인 spartalizumab(스파탈리주맙) 병용 요법을 평가한 1b/2상 임상시험 연구입니다. 다수의 이전 치료를 받은 전이성 췌장암 환자 35명을 대상으로 시행되었으며, 용량 제한 독성(DLT) 없이 우수한 내약성을 나타냈습니다. 혈액 내 전신 면역 조절 반응은 관찰되었으나 종양 내 면역세포 침윤 변화는 미미하였고, 객관적 반응을 보인 환자가 없어 임상적 유효성은 제한적이었습니다.
+
+- 1b상 용량 증량군의 중앙 무진행 생존기간(PFS)은 2.0개월, 중앙 전체 생존기간(OS)은 6.2개월이었습니다.
+- 2상 용량 확장군의 중앙 무진행 생존기간(PFS)은 1.9개월, 중앙 전체 생존기간(OS)은 2.8개월이었습니다.
+- 권장 2상 용량(RP2D)에서 객관적 반응률(ORR)은 0%였으며, 9.7%의 환자에서 질병 안정(SD) 상태가 유지되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43226781/) · [DOI](https://doi.org/10.1158/1078-0432.CCR-26-2645) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43226781)</small>
+
+---
 <a id="pmid-43224450"></a>
 #### [체계적 문헌고찰 및 메타분석에 기반한 근치적 절제술 후 췌장암 환자의 조기 재발 위험 점수화 시스템 개발 및 검증](https://pubmed.ncbi.nlm.nih.gov/43224450/)
 <small>Development and validation of a scoring system for early recurrence risk in patients with pancreatic cancer after radical resection based on systematic review and meta-analysis</small>
@@ -64,20 +79,5 @@
 - KRAS 변이 음성(non-KRAS-altered) 검체에서는 BRAF 변이 및 융합, NRG1 융합 등이 풍부하게 나타났습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43193842/) · [DOI](https://doi.org/10.1080/15384047.2026.2763184) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13885694/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43193842)</small>
-
----
-<a id="pmid-43202446"></a>
-#### [췌관선암 환자에서 [18F]FDG PET/CT 대사 지표와 전신 염증 지표의 연관성 및 예후적 의의](https://pubmed.ncbi.nlm.nih.gov/43202446/)
-<small>Association of [18F]FDG PET/CT-derived metabolic parameters with systemic inflammatory markers and their prognostic implications in pancreatic ductal adenocarcinoma</small>
-
-`논문` `관찰연구` `진단·조기발견` `치료 전반` · 2026-12-17 · PubMed · Nucl Med Commun · 중요도 0.77
-
-이 연구는 췌관선암(PDAC) 환자 118명을 대상으로 치료 전 시행한 [18F]FDG PET/CT 대사 지표와 전신 염증 지표 사이의 연관성 및 전체 생존기간(OS)에 미치는 예후적 가치를 후향적으로 분석했습니다. 대사 지표인 SUVmax, SUVpeak, MTV, TLG는 혈액 내 다양한 염증 지표(CAR, NLR, PLR, LMR)와 유의미한 상관관계를 보였습니다. 다변량 분석 결과, 높은 SUVmax와 MTV가 불량한 전체 생존기간을 독립적으로 예측하는 인자로 확인되었습니다. 연구진은 PET/CT 대사 지표가 종양 생물학과 환자의 면역·염증 반응을 반영하며 유용한 예후 정보를 제공할 수 있다고 보고했습니다.
-
-- 치료 전 118명의 췌관선암 환자를 분석한 결과, 종양 대사 지표는 전신 염증 지표들과 유의미한 상관관계를 나타냈습니다.
-- 다변량 분석에서 높은 SUVmax(위험비 1.829, P=0.009)와 높은 MTV(위험비 1.922, P=0.039)는 짧은 전체 생존기간과 독립적으로 연관되었습니다.
-- 종양의 대사적 부담과 전신 염증 지표를 함께 평가하는 것이 예후 예측에 도움이 될 수 있음을 시사했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43202446/) · [DOI](https://doi.org/10.1097/MNM.0000000000002288) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43202446)</small>
 
 ---

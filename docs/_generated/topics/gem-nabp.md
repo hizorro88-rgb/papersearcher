@@ -34,12 +34,12 @@ search:
 | [국소 진행성 또는 전이성 췌장암의 1차 치료로서 대변 미생물 이식(FMT) 및 SHR-1701과 냅-파클리탁셀/젬시타빈 병용…](../trials/NCT07845565.md) | 2상 | 모집 예정 | - |
 | [췌장암에 대한 알부민 결합 파클리탁셀 기반 병용 요법 임상시험](../trials/NCT07828756.md) | 2상 | 모집 예정 | - |
 | [수술 불가 췌장암 환자의 1차 치료로서 Retlirafusp Alfa, Famitinib, Nab-Paclitaxel, Ge…](../trials/NCT07814859.md) | 2상 | 모집 예정 | - |
-| [전이성 KRAS G12D 변이 췌장암 1차 치료로서 Zoldonrasib 및 Daraxonrasib 병용요법과 젬시타빈+냅-…](../trials/NCT07805954.md) | 3상 | 모집 중 | - |
+| [KRAS G12D 변이 전이성 췌관선암 환자의 1차 치료로서 Zoldonrasib(RMC-9805) 및 Daraxonrasi…](../trials/NCT07805954.md) | 3상 | 모집 중 | - |
 | [전이성 췌관선암 환자의 1차 치료로서 젬시타빈/나브-파클리탁셀(GnP)과 SHR-1701 및 아파티닙(Apatinib) 병용…](../trials/NCT07802184.md) | 1상/2상 | 모집 중 | - |
 | [췌장암 항암화학요법 환자의 심리적 고통 완화를 위한 자오류주 오행 음악 치료 임상시험](../trials/NCT07796906.md) | 해당 없음 | 모집 중 | - |
 | [진행성 췌장암 환자를 대상으로 하는 GKL-006 주사제에 대한 연구](../trials/NCT07777211.md) | 1상/2상 | 모집 중 | - |
 | [췌담도암 성인 환자를 대상으로 telisotuzumab adizutecan 병용 투여의 이상반응 및 질병 활성도 변화를 평가…](../trials/NCT07769502.md) | 2상 | 모집 중 | - |
-| [수술 가능 및 경계성 수술 가능 췌관선암 환자를 위한 SMAD4 맞춤형 선행치료(SMART-PANC 임상시험)](../trials/NCT07748611.md) | 2상 | 모집 중 | - |
+| [수술 가능 및 경계성 수술 가능 췌관선암 환자를 위한 SMAD4 유전자 맞춤형 수술 전 선행치료(SMART-PANC 임상시험)](../trials/NCT07748611.md) | 2상 | 모집 중 | - |
 | [경계성 절제 가능 췌장암 환자의 수술 전 치료 반응 평가를 위한 동적 조영증강 자기공명영상(DCE-MRI) 연구](../trials/NCT07705919.md) | 1상/2상 | 모집 중 | - |
 | [새로 진단된 전이성 췌장암 환자에서 표준 항암화학요법과 병용한 VCN-01의 빈번한 투여 요법 연구](../trials/NCT07701486.md) | 1상/2상 | 모집 중 | - |
 | [MTAP 결손 진행성 고형암 환자에서 HSK41959와 표준 치료 병용 1상 임상시험](../trials/NCT07699757.md) | 1상 | 모집 예정 | - |
@@ -81,7 +81,7 @@ search:
 | [국소 진행성 췌장암 환자에서 AG 요법과 nimotuzumab 병용 후 비가역적 전기천공술(IRE) Ablation 순차 치료](../trials/NCT06938503.md) | 2상 | 모집 예정 | - |
 | [췌장암 및 비소세포폐암 환자에서 TNG462 병용 투여의 안전성, 내인성, 약동학 및 유효성을 평가하기 위한 임상시험](../trials/NCT06922591.md) | 1상/2상 | 모집 중 | - |
 | [진행성 췌장암 1차 치료 후 젬시타빈+냅-파클리탁셀 유지치료와 mFOLFIRINOX 지속치료를 비교하는 3상 임상시험](../trials/NCT06897644.md) | 3상 | 모집 중 | - |
-| [KRAS 변이가 있는 진행성 고형암 성인 환자를 대상으로 한 연구 약물 ALTA3263에 대한 연구](../trials/NCT06835569.md) | 1상 | 모집 중 | - |
+| [KRAS 변이가 있는 진행성 고형암 성인 환자를 대상으로 한 ALTA3263 연구](../trials/NCT06835569.md) | 1상 | 모집 중 | - |
 | [진행성 췌장암 환자의 1차 치료를 위한 HRS-4642, nimotuzumab 및 화학요법 병용 임상시험](../trials/NCT06770452.md) | 2상 | 모집 중 | - |
 | [전이성 췌장암 환자를 대상으로 한 주사용 파클리탁셀 고분자 미셀 3상 임상시험](../trials/NCT06752811.md) | 3상 | 모집 중 | - |
 | [EGFR 양성 췌장암에서 수술 후 님오투주맙과 냅파클리탁셀+젬시타빈 병용 보조치료 연구](../trials/NCT06722911.md) | 2상 | 모집 중 | - |
@@ -142,7 +142,7 @@ search:
 | [진행성 췌장관선암 환자를 위한 Gemcitabine, Nab-paclitaxel, PEGPH20 및 Rivaroxaban 병…](../trials/NCT02921022.md) | 해당 없음 | 진행 중(모집 종료) | - |
 | [수술 불가 췌장암 환자에서 젬시타빈, 냅-파클리탁셀, 메트포르민 및 표준화된 식이 보충제 병용 요법의 1상 임상시험](../trials/NCT02336087.md) | 1상 | 진행 중(모집 종료) | - |
 
-## 타임라인 (44)
+## 타임라인 (46)
 
 <a id="pmid-43226162"></a>
 #### [췌장암 환자의 젬시타빈+나브-팍리탁셀 치료 중 팔로노세트론 기반 덱사메타손 감량 구토방지요법과 혈당 조절: 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43226162/)
@@ -693,6 +693,35 @@ search:
 - 치료에 반응하는 상동조합복구(HRR) 경로 변이 췌장암 환자가 장기 생존하면서 중추신경계 재발이 나타날 수 있음을 시사합니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/42935668/) · [DOI](https://doi.org/10.3389/fmed.2026.1927688) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13696221/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42935668)</small>
+
+---
+<a id="pmid-43228479"></a>
+#### [고령 전이성 췌장암 환자 대상 NALIRIFOX 대 젬시타빈+나브-팍리탁셀 비교 NAPOLI 3 하위그룹 분석 관련 Kahl 등의 서신에 대한 추가 답변](https://pubmed.ncbi.nlm.nih.gov/43228479/)
+<small>Letter to the Editor: further reply to Kahl et al. regarding &#x27;NALIRIFOX versus nab-paclitaxel and gemcitabine in older patients with treatment-naive metastatic pancreatic cancer: a subgroup analysis of the pivotal NAPOLI 3 trial&#x27;</small>
+
+`논문` `기타` `신약·치료제` `치료 전반` · 2026-10-09 · PubMed · ESMO Open · 중요도 0.50
+
+본 글은 치료 경험이 없는 고령 전이성 췌장암 환자를 대상으로 NALIRIFOX(나리리폭스)와 nab-paclitaxel(나브-팍리탁셀) 및 gemcitabine(젬시타빈) 병용요법을 비교한 NAPOLI 3 임상시험 하위그룹 분석 결과에 대해, Kahl 등이 제기한 서신에 답변하는 추가 편집자 서신입니다. 해당 서신은 ESMO Open 저널에 게재되었습니다. 구체적인 연구 수치 및 하위그룹 분석 결과 세부 내용은 제공된 본문에 명시되지 않았습니다.
+
+- NAPOLI 3 3상 임상시험의 고령 전이성 췌장암 환자 하위그룹 분석에 대한 독자 서신 답변입니다.
+- 세부 분석 데이터 및 구체적인 결과 수치는 초록에 명시되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43228479/) · [DOI](https://doi.org/10.1016/j.esmoop.2026.108590) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43228479)</small>
+
+---
+<a id="pmid-43228480"></a>
+#### [편집자 서신에 대한 답장: "치료 경험이 없는 고령 전이성 췌장암 환자 대상 NALIRIFOX 대 나브-팍리탁셀 및 젬시타빈 치료: 주요 NAPOLI 3 임상시험 하위 집단 분석"](https://pubmed.ncbi.nlm.nih.gov/43228480/)
+<small>Response to Letter to the Editor: &quot;NALIRIFOX versus nab-paclitaxel and gemcitabine in older patients with treatment-naive metastatic pancreatic cancer: a subgroup analysis of the pivotal NAPOLI 3 trial&quot;</small>
+
+`논문` `기타` `치료 전반` `신약·치료제` · 2026-10-07 · PubMed · ESMO Open · 중요도 0.50
+
+본 텍스트는 NAPOLI 3 임상시험의 고령 전이성 췌장암 환자 하위 분석 논문에 대해 제기된 편집자 서신(Letter to the Editor)에 대한 저자들의 답장입니다. 치료 경험이 없는 고령 전이성 췌장암 환자에서 NALIRIFOX 요법과 젬시타빈(gemcitabine)+나브-팍리탁셀(nab-paclitaxel) 요법을 비교한 하위 연구 결과를 바탕으로 추가적인 논의를 다루고 있습니다. 구체적인 임상 수치나 세부 결과는 제시된 텍스트에 명시되지 않았습니다.
+
+- NAPOLI 3 임상시험의 고령 전이성 췌장암 환자 하위 분석 논문에 대해 작성된 답장(Response)입니다.
+- 이전 치료 경험이 없는 고령 전이성 췌장암 환자에서 NALIRIFOX 요법과 젬시타빈+나브-팍리탁셀 요법 비교에 대한 학술적 논의를 담고 있습니다.
+- 구체적인 임상 데이터나 생존율 수치는 원문에 명시되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43228480/) · [DOI](https://doi.org/10.1016/j.esmoop.2026.108586) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43228480)</small>
 
 ---
 <a id="pmid-42831115"></a>

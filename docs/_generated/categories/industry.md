@@ -16,12 +16,36 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 79건 · 최근 30일 35건
+전체 80건 · 최근 30일 35건
 
 월별 보기: [2026-12](industry/2026-12.md) · [2026-11](industry/2026-11.md) · [2026-10](industry/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43222161"></a>
+#### [2050년 췌장암 영상 검사: 조기 발견부터 위험 계층화 및 예방까지](https://pubmed.ncbi.nlm.nih.gov/43222161/)
+<small>Imaging pancreatic cancer in 2050: from detection to risk stratification and interception</small>
+
+`논문` `종설` `진단·조기발견` `치료 전반` `기초연구` `제약사·규제` · 2026-12-21 · PubMed · Eur Radiol Exp · 중요도 0.72
+
+이 논문은 췌관선암(pancreatic ductal adenocarcinoma) 진단의 한계를 극복하기 위해 향후 수십 년간 발전할 5가지 구성 요소로 이루어진 예방적 영상 검사 생태계를 제안합니다. 임상, 유전적, 분자적 정보를 활용한 사전 확률 향상, 자기공명영상(MRI) 기반의 종단적 추적 검사, CT 방사선학적 특성 분석(radiomics), 종단적 통합 모델 등을 다룹니다. MRI 기반 감시 코호트는 현재 검증이 가능하지만, 정량적 생체표지자(biomarker)와 영상 유도 예방 치료는 임상 도입 전 전향적 검증이 필요합니다. 초록에 명시되지 않은 구체적인 환자 생존율이나 반응률 수치는 없습니다.
+
+- 위험도 보강, 병렬 정량 영상 입력, 종단적 통합, 적응형 감시, 선택적 확인 또는 차단을 연결하는 5가지 구성 요소 프레임워크를 제안합니다.
+- 표준화된 자기공명영상(MRI)과 자기공명 담췌관조영술(MR cholangiopancreatography)이 비전리 방사선 종단 백본 역할을 합니다.
+- MRI 기반 감시 코호트는 즉시 테스트할 수 있으나, 영상 유도 예방 조치는 현재 임상 권고사항이 아닙니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43222161/) · [DOI](https://doi.org/10.1186/s41747-026-00886-w) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13893842/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43222161)</small>
+
+---
+<a id="pmid-43228032"></a>
+#### [The Evolving Neural Niche in Pancreatic Ductal Adenocarcinoma: From Premalignant Remodeling to Systemic Consequences](https://pubmed.ncbi.nlm.nih.gov/43228032/)
+`논문` `종설` `제약사·규제` · 2026-12-22 · PubMed · Cancer Lett · 중요도 0.71
+
+Pancreatic ductal adenocarcinoma (PDAC) is characterized by extensive neural remodeling, yet tumor-nerve interactions are often viewed primarily through the lens of perineural invasion. Emerging evidence suggests the nervous system is dynamically engaged throughout PDAC evolution, from premalignant lesions to advanced systemic disease.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43228032/) · [DOI](https://doi.org/10.1016/j.canlet.2026.219057) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43228032)</small>
+
+---
 <a id="pmid-43224450"></a>
 #### [체계적 문헌고찰 및 메타분석에 기반한 근치적 절제술 후 췌장암 환자의 조기 재발 위험 점수화 시스템 개발 및 검증](https://pubmed.ncbi.nlm.nih.gov/43224450/)
 <small>Development and validation of a scoring system for early recurrence risk in patients with pancreatic cancer after radical resection based on systematic review and meta-analysis</small>
@@ -38,12 +62,19 @@ search:
 
 ---
 <a id="pmid-43225112"></a>
-#### [Survival prediction models in patients with pancreatic cancer and type 2 diabetes using machine learning: A 20-year cohort study in Hong Kong, China](https://pubmed.ncbi.nlm.nih.gov/43225112/)
-`논문` `관찰연구` `지지요법·삶의질` `제약사·규제` · 2026-11-20 · PubMed · Glob Health Res Policy · 중요도 0.63
+#### [머신러닝을 이용한 췌장암 및 제2형 당뇨병 환자의 생존 예측 모델: 홍콩 20년 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43225112/)
+<small>Survival prediction models in patients with pancreatic cancer and type 2 diabetes using machine learning: A 20-year cohort study in Hong Kong, China</small>
 
-BACKGROUND: Prognostic factors and clinically interpretable survival prediction tools for patients with pancreatic cancer and type 2 diabetes mellitus (T2DM) remain limited. We aimed to identify factors associated with survival, compare survival prediction models, and develop an interpretable risk score for this population.
+`논문` `관찰연구` `진단·조기발견` `치료 전반` `지지요법·삶의질` `제약사·규제` · 2026-11-20 · PubMed · Glob Health Res Policy · 중요도 0.63
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43225112/) · [DOI](https://doi.org/10.1016/j.ghrp.2026.11.001) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13889591/) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43225112)</small>
+본 연구는 2000년부터 2020년까지 홍콩에서 제2형 당뇨병(T2DM)을 동반한 췌장암 환자 1,538명의 데이터를 바탕으로 생존 예후 요인을 분석하고 머신러닝 기반 예후 예측 모델을 개발한 회고적 코호트 연구입니다. 분석 결과 고령, 긴 당뇨병 유병 기간, 높은 당화혈색소(HbA1c), 높은 체질량지수(BMI), 당뇨병 가족력은 사망 위험을 높이는 반면 인슐린 사용은 사망 위험을 낮추는 요인으로 나타났습니다. 여러 예측 모델 중 랜덤 생존 숲(RSF) 모델과 임상 적용을 위한 위험 점수 모델(AutoScore-Survival)이 우수한 생존 예측 성능을 보였습니다. 연구진은 대사 지표 중심의 머신러닝 예후 모델이 당뇨 동반 췌장암 환자의 생존 위험 분류에 유용하다고 결론지었습니다.
+
+- 제2형 당뇨병 동반 췌장암 환자 1,538명 중 추적 관찰 기간 동안 1,204명(78.28%)이 사망했습니다.
+- 고령, 오랜 당뇨 유병 기간, 높은 당화혈색소(HbA1c), 높은 체질량지수(BMI), 당뇨 가족력은 사망 위험을 높인 반면 인슐린 사용은 사망 위험을 낮추는 것과 연관되었습니다.
+- 머신러닝 분석에서 랜덤 생존 숲(RSF) 모델이 가장 높은 예측 정확도(평균 시간 의존적 AUC 0.886)를 기록했습니다.
+- 임상 지표 기반의 위험 점수 모델은 1년, 3년, 5년 생존 예측 AUC가 각각 0.735, 0.791, 0.840으로 효과적인 환자 위험층화를 보여주었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43225112/) · [DOI](https://doi.org/10.1016/j.ghrp.2026.11.001) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13889591/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43225112)</small>
 
 ---
 <a id="pmid-43225950"></a>
@@ -59,21 +90,6 @@ BACKGROUND: Prognostic factors and clinically interpretable survival prediction 
 - 안정화된 SEMA7A는 PI3K/AKT 신호 전달 경로를 활성화하여 췌장암 세포의 침윤과 전이를 촉진했습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43225950/) · [DOI](https://doi.org/10.1080/07357907.2026.2778758) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43225950)</small>
-
----
-<a id="pmid-43222161"></a>
-#### [2050년 췌장암 영상 검사: 조기 발견부터 위험 계층화 및 예방까지](https://pubmed.ncbi.nlm.nih.gov/43222161/)
-<small>Imaging pancreatic cancer in 2050: from detection to risk stratification and interception</small>
-
-`논문` `종설` `진단·조기발견` `치료 전반` `기초연구` `제약사·규제` · 2026-12-21 · PubMed · Eur Radiol Exp · 중요도 0.72
-
-이 논문은 췌관선암(pancreatic ductal adenocarcinoma) 진단의 한계를 극복하기 위해 향후 수십 년간 발전할 5가지 구성 요소로 이루어진 예방적 영상 검사 생태계를 제안합니다. 임상, 유전적, 분자적 정보를 활용한 사전 확률 향상, 자기공명영상(MRI) 기반의 종단적 추적 검사, CT 방사선학적 특성 분석(radiomics), 종단적 통합 모델 등을 다룹니다. MRI 기반 감시 코호트는 현재 검증이 가능하지만, 정량적 생체표지자(biomarker)와 영상 유도 예방 치료는 임상 도입 전 전향적 검증이 필요합니다. 초록에 명시되지 않은 구체적인 환자 생존율이나 반응률 수치는 없습니다.
-
-- 위험도 보강, 병렬 정량 영상 입력, 종단적 통합, 적응형 감시, 선택적 확인 또는 차단을 연결하는 5가지 구성 요소 프레임워크를 제안합니다.
-- 표준화된 자기공명영상(MRI)과 자기공명 담췌관조영술(MR cholangiopancreatography)이 비전리 방사선 종단 백본 역할을 합니다.
-- MRI 기반 감시 코호트는 즉시 테스트할 수 있으나, 영상 유도 예방 조치는 현재 임상 권고사항이 아닙니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43222161/) · [DOI](https://doi.org/10.1186/s41747-026-00886-w) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43222161)</small>
 
 ---
 <a id="doi-10.64898-2026.12.14.26370433"></a>
@@ -531,20 +547,5 @@ BACKGROUND: Prognostic factors and clinically interpretable survival prediction 
 - 분지형 췌관 내 관상유두상 종양(ITPN)과 유사한 성장 양상을 동반한 드문 형태입니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43072801/) · [DOI](https://doi.org/10.1136/bcr-2026-276823) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43072801)</small>
-
----
-<a id="pmid-43062619"></a>
-#### [췌장 종양의 MRI 라디오믹스: 방법론적 질 및 영상 재현성에 대한 체계적 문헌고찰](https://pubmed.ncbi.nlm.nih.gov/43062619/)
-<small>MRI radiomics of pancreatic tumours: a systematic review of methodological quality and imaging reproducibility</small>
-
-`논문` `메타분석` `진단·조기발견` `기초연구` `제약사·규제` · 2026-11-20 · PubMed · Eur Radiol Exp · 중요도 0.95
-
-이 연구는 췌장 종양 환자의 MRI 영상 데이터를 활용한 라디오믹스(radiomics, 의료영상 분석 기술) 연구들의 재현성과 방법론적 질을 체계적으로 평가했습니다. 78편의 연구(241개 MRI 펄스 시퀀스)를 분석한 결과, 재현성 확보에 필요한 핵심 영상 파라미터를 완전하게 보고한 연구는 단 한 편도 없었습니다. 영상 획득 및 재구성 세부 사항의 누락이 잦았으며, 연구 방법론과 보고의 질 역시 전반적으로 미흡한 수준이었습니다. 연구진은 향후 임상적 활용 가치를 높이기 위해 영상 파라미터 및 모델 검증에 대한 투명하고 표준화된 보고가 필요하다고 강조했습니다.
-
-- 총 78편의 췌장 종양 MRI 라디오믹스 연구 중 핵심 영상 파라미터 10개 항목을 온전히 보고한 연구는 0%였습니다.
-- 방법론적 질(METRICS) 중앙값은 52.4%(45~60%), 라디오믹스 연구 평가 체크리스트(CLEAR) 점수 중앙값은 62.3%(56~69%)로 나타났습니다.
-- 영상 획득 및 재구성 조건의 누락이 흔하여 연구 결과의 재현성과 신뢰성에 한계가 있음을 확인했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43062619/) · [DOI](https://doi.org/10.1186/s41747-026-00837-5) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13788147/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43062619)</small>
 
 ---

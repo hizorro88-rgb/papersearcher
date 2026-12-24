@@ -11,6 +11,8 @@
   "Dou Q"
  ],
  "categories": [
+  "diagnosis",
+  "treatment",
   "supportive",
   "industry"
  ],
@@ -26,7 +28,12 @@
  ],
  "id": "pmid:43225112",
  "importance": 0.63,
- "key_points_ko": [],
+ "key_points_ko": [
+  "제2형 당뇨병 동반 췌장암 환자 1,538명 중 추적 관찰 기간 동안 1,204명(78.28%)이 사망했습니다.",
+  "고령, 오랜 당뇨 유병 기간, 높은 당화혈색소(HbA1c), 높은 체질량지수(BMI), 당뇨 가족력은 사망 위험을 높인 반면 인슐린 사용은 사망 위험을 낮추는 것과 연관되었습니다.",
+  "머신러닝 분석에서 랜덤 생존 숲(RSF) 모델이 가장 높은 예측 정확도(평균 시간 의존적 AUC 0.886)를 기록했습니다.",
+  "임상 지표 기반의 위험 점수 모델은 1년, 3년, 5년 생존 예측 AUC가 각각 0.735, 0.791, 0.840으로 효과적인 환자 위험층화를 보여주었습니다."
+ ],
  "last_updated": "2026-12-23",
  "links": {
   "doi": "10.1016/j.ghrp.2026.11.001",
@@ -48,11 +55,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43225112/"
  },
- "summary_ko": "BACKGROUND: Prognostic factors and clinically interpretable survival prediction tools for patients with pancreatic cancer and type 2 diabetes mellitus (T2DM) remain limited. We aimed to identify factors associated with survival, compare survival prediction models, and develop an interpretable risk score for this population.",
- "summary_source": "excerpt",
+ "summary_ko": "본 연구는 2000년부터 2020년까지 홍콩에서 제2형 당뇨병(T2DM)을 동반한 췌장암 환자 1,538명의 데이터를 바탕으로 생존 예후 요인을 분석하고 머신러닝 기반 예후 예측 모델을 개발한 회고적 코호트 연구입니다. 분석 결과 고령, 긴 당뇨병 유병 기간, 높은 당화혈색소(HbA1c), 높은 체질량지수(BMI), 당뇨병 가족력은 사망 위험을 높이는 반면 인슐린 사용은 사망 위험을 낮추는 요인으로 나타났습니다. 여러 예측 모델 중 랜덤 생존 숲(RSF) 모델과 임상 적용을 위한 위험 점수 모델(AutoScore-Survival)이 우수한 생존 예측 성능을 보였습니다. 연구진은 대사 지표 중심의 머신러닝 예후 모델이 당뇨 동반 췌장암 환자의 생존 위험 분류에 유용하다고 결론지었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Survival prediction models in patients with pancreatic cancer and type 2 diabetes using machine learning: A 20-year cohort study in Hong Kong, China",
- "title_ko": null,
+ "title_ko": "머신러닝을 이용한 췌장암 및 제2형 당뇨병 환자의 생존 예측 모델: 홍콩 20년 코호트 연구",
  "trial": null,
  "type": "paper"
 }

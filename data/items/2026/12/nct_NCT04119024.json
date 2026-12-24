@@ -20,11 +20,12 @@
  "id": "nct:NCT04119024",
  "importance": 0.73,
  "key_points_ko": [
-  "표준 치료에 실패한 IL13Ralpha2 양성 전이성 고형암 및 흑색종 환자 약 18명을 대상으로 진행하는 1상 용량 증량 시험입니다.",
-  "자가 면역세포를 채집하여 종양 항원 IL13Ralpha2를 인식하도록 조작한 CAR-T 치료제의 안전성과 최대 내약 용량(MTD)을 평가합니다.",
-  "CAR-T 세포 투여 전 림프구 고갈을 위한 전처치 화학요법(시클로포스파미드 및 플루다라빈)이 선행됩니다."
+  "대상 환자: 수술이 불가능한 IIIC기 또는 IV기 흑색종 및 표준 치료 후 재발/불응성 전이성 고형암 환자 (목표 인원 18명)",
+  "중재 치료: cyclophosphamide와 fludarabine으로 전처치 후 IL13Ralpha2 CAR T 세포 정맥 투여",
+  "주요 평가 목적: IL13Ralpha2 CAR T 세포의 전신 투여 안전성 평가 및 최대 허용 용량(MTD) 결정",
+  "부수적 평가 목적: 임상 반응 평가, 종양 내 CAR T 세포 침투 및 말초혈액 내 지속성 확인"
  ],
- "last_updated": "2026-12-23",
+ "last_updated": "2026-12-24",
  "links": {
   "doi": null,
   "nct": [
@@ -47,11 +48,11 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT04119024"
  },
- "summary_ko": "이 임상시험은 표준 치료 후 진행했거나 재발한 전이성 고형암 또는 진행성 흑색종 환자를 대상으로 자가 IL13R알파2 표적 CAR-T 세포 치료의 안전성과 적정 용량을 평가하는 1상 연구입니다. 환자 자신의 면역세포(T세포)를 채집하여 종양 표면 단백질인 IL13Ralpha2를 공격하도록 유전자를 변형한 뒤 체내에 투여합니다. CAR-T 투여 전 면역세포 환경을 조성하기 위해 시클로포스파미드(cyclophosphamide)와 플루다라빈(fludarabine) 전처치 항암 치료를 진행합니다. 연구를 통해 최대 내약 용량(MTD)과 부작용, 체내 지속 시간 및 종양 반응을 확인합니다.",
+ "summary_ko": "이 임상시험은 2단계(phase) I 단계로, 전신 전이성 흑색종 및 고형암 환자를 대상으로 전처치 항암화학요법 이후 IL13Ralpha2 유전자가 도입된 자가 면역 세포(IL13Ralpha2 CAR T cells)를 투여하여 안전성과 최대 허용 용량(MTD)을 평가합니다. 환자 자신의 혈액에서 추출한 T세포에 IL13Ralpha2 CAR 유전자를 주입하여 제조된 세포 치료제를 정맥 투여합니다. 주요 목적은 안전성 확인 및 최대 허용 용량 결정이며, 임상 반응, 종양 내 세포 침투 및 체내 지속성을 함께 평가합니다. 목표 환자 수는 18명입니다.",
  "summary_source": "llm",
  "tags": [],
  "title": "Gene Modified Immune Cells After Conditioning Regimen for the Treatment of Stage IIIC or IV Melanoma or Metastatic Solid Tumors",
- "title_ko": "전이성 고형암 및 흑색종 환자를 대상으로 한 전처치 화학요법 후 IL13R알파2 표적 CAR-T 세포 치료 1상 임상시험",
+ "title_ko": "진행성 흑색종 및 고형암 환자를 위한 유전자 조작 면역 세포(IL13Ralpha2 CAR T 세포) 1상 임상시험",
  "trial": {
   "conditions": [
    "Metastatic Malignant Solid Neoplasm",
@@ -79,7 +80,7 @@
     "phone": "luciecut@stanford.edu"
    }
   ],
-  "eligibility_ko": "선정 기준:\n- 수술이 불가능한 진행성 악성종양 (병기 IIIC/IV 흑색종 또는 표준 항암 치료에 불응하거나 재발한 전이성 고형암, 췌장암 포함)\n- 면역조직화학염색(IHC) 검사상 종양 조직 내 IL13Ralpha2 발현이 확인된 환자 (H-Score 50점 이상 및 종양 검체의 10% 이상 발현)\n- 만 18세 이상 75세 미만\n- ECOG 수행능력 평가 0 또는 1점\n- RECIST 기준에 부합하는 측정 가능한 병변이 최소 1개 이상 존재\n- 자가 T세포 채집을 위한 백혈구 성분채집술(leukapheresis)을 받을 수 있는 환자\n\n제외 기준:\n- 활동성 또는 증상이 있는 뇌전이 (치료 후 안정적으로 조절되는 경우는 제외 기준 아님)\n- 성분채집액에서 기준 이상의 T세포 정제가 불가능한 경우\n- 시클로포스파미드, 플루다라빈 등 사용 약물에 중증 과민 반응 병력이 있는 환자\n- 전처치 항암 시작 전 14일 이내에 전신 항암 치료 또는 면역 치료를 받은 환자\n- 전신 코르티코스테로이드 또는 면역억제제를 지속적으로 투여해야 하는 환자\n- 활동성 B형/C형 간염, HIV 감염 등 중증 면역 결핍 상태\n- 심각한 심부전(좌심실구출률 45% 미만), 심근경색 증상 또는 조절되지 않는 심부정맥 병력\n- 폐 기능 검사상 심각한 폐 기능 저하가 있는 환자",
+  "eligibility_ko": "선정 기준:\n* 조직학적으로 확인된 수술적 치료가 불가능한 악성 종양 (IIIC/IV기 흑색종 또는 표준 치료 후 재발/불응성 전이성 고형암)\n* 면역조직화학검사(IHA)에서 IL13Ralpha2 종양 발현 확인 (H-Score >= 50)\n* 연령 18세 이상 75세 미만\n* 동유럽암협력그룹(ECOG) 수행능력 상태 0 또는 1\n* 최소 1개 이상의 측정 가능한 병변 존재\n* 흑색종 환자의 경우 면역관문억제제 및 BRAF/MEK 억제제 등 1차 이상의 전신 치료 후 진행 경험 필수\n\n제외 기준:\n* 백혈구채집술(leukapheresis) 제품으로부터 1 x 10^7개 이상의 T세포 정내가 불가능한 경우\n* 연구 약물, cyclophosphamide 또는 fludarabine에 대한 과민반응 병력\n* 연구 등록 전 14일 이내 면역요법을 포함한 전신 항암 치료를 받은 경우\n* 임상적으로 활성 상태인 뇌전이 (치료 완료된 안정형은 예외)\n* 전신 코르티코스테로이드 또는 동반 면역억제제 투여가 필요한 경우\n* HIV, B형 간염 또는 C형 간염 양성 (진행 중인 간 손상 동반)",
   "eligibility_text": "Inclusion Criteria:\n\n* Histologically confirmed malignancy that is considered surgically incurable with either:\n\n  * Stage IIIC melanoma including locally relapsed, satellite, in-transit lesions or bulky draining node metastasis\n  * Stage IV melanoma including patients with known brain metastases\n  * Other metastatic, non-central nervous system (CNS) solid tumor relapsed or refractory after all standard-of-care systemic therapies for which the patient is eligible\n* Confirmed IL13Ralpha2 tumor expression by immunohistochemistry (immunohistochemical assay \\[IHA\\] H-Score \\>= 50 in at least 10% of the total tumor specimen and in at least two high-power fields)\n* Age greater than or equal to 18 years old and less than 75 years old\n* Eastern Cooperative Oncology Group (ECOG) performance status 0 or 1\n* A minimum of one measurable lesion defined as:\n\n  * Meeting the criteria for measurable disease according to Response Evaluation Criteria in Solid Tumors (RECIST), OR\n  * Skin lesion(s) selected as non-completely biopsied target lesion(s) that can be accurately measured and recorded by color photography with a ruler to document the size of the target lesion(s)\n* Absolute neutrophil count (ANC) \\>= 1 x 10\\^9 cells/L (determined within 30-60 days prior to enrollment; re-evaluated within 14 days of beginning conditioning chemotherapy)\n* Platelets \\>= 75 x 10\\^9/L (determined within 30-60 days prior to enrollment; re-evaluated within 14 days of beginning conditioning chemotherapy)\n* Hemoglobin \\>= 9.5 g/dL (determined within 30-60 days prior to enrollment; re-evaluated within 14 days of beginning conditioning chemotherapy)\n* Aspartate and alanine aminotransferases (AST, ALT) =\\< 2.5 x upper limit of normal (ULN) (determined within 30-60 days prior to enrollment; re-evaluated within 14 days of beginning conditioning chemotherapy)\n* Total bilirubin =\\< 2 x ULN (except patients with documented Gilbert's syndrome) (determined within 30-60 days prior to enrollment; re-evaluated within 14 days of beginning conditioning chemotherapy)\n* Creatinine \\< 2 mg/dL (or a glomerular filtration rate \\> 45) (determined within 30-60 days prior to enrollment; re-evaluated within 14 days of beginning conditioning chemotherapy)\n* Patients with melanoma must have progressed following \\>= 1 line of systemic therapy, including immune checkpoint inhibitor and a BRAF inhibitor in combination with MEK inhibitor for patients with BRAF V600-activating mutation and is not considered to have an alternate treatment option with curative intent\n* Must be willing and able to accept at least one leukapheresis procedure (This does not apply for patients receiving a second infusion of IL13R a2 CAR T cells as they will not undergo leukapheresis)\n* Must be willing and able to provide written informed consent\n\nExclusion Criteria:\n\n* Inability to purify \\>= 1 x 10\\^7 T cells from leukapheresis product (this does not apply to patients receiving a second infusion of IL13Ra2 CAR T cells as they will not undergo leukapheresis)\n* Previously known hypersensitivity to any of the agents used in this study; known sensitivity to cyclophosphamide or fludarabine\n* Received systemic treatment for cancer, including immunotherapy, within 14 days prior to initiation of conditioning chemotherapy administration within this protocol\n* Clinically active brain metastases. Radiological documentation of absence of active brain metastases at screening is required for all patients. Prior evidence of brain metastasis successfully treated with surgery or radiation therapy will not be exclusion for participation as long as they are deemed under control at the time of study enrollment\n* Potential requirement for systemic corticosteroids or concurrent immunosuppressive drugs based on prior history or received systemic steroids within the last 2 weeks prior to enrollment; not including patients with primary or secondary adrenal insufficiency who require physiologic replacement with steroids, or patients on inhaled or topical steroids at standard doses\n* Human immunodeficiency virus (HIV) seropositivity or other congenital or acquired immune deficiency state, which would increase the risk of opportunistic infections and other complications during chemotherapy-induced lymphodepletion. If there is a positive result in the infectious disease testing that was not previously known, the patient will be referred to their primary physician and/or infectious disease specialist\n* Hepatitis B or C seropositivity with evidence of ongoing liver damage, which would increase the likelihood of hepatic toxicities from the chemotherapy conditioning regimen and supportive treatments. If there is a positive result in the infectious disease testing that was not previously known, the patient will be referred to their primary physician and/or infectious disease specialist\n* Dementia or significantly altered mental status that would prohibit the understanding or rendering of informed consent and compliance with the requirements of this protocol\n* A Tiffeneau-Pinelli index \\< 70% of the predicted value. Subjects will be excluded if pulmonary function tests indicate they have insufficient pulmonary capability\n* Patients will be excluded if they have a history of clinically significant electrocardiography (ECG) abnormalities, symptoms of cardiac ischemia or arrhythmias and have a left ventricular ejection fraction (LVEF) \\< 45% on a cardiac stress test (stress thallium, stress multigated acquisition scan (MUGA), dobutamine echocardiogram, or other stress test)\n* Patients with ECG results of any conduction delays (PR interval \\> 200 ms, corrected QT (QTC) \\> 480 ms), sinus bradycardia (resting heart rate \\< 50 beats per minute), sinus tachycardia (HR \\> 120 beats per minute) will be evaluated by a cardiologist prior to starting the trial. Patients with any arrhythmias, including atrial fibrillation/atrial flutter, excessive ectopy (defined as \\> 20 ventricular premature complex \\[PVC\\]s per minute), ventricular tachycardia, 3rd degree heart block will be excluded from the study unless cleared by a cardiologist\n* Pregnancy or breast-feeding. Female patients must be surgically sterile or be postmenopausal for two years, or must agree to use effective contraception during the period of treatment and for 6 months afterwards. All female patients with reproductive potential must have a negative pregnancy test (serum/urine) at screening and again within 14 days from starting the conditioning chemotherapy. The definition of effective contraception will be based on the judgment of the study investigators. Patients who are breastfeeding are not allowed on this study\n* A concomitant active malignancy that would be considered to interfere with the assessment of the primary or secondary endpoints of the study",
   "enrollment": 18,
   "has_results": false,
@@ -106,19 +107,20 @@
    ],
    "ecog_max": 1,
    "key_exclusions_ko": [
-    "활동성 뇌전이",
-    "전신 스테로이드 또는 면역억제제 지속 복용 필요",
-    "심근경색, 심부전, 심부정맥 등 중증 심장질환 병력",
-    "HIV 또는 간 손상을 동반한 활동성 간염"
+    "활성 상태의 뇌전이",
+    "HIV 또는 B/C형 간염 감염",
+    "전신 스테로이드 또는 면역억제제 투여 필요",
+    "심각한 심장 질환 또는 심박출량 저하"
    ],
    "max_prior_lines": null,
    "measurable_required": true,
    "min_prior_lines": 1,
-   "notes_ko": "표준 전신 항암 치료를 모두 받은 후 진행한 IL13Ralpha2 발현 전이성 췌장암 환자",
+   "notes_ko": "이전 치료를 받은 IL13Ralpha2 발현 전이성 고형암 또는 흑색종 환자",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [
-    "metastatic"
+    "metastatic",
+    "locally_advanced"
    ],
    "source": "llm"
   },

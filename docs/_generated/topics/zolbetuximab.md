@@ -26,8 +26,17 @@ search:
 | [CLDN18.2 양성 전이성 췌장암 환자를 대상으로 한 졸베툭시맙과 화학요법 병용 1상 임상시험](../trials/NCT06396091.md) | 1상 | 진행 중(모집 종료) | - |
 | [전이성 췌장암 성인 환자를 대상으로 한 졸베툭시맙(zolbetuximab) 연구](../trials/NCT03816163.md) | 2상 | 완료 | 10 |
 
-## 타임라인 (1)
+## 타임라인 (2)
 
+<a id="pmid-43228033"></a>
+#### [Targeting CLDN18.2 in Gastrointestinal Malignancies: Clinical Evidence, Therapeutic Modalities, and Future Directions](https://pubmed.ncbi.nlm.nih.gov/43228033/)
+`논문` `종설` `신약·치료제` `치료 전반` `임상시험` · 2026-12-22 · PubMed · Cancer Lett · 중요도 0.59
+
+Claudin 18.2 (CLDN18.2) is a gastric-lineage tight-junction isoform whose extracellular loops become accessible to therapeutic antibodies when malignant transformation disrupts epithelial polarity. Since the 2024 approval of zolbetuximab, the field has expanded from one naked antibody to Fc-enhanced antibodies, antibody-drug conjugates (ADCs), T-cell and innate-immune engagers, and CAR-T cells, each evaluated at trial-specific antigen thresholds.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43228033/) · [DOI](https://doi.org/10.1016/j.canlet.2026.219056) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43228033)</small>
+
+---
 <a id="pmid-42980888"></a>
 #### [췌장암에서 CLDN18.2 표적 치료의 발전: 현재 임상 개발 및 치료 기회](https://pubmed.ncbi.nlm.nih.gov/42980888/)
 <small>Advancing CLDN18.2-Targeted Therapies in Pancreatic Cancer: Current Clinical Development and Therapeutic Opportunities</small>

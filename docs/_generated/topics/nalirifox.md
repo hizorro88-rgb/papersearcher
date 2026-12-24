@@ -52,7 +52,7 @@ search:
 | [전이성 췌장관선암 환자의 2차 치료로서 onvansertib과 나노리포조말 이리노테칸, 류코보린, 플루오로우라실 병용요법 임…](../trials/NCT04752696.md) | 2상 | 조기 종료 | - |
 | [진행성 췌장암 환자에서 NaliCap(리포조말 리리노테칸/카페시타빈) 대 NAPOLI(리포조말 이리노테칸/5-FU/LV) 비…](../trials/NCT04371224.md) | 2상 | 진행 중(모집 종료) | 2 |
 
-## 타임라인 (5)
+## 타임라인 (7)
 
 <a id="pmid-43102748"></a>
 #### [일본 PMDA의 항암제 승인 및 사용상의 주의사항 개정 현황: 췌장암에 대한 liposomal irinotecan 등](https://pubmed.ncbi.nlm.nih.gov/43102748/)
@@ -98,6 +98,35 @@ search:
 - 3개월 및 6개월 전체 생존(OS) 확률은 각각 95%와 88%였습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43001195/) · [DOI](https://doi.org/10.7759/cureus.117689) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13744743/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43001195)</small>
+
+---
+<a id="pmid-43228479"></a>
+#### [고령 전이성 췌장암 환자 대상 NALIRIFOX 대 젬시타빈+나브-팍리탁셀 비교 NAPOLI 3 하위그룹 분석 관련 Kahl 등의 서신에 대한 추가 답변](https://pubmed.ncbi.nlm.nih.gov/43228479/)
+<small>Letter to the Editor: further reply to Kahl et al. regarding &#x27;NALIRIFOX versus nab-paclitaxel and gemcitabine in older patients with treatment-naive metastatic pancreatic cancer: a subgroup analysis of the pivotal NAPOLI 3 trial&#x27;</small>
+
+`논문` `기타` `신약·치료제` `치료 전반` · 2026-10-09 · PubMed · ESMO Open · 중요도 0.50
+
+본 글은 치료 경험이 없는 고령 전이성 췌장암 환자를 대상으로 NALIRIFOX(나리리폭스)와 nab-paclitaxel(나브-팍리탁셀) 및 gemcitabine(젬시타빈) 병용요법을 비교한 NAPOLI 3 임상시험 하위그룹 분석 결과에 대해, Kahl 등이 제기한 서신에 답변하는 추가 편집자 서신입니다. 해당 서신은 ESMO Open 저널에 게재되었습니다. 구체적인 연구 수치 및 하위그룹 분석 결과 세부 내용은 제공된 본문에 명시되지 않았습니다.
+
+- NAPOLI 3 3상 임상시험의 고령 전이성 췌장암 환자 하위그룹 분석에 대한 독자 서신 답변입니다.
+- 세부 분석 데이터 및 구체적인 결과 수치는 초록에 명시되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43228479/) · [DOI](https://doi.org/10.1016/j.esmoop.2026.108590) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43228479)</small>
+
+---
+<a id="pmid-43228480"></a>
+#### [편집자 서신에 대한 답장: "치료 경험이 없는 고령 전이성 췌장암 환자 대상 NALIRIFOX 대 나브-팍리탁셀 및 젬시타빈 치료: 주요 NAPOLI 3 임상시험 하위 집단 분석"](https://pubmed.ncbi.nlm.nih.gov/43228480/)
+<small>Response to Letter to the Editor: &quot;NALIRIFOX versus nab-paclitaxel and gemcitabine in older patients with treatment-naive metastatic pancreatic cancer: a subgroup analysis of the pivotal NAPOLI 3 trial&quot;</small>
+
+`논문` `기타` `치료 전반` `신약·치료제` · 2026-10-07 · PubMed · ESMO Open · 중요도 0.50
+
+본 텍스트는 NAPOLI 3 임상시험의 고령 전이성 췌장암 환자 하위 분석 논문에 대해 제기된 편집자 서신(Letter to the Editor)에 대한 저자들의 답장입니다. 치료 경험이 없는 고령 전이성 췌장암 환자에서 NALIRIFOX 요법과 젬시타빈(gemcitabine)+나브-팍리탁셀(nab-paclitaxel) 요법을 비교한 하위 연구 결과를 바탕으로 추가적인 논의를 다루고 있습니다. 구체적인 임상 수치나 세부 결과는 제시된 텍스트에 명시되지 않았습니다.
+
+- NAPOLI 3 임상시험의 고령 전이성 췌장암 환자 하위 분석 논문에 대해 작성된 답장(Response)입니다.
+- 이전 치료 경험이 없는 고령 전이성 췌장암 환자에서 NALIRIFOX 요법과 젬시타빈+나브-팍리탁셀 요법 비교에 대한 학술적 논의를 담고 있습니다.
+- 구체적인 임상 데이터나 생존율 수치는 원문에 명시되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43228480/) · [DOI](https://doi.org/10.1016/j.esmoop.2026.108586) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43228480)</small>
 
 ---
 <a id="pmid-42827581"></a>

@@ -1,0 +1,58 @@
+{
+ "abstract": "Accurate pancreatic tumor segmentation from 3D magnetic resonance imaging (MRI) remains challenging due to low soft-tissue contrast, complex tumor morphology, and severe class imbalance. This paper proposes an attention-enhanced 3D U-Net for automated pancreatic tumor segmentation from T1-and T2-weighted MRI volumes. The network integrates multi-scale convolutional blocks to capture contextual information at multiple receptive fields and attention gates within skip connections to selectively emphasize tumor-relevant features while suppressing background responses. To improve robustness and training efficiency, a foreground-aware preprocessing strategy is employed to crop volumetric inputs to tumor-containing regions prior to resizing. Model optimization is guided by a composite loss function combining weighted cross-entropy, Dice loss, and focal loss to effectively address class imbalance and boundary sensitivity. The proposed method is evaluated on the publicly availabe PANTHER Challenge dataset, achieving a Dice similarity coefficient of 0.7516 and a 95th percentile Hausdorff Distance of 6.75 mm. These results demonstrate the effectiveness of attention-guided multi-scale feature learning for reliable pancreatic tumor delineation in 3D MRI.",
+ "authors": [
+  "Desai A",
+  "Jain R"
+ ],
+ "categories": [
+  "diagnosis",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-24",
+ "history": [
+  {
+   "date": "2026-12-24",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43232394",
+ "importance": 0.5,
+ "key_points_ko": [
+  "공개 데이터셋인 PANTHER 챌린지 데이터를 통해 평가한 결과, 0.7516의 다이스 유사도 계수(Dice similarity coefficient)를 기록했습니다.",
+  "경계 거리 오차를 나타내는 95번째 백분위수 하우스도르프 거리(Hausdorff Distance)는 6.75mm를 달성했습니다.",
+  "어텐션 메커니즘과 전경 크로핑 기법을 결합하여 복잡한 형태의 췌장 종양을 3D MRI에서 효과적으로 구분해냈습니다."
+ ],
+ "last_updated": "2026-12-24",
+ "links": {
+  "doi": "10.1109/EMBC60369.2026.11837696",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43232394"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-07-01",
+ "relevance": 0.48,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Annu Int Conf IEEE Eng Med Biol Soc",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43232394/"
+ },
+ "summary_ko": "본 연구는 3차원 자기공명영상(MRI)에서 췌장 종양을 자동으로 정확하게 분할(segmentation)하기 위해 개발된 'AttnUNet-3D' 딥러닝 모델을 소개합니다. 이 모델은 T1 및 T2 강조 MRI 영상을 기반으로 다중 스케일 합성곱 블록과 어텐션 게이트를 적용하여 종양 관련 특징을 강조하고 배경 신호를 억제하도록 설계되었습니다. 또한 종양이 포함된 부위만 선별해 자르는 전경 인식 전처리 기법과 복합 손실 함수를 도입해 학습 효율과 경계 분할의 정확도를 높였습니다. 공개된 PANTHER 챌린지 데이터셋을 통한 평가에서 안정적이고 우수한 종양 윤곽 추출 성능을 입증했습니다.",
+ "summary_source": "llm",
+ "tags": [
+  "신경내분비종양"
+ ],
+ "title": "AttnUNet-3D: Attention-Guided Pancreatic Tumor Segmentation with Foreground Cropping",
+ "title_ko": "AttnUNet-3D: 전경 크로핑을 활용한 어텐션 기반 3D 췌장 종양 분할",
+ "trial": null,
+ "type": "paper"
+}

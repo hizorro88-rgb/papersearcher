@@ -1,0 +1,62 @@
+{
+ "abstract": "Photothermal therapy (PTT) is a minimally invasive tumor treatment in which near-infrared laser light is converted into heat to induce localized thermal stress and cell death. When combined with plasmonic nanoparticles such as gold nanorods (GNRs), light absorption is enhanced, and more confined temperatures can be achieved at the target site. Here, we investigated GNR-mediated PTT in murine pancreatic cancer Pan02 cells by coupling real-time infrared thermography with thermal descriptors and thermal-injury modeling. Pan02 cells were incubated with GNRs (0, 3, or $\\mathbf{6} \\boldsymbol{\\mu} \\mathbf{g} / \\mathbf{m L})$ and irradiated with an 808 nm diode laser while monitoring temperature over time. GNRs increased the maximum temperature from 40 °C (laser only) to 50 °C (laser $+\\mathbf{3} \\boldsymbol{\\mu} \\mathbf{g} / \\mathbf{m L}$ GNR) and 54 °C (laser + $6 \\mu \\mathrm{g} / \\text{mL} \\text{GNR})$, and reduced cell growth at 24 h to ∼14% and ∼13% of control, respectively. We also computed Arrhenius-type cumulative injury from measured temperature histories using the standard model and a time-delay extension with Pan02-specific parameters, providing a time-integrated metric to rank treatment intensity under non-isothermal heating. Overall, robust characterization of nanoparticle-mediated PTT requires integrating and combining metrics of thermal outcome, biological effect evaluation, and thermal-injury modeling toward a more refined and transferable framework for optimizing PTT protocols.",
+ "authors": [
+  "Bianchi L",
+  "Baroni S",
+  "Paroni G",
+  "Violatto MB",
+  "Moscatiello GY",
+  "Diomede L",
+  "Bigini P",
+  "Saccomandi P"
+ ],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-24",
+ "history": [
+  {
+   "date": "2026-12-24",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43232988",
+ "importance": 0.46,
+ "key_points_ko": [
+  "금 나노로드(3 및 6 µg/mL)와 레이저를 병용했을 때 최고 온도가 각각 50 °C 및 54 °C에 도달했습니다 (레이저 단독 시 40 °C).",
+  "치료 24시간 후 췌장암 세포 증식률이 대조군 대비 각각 약 14% 및 13% 수준으로 억제되었습니다.",
+  "실시간 온도 측정 데이터와 아레니우스(Arrhenius) 모델링을 결합하여 열 손상 정도를 정량적으로 평가했습니다."
+ ],
+ "last_updated": "2026-12-24",
+ "links": {
+  "doi": "10.1109/EMBC60369.2026.11837387",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43232988"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-07-01",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Annu Int Conf IEEE Eng Med Biol Soc",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43232988/"
+ },
+ "summary_ko": "쥐 췌장암 세포(Pan02)를 대상으로 금 나노로드(GNR)를 활용한 광열 치료(PTT)의 효과와 열 손상 모델을 평가한 기초 연구입니다. 808nm 레이저 조사 시 금 나노로드를 처리한 군에서 최고 온도가 50~54 °C까지 상승했습니다. 치료 24시간 후 췌장암 세포의 증식이 대조군 대비 약 13~14% 수준으로 크게 감소했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Nanoparticle-mediated Photothermal Therapy in Pancreatic Cancer Cells: Integrating Thermal Metrics, Biological Outcome, and Injury Modeling",
+ "title_ko": "췌장암 세포에서 나노입자 기반 광열 치료: 열 지표, 생물학적 결과 및 손상 모델링의 통합",
+ "trial": null,
+ "type": "paper"
+}

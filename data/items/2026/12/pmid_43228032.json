@@ -1,0 +1,54 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is characterized by extensive neural remodeling, yet tumor-nerve interactions are often viewed primarily through the lens of perineural invasion. Emerging evidence suggests the nervous system is dynamically engaged throughout PDAC evolution, from premalignant lesions to advanced systemic disease. This review adopts a temporal perspective on the evolving PDAC neural niche, examining early neural and glial engagement, amplification and stabilization of tumor-associated neural remodeling, perineural niche construction, and broader functional consequences involving pain, metabolic dysfunction, and immune regulation. Across these processes, tumor cells, neurons, Schwann cells, fibroblasts, immune cells, and metabolic programs form reciprocal signaling networks that progressively reshape both local and systemic disease states. This framework positions perineural invasion as one outcome of broader neural niche remodeling rather than its defining feature. Finally, we discuss therapeutic implications, emphasizing the need to move beyond indiscriminate denervation toward stage-specific and circuit-selective modulation of tumor-promoting neural programs while preserving potentially protective neural functions.",
+ "authors": [
+  "Ge X",
+  "Zhang Q",
+  "Zhao Y",
+  "Peng J"
+ ],
+ "categories": [
+  "industry"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-24",
+ "history": [
+  {
+   "date": "2026-12-24",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43228032",
+ "importance": 0.71,
+ "key_points_ko": [],
+ "last_updated": "2026-12-24",
+ "links": {
+  "doi": "10.1016/j.canlet.2026.219057",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43228032"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-22",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Lett",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43228032/"
+ },
+ "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) is characterized by extensive neural remodeling, yet tumor-nerve interactions are often viewed primarily through the lens of perineural invasion. Emerging evidence suggests the nervous system is dynamically engaged throughout PDAC evolution, from premalignant lesions to advanced systemic disease.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "The Evolving Neural Niche in Pancreatic Ductal Adenocarcinoma: From Premalignant Remodeling to Systemic Consequences",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

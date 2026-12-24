@@ -16,12 +16,132 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 748건 · 최근 30일 305건
+전체 754건 · 최근 30일 297건
 
 월별 보기: [2026-12](basic/2026-12.md) · [2026-11](basic/2026-11.md) · [2026-10](basic/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43222161"></a>
+#### [2050년 췌장암 영상 검사: 조기 발견부터 위험 계층화 및 예방까지](https://pubmed.ncbi.nlm.nih.gov/43222161/)
+<small>Imaging pancreatic cancer in 2050: from detection to risk stratification and interception</small>
+
+`논문` `종설` `진단·조기발견` `치료 전반` `기초연구` `제약사·규제` · 2026-12-21 · PubMed · Eur Radiol Exp · 중요도 0.72
+
+이 논문은 췌관선암(pancreatic ductal adenocarcinoma) 진단의 한계를 극복하기 위해 향후 수십 년간 발전할 5가지 구성 요소로 이루어진 예방적 영상 검사 생태계를 제안합니다. 임상, 유전적, 분자적 정보를 활용한 사전 확률 향상, 자기공명영상(MRI) 기반의 종단적 추적 검사, CT 방사선학적 특성 분석(radiomics), 종단적 통합 모델 등을 다룹니다. MRI 기반 감시 코호트는 현재 검증이 가능하지만, 정량적 생체표지자(biomarker)와 영상 유도 예방 치료는 임상 도입 전 전향적 검증이 필요합니다. 초록에 명시되지 않은 구체적인 환자 생존율이나 반응률 수치는 없습니다.
+
+- 위험도 보강, 병렬 정량 영상 입력, 종단적 통합, 적응형 감시, 선택적 확인 또는 차단을 연결하는 5가지 구성 요소 프레임워크를 제안합니다.
+- 표준화된 자기공명영상(MRI)과 자기공명 담췌관조영술(MR cholangiopancreatography)이 비전리 방사선 종단 백본 역할을 합니다.
+- MRI 기반 감시 코호트는 즉시 테스트할 수 있으나, 영상 유도 예방 조치는 현재 임상 권고사항이 아닙니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43222161/) · [DOI](https://doi.org/10.1186/s41747-026-00886-w) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13893842/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43222161)</small>
+
+---
+<a id="doi-10.21203-rs.3.rs-12085586-v1"></a>
+#### [2024년 전 세계 췌장암 질병 부담 및 2050년까지의 예측: GLOBOCAN 2024 발생률 및 사망률 추정치](https://europepmc.org/article/PPR/PPR1400563)
+<small>Global burden of pancreatic cancer in 2024 and projections to 2050: incidence and mortality estimates from GLOBOCAN 2024</small>
+
+`프리프린트` `관찰연구` `기초연구` `진단·조기발견` · 2026-12-22 · Europe PMC (preprint) · Research Square · 중요도 0.69
+
+최신 GLOBOCAN 2024 추정치를 바탕으로 2024년 전 세계 췌장암 발생 현황과 사망 현황을 분석하고 2050년까지의 질병 부담을 예측한 역학 연구입니다. 2024년 전 세계에서 약 53만 명의 신규 환자와 약 49만 명의 사망자가 발생한 것으로 추정되었습니다. 발생률과 사망률 모두 남성이 여성보다 높았으며, 70~74세 연령대에서 가장 높게 나타났습니다. 연구진은 고위험군 조기 발견과 치료 접근성 개선이 시급하다고 결론지었습니다.
+
+- 2024년 전 세계 췌장암 신규 환자는 531,318명, 사망자는 490,786명으로 추정되었습니다.
+- 발생 대비 사망 비율(M:I ratio)은 전 세계 평균 0.92로 여전히 치명률이 매우 높았습니다.
+- 인구 10만 명당 연령표준화 발생률은 남성 5.42명, 여성 3.97명이었으며, 사망률은 남성 4.95명, 여성 3.53명이었습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1400563) · [DOI](https://doi.org/10.21203/rs.3.rs-12085586/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-12085586/v1)</small>
+
+---
+<a id="pmid-43223885"></a>
+#### [새로운 PDE10 억제제 ADT-030의 췌장관선암종 대상 강력한 항암 활성 확인](https://pubmed.ncbi.nlm.nih.gov/43223885/)
+<small>ADT-030, a novel PDE10 inhibitor, demonstrates potent antitumor activity in pancreatic ductal adenocarcinoma</small>
+
+`논문` `전임상` `신약·치료제` `기초연구` `치료 전반` · 2026-12-22 · PubMed · Signal Transduct Target Ther · 중요도 0.64
+
+본 연구는 구강 투여가 가능한 새로운 포스포디에스테라아제 10(PDE10) 억제제인 ADT-030의 췌장관선암(PDAC) 항암 효과를 평가했습니다. ADT-030은 KRAS 변이 췌장암 세포의 증식을 억제하고 세포 사멸을 유도했습니다. 특히 기존 RAS 억제제에 내성을 보이는 KRAS G12D 및 G12C 변이 세포에서도 세포 증식을 억제했습니다. 동종 이식 및 환자 유래 이종이식(PDX) 동물 모델에서 전신 독성 없이 종양 크기를 줄이고 생존율을 향상시켰습니다.
+
+- ADT-030은 RAS 억제제에 내성을 가진 KRAS G12D 및 G12C 변이 췌장암 세포에서 증식 억제 효과를 나타냈습니다.
+- 동물 모델에서 구강 투여 시 전신 독성 없이 종양 성장을 억제하고 간 및 폐 전이를 줄였으며 생존율을 높였습니다.
+- 종양 미세환경을 항암 면역에 유리하도록 재구성하고 항암 화학요법 반응성을 향상시켰습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43223885/) · [DOI](https://doi.org/10.1038/s41392-026-03050-3) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13893675/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43223885)</small>
+
+---
+<a id="pmid-43223983"></a>
+#### [딥러닝을 활용한 췌장암 병리 이미지 자동 분할 및 림프구-간질 비율 정량화](https://pubmed.ncbi.nlm.nih.gov/43223983/)
+<small>Automated pancreatic cancer pathology image segmentation using deep learning to quantify lymphocyte stroma ratio</small>
+
+`논문` `관찰연구` `진단·조기발견` `기초연구` · 2026-09-15 · PubMed · NPJ Digit Med · 중요도 0.63
+
+연구진은 비전 트랜스포머(Vision Transformer) 기반 딥러닝 모델을 개발하여 췌장암 병리 전체 슬라이드 이미지(WSI)에서 림프구-간질 비율(LSR)을 자동으로 정량화했습니다. 다기관 환자 코호트 분석 결과, 높은 LSR은 환자의 전체 생존기간(OS) 향상과 유의미하게 연관되어 있었습니다. 반면 LSR이 낮은 환자군은 개발 코호트 및 다기관 검증 코호트 모두에서 사망 위험이 유의하게 높았습니다. 또한 실시간 병리 조직 분할 및 정량화를 위한 온라인 플랫폼도 함께 구축되었습니다.
+
+- 비전 트랜스포머 기반 딥러닝 모델을 활용해 다기관 췌장암 환자의 전체 슬라이드 이미지(WSI) 분석을 성공적으로 수행했습니다.
+- 림프구-간질 비율(LSR)이 높은 환자군은 LSR이 낮은 환자군에 비해 전체 생존기간(OS)이 유의하게 길었습니다.
+- LSR 저하군은 개발 코호트(P=0.002) 및 다기관 검증 코호트(P<0.001) 모두에서 사망 위험이 유의하게 높은 것으로 확인되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43223983/) · [DOI](https://doi.org/10.1038/s41746-026-03207-y) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13893691/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43223983)</small>
+
+---
+<a id="pmid-43233171"></a>
+#### [세포외 소포체 동역학의 스태킹 앙상블 학습을 통한 췌장암 질병 공격성 규명](https://pubmed.ncbi.nlm.nih.gov/43233171/)
+<small>Stacking Ensemble Learning of Extracellular Vesicle Dynamics Reveals Disease Aggressiveness in Pancreatic Cancer</small>
+
+`논문` `관찰연구` `진단·조기발견` `기초연구` · 2026-07-01 · PubMed · Annu Int Conf IEEE Eng Med Biol Soc · 중요도 0.63
+
+췌관선암(PDAC)은 수술 전 조직 생검만으로는 종양의 공격성을 파악하기 어렵다는 한계가 있습니다. 본 연구는 혈액 내 세포외 소포체(EV)의 크기 및 표면 단백질 마커와 임상 데이터를 머신러닝 앙상블 기법으로 분석하는 파이프라인을 구축했습니다. 분석 결과 면역세포 유래가 아닌 종양 유래 세포외 소포체(CD45 음성) 집단이 종양 공격성을 예측하는 데 가장 유용했습니다. 이 기술은 향후 수술 전후 최소 침습적으로 질병의 위험도를 조기에 분류하는 데 기여할 가능성을 보여주었습니다.
+
+- 유세포 분석으로 측정한 세포외 소포체(EV) 크기 및 단백질 마커(CD45 등)와 임상 데이터를 결합해 종양 공격성을 예측하는 머신러닝 모델을 개발했습니다.
+- 종양 유래로 추정되는 CD45 음성 EV 하위집단 분석 모델이 곡선하면적(AUC) 0.73을 기록하여 CD45 양성(AUC 0.63) 및 전체 데이터셋보다 우수한 예측 성능을 보였습니다.
+- 액체 생검(liquid biopsy) 기반의 앙상블 모델을 통해 수술 전 조기 위험도 계층화 및 맞춤형 치료 전략 수립 가능성을 제시했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43233171/) · [DOI](https://doi.org/10.1109/EMBC60369.2026.11836966) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43233171)</small>
+
+---
+<a id="pmid-43231590"></a>
+#### [췌관선암종의 차등 발현 및 경로 분석을 위한 NanoString GeoMx 분석 파이프라인 프로토콜](https://pubmed.ncbi.nlm.nih.gov/43231590/)
+<small>Protocol for a NanoString GeoMx analysis pipeline for differential expression and pathway analysis in pancreatic ductal adenocarcinoma</small>
+
+`논문` `기타` `기초연구` · 2026-12-23 · PubMed · STAR Protoc · 중요도 0.62
+
+본 논문은 췌관선암(PDAC) 조직 검체에서 얻은 NanoString GeoMx DSP(Digital Spatial Profiler) 전체 전사체 데이터 분석 프로토콜을 제시합니다. 메타데이터 정리, 품질 관리, 정규화, 탐색적 분석 및 차등 발현 분석 절차를 다룹니다. 또한 경로 농축 분석과 공간 탈분해 분석 절차를 상세히 설명합니다. 각 단계는 YAML 헤더로 설정할 수 있어 연구자가 자신의 데이터에 맞게 워크플로를 응용할 수 있습니다.
+
+- 췌관선암 조직의 GeoMx DSP 전체 전사체 데이터 분석을 위한 단계별 연구 프로토콜입니다.
+- 메타데이터 정제, 품질 관리, 정규화, 차등 발현 분석 및 경로 농축 분석 절차를 포함합니다.
+- YAML 기반 설정을 적용하여 다양한 연구 코호트 분석에 범용적으로 활용할 수 있습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43231590/) · [DOI](https://doi.org/10.1016/j.xpro.2026.105071) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43231590)</small>
+
+---
+<a id="pmid-43227627"></a>
+#### [진세노사이드 Rg3가 대식세포의 ETS1 매개 WNT10A 분비 억제를 통해 췌장암의 혈관모방을 억제함](https://pubmed.ncbi.nlm.nih.gov/43227627/)
+<small>Ginsenoside Rg3 suppresses vasculogenic mimicry in pancreatic cancer by inhibiting macrophage-derived ETS1-mediated WNT10A secretion</small>
+
+`논문` `전임상` `기초연구` `신약·치료제` · 2026-12-22 · PubMed · Int Immunopharmacol · 중요도 0.57
+
+진세노사이드 Rg3(Ginsenoside Rg3)가 췌장암의 혈관모방(vasculogenic mimicry) 및 종양 미세환경에 미치는 영향을 세포 및 동물 실험을 통해 분석한 전임상 연구입니다. 연구진은 Rg3가 대식세포에서 전사인자 ETS1의 활성을 억제하여 WNT10A의 분비를 줄이고, 췌장암의 혈관모방 형성과 종양 진행을 현저히 억제함을 규명했습니다. 또한 Rg3는 종양 미세환경 내에서 M1 유사 대식세포 분극화를 촉진하여 면역 환경을 개선했습니다. 본 연구는 대식세포와 종양세포 간의 신호 전달을 조절하여 췌장암 진행을 억제할 수 있는 기전적 근거를 제시합니다.
+
+- Rg3는 췌장암의 혈관모방(VM) 형성과 종양 진행을 억제하고 M1 유사 대식세포 분극화를 유도했습니다.
+- 대식세포 유래 WNT10A는 암세포의 FZD5 발현을 증가시켜 혈관모방을 촉진했으나, Rg3에 의해 이러한 신호 전달이 차단되었습니다.
+- Rg3는 전사인자 ETS1이 WNT10A 프로모터에 결합하는 것을 억제하여 WNT10A의 전사 및 분비를 감소시키는 기전을 보였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43227627/) · [DOI](https://doi.org/10.1016/j.intimp.2026.117827) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43227627)</small>
+
+---
+<a id="pmid-43232988"></a>
+#### [췌장암 세포에서 나노입자 기반 광열 치료: 열 지표, 생물학적 결과 및 손상 모델링의 통합](https://pubmed.ncbi.nlm.nih.gov/43232988/)
+<small>Nanoparticle-mediated Photothermal Therapy in Pancreatic Cancer Cells: Integrating Thermal Metrics, Biological Outcome, and Injury Modeling</small>
+
+`논문` `전임상` `기초연구` `치료 전반` · 2026-07-01 · PubMed · Annu Int Conf IEEE Eng Med Biol Soc · 중요도 0.46
+
+쥐 췌장암 세포(Pan02)를 대상으로 금 나노로드(GNR)를 활용한 광열 치료(PTT)의 효과와 열 손상 모델을 평가한 기초 연구입니다. 808nm 레이저 조사 시 금 나노로드를 처리한 군에서 최고 온도가 50~54 °C까지 상승했습니다. 치료 24시간 후 췌장암 세포의 증식이 대조군 대비 약 13~14% 수준으로 크게 감소했습니다.
+
+- 금 나노로드(3 및 6 µg/mL)와 레이저를 병용했을 때 최고 온도가 각각 50 °C 및 54 °C에 도달했습니다 (레이저 단독 시 40 °C).
+- 치료 24시간 후 췌장암 세포 증식률이 대조군 대비 각각 약 14% 및 13% 수준으로 억제되었습니다.
+- 실시간 온도 측정 데이터와 아레니우스(Arrhenius) 모델링을 결합하여 열 손상 정도를 정량적으로 평가했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43232988/) · [DOI](https://doi.org/10.1109/EMBC60369.2026.11837387) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43232988)</small>
+
+---
 <a id="pmid-43223826"></a>
 #### [췌관선암 환자의 구강 바이러스군 특성 분석](https://pubmed.ncbi.nlm.nih.gov/43223826/)
 <small>Characterization of the oral virome in patients with pancreatic ductal adenocarcinoma</small>
@@ -37,19 +157,21 @@ search:
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43223826/) · [DOI](https://doi.org/10.1016/j.pan.2026.12.002) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43223826)</small>
 
 ---
-<a id="pmid-43223885"></a>
-#### [새로운 PDE10 억제제 ADT-030의 췌장관선암종 대상 강력한 항암 활성 확인](https://pubmed.ncbi.nlm.nih.gov/43223885/)
-<small>ADT-030, a novel PDE10 inhibitor, demonstrates potent antitumor activity in pancreatic ductal adenocarcinoma</small>
+<a id="nct-nct08007077"></a>
+#### [췌장암 진단·치료 통합 연구를 위한 AI 기반 방사성 의약품 표적 탐침 개발 및 임상 번역 연구](https://clinicaltrials.gov/study/NCT08007077)
+<small>AI-Driven Synthetic Biotechnology for the Construction of Radionuclide Probes and Translational Research in Pancreatic Cancer Theranostics</small>
 
-`논문` `전임상` `신약·치료제` `기초연구` `치료 전반` · 2026-12-22 · PubMed · Signal Transduct Target Ther · 중요도 0.64
+`임상시험` `기타` `진단·조기발견` `기초연구` `치료 전반` · 2026-12-22 · ClinicalTrials.gov · Peking University Cancer Hospital & Institute · 중요도 0.71
 
-본 연구는 구강 투여가 가능한 새로운 포스포디에스테라아제 10(PDE10) 억제제인 ADT-030의 췌장관선암(PDAC) 항암 효과를 평가했습니다. ADT-030은 KRAS 변이 췌장암 세포의 증식을 억제하고 세포 사멸을 유도했습니다. 특히 기존 RAS 억제제에 내성을 보이는 KRAS G12D 및 G12C 변이 세포에서도 세포 증식을 억제했습니다. 동종 이식 및 환자 유래 이종이식(PDX) 동물 모델에서 전신 독성 없이 종양 크기를 줄이고 생존율을 향상시켰습니다.
+**NCT08007077** · 해당 없음 · 모집 예정 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT08007077.md)
 
-- ADT-030은 RAS 억제제에 내성을 가진 KRAS G12D 및 G12C 변이 췌장암 세포에서 증식 억제 효과를 나타냈습니다.
-- 동물 모델에서 구강 투여 시 전신 독성 없이 종양 성장을 억제하고 간 및 폐 전이를 줄였으며 생존율을 높였습니다.
-- 종양 미세환경을 항암 면역에 유리하도록 재구성하고 항암 화학요법 반응성을 향상시켰습니다.
+본 연구는 췌장암의 면역치료 임상 수요를 해결하기 위해 AI 기반 합성 생물학 기술로 개발된 TREM2 표적 방사성 동위원소 탐침([⁶⁸Ga]Ga-T2)을 평가하는 단일 기관 임상시험입니다. 양전지방출단층촬영/컴퓨터단층촬영(PET/CT) 영상을 통해 췌장암 원발 부위 및 전이 부위의 TREM2 발현을 생체 내에서 확인합니다. 연구진은 영상에서 확인된 TREM2 발현 수준과 췌장암 치료 반응 간의 상관관계를 탐색합니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43223885/) · [DOI](https://doi.org/10.1038/s41392-026-03050-3) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43223885)</small>
+- TREM2를 표적으로 하는 신규 방사성 탐침([⁶⁸Ga]Ga-T2)의 PET/CT 영상 성능을 평가합니다.
+- 췌장암 원발 부위 및 전이 부위의 TREM2 발현을 생체 내에서 정밀하게 정량화합니다.
+- 조직 내 TREM2 발현 수치와 췌장암의 진단 및 치료 반응 간 연관성을 탐색합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT08007077) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT08007077)</small>
 
 ---
 <a id="pmid-43223100"></a>
@@ -65,21 +187,6 @@ search:
 - 축적된 ANXA2는 NF-κB 및 STAT3 신호전달 경로를 활성화하여 췌장암 세포의 증식과 혈관 신생을 촉진합니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43223100/) · [DOI](https://doi.org/10.1016/j.tice.2026.104287) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43223100)</small>
-
----
-<a id="pmid-43223983"></a>
-#### [딥러닝을 활용한 췌장암 병리 이미지 자동 분할 및 림프구-간질 비율 정량화](https://pubmed.ncbi.nlm.nih.gov/43223983/)
-<small>Automated pancreatic cancer pathology image segmentation using deep learning to quantify lymphocyte stroma ratio</small>
-
-`논문` `관찰연구` `진단·조기발견` `기초연구` · 2026-09-15 · PubMed · NPJ Digit Med · 중요도 0.63
-
-연구진은 비전 트랜스포머(Vision Transformer) 기반 딥러닝 모델을 개발하여 췌장암 병리 전체 슬라이드 이미지(WSI)에서 림프구-간질 비율(LSR)을 자동으로 정량화했습니다. 다기관 환자 코호트 분석 결과, 높은 LSR은 환자의 전체 생존기간(OS) 향상과 유의미하게 연관되어 있었습니다. 반면 LSR이 낮은 환자군은 개발 코호트 및 다기관 검증 코호트 모두에서 사망 위험이 유의하게 높았습니다. 또한 실시간 병리 조직 분할 및 정량화를 위한 온라인 플랫폼도 함께 구축되었습니다.
-
-- 비전 트랜스포머 기반 딥러닝 모델을 활용해 다기관 췌장암 환자의 전체 슬라이드 이미지(WSI) 분석을 성공적으로 수행했습니다.
-- 림프구-간질 비율(LSR)이 높은 환자군은 LSR이 낮은 환자군에 비해 전체 생존기간(OS)이 유의하게 길었습니다.
-- LSR 저하군은 개발 코호트(P=0.002) 및 다기관 검증 코호트(P<0.001) 모두에서 사망 위험이 유의하게 높은 것으로 확인되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43223983/) · [DOI](https://doi.org/10.1038/s41746-026-03207-y) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43223983)</small>
 
 ---
 <a id="pmid-43219295"></a>
@@ -199,21 +306,6 @@ search:
 - CD9 마커 양성률 역시 췌관선암 관련 당뇨군에서 10.7%로 대조군(7.3%)보다 유의하게 높게 측정되었습니다(p = 0.002).
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43216064/) · [DOI](https://doi.org/10.1007/s12020-026-04855-6) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13888574/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43216064)</small>
-
----
-<a id="pmid-43222161"></a>
-#### [2050년 췌장암 영상 검사: 조기 발견부터 위험 계층화 및 예방까지](https://pubmed.ncbi.nlm.nih.gov/43222161/)
-<small>Imaging pancreatic cancer in 2050: from detection to risk stratification and interception</small>
-
-`논문` `종설` `진단·조기발견` `치료 전반` `기초연구` `제약사·규제` · 2026-12-21 · PubMed · Eur Radiol Exp · 중요도 0.72
-
-이 논문은 췌관선암(pancreatic ductal adenocarcinoma) 진단의 한계를 극복하기 위해 향후 수십 년간 발전할 5가지 구성 요소로 이루어진 예방적 영상 검사 생태계를 제안합니다. 임상, 유전적, 분자적 정보를 활용한 사전 확률 향상, 자기공명영상(MRI) 기반의 종단적 추적 검사, CT 방사선학적 특성 분석(radiomics), 종단적 통합 모델 등을 다룹니다. MRI 기반 감시 코호트는 현재 검증이 가능하지만, 정량적 생체표지자(biomarker)와 영상 유도 예방 치료는 임상 도입 전 전향적 검증이 필요합니다. 초록에 명시되지 않은 구체적인 환자 생존율이나 반응률 수치는 없습니다.
-
-- 위험도 보강, 병렬 정량 영상 입력, 종단적 통합, 적응형 감시, 선택적 확인 또는 차단을 연결하는 5가지 구성 요소 프레임워크를 제안합니다.
-- 표준화된 자기공명영상(MRI)과 자기공명 담췌관조영술(MR cholangiopancreatography)이 비전리 방사선 종단 백본 역할을 합니다.
-- MRI 기반 감시 코호트는 즉시 테스트할 수 있으나, 영상 유도 예방 조치는 현재 임상 권고사항이 아닙니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43222161/) · [DOI](https://doi.org/10.1186/s41747-026-00886-w) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43222161)</small>
 
 ---
 <a id="pmid-43219687"></a>
@@ -2198,98 +2290,5 @@ Molecules 저널은 XYL-1과 olaparib(올라파립)의 췌장암 성장 억제 �
 - 예측된 면역치료 반응률은 그룹 간에 차이를 보였습니다 (76.4% 대 52.8%, P=0.002).
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43141131/) · [DOI](https://doi.org/10.21037/tcr-2026-2056) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13834635/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43141131)</small>
-
----
-<a id="pmid-43134110"></a>
-#### [RBBP4 억제를 통한 CDC25C 매개 G2-M기 전이 저해 및 췌장암 성장 억제](https://pubmed.ncbi.nlm.nih.gov/43134110/)
-<small>RBBP4 Knockdown Impairs Pancreatic Cancer Growth by Inhibiting CDC25C-Mediated G2-to-M Transition</small>
-
-`논문` `전임상` `기초연구` · 2026-12-01 · PubMed · Cancer Med · 중요도 0.64
-
-본 연구는 염색질 관련 스캐폴드 단백질인 RBBP4가 췌장암에 미치는 영향을 조사했습니다. RBBP4는 췌장암 조직에서 발현이 증가되어 있으며 불량한 전체 생존기간(OS)과 연관되어 있었습니다. 췌장암 세포 및 동물 이식 모델(Xenograft)에서 RBBP4 발현을 억제한 결과 종양 성장이 현저히 감소했습니다. 이러한 성장은 세포주기 phosphatase인 CDC25C의 발현을 낮춤으로써 G2-M기 세포주기 전이를 저해하는 기전으로 확인되었습니다.
-
-- RBBP4의 고발현은 췌장암 환자의 불량한 전체 생존기간(OS)과 연관이 있습니다.
-- RBBP4 억제 시 세포 증식이 억제되고 G2-M기 세포주기 전이가 차단되었습니다.
-- 동물 이식 모델(Xenograft)에서 RBBP4 억제가 종양 성장을 크게 감소시켰습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43134110/) · [DOI](https://doi.org/10.1002/cam4.72565) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13835121/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43134110)</small>
-
----
-<a id="pmid-43137547"></a>
-#### [Ferula ferganensis에서 분리된 다우케인 세스퀴테르펜과 체외 및 체내에서 페루티닌(A15)의 항췌장암 활성](https://pubmed.ncbi.nlm.nih.gov/43137547/)
-<small>Isolation of Two Daucane Sesquiterpenes From Ferula ferganensis and Anti-Pancreatic Cancer Activity of Ferutinin (A15) In Vitro and In Vivo</small>
-
-`논문` `전임상` `기초연구` `신약·치료제` · 2026-12-01 · PubMed · Chem Biodivers · 중요도 0.61
-
-이 연구는 Ferula ferganensis의 뿌리줄기에서 두 가지 다우케인(daucane) 계열 세스퀴테르페노이드인 Ferganensisol F와 Ferutinin(A15)을 분리하여 구조를 밝혔습니다. 이 중 A15를 대상으로 췌장암에 대한 항암 효과를 체외(in vitro)와 체내(in vivo)에서 평가했습니다. 4개의 췌장암 세포주를 이용한 체외 실험에서 A15는 농도 의존적인 성장 억제 효과를 보였으며 PANC-1 세포주가 가장 높은 민감도(IC50 = 3.90 ± 2.09 µM)를 나타냈습니다. 또한 PANC-1 세포의 이동과 콜로니 형성을 억제하고, Cleaved Caspase-3과 Bax 발현을 통해 세포사멸(apoptosis)을 유도했습니다. 형광 표지된 PANC-1 세포를 이용한 제브라피쉬 이식 모델(zebrafish xenograft model)에서도 A15의 전신 항췌장암 효능이 확인되었습니다.
-
-- Ferula ferganensis에서 신규 화합물 Ferganensisol F와 알려진 대사체 Ferutinin(A15)이 분리되었습니다.
-- 체외 실험에서 PANC-1 세포주가 가장 높은 감수성을 보였으며 IC50 값은 3.90 ± 2.09 µM이었습니다.
-- A15는 Cleaved Caspase-3과 Bax 발현을 증가시켜 세포사멸을 유도하고 세포 이동을 억제했습니다.
-- 제브라피쉬 이식 모델을 통해 A15의 전신 항종양 효과가 체내에서 확인되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43137547/) · [DOI](https://doi.org/10.1002/cbdv.72004) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13837486/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43137547)</small>
-
----
-<a id="pmid-43133332"></a>
-#### [통합 생물정보학을 통한 췌장암 내 지질 리모델링 및 젬시타빈 반응 관련 유전자로서의 RRM2 규명](https://pubmed.ncbi.nlm.nih.gov/43133332/)
-<small>Integrated bioinformatics identifies RRM2 as a lipid remodeling- and gemcitabine response-related gene in pancreatic cancer</small>
-
-`논문` `전임상` `기초연구` `신약·치료제` `치료 전반` · 2026-09-15 · PubMed · BMC Cancer · 중요도 0.54
-
-이 연구는 췌관선암(PDAC)에서 젬시타빈(gemcitabine) 저항성과 뉴클레오티드 대사, 지질 리모델링을 연결하는 RRM2의 임상적 유의성과 기능적 역할을 조사했습니다. 대규모 전사체, 단일세포 RNA 시퀀싱, 세포 및 동물 실험을 통합하여 분석을 수행했습니다. 연구 결과, RRM2는 췌장암에서 과발현되어 있으며 불리한 예후와 짧은 전체 생존기간(overall survival)과 연관되었습니다. RRM2의 고갈은 젬시타빈 반수 억제 농도(IC50)를 낮추고, 지질 축적을 억제하며, DNA 손상과 세포 자멸사(apoptosis)를 증가시켰습니다.
-
-- RRM2는 췌장암에서 과발현되어 있으며 불리한 임상적 특징 및 짧은 전체 생존기간(overall survival)과 관련이 있습니다.
-- RRM2 억제는 젬시타빈(gemcitabine)의 반수 억제 농도(IC50)를 낮추고 젬시타빈에 의한 세포 독성과 세포 자멸사(apoptosis)를 증가시켰습니다.
-- SREBF1 재발현 실험을 통해 SREBP1/FASN 관련 지질 리모델링이 RRM2 연관 젬시타빈 내성 표현형에 기여함을 확인했습니다.
-- 고지방 식단(HFD) 환경의 동물 모델에서 siRRM2와 젬시타빈 병용은 종자 성장을 줄이고 FASN, TYMS, Ki-67 발현을 감소시켰습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43133332/) · [DOI](https://doi.org/10.1186/s12885-026-16948-6) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13836029/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43133332)</small>
-
----
-<a id="pmid-43139321"></a>
-#### [종양 절제 및 지속적인 항종양 면역 보호를 가능하게 하는 다기능성 광열 나노플랫폼](https://pubmed.ncbi.nlm.nih.gov/43139321/)
-<small>A multifunctional photothermal nanoplatform enables tumor ablation and sustained antitumor immune protection</small>
-
-`논문` `전임상` `신약·치료제` `치료 전반` `기초연구` · 2026-12-04 · PubMed · J Adv Res · 중요도 0.54
-
-췌장암 동물 모델에서 광열 치료제인 그래핀 옥사이드(GO)와 면역자극제인 N-디하이드로갈락토키토산(GC)을 결합한 나노플랫폼 기반의 국소 절제 면역치료(LAIT) 효과를 평가한 연구입니다. 공격성이 높고 면역반응이 유도되기 어려운 마우스 췌장암 모델을 대상으로 종양 내에 나노물질을 주입한 뒤 비침습적 광열치료를 시행했습니다. 복합 치료 결과 원발성 종양이 완전히 제거되었으며, 85%의 마우스가 100일 동안 종양 없이 생존했습니다. 또한 이 치료법은 항원제시세포 활성화 및 염증성 사이토카인 분비를 촉진하여 재발에 대한 지속적인 항종양 면역 보호 효과를 유도했습니다.
-
-- 그래핀 옥사이드(GO)와 면역자극제(GC)를 결합한 광열치료(PTT)로 마우스 췌장암 모델의 원발성 종양을 완전히 제거했습니다.
-- 치료받은 마우스의 85%가 100일 동안 종양 없는 상태(tumor-free)로 장기 생존했습니다.
-- 종양 재접종(rechallenge) 실험에서 암 재발을 억제하는 지속적인 전신 항종양 면역 반응을 유도했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43139321/) · [DOI](https://doi.org/10.1016/j.jare.2026.12.001) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43139321)</small>
-
----
-<a id="pmid-43138445"></a>
-#### [췌관선암에서 혈중 스핑고지질 변화 및 조직 내 스핑고지질 대사 경로 활성에 대한 다중 코호트 교차 오믹스 분석](https://pubmed.ncbi.nlm.nih.gov/43138445/)
-<small>Multicohort Cross-Omics Characterization of Circulating Sphingolipid Remodeling and Tissue Sphingolipid Pathway Activity in Pancreatic Ductal Adenocarcinoma</small>
-
-`논문` `관찰연구` `기초연구` `진단·조기발견` · 2026-12-04 · PubMed · J Proteome Res · 중요도 0.75
-
-췌관선암 환자의 혈액과 종양 조직 데이터를 통합하여 지질 대사의 변화를 규명한 후향적 다중 코호트 연구입니다. 연구진은 공개된 혈장 및 혈청 지질체 데이터와 조직 전사체 코호트를 결합하여 스핑고지질 대사 경로를 심층 분석했습니다. 분석 결과 혈중 스핑고마이엘린(sphingomyelins) 수치는 환자 코호트 전반에서 일관되게 감소한 반면, 종양 조직 내 스핑고지질 대사 활성은 증가한 것으로 나타났습니다. 특히 조직 내 높은 스핑고지질 대사 활성은 불량한 전체 생존기간(OS) 및 기질과 골수계 세포가 풍부한 종양 미세환경과 관련이 있었습니다.
-
-- 발굴 코호트(대조군 99명, 췌관선암 108명)와 검증 코호트를 비교한 결과, 95개 지질 중 57개가 유의한 차이(BH-FDR < 0.05)를 나타냈습니다.
-- 혈액 내 지질 성분 중 스핑고마이엘린은 코호트 전반에 걸쳐 가장 일관된 감소를 나타냈습니다.
-- 종양 조직 내 스핑고지질 대사 경로(hsa00600)의 활성화는 특정 코호트에서 불량한 전체 생존기간(OS) 및 특정 미세환경 상태와 연관되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43138445/) · [DOI](https://doi.org/10.1021/acs.jproteome.6c00359) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43138445)</small>
-
----
-<a id="pmid-43134624"></a>
-#### [췌장 낭성 종양 환자 평가를 위한 혈장 DNA 단편체학 분석](https://pubmed.ncbi.nlm.nih.gov/43134624/)
-<small>Plasma DNA fragmentomic analysis for evaluation of patients with pancreatic cystic neoplasms</small>
-
-`논문` `관찰연구` `진단·조기발견` `기초연구` · 2026-11-23 · PubMed · medRxiv · 중요도 0.72
-
-이 연구는 췌장 낭성 종양(PCN) 환자에서 악성 종양을 감별하기 위해 혈장 DNA 단편체학(fragmentomic) 분석의 유용성을 평가했습니다. 총 341명의 환자와 대조군을 대상으로 혈장 DNA 차세대 염기서열 분석과 기계학습 모델을 적용했습니다. 췌관선암(PDAC) 탐지에서는 우수한 성능을 보였으나, 악성 췌장 낭성 종양 단독 탐지에서는 수신자 작동 특성 곡선 아래 면적(AUROC)이 0.67이었습니다. 반면 혈장 DNA 분석과 당단백질(glycoprotein) 바이오마커를 결합했을 때는 AUROC 0.92를 기록하며 민감도 91%, 음성 예측도 99%, 특이도 88%, 양성 예측도 48%를 보였습니다.
-
-- 췌관선암(PDAC) 탐지에서 혈장 DNA 분석은 0.97의 AUROC를 보였습니다.
-- 악성 췌장 낭성 종양(PCN) 탐지에서 혈장 DNA 분석의 AUROC는 0.67이었습니다.
-- CA19-9, CA125, CEA의 악성 PCN 탐지 AUROC는 각각 0.78, 0.54, 0.63이었습니다.
-- 혈장 DNA와 당단백질을 결합한 분석은 민감도 91%, 음성 예측도 99%를 기록했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43134624/) · [DOI](https://doi.org/10.1101/2024.12.13.24318579) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13826636/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43134624)</small>
 
 ---

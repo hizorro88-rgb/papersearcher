@@ -1,0 +1,58 @@
+{
+ "abstract": "Claudin 18.2 (CLDN18.2) is a gastric-lineage tight-junction isoform whose extracellular loops become accessible to therapeutic antibodies when malignant transformation disrupts epithelial polarity. Since the 2024 approval of zolbetuximab, the field has expanded from one naked antibody to Fc-enhanced antibodies, antibody-drug conjugates (ADCs), T-cell and innate-immune engagers, and CAR-T cells, each evaluated at trial-specific antigen thresholds. This narrative review summarizes regulatory documents, randomized and early-phase trials, trial registries and major congress reports through 31 October 2026, reporting each estimate with its assay clone and cutoff and labelling the level of evidence. Three developments have reframed the field. First, zolbetuximab plus platinum-fluoropyrimidine chemotherapy produced replicated first-line survival benefit in HER2-negative, CLDN18.2-high (≥75%) gastric/gastroesophageal junction adenocarcinoma (SPOTLIGHT, GLOW; pooled OS HR 0.77). Second, the GLEAM trial was negative in pancreatic ductal adenocarcinoma (PDAC), indicating that antibody-dependent cellular cytotoxicity alone did not improve outcomes in that population. Third, two ADCs reported positive later-line phase 3 results, so far only as congress presentations: sonesitatug vedotin improved OS in CLARITY-Gastric 01 (≥25% of tumor cells, any membranous intensity), and arcotatug tavatecan improved PFS and OS in G-HOPE-001 (≥75%, 2+/3+); and satri-cel became the first CAR T-cell therapy approved for a solid tumor. Evidence is limited by reliance on congress-level and sponsor-reported data, non-standardized assays and cutoffs, sparse Western enrollment and the absence of head-to-head comparisons. Priorities include prospective evaluation of threshold-matched sequencing, modality-specific companion diagnostics with serial tissue sampling, mitigation of on-target gastric toxicity, randomized post-zolbetuximab trials, and dedicated pancreatic and biliary development.",
+ "authors": [
+  "Laliotis G",
+  "Pourbahrighesmat S",
+  "Tojjari A",
+  "Saeed A"
+ ],
+ "categories": [
+  "drug",
+  "treatment",
+  "trial"
+ ],
+ "entities": [
+  "zolbetuximab"
+ ],
+ "evidence": "review",
+ "first_seen": "2026-12-24",
+ "history": [
+  {
+   "date": "2026-12-24",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43228033",
+ "importance": 0.59,
+ "key_points_ko": [],
+ "last_updated": "2026-12-24",
+ "links": {
+  "doi": "10.1016/j.canlet.2026.219056",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43228033"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-22",
+ "relevance": 0.3,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Lett",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43228033/"
+ },
+ "summary_ko": "Claudin 18.2 (CLDN18.2) is a gastric-lineage tight-junction isoform whose extracellular loops become accessible to therapeutic antibodies when malignant transformation disrupts epithelial polarity. Since the 2024 approval of zolbetuximab, the field has expanded from one naked antibody to Fc-enhanced antibodies, antibody-drug conjugates (ADCs), T-cell and innate-immune engagers, and CAR-T cells, each evaluated at trial-specific antigen thresholds.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Targeting CLDN18.2 in Gastrointestinal Malignancies: Clinical Evidence, Therapeutic Modalities, and Future Directions",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

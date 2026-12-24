@@ -12,11 +12,11 @@
  ],
  "categories": [
   "drug",
-  "treatment",
-  "trial"
+  "trial",
+  "treatment"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "phase2",
  "first_seen": "2026-12-23",
  "history": [
   {
@@ -26,8 +26,12 @@
   }
  ],
  "id": "pmid:43226781",
- "importance": 0.68,
- "key_points_ko": [],
+ "importance": 0.84,
+ "key_points_ko": [
+  "1b상 용량 증량군의 중앙 무진행 생존기간(PFS)은 2.0개월, 중앙 전체 생존기간(OS)은 6.2개월이었습니다.",
+  "2상 용량 확장군의 중앙 무진행 생존기간(PFS)은 1.9개월, 중앙 전체 생존기간(OS)은 2.8개월이었습니다.",
+  "권장 2상 용량(RP2D)에서 객관적 반응률(ORR)은 0%였으며, 9.7%의 환자에서 질병 안정(SD) 상태가 유지되었습니다."
+ ],
  "last_updated": "2026-12-23",
  "links": {
   "doi": "10.1158/1078-0432.CCR-26-2645",
@@ -49,11 +53,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43226781/"
  },
- "summary_ko": "PURPOSE: Interleukin-6 (IL-6) from cancer-associated fibroblasts contributes to immunotherapy resistance in pancreatic ductal adenocarcinoma (PDAC). Preclinical studies show IL-6 blockade enhances immune checkpoint inhibition through T cell-dependent mechanisms.",
- "summary_source": "excerpt",
+ "summary_ko": "전이성 췌장관선암(PDAC) 환자를 대상으로 인터루킨-6(IL-6) 억제제인 siltuximab(실툭시맙)과 PD-1 억제제인 spartalizumab(스파탈리주맙) 병용 요법을 평가한 1b/2상 임상시험 연구입니다. 다수의 이전 치료를 받은 전이성 췌장암 환자 35명을 대상으로 시행되었으며, 용량 제한 독성(DLT) 없이 우수한 내약성을 나타냈습니다. 혈액 내 전신 면역 조절 반응은 관찰되었으나 종양 내 면역세포 침윤 변화는 미미하였고, 객관적 반응을 보인 환자가 없어 임상적 유효성은 제한적이었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Clinical and Immunologic Effects of Combined IL-6 and PD-1 Blockade in Patients with Metastatic Pancreatic Ductal Adenocarcinoma",
- "title_ko": null,
+ "title_ko": "전이성 췌장암 환자에서 IL-6 및 PD-1 병용 차단의 임상적 및 면역학적 효과",
  "trial": null,
  "type": "paper"
 }

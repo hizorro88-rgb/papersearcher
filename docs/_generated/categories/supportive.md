@@ -16,36 +16,73 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 341건 · 최근 30일 133건
+전체 342건 · 최근 30일 133건
 
 월별 보기: [2026-12](supportive/2026-12.md) · [2026-11](supportive/2026-11.md) · [2026-10](supportive/2026-10.md)
 
 ## 최근 30일
 
 <a id="nct-nct04888312"></a>
-#### [전이성 췌장암 환자에서 미타잘리맙과 항암화학요법 병용의 안전성 및 유효성 임상 1b/2상 시험](https://clinicaltrials.gov/study/NCT04888312)
+#### [전이성 췌장암 환자에서 mitazalimab와 mFOLFIRINOX 병용 투여의 안전성 및 유효성 평가](https://clinicaltrials.gov/study/NCT04888312)
 <small>Safety and Efficacy of Mitazalimab in Combination With Chemotherapy in Pancreatic Cancer Patients</small>
 
 `임상시험` `2상` `신약·치료제` `치료 전반` `지지요법·삶의질` · 2021-05-17 · ClinicalTrials.gov · Alligator Bioscience AB · 중요도 0.87
 
 **NCT04888312** · 1상/2상 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04888312.md)
 
-이전에 치료받은 적이 없는 전이성 췌관선암 환자를 대상으로 CD40 표적 단클론항체인 mitazalimab(미타잘리맙)과 mFOLFIRINOX 병용요법의 안전성과 유효성을 평가한 임상 1b/2상 연구입니다. 1b상 안전성 평가를 통해 권장 2상 용량(RP2D)은 900 µg/kg으로 결정되었습니다. 2상 코호트에서는 객관적 반응률(ORR)을 1차 평가변수로 삼아 치료 효과를 확인하였으며, 450 µg/kg 투여군도 추가로 등록하여 비교 분석을 진행했습니다. 본 등록 정보 요약문에는 구체적인 반응률 및 생존기간 수치는 명시되지 않았습니다.
+OPTIMIZE-1 임상시험은 이전에 치료받지 않은 전이성 췌장관선암(metastatic pancreatic ductal adenocarcinoma) 환자를 대상으로 면역항암제 mitazalimab와 항암화학요법 mFOLFIRINOX를 병용 투여하여 안전성과 유효성을 평가했습니다. 1상 안전성 용량 증량(safety run-in) 단계를 거쳐 2상 권장 용량인 900 µg/kg을 설정하였으며, 2상 용량 팽창(dose expansion) 단계에서 임상적 유효성을 평가했습니다. 연구는 벨기에, 프랑스, 스페인의 여러 기관에서 진행되었습니다. 초록에 세부적인 유효성 수치 결과는 명시되지 않았습니다.
 
-- 치료 경험이 없는 전이성 췌관선암 환자 95명을 대상으로 진행된 임상 1b/2상 시험입니다.
-- CD40 작용제인 mitazalimab의 권장 2상 용량은 900 µg/kg으로 결정되었습니다.
-- 객관적 반응률 및 생존기간 등의 구체적인 유효성 평가 수치는 초록에 명시되지 않았습니다.
+- 이전 치료 경험이 없는 전이성 췌장관선암 환자를 대상으로 mitazalimab와 mFOLFIRINOX 병용 요법을 평가했습니다.
+- 1상 단계를 통해 설정된 mitazalimab의 2상 권장 용량(RP2D)은 900 µg/kg이었습니다.
+- 목표 환자 수는 95명이며, 연구는 2025년 7월 3일을 기준으로 데이터 수집을 마감했습니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT04888312) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04888312)</small>
 
 ---
+<a id="pmid-43224264"></a>
+#### [주 췌관에 근접한 췌장 종양에 대한 복강경 췌장 적출술: 선택적 췌관 스텐트 절제술 경험](https://pubmed.ncbi.nlm.nih.gov/43224264/)
+<small>Laparoscopic pancreatic enucleation for tumors in close proximity to the main pancreatic duct: a high-volume center experience with selective duct stenting</small>
+
+`논문` `관찰연구` `수술` `치료 전반` `지지요법·삶의질` · 2026-10-02 · PubMed · BMC Surg · 중요도 0.67
+
+본 연구는 주 췌관(MPD)에 가깝게 위치한 양성 및 저악성도 췌장 종양 환자 64명을 대상으로 복강경 췌장 적출술(LPEn)의 안전성과 유효성을 평가한 회고적 연구입니다. 수술 대상 종양과 주 췌관 사이 거리의 중간값은 1.7mm였으며, 전체 환자의 96.9%에서 성공적으로 복강경 수술을 마쳤습니다. 수술 후 임상적으로 의미 있는 췌장 누출(CR-POPF) 비율은 56.3%로 높게 나타났으나, 사망이나 Clavien-Dindo IIIb 등급 이상의 중증 합병증은 없었습니다. 수술 후 6개월 추적 관찰 시 췌장의 내분비 및 외분비 기능은 잘 보존되었습니다.
+
+- 전체 환자 64명 중 96.9%(62명)가 개복 전환 없이 복강경 췌장 적출술을 완수했습니다.
+- 임상적으로 의미 있는 췌장 누출(CR-POPF) 발생률은 56.3%였습니다.
+- 수술 사망률은 0%였으며, Clavien-Dindo IIIb 등급 이상의 중증 합병증 사례는 없었습니다.
+- 6개월 추적 관찰 결과 새롭게 발생한 인슐린 의존성 당뇨병이나 임상적으로 유의한 외분비 기능 부전은 없었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43224264/) · [DOI](https://doi.org/10.1186/s12893-026-04246-8) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13894712/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43224264)</small>
+
+---
+<a id="pmid-43228522"></a>
+#### [췌장 결핵의 진단: 불필요한 수술을 피하고 진단율을 높인 다발 지역 환자 7명의 증례 보고](https://pubmed.ncbi.nlm.nih.gov/43228522/)
+<small>Diagnosis of pancreatic tuberculosis: A case series of seven patients from a high-burden setting with high diagnostic yield and avoidance of unnecessary surgery</small>
+
+`논문` `증례` `진단·조기발견` `치료 전반` `지지요법·삶의질` · 2026-04-08 · PubMed · Indian J Tuberc · 중요도 0.54
+
+췌장 결핵(pancreatic tuberculosis)은 췌장암과 매우 유사하여 진단이 지연되거나 불필요한 수술로 이어지는 경우가 있습니다. 본 연구는 췌장 결핵으로 확인되어 항결핵 요법(ATT) 치료를 받은 환자 7명의 진단 및 치료 경과를 분석했습니다. 환자들은 복통과 체중 감소를 보였으며, 영상 검사에서 췌장 두부의 종괴 또는 낭성 병변과 괴사성 림프절 비대가 관찰되었습니다. 내시경 초음파 유도 세침흡인술(EUS-FNA) 등의 최소 침습적 조직 검사와 분자 검사를 통해 진단하였으며, 7명 중 6명은 수술 없이 항결핵제 치료만으로 증상과 영상 소견이 호전되었습니다.
+
+- 췌장 결핵 환자 7명 중 5명은 내시경 초음파 유도 세침흡인술(EUS-FNA), 2명은 영상 유도 세침흡인술로 조직을 얻어 진단했습니다.
+- 세포 검사에서 육아종성 염증이 확인되었으며, 항산균(AFB) 검사 및 카트리지기반 핵산증폭검사(CBNAAT)에서 각각 5명씩 결핵균이 확인되었습니다.
+- 표준 항결핵 치료를 받은 7명 중 6명은 불필요한 췌장 수술 없이 증상과 영상학적 호전을 보였습니다(1명은 추적관찰 중 사망).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43228522/) · [DOI](https://doi.org/10.1016/j.ijtb.2026.04.005) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43228522)</small>
+
+---
 <a id="pmid-43224647"></a>
-#### [Exocrine pancreatic insufficiency: A fresh look at an old disease](https://pubmed.ncbi.nlm.nih.gov/43224647/)
-`논문` `종설` `진단·조기발견` `지지요법·삶의질` · 2026-12-22 · PubMed · JAAPA · 중요도 0.72
+#### [췌장 외분비 기능부전: 오래된 질환에 대한 새로운 시각](https://pubmed.ncbi.nlm.nih.gov/43224647/)
+<small>Exocrine pancreatic insufficiency: A fresh look at an old disease</small>
 
-Exocrine pancreatic insufficiency (EPI) is defined by the American Gastroenterological Association (AGA) as failure of the pancreas to deliver sufficient digestive enzymes, leading to maldigestion and nutrient malabsorption. Although traditionally associated with pancreatic etiologies such as chronic pancreatitis and pancreatic cancer, EPI is increasingly recognized among patients with "non‑pancreatic" conditions such as types 1 and 2 diabetes mellitus, irritable bowel syndrome, cystic fibrosis …
+`논문` `종설` `지지요법·삶의질` `진단·조기발견` `치료 전반` · 2026-12-22 · PubMed · JAAPA · 중요도 0.72
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43224647/) · [DOI](https://doi.org/10.1097/01.JAA.0000000000000448) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43224647)</small>
+췌장 외분비 기능부전(EPI)은 췌장이 소화 효소를 충분히 분비하지 못해 영양소 흡수 장애를 일으키는 질환입니다. 만성 췌장염 및 췌장암 외에도 당뇨병, 과민성 대장 증후군 등 비췌장성 질환 환자에서도 점차 중요하게 인식되고 있습니다. EPI를 치료하지 않고 방치하면 지방변, 비타민 결핍, 근감소증(sarcopenia) 및 사망 위험 증가로 이어질 수 있습니다. 대변 엘라스타아제-1(Fecal elastase-1) 검사가 주요 1차 진단 도구로 활용되며, 진단 후에는 췌장 효소 대체 요법(PERT)과 영양 관리가 권장됩니다.
+
+- 미국위장병학회(AGA)는 EPI를 소화 효소 부족으로 인한 소화 및 영양소 흡수 장애 상태로 정의합니다.
+- EPI 치료를 받지 않으면 지방변, 비타민 결핍, 근감소증 및 사망률 증가 위험에 노출됩니다.
+- 대변 엘라스타아제-1 검사로 진단한 후 장용코팅 췌장효소제(pancrelipase) 복용, 식이 상담, 연간 영양소 감시를 통해 관리합니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43224647/) · [DOI](https://doi.org/10.1097/01.JAA.0000000000000448) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43224647)</small>
 
 ---
 <a id="pmid-43226162"></a>
@@ -63,29 +100,20 @@ Exocrine pancreatic insufficiency (EPI) is defined by the American Gastroenterol
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43226162/) · [DOI](https://doi.org/10.1177/10781552261519237) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43226162)</small>
 
 ---
-<a id="pmid-43224264"></a>
-#### [주 췌관에 근접한 췌장 종양에 대한 복강경 췌장 적출술: 선택적 췌관 스텐트 절제술 경험](https://pubmed.ncbi.nlm.nih.gov/43224264/)
-<small>Laparoscopic pancreatic enucleation for tumors in close proximity to the main pancreatic duct: a high-volume center experience with selective duct stenting</small>
-
-`논문` `관찰연구` `수술` `치료 전반` `지지요법·삶의질` · 2026-10-02 · PubMed · BMC Surg · 중요도 0.67
-
-본 연구는 주 췌관(MPD)에 가깝게 위치한 양성 및 저악성도 췌장 종양 환자 64명을 대상으로 복강경 췌장 적출술(LPEn)의 안전성과 유효성을 평가한 회고적 연구입니다. 수술 대상 종양과 주 췌관 사이 거리의 중간값은 1.7mm였으며, 전체 환자의 96.9%에서 성공적으로 복강경 수술을 마쳤습니다. 수술 후 임상적으로 의미 있는 췌장 누출(CR-POPF) 비율은 56.3%로 높게 나타났으나, 사망이나 Clavien-Dindo IIIb 등급 이상의 중증 합병증은 없었습니다. 수술 후 6개월 추적 관찰 시 췌장의 내분비 및 외분비 기능은 잘 보존되었습니다.
-
-- 전체 환자 64명 중 96.9%(62명)가 개복 전환 없이 복강경 췌장 적출술을 완수했습니다.
-- 임상적으로 의미 있는 췌장 누출(CR-POPF) 발생률은 56.3%였습니다.
-- 수술 사망률은 0%였으며, Clavien-Dindo IIIb 등급 이상의 중증 합병증 사례는 없었습니다.
-- 6개월 추적 관찰 결과 새롭게 발생한 인슐린 의존성 당뇨병이나 임상적으로 유의한 외분비 기능 부전은 없었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43224264/) · [DOI](https://doi.org/10.1186/s12893-026-04246-8) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43224264)</small>
-
----
 <a id="pmid-43225112"></a>
-#### [Survival prediction models in patients with pancreatic cancer and type 2 diabetes using machine learning: A 20-year cohort study in Hong Kong, China](https://pubmed.ncbi.nlm.nih.gov/43225112/)
-`논문` `관찰연구` `지지요법·삶의질` `제약사·규제` · 2026-11-20 · PubMed · Glob Health Res Policy · 중요도 0.63
+#### [머신러닝을 이용한 췌장암 및 제2형 당뇨병 환자의 생존 예측 모델: 홍콩 20년 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43225112/)
+<small>Survival prediction models in patients with pancreatic cancer and type 2 diabetes using machine learning: A 20-year cohort study in Hong Kong, China</small>
 
-BACKGROUND: Prognostic factors and clinically interpretable survival prediction tools for patients with pancreatic cancer and type 2 diabetes mellitus (T2DM) remain limited. We aimed to identify factors associated with survival, compare survival prediction models, and develop an interpretable risk score for this population.
+`논문` `관찰연구` `진단·조기발견` `치료 전반` `지지요법·삶의질` `제약사·규제` · 2026-11-20 · PubMed · Glob Health Res Policy · 중요도 0.63
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43225112/) · [DOI](https://doi.org/10.1016/j.ghrp.2026.11.001) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13889591/) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43225112)</small>
+본 연구는 2000년부터 2020년까지 홍콩에서 제2형 당뇨병(T2DM)을 동반한 췌장암 환자 1,538명의 데이터를 바탕으로 생존 예후 요인을 분석하고 머신러닝 기반 예후 예측 모델을 개발한 회고적 코호트 연구입니다. 분석 결과 고령, 긴 당뇨병 유병 기간, 높은 당화혈색소(HbA1c), 높은 체질량지수(BMI), 당뇨병 가족력은 사망 위험을 높이는 반면 인슐린 사용은 사망 위험을 낮추는 요인으로 나타났습니다. 여러 예측 모델 중 랜덤 생존 숲(RSF) 모델과 임상 적용을 위한 위험 점수 모델(AutoScore-Survival)이 우수한 생존 예측 성능을 보였습니다. 연구진은 대사 지표 중심의 머신러닝 예후 모델이 당뇨 동반 췌장암 환자의 생존 위험 분류에 유용하다고 결론지었습니다.
+
+- 제2형 당뇨병 동반 췌장암 환자 1,538명 중 추적 관찰 기간 동안 1,204명(78.28%)이 사망했습니다.
+- 고령, 오랜 당뇨 유병 기간, 높은 당화혈색소(HbA1c), 높은 체질량지수(BMI), 당뇨 가족력은 사망 위험을 높인 반면 인슐린 사용은 사망 위험을 낮추는 것과 연관되었습니다.
+- 머신러닝 분석에서 랜덤 생존 숲(RSF) 모델이 가장 높은 예측 정확도(평균 시간 의존적 AUC 0.886)를 기록했습니다.
+- 임상 지표 기반의 위험 점수 모델은 1년, 3년, 5년 생존 예측 AUC가 각각 0.735, 0.791, 0.840으로 효과적인 환자 위험층화를 보여주었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43225112/) · [DOI](https://doi.org/10.1016/j.ghrp.2026.11.001) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13889591/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43225112)</small>
 
 ---
 <a id="pmid-43224041"></a>
@@ -2068,19 +2096,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 분지형 췌관 내 관상유두상 종양(ITPN)과 유사한 성장 양상을 동반한 드문 형태입니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43072801/) · [DOI](https://doi.org/10.1136/bcr-2026-276823) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43072801)</small>
-
----
-<a id="pmid-43067639"></a>
-#### [ASO 시각적 초록: 재발성 췌관선암 절제술에서 수술 전 CA19-9 및 면역영양 상태에 따른 전체 생존기간 층화](https://pubmed.ncbi.nlm.nih.gov/43067639/)
-<small>ASO Visual Abstract: Resection for Recurrent Pancreatic Ductal Adenocarcinoma: Preoperative CA19-9 and Host Immunonutritional Status Stratify Overall Survival</small>
-
-`논문` `관찰연구` `수술` `치료 전반` `진단·조기발견` `지지요법·삶의질` · 2026-11-21 · PubMed · Ann Surg Oncol · 중요도 0.67
-
-재발성 췌관선암(PDAC) 환자의 수술 전 CA19-9 수치 및 면역영양 상태가 절제술 후 전체 생존기간(OS)에 미치는 영향을 분석한 논문입니다. 수술 전 평가 지표를 통해 재발성 췌장암 환자의 생존 결과를 예측하고 위험군을 층화할 수 있음을 제시합니다. 세부 연구 수치 및 관련 구체적 결과는 초록에 명시되지 않았습니다.
-
-- 재발성 췌관선암 환자의 절제술 전 CA19-9 및 면역영양 상태가 전체 생존기간(OS) 예측에 활용될 수 있습니다.
-- 구체적인 대상 환자 수 및 생존율 통계 수치는 초록에 명시되지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43067639/) · [DOI](https://doi.org/10.1245/s10434-026-20932-6) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43067639)</small>
 
 ---

@@ -1,0 +1,50 @@
+{
+ "abstract": "<title>Abstract</title>  <p>Background  Pancreatic ductal adenocarcinoma (PDAC) exhibits substantial molecular and cellular heterogeneity, limiting the identification of reliable tumor-associated markers. This study aimed to identify candidate RNA markers, characterize their biological associations, and independently evaluate their reproducibility and cellular specificity. Methods  Bulk, single-cell, single-nucleus, long-read, and spatial transcriptomic datasets were integrated. Genome-wide marker screening evaluated individual and combinatorial RNA detection using descriptive sensitivity, specificity, and balanced accuracy. Independent external evaluation incorporated ambient RNA correction, cell-type-specific background detection, patient-weighted comparisons, within-patient paired analyses, and leave-one-patient-out sensitivity assessments. Expression associations and differences were evaluated using Spearman correlations, Wilcoxon rank-sum tests, and regression models, as appropriate. Results  Genome-wide screening of 32,738 gene features across 10,536 malignant-like and 1,513 adjacent-normal ductal-like cells identified IFI27 as a candidate individual marker (balanced accuracy, 83.52%). MET–IFI27 co-detection achieved 97.62% specificity and 52.37% sensitivity in the discovery population. Independent evaluation of 44,019 pancreatic cells from six donors and 224,988 nuclei from 43 PDAC patients supported positive malignant-associated detection differences for MET, IFI27, MET–IFI27, TNS4, and MET–TNS4. These differences persisted following individual patient omission in the untreated paired cohort. However, substantial vascular MET–IFI27 co-detection persisted following ambient RNA correction. Malignant detection of (MET OR CD44) AND KLK8 decreased from 22.04% in the discovery population to 0.19% in the independent PDAC cohort. Bulk transcriptomic analyses demonstrated elevated CD44v6-associated exon expression, whereas CD44v9-associated expression showed no significant difference. Long-read analyses across ten pancreatic cancer cell lines identified positive associations between MET expression and both CD44 variable exon-associated transcript groups. SMO exhibited limited malignant-like cellular detection despite its positive bulk expression association with CD44. Spatial analysis of 23,436 spots across five PDAC specimens demonstrated heterogeneous candidate RNA co-detection. Conclusions  Integrative transcriptomic analysis and independent external evaluation support selected malignant-associated RNA detection patterns while revealing substantial limitations in malignant-cell coverage, cellular specificity, and cross-dataset generalizability. These findings provide a framework for candidate marker prioritization and subsequent experimental validation without establishing clinical diagnostic performance or therapeutic selectivity.</p>",
+ "authors": [
+  "Fanijavadi¹˒² S."
+ ],
+ "categories": [
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-24",
+ "history": [
+  {
+   "date": "2026-12-24",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.21203/rs.3.rs-12190344/v1",
+ "importance": 0.63,
+ "key_points_ko": [],
+ "last_updated": "2026-12-24",
+ "links": {
+  "doi": "10.21203/rs.3.rs-12190344/v1",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-22",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Research Square",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1400854"
+ },
+ "summary_ko": "<title>Abstract</title>  <p>Background  Pancreatic ductal adenocarcinoma (PDAC) exhibits substantial molecular and cellular heterogeneity, limiting the identification of reliable tumor-associated markers. This study aimed to identify candidate RNA markers, characterize their biological associations, and independently evaluate their reproducibility and cellular specificity.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Multi-platform transcriptomic discovery and independent evaluation of MET-, IFI27- and TNS4-associated RNA detection in pancreatic ductal adenocarcinoma",
+ "title_ko": null,
+ "trial": null,
+ "type": "preprint"
+}

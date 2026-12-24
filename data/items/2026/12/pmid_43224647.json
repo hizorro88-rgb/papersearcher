@@ -4,8 +4,9 @@
   "Sams D"
  ],
  "categories": [
+  "supportive",
   "diagnosis",
-  "supportive"
+  "treatment"
  ],
  "entities": [],
  "evidence": "review",
@@ -19,7 +20,11 @@
  ],
  "id": "pmid:43224647",
  "importance": 0.72,
- "key_points_ko": [],
+ "key_points_ko": [
+  "미국위장병학회(AGA)는 EPI를 소화 효소 부족으로 인한 소화 및 영양소 흡수 장애 상태로 정의합니다.",
+  "EPI 치료를 받지 않으면 지방변, 비타민 결핍, 근감소증 및 사망률 증가 위험에 노출됩니다.",
+  "대변 엘라스타아제-1 검사로 진단한 후 장용코팅 췌장효소제(pancrelipase) 복용, 식이 상담, 연간 영양소 감시를 통해 관리합니다."
+ ],
  "last_updated": "2026-12-23",
  "links": {
   "doi": "10.1097/01.JAA.0000000000000448",
@@ -42,11 +47,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43224647/"
  },
- "summary_ko": "Exocrine pancreatic insufficiency (EPI) is defined by the American Gastroenterological Association (AGA) as failure of the pancreas to deliver sufficient digestive enzymes, leading to maldigestion and nutrient malabsorption. Although traditionally associated with pancreatic etiologies such as chronic pancreatitis and pancreatic cancer, EPI is increasingly recognized among patients with \"non‑pancreatic\" conditions such as types 1 and 2 diabetes mellitus, irritable bowel syndrome, cystic fibrosis …",
- "summary_source": "excerpt",
+ "summary_ko": "췌장 외분비 기능부전(EPI)은 췌장이 소화 효소를 충분히 분비하지 못해 영양소 흡수 장애를 일으키는 질환입니다. 만성 췌장염 및 췌장암 외에도 당뇨병, 과민성 대장 증후군 등 비췌장성 질환 환자에서도 점차 중요하게 인식되고 있습니다. EPI를 치료하지 않고 방치하면 지방변, 비타민 결핍, 근감소증(sarcopenia) 및 사망 위험 증가로 이어질 수 있습니다. 대변 엘라스타아제-1(Fecal elastase-1) 검사가 주요 1차 진단 도구로 활용되며, 진단 후에는 췌장 효소 대체 요법(PERT)과 영양 관리가 권장됩니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Exocrine pancreatic insufficiency: A fresh look at an old disease",
- "title_ko": null,
+ "title_ko": "췌장 외분비 기능부전: 오래된 질환에 대한 새로운 시각",
  "trial": null,
  "type": "paper"
 }

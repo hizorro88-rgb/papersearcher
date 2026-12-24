@@ -1,0 +1,60 @@
+{
+ "abstract": "Pancreatic cancer is one of the deadliest cancers, characterized by late-stage diagnosis where treatment options are limited. Recent advances in foundation models pretrained on the electronic health record (EHR) demonstrate promising potential for learning longitudinal risk signals from routinely collected medical event data; however, external validation remains insufficient. We evaluate the performance of pretrained code-based and large language model (LLM)-based EHR foundation models for predicting the development of pancreatic cancer within one year following hospital discharge at the University of California, San Diego. The LLM-based embeddings achieved the highest discriminative performance (AUROC=0.73, 95% CI: 0.699-0.746) significantly outperforming our baseline model trained from scratch on our own institution's data (AUROC=0.68, 95% CI: 0.651-0.703) and the embeddings derived from the code-based foundation model (AUROC=0.52, 95% CI: 0.484-0.547). These findings support the use of EHR foundation models for predictive tasks and suggest that LLM-based embedding representations may provide a more generalizable foundation for early cancer detection.",
+ "authors": [
+  "Tran N",
+  "Chen Z",
+  "Reinertsen E",
+  "Everett J",
+  "Simeone D",
+  "Boussina A"
+ ],
+ "categories": [
+  "diagnosis",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-24",
+ "history": [
+  {
+   "date": "2026-12-24",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43232388",
+ "importance": 0.61,
+ "key_points_ko": [
+  "거대언어모델(LLM) 기반 전자의무기록 모델은 퇴원 후 1년 내 췌장암 발생 예측에서 가장 높은 성능(AUROC 0.73, 95% 신뢰구간 0.699-0.746)을 나타냈습니다.",
+  "자체 기관 데이터로 처음부터 학습한 기준 모델의 AUROC는 0.68(95% 신뢰구간 0.651-0.703)이었습니다.",
+  "기존 코드 기반 파운데이션 모델의 AUROC는 0.52(95% 신뢰구간 0.484-0.547)로 확인되었습니다."
+ ],
+ "last_updated": "2026-12-24",
+ "links": {
+  "doi": "10.1109/EMBC60369.2026.11837673",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43232388"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-07-01",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Annu Int Conf IEEE Eng Med Biol Soc",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43232388/"
+ },
+ "summary_ko": "췌장암은 대부분 늦은 병기에 진단되어 치료 선택지가 제한적입니다. 캘리포니아대학교 샌디에이고(UCSD) 연구진은 퇴원 후 1년 이내 췌장암 발병을 예측하기 위해 전자의무기록(EHR) 기반의 거대언어모델(LLM)과 코드 기반 파운데이션 모델을 평가했습니다. 분석 결과 LLM 기반 임베딩 모델이 AUROC 0.73을 기록하여 자체 기관 데이터로 새로 학습한 모델(0.68) 및 코드 기반 모델(0.52)보다 유의미하게 우수했습니다. 이 결과는 LLM 기반 전자의무기록 모델이 암 조기 발견을 위한 일반화 가능한 도구로 활용될 수 있음을 시사합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Evaluating EHR Foundation Models for Early Pancreatic Cancer Detection",
+ "title_ko": "전자의무기록(EHR) 파운데이션 모델을 활용한 췌장암 조기 발견 성능 평가",
+ "trial": null,
+ "type": "paper"
+}
