@@ -1,0 +1,62 @@
+{
+ "abstract": "BACKGROUND: Stereotactic magnetic resonance-guided radiotherapy (SMART) allows high-dose stereotactic ablative radiotherapy (SABR) in 5 fractions for pancreatic cancer (PC) but is resource-intensive. EMERALD evaluated the feasibility and safety of ultra-hypofractionated SMART in locally advanced PC (LAPC), using three- and single-fraction schedules.\nMETHODS: This single-centre, three-arm, phase 1 non-randomised safety study enrolled patients with LAPC or locally recurrent PC. Following a safety run-in of 50 Gy/5 fractions (5F; BED10 100 Gy) using SMART, the trial tested feasibility of delivering 39 Gy/3 fractions (3F; BED10 90 Gy) or 25 Gy/1 fraction (1F; BED10 87.5 Gy). Each arm was assessed independently. The primary endpoint was dose-limiting toxicity (DLT) within 3 months of SMART, defined as G3 upper GI bleeding, any GI fistula, G4 uncontrolled nausea/vomiting, G4 pancreatitis and non-tumour-related vascular events. Secondary endpoints included other toxicities, local control (LC), local progression-free survival (LPFS), progression free survival (PFS) and overall survival (OS).\nFINDINGS: 25 patients were enrolled between August/2022-October/2023, 20 underwent SMART: 5F (n=4), 3F (n=8), 1F (n=8). Median age was 74.5 years (range 58-85); patients were ECOG 0-1. Most common tumour location was the pancreatic head (n 12/20), and 19/20 patients received induction chemotherapy. Adaptive re-planning was performed for all fractions. No DLT were observed. 7 of 20 patients (35%) experienced ≥G3 toxicity, most common being fatigue (3/20, 15%). One patient experienced fatal hematemesis 7 months following SMART. Median follow-up from SMART was 9.8 months (range 3.5-20.3). The 12-month OS and LPFS from SMART were 62.9% (95% CI: 42.7-92.5) and 62.3% (43.4-89.5).\nINTERPRETATION: EMERALD demonstrates the feasibility of ultra-hypofractionated SMART for localised pancreatic cancer in one and three fractions and met its primary safety endpoint, with no DLT. Survival outcomes should be interpreted cautiously given the small sample size and limited follow-up. These regimens merit investigation in phase II/III trials for clinical benefit and cost-effectiveness.",
+ "authors": [
+  "Moreno-Olmedo E",
+  "Massa MS",
+  "Teoh S",
+  "Owens R",
+  "Swan L",
+  "Ooms A",
+  "Qiao Y",
+  "George B"
+ ],
+ "categories": [
+  "treatment",
+  "trial"
+ ],
+ "entities": [],
+ "evidence": "phase1",
+ "first_seen": "2026-12-25",
+ "history": [
+  {
+   "date": "2026-12-25",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43234353",
+ "importance": 0.77,
+ "key_points_ko": [
+  "치료 후 3개월 이내 용량 제한 독성(DLT)이 한 건도 발생하지 않아 1회 또는 3회 초분할 치료의 타당성을 입증했습니다.",
+  "전체 환자 중 35%(7/20명)에서 3등급 이상의 부작용이 발생했으며, 가장 흔한 증상은 피로(15%)였습니다.",
+  "방사선 치료 후 12개월 시점의 전체 생존율(OS)은 62.9%, 국소 무진행 생존율(LPFS)은 62.3%로 나타났습니다."
+ ],
+ "last_updated": "2026-12-25",
+ "links": {
+  "doi": "10.1016/j.ijrobp.2026.12.012",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43234353"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-23",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Int J Radiat Oncol Biol Phys",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43234353/"
+ },
+ "summary_ko": "국소진행성 또는 국소 재발 췌장암 환자를 대상으로 방사선 조사 횟수를 1회 또는 3회로 대폭 줄인 초분할 자기공명영상 유도 적응 방사선치료(SMART)의 안전성을 평가한 1상 임상시험 결과입니다. 총 20명의 환자가 5회(4명), 3회(8명), 1회(8명) 분할 치료를 완료했습니다. 치료 후 3개월 이내에 용량 제한 독성(DLT)은 관찰되지 않았으며 치료의 타당성이 확인되었습니다. 치료 후 12개월 전체 생존율은 62.9%, 국소 무진행 생존율은 62.3%였습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Clinical Outcomes of Ultra-Hypofractionated MR-guided Adaptive SABR (SMART) for Localized Pancreatic Cancer: EMERALD Phase 1 Trial (ISRCTN10557832)",
+ "title_ko": "국소 췌장암 환자를 위한 초분할 자기공명영상 유도 적응 정위체부방사선치료(SMART)의 임상 결과: EMERALD 1상 임상시험",
+ "trial": null,
+ "type": "paper"
+}

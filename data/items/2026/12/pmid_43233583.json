@@ -1,0 +1,55 @@
+{
+ "abstract": "Intraductal papillary mucinous neoplasms (IPMNs) create two related but distinct oncologic problems: progression of the index cyst and pancreatic ductal adenocarcinoma (PDAC) arising elsewhere in the gland. In large Japanese surveillance cohorts, roughly half of the carcinomas observed during follow-up were concomitant PDACs (PDACs arising independently of the index IPMN rather than through its progression), and cyst size, duct diameter and growth did not predict them. The 2024 Kyoto guidelines acknowledge concomitant cancer, surveillance discontinuation and operative fitness, but their risk criteria remain centred on the index cyst. We critically review natural-history cohorts, contemporary guidelines, diagnostic technologies and surgical evidence, and propose the Lesion-Field-Host (LFH) framework to structure multidisciplinary decisions. The lesion domain applies unchanged Kyoto morphologic and cytologic criteria; the field domain prompts deliberate whole-gland assessment; and the host domain places competing mortality, operative fitness and the consequences of pancreatectomy at the start of the decision. We separate guideline-supported actions from proposed additions, apply the framework to surgical scenarios, including extent of resection and invasive IPMN, and set out a staged validation agenda. LFH preserves Kyoto indications and is offered as a structure for reasoning and research; its effect on patient outcomes remains to be tested.",
+ "authors": [
+  "Moris D",
+  "Ziogas IA",
+  "Giorgakis E"
+ ],
+ "categories": [
+  "diagnosis",
+  "surgery",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-25",
+ "history": [
+  {
+   "date": "2026-12-25",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43233583",
+ "importance": 0.62,
+ "key_points_ko": [],
+ "last_updated": "2026-12-25",
+ "links": {
+  "doi": "10.1016/j.suronc.2026.102630",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43233583"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-18",
+ "relevance": 0.5,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Surg Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43233583/"
+ },
+ "summary_ko": "Intraductal papillary mucinous neoplasms (IPMNs) create two related but distinct oncologic problems: progression of the index cyst and pancreatic ductal adenocarcinoma (PDAC) arising elsewhere in the gland. In large Japanese surveillance cohorts, roughly half of the carcinomas observed during follow-up were concomitant PDACs (PDACs arising independently of the index IPMN rather than through its progression), and cyst size, duct diameter and growth did not predict them.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Beyond the cyst: A lesion-field-host framework for risk assessment and surgical decision-making in IPMN",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,52 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma is usually found too late for resection, and carbohydrate antigen 19-9, the established serum marker, rises steeply only in the final two years before diagnosis, so machine learning applied to multianalyte liquid biopsy panels (circulating tumor DNA, extracellular vesicle cargo, microRNA, proteins and metabolites) has become a principal route pursued towards earlier detection. Reported discrimination is high, yet no such test is in routine use. A single-database search identified 60 eligible studies developing or validating such models, of which 18 reported performance in a cohort external to the training data and of different provenance; six further studies selected as the field's closest approximations to such a comparison were examined separately, and report discrimination between 0.89 and 0.97 under validation designs that cannot be directly compared. The key assumption underlying multianalyte integration is that a combination detects disease its best single component would miss. It is rarely tested in a form that would establish it. Few of the studies examined construct such a comparator, and quoted improvements are frequently measured against something other than the best available alternative. Calibration was reported in three of sixteen assessable studies, leaving model outputs usable as ranks but not as risks, and nominally independent validation cohorts sometimes overlap (among the six, three externally validated studies rest on two cohorts), so external evidence is scarcer than counts suggest. Tracing model inputs back to their primary literature showed that many selected features lack independent biological support at the resolution the models measure them. Multianalyte integration is therefore untested rather than refuted, and the principal remedies require analysis rather than new specimens. The most realistic near-term role for these models is triage within a defined high-risk population, deciding who enters imaging surveillance, rather than standalone population screening.",
+ "authors": [
+  "Li R",
+  "Chen J"
+ ],
+ "categories": [
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-25",
+ "history": [
+  {
+   "date": "2026-12-25",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43236102",
+ "importance": 0.6,
+ "key_points_ko": [],
+ "last_updated": "2026-12-25",
+ "links": {
+  "doi": "10.3389/fonc.2026.2018559",
+  "nct": [],
+  "pmcid": "PMC13895981",
+  "pmid": "43236102"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-09",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43236102/"
+ },
+ "summary_ko": "Pancreatic ductal adenocarcinoma is usually found too late for resection, and carbohydrate antigen 19-9, the established serum marker, rises steeply only in the final two years before diagnosis, so machine learning applied to multianalyte liquid biopsy panels (circulating tumor DNA, extracellular vesicle cargo, microRNA, proteins and metabolites) has become a principal route pursued towards earlier detection. Reported discrimination is high, yet no such test is in routine use.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Machine learning-assisted integration of liquid biopsy biomarkers for early detection of pancreatic cancer: opportunities and challenges",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

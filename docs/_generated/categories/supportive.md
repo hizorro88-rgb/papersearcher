@@ -16,27 +16,42 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 342건 · 최근 30일 133건
+전체 343건 · 최근 30일 130건
 
 월별 보기: [2026-12](supportive/2026-12.md) · [2026-11](supportive/2026-11.md) · [2026-10](supportive/2026-10.md)
 
 ## 최근 30일
 
 <a id="nct-nct04888312"></a>
-#### [전이성 췌장암 환자에서 mitazalimab와 mFOLFIRINOX 병용 투여의 안전성 및 유효성 평가](https://clinicaltrials.gov/study/NCT04888312)
+#### [전이성 췌장암 환자에서 mitazalimab와 항암화학요법 병용요법의 안전성 및 유효성 평가](https://clinicaltrials.gov/study/NCT04888312)
 <small>Safety and Efficacy of Mitazalimab in Combination With Chemotherapy in Pancreatic Cancer Patients</small>
 
 `임상시험` `2상` `신약·치료제` `치료 전반` `지지요법·삶의질` · 2021-05-17 · ClinicalTrials.gov · Alligator Bioscience AB · 중요도 0.87
 
 **NCT04888312** · 1상/2상 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04888312.md)
 
-OPTIMIZE-1 임상시험은 이전에 치료받지 않은 전이성 췌장관선암(metastatic pancreatic ductal adenocarcinoma) 환자를 대상으로 면역항암제 mitazalimab와 항암화학요법 mFOLFIRINOX를 병용 투여하여 안전성과 유효성을 평가했습니다. 1상 안전성 용량 증량(safety run-in) 단계를 거쳐 2상 권장 용량인 900 µg/kg을 설정하였으며, 2상 용량 팽창(dose expansion) 단계에서 임상적 유효성을 평가했습니다. 연구는 벨기에, 프랑스, 스페인의 여러 기관에서 진행되었습니다. 초록에 세부적인 유효성 수치 결과는 명시되지 않았습니다.
+이 연구는 이전에 치료받은 적이 없는 전이성 췌장선암(metastatic pancreatic ductal adenocarcinoma) 환자를 대상으로 mitazalimab와 mFOLFIRINOX 병용요법의 안전성과 유효성을 평가하기 위한 임상 1b/2상 연구입니다. OPTIMIZE-1 임상시험은 벨기에, 프랑스, 스페인에서 진행되었습니다. 1상(안전성 런인)을 통해 권장 2상 용량(RP2D)을 900 µg/kg으로 결정하였고, 2상 용량 확장 및 특성화 코호트를 통해 임상적 유효성을 평가했습니다.
 
-- 이전 치료 경험이 없는 전이성 췌장관선암 환자를 대상으로 mitazalimab와 mFOLFIRINOX 병용 요법을 평가했습니다.
-- 1상 단계를 통해 설정된 mitazalimab의 2상 권장 용량(RP2D)은 900 µg/kg이었습니다.
-- 목표 환자 수는 95명이며, 연구는 2025년 7월 3일을 기준으로 데이터 수집을 마감했습니다.
+- 목표 인원은 95명이며, 연구는 완료(COMPLETED) 상태입니다.
+- mitazalimab 권장 2상 용량(RP2D)은 900 µg/kg으로 결정되었습니다.
+- 이전 치료 경험이 없는 전이성 췌장선암 환자를 대상으로 평가가 이루어졌습니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT04888312) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04888312)</small>
+
+---
+<a id="pmid-43237049"></a>
+#### [이시성 방광 요세포암, 대장 선암 및 췌장 선암: 증례 보고](https://pubmed.ncbi.nlm.nih.gov/43237049/)
+<small>Metachronous Bladder Urothelial Carcinoma, Colorectal Adenocarcinoma, and Pancreatic Adenocarcinoma: A Case Report</small>
+
+`논문` `증례` `진단·조기발견` `기초연구` `지지요법·삶의질` · 2026-11-23 · PubMed · Cureus · 중요도 0.50
+
+본 증례 보고는 재발성 저등급 방광 요세포암(urothelial carcinoma) 및 대장 선암(colonic adenocarcinoma) 병력이 있는 77세 여성 환자의 이시성 3중 원발암 사례를 다룹니다. 환자는 폐색성 황달 증상으로 내원하여 췌장 두부 종괴를 발견하였으며, 조직검사 결과 췌장 원발성 선암으로 진단받았습니다. 대장암 조직의 분자 검사에서는 MLH1 프로모터 메틸화가 확인되어 산발성 불일치 복구 결함 소견을 보였습니다. 심각한 비만 및 제2형 당뇨병 등 대사성 위험 요인이 다발성 암 발생에 영향을 미쳤을 가능성이 있습니다.
+
+- 방광암, 대장암, 췌장암이 순차적으로 발생한 극히 드문 이시성 3중 원발암 1례를 보고했습니다.
+- 77세 여성 환자에게서 새로 발견된 췌장 두부 종괴는 췌장 원발의 선암으로 확인되었습니다.
+- 유전성 암 소인인 린치 증후군(Lynch syndrome) 가능성을 평가하였으며, 대장암 검사에서 MLH1 프로모터 메틸화가 관찰되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43237049/) · [DOI](https://doi.org/10.7759/cureus.120151) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13899239/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43237049)</small>
 
 ---
 <a id="pmid-43224264"></a>
@@ -2037,64 +2052,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 영양 최적화, 운동, 심리 지원을 통합한 다중모드 사전재활 접근법이 유망한 치료 전략으로 제시됩니다.
 
 <small>[원문](https://europepmc.org/article/PPR/PPR1375793) · [DOI](https://doi.org/10.20944/preprints202611.2284.v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.20944/preprints202611.2284.v1)</small>
-
----
-<a id="pmid-43072255"></a>
-#### [암 다학제 클리닉에서 자동화 데이터 추출 도구 도입 및 적용](https://pubmed.ncbi.nlm.nih.gov/43072255/)
-<small>Implementation of an Automated Data Abstraction Tool in a Cancer Multidisciplinary Clinic</small>
-
-`논문` `관찰연구` `지지요법·삶의질` `임상시험` · 2026-11-23 · PubMed · J Surg Res · 중요도 0.63
-
-본 연구는 췌장암 다학제 클리닉에서 전자의무기록(EMR) 데이터 수집을 자동화하기 위해 표준화된 서식 템플릿과 데이터 파이프라인을 구축한 결과입니다. 2023년 2월부터 2025년 2월까지 498건의 작성 기록에서 21,276개의 데이터 포인트를 연구용 등록 시스템으로 자동 이관했습니다. 의료진의 서식 활용률은 1년 차 54.1%에서 2년 차 60.2%로 증가했습니다.
-
-- 2년간 총 498건의 작성 기록에서 21,276개의 데이터 포인트를 자동 수집했습니다.
-- 서식 활용률은 1년 차 54.1%에서 2년 차 60.2%로 증가했습니다.
-- 치료 목표 논의, 췌외분비 기능부전 검진, 임상시험 등록, 완화의료 검진 등 주요 항목의 작성 완료율이 70%를 초과했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43072255/) · [DOI](https://doi.org/10.1016/j.jss.2026.10.052) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43072255)</small>
-
----
-<a id="pmid-43072872"></a>
-#### [췌장암 환자의 수술 전 담도 배액술: 플라스틱 스텐트와 금속 스텐트 모두 적절합니다](https://pubmed.ncbi.nlm.nih.gov/43072872/)
-<small>Preoperative biliary drainage in pancreatic cancer: either plastic or metal stent will do</small>
-
-`논문` `종설` `수술` `치료 전반` `지지요법·삶의질` · 2026-12-01 · PubMed · Gastrointest Endosc · 중요도 0.62
-
-본 논문은 췌장암 환자의 수술 전 담도 배액술(preoperative biliary drainage) 시 플라스틱 스텐트(plastic stent)와 금속 스텐트(metal stent)의 활용을 다룬 사설(Editorial)입니다. 수술 전 황달 완화를 위한 담도 감압 시 두 스텐트 모두 선택 가능하다는 점을 언급하고 있습니다. 세부적인 환자 수치나 구체적인 연구 결과는 초록에 명시되지 않았습니다.
-
-- 췌장암 수술 전 담도 배액술에서 플라스틱 스텐트와 금속 스텐트가 모두 적절한 선택지임을 다룬 사설입니다.
-- 세부 환자 수치 및 구체적인 연구 결과는 원문 초록에 명시되지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43072872/) · [DOI](https://doi.org/10.1016/j.gie.2026.06.072) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43072872)</small>
-
----
-<a id="pmid-43069727"></a>
-#### [췌장 신경내분비종양에 대한 내시경 초음파 유도하 고주파 절제술](https://pubmed.ncbi.nlm.nih.gov/43069727/)
-<small>[Endoscopic ultrasound-guided radiofrequency ablation for pancreatic neuroendocrine tumors]</small>
-
-`논문` `증례` `치료 전반` `수술` `진단·조기발견` `지지요법·삶의질` `신경내분비종양` · 2026-11-23 · PubMed · Lakartidningen · 중요도 0.56
-
-이 논문은 췌장 신경내분비종양(pancreatic neuroendocrine tumors), 특히 인슐린종(insulinoma) 환자를 대상으로 한 내시경 초음파 유도하 고주파 절제술(EUS-RFA)의 초기 임상 경험을 보고합니다. 스웨덴의 3차 병원에서 증상이 있는 인슐린종 환자 3명을 대상으로 시술을 진행했습니다. 모든 환자에서 시술이 성공적이었고 주요 합병증 없이 저혈당 증상이 소실되었습니다. 추적 검사에서 잔존 종양 활성도는 관찰되지 않았습니다.
-
-- 증상이 있는 인슐린종 환자 3명을 대상으로 EUS-RFA를 성공적으로 시행했습니다.
-- 모든 환자에서 시술 시간이 짧았고 최소한의 수술 후 관리만 필요했으며 주요 합병증은 없었습니다.
-- 모든 사례에서 저혈당 증상이 소실되었고 추적 영상 검사에서 잔존 종양 활성도가 보이지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43069727/) · [DOI](https://doi.org/10.65868/IKFA2132) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43069727)</small>
-
----
-<a id="pmid-43072801"></a>
-#### [두 차례 진단 실패 후 전문가 병리 검토가 필요했던 췌장 꼬리 소질환: 분지형 췌관 내 관상유두상 종양 양상 성장을 동반한 혼합 도관-신경내분비암](https://pubmed.ncbi.nlm.nih.gov/43072801/)
-<small>Small hypovascular pancreatic tail mass requiring expert pathological review after two non-diagnostic endoscopic ultrasound-guided tissue acquisition procedures: mixed ductal-neuroendocrine carcinoma with branch-duct intraductal tubulopapillary neoplasm-like growth</small>
-
-`논문` `증례` `진단·조기발견` `지지요법·삶의질` `제약사·규제` · 2026-11-23 · PubMed · BMJ Case Rep · 중요도 0.54
-
-내시경 초음파(EUS) 하 조직 검사를 두 차례 시행했으나 명확하게 진단되지 않았던 췌장 꼬리 부위의 소형 저혈관성 종양 증례 보고입니다. 전문가 병리 재검토를 통해 분지형 췌관 내 관상유두상 종양(ITPN) 유사 성장을 동반한 혼합 도관-신경내분비암(MiNEN)으로 최종 진단되었습니다. 희귀 췌장 종양 진단 시 반복 검사 실패 후 전문가의 병리 재검토가 진단에 중요한 역할을 할 수 있음을 제시합니다.
-
-- 두 차례의 내시경 초음파 하 조직 검사에서 진단이 확실하지 않았던 췌장 꼬리 부위 종양 증례입니다.
-- 전문가 병리 재검토를 거쳐 혼합 도관-신경내분비암(MiNEN)으로 최종 진단되었습니다.
-- 분지형 췌관 내 관상유두상 종양(ITPN)과 유사한 성장 양상을 동반한 드문 형태입니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43072801/) · [DOI](https://doi.org/10.1136/bcr-2026-276823) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43072801)</small>
 
 ---

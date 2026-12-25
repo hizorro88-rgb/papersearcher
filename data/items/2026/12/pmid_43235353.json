@@ -1,0 +1,68 @@
+{
+ "abstract": "BACKGROUND: Pancreatic cancer is associated with high morbidity and mortality. Gemcitabine plus nab-paclitaxel (GA), along with FOLFIRINOX and NALIRIFOX, is a standard first-line treatment for advanced/metastatic pancreatic ductal adenocarcinoma (mPDAC). However, the standard GA schedule (days 1, 8, and 15 of a 28-day cycle) is associated with significant cumulative toxicity, leading to frequent dose reductions and treatment discontinuation in real-world practice. A biweekly GA regimen, consisting in administering chemotherapy on days 1 and 15 of a 28-day cycle, has been explored as an alternative to improve tolerability while maintaining efficacy. This systematic review evaluates the real-world efficacy and safety of biweekly GA for advanced or mPDAC.\nMETHODS: A comprehensive search of PubMed, Embase, Web of Science, Scopus, and Cochrane databases was performed from inception through February 2026 following PRISMA guidelines. Retrospective and prospective studies comparing biweekly GA to the standard schedule were included. Two reviewers independently performed study selection, data extraction, and risk of bias assessment. Primary outcomes were overall survival (OS) and toxicity, secondary outcome was progression-free survival (PFS). Risk of bias was assessed using the ROBINS-I tool. Meta-analysis could not be performed due to data heterogeneity, therefore findings were summarized descriptively.\nRESULTS: Five retrospective studies met inclusion criteria. In studies evaluating standard-dose biweekly GA (gemcitabine 1000 mg/m² and nab-paclitaxel 125 mg/m²), median OS ranged from 9.1-10 months and median PFS from 4.8-5.4 months, comparable to historical data from the phase III MPACT trial and the control arm of the NAPOLI 3 trial. A large population-based study of elderly patients (n=1,303) reported shorter OS (7.6 months) with modified schedules, due to lower baseline performance status. Across studies, biweekly GA showed a favorable safety profile, with lower rates of grade ≥3 neutropenia, febrile neutropenia, and peripheral neuropathy compared to standard dosing.\nCONCLUSION: Biweekly GA appears to be a feasible and well-tolerated dosing strategy, with survival outcomes overlapping historical weekly GA cohorts in advanced or mPDAC. While prospective randomized trials are needed, the reproducibility of efficacy and tolerability findings across real-world cohorts supports biweekly GA as a viable alternative.",
+ "authors": [
+  "Hoyek C",
+  "Eslinger C",
+  "Pirozzi A",
+  "Zhu M",
+  "Borad M",
+  "Wu C",
+  "Ahn D",
+  "Bekaii-Saab T"
+ ],
+ "categories": [
+  "drug",
+  "treatment",
+  "industry"
+ ],
+ "entities": [
+  "nalirifox",
+  "folfirinox",
+  "gem-nabp"
+ ],
+ "evidence": "meta",
+ "first_seen": "2026-12-25",
+ "history": [
+  {
+   "date": "2026-12-25",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43235353",
+ "importance": 0.85,
+ "key_points_ko": [
+  "표준 용량의 2주 간격 GA 요법에서 중앙 전체 생존기간(OS)은 9.1~10개월, 중앙 무진행 생존기간(PFS)은 4.8~5.4개월로 표준 3주 투여 요법의 과거 데이터와 유사했습니다.",
+  "표준 투여 일정 대비 3등급 이상의 호중구감소증, 발열성 호중구감소증, 말초신경병증의 발생 비율이 낮게 보고되었습니다.",
+  "고령 환자 대상의 대규모 연구(1,303명)에서는 전신 상태 저하로 인해 중앙 전체 생존기간이 7.6개월로 나타났습니다."
+ ],
+ "last_updated": "2026-12-25",
+ "links": {
+  "doi": "10.1186/s12885-026-17023-w",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43235353"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Systematic Review"
+ ],
+ "published_at": "2026-10-06",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "BMC Cancer",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43235353/"
+ },
+ "summary_ko": "진행성 및 전이성 췌관선암(mPDAC) 환자를 대상으로 젬시타빈(gemcitabine)과 냅-파클리탁셀(nab-paclitaxel)을 2주 간격(28일 주기의 1일, 15일)으로 투여하는 요법의 효능과 안전성을 분석한 체계적 문헌고찰 연구입니다. 기존의 표준 투여 일정(28일 주기의 1일, 8일, 15일)은 누적 독성으로 인해 감량이나 치료 중단이 빈번하여, 내약성을 높이면서 효과를 유지하기 위한 대안으로 2주 간격 요법이 탐색되었습니다. 총 5건의 후향적 연구를 분석한 결과, 표준 용량의 2주 간격 요법은 기존 3상 임상시험 결과와 대등한 생존기간을 보였습니다. 또한 3등급 이상의 호중구감소증, 발열성 호중구감소증, 말초신경병증의 발생률이 감소하여 안전성 면에서도 우수한 내약성을 나타냈습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Biweekly gemcitabine and nab-paclitaxel in advanced pancreatic cancer: a systematic review",
+ "title_ko": "진행성 췌장암에서 젬시타빈 및 냅-파클리탁셀 2주 간격 투여 요법: 체계적 문헌고찰",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,6 +1,6 @@
-<div class="ps-stats"><div class="ps-stat"><b>1,998</b><span>누적 수집<br><small>논문·소식 1,313 · 임상시험 685</small></span></div><div class="ps-stat"><b>+15</b><span>오늘 신규<br><small>갱신 18건</small></span></div><div class="ps-stat"><b>33</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
+<div class="ps-stats"><div class="ps-stat"><b>2,019</b><span>누적 수집<br><small>논문·소식 1,334 · 임상시험 685</small></span></div><div class="ps-stat"><b>+21</b><span>오늘 신규<br><small>갱신 11건</small></span></div><div class="ps-stat"><b>33</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
 
-최근 수집일: [2026-12-24](_generated/daily/2026/12/24.md)
+최근 수집일: [2026-12-25](_generated/daily/2026/12/25.md)
 
 <a id="nct-nct07491445"></a>
 #### [전이성 췌관선암 환자의 1차 치료로서 daraxonrasib 단독 및 daraxonrasib + GnP 병용요법에 대한 3상 연구](https://clinicaltrials.gov/study/NCT07491445)
@@ -36,6 +36,30 @@
 <small>[원문](https://clinicaltrials.gov/study/NCT07562152) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07562152)</small>
 
 ---
+<a id="pmid-43233992"></a>
+#### [Organoid drug sensitivity-guided adjuvant chemotherapy versus physicians' choice adjuvant chemotherapy for pancreatic cancer (ORACLE): a single-centre, open-label, phase 2, randomised controlled trial](https://pubmed.ncbi.nlm.nih.gov/43233992/)
+`논문` `2상` `치료 전반` `임상시험` `수술` `진단·조기발견` · 2026-12-23 · PubMed · Lancet Oncol · 중요도 0.89
+
+BACKGROUND: Adjuvant chemotherapy improves prognosis in resected pancreatic cancer, yet substantial interpatient heterogeneity in treatment response remains a crucial challenge. Patient-derived organoids have emerged as a promising functional platform for predicting chemotherapy sensitivity, but their clinical utility lacks validation from prospective randomised controlled trials.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43233992/) · [DOI](https://doi.org/10.1016/S1470-2045(26)00558-9) · [NCT04931394](https://clinicaltrials.gov/study/NCT04931394) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43233992)</small>
+
+---
+<a id="pmid-43235353"></a>
+#### [진행성 췌장암에서 젬시타빈 및 냅-파클리탁셀 2주 간격 투여 요법: 체계적 문헌고찰](https://pubmed.ncbi.nlm.nih.gov/43235353/)
+<small>Biweekly gemcitabine and nab-paclitaxel in advanced pancreatic cancer: a systematic review</small>
+
+`논문` `메타분석` `신약·치료제` `치료 전반` `제약사·규제` · 2026-10-06 · PubMed · BMC Cancer · 중요도 0.85
+
+진행성 및 전이성 췌관선암(mPDAC) 환자를 대상으로 젬시타빈(gemcitabine)과 냅-파클리탁셀(nab-paclitaxel)을 2주 간격(28일 주기의 1일, 15일)으로 투여하는 요법의 효능과 안전성을 분석한 체계적 문헌고찰 연구입니다. 기존의 표준 투여 일정(28일 주기의 1일, 8일, 15일)은 누적 독성으로 인해 감량이나 치료 중단이 빈번하여, 내약성을 높이면서 효과를 유지하기 위한 대안으로 2주 간격 요법이 탐색되었습니다. 총 5건의 후향적 연구를 분석한 결과, 표준 용량의 2주 간격 요법은 기존 3상 임상시험 결과와 대등한 생존기간을 보였습니다. 또한 3등급 이상의 호중구감소증, 발열성 호중구감소증, 말초신경병증의 발생률이 감소하여 안전성 면에서도 우수한 내약성을 나타냈습니다.
+
+- 표준 용량의 2주 간격 GA 요법에서 중앙 전체 생존기간(OS)은 9.1~10개월, 중앙 무진행 생존기간(PFS)은 4.8~5.4개월로 표준 3주 투여 요법의 과거 데이터와 유사했습니다.
+- 표준 투여 일정 대비 3등급 이상의 호중구감소증, 발열성 호중구감소증, 말초신경병증의 발생 비율이 낮게 보고되었습니다.
+- 고령 환자 대상의 대규모 연구(1,303명)에서는 전신 상태 저하로 인해 중앙 전체 생존기간이 7.6개월로 나타났습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43235353/) · [DOI](https://doi.org/10.1186/s12885-026-17023-w) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43235353)</small>
+
+---
 <a id="pmid-43226781"></a>
 #### [전이성 췌장암 환자에서 IL-6 및 PD-1 병용 차단의 임상적 및 면역학적 효과](https://pubmed.ncbi.nlm.nih.gov/43226781/)
 <small>Clinical and Immunologic Effects of Combined IL-6 and PD-1 Blockade in Patients with Metastatic Pancreatic Ductal Adenocarcinoma</small>
@@ -49,35 +73,5 @@
 - 권장 2상 용량(RP2D)에서 객관적 반응률(ORR)은 0%였으며, 9.7%의 환자에서 질병 안정(SD) 상태가 유지되었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43226781/) · [DOI](https://doi.org/10.1158/1078-0432.CCR-26-2645) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43226781)</small>
-
----
-<a id="pmid-43224450"></a>
-#### [체계적 문헌고찰 및 메타분석에 기반한 근치적 절제술 후 췌장암 환자의 조기 재발 위험 점수화 시스템 개발 및 검증](https://pubmed.ncbi.nlm.nih.gov/43224450/)
-<small>Development and validation of a scoring system for early recurrence risk in patients with pancreatic cancer after radical resection based on systematic review and meta-analysis</small>
-
-`논문` `메타분석` `수술` `치료 전반` `진단·조기발견` `제약사·규제` · 2026-10-02 · PubMed · World J Surg Oncol · 중요도 0.83
-
-근치적 절제술을 받은 췌장암 환자 13,009명을 포함한 33개 코호트 연구의 메타분석을 바탕으로 조기 재발 위험 점수화 시스템을 구축했습니다. 연구 결과 수술 전후 CA19-9 수치 상승, 종양 크기 3cm 초과, 불량한 분화도, 림프절 전이, R1 절제면, 보조 항암치료 미시행 등이 주요 위험 인자로 확인되었습니다. 중국 단일 기관 코호트에서 진행된 외부 검증 결과 곡선하면적(AUC) 0.753으로 우수한 예측 성능을 보였습니다. 이 점수화 모델은 수술 후 환자의 맞춤형 추적 관찰 전략 수립 및 치료 결정에 유용한 도구로 평가됩니다.
-
-- 33개 코호트 연구, 13,009명의 절제술 시행 췌관선암 환자 데이터를 바탕으로 조기 재발 예측 모델을 수립했습니다.
-- 수술 전후 CA19-9 상승(>37 U/mL), 종양 크기 3cm 초과, G3-4 분화도, 미세혈관 침윤, R1 절제, 림프절 전이, 보조 항암치료 미시행, CACI 점수 4 이상이 유의한 위험 인자였습니다.
-- 외부 검증 코호트에서 수신자 조작 특성 곡선하면적(AUC)은 0.753(95% CI: 0.684-0.822)이었으며 최적 기준치 18.5에서 민감도 86.5%, 특이도 61.5%를 기록했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43224450/) · [DOI](https://doi.org/10.1186/s12957-026-04582-2) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43224450)</small>
-
----
-<a id="pmid-43193842"></a>
-#### [원발성 및 전이성 췌관선암에서 KRAS 변이와 임상적으로 관련된 동반 변이의 연관성](https://pubmed.ncbi.nlm.nih.gov/43193842/)
-<small>Association of KRAS alteration with clinically relevant co-alterations in primary and metastatic pancreatic ductal adenocarcinoma</small>
-
-`논문` `관찰연구` `기초연구` `진단·조기발견` `신약·치료제` `치료 전반` · 2026-12-15 · PubMed · Cancer Biol Ther · 중요도 0.77
-
-이 연구는 원발성 및 전이성 췌관선암(PDAC) 검체를 대상으로 치료 가능한 유전적 변이의 양상을 분석하기 위한 후향적 연구입니다. 총 441개의 PDAC 검체 분석 결과, KRAS 변이는 84.8%, TP53은 70%, CDKN2A는 26%, ARID1A는 10%의 빈도를 보였습니다. KRAS G12D는 원발성 검체에서, KRAS G12V는 전이성 검체에서 더 흔하게 나타났습니다. KRAS가 변이되지 않은(non-KRAS-altered) 검체에서는 BRAF 변이 및 융합, NRG1 융합을 포함한 7가지 바이오마커가 풍부하게 관찰되었습니다.
-
-- 분석 대상은 총 441개의 췌관선암(PDAC) 검체였으며 이 중 54.4%가 전이 부위에서 유래했습니다.
-- 가장 흔한 유전자 변이는 KRAS(84.8%), TP53(70%), CDKN2A(26%), ARID1A(10%) 순이었습니다.
-- KRAS 변이 음성(non-KRAS-altered) 검체에서는 BRAF 변이 및 융합, NRG1 융합 등이 풍부하게 나타났습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43193842/) · [DOI](https://doi.org/10.1080/15384047.2026.2763184) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13885694/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43193842)</small>
 
 ---

@@ -1,0 +1,59 @@
+{
+ "abstract": "This retrospective cohort study characterized the epidemiology of early onset (15-49 years) and late-onset (≥50 years) breast, colorectal (CRC), melanoma, pancreatic, and cervical cancers in South Australia between 1990 and 2022. Outcomes included period-crude incidence rate ratios (pcIRRs), Local Health Network (LHN) variation, excess and averted cases, socioeconomic and rurality variation and overall survival (OS) by diagnosis era, cancer site and onset group. The analytic cohort included 125,442 cancer diagnoses; 20,245 (16.1%) were early onset and 105,197 (83.9%) late-onset. In 2012-2022, early onset CRC incidence was higher than in 1990-2000 (pcIRR, 1.38; p < 0.001), with the largest relative increases among persons aged 15-29 (pcIRR, 2.98: p < 0.001) and 30-39 (pcIRR, 2.34; p < 0.001) years. Early onset pancreatic cancer also increased (pcIRR, 1.82; p < 0.001), while early onset melanoma declined (pcIRR, 0.80; p < 0.001). Early onset CRC accounted for 209 excess cases and melanoma for 680 fewer cases than expected 2012-2022. Five-year OS was 89.4% the early onset and 70.6% for late-onset cancers, but substantially lower for early onset CRC (66.8%) and pancreatic cancer (27.5%). OS was more consistently patterned by socioeconomic disadvantage than remoteness. Early onset cancer burden in South Australia changed unevenly across cancer sites; these findings support cancer-control planning that is age-aware, geographically informed, and equity-focused.",
+ "authors": [
+  "Wigston L",
+  "Konduru L",
+  "Dahia SS",
+  "Barreto SG"
+ ],
+ "categories": [
+  "diagnosis",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-25",
+ "history": [
+  {
+   "date": "2026-12-25",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43238020",
+ "importance": 0.58,
+ "key_points_ko": [
+  "1990–2000년 대비 2012–2022년에 조기 발병(15–49세) 췌장암 발병률이 유의하게 증가했습니다(기간 조발병률 비율[pcIRR] 1.82, p < 0.001).",
+  "조기 발병 암 전체의 5년 전체 생존율(OS)은 89.4%였으나, 조기 발병 췌장암은 27.5%로 매우 낮았습니다.",
+  "분석 대상 암 진단 125,442건 중 조기 발병 암은 20,245건(16.1%), 만기 발병(50세 이상) 암은 105,197건(83.9%)이었습니다."
+ ],
+ "last_updated": "2026-12-25",
+ "links": {
+  "doi": "10.3390/curroncol33120749",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43238020"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Comparative Study"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 0.3,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Curr Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43238020/"
+ },
+ "summary_ko": "1990년부터 2022년까지 호주 남부 지역에서 진단된 조기 발병(15–49세) 및 만기 발병(50세 이상) 암 환자 125,442명의 레지스트리 데이터를 분석한 역학 연구입니다. 1990–2000년 대비 2012–2022년에 조기 발병 췌장암(pcIRR 1.82)과 대장암 발병률이 크게 증가한 것으로 확인되었습니다. 전체 조기 발병 암의 5년 전체 생존율(OS)은 89.4%였으나 조기 발병 췌장암의 5년 전체 생존율은 27.5%로 현저히 낮았습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Comparative Trends in Early Onset and Late-Onset Adult Cancer Burden in South Australia, 1990-2022: A Retrospective Population-Based Registry Cohort Study of Incidence, Local Health Network Variation, and Survival Inequalities",
+ "title_ko": "1990–2022년 호주 남부 지역의 조기 발병 및 만기 발병 성인 암 부담 비교 경향 연구",
+ "trial": null,
+ "type": "paper"
+}

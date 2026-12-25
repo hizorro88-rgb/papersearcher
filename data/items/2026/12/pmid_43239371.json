@@ -1,0 +1,65 @@
+{
+ "abstract": "Background and Clinical Significance: Metastatic pancreatic adenocarcinoma has a poor prognosis. Median overall survival with standard first-line chemotherapy is approximately 8.5-11 months. Claudin 18.2 (CLDN18.2) is a tight-junction protein expressed in a subset of pancreatic adenocarcinomas. Zolbetuximab is a monoclonal antibody directed against CLDN18.2. Case presentation: A 69-year-old female patient presented with progressive abdominal distension. Computed tomography (CT) showed a pancreatic tail lesion, bilateral cystic ovarian masses, peritoneal carcinomatosis and innumerable pulmonary nodules. Endoscopic ultrasound-guided fine-needle aspiration (FNA) of the pancreatic lesion showed adenocarcinoma with mucinous features. Bilateral salpingo-oophorectomy confirmed metastatic well-differentiated mucinous adenocarcinoma of pancreatic origin. The tumor was CLDN18.2-positive, mismatch repair-proficient and BRCA wild-type. Serum CA19-9 was undetectable. The patient received first-line zolbetuximab plus gemcitabine and nab-paclitaxel within a clinical trial. The first restaging CT showed a partial response. Disease control was then maintained for approximately 49 months, and treatment was well tolerated. Trial therapy was stopped after drug-induced liver injury and a malignant biliary stricture. At that time, positron emission tomography showed no fluorodeoxyglucose uptake in the pancreatic and pulmonary lesions. Disease progression occurred after trial therapy was stopped. The patient then received gemcitabine-based chemotherapy, FOLFIRINOX and FOLFIRI. At the last follow-up, 81 months after symptom onset, she was alive. Conclusions: We report prolonged disease control during first-line zolbetuximab plus chemotherapy in a patient with CLDN18.2-positive, low-grade mucinous metastatic pancreatic adenocarcinoma. Surgery, later chemotherapy and indolent tumor biology may also have contributed. Therefore, the effect of zolbetuximab alone cannot be determined.",
+ "authors": [
+  "Alami S",
+  "Mathews R",
+  "El Beheary S",
+  "Esmail A",
+  "Abdelrahim M"
+ ],
+ "categories": [
+  "drug",
+  "treatment",
+  "diagnosis"
+ ],
+ "entities": [
+  "folfirinox",
+  "gem-nabp",
+  "zolbetuximab"
+ ],
+ "evidence": "case",
+ "first_seen": "2026-12-25",
+ "history": [
+  {
+   "date": "2026-12-25",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43239371",
+ "importance": 0.59,
+ "key_points_ko": [
+  "CLDN18.2 양성 전이성 췌장암 환자에서 1차 졸베투시맙 병용 치료를 통해 약 49개월간 질병 조절 상태가 유지되었습니다.",
+  "약물 유발 간 손상 등으로 임상시험을 중단할 당시 양전자 방출 단층촬영(PET)에서 췌장 및 폐 병변의 대사 활성이 관찰되지 않는 뛰어난 반응을 보였습니다.",
+  "증상 발생 후 81개월이 지난 마지막 추적 조사 시점까지 환자가 생존해 있는 장기 생존 사례입니다."
+ ],
+ "last_updated": "2026-12-25",
+ "links": {
+  "doi": "10.3390/reports9040427",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43239371"
+ },
+ "pub_types": [
+  "Case Reports",
+  "Journal Article"
+ ],
+ "published_at": "2026-12-13",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Reports (MDPI)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43239371/"
+ },
+ "summary_ko": "클라우딘 18.2(CLDN18.2) 양성 전이성 췌장선암 환자에게 1차 치료로 zolbetuximab(졸베투시맙) 및 gemcitabine(젬시타빈)과 nab-paclitaxel(나브-팍리탁셀) 병용 요법을 시행한 증례입니다. 69세 여성 환자는 약 49개월 동안 질병 조절 상태를 지속적으로 유지했습니다. 임상시험 치료 중단 이후 다른 화학요법을 이어가며 증상 발현 후 81개월 시점까지 생존함이 확인되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Long-Term Survival in Claudin 18.2-Positive Metastatic Pancreatic Adenocarcinoma Treated with First-Line Zolbetuximab Plus Gemcitabine and Nab-Paclitaxel: A Case Report and Literature Review",
+ "title_ko": "클라우딘 18.2 양성 전이성 췌장선암 환자에서 1차 zolbetuximab(졸베투시맙) 및 gemcitabine(젬시타빈)·nab-paclitaxel(나브-팍리탁셀) 병용 투여를 통한 장기 생존 증례",
+ "trial": null,
+ "type": "paper"
+}

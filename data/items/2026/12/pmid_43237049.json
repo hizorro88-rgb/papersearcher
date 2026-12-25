@@ -1,0 +1,60 @@
+{
+ "abstract": "Although the incidence of multiple primary malignancies is increasing, triple primary malignancies remain uncommon, and their etiology is incompletely understood. We report a case of a 77-year-old woman with a history of recurrent low-grade bladder urothelial carcinoma and colonic adenocarcinoma who presented with obstructive jaundice. She was found to have a pancreatic head mass, with a biopsy showing moderately differentiated adenocarcinoma favored to be a pancreatic primary. This case illustrates a rare metachronous combination of bladder, colorectal, and pancreatic malignancies. The tumor combination prompted consideration of hereditary cancer predisposition, including Lynch syndrome. However, molecular testing of the colorectal tumor revealed MLH1 promoter methylation, favoring sporadic mismatch repair deficiency without excluding an independent hereditary cancer predisposition. Metabolic risk factors, including severe obesity, type 2 diabetes mellitus, and metabolic dysfunction-associated steatohepatitis, may also have contributed to her cancer susceptibility. This report reinforces the importance of maintaining vigilance for new primary malignancies, particularly in survivors with substantial metabolic comorbidities. It also demonstrates the need for precise pathologic reconciliation when oncologic care spans multiple clinical sites.",
+ "authors": [
+  "Sugarman AW",
+  "Kan CK",
+  "Chan SM",
+  "Chung CW"
+ ],
+ "categories": [
+  "diagnosis",
+  "basic",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "case",
+ "first_seen": "2026-12-25",
+ "history": [
+  {
+   "date": "2026-12-25",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43237049",
+ "importance": 0.5,
+ "key_points_ko": [
+  "방광암, 대장암, 췌장암이 순차적으로 발생한 극히 드문 이시성 3중 원발암 1례를 보고했습니다.",
+  "77세 여성 환자에게서 새로 발견된 췌장 두부 종괴는 췌장 원발의 선암으로 확인되었습니다.",
+  "유전성 암 소인인 린치 증후군(Lynch syndrome) 가능성을 평가하였으며, 대장암 검사에서 MLH1 프로모터 메틸화가 관찰되었습니다."
+ ],
+ "last_updated": "2026-12-25",
+ "links": {
+  "doi": "10.7759/cureus.120151",
+  "nct": [],
+  "pmcid": "PMC13899239",
+  "pmid": "43237049"
+ },
+ "pub_types": [
+  "Case Reports",
+  "Journal Article"
+ ],
+ "published_at": "2026-11-23",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cureus",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43237049/"
+ },
+ "summary_ko": "본 증례 보고는 재발성 저등급 방광 요세포암(urothelial carcinoma) 및 대장 선암(colonic adenocarcinoma) 병력이 있는 77세 여성 환자의 이시성 3중 원발암 사례를 다룹니다. 환자는 폐색성 황달 증상으로 내원하여 췌장 두부 종괴를 발견하였으며, 조직검사 결과 췌장 원발성 선암으로 진단받았습니다. 대장암 조직의 분자 검사에서는 MLH1 프로모터 메틸화가 확인되어 산발성 불일치 복구 결함 소견을 보였습니다. 심각한 비만 및 제2형 당뇨병 등 대사성 위험 요인이 다발성 암 발생에 영향을 미쳤을 가능성이 있습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Metachronous Bladder Urothelial Carcinoma, Colorectal Adenocarcinoma, and Pancreatic Adenocarcinoma: A Case Report",
+ "title_ko": "이시성 방광 요세포암, 대장 선암 및 췌장 선암: 증례 보고",
+ "trial": null,
+ "type": "paper"
+}

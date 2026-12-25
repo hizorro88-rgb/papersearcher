@@ -1,0 +1,61 @@
+{
+ "abstract": "Pancreatic cancer (PC) is a highly lethal malignancy. PLAU is upregulated in multiple cancers and contributes to tumor progression. Nevertheless, the precise function and molecular mechanism of PLAU in PC progression remain unclear. This study confirmed that PLAU is markedly upregulated in PC and correlated with advanced stage and poor prognosis. PLAU knockdown suppressed PC cell proliferation, migration, invasion, and invadopodia formation and inhibited tumor growth and lung metastasis in vivo. Transcriptomic data from PC tissues and single-cell sequencing showed a significant positive association between PLAU and mTORC1 signaling, MMP2/9, and FSCN1. qRT-PCR and western blot indicated that PLAU knockdown downregulated PI3K/AKT/mTORC1 signaling activity and reduced MMP2/9 and FSCN1 expression, while PLAU overexpression exerted opposite effects. The mTORC1 signaling inhibitor WRX606 reversed PLAU overexpression-mediated upregulation of MMP2/9 and FSCN1. Patient-derived pancreatic cancer organoids (PDPCOs) further validated that PLAU knockdown downregulated mTORC1 signaling, MMP2/9, and FSCN1 and impaired the development and growth of PDPCOs. Collectively, this study revealed that PLAU promotes PC progression by activating PI3K/AKT/mTORC1 signaling to upregulate MMP2/9 and FSCN1, elucidating the specific molecular mechanism by which PLAU drives PC progression and laying the groundwork for further developing novel therapeutic targets and approaches against PC.",
+ "authors": [
+  "Zhang B",
+  "Li S",
+  "Xia S",
+  "Cen L",
+  "Gao X",
+  "Wang Z",
+  "Ma S",
+  "Liu W"
+ ],
+ "categories": [
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-25",
+ "history": [
+  {
+   "date": "2026-12-25",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43234890",
+ "importance": 0.47,
+ "key_points_ko": [
+  "췌장암 조직에서 PLAU 발현 증가는 병기 진행 및 불량한 예후와 유의하게 연관되어 있었습니다.",
+  "PLAU 억제는 췌장암 세포의 증식과 침윤을 줄이고 동물 모델에서 종양 성장과 폐 전이를 억제했습니다.",
+  "PLAU는 PI3K/AKT/mTORC1 신호전달 경로를 가동하여 MMP2/9 및 FSCN1의 발현을 유도함으로써 암 진행을 촉진함을 확인했습니다."
+ ],
+ "last_updated": "2026-12-25",
+ "links": {
+  "doi": "10.1038/s41698-026-01713-6",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43234890"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-09-18",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "NPJ Precis Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43234890/"
+ },
+ "summary_ko": "본 연구는 췌장암(PC)에서 고발현되는 PLAU 유전자의 작용 기전과 치료 표적 가능성을 규명했습니다. 연구진은 PLAU 억제(knockdown)가 췌장암 세포의 증식, 이동, 침윤 및 생체 내 종양 성장과 폐 전이를 억제함을 확인했습니다. 또한 환자 유래 췌장암 오가노이드(PDPCOs) 실험 등을 통해 PLAU가 PI3K/AKT/mTORC1 신호전달을 활성화하여 MMP2/9 및 FSCN1 발현을 상향 조절함을 증명했습니다. 이는 췌장암 치료를 위한 새로운 치료 표적 개발의 기초를 마련한 연구입니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "PLAU orchestrates pancreatic cancer progression via PI3K/AKT/mTORC1-mediated upregulation of MMP2/9 and FSCN1",
+ "title_ko": "PLAU, PI3K/AKT/mTORC1 신호전달 경로를 통한 MMP2/9 및 FSCN1 상향 조절로 췌장암 진행 촉진",
+ "trial": null,
+ "type": "paper"
+}

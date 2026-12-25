@@ -4,10 +4,11 @@
   "Fanijavadi¹˒² S."
  ],
  "categories": [
+  "basic",
   "diagnosis"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "preclinical",
  "first_seen": "2026-12-24",
  "history": [
   {
@@ -17,8 +18,12 @@
   }
  ],
  "id": "doi:10.21203/rs.3.rs-12190344/v1",
- "importance": 0.63,
- "key_points_ko": [],
+ "importance": 0.56,
+ "key_points_ko": [
+  "10,536개의 악성 양상 도관 세포 분석 결과 IFI27 단일 표지자는 83.52%의 균형 정확도(balanced accuracy)를 보였습니다.",
+  "발견 코호트에서 MET–IFI27 동시 검출은 특이도 97.62%, 민감도 52.37%를 나타냈습니다.",
+  "43명 환자의 224,988개 세포핵 등 독립 외부 검증에서도 MET, IFI27, TNS4의 악성 관련 검출 차이가 유지되었습니다."
+ ],
  "last_updated": "2026-12-24",
  "links": {
   "doi": "10.21203/rs.3.rs-12190344/v1",
@@ -40,11 +45,11 @@
   "name": "Europe PMC (preprint)",
   "url": "https://europepmc.org/article/PPR/PPR1400854"
  },
- "summary_ko": "<title>Abstract</title>  <p>Background  Pancreatic ductal adenocarcinoma (PDAC) exhibits substantial molecular and cellular heterogeneity, limiting the identification of reliable tumor-associated markers. This study aimed to identify candidate RNA markers, characterize their biological associations, and independently evaluate their reproducibility and cellular specificity.",
- "summary_source": "excerpt",
+ "summary_ko": "본 연구는 췌관선암(PDAC)의 암세포 표지자 후보를 발굴하고 재현성과 세포 특이성을 평가하기 위해 다중 플랫폼 전사체(transcriptomic) 데이터를 통합 분석했습니다. 단일세포 및 단일핵 전사체 분석을 통해 IFI27, MET, TNS4 등의 RNA 검출 패턴을 분석했습니다. 연구 결과 이들 표지자는 암세포 관련 검출에서 유의한 차이를 보였으나 세포 특이성과 데이터셋 간 일반화 가능성에는 한계가 존재했습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Multi-platform transcriptomic discovery and independent evaluation of MET-, IFI27- and TNS4-associated RNA detection in pancreatic ductal adenocarcinoma",
- "title_ko": null,
+ "title_ko": "췌관선암에서 MET, IFI27 및 TNS4 관련 RNA 검출에 대한 다중 플랫폼 전사체 발견 및 독립적 평가",
  "trial": null,
  "type": "preprint"
 }

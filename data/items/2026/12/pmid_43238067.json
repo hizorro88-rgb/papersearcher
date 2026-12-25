@@ -1,0 +1,63 @@
+{
+ "abstract": "Chronic occlusion of the celiac artery is found in a minority of candidates for pancreatic resection. When the pancreaticoduodenal arcade is the only route from the superior mesenteric artery to the liver, its division during resection may cause hepatic ischemia. We report a 75-year-old woman with a pancreatic ductal adenocarcinoma of the head in whom the hypertrophic inferior pancreaticoduodenal artery, the sole collateral to a chronically occluded celiac trunk, ran through the tumor. The case was planned at a multidisciplinary meeting. After unsuccessful endovascular recanalization, a total pancreatectomy with splenectomy was performed: intra-operative clamping of the collateral under duplex control produced a monophasic waveform in the common hepatic artery with signs of ischemia; a reversed great saphenous vein bypass from the infrarenal aorta to the splenic artery stump restored perfusion of the celiac territory before the collateral was divided. Histology showed a G3 pancreatic ductal adenocarcinoma. At 18 months, the graft was patent with no sign of recurrence, and at 22 months, the patient is alive with a patent graft. This report describes a planned revascularization strategy for collateral-dependent hepatic perfusion in pancreatic resection, in which the splenic artery stump served as the distal target of an aorto-splenic bypass.",
+ "authors": [
+  "Spath P",
+  "Angherà C",
+  "Di Iasio G",
+  "Veneroni L",
+  "Giordano M",
+  "Maioli F",
+  "Leone M",
+  "Gabellini T"
+ ],
+ "categories": [
+  "surgery",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "case",
+ "first_seen": "2026-12-25",
+ "history": [
+  {
+   "date": "2026-12-25",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43238067",
+ "importance": 0.59,
+ "key_points_ko": [
+  "만성 복강동맥 폐색이 동반된 75세 췌장암 환자에서 대동맥-비장동맥 우회술을 통한 계획된 혈관 재건 수술을 성공적으로 시행했습니다.",
+  "대복재정맥 이식을 통해 간 혈류를 복원함으로써 췌장전절제술 중 발생할 수 있는 간 허혈 합병증을 예방했습니다.",
+  "수술 후 18개월 추적 관찰에서 이식 혈관의 개통성이 확인되었고 암 재발 소견이 없었으며, 22개월째 환자는 생존 중입니다."
+ ],
+ "last_updated": "2026-12-25",
+ "links": {
+  "doi": "10.3390/curroncol33120795",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43238067"
+ },
+ "pub_types": [
+  "Case Reports",
+  "Journal Article"
+ ],
+ "published_at": "2026-12-15",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Curr Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43238067/"
+ },
+ "summary_ko": "만성 복강동맥(celiac artery) 폐색을 동반한 75세 여성 췌두부 췌관선암(pancreatic ductal adenocarcinoma) 환자의 수술 치료 사례입니다. 환자는 간으로 향하는 유일한 측한 혈관이 종양 내부를 관통하고 있어 절제 시 간 허혈(hepatic ischemia) 위험이 높았습니다. 혈관 내 재개통 치료 실패 후, 대복재정맥(great saphenous vein)을 이용해 신장 하부 대동맥과 비장동맥(splenic artery) 그루터기를 연결하는 우회술을 시행하여 간 혈류를 성공적으로 확보한 뒤 췌장전절제술(total pancreatectomy)을 진행했습니다. 수술 후 22개월 추적 관찰 시점까지 재발 없이 혈관 개통성을 유지하며 생존해 있습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Aorto-Splenic Bypass During Total Pancreatectomy for Pancreatic Ductal Adenocarcinoma in Chronic Celiac Artery Occlusion: A Case Report",
+ "title_ko": "만성 복강동맥 폐색을 동반한 췌관선암 환자에서 췌장전절제술 중 시행한 대동맥-비장동맥 우회술 사례 보고",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,62 @@
+{
+ "abstract": "<title>Abstract</title>  <p>  Pancreatic ductal adenocarcinoma (PDAC) is a lethal malignancy driven predominantly by oncogenic KRAS mutations. Although direct KRAS  <sup>G12D</sup>  inhibitors such as MRTX1133 show promising preclinical activity, rapid adaptive responses can limit durable benefit. We investigated whether co-targeting RHO-associated coiled-coil kinases (ROCK) enhances the antitumor response to KRAS  <sup>G12D</sup>  blockade in PDAC models. MRTX1133 remodels the actin cytoskeleton, redistributing F-actin into a dense cortical rim and increasing cofilin phosphorylation; the ROCK inhibitor Y27632 strongly reduces cofilin phosphorylation. Combined MRTX1133 and Y27632 treatment reduced cell density, increased propidium iodide (PI)-positive cell death, and elevated p21  <sup>Cip1/Waf1</sup>  expression, consistent with cell-cycle arrest and senescence. Quantitative, high-throughput proteomics revealed that combined KRAS/ROCK inhibition significantly downregulated mitotic and organelle-fission programs, while inducing extensive metabolic reprogramming toward oxidoreductase activity, mitochondrial pathways, and lipid metabolism. Phenotypically, combined treatment induces mitochondrial hyper-elongation across distinct KRAS-mutant PDAC cell lines (HPAF-II and PANC-1). Mechanistically, this structural remodeling is accompanied by disrupted redox homeostasis, marked by time-dependent reactive oxygen species (ROS) accumulation and reduced NRF2 protein levels. Although combination-treated cells upregulate key metabolic enzymes including IDH1, BDH2, and ACADS, this adaptive response is insufficient to prevent oxidative damage. Overall, cytoskeletal dynamics and mitochondrial redox balance represent potential vulnerabilities in KRAS-mutant PDAC, supporting combined KRAS  <sup>G12D</sup>  and ROCK inhibition as a promising strategy to overcome adaptive survival mechanisms and enhance the therapeutic efficacy of KRAS-targeted therapies. Further mechanistic studies are needed to establish causal links among cytoskeletal remodeling, mitochondrial dysfunction, and oxidative stress, and to evaluate the translational potential of this therapeutic approach.  </p>",
+ "authors": [
+  "FAZI F",
+  "Abbinantefina A",
+  "Tito C",
+  "Coiro M",
+  "Giangrande D",
+  "Manno M",
+  "Borsatti G",
+  "Ruta V"
+ ],
+ "categories": [
+  "drug",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-25",
+ "history": [
+  {
+   "date": "2026-12-25",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.21203/rs.3.rs-11943526/v1",
+ "importance": 0.56,
+ "key_points_ko": [
+  "KRAS G12D 억제제 MRTX1133과 ROCK 억제제 Y27632 병용 치료는 췌장암 세포주(HPAF-II, PANC-1)에서 세포사멸과 세포주기 정지를 유도했습니다.",
+  "병용 치료는 미토콘드리아 과다 신장을 유발하고 활성산소종(ROS) 축적과 NRF2 단백질 감소를 일으켜 산화적 항상성을 교란했습니다.",
+  "IDH1, BDH2 등 주요 대사 효소가 적응 반응으로 증가했으나 산화적 손상을 방지하기에는 불충분했습니다."
+ ],
+ "last_updated": "2026-12-25",
+ "links": {
+  "doi": "10.21203/rs.3.rs-11943526/v1",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-23",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Research Square",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1401236"
+ },
+ "summary_ko": "본 전임상 연구는 췌장암 세포 모델에서 KRAS G12D 억제제인 MRTX1133과 ROCK(RHO-associated coiled-coil kinase) 억제제인 Y27632의 병용 치료 효과를 조사했습니다. 병용 투여 결과 암세포 밀도가 감소하고 세포사멸 및 세포주기 정지가 유도되었습니다. 또한 미토콘드리아 과다 신장과 활성산소종(ROS) 축적을 유발하여 암세포의 산화 스트레스를 극복하지 못하게 만들었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Combined KRASG12D and ROCK Inhibition Triggers Cytoskeletal Remodeling, Mitochondrial Elongation and Oxidative Stress in Pancreatic Ductal Adenocarcinoma",
+ "title_ko": "KRAS G12D 억제제와 ROCK 억제제 병용 치료의 췌장암 세포골격 재형성 및 산화 스트레스 유도 효과",
+ "trial": null,
+ "type": "preprint"
+}

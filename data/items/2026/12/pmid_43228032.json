@@ -7,6 +7,8 @@
   "Peng J"
  ],
  "categories": [
+  "basic",
+  "treatment",
   "industry"
  ],
  "entities": [],
@@ -21,7 +23,11 @@
  ],
  "id": "pmid:43228032",
  "importance": 0.71,
- "key_points_ko": [],
+ "key_points_ko": [
+  "신경주위 침윤은 단일 현상이 아닌 광범위한 신경 미세환경 재구성의 한 결과입니다.",
+  "종양 세포와 신경, 슈반 세포, 면역세포 간의 양방향 신호 전달이 암 진행과 대사 및 면역 장애를 유발합니다.",
+  "무차별적 신경 절제보다 특정 암 촉진 신경 회로만 선택적으로 조절하는 치료 접근이 필요합니다."
+ ],
  "last_updated": "2026-12-24",
  "links": {
   "doi": "10.1016/j.canlet.2026.219057",
@@ -44,11 +50,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43228032/"
  },
- "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) is characterized by extensive neural remodeling, yet tumor-nerve interactions are often viewed primarily through the lens of perineural invasion. Emerging evidence suggests the nervous system is dynamically engaged throughout PDAC evolution, from premalignant lesions to advanced systemic disease.",
- "summary_source": "excerpt",
+ "summary_ko": "본 종설 논문은 췌관선암(PDAC)의 발생 및 진행 과정 전반에서 신경계가 일어나는 동적 변화를 조명합니다. 신경주위 침윤(PNI)을 단편적 결과로 보지 않고, 전암 단계부터 형성되는 종합적인 신경 미세환경 재구성 과정으로 해석합니다. 종양 세포, 신경원, 슈반 세포(Schwann cell), 면역세포 간의 상호작용은 통증, 대사 장애, 면역 조절 등 전신적 영향으로 이어집니다. 연구진은 무차별적인 신경 차단 대신 병기별 및 회로 선택적인 신경 조절 치료 전략이 필요함을 제시합니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "The Evolving Neural Niche in Pancreatic Ductal Adenocarcinoma: From Premalignant Remodeling to Systemic Consequences",
- "title_ko": null,
+ "title_ko": "췌관선암에서 진화하는 신경 미세환경: 전암 단계의 재구성부터 전신적 결과까지",
  "trial": null,
  "type": "paper"
 }

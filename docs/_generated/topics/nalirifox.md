@@ -52,7 +52,7 @@ search:
 | [전이성 췌장관선암 환자의 2차 치료로서 onvansertib과 나노리포조말 이리노테칸, 류코보린, 플루오로우라실 병용요법 임…](../trials/NCT04752696.md) | 2상 | 조기 종료 | - |
 | [진행성 췌장암 환자에서 NaliCap(리포조말 리리노테칸/카페시타빈) 대 NAPOLI(리포조말 이리노테칸/5-FU/LV) 비…](../trials/NCT04371224.md) | 2상 | 진행 중(모집 종료) | 2 |
 
-## 타임라인 (7)
+## 타임라인 (8)
 
 <a id="pmid-43102748"></a>
 #### [일본 PMDA의 항암제 승인 및 사용상의 주의사항 개정 현황: 췌장암에 대한 liposomal irinotecan 등](https://pubmed.ncbi.nlm.nih.gov/43102748/)
@@ -127,6 +127,21 @@ search:
 - 구체적인 임상 데이터나 생존율 수치는 원문에 명시되지 않았습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43228480/) · [DOI](https://doi.org/10.1016/j.esmoop.2026.108586) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43228480)</small>
+
+---
+<a id="pmid-43235353"></a>
+#### [진행성 췌장암에서 젬시타빈 및 냅-파클리탁셀 2주 간격 투여 요법: 체계적 문헌고찰](https://pubmed.ncbi.nlm.nih.gov/43235353/)
+<small>Biweekly gemcitabine and nab-paclitaxel in advanced pancreatic cancer: a systematic review</small>
+
+`논문` `메타분석` `신약·치료제` `치료 전반` `제약사·규제` · 2026-10-06 · PubMed · BMC Cancer · 중요도 0.85
+
+진행성 및 전이성 췌관선암(mPDAC) 환자를 대상으로 젬시타빈(gemcitabine)과 냅-파클리탁셀(nab-paclitaxel)을 2주 간격(28일 주기의 1일, 15일)으로 투여하는 요법의 효능과 안전성을 분석한 체계적 문헌고찰 연구입니다. 기존의 표준 투여 일정(28일 주기의 1일, 8일, 15일)은 누적 독성으로 인해 감량이나 치료 중단이 빈번하여, 내약성을 높이면서 효과를 유지하기 위한 대안으로 2주 간격 요법이 탐색되었습니다. 총 5건의 후향적 연구를 분석한 결과, 표준 용량의 2주 간격 요법은 기존 3상 임상시험 결과와 대등한 생존기간을 보였습니다. 또한 3등급 이상의 호중구감소증, 발열성 호중구감소증, 말초신경병증의 발생률이 감소하여 안전성 면에서도 우수한 내약성을 나타냈습니다.
+
+- 표준 용량의 2주 간격 GA 요법에서 중앙 전체 생존기간(OS)은 9.1~10개월, 중앙 무진행 생존기간(PFS)은 4.8~5.4개월로 표준 3주 투여 요법의 과거 데이터와 유사했습니다.
+- 표준 투여 일정 대비 3등급 이상의 호중구감소증, 발열성 호중구감소증, 말초신경병증의 발생 비율이 낮게 보고되었습니다.
+- 고령 환자 대상의 대규모 연구(1,303명)에서는 전신 상태 저하로 인해 중앙 전체 생존기간이 7.6개월로 나타났습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43235353/) · [DOI](https://doi.org/10.1186/s12885-026-17023-w) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43235353)</small>
 
 ---
 <a id="pmid-42827581"></a>

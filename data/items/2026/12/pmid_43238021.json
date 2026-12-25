@@ -1,0 +1,55 @@
+{
+ "abstract": "Response assessments after neoadjuvant chemotherapy may be discordant in pancreatic ductal adenocarcinoma. We evaluated their concordance and postoperative prognostic associations in a single-center retrospective cohort of 112 patients with borderline resectable or locally advanced disease who underwent chemotherapy followed by resection during 2016-2024. Radiological response was assessed using RECIST 1.1, biochemical response using CA19-9 dynamics, and major pathological response (MPR) using College of American Pathologists regression grades 0-1. Multivariable Cox models evaluated disease-free survival (DFS) and overall survival (OS) from surgery. MPR occurred in 14 patients (12.5%), and radiological partial response in 51 (45.5%); only 10 radiological responders achieved MPR (19.6%). MPR was associated with longer DFS (adjusted hazard ratio [HR], 0.211; 95% confidence interval [CI], 0.075-0.591) and OS (HR, 0.311; 95% CI, 0.120-0.807). A CA19-9 decline of ≥75% was also associated with longer DFS (HR, 0.545; 95% CI, 0.333-0.891) and OS (HR, 0.484; 95% CI, 0.288-0.812). Radiological response was not independently associated with either endpoint. Sensitivity analyses restricted to elevated baseline CA19-9 supported both biochemical associations and the MPR-DFS association; the MPR-OS confidence interval narrowly included unity. These assessments provide non-interchangeable information. Pathological response and CA19-9 decline may inform postoperative risk assessment, although external validation is needed.",
+ "authors": [
+  "Cao X",
+  "Wang C",
+  "Lei Y",
+  "Yi Y",
+  "Dai G"
+ ],
+ "categories": [
+  "treatment",
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-25",
+ "history": [
+  {
+   "date": "2026-12-25",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43238021",
+ "importance": 0.64,
+ "key_points_ko": [],
+ "last_updated": "2026-12-25",
+ "links": {
+  "doi": "10.3390/curroncol33120750",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43238021"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Curr Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43238021/"
+ },
+ "summary_ko": "Response assessments after neoadjuvant chemotherapy may be discordant in pancreatic ductal adenocarcinoma. We evaluated their concordance and postoperative prognostic associations in a single-center retrospective cohort of 112 patients with borderline resectable or locally advanced disease who underwent chemotherapy followed by resection during 2016-2024.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Discordance Between Radiological, Biochemical, and Pathological Response After Neoadjuvant Chemotherapy in Pancreatic Cancer and Their Prognostic Implications: A Retrospective Cohort Study",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

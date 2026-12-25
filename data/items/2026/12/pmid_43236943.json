@@ -1,0 +1,61 @@
+{
+ "abstract": "OBJECTIVE: This systematic review and meta-analysis evaluated the incidence and mortality of drug-induced interstitial lung disease (DI-ILD) in pancreatic cancer patients treated with folinic acid, fluorouracil, irinotecan and oxaliplatin (FOLFIRINOX) or gemcitabine nab-paclitaxel (Gem-Nab), with a particular focus on the preoperative setting.\nBACKGROUND: Pancreatic cancer is an aggressive malignancy with limited curative options. FOLFIRINOX and Gem-Nab are widely used in neoadjuvant, adjuvant, and palliative settings. DI-ILD is a potentially life-threatening complication that can delay or preclude further chemotherapy or surgery.\nMETHODS: A systematic search identified studies reporting DI-ILD incidence and/or mortality in patients receiving FOLFIRINOX or Gem-Nab. Meta-analyses estimated incidence rates, compared regimens, and assessed neoadjuvant use. Random or common-effects models were applied depending on heterogeneity, and publication bias was assessed by Egger's test.\nRESULTS: Thirty studies involving 9575 patients were included: 961 received FOLFIRINOX and 8614 received Gem-Nab. In 11 studies on FOLFIRINOX, DI-ILD incidence ranged from 0% to 3.22%; in 22 studies on Gem-Nab, it ranged from 0% to 26.66%. The estimated DI-ILD incidence was 1.06% [95% confidence interval (CI) = 0.35%-1.77%] for FOLFIRINOX and 2.74% (95% CI = 1.93%-3.55%) for Gem-Nab. Although the comparative analysis indicated a higher risk of DI-ILD with Gem-Nab (odds ratio: 2.136; 95% CI = 0.837-5.45; P = 0.1123), this result was not statistically significant. In the neoadjuvant setting, DI-ILD incidence for Gem-Nab was 1.47% (95% CI = 0.2%-2.74%).\nCONCLUSIONS: DI-ILD is a rare but potentially serious complication of chemotherapy in pancreatic cancer, with no significant difference observed between patients receiving Gem-Nab and FOLFIRINOX. Awareness of this condition and careful monitoring during chemotherapy are crucial for early detection and effective management.",
+ "authors": [
+  "Morandi A",
+  "Yoshino J",
+  "Scandavini C",
+  "Sotirova I",
+  "Franklin O",
+  "Valente R",
+  "Gkekas I",
+  "Öhlund D"
+ ],
+ "categories": [
+  "treatment",
+  "industry"
+ ],
+ "entities": [
+  "folfirinox",
+  "gem-nabp"
+ ],
+ "evidence": "meta",
+ "first_seen": "2026-12-25",
+ "history": [
+  {
+   "date": "2026-12-25",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43236943",
+ "importance": 0.81,
+ "key_points_ko": [],
+ "last_updated": "2026-12-25",
+ "links": {
+  "doi": "10.1097/AS9.0000000000000713",
+  "nct": [],
+  "pmcid": "PMC13899027",
+  "pmid": "43236943"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-10-19",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Ann Surg Open",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43236943/"
+ },
+ "summary_ko": "OBJECTIVE: This systematic review and meta-analysis evaluated the incidence and mortality of drug-induced interstitial lung disease (DI-ILD) in pancreatic cancer patients treated with folinic acid, fluorouracil, irinotecan and oxaliplatin (FOLFIRINOX) or gemcitabine nab-paclitaxel (Gem-Nab), with a particular focus on the preoperative setting. BACKGROUND: Pancreatic cancer is an aggressive malignancy with limited curative options.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Drug-induced Interstitial Lung Disease After Chemotherapy in Pancreatic Cancer: A Systematic Review and Meta-analysis",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

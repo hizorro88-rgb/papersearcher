@@ -19,11 +19,11 @@
  "id": "nct:NCT05057013",
  "importance": 0.77,
  "key_points_ko": [
-  "HER3 과다발현 또는 NRG1 유전자 융합 변이가 있는 진행성 췌장암 등 고형암 환자 25명을 대상으로 시행된 1/2a상 연구입니다.",
-  "HMBD-001 단독 투여 시의 안전성, 적정 용량, 약동학적 특성 및 항종양 효과를 평가했습니다.",
-  "안전성 문제가 아닌 개발 전략상의 사유로 병용 투여를 다루는 파트 B 임상시험은 등록이 중단되었습니다."
+  "임상시험의 목표 인원은 25명이며, 국내 기관은 참여하지 않았습니다.",
+  "HMBD-001은 HER3 단백질을 표적으로 하여 암세포의 성장을 멈추거나 파괴하는 단일클론항체입니다.",
+  "파트 B의 환자 모집은 안전성 문제가 아닌 전략적 결정으로 인해 환자 투여 전에 중단되었습니다."
  ],
- "last_updated": "2026-12-23",
+ "last_updated": "2026-12-25",
  "links": {
   "doi": null,
   "nct": [
@@ -46,7 +46,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT05057013"
  },
- "summary_ko": "이 임상시험은 HER3 과다발현 또는 NRG1 유전자 융합이 확인된 진행성·전이성 췌장암 등 고형암 환자를 대상으로 HMBD-001 단독 요법 및 병용 요법의 안전성과 적정 용량을 평가한 1/2a상 연구입니다. HMBD-001은 암세포 표면의 HER3 단백질을 표적으로 하여 암세포 성장 억제 및 사멸을 유도하는 단일클론항체(monoclonal antibody) 치료제입니다. 파트 A 용량 증량 단계를 통해 HMBD-001 단독 투여 시의 권장 용량과 약동학적 특성을 확인했습니다. 병용 요법을 평가하려 했던 파트 B는 안전성과 관련 없는 전략적 결정으로 환자 투여 전 조기 중단되었습니다.",
+ "summary_ko": "이 임상시험은 진행성 HER3 양성 고형암 환자를 대상으로 항-HER3 단일클론항체인 약물 HMBD-001의 안전성과 최적 용량을 평가했습니다. 단독 투여 및 다른 항암제와의 병용 투여 시의 부작용을 확인하고, 체내에서 약물이 어떻게 작용하는지 파악하는 것이 주요 목적이었습니다. 하지만 안전성과 무관한 전략적 결정으로 인해 파트 B의 환자 모집은 중단되었습니다. 본 시험은 1상 용량 증량 파트와 2상 확장 파트로 계획되었습니다.",
  "summary_source": "llm",
  "tags": [
   "Antibodies, monoclonal",
@@ -59,7 +59,7 @@
   "Prostatic neoplasms, castration-resistant"
  ],
  "title": "A Phase I/IIa Trial of HMBD-001 in Advanced HER3 Positive Solid Tumours",
- "title_ko": "HER3 양성 진행성 고형암 환자를 대상으로 한 HMBD-001의 1/2a상 임상시험",
+ "title_ko": "진행성 HER3 양성 고형암 환자를 대상으로 한 HMBD-001 제1/2a상 임상시험",
  "trial": {
   "conditions": [
    "Bladder Cancer",
@@ -78,7 +78,7 @@
    "Squamous Cell Cancer of the Head and Neck"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n- 만 16세 이상이며 조직학적으로 확인된 진행성 또는 전이성 고형암 환자 (췌장암, 방광암, 비소세포폐암, 위암 등 HER3 과다발현 암종 또는 NRG1 유전자 융합/HER 증폭 보유 환자)\n- 기존 표준 치료에 저항성/불응성이거나 적절한 표준 치료가 없는 환자\n- ECOG 수행능력 평가 점수 0점 또는 1점\n- 예상 수명이 12주 이상인 환자\n- 적절한 혈액학적 및 생화학적 장기 기능을 보유한 환자\n\n제외 기준:\n- 투여 시작 4주 이내 방사선 치료, 화학요법, 면역요법 또는 타 임상시험용 의약품을 투여받은 환자\n- 증상이 있는 뇌전이 또는 연수막 전이가 있는 환자\n- 울혈성 심부전, NYHA 2단계 이상의 심장 질환, 유의한 심근허혈 또는 부정맥 등 심혈관 질환 환자\n- 활동성 B형 간염, C형 간염, HIV 감염 또는 활동성 자가면역 질환이 있는 환자\n- 투여 시작 7일 이내 프레드니솔론 기준 하루 10mg 초과의 고용량 코르티코스테로이드를 투여받은 환자",
+  "eligibility_ko": "선정 기준:\n- 서면 동의서를 작성하고 임상시험 절차에 협조할 수 있는 환자.\n- 파트 A(단독요법 용량 증량): 기존 치료에 저항성 또는 불응성이거나 표준 치료가 없는 진행성 또는 전이성 고형암 환자(췌장암 포함) 또는 HER3 과발현 및 NRG1 유전자 융합이 확인된 환자.\n- 기대 여명이 최소 12주 이상인 환자.\n- 동부항암협력연구그룹(ECOG) 수행능력 상태가 0 또는 1인 환자.\n- 파트 A의 경우 동의 시점 연령이 만 16세 이상인 환자.\n\n제외 기준:\n- 첫 투여 전 4주 이내에 방사선 치료(완화 목적 제외), 항암화학요법, 내분비요법, 면역요법 또는 임상시험용 의약품을 투여받은 환자.\n- 이전 치료로 인한 독성이 NCI CTCAE 1등급을 초과하여 지속되는 환자.\n- 증상이 있는 뇌전이 또는 연수막 전이가 있는 환자.\n- 임신부, 수유부 또는 가임기 여성의 파트너인 남성 환자.\n- 활동성 조절되지 않는 감염 등 비악성 전신 질환으로 인해 의료적 위험이 큰 환자.",
   "eligibility_text": "Inclusion criteria:\n\n1. Written (signed and dated) informed consent and be capable of co-operating with HMBD-001 administration and follow-up.\n2. Part A: Monotherapy Dose Escalation\n\n   Histologically confirmed advanced or metastatic solid tumours resistant or refractory to conventional treatment, or for which no conventional therapy exists or is not considered appropriate by the Investigator or is declined by the participant.\n\n   Participants with tumour types known to overexpress HER3 including:\n   * Bladder cancer\n   * Triple negative breast cancer\n   * Castration resistant prostate cancer\n   * Cervical cancer\n   * RAS wild type colorectal cancer\n   * Endometrial cancer\n   * Gastric cancer\n   * Hepatocellular carcinoma (HCC)\n   * Melanoma\n   * Non-small cell lung cancer (NSCLC)\n   * Oesophageal cancer\n   * Ovarian cancer\n   * Pancreatic cancer\n   * Squamous cell cancers of the head and neck\n\n   Participants with a confirmed existing NRG1 fusion rearrangement or HER amplification will also be considered eligible.\n\n   Part B Arm 1: HMBD-001 and Enzalutamide Combination\n   * Histologically confirmed metastatic castration-resistant prostate adenocarcinoma without neuroendocrine differentiation or small-cell features.\n   * Serum testosterone concentration ≤50 ng/dL sustained by medical or surgical castration.\n   * Participants must have progressive disease prior to study enrolment.\n   * PSA at screening \\>1 ng/mL.\n   * Confirmed high HER3 expression.\n   * Absence of PTEN loss.\n   * Participants with confirmed existing NRG1 fusion rearrangement will also be considered eligible.\n3. Life expectancy of at least 12 weeks.\n4. Eastern Cooperative Oncology Group performance status of 0 or 1.\n5. Haematological and biochemical indices within the protocol specified ranges.\n6. Participants with advanced prostate cancer must have castrate levels of testosterone and have received a next generation hormonal agent (at least one of abiraterone, enzalutamide, apalutamide or darolutamide).\n7. Part A: Aged 16 years or over at the time consent is given.\n8. Part B Arm 1: Aged 18 years or over at the time consent is given.\n\nExclusion criteria\n\n1. Radiotherapy (except for palliative reasons), chemotherapy, endocrine therapy (with the exception of life-long hormone suppression such as luteinising hormone-releasing hormone agents in prostate cancer and patients that are being re-screened for the trial who are continuing to receive enzalutamide, having previously responded to enzalutamide during Cycle 0), immunotherapy or investigational medicinal products (IMPs) during the previous 4 weeks before first dose of IMP.\n2. Participants with ongoing toxic manifestations of previous treatments greater than NCI CTCAE Grade 1. Exceptions apply.\n3. Participants with symptomatic brain or leptomeningeal metastases should be excluded. Exceptions apply.\n4. Women of child-bearing potential (or are already pregnant or lactating). Exceptions apply.\n5. Male participants with partners of child-bearing potential. Exceptions apply.\n6. Major surgery from which the participant has not yet recovered.\n7. At high medical risk because of non-malignant systemic disease including active uncontrolled infection.\n8. Known to be serologically positive for hepatitis B, hepatitis C or human immunodeficiency virus infection. Participants with previous hepatitis C exposure but no current infection are eligible to participate.\n9. Known or suspected hypersensitivity reaction to previous biological therapy that in the opinion of the Investigator is a contraindication for their participation in this study.\n10. Concurrent congestive heart failure, prior history of ≥ Class II cardiac disease (New York Heart Association), clinically significant cardiac ischaemia or clinically significant cardiac arrhythmia. Participants with significant cardiovascular disease as defined in the protocol are excluded.\n11. Active autoimmune disease. Exceptions apply.\n12. Participants receiving doses of prednisolone \\>10 mg daily (or equipotent doses of other corticosteroids) within 7 days prior to the first dose of study drug are not eligible unless administered as pre-medication.\n13. Participants having received a live vaccination within 4 weeks prior to first dose of HMBD-001.\n14. Is a participant or plans to participate in another interventional clinical trial, whilst taking part in this Phase 1/2a trial of HMBD-001. Participation in an observational trial or interventional clinical trial which does not involve administration of an IMP and which would not place an unacceptable burden on the participant in the opinion of the Investigator and Medical Advisor would be acceptable.\n15. Any other condition which in the Investigator's opinion would not make the participant a good candidate for the clinical trial.\n16. Current or prior malignancy which could affect safety or efficacy assessment of the IMP or compliance with the protocol or interpretation of results. Participants with curatively-treated non-melanoma skin cancer, non-muscle-invasive bladder cancer, or carcinomas-in-situ are generally eligible.\n\n    Part B Arm 1: HMBD-001 and Enzalutamide Combination:\n17. Participants receiving warfarin or coumarin-like anti-coagulants.\n18. History of seizures or other risk factors for the development of seizures e.g. prior history of stroke, brain injury, brain metastases, leptomeningeal disease.\n19. Participants with hypersensitivity to enzalutamide or any of the excipients.\n20. Participants who have received prior enzalutamide or other next generation hormonal agent that has been stopped due to toxicities or intolerance or required a dose reduction during administration due to toxicity or intolerance.",
   "enrollment": 25,
   "has_results": false,
@@ -94,22 +94,23 @@
   "match": {
    "biomarkers_excluded": [],
    "biomarkers_required": [
-    "NRG1",
     "other"
    ],
    "ecog_max": 1,
    "key_exclusions_ko": [
     "증상이 있는 뇌전이 또는 연수막 전이",
-    "첫 투여 전 4주 이내 항암제, 방사선치료 또는 타 임상시험약 투여",
-    "NYHA Class II 이상의 심부전 등 유의한 심장 질환",
-    "활동성 B형/C형 간염 또는 HIV 감염",
-    "첫 투여 전 7일 이내 하루 10mg 초과 고용량 스테로이드 복용"
+    "활동성 조절되지 않는 감염",
+    "임신 또는 수유 중인 여성",
+    "이전 치료로 인한 회복되지 않은 독성"
    ],
    "max_prior_lines": null,
    "measurable_required": null,
    "min_prior_lines": 1,
-   "notes_ko": "기존 치료에 반응하지 않거나 표준 치료가 없는 HER3 과다발현 또는 NRG1 융합 변이 진행성·전이성 췌장암 환자",
-   "prior_excluded": [],
+   "notes_ko": "HER3 과발현 또는 NRG1 유전자 융합이 있는 진행성 고형암 환자",
+   "prior_excluded": [
+    "immunotherapy",
+    "radiotherapy"
+   ],
    "prior_required": [],
    "setting": [
     "metastatic",

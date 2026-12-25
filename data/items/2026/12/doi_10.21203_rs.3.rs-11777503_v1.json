@@ -7,10 +7,12 @@
   "Li Y."
  ],
  "categories": [
+  "drug",
+  "basic",
   "treatment"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "preclinical",
  "first_seen": "2026-12-23",
  "history": [
   {
@@ -20,8 +22,12 @@
   }
  ],
  "id": "doi:10.21203/rs.3.rs-11777503/v1",
- "importance": 0.57,
- "key_points_ko": [],
+ "importance": 0.5,
+ "key_points_ko": [
+  "131I-Caerin 1.1의 방사성 표지 효율은 94.682%를 기록했습니다.",
+  "지질-물 분배 계수는 0.199 ± 0.056으로 친지질성 특성을 나타냈습니다.",
+  "PANC-1 췌장암 세포주 동물 모델 주사 24시간 후 종양 특이적 축적이 관찰되었습니다."
+ ],
  "last_updated": "2026-12-23",
  "links": {
   "doi": "10.21203/rs.3.rs-11777503/v1",
@@ -43,11 +49,11 @@
   "name": "Europe PMC (preprint)",
   "url": "https://europepmc.org/article/PPR/PPR1399514"
  },
- "summary_ko": "<title>Abstract</title>  <p>  Purpose  This study aimed to investigate a molecular probe,  <sup>131</sup>  I-Caerin 1.1,  <italic>in-vivo</italic>  tumor-targeting properties in pancreatic cancer. Methods  The peptide Caerin 1.1 was radiolabeled with  <sup>131</sup>  I using the chloramine-T method, and optimal labeling conditions were determined.",
- "summary_source": "excerpt",
+ "summary_ko": "이 연구는 췌장암 모델에서 분자 표적 탐침인 131I-Caerin 1.1의 종양 표적 능력 및 특성을 평가한 전임상 연구입니다. 연구진은 펩타이드 Caerin 1.1을 방사성 동위원소 131I로 표지한 후 생체 외 안정성과 친지질성을 측정했습니다. PANC-1 췌장암 세포주 기반의 이식건(xenograft) 동물 모델에서 탐침을 주사한 결과, 주사 24시간 후 종양 조직에 선택적으로 축적되는 것이 확인되었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Preliminary Evaluation of 131I-Caerin 1.1 in Pancreatic Cancer Tumor Models",
- "title_ko": null,
+ "title_ko": "췌장암 종양 모델에서 131I-Caerin 1.1 분자 표적 탐침의 예비 평가",
  "trial": null,
  "type": "preprint"
 }

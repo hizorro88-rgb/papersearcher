@@ -1,0 +1,61 @@
+{
+ "abstract": "BACKGROUND: Claudin 18.2 (CLDN18.2) is an established therapeutic target in gastric cancer/gastroesophageal junction (GC/GEJ) adenocarcinoma and pancreatic cancer (PC). We evaluated the safety and preliminary efficacy of IMC002, a CLDN18.2-targeted chimeric antigen receptor T cell therapy.\nMETHODS: This open-label, multicenter, phase 1/2a trial (NCT05946226) enrolled adults with previously treated, unresectable locally advanced or metastatic CLDN18.2-positive GC/GEJ or PC at eight hospitals in China. Following lymphodepletion, patients received one intravenous infusion of IMC002 (1.0 × 108, 2.5 × 108, or 5.0 × 108 cells). The primary outcome was dose-limiting toxicity within 28 days. Secondary outcomes included safety, antitumor activity, and cellular kinetics.\nFINDINGS: By December 31, 2025, 29 patients received IMC002 (18 with GC/GEJ; 11 with PC). The median follow-up was 7.1 months. No dose-limiting toxicities, grade ≥3 cytokine release syndrome, immune effector cell-associated neurotoxicity syndrome, or treatment-related deaths occurred. Grade ≥3 treatment-related adverse events were predominantly hematological. The objective response rate was 48.3% (95% confidence interval [CI], 29.4-67.5), and the disease control rate was 93.1% (77.2-99.2). Median progression-free survival was 4.3 months (95% CI, 3.9-5.8), and median overall survival was 10.3 months (6.6-not estimable). Among patients with GC/GEJ (n = 18), the objective response rate was 66.7% (95% CI, 41.0-86.7). The recommended phase 2 dose was 2.5 × 108 cells.\nCONCLUSIONS: In this non-randomized phase 1/2a study, IMC002 showed manageable safety and encouraging preliminary efficacy, particularly in CLDN18.2-positive GC/GEJ, warranting further investigation.\nFUNDING: This study was sponsored by Shenzhen Immunofoco Biotechnology Co., Ltd. This trial was funded by the Noncommunicable Chronic Diseases-National Science and Technology Major Project (no. 2024ZD0520600).",
+ "authors": [
+  "Li C",
+  "Gou H",
+  "Fang W",
+  "Yang J",
+  "Li J",
+  "Luo T",
+  "Fan Z",
+  "Cheng Z"
+ ],
+ "categories": [
+  "drug",
+  "trial",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "phase1",
+ "first_seen": "2026-12-25",
+ "history": [
+  {
+   "date": "2026-12-25",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43233967",
+ "importance": 0.71,
+ "key_points_ko": [],
+ "last_updated": "2026-12-25",
+ "links": {
+  "doi": "10.1016/j.medj.2026.101391",
+  "nct": [
+   "NCT05946226"
+  ],
+  "pmcid": null,
+  "pmid": "43233967"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-23",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Med",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43233967/"
+ },
+ "summary_ko": "BACKGROUND: Claudin 18.2 (CLDN18.2) is an established therapeutic target in gastric cancer/gastroesophageal junction (GC/GEJ) adenocarcinoma and pancreatic cancer (PC). We evaluated the safety and preliminary efficacy of IMC002, a CLDN18.2-targeted chimeric antigen receptor T cell therapy.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Phase 1/2a trial of IMC002, VHH-based anti-CLDN18.2 CAR-T in advanced gastric/gastroesophageal junction adenocarcinoma and pancreatic cancers",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

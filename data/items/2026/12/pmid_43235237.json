@@ -1,0 +1,58 @@
+{
+ "abstract": "BACKGROUND: We investigated the clinical outcomes of stereotactic body proton beam therapy (SBPT) for pancreatic ductal adenocarcinoma (PDAC) and evaluated whether early changes in the skeletal muscle index (SMI) and CA19-9 provide additional prognostic information beyond baseline status.\nMETHODS: We retrospectively reviewed 147 patients with histologically confirmed PDAC treated with SBPT (biologically effective dose ≥ 100 GyE delivered in five fractions) between 2017 and 2024. SMI was measured at the L3 vertebral level on serial CT scans taken before and 1 month after SBPT. Low skeletal muscle mass was defined as SMI < 42.2 cm2/m2 in men and < 33.9 cm2/m2 in women. Muscle loss was quantified as ΔSMI (%), with a decrease of ≥ 5.3% at 1 month categorized as high ΔSMI based on a data-derived, exploratory threshold.\nRESULTS: With a median follow-up of 34.5 months (95% CI, 28.6-57.7), the 2-year overall survival (OS), progression-free survival (PFS), and freedom from local progression rates were 44.5%, 25.9% and 72.2%, respectively. In multivariable analysis, high ΔSMI (≥ 5.3%) was independently associated with both inferior PFS (HR 2.12, 95% CI 1.12-3.99, p = 0.021) and OS (HR 2.56, 95% CI 1.33-4.91, p = 0.005). High post-SBPT CA19-9 levels (≥ 200 U/mL) were also independently associated with poorer PFS (HR 3.05, 95% CI 1.46-6.38, p = 0.003) and OS (HR 4.52, 95% CI 2.04-9.99, p < 0.001). A combined model incorporating ΔSMI and post-SBPT CA19-9 stratified patients into three distinct prognostic groups (p < 0.001). However, the statistical significance of ΔSMI was attenuated after correction for multiple cutoff testing.\nCONCLUSIONS: Early changes in SMI and post-SBPT CA19-9 may provide group-level prognostic information after SBPT in patients with PDAC. However, ΔSMI should be regarded as an exploratory marker, and the proposed data-derived ΔSMI and CA19-9 thresholds require external validation before clinical application.",
+ "authors": [
+  "Shin H",
+  "Yu JI",
+  "Park HC",
+  "Lee JH",
+  "Park JO",
+  "Hong JY",
+  "Kwon M",
+  "Shin JE"
+ ],
+ "categories": [
+  "treatment",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-25",
+ "history": [
+  {
+   "date": "2026-12-25",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43235237",
+ "importance": 0.7,
+ "key_points_ko": [],
+ "last_updated": "2026-12-25",
+ "links": {
+  "doi": "10.1002/jcsm.70468",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43235237"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Cachexia Sarcopenia Muscle",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43235237/"
+ },
+ "summary_ko": "BACKGROUND: We investigated the clinical outcomes of stereotactic body proton beam therapy (SBPT) for pancreatic ductal adenocarcinoma (PDAC) and evaluated whether early changes in the skeletal muscle index (SMI) and CA19-9 provide additional prognostic information beyond baseline status. METHODS: We retrospectively reviewed 147 patients with histologically confirmed PDAC treated with SBPT (biologically effective dose ≥ 100 GyE delivered in five fractions) between 2017 and 2024.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Prognostic Impact of Early Skeletal Muscle Loss and CA19-9 Levels After Proton Beam Therapy for Pancreatic Cancer",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

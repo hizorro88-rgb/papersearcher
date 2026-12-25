@@ -1,0 +1,61 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) has a poor prognosis and is often diagnosed once the disease has advanced to major blood vessels or formed distant metastases. Neoadjuvant chemo(radio)therapy has enabled the conversion of some tumors that invade vascular structures and were previously regarded as inoperable into ones that are eligible for curative-intent surgery. To achieve radical resection, a pancreatectomy is combined with the resection and reconstruction of the affected vascular segment. Portal vein reconstruction (PVR) is relatively common and has been demonstrated to be both safe and effective when carried out in high-volume pancreatic centers. However, uncertainty remains regarding the most suitable reconstruction method, the type of graft or conduit to use in the interposition technique, whether splenic vein sparing is necessary, and the role of anticoagulation in PVR patency. Arterial reconstruction (AR) is technically more demanding, and its wider adoption has been hindered by historically high mortality rates. Nevertheless, there have been some encouraging reports in recent years of improved perioperative outcomes and long-term survival. Furthermore, arterial divestment (AD) can be employed to avoid AR when there is no complete tumor invasion through the arterial layers. Meticulous preoperative planning is crucial when selecting a restricted proportion of patients who could benefit from AR or AD. This review summarizes the current literature on the surgical treatment of PDAC involving major vascular structures, highlighting areas of uncertainty and future perspectives. The importance of multidisciplinary collaboration and long-term oncological and vascular outcomes is emphasized.",
+ "authors": [
+  "Aro E",
+  "Novotny R",
+  "Seppänen H",
+  "Ghadimi M",
+  "Min SK"
+ ],
+ "categories": [
+  "surgery",
+  "treatment",
+  "industry"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-25",
+ "history": [
+  {
+   "date": "2026-12-25",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43238007",
+ "importance": 0.68,
+ "key_points_ko": [
+  "선행항암요법을 통해 주요 혈관을 침범하여 수술이 불가능했던 종양의 일부를 절제 가능한 상태로 전환할 수 있습니다.",
+  "문맥 재건(PVR)은 숙련된 대형 센터에서 안전하고 효과적임이 입증되었으나 세부 재건 기법에 대한 연구가 더 필요합니다.",
+  "동맥 재건(AR)은 고난도 수술이지만 최근 생존율 개선이 보고되고 있으며, 침범 정도에 따라 동맥 박리(AD)로 재건을 대체할 수 있습니다."
+ ],
+ "last_updated": "2026-12-25",
+ "links": {
+  "doi": "10.3390/curroncol33120734",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43238007"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-11-26",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Curr Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43238007/"
+ },
+ "summary_ko": "주요 혈관을 침범한 췌관선암(PDAC) 환자에서 선행항암(방사선)요법의 발전으로 과거에는 불가능했던 근치적 절제 수술이 가능해지고 있습니다. 완전한 절제를 위해 췌장 절제와 함께 침범된 혈관 분절을 절제하고 재건하는 수술이 시행됩니다. 문맥 재건(PVR)은 전문 센터에서 비교적 안전하게 시행되고 있으나, 최적의 재건 방식이나 항응고제 사용 등에는 여전히 논의가 진행 중입니다. 동맥 재건(AR)은 기술적으로 난도가 높으나 최근 수술 결과와 장기 생존율이 개선되고 있으며, 완전 침범이 아닌 경우 동맥 박리(AD)를 적용할 수 있습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Advances in Pancreatic Surgery Through Vessel Reconstruction-A Narrative Review",
+ "title_ko": "혈관 재건을 통한 췌장 수술의 발전: 서술적 종설",
+ "trial": null,
+ "type": "paper"
+}

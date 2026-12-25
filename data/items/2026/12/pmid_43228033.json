@@ -25,8 +25,12 @@
  ],
  "id": "pmid:43228033",
  "importance": 0.59,
- "key_points_ko": [],
- "last_updated": "2026-12-24",
+ "key_points_ko": [
+  "HER2 음성 및 CLDN18.2 고발현 위암 1차 치료에서 zolbetuximab 병용요법은 전체 생존기간(OS)을 개선했습니다(위험비 0.77).",
+  "췌관선암(PDAC) 환자를 대상으로 시행된 GLEAM 임상시험은 음성 결과를 나타내어 항체 의존성 세포 독성 치료만으로는 한계가 있음을 보여주었습니다.",
+  "sonesitatug vedotin, arcotatug tavatecan 등 ADC 약물과 CAR-T 세포 치료제(satri-cel) 등 새로운 기술을 적용한 치료법의 임상 결과가 보고되고 있습니다."
+ ],
+ "last_updated": "2026-12-25",
  "links": {
   "doi": "10.1016/j.canlet.2026.219056",
   "nct": [],
@@ -48,11 +52,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43228033/"
  },
- "summary_ko": "Claudin 18.2 (CLDN18.2) is a gastric-lineage tight-junction isoform whose extracellular loops become accessible to therapeutic antibodies when malignant transformation disrupts epithelial polarity. Since the 2024 approval of zolbetuximab, the field has expanded from one naked antibody to Fc-enhanced antibodies, antibody-drug conjugates (ADCs), T-cell and innate-immune engagers, and CAR-T cells, each evaluated at trial-specific antigen thresholds.",
- "summary_source": "excerpt",
+ "summary_ko": "본 논문은 소화기 암에서 클라우딘 18.2(CLDN18.2)를 표적으로 하는 치료법의 임상적 근거와 최신 연구 동향을 종합한 종설 논문입니다. 위암 및 위식도접합부암 1차 치료에서 zolbetuximab(졸베투시맙)의 생존 개선 효과가 확인되었으나, 췌장암 환자를 대상으로 한 GLEAM 임상시험은 음성(실패) 결과를 보였습니다. 최근 항체-약물 접합체(ADC) 및 CAR-T 세포 치료제 등 다양한 형태의 표적 치료제가 개발되고 있습니다. 연구자들은 췌장암 및 담도암 대상의 전용 임상 개발과 진단법 표준화가 필요하다고 강조합니다.",
+ "summary_source": "llm",
  "tags": [],
- "title": "Targeting CLDN18.2 in Gastrointestinal Malignancies: Clinical Evidence, Therapeutic Modalities, and Future Directions",
- "title_ko": null,
+ "title": "Targeting CLDN18.2 in gastrointestinal malignancies: Clinical evidence, therapeutic modalities, and future directions",
+ "title_ko": "소화기 암에서 CLDN18.2 표적 치료: 임상적 근거, 치료법 및 향후 방향",
  "trial": null,
  "type": "paper"
 }

@@ -1,0 +1,57 @@
+{
+ "abstract": "BackgroundThe Wumei Pill (WMP), a traditional Chinese medicine formula, has demonstrated potential in enhancing radiotherapy sensitivity for pancreatic cancer (PC). This study aimed to experimentally validate this radiosensitizing effect and delineate its underlying molecular mechanisms through basic investigations.MethodsAn integrated systems biology approach, incorporating network pharmacology, bioinformatics, and transcriptome sequencing analysis, was employed to identify putative targets of WMP and its associated pathways in PC radioresistance. The hypothesized mechanisms were subsequently corroborated through a series of in vitro and in vivo functional experiments.ResultsPronounced reprogramming of lipid metabolism was identified as a characteristic feature of radioresistant PC. Glutathione S-transferase P1 (GSTP1) and 5-lipoxygenase (ALOX5), hub genes within the lipid metabolism network of PC, were established as critical targets of WMP. We demonstrated that PC acquires radioresistance by upregulating GSTP1, which in turn inhibits ALOX5-mediated lipid peroxidation and ferroptosis. WMP was found to reverse this radioresistance by targeting the GSTP1/ALOX5 axis, thereby reactivating lipid peroxidation and ferroptosis. This mechanism was confirmed through quantitative assessment of key ferroptosis-related biochemical markers.ConclusionOur findings reveal a novel mechanism whereby GSTP1 confers radioresistance and demonstrate that WMP sensitizes PC to radiotherapy by targeting GSTP1 and activating the ALOX5-ferroptosis axis. This study provides a compelling mechanistic foundation for the clinical application of WMP as a novel radiosensitizer in the treatment of PC.",
+ "authors": [
+  "Song Z",
+  "Liu X",
+  "Zang Q",
+  "Sun Z",
+  "Liu C",
+  "Fu Z",
+  "Kang X",
+  "Wang Y"
+ ],
+ "categories": [
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-25",
+ "history": [
+  {
+   "date": "2026-12-25",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43239924",
+ "importance": 0.62,
+ "key_points_ko": [],
+ "last_updated": "2026-12-25",
+ "links": {
+  "doi": "10.1177/15347354261520708",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43239924"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-24",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Integr Cancer Ther",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43239924/"
+ },
+ "summary_ko": "BackgroundThe Wumei Pill (WMP), a traditional Chinese medicine formula, has demonstrated potential in enhancing radiotherapy sensitivity for pancreatic cancer (PC). This study aimed to experimentally validate this radiosensitizing effect and delineate its underlying molecular mechanisms through basic investigations.MethodsAn integrated systems biology approach, incorporating network pharmacology, bioinformatics, and transcriptome sequencing analysis, was employed to identify putative targets of …",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Unveiling the Radiosensitizing Effect and Mechanism of Wumei Pill on Pancreatic Cancer via Ferroptosis Activation Using Systems Biology",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

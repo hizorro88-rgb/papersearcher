@@ -39,7 +39,7 @@ search:
 | [췌장암 항암화학요법 환자의 심리적 고통 완화를 위한 자오류주 오행 음악 치료 임상시험](../trials/NCT07796906.md) | 해당 없음 | 모집 중 | - |
 | [진행성 췌장암 환자를 대상으로 하는 GKL-006 주사제에 대한 연구](../trials/NCT07777211.md) | 1상/2상 | 모집 중 | - |
 | [췌담도암 성인 환자를 대상으로 telisotuzumab adizutecan 병용 투여의 이상반응 및 질병 활성도 변화를 평가…](../trials/NCT07769502.md) | 2상 | 모집 중 | - |
-| [수술 가능 및 경계성 수술 가능 췌관선암 환자를 위한 SMAD4 유전자 맞춤형 수술 전 선행치료(SMART-PANC 임상시험)](../trials/NCT07748611.md) | 2상 | 모집 중 | - |
+| [수술 가능 및 경계성 수술 가능 췌장암 환자에서 SMAD4 유전자형 맞춤형 선행치료를 평가하는 SMART-PANC 2상 임상…](../trials/NCT07748611.md) | 2상 | 모집 중 | - |
 | [경계성 절제 가능 췌장암 환자의 수술 전 치료 반응 평가를 위한 동적 조영증강 자기공명영상(DCE-MRI) 연구](../trials/NCT07705919.md) | 1상/2상 | 모집 중 | - |
 | [새로 진단된 전이성 췌장암 환자에서 표준 항암화학요법과 병용한 VCN-01의 빈번한 투여 요법 연구](../trials/NCT07701486.md) | 1상/2상 | 모집 중 | - |
 | [MTAP 결손 진행성 고형암 환자에서 HSK41959와 표준 치료 병용 1상 임상시험](../trials/NCT07699757.md) | 1상 | 모집 예정 | - |
@@ -142,8 +142,17 @@ search:
 | [진행성 췌장관선암 환자를 위한 Gemcitabine, Nab-paclitaxel, PEGPH20 및 Rivaroxaban 병…](../trials/NCT02921022.md) | 해당 없음 | 진행 중(모집 종료) | - |
 | [수술 불가 췌장암 환자에서 젬시타빈, 냅-파클리탁셀, 메트포르민 및 표준화된 식이 보충제 병용 요법의 1상 임상시험](../trials/NCT02336087.md) | 1상 | 진행 중(모집 종료) | - |
 
-## 타임라인 (46)
+## 타임라인 (50)
 
+<a id="pmid-43233992"></a>
+#### [Organoid drug sensitivity-guided adjuvant chemotherapy versus physicians' choice adjuvant chemotherapy for pancreatic cancer (ORACLE): a single-centre, open-label, phase 2, randomised controlled trial](https://pubmed.ncbi.nlm.nih.gov/43233992/)
+`논문` `2상` `치료 전반` `임상시험` `수술` `진단·조기발견` · 2026-12-23 · PubMed · Lancet Oncol · 중요도 0.89
+
+BACKGROUND: Adjuvant chemotherapy improves prognosis in resected pancreatic cancer, yet substantial interpatient heterogeneity in treatment response remains a crucial challenge. Patient-derived organoids have emerged as a promising functional platform for predicting chemotherapy sensitivity, but their clinical utility lacks validation from prospective randomised controlled trials.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43233992/) · [DOI](https://doi.org/10.1016/S1470-2045(26)00558-9) · [NCT04931394](https://clinicaltrials.gov/study/NCT04931394) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43233992)</small>
+
+---
 <a id="pmid-43226162"></a>
 #### [췌장암 환자의 젬시타빈+나브-팍리탁셀 치료 중 팔로노세트론 기반 덱사메타손 감량 구토방지요법과 혈당 조절: 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43226162/)
 <small>Palonosetron-based dexamethasone-sparing antiemesis and glycemic control during gemcitabine plus nab-paclitaxel for pancreatic cancer: A retrospective cohort study</small>
@@ -233,6 +242,21 @@ search:
 - 항암 치료 압력에 따른 클론 확장, 공간적 종양 이질성, 검사 방식의 차이 등으로 인해 현미부수체 상태가 변화할 수 있습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43222479/) · [DOI](https://doi.org/10.46883/2026.25921251) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43222479)</small>
+
+---
+<a id="pmid-43239371"></a>
+#### [클라우딘 18.2 양성 전이성 췌장선암 환자에서 1차 zolbetuximab(졸베투시맙) 및 gemcitabine(젬시타빈)·nab-paclitaxel(나브-팍리탁셀) 병용 투여를 통한 장기 생존 증례](https://pubmed.ncbi.nlm.nih.gov/43239371/)
+<small>Long-Term Survival in Claudin 18.2-Positive Metastatic Pancreatic Adenocarcinoma Treated with First-Line Zolbetuximab Plus Gemcitabine and Nab-Paclitaxel: A Case Report and Literature Review</small>
+
+`논문` `증례` `신약·치료제` `치료 전반` `진단·조기발견` · 2026-12-13 · PubMed · Reports (MDPI) · 중요도 0.59
+
+클라우딘 18.2(CLDN18.2) 양성 전이성 췌장선암 환자에게 1차 치료로 zolbetuximab(졸베투시맙) 및 gemcitabine(젬시타빈)과 nab-paclitaxel(나브-팍리탁셀) 병용 요법을 시행한 증례입니다. 69세 여성 환자는 약 49개월 동안 질병 조절 상태를 지속적으로 유지했습니다. 임상시험 치료 중단 이후 다른 화학요법을 이어가며 증상 발현 후 81개월 시점까지 생존함이 확인되었습니다.
+
+- CLDN18.2 양성 전이성 췌장암 환자에서 1차 졸베투시맙 병용 치료를 통해 약 49개월간 질병 조절 상태가 유지되었습니다.
+- 약물 유발 간 손상 등으로 임상시험을 중단할 당시 양전자 방출 단층촬영(PET)에서 췌장 및 폐 병변의 대사 활성이 관찰되지 않는 뛰어난 반응을 보였습니다.
+- 증상 발생 후 81개월이 지난 마지막 추적 조사 시점까지 환자가 생존해 있는 장기 생존 사례입니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43239371/) · [DOI](https://doi.org/10.3390/reports9040427) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43239371)</small>
 
 ---
 <a id="pmid-43152637"></a>
@@ -587,6 +611,15 @@ search:
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/42922112/) · [DOI](https://doi.org/10.1002/ijc.70801) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42922112)</small>
 
 ---
+<a id="pmid-43236943"></a>
+#### [Drug-induced Interstitial Lung Disease After Chemotherapy in Pancreatic Cancer: A Systematic Review and Meta-analysis](https://pubmed.ncbi.nlm.nih.gov/43236943/)
+`논문` `메타분석` `치료 전반` `제약사·규제` · 2026-10-19 · PubMed · Ann Surg Open · 중요도 0.81
+
+OBJECTIVE: This systematic review and meta-analysis evaluated the incidence and mortality of drug-induced interstitial lung disease (DI-ILD) in pancreatic cancer patients treated with folinic acid, fluorouracil, irinotecan and oxaliplatin (FOLFIRINOX) or gemcitabine nab-paclitaxel (Gem-Nab), with a particular focus on the preoperative setting. BACKGROUND: Pancreatic cancer is an aggressive malignancy with limited curative options.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43236943/) · [DOI](https://doi.org/10.1097/AS9.0000000000000713) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13899027/) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43236943)</small>
+
+---
 <a id="pmid-42886001"></a>
 #### [전이성 췌장암 1차 치료로서 serplulimab, 화학요법, 방사선치료 병용 요법에 대한 다기관 단일군 2상 임상시험](https://pubmed.ncbi.nlm.nih.gov/42886001/)
 <small>Radiotherapy combined with serplulimab, and chemotherapy as first-line treatment for metastatic pancreatic adenocarcinoma: a multicenter, single-arm, phase II trial</small>
@@ -722,6 +755,21 @@ search:
 - 구체적인 임상 데이터나 생존율 수치는 원문에 명시되지 않았습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43228480/) · [DOI](https://doi.org/10.1016/j.esmoop.2026.108586) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43228480)</small>
+
+---
+<a id="pmid-43235353"></a>
+#### [진행성 췌장암에서 젬시타빈 및 냅-파클리탁셀 2주 간격 투여 요법: 체계적 문헌고찰](https://pubmed.ncbi.nlm.nih.gov/43235353/)
+<small>Biweekly gemcitabine and nab-paclitaxel in advanced pancreatic cancer: a systematic review</small>
+
+`논문` `메타분석` `신약·치료제` `치료 전반` `제약사·규제` · 2026-10-06 · PubMed · BMC Cancer · 중요도 0.85
+
+진행성 및 전이성 췌관선암(mPDAC) 환자를 대상으로 젬시타빈(gemcitabine)과 냅-파클리탁셀(nab-paclitaxel)을 2주 간격(28일 주기의 1일, 15일)으로 투여하는 요법의 효능과 안전성을 분석한 체계적 문헌고찰 연구입니다. 기존의 표준 투여 일정(28일 주기의 1일, 8일, 15일)은 누적 독성으로 인해 감량이나 치료 중단이 빈번하여, 내약성을 높이면서 효과를 유지하기 위한 대안으로 2주 간격 요법이 탐색되었습니다. 총 5건의 후향적 연구를 분석한 결과, 표준 용량의 2주 간격 요법은 기존 3상 임상시험 결과와 대등한 생존기간을 보였습니다. 또한 3등급 이상의 호중구감소증, 발열성 호중구감소증, 말초신경병증의 발생률이 감소하여 안전성 면에서도 우수한 내약성을 나타냈습니다.
+
+- 표준 용량의 2주 간격 GA 요법에서 중앙 전체 생존기간(OS)은 9.1~10개월, 중앙 무진행 생존기간(PFS)은 4.8~5.4개월로 표준 3주 투여 요법의 과거 데이터와 유사했습니다.
+- 표준 투여 일정 대비 3등급 이상의 호중구감소증, 발열성 호중구감소증, 말초신경병증의 발생 비율이 낮게 보고되었습니다.
+- 고령 환자 대상의 대규모 연구(1,303명)에서는 전신 상태 저하로 인해 중앙 전체 생존기간이 7.6개월로 나타났습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43235353/) · [DOI](https://doi.org/10.1186/s12885-026-17023-w) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43235353)</small>
 
 ---
 <a id="pmid-42831115"></a>

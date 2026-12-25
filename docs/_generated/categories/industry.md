@@ -16,12 +16,51 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 80건 · 최근 30일 35건
+전체 83건 · 최근 30일 37건
 
 월별 보기: [2026-12](industry/2026-12.md) · [2026-11](industry/2026-11.md) · [2026-10](industry/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43235353"></a>
+#### [진행성 췌장암에서 젬시타빈 및 냅-파클리탁셀 2주 간격 투여 요법: 체계적 문헌고찰](https://pubmed.ncbi.nlm.nih.gov/43235353/)
+<small>Biweekly gemcitabine and nab-paclitaxel in advanced pancreatic cancer: a systematic review</small>
+
+`논문` `메타분석` `신약·치료제` `치료 전반` `제약사·규제` · 2026-10-06 · PubMed · BMC Cancer · 중요도 0.85
+
+진행성 및 전이성 췌관선암(mPDAC) 환자를 대상으로 젬시타빈(gemcitabine)과 냅-파클리탁셀(nab-paclitaxel)을 2주 간격(28일 주기의 1일, 15일)으로 투여하는 요법의 효능과 안전성을 분석한 체계적 문헌고찰 연구입니다. 기존의 표준 투여 일정(28일 주기의 1일, 8일, 15일)은 누적 독성으로 인해 감량이나 치료 중단이 빈번하여, 내약성을 높이면서 효과를 유지하기 위한 대안으로 2주 간격 요법이 탐색되었습니다. 총 5건의 후향적 연구를 분석한 결과, 표준 용량의 2주 간격 요법은 기존 3상 임상시험 결과와 대등한 생존기간을 보였습니다. 또한 3등급 이상의 호중구감소증, 발열성 호중구감소증, 말초신경병증의 발생률이 감소하여 안전성 면에서도 우수한 내약성을 나타냈습니다.
+
+- 표준 용량의 2주 간격 GA 요법에서 중앙 전체 생존기간(OS)은 9.1~10개월, 중앙 무진행 생존기간(PFS)은 4.8~5.4개월로 표준 3주 투여 요법의 과거 데이터와 유사했습니다.
+- 표준 투여 일정 대비 3등급 이상의 호중구감소증, 발열성 호중구감소증, 말초신경병증의 발생 비율이 낮게 보고되었습니다.
+- 고령 환자 대상의 대규모 연구(1,303명)에서는 전신 상태 저하로 인해 중앙 전체 생존기간이 7.6개월로 나타났습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43235353/) · [DOI](https://doi.org/10.1186/s12885-026-17023-w) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43235353)</small>
+
+---
+<a id="pmid-43236943"></a>
+#### [Drug-induced Interstitial Lung Disease After Chemotherapy in Pancreatic Cancer: A Systematic Review and Meta-analysis](https://pubmed.ncbi.nlm.nih.gov/43236943/)
+`논문` `메타분석` `치료 전반` `제약사·규제` · 2026-10-19 · PubMed · Ann Surg Open · 중요도 0.81
+
+OBJECTIVE: This systematic review and meta-analysis evaluated the incidence and mortality of drug-induced interstitial lung disease (DI-ILD) in pancreatic cancer patients treated with folinic acid, fluorouracil, irinotecan and oxaliplatin (FOLFIRINOX) or gemcitabine nab-paclitaxel (Gem-Nab), with a particular focus on the preoperative setting. BACKGROUND: Pancreatic cancer is an aggressive malignancy with limited curative options.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43236943/) · [DOI](https://doi.org/10.1097/AS9.0000000000000713) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13899027/) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43236943)</small>
+
+---
+<a id="pmid-43238007"></a>
+#### [혈관 재건을 통한 췌장 수술의 발전: 서술적 종설](https://pubmed.ncbi.nlm.nih.gov/43238007/)
+<small>Advances in Pancreatic Surgery Through Vessel Reconstruction-A Narrative Review</small>
+
+`논문` `종설` `수술` `치료 전반` `제약사·규제` · 2026-11-26 · PubMed · Curr Oncol · 중요도 0.68
+
+주요 혈관을 침범한 췌관선암(PDAC) 환자에서 선행항암(방사선)요법의 발전으로 과거에는 불가능했던 근치적 절제 수술이 가능해지고 있습니다. 완전한 절제를 위해 췌장 절제와 함께 침범된 혈관 분절을 절제하고 재건하는 수술이 시행됩니다. 문맥 재건(PVR)은 전문 센터에서 비교적 안전하게 시행되고 있으나, 최적의 재건 방식이나 항응고제 사용 등에는 여전히 논의가 진행 중입니다. 동맥 재건(AR)은 기술적으로 난도가 높으나 최근 수술 결과와 장기 생존율이 개선되고 있으며, 완전 침범이 아닌 경우 동맥 박리(AD)를 적용할 수 있습니다.
+
+- 선행항암요법을 통해 주요 혈관을 침범하여 수술이 불가능했던 종양의 일부를 절제 가능한 상태로 전환할 수 있습니다.
+- 문맥 재건(PVR)은 숙련된 대형 센터에서 안전하고 효과적임이 입증되었으나 세부 재건 기법에 대한 연구가 더 필요합니다.
+- 동맥 재건(AR)은 고난도 수술이지만 최근 생존율 개선이 보고되고 있으며, 침범 정도에 따라 동맥 박리(AD)로 재건을 대체할 수 있습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43238007/) · [DOI](https://doi.org/10.3390/curroncol33120734) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43238007)</small>
+
+---
 <a id="pmid-43222161"></a>
 #### [2050년 췌장암 영상 검사: 조기 발견부터 위험 계층화 및 예방까지](https://pubmed.ncbi.nlm.nih.gov/43222161/)
 <small>Imaging pancreatic cancer in 2050: from detection to risk stratification and interception</small>
@@ -38,12 +77,18 @@ search:
 
 ---
 <a id="pmid-43228032"></a>
-#### [The Evolving Neural Niche in Pancreatic Ductal Adenocarcinoma: From Premalignant Remodeling to Systemic Consequences](https://pubmed.ncbi.nlm.nih.gov/43228032/)
-`논문` `종설` `제약사·규제` · 2026-12-22 · PubMed · Cancer Lett · 중요도 0.71
+#### [췌관선암에서 진화하는 신경 미세환경: 전암 단계의 재구성부터 전신적 결과까지](https://pubmed.ncbi.nlm.nih.gov/43228032/)
+<small>The Evolving Neural Niche in Pancreatic Ductal Adenocarcinoma: From Premalignant Remodeling to Systemic Consequences</small>
 
-Pancreatic ductal adenocarcinoma (PDAC) is characterized by extensive neural remodeling, yet tumor-nerve interactions are often viewed primarily through the lens of perineural invasion. Emerging evidence suggests the nervous system is dynamically engaged throughout PDAC evolution, from premalignant lesions to advanced systemic disease.
+`논문` `종설` `기초연구` `치료 전반` `제약사·규제` · 2026-12-22 · PubMed · Cancer Lett · 중요도 0.71
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43228032/) · [DOI](https://doi.org/10.1016/j.canlet.2026.219057) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43228032)</small>
+본 종설 논문은 췌관선암(PDAC)의 발생 및 진행 과정 전반에서 신경계가 일어나는 동적 변화를 조명합니다. 신경주위 침윤(PNI)을 단편적 결과로 보지 않고, 전암 단계부터 형성되는 종합적인 신경 미세환경 재구성 과정으로 해석합니다. 종양 세포, 신경원, 슈반 세포(Schwann cell), 면역세포 간의 상호작용은 통증, 대사 장애, 면역 조절 등 전신적 영향으로 이어집니다. 연구진은 무차별적인 신경 차단 대신 병기별 및 회로 선택적인 신경 조절 치료 전략이 필요함을 제시합니다.
+
+- 신경주위 침윤은 단일 현상이 아닌 광범위한 신경 미세환경 재구성의 한 결과입니다.
+- 종양 세포와 신경, 슈반 세포, 면역세포 간의 양방향 신호 전달이 암 진행과 대사 및 면역 장애를 유발합니다.
+- 무차별적 신경 절제보다 특정 암 촉진 신경 회로만 선택적으로 조절하는 치료 접근이 필요합니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43228032/) · [DOI](https://doi.org/10.1016/j.canlet.2026.219057) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43228032)</small>
 
 ---
 <a id="pmid-43224450"></a>
@@ -532,20 +577,5 @@ Pancreatic ductal adenocarcinoma (PDAC) is characterized by extensive neural rem
 - 환자는 수술 후 6개월 만에 사망했습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43084210/) · [DOI](https://doi.org/10.1007/s12328-026-02494-y) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43084210)</small>
-
----
-<a id="pmid-43072801"></a>
-#### [두 차례 진단 실패 후 전문가 병리 검토가 필요했던 췌장 꼬리 소질환: 분지형 췌관 내 관상유두상 종양 양상 성장을 동반한 혼합 도관-신경내분비암](https://pubmed.ncbi.nlm.nih.gov/43072801/)
-<small>Small hypovascular pancreatic tail mass requiring expert pathological review after two non-diagnostic endoscopic ultrasound-guided tissue acquisition procedures: mixed ductal-neuroendocrine carcinoma with branch-duct intraductal tubulopapillary neoplasm-like growth</small>
-
-`논문` `증례` `진단·조기발견` `지지요법·삶의질` `제약사·규제` · 2026-11-23 · PubMed · BMJ Case Rep · 중요도 0.54
-
-내시경 초음파(EUS) 하 조직 검사를 두 차례 시행했으나 명확하게 진단되지 않았던 췌장 꼬리 부위의 소형 저혈관성 종양 증례 보고입니다. 전문가 병리 재검토를 통해 분지형 췌관 내 관상유두상 종양(ITPN) 유사 성장을 동반한 혼합 도관-신경내분비암(MiNEN)으로 최종 진단되었습니다. 희귀 췌장 종양 진단 시 반복 검사 실패 후 전문가의 병리 재검토가 진단에 중요한 역할을 할 수 있음을 제시합니다.
-
-- 두 차례의 내시경 초음파 하 조직 검사에서 진단이 확실하지 않았던 췌장 꼬리 부위 종양 증례입니다.
-- 전문가 병리 재검토를 거쳐 혼합 도관-신경내분비암(MiNEN)으로 최종 진단되었습니다.
-- 분지형 췌관 내 관상유두상 종양(ITPN)과 유사한 성장 양상을 동반한 드문 형태입니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43072801/) · [DOI](https://doi.org/10.1136/bcr-2026-276823) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43072801)</small>
 
 ---

@@ -1,0 +1,57 @@
+{
+ "abstract": "Autophagy inhibitors are promising compounds to treat pancreatic ductal adenocarcinoma (PDA), but their efficacy in patients is unclear, highlighting a need for new treatment strategies. Using PDA cells with acquired resistance to different autophagy inhibitors, we find that sustained autophagy depletion causes a robust increase in sensitivity to pyrimidine analogs. We uncover metabolic adaptations underlying these effects showing that chronic autophagy depletion induces metabolic rewiring to sustain nucleotide pools. Cells adapting to autophagy inhibition also alter pyruvate metabolism. Critical rate limiting enzymes within the de novo pyrimidine synthesis pathway are decreased following chronic autophagy inhibition and mitochondria impairment, forcing cells to increase pyrimidine salvage instead, resulting in increased uptake of pyrimidine analogs. Based on this mechanistic understanding, we identify effective combinations with pyrimidine analogs and autophagy inhibitors including robust autophagy inhibitors that target the Unc-51 like autophagy activating kinases 1 and 2 (ULK1/2) kinases. These studies define how autophagy inhibition can be leveraged to treat PDA.",
+ "authors": [
+  "Dufresne S",
+  "Kuna RS",
+  "Wong K",
+  "Komarla A",
+  "Encarnación-Rosado J",
+  "Parham LR",
+  "Shen C",
+  "Mondal P"
+ ],
+ "categories": [
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-25",
+ "history": [
+  {
+   "date": "2026-12-25",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43233972",
+ "importance": 0.62,
+ "key_points_ko": [],
+ "last_updated": "2026-12-25",
+ "links": {
+  "doi": "10.1016/j.molcel.2026.12.003",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43233972"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-23",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Mol Cell",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43233972/"
+ },
+ "summary_ko": "Autophagy inhibitors are promising compounds to treat pancreatic ductal adenocarcinoma (PDA), but their efficacy in patients is unclear, highlighting a need for new treatment strategies. Using PDA cells with acquired resistance to different autophagy inhibitors, we find that sustained autophagy depletion causes a robust increase in sensitivity to pyrimidine analogs.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Leveraging autophagy and pyrimidine metabolism to target pancreatic cancer",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

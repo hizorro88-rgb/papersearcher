@@ -1,0 +1,63 @@
+{
+ "abstract": "KRAS is one of the most frequently mutated oncoproteins in cancer. Its ability to induce malignant transformation relies on metabolic reprogramming that causes cells to become dependent on aerobic glycolysis as a primary source of energy and for generating biological building blocks. Thus far, the signaling mechanism used by oncogenic KRAS to promote these changes in cancer cell metabolism has not been fully elucidated. However, through studies in pancreatic ductal adenocarcinoma (PDAC) cell lines and patient-derived organoids, we now demonstrate how oncogenic KRAS triggers an increase in glycolytic activity and identify Survivin as a newly discovered and critical KRAS-signaling partner essential for promoting these metabolic changes. We show that oncogenic KRAS potently upregulates the expression of Survivin in PDAC cells and patient-derived organoids undergoing increased glycolysis, whereas depleting Survivin expression inhibits their glycolytic activity and growth. Through a combination of cellular, biochemical, and imaging approaches, we further show that Survivin promotes the formation of unique microtubule-based structures that resemble invadosome rosettes, allowing for the recruitment of the glycolytic enzymes triose phosphate isomerase (TPI) and glyceraldehyde-3-phosphate dehydrogenase (GAPDH) to these super-structures which drives the increases in glycolysis. These findings demonstrate that by directing the assembly of a microtubule-based complex of metabolic enzymes, Survivin serves as a vital link in a KRAS signaling pathway responsible for promoting the metabolic changes necessary for the accelerated growth of PDAC cells, and thus potentially highlight new therapeutic strategies for treating KRAS-dependent cancers.",
+ "authors": [
+  "Neumann J",
+  "Chang WH",
+  "Ackermann SE",
+  "Zanotelli MR",
+  "Markovich T",
+  "Yang R",
+  "Lefkowitz JR",
+  "Enomoto S"
+ ],
+ "categories": [
+  "basic",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-25",
+ "history": [
+  {
+   "date": "2026-12-25",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43236016",
+ "importance": 0.47,
+ "key_points_ko": [
+  "변이형 KRAS는 췌장관선암 세포 및 환자 유래 오가노이드에서 서비빈(Survivin)의 발현을 유의하게 증가시킵니다.",
+  "서비빈은 침윤소 장미꽃 모양(invadosome rosettes)과 유사한 미세소관 구조를 형성하여 당분해 효소인 TPI와 GAPDH를 모으고 당분해 활성을 촉진합니다.",
+  "서비빈 발현을 억제하면 췌장암 세포의 당분해 활성과 세포 성장이 효과적으로 억제됩니다."
+ ],
+ "last_updated": "2026-12-25",
+ "links": {
+  "doi": "10.64898/2026.08.28.747899",
+  "nct": [],
+  "pmcid": "PMC13895292",
+  "pmid": "43236016"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Preprint"
+ ],
+ "published_at": "2026-12-15",
+ "relevance": 0.4,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "bioRxiv",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43236016/"
+ },
+ "summary_ko": "본 연구는 변이형 KRAS(oncogenic KRAS)가 췌장관선암(PDAC) 세포 및 환자 유래 오가노이드에서 당분해 작용을 촉진하는 새로운 대사 기전을 규명했습니다. 연구진은 KRAS 신호 전달의 핵심 파트너로서 서비빈(Survivin) 단백질이 증가하며 당분해 대사 재프로그래밍에 필수적임을 밝혔습니다. 서비빈은 미세소관 기반의 특수 구조를 만들어 주요 당분해 효소들을 집결시킴으로써 당분해 작용을 촉진합니다. 서비빈 억제 시 췌장암 세포의 당분해와 성장이 저해되어 새로운 KRAS 의존성 암 치료 표적으로서의 가능성을 제시합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Survivin Promotes the Formation of a Microtubule-Based Glycolytic Hub",
+ "title_ko": "서비빈(Survivin), 미세소관 기반 당분해 허브 형성을 유도하여 췌장암 성장 촉진",
+ "trial": null,
+ "type": "paper"
+}

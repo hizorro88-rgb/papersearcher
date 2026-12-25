@@ -11,10 +11,13 @@
   "Ren J"
  ],
  "categories": [
+  "drug",
+  "treatment",
+  "basic",
   "surgery"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "preclinical",
  "first_seen": "2026-12-24",
  "history": [
   {
@@ -24,8 +27,12 @@
   }
  ],
  "id": "pmid:43229624",
- "importance": 0.66,
- "key_points_ko": [],
+ "importance": 0.6,
+ "key_points_ko": [
+  "c-Pd@Pt 나노자임은 초음파 조사 시 높은 산화 스트레스를 유발하여 세포점화사 및 옥세이프토시스 이중 세포사멸을 유도했습니다.",
+  "복강경을 이용해 췌장 종양 내로 직접 나노자임을 주입하는 미세 침습적 투여 시스템을 구축했습니다.",
+  "체내(in vivo) 전임상 실험에서 전신 독성 없이 뛰어난 췌장암 종양 억제 효과를 달성했습니다."
+ ],
  "last_updated": "2026-12-24",
  "links": {
   "doi": "10.1002/adhm.72164",
@@ -47,11 +54,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43229624/"
  },
- "summary_ko": "Pancreatic cancer exhibits extremely high malignancy and a poor prognosis. Its dense fibrotic stroma creates a formidable barrier to drug delivery and therapeutic response, challenging conventional treatment paradigms.",
- "summary_source": "excerpt",
+ "summary_ko": "본 연구는 췌장암의 치밀한 섬유성 기질 장벽을 극복하기 위해 압축 변형된 c-Pd@Pt metallene(금속엔진) 나노자임을 개발했습니다. 이 나노자임은 초음파 조사 하에서 과산화수소를 독성 초산화물 음이온으로 분해하여 세포점화사(pyroptosis) 및 옥세이프토시스(oxeiptosis)의 이중 세포사멸을 유도합니다. 또한 복강경을 통해 췌장 종양에 직접 나노자임을 주입하는 미세 침습 방식을 개발하여, 동물실험에서 전신 독성 없이 현저한 종양 억제 효과를 확인했습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Laparoscopic Delivery of Strain-Engineered Metallene Nanozyme for Dual-Death Therapy Against Pancreatic Cancer",
- "title_ko": null,
+ "title_ko": "췌장암의 이중 세포사멸 치료를 위한 변형 공학 금속엔진 나노자임의 복강경 투여 연구",
  "trial": null,
  "type": "paper"
 }

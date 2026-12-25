@@ -1,0 +1,57 @@
+{
+ "abstract": "Reliable molecular classifiers for patient outcome in pancreatic ductal adenocarcinoma (PDAC) are rare, hindering the long-term survival of PDAC patients. To address this, we identified novel biomarkers with high efficiency for prognosis stratification. Common prognostic genes were identified using univariate Cox regression analyses and Venn-diagram overlap analysis. Expression of genes in PDAC and adjacent normal tissues was evaluated in multiple cohorts. Expression of genes in different cell clusters was analyzed by single-cell analysis. The predictive performance was evaluated by Kaplan-Meier (K-M), receiver operating characteristic (ROC) and calibration curves. Pearson correlation analysis was utilized to explore the association between gene expression values and estimated immune-cell infiltration. Drug sensitivity was predicted using the oncoPredict R package. Co-expressed genes were subjected to functional annotation and pathway enrichment analyses. Effects on PDAC cell proliferation and migration were investigated through Cell Counting Kit-8, colony formation and Transwell assays. PLAG1, a robust prognostic indicator for PDAC, was identified through univariate Cox analyses and overlap analyses. Survival analyses suggested that PLAG1 was a potential prognostic biomarker with moderate predictive performance. Elevated PLAG1 expression values were observed in PDAC tissues and indicated unfavorable prognosis. PLAG1 was mainly expressed in epithelial cells. High PLAG1 expression value was weakly associated with lower estimated CD8 + T-cell infiltration. Higher PLAG1 expression was associated with a higher predicted likelihood of resistance to gemcitabine and 5-fluorouracil. Pathway enrichment analyses found that PLAG1 might participate in regulation of cell proliferation and cell migration. In vitro functional assays suggested that PLAG1 facilitated PDAC cell proliferation, migration and invasion. In this study, we identified PLAG1 as a potential prognostic biomarker for overall survival (OS) in patients with PDAC and demonstrated its involvement in PDAC malignant progression through in vitro experiments. These findings may provide further insights into the biological role of PLAG1 in PDAC and highlight its potential value for future prognostic and mechanistic investigations.",
+ "authors": [
+  "Hu Y",
+  "Fang W",
+  "Cen Y",
+  "Hong C",
+  "Li C",
+  "Lv A",
+  "Hu J",
+  "Chai Q"
+ ],
+ "categories": [
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-25",
+ "history": [
+  {
+   "date": "2026-12-25",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43234941",
+ "importance": 0.77,
+ "key_points_ko": [],
+ "last_updated": "2026-12-25",
+ "links": {
+  "doi": "10.1007/s10238-026-02434-7",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43234941"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-22",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Clin Exp Med",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43234941/"
+ },
+ "summary_ko": "Reliable molecular classifiers for patient outcome in pancreatic ductal adenocarcinoma (PDAC) are rare, hindering the long-term survival of PDAC patients. To address this, we identified novel biomarkers with high efficiency for prognosis stratification.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "PLAG1 as a prognostic and potential biological target in pancreatic ductal adenocarcinoma: an integrative bioinformatics and experimental validation study",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

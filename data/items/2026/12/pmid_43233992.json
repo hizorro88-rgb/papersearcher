@@ -1,0 +1,65 @@
+{
+ "abstract": "BACKGROUND: Adjuvant chemotherapy improves prognosis in resected pancreatic cancer, yet substantial interpatient heterogeneity in treatment response remains a crucial challenge. Patient-derived organoids have emerged as a promising functional platform for predicting chemotherapy sensitivity, but their clinical utility lacks validation from prospective randomised controlled trials. We aimed to assess whether patient-derived organoid-guided selection of adjuvant chemotherapy improves disease-free survival compared with empirical physician's choice in patients with resected pancreatic cancer.\nMETHODS: We conducted the ORACLE trial, a single-centre, open-label, phase 2, exploratory, randomised controlled study at Changhai Hospital (Shanghai, China). Eligible patients were aged 18-80 years with an Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1, histologically confirmed pancreatic adenocarcinoma who had undergone R0 resection, with no previous chemotherapy or radiotherapy, and successful patient-derived organoid culture. Patients were randomly assigned (1:1) in permuted blocks of four via a computer-generated sequence to organoid-guided or empirical (physician's choice) adjuvant chemotherapy (gemcitabine plus nab-paclitaxel [AG]: gemcitabine 1000 mg/m2 and nab-paclitaxel 125 mg/m2 intravenously on days 1, 8, and 15 of every 28 days for six cycles; modified FOLFIRINOX [mFFX]: oxaliplatin 85 mg/m2, irinotecan 150 mg/m2, leucovorin 400 mg/m2, and fluorouracil 2400 mg/m2 over 46 h intravenously every 14 days for 12 cycles). Treatment allocation was open-label, but independent outcome assessors were masked. In the organoid-guided group, choice of therapy was based on screening of patient-derived organoids for ex vivo sensitivity to AG and mFFX using area under the curve metrics benchmarked against a reference library. The primary endpoint was disease-free survival, defined as the time from randomisation to radiologically confirmed disease recurrence or death from any cause, whichever occurred first, analysed in the intention-to-treat and per-protocol populations. Secondary endpoints were overall survival, 1-year disease-free survival rate, organoid establishment rate, and concordance between patient-derived organoid drug sensitivity and patient response. This study is registered with ClinicalTrials.gov, NCT04931394 and is complete.\nFINDINGS: Between June 21, 2021, and May 31, 2024, 564 patients were enrolled and screened and 240 patients had organoid cultures successfully established and were randomly assigned to the organoid-guided group (n=120) or the empirical group (n=120). 154 (64%) patients were male and 86 (36%) were female; all were Chinese. The median age of the overall cohort was 62 years (IQR 57-70). As of the clinical cutoff date (May 31, 2025), median follow-up was 26·8 months (IQR 23·7-30·4). In the intention-to-treat population, median disease-free survival was 23·5 months (95% CI 19·2-not reached [NR]) in the organoid-guided group and 18·2 months (13·8-24·1) in the empirical group (hazard ratio [HR] 0·69 [95% CI 0·49-0·97], p=0·031). In the per-protocol population, median disease-free survival was 31·3 months (95% CI 24·3-NR) vs 22·5 months (17·8-28·5; HR 0·60 [0·40-0·89]; p=0·010). In the intention-to-treat group, median overall survival was not reached (95% CI NR-NR) for the organoid-guided group versus 32·1 months (26·2-NR) in the empirical group (HR 0·49 [95% CI 0·30-0·79]; p=0·0027), and 1-year disease-free survival rate was 78% (95% CI 71-86) versus 64% (56-73). Median disease-free survival among patients receiving organoid-predicted sensitive regimens was 31·3 months (95% CI 31·3-NR) compared with those receiving intermediate sensitivity regimens (22·5 months [16·2-NR]) or resistant regimens (14·8 months [11·4-NR]). Organoid-based guidance resulted in 40 (33%) of 120 patients receiving sensitive therapy compared with 15 (13%) of 120 patients in the empirical group. Grade 3-4 adverse events occurred in 52 (50%) of 105 patients in the organoid-guided group and 55 (53%) of 103 in the empirical group. The most common were neutropenia (20 [19%] vs 21 [20%]), peripheral neuropathy (10 [10%] vs 12 [12%]), diarrhoea (13 [12%] vs 11 [11%]) and increased γ-glutamyltransferase level (nine [9%] vs 11 [11%]). No treatment-related deaths occurred.\nINTERPRETATION: To our knowledge, the ORACLE trial provides the first prospective randomised evidence that patient-derived organoid-guided adjuvant chemotherapy significantly improves disease-free survival and overall survival in resected pancreatic cancer. These findings support functional precision medicine as a clinically actionable strategy. Longer follow-up and multicentre external validation are needed.\nFUNDING: Noncommunicable Chronic Diseases-National Science and Technology Major Project, National Natural Science Foundation of China, Clinical Research Project of Shanghai Municipal Health Commission, Shanghai Science and Technology Innovation Action Plan, Shanghai Municipal Digital Transformation Special Fund Project, The Shanghai \"Rising Stars of Medical Talents\" Youth Development Program, Yangpu District Health Commission of Shanghai Municipality, Navy Military Medical University, and Multi-center clinical research project on major diseases of the First Affiliated Hospital of Naval Military Medical University.",
+ "authors": [
+  "Shi X",
+  "Guo S",
+  "Shi H",
+  "Jing W",
+  "Wang H",
+  "Tang S",
+  "Wang R",
+  "Gu L"
+ ],
+ "categories": [
+  "treatment",
+  "trial",
+  "surgery",
+  "diagnosis"
+ ],
+ "entities": [
+  "folfirinox",
+  "gem-nabp"
+ ],
+ "evidence": "phase2",
+ "first_seen": "2026-12-25",
+ "history": [
+  {
+   "date": "2026-12-25",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43233992",
+ "importance": 0.89,
+ "key_points_ko": [],
+ "last_updated": "2026-12-25",
+ "links": {
+  "doi": "10.1016/S1470-2045(26)00558-9",
+  "nct": [
+   "NCT04931394"
+  ],
+  "pmcid": null,
+  "pmid": "43233992"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-23",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Lancet Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43233992/"
+ },
+ "summary_ko": "BACKGROUND: Adjuvant chemotherapy improves prognosis in resected pancreatic cancer, yet substantial interpatient heterogeneity in treatment response remains a crucial challenge. Patient-derived organoids have emerged as a promising functional platform for predicting chemotherapy sensitivity, but their clinical utility lacks validation from prospective randomised controlled trials.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Organoid drug sensitivity-guided adjuvant chemotherapy versus physicians' choice adjuvant chemotherapy for pancreatic cancer (ORACLE): a single-centre, open-label, phase 2, randomised controlled trial",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}
