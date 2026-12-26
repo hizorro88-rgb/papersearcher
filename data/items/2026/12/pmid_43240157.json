@@ -1,0 +1,60 @@
+{
+ "abstract": "Focal autoimmune pancreatitis (AIP) can closely mimic pancreatic ductal adenocarcinoma (PDAC), making accurate differentiation essential to avoid both unnecessary pancreatic resection and delayed cancer treatment. Although advances in endoscopic ultrasound-guided fine-needle biopsy (EUS-FNB) have improved tissue acquisition, histological findings may remain inconclusive even when adequate specimens are obtained. A nondiagnostic biopsy presents a challenging clinical dilemma: whether to repeat tissue sampling, initiate a diagnostic corticosteroid trial, or pursue surgical evaluation. This review examines the interpretation and management of nondiagnostic biopsy findings in patients with suspected focal AIP, with a primary focus on type 1 AIP. We characterize different categories of nondiagnostic biopsy findings and discuss how pancreatic imaging, serology, other-organ involvement, and histological findings can be integrated to reassess the likelihood of AIP and malignancy. We then evaluate the circumstances in which optimized repeat EUS-FNB, a carefully supervised diagnostic steroid trial, or surgical or oncological evaluation may be appropriate. A practical diagnostic and management pathway is proposed as an unvalidated framework informed by existing evidence to guide decisions according to biopsy adequacy and the remaining diagnostic uncertainty. The central principle is that a nondiagnostic biopsy neither establishes AIP nor reliably excludes PDAC, and subsequent management should balance the risks of unnecessary intervention against those of delayed cancer diagnosis.",
+ "authors": [
+  "Xi W",
+  "Shi W",
+  "Feng Y",
+  "Yang A"
+ ],
+ "categories": [
+  "diagnosis",
+  "treatment",
+  "industry"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-26",
+ "history": [
+  {
+   "date": "2026-12-26",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43240157",
+ "importance": 0.72,
+ "key_points_ko": [
+  "비진단적 조직검사 결과는 자가면역성 췌장염(AIP)을 확진하지도 못하며 췌관선암(PDAC)을 완전히 배제하지도 못합니다.",
+  "췌장 영상 검사, 혈청학적 검사, 타 장기 침범 여부 및 조직학적 소견을 통합하여 악성 종양과 자가면역성 췌장염의 가능성을 재평가해야 합니다.",
+  "상황에 따라 최적화된 내시경 초음파 유도하 세침생검(EUS-FNB) 재시행, 면밀히 관찰된 진단적 스테로이드 투여, 또는 수술적 평가를 신중히 결정해야 합니다."
+ ],
+ "last_updated": "2026-12-26",
+ "links": {
+  "doi": "10.1016/j.jaut.2026.103685",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43240157"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-24",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Autoimmun",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43240157/"
+ },
+ "summary_ko": "국소 자가면역성 췌장염(AIP)은 췌관선암(PDAC)과 매우 유사하여 불필요한 수술이나 암 치료 지연을 막기 위한 정확한 감별 진단이 필수적입니다. 내시경 초음파 유도하 세침생검(EUS-FNB)의 발전에도 불구하고 비진단적(결론을 내릴 수 없는) 조직검사 결과가 나올 수 있어 진단적 딜레마가 발생합니다. 본 종설은 1형 자가면역성 췌장염을 중심으로 비진단적 조직검사 소견의 해석 및 췌장 영상, 혈청학적 검사, 타 장기 침범 등을 종합한 재평가 방법을 다룹니다. 또한 재조직검사, 진단적 스테로이드 투여, 수술적 평가의 적절한 적용 시점과 실용적 진단 경로를 제시했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Suspected focal autoimmune pancreatitis after a nondiagnostic biopsy: How should clinicians proceed?",
+ "title_ko": "비진단적 조직검사 후 의심되는 국소 자가면역성 췌장염: 임상의는 어떻게 대처해야 하는가?",
+ "trial": null,
+ "type": "paper"
+}

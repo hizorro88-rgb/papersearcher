@@ -11,6 +11,7 @@
   "Öhlund D"
  ],
  "categories": [
+  "drug",
   "treatment",
   "industry"
  ],
@@ -29,7 +30,12 @@
  ],
  "id": "pmid:43236943",
  "importance": 0.81,
- "key_points_ko": [],
+ "key_points_ko": [
+  "총 30개 연구의 췌장암 환자 9,575명(FOLFIRINOX 961명, 젬시타빈+냅팍리탁셀 8,614명)을 통합 분석했습니다.",
+  "약물 유발성 간질성 폐질환(DI-ILD) 추정 발생률은 FOLFIRINOX 1.06%, 젬시타빈+냅팍리탁셀 2.74%로 나타났습니다.",
+  "두 치료 요법 간 발생 위험 비교(오즈비 2.136)는 통계적으로 유의미한 차이를 보이지 않았습니다(P = 0.1123).",
+  "수술 전 선행 보조요법 환경에서 젬시타빈+냅팍리탁셀 투여 시 DI-ILD 발생률은 1.47%였습니다."
+ ],
  "last_updated": "2026-12-25",
  "links": {
   "doi": "10.1097/AS9.0000000000000713",
@@ -51,11 +57,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43236943/"
  },
- "summary_ko": "OBJECTIVE: This systematic review and meta-analysis evaluated the incidence and mortality of drug-induced interstitial lung disease (DI-ILD) in pancreatic cancer patients treated with folinic acid, fluorouracil, irinotecan and oxaliplatin (FOLFIRINOX) or gemcitabine nab-paclitaxel (Gem-Nab), with a particular focus on the preoperative setting. BACKGROUND: Pancreatic cancer is an aggressive malignancy with limited curative options.",
- "summary_source": "excerpt",
+ "summary_ko": "본 연구는 췌장암 환자에서 FOLFIRINOX(폴피리녹스) 및 gemcitabine/nab-paclitaxel(젬시타빈+냅팍리탁셀) 항암치료 후 발생하는 약물 유발성 간질성 폐질환(DI-ILD)의 발생률을 평가한 메타분석 연구입니다. 총 30개 연구에 포함된 9,575명의 췌장암 환자 데이터를 분석했습니다. 약물 유발성 간질성 폐질환의 추정 발생률은 FOLFIRINOX 치료군에서 1.06%, 젬시타빈+냅팍리탁셀 치료군에서 2.74%였습니다. 두 치료법 간의 발생 위험 차이는 통계적으로 유의하지 않았으나 치료 중 주의 깊은 모니터링이 필요함을 확인했습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Drug-induced Interstitial Lung Disease After Chemotherapy in Pancreatic Cancer: A Systematic Review and Meta-analysis",
- "title_ko": null,
+ "title_ko": "췌장암 항암치료 후 발생한 약물 유발성 간질성 폐질환에 대한 체계적 문헌고찰 및 메타분석",
  "trial": null,
  "type": "paper"
 }

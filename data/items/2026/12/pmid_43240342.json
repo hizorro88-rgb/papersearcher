@@ -1,0 +1,61 @@
+{
+ "abstract": "BACKGROUND: Resection of the mesenteric root may be required to achieve margin-negative resection in patients with locally advanced pancreatic ductal adenocarcinoma (PDAC). This study evaluated the technical feasibility and perioperative safety of small bowel autotransplantation (SB-ATx) during radical pancreatic resection.\nMETHODS: Patients with PDAC involving the superior mesenteric artery and vein, with or without celiac axis involvement, who underwent mesenteric root resection with arterial and venous reconstruction between 2020 and 2025 were included. All patients received at least 3 months of neoadjuvant chemotherapy before surgery. Operative, pathological, and postoperative outcomes, including morbidity, mortality, recurrence, and survival, were analyzed.\nRESULTS: Among 399 patients who underwent resection for PDAC, 15 (3.8%) required complete mesenteric root resection. In-situ SB-ATx was performed in 9 patients (60.0%) and ex-situ SB-ATx in 6 (40.0%). Postoperative complications occurred in all patients, whereas major complications (Clavien-Dindo ≥ IIIa) were observed in 8 patients (53.3%). There was no 90-day mortality. An R0 resection was achieved in 14 patients (93.3%) according to the 0-mm definition; however, tumour recurrence occurred in 10 patients (66.7%) within the first year after surgery. Two patients (13.3%) survived beyond 24 months.\nCONCLUSION: This series provides descriptive evidence of the technical feasibility of in-situ and ex-situ SB-ATx in highly selected patients with locally advanced PDAC requiring mesenteric root resection. However, the substantial postoperative morbidity and frequent early recurrence highlight the complexity and risks associated with this approach. SB-ATx should remain an investigational surgical approach, and its potential oncological value remains uncertain.\nTRIAL REGISTRATION: Not applicable.",
+ "authors": [
+  "Hempel S",
+  "Oehme F",
+  "Radulova-Mauersberger O",
+  "Mibelli N",
+  "Seifert L",
+  "Distler M",
+  "Weitz J"
+ ],
+ "categories": [
+  "surgery",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-26",
+ "history": [
+  {
+   "date": "2026-12-26",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43240342",
+ "importance": 0.77,
+ "key_points_ko": [
+  "소장 자가이식술을 동반한 절제술을 통해 93.3%(14명)에서 R0 완전 절제를 달성했습니다.",
+  "90일 내 수술 사망은 없었으나, 53.3%(8명)에서 Clavien-Dindo IIIa등급 이상의 중대한 합병증이 발생했습니다.",
+  "수술 환자의 66.7%(10명)가 수술 후 1년 이내에 조기 재발을 겪었으며, 24개월 이상 생존 환자는 13.3%(2명)였습니다."
+ ],
+ "last_updated": "2026-12-26",
+ "links": {
+  "doi": "10.1016/j.ejso.2026.113319",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43240342"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-22",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Eur J Surg Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43240342/"
+ },
+ "summary_ko": "국소진행성 췌장관선암(PDAC) 환자에서 장간막 근부(mesenteric root) 절제 시 소장 자가이식술(SB-ATx)의 기술적 타당성과 수술 전후 안전성을 평가한 연구입니다. 최소 3개월 이상의 선행항암치료 후 상장간막 동·정맥 침범으로 장간막 근부 절제를 받은 15명의 환자를 분석했습니다. 93.3%(14명)에서 완전 절제(R0)를 달성했고 90일 내 사망은 없었으나 모든 환자에서 합병증이 발생했습니다. 환자의 66.7%(10명)가 수술 후 1년 이내에 재발하여 본 수술은 높은 위험을 수반하는 연구적 접근법으로 평가되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Types and outcomes of small bowel autotransplantation during radical resection for locally advanced ductal adenocarcinoma of the pancreatic head",
+ "title_ko": "국소진행성 췌장두부선암의 근치적 절제술 중 소장 자가이식술의 유형 및 임상 결과",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,57 @@
+{
+ "abstract": "Therapeutic ultrasound has moved decisively from the laboratory into the clinic. Histotripsy destroys a defined tissue volume by controlled acoustic cavitation without a needle, while sonoporation uses ultrasound-activated microbubbles to open biological barriers and increase local drug delivery. This narrative review summarizes their physical principles, clinical evidence and practical opportunities, with emphasis on hepatic and pancreatic oncology. Hepatic histotripsy has progressed from first-in-human feasibility to multicenter pivotal testing, regulatory authorization in the United States, the United Kingdom and the European Union, and real-world practice; a meta-analysis of ten studies reported 94.1% pooled technical success, and renal and pancreatic programs are under way. Microbubble-based approaches have produced a positive randomized survival signal in inoperable pancreatic cancer, better response and survival when combined with radioembolization of hepatocellular carcinoma, and direct human evidence of higher intracerebral drug concentrations. Because results remain protocol-dependent, standardized exposure reporting, imaging endpoints and controlled trials are the next priorities. Contrast-enhanced ultrasound links baseline characterization, treatment monitoring and response assessment, placing ultrasound specialists at the center of both techniques. Current evidence supports carefully selected use of authorized hepatic histotripsy and active trial-based development of sonoporation.",
+ "authors": [
+  "Sporea I",
+  "Dong Y",
+  "Popa A"
+ ],
+ "categories": [
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-26",
+ "history": [
+  {
+   "date": "2026-12-26",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43241459",
+ "importance": 0.59,
+ "key_points_ko": [
+  "간 히스토트립시 10개 연구 메타분석 결과 94.1%의 통합 기술적 성공률이 보고되었으며, 신장 및 췌장 연구가 진행 중입니다.",
+  "미세공기방울을 활용한 소노포레이션은 수술 불가능한 췌장암 환자에서 긍정적인 무작위 생존 신호를 확인했습니다.",
+  "초음파 조영증강 검사(CEUS)를 통한 치료 모니터링과 표준화된 노출 프로토콜 확립이 향후 과제로 제시되었습니다."
+ ],
+ "last_updated": "2026-12-26",
+ "links": {
+  "doi": "10.11152/mu-4680",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43241459"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-22",
+ "relevance": 0.3,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Med Ultrason",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43241459/"
+ },
+ "summary_ko": "치료용 초음파 기술인 히스토트립시(histotripsy)와 소노포레이션(sonoporation)의 물리적 원리와 임상적 근거를 정리한 종설 논문입니다. 히스토트립시는 바늘 삽입 없이 음향 공동현상을 이용해 종양 조직을 파괴하며, 소노포레이션은 미세공기방울을 활성화해 생체 장벽을 열고 국소 약물 전달을 높입니다. 간암 분야에서 승인된 히스토트립시는 현재 췌장암 분야로도 연구가 확장 중입니다. 또한 소노포레이션 기법은 수술이 불가능한 췌장암 환자 대상 무작위 연구에서 생존 신호를 보여주었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Emerging therapies using ultrasound waves: the clinical promise of histotripsy and sonoporation",
+ "title_ko": "초음파를 이용한 새로운 치료법: 히스토트립시와 소노포레이션의 임상적 유망성",
+ "trial": null,
+ "type": "paper"
+}

@@ -11,10 +11,12 @@
   "Wang Y"
  ],
  "categories": [
+  "drug",
+  "treatment",
   "basic"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "preclinical",
  "first_seen": "2026-12-25",
  "history": [
   {
@@ -24,8 +26,12 @@
   }
  ],
  "id": "pmid:43239924",
- "importance": 0.62,
- "key_points_ko": [],
+ "importance": 0.56,
+ "key_points_ko": [
+  "세포 및 동물 실험을 통해 오매환(WMP)이 췌장암의 방사선 내성을 역전시키는 방사선 감작(radiosensitizing) 효과를 확인했습니다.",
+  "췌장암 세포는 GSTP1(Glutathione S-transferase P1)을 상향 조절하여 ALOX5 매개 철사멸(ferroptosis)을 억제함으로써 방사선 내성을 획득합니다.",
+  "오매환은 GSTP1/ALOX5 축을 조절하여 지질 과산화 및 철사멸을 재활성화함으로써 방사선 치료 효과를 높입니다."
+ ],
  "last_updated": "2026-12-25",
  "links": {
   "doi": "10.1177/15347354261520708",
@@ -47,11 +53,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43239924/"
  },
- "summary_ko": "BackgroundThe Wumei Pill (WMP), a traditional Chinese medicine formula, has demonstrated potential in enhancing radiotherapy sensitivity for pancreatic cancer (PC). This study aimed to experimentally validate this radiosensitizing effect and delineate its underlying molecular mechanisms through basic investigations.MethodsAn integrated systems biology approach, incorporating network pharmacology, bioinformatics, and transcriptome sequencing analysis, was employed to identify putative targets of …",
- "summary_source": "excerpt",
+ "summary_ko": "본 연구는 전통 한약 처방인 오매환(Wumei Pill, WMP)이 췌장암의 방사선 치료 민감도를 높이는 분자 기전을 규명한 전임상 연구입니다. 연구진은 네트워크 약리학과 전사체 시퀀싱 및 세포·동물 실험을 통해 방사선 내성 췌장암의 특성을 분석했습니다. 연구 결과, 췌장암 세포는 GSTP1 유전자를 상향 조절하여 지질 과산화와 철사멸(ferroptosis)을 억제함으로써 방사선 내성을 얻는 것으로 확인되었습니다. 오매환은 GSTP1/ALOX5 축을 표적으로 작용하여 철사멸을 다시 활성화함으로써 방사선 내성을 역전시켰습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Unveiling the Radiosensitizing Effect and Mechanism of Wumei Pill on Pancreatic Cancer via Ferroptosis Activation Using Systems Biology",
- "title_ko": null,
+ "title_ko": "시스템 생물학 기반 오매환(Wumei Pill)의 철사멸 활성화를 통한 췌장암 방사선 감작 효과 및 작용 기전 규명",
  "trial": null,
  "type": "paper"
 }

@@ -16,12 +16,36 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 343건 · 최근 30일 130건
+전체 345건 · 최근 30일 131건
 
 월별 보기: [2026-12](supportive/2026-12.md) · [2026-11](supportive/2026-11.md) · [2026-10](supportive/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43241241"></a>
+#### [[Multidisciplinary diagnosis and treatment of pancreatic cancer cachexia: an expert consensus of Peking Union Medical College Hospital (2027)]](https://pubmed.ncbi.nlm.nih.gov/43241241/)
+`논문` `가이드라인` `진단·조기발견` `치료 전반` `지지요법·삶의질` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.95
+
+Pancreatic cancer-associated cachexia (PCAC) is a multifactorial wasting syndrome; 45%-87% of patients with pancreatic ductal adenocarcinoma (PDAC) develop cachexia, which is estimated to account for about 30% of pancreatic cancer-related deaths, characterized by both a high prevalence and a dual mechanism of malabsorption and wasting. This consensus was developed by a multidisciplinary expert panel of Peking Union Medical College Hospital using a modified Delphi method, based on a systematic li…
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241241/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20261107-00440) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241241)</small>
+
+---
+<a id="pmid-43241240"></a>
+#### [중국항암협회 췌장암 전인적 통합 관리 진료지침 (2026년 축약본)](https://pubmed.ncbi.nlm.nih.gov/43241240/)
+<small>[China Anti-Cancer Association guidelines for the holistic integrative management of pancreatic cancer (2026 edition) (abridged version)]</small>
+
+`논문` `가이드라인` `치료 전반` `수술` `지지요법·삶의질` `진단·조기발견` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.95
+
+중국항암협회(CACA) 췌장암위원회가 최신 연구 결과와 임상 발전을 반영하여 췌장암 전인적 통합 관리 진료지침(2026년 판)을 개정 발표했습니다. 이 가이드라인은 췌장암의 예방, 선별검사, 진단, 수술적 치료, 항암화학요법, 방사선치료, 표적치료, 면역치료, 통증 관리 등 전반적인 과정을 다룹니다. 근거 수준과 다학제 전문가 권고를 결합하여 해부학적·생물학적 기준에 따른 절제 가능성 평가와 표준 치료 적응증을 체계화했습니다. 이를 통해 임상의에게 근거 중심의 실질적인 진료 권고를 제공하고 췌장암 환자의 치료 성적을 향상시키는 것을 목표로 합니다.
+
+- 중국에서 췌장암은 암 발생률 10위, 암 관련 사망률 6위를 차지하며 질병 부담이 지속적으로 증가하고 있습니다.
+- 2026년 개정 가이드라인은 고위험군 선별검사부터 수술, 항암, 방사선, 표적 및 면역치료의 적응증을 표준화했습니다.
+- 해부학적, 생물학적, 전신 상태를 고려한 다차원적 절제 가능성 평가와 포괄적인 통증 관리 및 국소 치료법을 강조했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241240/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20261103-00436) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241240)</small>
+
+---
 <a id="nct-nct04888312"></a>
 #### [전이성 췌장암 환자에서 mitazalimab와 항암화학요법 병용요법의 안전성 및 유효성 평가](https://clinicaltrials.gov/study/NCT04888312)
 <small>Safety and Efficacy of Mitazalimab in Combination With Chemotherapy in Pancreatic Cancer Patients</small>
@@ -2036,21 +2060,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 1명의 환자는 이후 췌십이지장절제술로 성공적으로 전환되었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43097066/) · [DOI](https://doi.org/10.1007/s13304-026-02901-6) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43097066)</small>
-
----
-<a id="doi-10.20944-preprints202611.2284.v1"></a>
-#### [췌장암의 영양 및 운동 중재: 기전, 임상적 근거 및 치료적 시사점](https://europepmc.org/article/PPR/PPR1375793)
-<small>Nutritional and Exercise Interventions in Pancreatic Cancer: Mechanisms, Clinical Evidence, and Therapeutic Implications</small>
-
-`프리프린트` `종설` `지지요법·삶의질` `치료 전반` · 2026-11-23 · Europe PMC (preprint) · Preprints.org · 중요도 0.65
-
-본 연구는 췌장암 환자에서 영양 및 운동 치료의 임상적 근거와 효과를 정리한 서술적 문헌고찰입니다. 췌장암 환자는 영양불량, 췌장 외분비 기능부전(PEI), 근감소증, 암 악액질을 흔히 겪어 치료 내약성이 저하됩니다. 조기 영양 평가, 췌장 효소 대체 요법(PERT), 신체 운동은 환자의 신체 기능과 치료 내약성을 개선하는 유용한 전략입니다. 영양과 운동, 심리적 지원을 결합한 다중모드 사전재활(prehabilitation)은 단일 중재보다 더 큰 이점을 제공할 수 있습니다.
-
-- 췌장 외분비 기능부전 환자에 대한 췌장 효소 대체 요법(PERT)과 맞춤형 영양 상담은 필수적인 지지요법입니다.
-- 오메가-3 보충제는 환자의 체중, 골격근량, 삶의 질 유지에 도움을 줄 수 있으나 생존율 향상 여부는 아직 불확실합니다.
-- 선행보조항암치료 및 전신 항암 치료 중 수행하는 운동은 우수한 안전성과 함께 신체 기능 및 치료 내약성을 높여줍니다.
-- 영양 최적화, 운동, 심리 지원을 통합한 다중모드 사전재활 접근법이 유망한 치료 전략으로 제시됩니다.
-
-<small>[원문](https://europepmc.org/article/PPR/PPR1375793) · [DOI](https://doi.org/10.20944/preprints202611.2284.v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.20944/preprints202611.2284.v1)</small>
 
 ---

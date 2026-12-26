@@ -1,0 +1,61 @@
+{
+ "abstract": "Locally advanced pancreatic cancer (LAPC) involves major vessels, including the celiac axis, superior mesenteric artery, and portal vein-superior mesenteric vein, making curative resection difficult; it has therefore traditionally been classified as unresectable pancreatic cancer. In recent years, the widespread use of chemotherapy regimens such as leucovorin, fluorouracil, irinotecan, and oxaliplatin (FOLFIRINOX) and gemcitabine plus nab-paclitaxel, together with advances in surgical techniques, including vascular resection and reconstruction, arterial divestment, and intestinal autotransplantation, has enabled selected patients with LAPC to undergo curative-intent surgery following conversion therapy, potentially improving their prognosis. However, substantial controversy persists regarding surgical indications and procedure selection, partly owing to differences in surgeons' treatment philosophies, technical expertise, and experience. Moreover, given the marked heterogeneity of pancreatic cancer, conventional morphological classification and response assessment using the Response Evaluation Criteria in Solid Tumors (RECIST) after chemoradiotherapy do not adequately reflect tumor biology or guide subsequent surgical decision-making. A comprehensive evaluation framework grounded in morphological changes, guided by tumor biology, and aimed at improving patient outcomes is therefore urgently needed to identify, on an individualized basis, patients likely to benefit from subsequent surgery while minimizing both undertreatment and overtreatment. Drawing on the existing literature, this article reviews several key issues in the conversion therapy of locally advanced pancreatic cancer, summarizes advances in related knowledge, and provides a reference for improving the level of clinical diagnosis and treatment.",
+ "authors": [
+  "Liu GN",
+  "Hou YK",
+  "Yang YM"
+ ],
+ "categories": [
+  "surgery",
+  "treatment"
+ ],
+ "entities": [
+  "folfirinox",
+  "gem-nabp"
+ ],
+ "evidence": "review",
+ "first_seen": "2026-12-26",
+ "history": [
+  {
+   "date": "2026-12-26",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43241246",
+ "importance": 0.71,
+ "key_points_ko": [
+  "강력한 전신 항암화학요법과 혈관 절제·재건 술식 발전에 힘입어 선별된 국소진행성 환자에서 전환 수술이 가능해졌습니다.",
+  "기존 형태학적 영상 평가 기준(RECIST)은 방사선·항암 치료 후 종양의 실제 생물학적 상태를 반영하기 어렵습니다.",
+  "과잉치료나 과소치료를 피하고 수술 혜택을 극대화하기 위해 종양 생물학에 기반한 종합적 평가 기준이 필요합니다."
+ ],
+ "last_updated": "2026-12-26",
+ "links": {
+  "doi": "10.3760/cma.j.cn112139-20261007-00399",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43241246"
+ },
+ "pub_types": [
+  "English Abstract",
+  "Journal Article"
+ ],
+ "published_at": "2026-12-25",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Zhonghua Wai Ke Za Zhi",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43241246/"
+ },
+ "summary_ko": "주요 혈관을 침범하여 수술이 불가능했던 국소진행성 췌장암(LAPC)의 전환 치료 최신 지견을 정리한 종설 논문입니다. FOLFIRINOX(폴피리녹스) 및 gemcitabine(젬시타빈)과 nab-paclitaxel(나브파클리탁셀) 병용요법의 도입과 혈관 절제·재건 등 수술 기법의 발전으로 일부 환자에서 근치적 절제가 가능해졌습니다. 그러나 기존 고형종양 반응평가기준(RECIST)은 종양의 생물학적 특성을 온전히 반영하지 못해 수술 여부를 결정하는 데 한계가 있습니다. 따라서 수술로 이득을 볼 수 있는 환자를 개별적으로 정확히 선별하기 위한 종합적인 평가 체계가 필요합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "[Conversion therapy for locally advanced pancreatic cancer in the era of systemic therapy]",
+ "title_ko": "전신 항암 치료 시대의 국소진행성 췌장암 전환 치료",
+ "trial": null,
+ "type": "paper"
+}

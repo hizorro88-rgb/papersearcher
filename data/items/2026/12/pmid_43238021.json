@@ -23,7 +23,11 @@
  ],
  "id": "pmid:43238021",
  "importance": 0.64,
- "key_points_ko": [],
+ "key_points_ko": [
+  "주요 병리학적 반응(MPR)은 환자의 12.5%(14명)에서 나타났으며 무병 생존기간(HR 0.211) 및 전체 생존기간(HR 0.311)을 유의하게 개선했습니다.",
+  "CA19-9 수치가 75% 이상 감소한 경우에도 무병 생존기간(HR 0.545) 및 전체 생존기간(HR 0.484)이 유의하게 향상되었습니다.",
+  "영상학적 부분 반응을 보인 51명 중 주요 병리학적 반응을 달성한 환자는 10명(19.6%)에 그쳤습니다."
+ ],
  "last_updated": "2026-12-25",
  "links": {
   "doi": "10.3390/curroncol33120750",
@@ -45,11 +49,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43238021/"
  },
- "summary_ko": "Response assessments after neoadjuvant chemotherapy may be discordant in pancreatic ductal adenocarcinoma. We evaluated their concordance and postoperative prognostic associations in a single-center retrospective cohort of 112 patients with borderline resectable or locally advanced disease who underwent chemotherapy followed by resection during 2016-2024.",
- "summary_source": "excerpt",
+ "summary_ko": "2016년부터 2024년까지 선행화학요법(Neoadjuvant chemotherapy) 후 수술을 받은 경계성 수술 가능 또는 국소 진행성 췌장암 환자 112명을 대상으로 반응 평가 기법 간 불일치와 예후를 평가했습니다. 영상학적 부분 반응을 보인 환자 중 주요 병리학적 반응(MPR)을 달성한 비율은 19.6%에 불과했습니다. 주요 병리학적 반응과 CA19-9 수치의 75% 이상 감소는 무병 생존기간(DFS) 및 전체 생존기간(OS) 향상과 유의한 연관을 보였습니다. 반면 영상학적 반응은 생존기간 향상과 독립적인 연관성을 보이지 않았습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Discordance Between Radiological, Biochemical, and Pathological Response After Neoadjuvant Chemotherapy in Pancreatic Cancer and Their Prognostic Implications: A Retrospective Cohort Study",
- "title_ko": null,
+ "title_ko": "췌장암 선행화학요법 후 영상학적·생화학적·병리학적 반응 간의 불일치와 예후적 의의",
  "trial": null,
  "type": "paper"
 }

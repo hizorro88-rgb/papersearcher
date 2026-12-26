@@ -16,12 +16,103 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 764건 · 최근 30일 297건
+전체 772건 · 최근 30일 294건
 
 월별 보기: [2026-12](basic/2026-12.md) · [2026-11](basic/2026-11.md) · [2026-10](basic/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43241250"></a>
+#### [높은 체질량지수, 높은 공복혈당, 흡연에 기인한 조기 발병 췌장암 사망 부담: 2000~2021년 추세, 2040년 예측 및 단일 기관 증례군 분석](https://pubmed.ncbi.nlm.nih.gov/43241250/)
+<small>[Mortality burden of early-onset pancreatic cancer attributable to high body mass index, high fasting plasma glucose, and smoking: trends from 2000 to 2021, projections to 2040, and a single-center case series]</small>
+
+`논문` `관찰연구` `기초연구` `치료 전반` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.75
+
+본 연구는 글로벌 질병 부담 연구(GBD 2021) 데이터와 단일 기관 코호트를 활용하여 15~49세의 조기 발병 췌장암(EOPC) 사망 부담 및 위험 요인을 분석했습니다. 2000년부터 2021년까지 전 세계적으로 높은 체질량지수(HBMI)와 높은 공복혈당(HFPG)에 기인한 조기 발병 췌장암 사망자 수는 크게 증가한 반면, 흡연에 기인한 사망자는 소폭 감소했습니다. 예측 모델에 따르면 2040년까지 비만과 고혈당에 기인한 사망률은 각각 약 23%, 26% 추가 증가할 것으로 전망되었습니다. 단일 병원 411명의 췌관선암 환자 분석에서는 여성 조기 발병 췌장암 환자에서 비만과 흡연 노출 비율이 유의하게 높았습니다.
+
+- 2000~2021년 사이 높은 체질량지수로 인한 전 세계 조기 발병 췌장암 사망 추정치는 73.99건에서 461.60건으로 523.9% 급증했습니다.
+- 높은 공복혈당에 기인한 조기 발병 췌장암 사망은 54.8% 증가한 반면, 흡연에 기인한 사망은 0.3% 소폭 감소했습니다.
+- 2040년 예측에서 높은 체질량지수 및 높은 공복혈당에 의한 연령 표준화 사망률은 2021년 대비 각각 약 23.0%, 26.0% 증가할 것으로 나타났습니다.
+- 단일 기관 여성 조기 발병 췌장암 환자군에서 높은 체질량지수(교차비 3.706)와 흡연력(교차비 4.779)의 연관성이 유의하게 확인되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241250/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20260529-00229) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241250)</small>
+
+---
+<a id="pmid-43241180"></a>
+#### [절제된 췌관선암에서 Claudin 18.2 발현: 선행항암치료 후의 유병률, 이질성 및 검출률](https://pubmed.ncbi.nlm.nih.gov/43241180/)
+<small>Claudin 18.2 expression in resected pancreatic ductal adenocarcinoma: prevalence, heterogeneity and detectability following neoadjuvant chemotherapy</small>
+
+`논문` `관찰연구` `진단·조기발견` `신약·치료제` `기초연구` `치료 전반` · 2026-11-23 · PubMed · Pathology · 중요도 0.67
+
+단일 기관에서 수술로 절제된 췌관선암 환자 35명의 종양 조직을 대상으로 Claudin 18.2(CLDN18.2)의 발현율과 예후적 가치를 후향적으로 분석했습니다. 전체 환자 중 29%(10명)에서 CLDN18.2 발현이 확인되었고, 중등도 이상의 강한 발현은 14%였습니다. CLDN18.2 발현 여부는 무재발 생존기간이나 전체 생존기간과 유의한 연관성이 없었습니다. 또한 수술 전 선행항암화학요법을 받은 환자군과 치료 전후 조직을 비교한 결과, 항암치료 후 CLDN18.2 발현 검출률이 감소하는 경향을 보였습니다.
+
+- 절제된 췌관선암 조직 35건 중 29%(10건)에서 CLDN18.2 발현이 나타났으며, 중등도~강도(2+/3+) 발현은 14%였습니다.
+- CLDN18.2 발현 여부는 무재발 생존기간(p=0.63) 및 전체 생존기간(p=0.91)과 유의한 관련이 없었습니다.
+- 선행항암치료를 받은 경우 수치상 발현 빈도가 낮았으며(17건 중 3건 vs 즉각 수술 18건 중 7건), 전후 비교가 가능한 6건 중 치료 전 양성 4건이 수술 검체에서는 모두 음성으로 관찰되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241180/) · [DOI](https://doi.org/10.1016/j.pathol.2026.11.003) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241180)</small>
+
+---
+<a id="pmid-43241403"></a>
+#### [PIEZO1의 ERK1/2 신호전달 활성화를 통한 췌장암 신경 주위 침윤 촉진](https://pubmed.ncbi.nlm.nih.gov/43241403/)
+<small>[PIEZO1 promotes perineural invasion of pancreatic cancer by activating ERK1/2 signaling]</small>
+
+`논문` `전임상` `기초연구` `신약·치료제` · 2026-12-20 · PubMed · Nan Fang Yi Ke Da Xue Xue Bao · 중요도 0.64
+
+기계민감성 이온 통로 단백질인 PIEZO1이 췌장암의 신경 주위 침윤(PNI)에 미치는 영향과 조절 기전을 규명한 전임상 연구입니다. 연구진은 췌장암 조직에서 PIEZO1 발현이 증가해 있으며 신경성장인자(NGF)와 밀접한 양의 상관관계를 보임을 확인했습니다. 세포 및 동물 실험 결과, PIEZO1을 억제하거나 ERK1/2 신호경로를 차단했을 때 신경을 따른 암세포의 침윤과 종양 성장이 억제되었습니다.
+
+- 췌장암 조직(70례)에서 정상 인접 조직(20례) 대비 PIEZO1 발현이 유의하게 높았으며, 신경성장인자(NGF) 발현과 유의한 양의 상관관계를 나타냈습니다(P<0.0001).
+- 세포 실험에서 PIEZO1 발현 억제 또는 ERK1/2 저해제(SCH772984) 처리는 암세포 이동 및 신경 성장을 유의하게 감소시켰습니다.
+- 누드마우스 모델에서 PIEZO1 억제 및 ERK 억제는 신경을 따른 종양 성장과 종양 내 혈관 형성을 억제했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241403/) · [DOI](https://doi.org/10.12122/j.issn.1673-4254.2026.12.18) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241403)</small>
+
+---
+<a id="pmid-43241061"></a>
+#### [췌장 편평세포암 및 선편평세포암: 임상적 난제를 유발하는 희귀 조직형](https://pubmed.ncbi.nlm.nih.gov/43241061/)
+<small>Pancreatic squamous and adenosquamous cell carcinomas: Rare histologies causing clinical challenges</small>
+
+`논문` `종설` `치료 전반` `기초연구` `진단·조기발견` · 2026-06-01 · PubMed · Best Pract Res Clin Gastroenterol · 중요도 0.62
+
+췌장의 원발성 편평세포암(PSCC)과 선편평세포암(PASC)은 전체 췌장암의 약 0.005%에서 1.13%를 차지하는 매우 드문 아형입니다. 진단 당시 이미 진행된 상태로 발견되는 경우가 많아 근치적 절제 수술이 가능한 환자는 약 10%에 그칩니다. 전이 단계에서 FOLFIRINOX나 gemcitabine(젬시타빈) 병용 항암화학요법이 일부 효과를 나타냈으나, 수술 후 보조항암화학요법의 명확한 생존 혜택은 입증되지 않았습니다. 현재 표준 진료 지침이 부재하여 다기관 레지스트리 구축을 통한 임상 근거 확립이 필요한 상황입니다.
+
+- 원발성 편평세포암(PSCC)과 선편평세포암(PASC)은 전체 췌장암의 0.005%~1.13%를 차지하며 지난 20년간 PSCC의 발생률이 3배 증가했습니다.
+- 대다수가 진행된 병기에 발견되어 근치적 절제 수술이 가능한 환자는 약 10%에 불과합니다.
+- 전이성 병기에서는 FOLFIRINOX 및 gemcitabine과 nab-paclitaxel 병용요법 등의 전신 항암치료가 제한적인 효과를 보였으나, 수술 후 보조항암치료의 명확한 생존 이득은 관찰되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241061/) · [DOI](https://doi.org/10.1016/j.bpg.2026.102117) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241061)</small>
+
+---
+<a id="pmid-43240320"></a>
+#### [췌장암 공배양 모델에서 옥살리플라틴 투여 시점에 따른 M2 대식세포 유도 암세포 침습 억제 효과](https://pubmed.ncbi.nlm.nih.gov/43240320/)
+<small>Schedule-dependent inhibition of M2 macrophage-induced cancer cell invasion by oxaliplatin in a pancreatic tumor co-culture model</small>
+
+`논문` `전임상` `기초연구` `신약·치료제` · 2026-12-16 · PubMed · Biochem Biophys Res Commun · 중요도 0.57
+
+췌장관선암종(PDAC)에서 종양 연관 대식세포(TAM)는 암세포의 침습을 촉진합니다. 본 연구는 췌장암 세포와 M2 대식세포의 3차원 미세유체 공배양 모델을 이용하여 옥살리플라틴(oxaliplatin) 투여 시기에 따른 암세포 침습 억제 효과를 평가했습니다. 연구 결과 대식세포는 두 시점 모두 70~80% 제거되었으나, 조기 노출군에서만 암 침습이 90% 억제되었고 후기 노출군에서는 56% 억제에 그쳤습니다. 이는 대식세포를 표적으로 하는 치료에서 투여 시점이 중요할 수 있음을 보여줍니다.
+
+- 옥살리플라틴(oxaliplatin)은 조기 및 후기 투여군 모두에서 종양 연관 대식세포를 70~80% 제거했습니다.
+- 공배양 1일 후 투여한 조기 노출군에서는 암세포 침습이 90% 현저히 억제되었습니다.
+- 공배양 3일 후 투여한 후기 노출군에서는 암세포 침습 억제율이 56%에 그쳤습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43240320/) · [DOI](https://doi.org/10.1016/j.bbrc.2026.155054) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43240320)</small>
+
+---
+<a id="doi-10.21203-rs.3.rs-9994717-v1"></a>
+#### [MICAL1의 PI3K/AKT/mTOR 축 조절을 통한 췌장선암종 억제 및 독립적 예후 지표로서의 역할](https://europepmc.org/article/PPR/PPR1402650)
+<small>MICAL1 Acts as an Independent Prognostic Indicator and Tumor Suppressor in Pancreatic Adenocarcinoma by Regulating the PI3K/AKT/mTOR Axis</small>
+
+`프리프린트` `전임상` `기초연구` `치료 전반` · 2026-12-24 · Europe PMC (preprint) · Research Square · 중요도 0.48
+
+본 연구는 췌장선암(PAAD)에서 세포골격 조절 환원효소인 MICAL1의 발현 양상과 예후적 가치, 분자 기전을 분석했습니다. 분석 결과 췌장암 조직에서 MICAL1의 발현이 크게 감소되어 있었으며 발현이 낮을수록 병기가 진전된 상태였습니다. MICAL1 발현이 높은 환자는 전체 생존기간(OS)이 길었고, MICAL1 결핍 시 PI3K/AKT/mTOR 신호 전달 경로가 활성화됨이 확인되었습니다. 연구진은 MICAL1이 종양 억제자 및 예후 바이오마커로서의 가능성을 지닌다고 결론지었습니다.
+
+- MICAL1의 높은 발현은 우수한 전체 생존기간(OS)과 연관되었으며 독립적인 예후 보호 인자로 확인되었습니다(위험비[HR] = 0.504, 95% 신뢰구간: 0.307–0.827, P = 0.007).
+- MICAL1 결핍은 PI3K/AKT/mTOR 신호 전달 경로(PI3K/AKT/mTOR axis)를 활성화시키는 것으로 확인되었습니다.
+- MICAL1 발현은 CD8+ 및 CD4+ T 세포 등 항종양 면역 세포 침윤과 주요 사이토카인(TNF, IL-2) 수준과 양의 상관관계를 보였습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1402650) · [DOI](https://doi.org/10.21203/rs.3.rs-9994717/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-9994717/v1)</small>
+
+---
 <a id="nct-nct08007077"></a>
 #### [인공지능 기반 합성 생명공학을 활용한 췌장암 테라노스틱스용 방사성 핵종 프로브 개발 및 중개 연구](https://clinicaltrials.gov/study/NCT08007077)
 <small>AI-Driven Synthetic Biotechnology for the Construction of Radionuclide Probes and Translational Research in Pancreatic Cancer Theranostics</small>
@@ -53,13 +144,19 @@ search:
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43233991/) · [DOI](https://doi.org/10.1016/S1470-2045(26)00662-5) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43233991)</small>
 
 ---
-<a id="pmid-43239924"></a>
-#### [Unveiling the Radiosensitizing Effect and Mechanism of Wumei Pill on Pancreatic Cancer via Ferroptosis Activation Using Systems Biology](https://pubmed.ncbi.nlm.nih.gov/43239924/)
-`논문` `기타` `기초연구` · 2026-12-24 · PubMed · Integr Cancer Ther · 중요도 0.62
+<a id="pmid-43234941"></a>
+#### [췌관선암에서 예후 예측 인자 및 잠재적 생물학적 표적으로서의 PLAG1: 통합 생물정보학 및 실험적 검증 연구](https://pubmed.ncbi.nlm.nih.gov/43234941/)
+<small>PLAG1 as a prognostic and potential biological target in pancreatic ductal adenocarcinoma: an integrative bioinformatics and experimental validation study</small>
 
-BackgroundThe Wumei Pill (WMP), a traditional Chinese medicine formula, has demonstrated potential in enhancing radiotherapy sensitivity for pancreatic cancer (PC). This study aimed to experimentally validate this radiosensitizing effect and delineate its underlying molecular mechanisms through basic investigations.MethodsAn integrated systems biology approach, incorporating network pharmacology, bioinformatics, and transcriptome sequencing analysis, was employed to identify putative targets of …
+`논문` `전임상` `기초연구` `진단·조기발견` `치료 전반` · 2026-12-22 · PubMed · Clin Exp Med · 중요도 0.64
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43239924/) · [DOI](https://doi.org/10.1177/15347354261520708) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43239924)</small>
+본 연구는 췌관선암(PDAC) 환자의 예후를 예측하고 악성 진행 기전을 규명하기 위해 생물정보학 분석과 세포 실험을 수행했습니다. 연구 결과, PLAG1 유전자의 높은 발현은 췌관선암 환자의 불량한 예후와 연관되어 있었으며 주로 상피세포에서 발현되었습니다. 또한 PLAG1 고발현은 CD8+ T세포 침윤 감소 및 젬시타빈(gemcitabine)과 5-플루오로우라실(5-fluorouracil)에 대한 약물 저항성 가능성과 연관되었습니다. 세포 실험을 통해서도 PLAG1이 암세포의 증식, 이동, 침윤을 촉진함을 검증했습니다.
+
+- PLAG1의 높은 발현은 췌관선암 환자의 불량한 전체생존기간(OS) 예후를 나타내는 유용한 바이오마커로 확인되었습니다.
+- PLAG1 고발현은 낮은 CD8+ T세포 침윤 수준 및 젬시타빈과 5-플루오로우라실 항암제에 대한 저항성 예측치 상승과 연관되었습니다.
+- 세포 실험(in vitro)에서 PLAG1이 췌관선암 세포의 증식, 이동 및 침윤을 직접적으로 촉진하는 것으로 나타났습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43234941/) · [DOI](https://doi.org/10.1007/s10238-026-02434-7) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43234941)</small>
 
 ---
 <a id="doi-10.21203-rs.3.rs-11943526-v1"></a>
@@ -77,6 +174,36 @@ BackgroundThe Wumei Pill (WMP), a traditional Chinese medicine formula, has demo
 <small>[원문](https://europepmc.org/article/PPR/PPR1401236) · [DOI](https://doi.org/10.21203/rs.3.rs-11943526/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-11943526/v1)</small>
 
 ---
+<a id="pmid-43233972"></a>
+#### [췌장암 치료를 위한 자가포식 및 피리미딘 대사의 활용](https://pubmed.ncbi.nlm.nih.gov/43233972/)
+<small>Leveraging autophagy and pyrimidine metabolism to target pancreatic cancer</small>
+
+`논문` `전임상` `기초연구` `신약·치료제` `치료 전반` · 2026-12-23 · PubMed · Mol Cell · 중요도 0.56
+
+본 연구는 췌관선암(PDA)에서 자가포식(autophagy) 억제 시 발생하는 대사 적응 기전을 규명했습니다. 지속적인 자가포식 억제는 췌장암 세포의 피리미딘 대사 경로를 변화시켜 피리미딘 유사체(pyrimidine analogs) 항암제에 대한 감수성을 현저히 높였습니다. 연구진은 자가포식 활성화 키나아제 1/2(ULK1/2) 억제제와 피리미딘 유사체 항암제의 유효한 병용 치료 전략을 제시했습니다.
+
+- 지속적인 자가포식 억제는 췌장암 세포의 피리미딘 유사체 항암제 감수성을 크게 증가시킵니다.
+- 자가포식 억제 시 신규 피리미딘 합성 효소가 감소하고 회수 경로가 활성화되어 피리미딘 유사체 흡수가 늘어납니다.
+- ULK1/2 억제제를 포함한 자가포식 억제제와 피리미딘 유사체의 효과적인 병용 조합을 확인했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43233972/) · [DOI](https://doi.org/10.1016/j.molcel.2026.12.003) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43233972)</small>
+
+---
+<a id="pmid-43239924"></a>
+#### [시스템 생물학 기반 오매환(Wumei Pill)의 철사멸 활성화를 통한 췌장암 방사선 감작 효과 및 작용 기전 규명](https://pubmed.ncbi.nlm.nih.gov/43239924/)
+<small>Unveiling the Radiosensitizing Effect and Mechanism of Wumei Pill on Pancreatic Cancer via Ferroptosis Activation Using Systems Biology</small>
+
+`논문` `전임상` `신약·치료제` `치료 전반` `기초연구` · 2026-12-24 · PubMed · Integr Cancer Ther · 중요도 0.56
+
+본 연구는 전통 한약 처방인 오매환(Wumei Pill, WMP)이 췌장암의 방사선 치료 민감도를 높이는 분자 기전을 규명한 전임상 연구입니다. 연구진은 네트워크 약리학과 전사체 시퀀싱 및 세포·동물 실험을 통해 방사선 내성 췌장암의 특성을 분석했습니다. 연구 결과, 췌장암 세포는 GSTP1 유전자를 상향 조절하여 지질 과산화와 철사멸(ferroptosis)을 억제함으로써 방사선 내성을 얻는 것으로 확인되었습니다. 오매환은 GSTP1/ALOX5 축을 표적으로 작용하여 철사멸을 다시 활성화함으로써 방사선 내성을 역전시켰습니다.
+
+- 세포 및 동물 실험을 통해 오매환(WMP)이 췌장암의 방사선 내성을 역전시키는 방사선 감작(radiosensitizing) 효과를 확인했습니다.
+- 췌장암 세포는 GSTP1(Glutathione S-transferase P1)을 상향 조절하여 ALOX5 매개 철사멸(ferroptosis)을 억제함으로써 방사선 내성을 획득합니다.
+- 오매환은 GSTP1/ALOX5 축을 조절하여 지질 과산화 및 철사멸을 재활성화함으로써 방사선 치료 효과를 높입니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43239924/) · [DOI](https://doi.org/10.1177/15347354261520708) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43239924)</small>
+
+---
 <a id="pmid-43237049"></a>
 #### [이시성 방광 요세포암, 대장 선암 및 췌장 선암: 증례 보고](https://pubmed.ncbi.nlm.nih.gov/43237049/)
 <small>Metachronous Bladder Urothelial Carcinoma, Colorectal Adenocarcinoma, and Pancreatic Adenocarcinoma: A Case Report</small>
@@ -92,21 +219,6 @@ BackgroundThe Wumei Pill (WMP), a traditional Chinese medicine formula, has demo
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43237049/) · [DOI](https://doi.org/10.7759/cureus.120151) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13899239/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43237049)</small>
 
 ---
-<a id="pmid-43236016"></a>
-#### [서비빈(Survivin), 미세소관 기반 당분해 허브 형성을 유도하여 췌장암 성장 촉진](https://pubmed.ncbi.nlm.nih.gov/43236016/)
-<small>Survivin Promotes the Formation of a Microtubule-Based Glycolytic Hub</small>
-
-`논문` `전임상` `기초연구` `신약·치료제` · 2026-12-15 · PubMed · bioRxiv · 중요도 0.47
-
-본 연구는 변이형 KRAS(oncogenic KRAS)가 췌장관선암(PDAC) 세포 및 환자 유래 오가노이드에서 당분해 작용을 촉진하는 새로운 대사 기전을 규명했습니다. 연구진은 KRAS 신호 전달의 핵심 파트너로서 서비빈(Survivin) 단백질이 증가하며 당분해 대사 재프로그래밍에 필수적임을 밝혔습니다. 서비빈은 미세소관 기반의 특수 구조를 만들어 주요 당분해 효소들을 집결시킴으로써 당분해 작용을 촉진합니다. 서비빈 억제 시 췌장암 세포의 당분해와 성장이 저해되어 새로운 KRAS 의존성 암 치료 표적으로서의 가능성을 제시합니다.
-
-- 변이형 KRAS는 췌장관선암 세포 및 환자 유래 오가노이드에서 서비빈(Survivin)의 발현을 유의하게 증가시킵니다.
-- 서비빈은 침윤소 장미꽃 모양(invadosome rosettes)과 유사한 미세소관 구조를 형성하여 당분해 효소인 TPI와 GAPDH를 모으고 당분해 활성을 촉진합니다.
-- 서비빈 발현을 억제하면 췌장암 세포의 당분해 활성과 세포 성장이 효과적으로 억제됩니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43236016/) · [DOI](https://doi.org/10.64898/2026.08.28.747899) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13895292/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43236016)</small>
-
----
 <a id="pmid-43234890"></a>
 #### [PLAU, PI3K/AKT/mTORC1 신호전달 경로를 통한 MMP2/9 및 FSCN1 상향 조절로 췌장암 진행 촉진](https://pubmed.ncbi.nlm.nih.gov/43234890/)
 <small>PLAU orchestrates pancreatic cancer progression via PI3K/AKT/mTORC1-mediated upregulation of MMP2/9 and FSCN1</small>
@@ -120,6 +232,21 @@ BackgroundThe Wumei Pill (WMP), a traditional Chinese medicine formula, has demo
 - PLAU는 PI3K/AKT/mTORC1 신호전달 경로를 가동하여 MMP2/9 및 FSCN1의 발현을 유도함으로써 암 진행을 촉진함을 확인했습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43234890/) · [DOI](https://doi.org/10.1038/s41698-026-01713-6) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43234890)</small>
+
+---
+<a id="pmid-43236016"></a>
+#### [서비빈(Survivin), 미세소관 기반 당분해 허브 형성을 유도하여 췌장암 성장 촉진](https://pubmed.ncbi.nlm.nih.gov/43236016/)
+<small>Survivin Promotes the Formation of a Microtubule-Based Glycolytic Hub</small>
+
+`논문` `전임상` `기초연구` `신약·치료제` · 2026-12-15 · PubMed · bioRxiv · 중요도 0.47
+
+본 연구는 변이형 KRAS(oncogenic KRAS)가 췌장관선암(PDAC) 세포 및 환자 유래 오가노이드에서 당분해 작용을 촉진하는 새로운 대사 기전을 규명했습니다. 연구진은 KRAS 신호 전달의 핵심 파트너로서 서비빈(Survivin) 단백질이 증가하며 당분해 대사 재프로그래밍에 필수적임을 밝혔습니다. 서비빈은 미세소관 기반의 특수 구조를 만들어 주요 당분해 효소들을 집결시킴으로써 당분해 작용을 촉진합니다. 서비빈 억제 시 췌장암 세포의 당분해와 성장이 저해되어 새로운 KRAS 의존성 암 치료 표적으로서의 가능성을 제시합니다.
+
+- 변이형 KRAS는 췌장관선암 세포 및 환자 유래 오가노이드에서 서비빈(Survivin)의 발현을 유의하게 증가시킵니다.
+- 서비빈은 침윤소 장미꽃 모양(invadosome rosettes)과 유사한 미세소관 구조를 형성하여 당분해 효소인 TPI와 GAPDH를 모으고 당분해 활성을 촉진합니다.
+- 서비빈 발현을 억제하면 췌장암 세포의 당분해 활성과 세포 성장이 효과적으로 억제됩니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43236016/) · [DOI](https://doi.org/10.64898/2026.08.28.747899) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13895292/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43236016)</small>
 
 ---
 <a id="pmid-43222161"></a>
@@ -2158,126 +2285,5 @@ Molecules 저널은 XYL-1과 olaparib(올라파립)의 췌장암 성장 억제 �
 - 인터페론 관련 대식세포 상태는 선행치료(neoadjuvant therapy) 후 조직 및 전이성 병변 검체에서도 검출되었습니다.
 
 <small>[원문](https://europepmc.org/article/PPR/PPR1387404) · [DOI](https://doi.org/10.21203/rs.3.rs-11817008/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-11817008/v1)</small>
-
----
-<a id="pmid-43144995"></a>
-#### [필라민 C는 췌장암에서 YAP-TEAD3-MFGE8 경로를 통해 암 줄기세포성과 젬시타빈 저항성을 유발합니다](https://pubmed.ncbi.nlm.nih.gov/43144995/)
-<small>Filamin C Drives Cancer Stemness and Gemcitabine Resistance via the YAP-TEAD3-MFGE8 Axis in Pancreatic Cancer</small>
-
-`논문` `전임상` `기초연구` `신약·치료제` `치료 전반` · 2026-12-06 · PubMed · Adv Sci (Weinh) · 중요도 0.64
-
-본 연구는 췌관선암(PDAC)에서 암 줄기세포 유지와 젬시타빈(GEM) 저항성을 유발하는 핵심 조절 인자로 필라민 C(FLNC)를 규명했습니다. FLNC는 핵 내 YAP 활성을 유지하여 줄기세포 마커와 MFGE8의 발현을 증가시키고, 이는 섬유모세포의 축적을 유도합니다. 구조 기반 약물 스크리닝을 통해 FDA 승인 약물인 rifabutin이 FLNC 단백질에 작용함을 확인했습니다. 젬시타빈과 rifabutin의 병용 투여는 동소이식 모델에서 종장 성장을 현저히 억제했습니다. 초록에 환자 수나 구체적인 임상 수치는 명시되지 않았습니다.
-
-- 필라민 C(FLNC)는 췌관선암(PDAC)에서 높게 발현되며 예후 불량과 연관됩니다.
-- FLNC 억제는 CD133+ 암 줄기세포(CSC) 집단을 줄이고 젬시타빈(GEM) 감수성을 높입니다.
-- FLNC는 YAP-TEAD3 경로를 통해 CD133과 MFGE8을 활성화하고 종양 미세환경을 조절합니다.
-- Rifabutin과 젬시타빈의 병용 투여는 동물 모델에서 종양 성장을 크게 억제했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43144995/) · [DOI](https://doi.org/10.1002/advs.79169) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13841648/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43144995)</small>
-
----
-<a id="pmid-43151611"></a>
-#### [췌장암 미세환경 내 일탄소 대사 기반 세포 간 대사 상호작용 및 면역 전환 연구](https://pubmed.ncbi.nlm.nih.gov/43151611/)
-<small>Research on the development of cross-cellular metabolic interactions and immune transformation driven by one carbon metabolism in the pancreatic cancer microenvironment</small>
-
-`논문` `종설` `기초연구` `치료 전반` · 2026-11-23 · PubMed · Front Immunol · 중요도 0.64
-
-본 논문은 췌장관선암(PDAC) 미세환경에서 일탄소 대사가 종양 세포, 암 연관 섬유아세포(CAF), 면역 세포 간 대사 연결성에 미치는 영향을 분석한 종설 논문입니다. 세린 합성, 일탄소 대사의 구획화, RNA 수식이 종양의 생합성과 스트레스 적응에 미치는 역할을 설명했습니다. 또한 대사물질 변화가 T 세포와 거대세포(macrophage) 기능에 미치는 영향을 다루며 동적 평가 체계 구축의 필요성을 강조했습니다.
-
-- 췌장암의 영양 제한 미세환경에서 일탄소 대사 기질 활용은 종양 적응과 면역 기능에 중요한 요인입니다.
-- 암 연관 섬유아세포(CAF)와 종양 세포, 면역 세포 간의 기질 소비·방출·재활용 과정을 분석했습니다.
-- 대사 바이오마커, 주요 효소 억제제 및 화학요법·면역치료·페롭토시스(ferroptosis) 유도 복합 치료의 연구 동향을 평가했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43151611/) · [DOI](https://doi.org/10.3389/fimmu.2026.2005980) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13842343/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43151611)</small>
-
----
-<a id="pmid-43150797"></a>
-#### [췌장의 생리적 및 병리적 상태에서 서브스턴스 P의 역할](https://pubmed.ncbi.nlm.nih.gov/43150797/)
-<small>Role of Substance P in Physiological and Pathological States of the Pancreas</small>
-
-`논문` `종설` `기초연구` `지지요법·삶의질` · 2026-10-27 · PubMed · Neuroendocrinology · 중요도 0.62
-
-본 논문은 췌장 내에서 서브스턴스 P(Substance P, SP)와 그 수용체인 신경키닌-1 수용체(NK-1R) 축의 역할을 분석한 종합 논문입니다. 정상 생리 상태에서 SP는 췌장의 외분비 및 내분비 기능을 조절하는 데 기여합니다. 그러나 췌장염에서는 신경성 염증과 만성 통증을 유발하며, 췌장암에서는 암 세포의 악성 행동과 신경 주위 침윤(perineural invasion)을 강화하는 것으로 나타났습니다. 이에 따라 SP/NK-1R 축은 췌장 질환의 새로운 치료 표적으로 주목받고 있습니다.
-
-- 서브스턴스 P(SP)는 신경키닌-1 수용체(NK-1R)를 통해 췌장의 외분비 및 내분비 생리 기능을 조절합니다.
-- 췌장염 병리 상태에서 SP/NK-1R 신호 전달은 신경성 염증과 만성 통증을 유발합니다.
-- 췌장암에서는 암의 악성 특성을 강화하고 신경 주위 침윤을 촉진하는 역할을 합니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43150797/) · [DOI](https://doi.org/10.1159/nen/advag015) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43150797)</small>
-
----
-<a id="pmid-43151732"></a>
-#### [KIR3DL3 억제를 통한 B7H7 매개 면역 억제 완화 및 췌장암 CAR-T 세포 치료 효과 향상](https://pubmed.ncbi.nlm.nih.gov/43151732/)
-<small>KIR3DL3 silencing relieves B7H7-mediated suppression and enhances CAR-T cell therapy in pancreatic cancer</small>
-
-`논문` `전임상` `신약·치료제` `치료 전반` `기초연구` · 2026-11-18 · PubMed · Mol Ther Oncol · 중요도 0.59
-
-췌장암 모델에서 B7H7과 KIR3DL3의 결합 경로가 키메라 항원 수용체 T세포(CAR-T)의 기능을 저해하는 원인임을 확인했습니다. 연구진은 short hairpin RNA(shRNA)를 이용해 KIR3DL3 유전자 발현을 억제한 개량형 CAR-T 세포를 제작했습니다. 이 개량된 CAR-T 세포는 췌장암 동물이식 모델에서 면역 세포 소진이 감소하고 세포독성 및 장기 지속성이 강화되어 우수한 항암 효과를 보였습니다. 본 연구는 췌장암 등 고형암에 대한 차세대 CAR-T 치료 전략으로 KIR3DL3 억제의 가능성을 제시합니다.
-
-- 췌장암 세포의 B7H7과 CAR-T 세포의 KIR3DL3 결합이 CAR-T 세포의 세포독성을 저해하는 면역 관문 경로임을 발견했습니다.
-- KIR3DL3 발현을 억제한 CAR-T 세포는 만성 항원 노출 환경에서도 소진이 줄어들고 세포 증식 및 염증성 사이토카인 분비 능력이 향상되었습니다.
-- B7H7 양성 췌장암 마우스 모델에서 KIR3DL3 억제 CAR-T 세포는 생체 내 지속성이 개선되고 종양 억제 효과가 크게 향상되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43151732/) · [DOI](https://doi.org/10.1016/j.omton.2026.201397) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13843349/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43151732)</small>
-
----
-<a id="pmid-43149701"></a>
-#### [섬유아세포에 의해 유도되는 췌관선암(PDAC) 대사](https://pubmed.ncbi.nlm.nih.gov/43149701/)
-<small>Fibroblast-driven PDAC metabolism</small>
-
-`논문` `전임상` `기초연구` · 2026-12-07 · PubMed · Nat Cancer · 중요도 0.54
-
-본 논문은 췌관선암(PDAC) 미세환경 내 섬유아세포가 암 대사에 미치는 영향을 다룬 기전 연구 논문입니다. 구체적인 연구 데이터 및 세부 결론은 제공된 텍스트에 명시되지 않았습니다. 기초 연구 수준의 상호작용 분석을 다루고 있습니다.
-
-- 섬유아세포와 췌관선암의 대사 상호작용을 다룬 논문입니다.
-- 세부적인 연구 수치 및 결과는 초록에 명시되지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43149701/) · [DOI](https://doi.org/10.1038/s43018-026-01295-z) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43149701)</small>
-
----
-<a id="pmid-43145368"></a>
-#### [이중 표적 마이크로스피어를 통한 췌장암의 비가역적 전기천공술 후 기질-면역 장벽의 시공간적 재구성](https://pubmed.ncbi.nlm.nih.gov/43145368/)
-<small>Temporal remodeling of the post-irreversible electroporation stromal-immune barrier in pancreatic cancer via dual-targeted microspheres</small>
-
-`논문` `전임상` `신약·치료제` `치료 전반` `기초연구` · 2026-09-15 · PubMed · J Nanobiotechnology · 중요도 0.52
-
-본 연구는 췌장암 치료 시 비가역적 전기천공술(IRE)의 치료 한계를 극복하기 위해 일산화질소(NO)와 황화수소(H2S)를 순차적으로 방출하는 섬유-마이크로스피어(NOHSM) 플랫폼을 개발했습니다. NOHSM은 췌장암 세포 주변의 빽빽한 세포외 기질 장벽을 파괴하고 시술 후 유발되는 면역억제 환경을 개선했습니다. 마우스 췌장암 모델에서 IRE 시술 후 NOHSM을 국소 투여한 결과, 국소 종양 성장이 크게 억제되었습니다. 또한 원격 간 및 폐 전이까지 억제하는 전신 원격 효과(abscopal effect)가 나타났습니다.
-
-- 마우스 췌장암 모델에서 비가역적 전기천공술(IRE)과 NOHSM 병용 치료 시 국소 종양 억제 효과가 확인되었습니다.
-- 치료 후 전신 원격 효과가 유발되어 원격 간 및 폐 전이 형성이 억제되었습니다.
-- NOHSM은 암 기질을 해체하고 수지상세포 성숙, M1 대식세포 재분화, CD8+ T 세포의 세포독성을 촉진했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43145368/) · [DOI](https://doi.org/10.1186/s12951-026-05077-8) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13843196/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43145368)</small>
-
----
-<a id="pmid-43152757"></a>
-#### [원자힘 현미경과 공간 전사체학의 통합 공간 분석을 통한 종양 생태계의 생체물리학적 특성 규명](https://pubmed.ncbi.nlm.nih.gov/43152757/)
-<small>Integrated Spatial Analysis of Atomic Force Microscopy and Transcriptomics Dissects Biophysical Properties of Tumor Ecosystems</small>
-
-`논문` `전임상` `기초연구` `진단·조기발견` `지지요법·삶의질` · 2026-12-08 · PubMed · Cancer Res · 중요도 0.49
-
-본 연구진은 조직의 국소 강도(stiffness) 측정값과 세포 상태를 단일 세포 수준에서 결합하는 공간 분석 기술인 SAM-T를 개발했습니다. 이 기술을 췌장관선암(PDAC) 및 비소세포폐암(NSCLC) 환자 검체에 적용하여 조직이 단단한 부위에 위치한 암세포에서 기계 자극 감수성 프로그램이 공통적으로 상향 조절됨을 확인했습니다. 특히 췌장암 조직에서는 면역 세포 활성도가 높은 영역의 섬유아세포에서 국소 강도 증가와 인터페론 활성이 함께 상승하는 기계-면역-기질 축을 확인했습니다. 본 연구는 물리적 미세환경이 종양 행동에 미치는 영향을 규명할 수 있는 새로운 분석 틀을 제공합니다.
-
-- 원자힘 현미경(AFM), 조직학, 공간 전사체학(spatial transcriptomics), 단일핵 RNA 시퀀싱을 결합한 SAM-T 분석 플랫폼을 개발했습니다.
-- 단단한 종양 영역에 있는 악성 암세포일수록 기계 반응성 유전자 프로그램 발현이 유의하게 증가했습니다.
-- 췌장암 환자 검체 분석을 통해 섬유아세포의 국소 강도 상승과 면역 세포 활성이 연동되는 기계-면역-기질 축을 확인했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43152757/) · [DOI](https://doi.org/10.1158/0008-5472.CAN-25-1550) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43152757)</small>
-
----
-<a id="pmid-43147962"></a>
-#### [췌장액 세포학에서 반지세포 양상은 고등급 이형성증 또는 침윤성 암종을 동반한 장형 췌관내 유두상 점액성 종양(IPMN)을 시사합니다](https://pubmed.ncbi.nlm.nih.gov/43147962/)
-<small>Signet-Ring Cell Pattern in Pancreatic Juice Cytology Indicates Intestinal-Type Intraductal Papillary Mucinous Neoplasm with High-Grade Dysplasia or Invasive Carcinoma</small>
-
-`논문` `관찰연구` `진단·조기발견` `기초연구` · 2026-12-02 · PubMed · Acta Cytol · 중요도 0.69
-
-이 연구는 췌관내 유두상 점액성 종양(IPMN) 환자의 췌장액 세포학(PJC) 검체에서 반지세포(signet-ring cell, SRC) 양상과 같은 세포들의 진단적 의의를 평가하기 위해 후향적으로 분석했습니다. 조직학적 등급과 아형에 따라 분석한 결과, 반지세포 유사 세포는 저등급 이형성증의 5.0%, 고등급 이형성증의 26.9%, 침윤성 암종의 47.1%에서 관찰되었습니다. 30개 이상의 반지세포 유사 세포가 존재하는 '반지세포 양상(SRC pattern)'은 고등급 이형성증 및 침윤성 암종을 진단하는 최적의 기준이었으며 100%의 특이도와 양성 예측도를 보였습니다. 연구 결과는 반지세포 양상이 고등급 이형성증이나 침윤성 암종, 특히 장형(intestinal-type) IPMN을 진단하는 데 도움이 되는 세포학적 소견임을 시사합니다.
-
-- 반지세포 유사 세포는 저등급 이형성증 5.0%(1/20), 고등급 이형성증 26.9%(7/26), 침윤성 암종 47.1%(8/17)에서 관찰되었습니다.
-- 30개 이상의 반지세포 유사 세포가 있는 '반지세포 양상'은 고등급 이형성증 및 침윤성 암종 진단 시 100%의 특이도와 양성 예측도를 나타냈습니다.
-- 반지세포 유사 세포를 보인 환자 16명 중 조직학적 아형은 위형(gastric-type) 4명, 장형(intestinal-type) 12명이었습니다.
-- 위형 IPMN은 황색~주황색 점액과 함께 30개 미만의 반지세포 유사 세포를 보였고, 장형 IPMN은 투명~분홍색 점액과 함께 30개 이상의 세포를 보였습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43147962/) · [DOI](https://doi.org/10.1159/000551473) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43147962)</small>
 
 ---

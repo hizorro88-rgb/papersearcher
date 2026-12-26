@@ -1,0 +1,63 @@
+{
+ "abstract": "The overall prognosis for patients with pancreatic cancer is extremely poor, and phase Ⅲ randomized controlled trials provide the key evidence for updating systemic treatment strategies. This article reviews advances in systemic therapy for unresectable locally advanced and metastatic pancreatic cancer, as well as for neoadjuvant, conversion, and adjuvant therapies. In terms of chemotherapy, FOLFIRINOX, albumin-bound paclitaxel combined with gemcitabine, and NALIRIFOX constitute the main first-line treatment options for advanced pancreatic cancer; liposomal irinotecan in combination with fluorouracil/calcium folinate is the standard second-line treatment regimen. In the perioperative setting, results from multiple phase Ⅲ clinical trials suggest that neoadjuvant and conversion therapies can achieve tumor downstaging, with some patients gaining the opportunity for surgical resection. The results of the China CISPD-1 trial confirmed that sequential neoadjuvant regimens can improve survival in patients with resectable pancreatic cancer. In the field of targeted therapy, significant breakthroughs have been made in the research on pan-RAS inhibitors and KRAS G12D protein degraders; poly (ADP-ribose) polymerase inhibitors offer a maintenance treatment option for individuals with germline mutations in breast cancer susceptibility genes. The benefits of immunotherapy are limited to a small subset of patients with high microsatellite instability/mismatch-repair deficiency; immunotherapy combined with radiotherapy, cell therapy, and other strategies remains exploratory. Current systemic treatments for pancreatic cancer still face challenges, including limited survival benefits and a lack of precise screening biomarkers. Future efforts should leverage molecular subtyping to achieve precise stratification, promote multimodal combination therapies, and enhance high-quality clinical research in the Chinese population, thereby further improving the prognosis for patients with pancreatic cancer.",
+ "authors": [
+  "Wei TH",
+  "Tan K",
+  "Yang T",
+  "Huang B",
+  "Du XL",
+  "Yang YL",
+  "Yang ZY"
+ ],
+ "categories": [
+  "drug",
+  "surgery",
+  "treatment",
+  "diagnosis"
+ ],
+ "entities": [
+  "nalirifox",
+  "folfirinox"
+ ],
+ "evidence": "rct",
+ "first_seen": "2026-12-26",
+ "history": [
+  {
+   "date": "2026-12-26",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43241247",
+ "importance": 0.9,
+ "key_points_ko": [],
+ "last_updated": "2026-12-26",
+ "links": {
+  "doi": "10.3760/cma.j.cn112139-20260528-00224",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43241247"
+ },
+ "pub_types": [
+  "English Abstract",
+  "Journal Article"
+ ],
+ "published_at": "2026-12-25",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Zhonghua Wai Ke Za Zhi",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43241247/"
+ },
+ "summary_ko": "The overall prognosis for patients with pancreatic cancer is extremely poor, and phase Ⅲ randomized controlled trials provide the key evidence for updating systemic treatment strategies. This article reviews advances in systemic therapy for unresectable locally advanced and metastatic pancreatic cancer, as well as for neoadjuvant, conversion, and adjuvant therapies.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "[Evolution of systemic therapy for pancreatic cancer and frontier exploration in clinical research]",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

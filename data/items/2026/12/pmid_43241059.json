@@ -1,0 +1,60 @@
+{
+ "abstract": "Gastroenteropancreatic neuroendocrine neoplasms (GEP-NENs) represent a highly diverse group of tumors. Although traditionally considered rare, their global prevalence and distribution are constantly increasing. GEP-NENs are distinguished into well-differentiated neuroendocrine tumors (NETs) and poorly differentiated neuroendocrine carcinomas (NECs) based on morphological features and proliferation following the updated 2022 WHO classification. The management of these tumors requires a highly individual approach and relies on specialized multidisciplinary teams (MDTs). The present review provides a comprehensive overview of non-functioning tumors and functional hormonal syndromes and presents site-specific diagnostic algorithms that integrate biochemical markers, advanced cross-sectional imaging, and functional somatostatin receptor imaging. It examines the evolving landscape of systemic therapies, including somatostatin analogs (SSAs), targeted molecular therapies, peptide receptor radionuclide therapies (PRRTs), and cytotoxic chemotherapy. Despite recent advances, there are still several areas of clinical uncertainty, underscoring the need for ongoing research, prospective studies, and cautious clinical decision-making.",
+ "authors": [
+  "Kos-Kudła B",
+  "Malczewska-Herman A"
+ ],
+ "categories": [
+  "treatment",
+  "diagnosis",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-26",
+ "history": [
+  {
+   "date": "2026-12-26",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43241059",
+ "importance": 0.55,
+ "key_points_ko": [
+  "2022년 WHO 기준에 따라 형태학적 특징과 증식도를 바탕으로 고분화 종양(NETs)과 저분화 암종(NECs)으로 분류합니다.",
+  "소마토스타틴 유사체(SSAs), 분자 표적치료, 펩타이드 수용체 방사성핵종 치료(PRRT), 세포독성 항암화학요법 등 다양한 전신 치료가 활용됩니다.",
+  "정확한 진단과 치료를 위해 다학제 진료팀(MDT) 기반의 개별화된 접근 방식이 권장됩니다."
+ ],
+ "last_updated": "2026-12-26",
+ "links": {
+  "doi": "10.1016/j.bpg.2026.102176",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43241059"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-09",
+ "relevance": 0.36,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Best Pract Res Clin Gastroenterol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43241059/"
+ },
+ "summary_ko": "위장관·췌장 신경내분비종양(GEP-NENs)은 매우 다양한 형태를 보이는 종양군으로, 최근 유병률이 지속적으로 증가하고 있습니다. 2022년 세계보건기구(WHO) 분류에 따라 고분화 신경내분비종양(NETs)과 저분화 신경내분비암종(NECs)으로 구분됩니다. 본 종설 논문은 호르몬을 분비하지 않는 비기능성 종양과 기능성 호르몬 증후군, 그리고 생화학적 지표 및 소마토스타틴 수용체 영상 등을 통합한 진단 알고리즘을 다룹니다. 또한 소마토스타틴 유사체(SSAs), 표적치료제, 펩타이드 수용체 방사성핵종 치료(PRRT), 세포독성 항암요법 등 발전하는 전신 치료 접근법을 종합적으로 제시합니다.",
+ "summary_source": "llm",
+ "tags": [
+  "신경내분비종양"
+ ],
+ "title": "Gastroenteropancreatic neuroendocrine neoplasms: General review",
+ "title_ko": "위장관·췌장 신경내분비종양: 종합적 고찰",
+ "trial": null,
+ "type": "paper"
+}

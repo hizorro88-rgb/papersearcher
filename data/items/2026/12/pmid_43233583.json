@@ -6,8 +6,8 @@
   "Giorgakis E"
  ],
  "categories": [
-  "diagnosis",
   "surgery",
+  "diagnosis",
   "treatment"
  ],
  "entities": [],
@@ -21,8 +21,12 @@
   }
  ],
  "id": "pmid:43233583",
- "importance": 0.62,
- "key_points_ko": [],
+ "importance": 0.58,
+ "key_points_ko": [
+  "일본 추적관찰 코호트에 따르면 IPMN 추적 중 관찰된 암의 약 절반은 낭종의 진행이 아닌 동반 췌장암(PDAC)이었습니다.",
+  "낭종 크기, 췌관 지름, 성장 속도는 동반 췌장암 발생을 예측하지 못했습니다.",
+  "기존 교토 가이드라인의 수술 적응증을 유지하면서 전체 췌장 평가와 환자의 수술 수행 능력을 결합한 LFH 프레임워크를 제안했습니다."
+ ],
  "last_updated": "2026-12-25",
  "links": {
   "doi": "10.1016/j.suronc.2026.102630",
@@ -45,11 +49,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43233583/"
  },
- "summary_ko": "Intraductal papillary mucinous neoplasms (IPMNs) create two related but distinct oncologic problems: progression of the index cyst and pancreatic ductal adenocarcinoma (PDAC) arising elsewhere in the gland. In large Japanese surveillance cohorts, roughly half of the carcinomas observed during follow-up were concomitant PDACs (PDACs arising independently of the index IPMN rather than through its progression), and cyst size, duct diameter and growth did not predict them.",
- "summary_source": "excerpt",
+ "summary_ko": "췌관 내 유두상 점액 종양(IPMN)은 지표 낭종의 진행과 췌장의 다른 부위에서 발생하는 췌관선암(PDAC)이라는 두 가지 관련 문제를 일으킵니다. 일본의 대규모 추적관찰 코호트 연구에 따르면 추적 기간 중 관찰된 암의 약 절반은 IPMN의 직접적 진행이 아닌 독립적으로 발생한 동반 췌장암이었습니다. 연구진은 기존 교토 가이드라인(Kyoto guidelines)의 위험 기준을 보완하여 병변, 췌장 전체 병소, 환자 상태를 다학제적으로 고려하는 병변-병소-호스트(LFH) 프레임워크를 제안했습니다. 이 구조가 실제 환자 결과에 미치는 영향은 향후 검증이 필요합니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Beyond the cyst: A lesion-field-host framework for risk assessment and surgical decision-making in IPMN",
- "title_ko": null,
+ "title_ko": "낭종을 넘어: 췌관 내 유두상 점액 종양(IPMN)의 위험 평가 및 수술 결정을 위한 병변-병소-호스트(LFH) 프레임워크",
  "trial": null,
  "type": "paper"
 }

@@ -108,15 +108,46 @@ search:
 | [진행성 췌장선암 치료에서 항암화학요법과 비가역적 전기천공법(IRE)](../trials/NCT03484299.md) | 1상 | 모집 중 | - |
 | [경계성 절제 가능 췌장암 환자에서 방사선치료와 병용한 수술 전 선행치료로서 CAN-2409의 2상 임상시험](../trials/NCT02446093.md) | 2상 | 완료 | - |
 
-## 타임라인 (46)
+## 타임라인 (49)
 
+<a id="pmid-43241247"></a>
+#### [[Evolution of systemic therapy for pancreatic cancer and frontier exploration in clinical research]](https://pubmed.ncbi.nlm.nih.gov/43241247/)
+`논문` `무작위` `신약·치료제` `수술` `치료 전반` `진단·조기발견` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.90
+
+The overall prognosis for patients with pancreatic cancer is extremely poor, and phase Ⅲ randomized controlled trials provide the key evidence for updating systemic treatment strategies. This article reviews advances in systemic therapy for unresectable locally advanced and metastatic pancreatic cancer, as well as for neoadjuvant, conversion, and adjuvant therapies.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241247/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20260528-00224) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241247)</small>
+
+---
+<a id="pmid-43241246"></a>
+#### [전신 항암 치료 시대의 국소진행성 췌장암 전환 치료](https://pubmed.ncbi.nlm.nih.gov/43241246/)
+<small>[Conversion therapy for locally advanced pancreatic cancer in the era of systemic therapy]</small>
+
+`논문` `종설` `수술` `치료 전반` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.71
+
+주요 혈관을 침범하여 수술이 불가능했던 국소진행성 췌장암(LAPC)의 전환 치료 최신 지견을 정리한 종설 논문입니다. FOLFIRINOX(폴피리녹스) 및 gemcitabine(젬시타빈)과 nab-paclitaxel(나브파클리탁셀) 병용요법의 도입과 혈관 절제·재건 등 수술 기법의 발전으로 일부 환자에서 근치적 절제가 가능해졌습니다. 그러나 기존 고형종양 반응평가기준(RECIST)은 종양의 생물학적 특성을 온전히 반영하지 못해 수술 여부를 결정하는 데 한계가 있습니다. 따라서 수술로 이득을 볼 수 있는 환자를 개별적으로 정확히 선별하기 위한 종합적인 평가 체계가 필요합니다.
+
+- 강력한 전신 항암화학요법과 혈관 절제·재건 술식 발전에 힘입어 선별된 국소진행성 환자에서 전환 수술이 가능해졌습니다.
+- 기존 형태학적 영상 평가 기준(RECIST)은 방사선·항암 치료 후 종양의 실제 생물학적 상태를 반영하기 어렵습니다.
+- 과잉치료나 과소치료를 피하고 수술 혜택을 극대화하기 위해 종양 생물학에 기반한 종합적 평가 기준이 필요합니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241246/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20261007-00399) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241246)</small>
+
+---
 <a id="pmid-43233992"></a>
-#### [Organoid drug sensitivity-guided adjuvant chemotherapy versus physicians' choice adjuvant chemotherapy for pancreatic cancer (ORACLE): a single-centre, open-label, phase 2, randomised controlled trial](https://pubmed.ncbi.nlm.nih.gov/43233992/)
-`논문` `2상` `치료 전반` `임상시험` `수술` `진단·조기발견` · 2026-12-23 · PubMed · Lancet Oncol · 중요도 0.89
+#### [췌장암 환자에서 오가노이드 약물 감수성 기반 보조 항암치료와 의사 결정 치료의 비교(ORACLE): 단일 기관, 공개, 2상 무작위 대조 임상시험](https://pubmed.ncbi.nlm.nih.gov/43233992/)
+<small>Organoid drug sensitivity-guided adjuvant chemotherapy versus physicians&#x27; choice adjuvant chemotherapy for pancreatic cancer (ORACLE): a single-centre, open-label, phase 2, randomised controlled trial</small>
 
-BACKGROUND: Adjuvant chemotherapy improves prognosis in resected pancreatic cancer, yet substantial interpatient heterogeneity in treatment response remains a crucial challenge. Patient-derived organoids have emerged as a promising functional platform for predicting chemotherapy sensitivity, but their clinical utility lacks validation from prospective randomised controlled trials.
+`논문` `2상` `임상시험` `신약·치료제` `치료 전반` `수술` · 2026-12-23 · PubMed · Lancet Oncol · 중요도 0.89
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43233992/) · [DOI](https://doi.org/10.1016/S1470-2045(26)00558-9) · [NCT04931394](https://clinicaltrials.gov/study/NCT04931394) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43233992)</small>
+췌장 절제술을 받은 췌장암 환자를 대상으로 환자 유래 오가노이드(patient-derived organoid) 기반 약물 감수성 검사를 통한 보조 항암치료와 의사의 경험적 선택 치료를 비교한 2상 무작위 대조 임상시험입니다. 오가노이드 검사 결과에 따라 약물(AG 또는 mFOLFIRINOX)을 선택한 치료군은 의사 결정군에 비해 질병무진행 생존기간(DFS)과 전체생존기간(OS)이 통계적으로 유의하게 향상되었습니다. 특히 오가노이드 검사에서 민감성이 높은 것으로 예측된 약물을 투여받은 환자의 생존 성과가 가장 우수했습니다. 이 연구는 췌장암 수술 후 맞춤형 정밀 치료의 임상적 유용성을 보여줍니다.
+
+- 오가노이드 치료군의 중앙 질병무진행 생존기간(DFS)은 23.5개월로 의사 결정군(18.2개월) 대비 재발 또는 사망 위험이 31% 감소했습니다(위험비 0.69, p=0.031).
+- 오가노이드 치료군의 중앙 전체생존기간(OS)은 도달하지 않은 반면, 의사 결정군은 32.1개월이었습니다(위험비 0.49, p=0.0027).
+- 오가노이드 민감성 예측 약물을 투여받은 환자의 중앙 DFS는 31.3개월로 중간 감수성군(22.5개월) 및 내성군(14.8개월)보다 현저히 길었습니다.
+- 3-4등급 부작용 발생률은 오가노이드 치료군 50%, 의사 결정군 53%로 두 군 간에 유의한 차이가 없었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43233992/) · [DOI](https://doi.org/10.1016/S1470-2045(26)00558-9) · [NCT04931394](https://clinicaltrials.gov/study/NCT04931394) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43233992)</small>
 
 ---
 <a id="pmid-43222386"></a>
@@ -608,12 +639,19 @@ BACKGROUND: Adjuvant chemotherapy improves prognosis in resected pancreatic canc
 
 ---
 <a id="pmid-43236943"></a>
-#### [Drug-induced Interstitial Lung Disease After Chemotherapy in Pancreatic Cancer: A Systematic Review and Meta-analysis](https://pubmed.ncbi.nlm.nih.gov/43236943/)
-`논문` `메타분석` `치료 전반` `제약사·규제` · 2026-10-19 · PubMed · Ann Surg Open · 중요도 0.81
+#### [췌장암 항암치료 후 발생한 약물 유발성 간질성 폐질환에 대한 체계적 문헌고찰 및 메타분석](https://pubmed.ncbi.nlm.nih.gov/43236943/)
+<small>Drug-induced Interstitial Lung Disease After Chemotherapy in Pancreatic Cancer: A Systematic Review and Meta-analysis</small>
 
-OBJECTIVE: This systematic review and meta-analysis evaluated the incidence and mortality of drug-induced interstitial lung disease (DI-ILD) in pancreatic cancer patients treated with folinic acid, fluorouracil, irinotecan and oxaliplatin (FOLFIRINOX) or gemcitabine nab-paclitaxel (Gem-Nab), with a particular focus on the preoperative setting. BACKGROUND: Pancreatic cancer is an aggressive malignancy with limited curative options.
+`논문` `메타분석` `신약·치료제` `치료 전반` `제약사·규제` · 2026-10-19 · PubMed · Ann Surg Open · 중요도 0.81
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43236943/) · [DOI](https://doi.org/10.1097/AS9.0000000000000713) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13899027/) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43236943)</small>
+본 연구는 췌장암 환자에서 FOLFIRINOX(폴피리녹스) 및 gemcitabine/nab-paclitaxel(젬시타빈+냅팍리탁셀) 항암치료 후 발생하는 약물 유발성 간질성 폐질환(DI-ILD)의 발생률을 평가한 메타분석 연구입니다. 총 30개 연구에 포함된 9,575명의 췌장암 환자 데이터를 분석했습니다. 약물 유발성 간질성 폐질환의 추정 발생률은 FOLFIRINOX 치료군에서 1.06%, 젬시타빈+냅팍리탁셀 치료군에서 2.74%였습니다. 두 치료법 간의 발생 위험 차이는 통계적으로 유의하지 않았으나 치료 중 주의 깊은 모니터링이 필요함을 확인했습니다.
+
+- 총 30개 연구의 췌장암 환자 9,575명(FOLFIRINOX 961명, 젬시타빈+냅팍리탁셀 8,614명)을 통합 분석했습니다.
+- 약물 유발성 간질성 폐질환(DI-ILD) 추정 발생률은 FOLFIRINOX 1.06%, 젬시타빈+냅팍리탁셀 2.74%로 나타났습니다.
+- 두 치료 요법 간 발생 위험 비교(오즈비 2.136)는 통계적으로 유의미한 차이를 보이지 않았습니다(P = 0.1123).
+- 수술 전 선행 보조요법 환경에서 젬시타빈+냅팍리탁셀 투여 시 DI-ILD 발생률은 1.47%였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43236943/) · [DOI](https://doi.org/10.1097/AS9.0000000000000713) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13899027/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43236943)</small>
 
 ---
 <a id="pmid-42941632"></a>
@@ -799,5 +837,20 @@ OBJECTIVE: This systematic review and meta-analysis evaluated the incidence and 
 - 환자는 총췌장절제술과 mFOLFIRINOX 보조항암치료를 받았으며, 피부 병변은 수술 후 첫 주 안에 사라졌습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/42958068/) · [DOI](https://doi.org/10.1186/s12876-026-05174-w) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13718008/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:42958068)</small>
+
+---
+<a id="pmid-43241061"></a>
+#### [췌장 편평세포암 및 선편평세포암: 임상적 난제를 유발하는 희귀 조직형](https://pubmed.ncbi.nlm.nih.gov/43241061/)
+<small>Pancreatic squamous and adenosquamous cell carcinomas: Rare histologies causing clinical challenges</small>
+
+`논문` `종설` `치료 전반` `기초연구` `진단·조기발견` · 2026-06-01 · PubMed · Best Pract Res Clin Gastroenterol · 중요도 0.62
+
+췌장의 원발성 편평세포암(PSCC)과 선편평세포암(PASC)은 전체 췌장암의 약 0.005%에서 1.13%를 차지하는 매우 드문 아형입니다. 진단 당시 이미 진행된 상태로 발견되는 경우가 많아 근치적 절제 수술이 가능한 환자는 약 10%에 그칩니다. 전이 단계에서 FOLFIRINOX나 gemcitabine(젬시타빈) 병용 항암화학요법이 일부 효과를 나타냈으나, 수술 후 보조항암화학요법의 명확한 생존 혜택은 입증되지 않았습니다. 현재 표준 진료 지침이 부재하여 다기관 레지스트리 구축을 통한 임상 근거 확립이 필요한 상황입니다.
+
+- 원발성 편평세포암(PSCC)과 선편평세포암(PASC)은 전체 췌장암의 0.005%~1.13%를 차지하며 지난 20년간 PSCC의 발생률이 3배 증가했습니다.
+- 대다수가 진행된 병기에 발견되어 근치적 절제 수술이 가능한 환자는 약 10%에 불과합니다.
+- 전이성 병기에서는 FOLFIRINOX 및 gemcitabine과 nab-paclitaxel 병용요법 등의 전신 항암치료가 제한적인 효과를 보였으나, 수술 후 보조항암치료의 명확한 생존 이득은 관찰되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241061/) · [DOI](https://doi.org/10.1016/j.bpg.2026.102117) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241061)</small>
 
 ---

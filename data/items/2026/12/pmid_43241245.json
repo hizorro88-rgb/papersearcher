@@ -1,0 +1,62 @@
+{
+ "abstract": "The surgical treatment of pancreatic cancer is shifting from a purely anatomical assessment of resectability to a multidimensional decision-making framework that integrates tumor biology, the patient's overall condition, and perioperative management. This article elaborates on the significance of diverse surgical options from three perspectives: the technical evolution of standard procedures, the diverse technological exploration beyond standard resection, and the rebalancing of oncologic radicality against function preservation. Although minimally invasive surgery has demonstrated feasibility and oncologic safety in high-volume centers, minimally invasive pancreaticoduodenectomy should still be implemented with caution. Lymphadenectomy is moving toward individualized decision-making based on lymph node station, expected lymph node yield, and patient subgroups likely to benefit, although high-level evidence supporting the universal value of extended lymphadenectomy remains lacking. Neoadjuvant therapy offers a systemic strategy that reduces local recurrence and improves R0 resection rates, but its control of distant metastasis remains limited; approximately 10% of patients still develop very early recurrence after completing treatment, and biological stratification is needed to identify those most likely to benefit. Vascular resection and extended procedures have expanded the boundaries of resectability; however, the long-term survival benefit of venous resection remains controversial, and the long-term value of extended procedures awaits prospective validation. Parenchyma-sparing, function-preserving procedures can improve postoperative endocrine function and quality of life without compromising R0 resection. The authors conclude that the diversification of surgical approaches reflects not only technological progress but also a profound shift in pancreatic cancer surgery from a \"single-option\" paradigm toward individualized, precision-based decision-making. The essence of this shift is a transition from resection-centered to benefit-oriented care.",
+ "authors": [
+  "Jin G",
+  "Zheng KL",
+  "Jing W",
+  "Shi XH",
+  "Gao SZ"
+ ],
+ "categories": [
+  "surgery",
+  "treatment"
+ ],
+ "entities": [
+  "whipple"
+ ],
+ "evidence": "review",
+ "first_seen": "2026-12-26",
+ "history": [
+  {
+   "date": "2026-12-26",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43241245",
+ "importance": 0.69,
+ "key_points_ko": [
+  "선행보조요법은 국소 재발을 줄이고 R0 절제율을 개선하지만, 치료를 마친 환자의 약 10%는 매우 조기에 재발합니다.",
+  "확대 림프절 절제술의 보편적 가치에 대한 고수준 근거는 여전히 부족하며, 정맥 절제술의 장기 생존 혜택은 여전히 논란의 여지가 있습니다.",
+  "실질 보존 및 기능 보존 수술은 종양학적 완전 절제(R0)를 훼손하지 않으면서도 수술 후 내분비 기능과 삶의 질을 향상시킬 수 있습니다."
+ ],
+ "last_updated": "2026-12-26",
+ "links": {
+  "doi": "10.3760/cma.j.cn112139-20261009-00401",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43241245"
+ },
+ "pub_types": [
+  "English Abstract",
+  "Journal Article"
+ ],
+ "published_at": "2026-12-25",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Zhonghua Wai Ke Za Zhi",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43241245/"
+ },
+ "summary_ko": "췌장암의 수술적 치료는 단순한 해부학적 절제 가능성 평가에서 벗어나 종양 생물학적 특성, 환자의 전신 상태 및 주술기 관리를 종합하는 다차원적 의사결정으로 전환되고 있습니다. 표준 수술 술기의 발전, 혈관 절제 및 확대 수술을 통한 절제 범위 확장, 그리고 기능 보존 수술의 도입 등 다양한 수술적 접근법이 모색되고 있습니다. 선행보조요법(신보조요법)은 국소 재발을 줄이고 완전 절제(R0)율을 높이지만 원격 전이 조절에는 한계가 있어 치료 완료 후에도 약 10%의 환자에서 조기 재발이 나타납니다. 저자들은 췌장암 수술이 단순 절제 중심에서 환자의 장기적 이득을 지향하는 정밀하고 개별화된 치료로 나아가고 있다고 결론지었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "[The significance of diverse surgical options in the treatment of pancreatic cancer]",
+ "title_ko": "췌장암 치료에서 다양한 수술적 선택지의 의의",
+ "trial": null,
+ "type": "paper"
+}

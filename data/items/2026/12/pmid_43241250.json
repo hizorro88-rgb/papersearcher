@@ -1,0 +1,64 @@
+{
+ "abstract": "Objectives: To analyze changes in the mortality burden of early-onset pancreatic cancer (EOPC) attributable to major risk factors, and to compare the distribution of risk factor exposures among groups defined by age at diagnosis in a single-centre pancreatic cancer case series. Methods: This study is divided into two parts. The data for the first part come from the Global Burden of Disease Study 2021 (GBD 2021) database and constitute an ecological study based on population-level aggregated data. Data on pancreatic cancer deaths attributable to high body mass index (HBMI), high fasting plasma glucose (HFPG), and smoking among people aged 15 to 49 years from 2000 to 2021 were extracted from the GBD 2021. Joinpoint regression was used to analyze trends in attributable mortality rates. Age-period-cohort analysis was performed for all three risk factors, with a population-weighted additive model for HBMI and a weighted log-linear model for HFPG and smoking. A Bayesian age-period-cohort model was used to project mortality to 2040. The second part consists of a retrospective cohort study. A total of 411 patients with pancreatic ductal adenocarcinoma treated at the Affiliated Hospital of Qingdao University from January 2017 to December 2024 were retrospectively enrolled (235 males and 176 females) and divided into the EOPC and non-EOPC groups according to age at diagnosis. Univariable and sex-stratified multivariable Logistic regression analyses were used to assess the associations between exposures and EOPC status. Results: From 2000 to 2021, the global point estimate of HFPG-attributable EOPC deaths increased from 2 154.50 to 3 334.84 cases (an increase of 54.8%), whereas the corresponding estimate for smoking changed from 4 670.65 to 4 657.27 cases (a decrease of 0.3%).And the point estimate for HBMI increased from 73.99 to 461.60 cases (an increase of 523.9%). Joinpoint regression showed that the average annual percentage changes in global attributable mortality rates for the three risk factors were 7.7%, 1.0%, and -1.0%, respectively (all P<0.01). Compared with 2002 to 2006, the HBMI-attributable mortality rate in 2017 to 2021 was 0.007 5 per 100 000 higher, and the rate ratios were 1.14 for HFPG and 0.80 for smoking. The projection model estimated that, compared with 2021, the global HBMI-and HFPG-attributable age-standardized mortality rates in 2040 would increase by approximately 23.0% and 26.0%, respectively, whereas the smoking-attributable rate would decrease by approximately 4.0%. At the single centre, 50 patients (34 males, 16 females) with EOPC (12.2%,50/411) were identified. Female patients with EOPC had higher proportions of HBMI exposure (4/16 vs. 8.1%(13/160), χ2=4.221,P=0.040) and smoking (3/16 vs. 5.0%(8/160), χ2=4.032,P=0.045) than female patients without EOPC. After adjustment in female patients, the adjusted odds ratios were 3.706 (95%CI:1.001 to 13.723) for HBMI and 4.779 (95%CI:1.014 to 22.530) for smoking history. Conclusions: From 2000 to 2021, the global point estimates of HBMI- and HFPG-attributable EOPC mortality increased overall, whereas smoking-attributable mortality decreased. In the single-centre cohort, female patients with EOPC appeared more susceptible to HBMI and smoking.",
+ "authors": [
+  "Liu HL",
+  "Song SY",
+  "Wu LN",
+  "Sun CD",
+  "Zha LC",
+  "Qiu FB",
+  "Zou H",
+  "Zhou B"
+ ],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-26",
+ "history": [
+  {
+   "date": "2026-12-26",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43241250",
+ "importance": 0.75,
+ "key_points_ko": [
+  "2000~2021년 사이 높은 체질량지수로 인한 전 세계 조기 발병 췌장암 사망 추정치는 73.99건에서 461.60건으로 523.9% 급증했습니다.",
+  "높은 공복혈당에 기인한 조기 발병 췌장암 사망은 54.8% 증가한 반면, 흡연에 기인한 사망은 0.3% 소폭 감소했습니다.",
+  "2040년 예측에서 높은 체질량지수 및 높은 공복혈당에 의한 연령 표준화 사망률은 2021년 대비 각각 약 23.0%, 26.0% 증가할 것으로 나타났습니다.",
+  "단일 기관 여성 조기 발병 췌장암 환자군에서 높은 체질량지수(교차비 3.706)와 흡연력(교차비 4.779)의 연관성이 유의하게 확인되었습니다."
+ ],
+ "last_updated": "2026-12-26",
+ "links": {
+  "doi": "10.3760/cma.j.cn112139-20260529-00229",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43241250"
+ },
+ "pub_types": [
+  "English Abstract",
+  "Journal Article"
+ ],
+ "published_at": "2026-12-25",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Zhonghua Wai Ke Za Zhi",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43241250/"
+ },
+ "summary_ko": "본 연구는 글로벌 질병 부담 연구(GBD 2021) 데이터와 단일 기관 코호트를 활용하여 15~49세의 조기 발병 췌장암(EOPC) 사망 부담 및 위험 요인을 분석했습니다. 2000년부터 2021년까지 전 세계적으로 높은 체질량지수(HBMI)와 높은 공복혈당(HFPG)에 기인한 조기 발병 췌장암 사망자 수는 크게 증가한 반면, 흡연에 기인한 사망자는 소폭 감소했습니다. 예측 모델에 따르면 2040년까지 비만과 고혈당에 기인한 사망률은 각각 약 23%, 26% 추가 증가할 것으로 전망되었습니다. 단일 병원 411명의 췌관선암 환자 분석에서는 여성 조기 발병 췌장암 환자에서 비만과 흡연 노출 비율이 유의하게 높았습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "[Mortality burden of early-onset pancreatic cancer attributable to high body mass index, high fasting plasma glucose, and smoking: trends from 2000 to 2021, projections to 2040, and a single-center case series]",
+ "title_ko": "높은 체질량지수, 높은 공복혈당, 흡연에 기인한 조기 발병 췌장암 사망 부담: 2000~2021년 추세, 2040년 예측 및 단일 기관 증례군 분석",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,62 @@
+{
+ "abstract": "Peptide receptor radionuclide therapy (PRRT) with [177Lu]Lu-DOTATATE is an established treatment option for progressive, gastroenteropancreatic neuroendocrine tumors (GEP-NETs). While this approach provides durable disease control in many patients, objective response rates remain modest. Targeted alpha therapy (TAT) has emerged as a potential next-generation strategy by delivering higher linear energy transfer (LET) radiation, which may enhance tumor cytotoxicity while limiting off-target damage. Preclinical studies using alpha-emitters, including 212Pb, 213Bi and 225Ac, with more limited evidence available for 211At, have suggested antitumor activity and manageable toxicity profiles. Early clinical trials and first-in-human studies report preliminary signals of activity and acceptable short-term safety profiles in selected patient populations. However, these findings remain based on small, heterogeneous cohorts with limited follow-up. Ongoing clinical trials will be essential to better define the efficacy, safety and optimal positioning of alpha therapy within current treatment algorithms. This review summarizes current clinical indications for PRRT in GEP-NETs and discusses emerging strategies to optimize its efficacy, with a particular focus on the development of alpha-based radionuclide therapies.",
+ "authors": [
+  "Esnault M",
+  "Gaschet J",
+  "Touchefeu Y",
+  "Ansquer C",
+  "Lugat A"
+ ],
+ "categories": [
+  "drug",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-26",
+ "history": [
+  {
+   "date": "2026-12-26",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43241048",
+ "importance": 0.5,
+ "key_points_ko": [
+  "기존 [177Lu]Lu-DOTATATE(177Lu-도타테이트) 치료는 진행성 위장관·췌장 신경내분비종양(GEP-NETs) 조절에 효과적이지만 객관적 반응률은 제한적입니다.",
+  "표적 알파 치료(TAT)는 높은 선선량부여(LET) 방사선을 전달하여 암세포 사멸 효과를 높이고 주변 조직 손상을 줄이는 차세대 전략입니다.",
+  "212Pb, 213Bi, 225Ac 등의 알파 방출체를 사용한 초기 임상 연구에서 예비 항암 효과와 허용 가능한 단기 안전성 프로파일이 관찰되었습니다."
+ ],
+ "last_updated": "2026-12-26",
+ "links": {
+  "doi": "10.1016/j.bpg.2026.102118",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43241048"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-06-04",
+ "relevance": 0.36,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Best Pract Res Clin Gastroenterol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43241048/"
+ },
+ "summary_ko": "본 종설은 진행성 위장관·췌장 신경내분비종양(GEP-NETs) 환자를 위한 표적 방사성핵종 치료(PRRT) 및 차세대 표적 알파 치료(TAT)의 최신 동향을 정리했습니다. 기존 [177Lu]Lu-DOTATATE(177Lu-도타테이트) 치료는 지속적인 질병 조절을 보이지만 객관적 반응률에는 제한이 있습니다. 높은 선선량부여(LET) 방사선을 전달하는 212Pb, 213Bi, 225Ac 등의 알파 방출체는 암세포 세포독성을 높이고 정상 조직 손상을 줄이는 대안으로 연구되고 있습니다. 초기 임상 연구에서 예비 항암 효과와 허용 가능한 단기 안전성이 확인되었으나, 치료 체계 내 최적의 위치를 정립하기 위한 임상시험이 계속 진행되고 있습니다.",
+ "summary_source": "llm",
+ "tags": [
+  "신경내분비종양"
+ ],
+ "title": "Targeted radionuclide therapy for gastroenteropancreatic neuroendocrine tumors: From beta-emitters to next-generation alpha therapies",
+ "title_ko": "위장관·췌장 신경내분비종양을 위한 표적 방사성핵종 치료: 베타 방출체에서 차세대 알파 치료까지",
+ "trial": null,
+ "type": "paper"
+}

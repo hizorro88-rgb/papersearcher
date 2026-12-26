@@ -39,8 +39,53 @@ search:
 | [수술 가능 췌장선암 환자에서 수술 전 mFOLFIRINOX와 경구 하이드록시클로로퀸 병용 임상시험](../trials/NCT04911816.md) | 1상/2상 | 모집 중 | - |
 | [췌담도 부위 암 환자에서의 최소침습 췌십이지장절제술과 개복 췌십이지장절제술의 비교](../trials/NCT04763642.md) | 해당 없음 | 완료 | - |
 
-## 타임라인 (64)
+## 타임라인 (67)
 
+<a id="pmid-43241253"></a>
+#### [상장간막정맥-간문맥 절제를 동반한 개복 췌십이지장절제술에서 결장하부 우선 모듈식 절제술의 기법 및 경험](https://pubmed.ncbi.nlm.nih.gov/43241253/)
+<small>[Technical points and experience summary of infracolic-first modular resection in open pancreaticoduodenectomy with superior mesenteric vein-portal vein resection]</small>
+
+`논문` `관찰연구` `수술` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.77
+
+본 연구는 상장간막정맥-간문맥(SMV-PV) 절제가 필요한 췌장암 환자 27명을 대상으로 개복 췌십이지장절제술 시 '결장하부 우선 모듈식 절제(infracolic-first modular resection)' 기법을 적용한 결과를 후향적으로 분석했습니다. 수술을 받은 모든 환자에서 수술이 성공적으로 완료되었으며 R0 절제율은 92.6%를 기록했습니다. 수술 후 합병증은 29.6%에서 발생했으나 모두 경증(Clavien-Dindo 1-2등급)이었으며 90일 이내 사망 환자는 없었습니다. 연구진은 이 모듈식 접근법이 혈관 절제를 동반한 췌십이지장절제술에서 기술적으로 실행 가능한 표준적 수술 절차를 제공한다고 보고했습니다.
+
+- 환자 27명 전원에서 수술이 성공적으로 완료되었으며 R0 절제율(완전 절제율)은 92.6%(25명/27명)였습니다.
+- 수술 시간 중앙값은 250분, 출혈량 중앙값은 150ml였으며, 수술 중 수혈률은 11.1%(3명)였습니다.
+- 수술 후 합병증 발생률은 29.6%(8명)였으나 모두 경증이었고 90일 내 수술 관련 사망 환자는 0명이었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241253/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20260702-00297) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241253)</small>
+
+---
+<a id="pmid-43241244"></a>
+#### [중국의 췌장암 진단 및 치료 개선을 위한 노력과 국제적 기여](https://pubmed.ncbi.nlm.nih.gov/43241244/)
+<small>[Strive to improve the diagnosis and treatment of pancreatic cancer in China and make a Chinese contribution to the world]</small>
+
+`논문` `종설` `치료 전반` `수술` `진단·조기발견` `신약·치료제` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.72
+
+중국의 췌장암 치료 현황과 발전 방향을 정리한 종설 논문입니다. 2022년 기준 중국의 췌장암 신규 환자는 11만 8,700명, 사망자는 10만 6,300명으로 전 세계에서 가장 많은 환자 수를 기록했습니다. 최근 인공지능 기반 조기 검진, 고용량 센터의 최소침습 수술, CISPD-1 임상시험을 통한 선행화학요법 근거 확립, KRAS G12D 억제제 HRS-4642 개발 등 다양한 영역에서 성과를 거두었습니다. 저자들은 고위험군 조기 진단 체계 구축과 치료 표준화, 전주기 관리 강화를 주요 과제로 제시했습니다.
+
+- 2022년 전 세계 췌장암 5년 전체생존율은 9%~11%이며, 중국은 11만 8,700건의 신규 발생과 10만 6,300건의 사망을 기록했습니다.
+- 인공지능 비조영 CT 모델과 무세포 DNA(cfDNA) 분석을 통한 조기 검진 효율 개선 성과가 보고되었습니다.
+- 수술 가능 췌장암에서 선행보조요법 근거를 제시한 CISPD-1 임상시험 및 신약 KRAS G12D 억제제 HRS-4642 개발 등 복합 치료 연구가 진행 중입니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241244/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20261128-00469) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241244)</small>
+
+---
+<a id="pmid-43241245"></a>
+#### [췌장암 치료에서 다양한 수술적 선택지의 의의](https://pubmed.ncbi.nlm.nih.gov/43241245/)
+<small>[The significance of diverse surgical options in the treatment of pancreatic cancer]</small>
+
+`논문` `종설` `수술` `치료 전반` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.69
+
+췌장암의 수술적 치료는 단순한 해부학적 절제 가능성 평가에서 벗어나 종양 생물학적 특성, 환자의 전신 상태 및 주술기 관리를 종합하는 다차원적 의사결정으로 전환되고 있습니다. 표준 수술 술기의 발전, 혈관 절제 및 확대 수술을 통한 절제 범위 확장, 그리고 기능 보존 수술의 도입 등 다양한 수술적 접근법이 모색되고 있습니다. 선행보조요법(신보조요법)은 국소 재발을 줄이고 완전 절제(R0)율을 높이지만 원격 전이 조절에는 한계가 있어 치료 완료 후에도 약 10%의 환자에서 조기 재발이 나타납니다. 저자들은 췌장암 수술이 단순 절제 중심에서 환자의 장기적 이득을 지향하는 정밀하고 개별화된 치료로 나아가고 있다고 결론지었습니다.
+
+- 선행보조요법은 국소 재발을 줄이고 R0 절제율을 개선하지만, 치료를 마친 환자의 약 10%는 매우 조기에 재발합니다.
+- 확대 림프절 절제술의 보편적 가치에 대한 고수준 근거는 여전히 부족하며, 정맥 절제술의 장기 생존 혜택은 여전히 논란의 여지가 있습니다.
+- 실질 보존 및 기능 보존 수술은 종양학적 완전 절제(R0)를 훼손하지 않으면서도 수술 후 내분비 기능과 삶의 질을 향상시킬 수 있습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241245/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20261009-00401) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241245)</small>
+
+---
 <a id="pmid-43217338"></a>
 #### [장폐색의 드문 원인: 개복 췌십이지장절제술 2년 후 발생한 췌장선암의 단독 원격 결장 재발 증례](https://pubmed.ncbi.nlm.nih.gov/43217338/)
 <small>A Rare Cause of Intestinal Obstruction: An Isolated Distant Colonic Recurrence of Pancreatic Adenocarcinoma After 2 Years of Open Pancreatoduodenectomy</small>

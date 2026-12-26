@@ -1,0 +1,62 @@
+{
+ "abstract": "<title>Abstract</title>  <p>Pancreatic adenocarcinoma (PAAD) is a lethal malignancy lacking effective therapeutic targets, and the role of the cytoskeleton-regulating redox enzyme MICAL1 in its pathogenesis remains unclear. In this study, we investigated the expression, prognostic value, and molecular mechanisms of MICAL1 in PAAD through comprehensive bioinformatics analyses of public datasets (TCGA, CPTAC, GEPIA2) and single-cell RNA sequencing, complemented by functional validation in PANC-1 and PK-1 cell lines. Our results revealed that MICAL1 is significantly downregulated in PAAD tissues at both transcriptomic and proteomic levels, with low expression correlating with advanced pathological stages. Survival analysis demonstrated that high MICAL1 expression is associated with favorable overall survival, and multivariate Cox regression confirmed MICAL1 as an independent protective prognostic factor (HR = 0.504; 95% CI: 0.307–0.827; P = 0.007). Furthermore, MICAL1 expression showed positive correlations with anti-tumor immune infiltrates (CD8 + and CD4 + T cells) and key cytokines (TNF, IL-2). Mechanistic investigations indicated that MICAL1 deficiency activates the PI3K/AKT/mTOR signaling pathway, a finding validated by Western blot analysis. Collectively, these findings suggest that MICAL1 functions as a tumor suppressor in PAAD by inhibiting the PI3K/AKT/mTOR axis and promoting an anti-tumor immune microenvironment, highlighting its potential as a novel prognostic biomarker and therapeutic target.</p>",
+ "authors": [
+  "Zhou L",
+  "Lin H",
+  "Zhang S",
+  "Zhang Z",
+  "Wu Z",
+  "Li X",
+  "Zhang K",
+  "Zhang X."
+ ],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-26",
+ "history": [
+  {
+   "date": "2026-12-26",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.21203/rs.3.rs-9994717/v1",
+ "importance": 0.48,
+ "key_points_ko": [
+  "MICAL1의 높은 발현은 우수한 전체 생존기간(OS)과 연관되었으며 독립적인 예후 보호 인자로 확인되었습니다(위험비[HR] = 0.504, 95% 신뢰구간: 0.307–0.827, P = 0.007).",
+  "MICAL1 결핍은 PI3K/AKT/mTOR 신호 전달 경로(PI3K/AKT/mTOR axis)를 활성화시키는 것으로 확인되었습니다.",
+  "MICAL1 발현은 CD8+ 및 CD4+ T 세포 등 항종양 면역 세포 침윤과 주요 사이토카인(TNF, IL-2) 수준과 양의 상관관계를 보였습니다."
+ ],
+ "last_updated": "2026-12-26",
+ "links": {
+  "doi": "10.21203/rs.3.rs-9994717/v1",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-24",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Research Square",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1402650"
+ },
+ "summary_ko": "본 연구는 췌장선암(PAAD)에서 세포골격 조절 환원효소인 MICAL1의 발현 양상과 예후적 가치, 분자 기전을 분석했습니다. 분석 결과 췌장암 조직에서 MICAL1의 발현이 크게 감소되어 있었으며 발현이 낮을수록 병기가 진전된 상태였습니다. MICAL1 발현이 높은 환자는 전체 생존기간(OS)이 길었고, MICAL1 결핍 시 PI3K/AKT/mTOR 신호 전달 경로가 활성화됨이 확인되었습니다. 연구진은 MICAL1이 종양 억제자 및 예후 바이오마커로서의 가능성을 지닌다고 결론지었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "MICAL1 Acts as an Independent Prognostic Indicator and Tumor Suppressor in Pancreatic Adenocarcinoma by Regulating the PI3K/AKT/mTOR Axis",
+ "title_ko": "MICAL1의 PI3K/AKT/mTOR 축 조절을 통한 췌장선암종 억제 및 독립적 예후 지표로서의 역할",
+ "trial": null,
+ "type": "preprint"
+}

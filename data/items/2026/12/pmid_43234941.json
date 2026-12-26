@@ -11,10 +11,12 @@
   "Chai Q"
  ],
  "categories": [
+  "basic",
+  "diagnosis",
   "treatment"
  ],
  "entities": [],
- "evidence": "observational",
+ "evidence": "preclinical",
  "first_seen": "2026-12-25",
  "history": [
   {
@@ -24,8 +26,12 @@
   }
  ],
  "id": "pmid:43234941",
- "importance": 0.77,
- "key_points_ko": [],
+ "importance": 0.64,
+ "key_points_ko": [
+  "PLAG1의 높은 발현은 췌관선암 환자의 불량한 전체생존기간(OS) 예후를 나타내는 유용한 바이오마커로 확인되었습니다.",
+  "PLAG1 고발현은 낮은 CD8+ T세포 침윤 수준 및 젬시타빈과 5-플루오로우라실 항암제에 대한 저항성 예측치 상승과 연관되었습니다.",
+  "세포 실험(in vitro)에서 PLAG1이 췌관선암 세포의 증식, 이동 및 침윤을 직접적으로 촉진하는 것으로 나타났습니다."
+ ],
  "last_updated": "2026-12-25",
  "links": {
   "doi": "10.1007/s10238-026-02434-7",
@@ -47,11 +53,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43234941/"
  },
- "summary_ko": "Reliable molecular classifiers for patient outcome in pancreatic ductal adenocarcinoma (PDAC) are rare, hindering the long-term survival of PDAC patients. To address this, we identified novel biomarkers with high efficiency for prognosis stratification.",
- "summary_source": "excerpt",
+ "summary_ko": "본 연구는 췌관선암(PDAC) 환자의 예후를 예측하고 악성 진행 기전을 규명하기 위해 생물정보학 분석과 세포 실험을 수행했습니다. 연구 결과, PLAG1 유전자의 높은 발현은 췌관선암 환자의 불량한 예후와 연관되어 있었으며 주로 상피세포에서 발현되었습니다. 또한 PLAG1 고발현은 CD8+ T세포 침윤 감소 및 젬시타빈(gemcitabine)과 5-플루오로우라실(5-fluorouracil)에 대한 약물 저항성 가능성과 연관되었습니다. 세포 실험을 통해서도 PLAG1이 암세포의 증식, 이동, 침윤을 촉진함을 검증했습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "PLAG1 as a prognostic and potential biological target in pancreatic ductal adenocarcinoma: an integrative bioinformatics and experimental validation study",
- "title_ko": null,
+ "title_ko": "췌관선암에서 예후 예측 인자 및 잠재적 생물학적 표적으로서의 PLAG1: 통합 생물정보학 및 실험적 검증 연구",
  "trial": null,
  "type": "paper"
 }

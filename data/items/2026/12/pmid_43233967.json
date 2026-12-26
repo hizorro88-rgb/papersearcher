@@ -27,7 +27,12 @@
  ],
  "id": "pmid:43233967",
  "importance": 0.71,
- "key_points_ko": [],
+ "key_points_ko": [
+  "총 29명(위/위식도접합부 암 18명, 췌장암 11명)의 환자가 IMC002 단회 투여를 받았습니다.",
+  "용량 제한 독성(DLT), 3등급 이상의 사이토카인 방출 증후군(CRS), 신경독성(ICANS) 및 치료 관련 사망은 발생하지 않았습니다.",
+  "전체 환자의 객관적 반응률(ORR)은 48.3%, 질병 조절률(DCR)은 93.1%였으며 위/위식도접합부 암 환자군의 반응률은 66.7%였습니다.",
+  "중앙 무진행 생존기간(PFS)은 4.3개월, 중앙 전체 생존기간(OS)은 10.3개월로 집계되었습니다."
+ ],
  "last_updated": "2026-12-25",
  "links": {
   "doi": "10.1016/j.medj.2026.101391",
@@ -51,11 +56,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43233967/"
  },
- "summary_ko": "BACKGROUND: Claudin 18.2 (CLDN18.2) is an established therapeutic target in gastric cancer/gastroesophageal junction (GC/GEJ) adenocarcinoma and pancreatic cancer (PC). We evaluated the safety and preliminary efficacy of IMC002, a CLDN18.2-targeted chimeric antigen receptor T cell therapy.",
- "summary_source": "excerpt",
+ "summary_ko": "본 연구는 이전 치료 경험이 있는 수술 불가능한 국소 진행성 또는 전이성 Claudin 18.2(CLDN18.2) 양성 위/위식도접합부 암 및 췌장암 환자를 대상으로 CLDN18.2 표적 키메라 항원 수용체 T세포(CAR-T) 치료제인 IMC002의 안전성과 초기 유효성을 평가했습니다. 투여 결과, 용량 제한 독성(DLT)이나 3등급 이상의 사이토카인 방출 증후군(CRS)은 발생하지 않아 수용 가능한 안전성을 보였습니다. 전체 환자에서 객관적 반응률(ORR)은 48.3%, 질병 조절률(DCR)은 93.1%였습니다. 중앙 무진행 생존기간(PFS)은 4.3개월, 중앙 전체 생존기간(OS)은 10.3개월이었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Phase 1/2a trial of IMC002, VHH-based anti-CLDN18.2 CAR-T in advanced gastric/gastroesophageal junction adenocarcinoma and pancreatic cancers",
- "title_ko": null,
+ "title_ko": "진행성 위/위식도접합부 암 및 췌장암 환자를 대상으로 한 CLDN18.2 표적 CAR-T 치료제 IMC002의 1/2a상 임상시험",
  "trial": null,
  "type": "paper"
 }

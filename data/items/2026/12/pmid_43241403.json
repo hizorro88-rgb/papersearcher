@@ -1,0 +1,61 @@
+{
+ "abstract": "OBJECTIVES: To investigate the role of Piezo-type mechanosensitive ion channel component 1 (PIEZO1) in perineural invasion (PNI) of pancreatic cancer and its regulatory mechanism.\nMETHODS: Human pancreatic cancer tissues were collected for detecting PIEZO1 expression using HE staining, immunohistochemistry, and multiplex immunofluorescence staining, and its correlation with nerve growth factor (NGF) expression was analyzed. Dorsal root ganglia from neonatal rats were co-cultured with PANC-1 cells, and the cell invasion index (α/γ) and nerve growth index (β/γ) were used to evaluate PNI. Oris migration assay and a nude mouse model of sciatic nerve injection of PANC-1 cells with or without PIEZO1 knockdown were used to explore the role of PIEZO1 in PNI of pancreatic cancer.\nRESULTS: PIEZO1 expression was significantly increased in pancreatic cancer tissues (n=70) compared with the adjacent tissues (n=20) and showed a significant positive correlation with NGF expression (P<0.0001) as confirmed by multiplex immunofluorescence staining (P=0.0015). In the co-culture system, PIEZO1 knockdown significantly attenuated growth of rat dorsal root ganglia and PANC-1 cell migration, while PIEZO1 activation enhanced both nerve growth and cancer cell migration. PIEZO1 knockdown obviously reduced ERK1/2 phosphorylation, while Yoda1 treatment significantly enhanced ERK1/2 phosphorylation, and this latter effect was partially reversed by the ERK1/2 inhibitor SCH772984. SCH772984 treatment significantly reduced nerve growth and cancer cell migration and partially reversed the effects of Yoda1 for enhancing nerve growth and cell invasion. In the nude mouse models, PIEZO1 knockdown or ERK inhibition significantly suppressed tumor growth along the nerves, reduced intratumoral vessels, and lowered NGF and p-ERK expressions in the tumor tissues.\nCONCLUSIONS: PIEZO1 promotes PNI of pancreatic cancer by activating the ERK1/2 signaling pathway.",
+ "authors": [
+  "Wang X",
+  "Gao Z",
+  "Chen X",
+  "Qian W",
+  "Wang Z",
+  "Zhang S"
+ ],
+ "categories": [
+  "basic",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-26",
+ "history": [
+  {
+   "date": "2026-12-26",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43241403",
+ "importance": 0.64,
+ "key_points_ko": [
+  "췌장암 조직(70례)에서 정상 인접 조직(20례) 대비 PIEZO1 발현이 유의하게 높았으며, 신경성장인자(NGF) 발현과 유의한 양의 상관관계를 나타냈습니다(P<0.0001).",
+  "세포 실험에서 PIEZO1 발현 억제 또는 ERK1/2 저해제(SCH772984) 처리는 암세포 이동 및 신경 성장을 유의하게 감소시켰습니다.",
+  "누드마우스 모델에서 PIEZO1 억제 및 ERK 억제는 신경을 따른 종양 성장과 종양 내 혈관 형성을 억제했습니다."
+ ],
+ "last_updated": "2026-12-26",
+ "links": {
+  "doi": "10.12122/j.issn.1673-4254.2026.12.18",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43241403"
+ },
+ "pub_types": [
+  "English Abstract",
+  "Journal Article"
+ ],
+ "published_at": "2026-12-20",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Nan Fang Yi Ke Da Xue Xue Bao",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43241403/"
+ },
+ "summary_ko": "기계민감성 이온 통로 단백질인 PIEZO1이 췌장암의 신경 주위 침윤(PNI)에 미치는 영향과 조절 기전을 규명한 전임상 연구입니다. 연구진은 췌장암 조직에서 PIEZO1 발현이 증가해 있으며 신경성장인자(NGF)와 밀접한 양의 상관관계를 보임을 확인했습니다. 세포 및 동물 실험 결과, PIEZO1을 억제하거나 ERK1/2 신호경로를 차단했을 때 신경을 따른 암세포의 침윤과 종양 성장이 억제되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "[PIEZO1 promotes perineural invasion of pancreatic cancer by activating ERK1/2 signaling]",
+ "title_ko": "PIEZO1의 ERK1/2 신호전달 활성화를 통한 췌장암 신경 주위 침윤 촉진",
+ "trial": null,
+ "type": "paper"
+}

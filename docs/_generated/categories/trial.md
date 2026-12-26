@@ -16,12 +16,27 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 744건 · 최근 30일 205건
+전체 745건 · 최근 30일 206건
 
 월별 보기: [2026-12](trial/2026-12.md) · [2026-11](trial/2026-11.md) · [2026-10](trial/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43241197"></a>
+#### [실제 임상 데이터(RWD)를 활용한 표적 임상시험 모사(Target Trial Emulation)의 적용 가능성: 췌장암에서의 고려사항](https://pubmed.ncbi.nlm.nih.gov/43241197/)
+<small>Applicability of Target Trial Emulation Using Real-World Data: Considerations in Pancreatic Cancer</small>
+
+`논문` `종설` `임상시험` `치료 전반` · 2026-12-24 · PubMed · Clin Ther · 중요도 0.67
+
+본 논문은 실제 임상 데이터(RWD)를 활용해 임상시험을 모사하는 연구 기법인 표적 임상시험 모사(TTE)의 췌장암 적용 가능성을 다루었습니다. 췌장암은 진행이 빠르고 환자 모집이 까다로워 전통적인 임상시험 대조군 구축에 어려움이 큽니다. 저자들은 임상적 결과, 의료 이용 지표, 환자 경험 등을 고려하여 췌장암 연구에서 TTE 적용의 기회와 한계를 논의했습니다. 임상시험 및 실제 진료 환경 전반에서 데이터 수집과 기록을 개선하는 것이 치료 효과에 대한 일반화 가능한 근거를 확보하는 데 필수적이라고 제시했습니다.
+
+- 임상시험은 엄격하게 선별된 환자만을 대상으로 하여 실제 일반 환자군에 적용하기 어려운 한계가 있습니다.
+- 췌장암은 질환 특성상 전통적인 무작위 대조군 모집이 어려워 실제 임상 데이터를 이용한 표적 임상시험 모사(TTE) 기법의 필요성이 높습니다.
+- 임상 지표, 의료 이용도, 환자 경험 데이터의 체계적인 수집과 연계가 신뢰성 높은 치료 근거 마련에 중요합니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241197/) · [DOI](https://doi.org/10.1016/j.clinthera.2026.11.018) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241197)</small>
+
+---
 <a id="nct-nct07565155"></a>
 #### [상동 재조합 결함(HRD)이 있는 췌장선암 환자를 대상 Lorigerlimab(로리겔리맙)의 2상 임상시험](https://clinicaltrials.gov/study/NCT07565155)
 <small>Lorigerlimab (MGD019) in Patients With Pancreatic Adenocarcinoma and Homologous Recombination Deficiency</small>
@@ -92,12 +107,19 @@ search:
 
 ---
 <a id="pmid-43233992"></a>
-#### [Organoid drug sensitivity-guided adjuvant chemotherapy versus physicians' choice adjuvant chemotherapy for pancreatic cancer (ORACLE): a single-centre, open-label, phase 2, randomised controlled trial](https://pubmed.ncbi.nlm.nih.gov/43233992/)
-`논문` `2상` `치료 전반` `임상시험` `수술` `진단·조기발견` · 2026-12-23 · PubMed · Lancet Oncol · 중요도 0.89
+#### [췌장암 환자에서 오가노이드 약물 감수성 기반 보조 항암치료와 의사 결정 치료의 비교(ORACLE): 단일 기관, 공개, 2상 무작위 대조 임상시험](https://pubmed.ncbi.nlm.nih.gov/43233992/)
+<small>Organoid drug sensitivity-guided adjuvant chemotherapy versus physicians&#x27; choice adjuvant chemotherapy for pancreatic cancer (ORACLE): a single-centre, open-label, phase 2, randomised controlled trial</small>
 
-BACKGROUND: Adjuvant chemotherapy improves prognosis in resected pancreatic cancer, yet substantial interpatient heterogeneity in treatment response remains a crucial challenge. Patient-derived organoids have emerged as a promising functional platform for predicting chemotherapy sensitivity, but their clinical utility lacks validation from prospective randomised controlled trials.
+`논문` `2상` `임상시험` `신약·치료제` `치료 전반` `수술` · 2026-12-23 · PubMed · Lancet Oncol · 중요도 0.89
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43233992/) · [DOI](https://doi.org/10.1016/S1470-2045(26)00558-9) · [NCT04931394](https://clinicaltrials.gov/study/NCT04931394) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43233992)</small>
+췌장 절제술을 받은 췌장암 환자를 대상으로 환자 유래 오가노이드(patient-derived organoid) 기반 약물 감수성 검사를 통한 보조 항암치료와 의사의 경험적 선택 치료를 비교한 2상 무작위 대조 임상시험입니다. 오가노이드 검사 결과에 따라 약물(AG 또는 mFOLFIRINOX)을 선택한 치료군은 의사 결정군에 비해 질병무진행 생존기간(DFS)과 전체생존기간(OS)이 통계적으로 유의하게 향상되었습니다. 특히 오가노이드 검사에서 민감성이 높은 것으로 예측된 약물을 투여받은 환자의 생존 성과가 가장 우수했습니다. 이 연구는 췌장암 수술 후 맞춤형 정밀 치료의 임상적 유용성을 보여줍니다.
+
+- 오가노이드 치료군의 중앙 질병무진행 생존기간(DFS)은 23.5개월로 의사 결정군(18.2개월) 대비 재발 또는 사망 위험이 31% 감소했습니다(위험비 0.69, p=0.031).
+- 오가노이드 치료군의 중앙 전체생존기간(OS)은 도달하지 않은 반면, 의사 결정군은 32.1개월이었습니다(위험비 0.49, p=0.0027).
+- 오가노이드 민감성 예측 약물을 투여받은 환자의 중앙 DFS는 31.3개월로 중간 감수성군(22.5개월) 및 내성군(14.8개월)보다 현저히 길었습니다.
+- 3-4등급 부작용 발생률은 오가노이드 치료군 50%, 의사 결정군 53%로 두 군 간에 유의한 차이가 없었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43233992/) · [DOI](https://doi.org/10.1016/S1470-2045(26)00558-9) · [NCT04931394](https://clinicaltrials.gov/study/NCT04931394) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43233992)</small>
 
 ---
 <a id="nct-nct04888312"></a>
@@ -219,12 +241,19 @@ BACKGROUND: Adjuvant chemotherapy improves prognosis in resected pancreatic canc
 
 ---
 <a id="pmid-43233967"></a>
-#### [Phase 1/2a trial of IMC002, VHH-based anti-CLDN18.2 CAR-T in advanced gastric/gastroesophageal junction adenocarcinoma and pancreatic cancers](https://pubmed.ncbi.nlm.nih.gov/43233967/)
+#### [진행성 위/위식도접합부 암 및 췌장암 환자를 대상으로 한 CLDN18.2 표적 CAR-T 치료제 IMC002의 1/2a상 임상시험](https://pubmed.ncbi.nlm.nih.gov/43233967/)
+<small>Phase 1/2a trial of IMC002, VHH-based anti-CLDN18.2 CAR-T in advanced gastric/gastroesophageal junction adenocarcinoma and pancreatic cancers</small>
+
 `논문` `1상` `신약·치료제` `임상시험` `치료 전반` · 2026-12-23 · PubMed · Med · 중요도 0.71
 
-BACKGROUND: Claudin 18.2 (CLDN18.2) is an established therapeutic target in gastric cancer/gastroesophageal junction (GC/GEJ) adenocarcinoma and pancreatic cancer (PC). We evaluated the safety and preliminary efficacy of IMC002, a CLDN18.2-targeted chimeric antigen receptor T cell therapy.
+본 연구는 이전 치료 경험이 있는 수술 불가능한 국소 진행성 또는 전이성 Claudin 18.2(CLDN18.2) 양성 위/위식도접합부 암 및 췌장암 환자를 대상으로 CLDN18.2 표적 키메라 항원 수용체 T세포(CAR-T) 치료제인 IMC002의 안전성과 초기 유효성을 평가했습니다. 투여 결과, 용량 제한 독성(DLT)이나 3등급 이상의 사이토카인 방출 증후군(CRS)은 발생하지 않아 수용 가능한 안전성을 보였습니다. 전체 환자에서 객관적 반응률(ORR)은 48.3%, 질병 조절률(DCR)은 93.1%였습니다. 중앙 무진행 생존기간(PFS)은 4.3개월, 중앙 전체 생존기간(OS)은 10.3개월이었습니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43233967/) · [DOI](https://doi.org/10.1016/j.medj.2026.101391) · [NCT05946226](https://clinicaltrials.gov/study/NCT05946226) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43233967)</small>
+- 총 29명(위/위식도접합부 암 18명, 췌장암 11명)의 환자가 IMC002 단회 투여를 받았습니다.
+- 용량 제한 독성(DLT), 3등급 이상의 사이토카인 방출 증후군(CRS), 신경독성(ICANS) 및 치료 관련 사망은 발생하지 않았습니다.
+- 전체 환자의 객관적 반응률(ORR)은 48.3%, 질병 조절률(DCR)은 93.1%였으며 위/위식도접합부 암 환자군의 반응률은 66.7%였습니다.
+- 중앙 무진행 생존기간(PFS)은 4.3개월, 중앙 전체 생존기간(OS)은 10.3개월로 집계되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43233967/) · [DOI](https://doi.org/10.1016/j.medj.2026.101391) · [NCT05946226](https://clinicaltrials.gov/study/NCT05946226) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43233967)</small>
 
 ---
 <a id="pmid-43228033"></a>
@@ -2518,22 +2547,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 주요 평가지표는 12주 시점에 기저선 대비 체중이 5% 이상 증가한 환자의 비율입니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07408505) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07408505)</small>
-
----
-<a id="nct-nct04763642"></a>
-#### [췌담도 부위 암 환자에서의 최소침습 췌십이지장절제술과 개복 췌십이지장절제술의 비교](https://clinicaltrials.gov/study/NCT04763642)
-<small>The Comparison of Miniinvasive and Open Pancreaticoduodenectomy for Cancer Pancreaticobiliary Zone</small>
-
-`임상시험` `기타` `수술` `치료 전반` `지지요법·삶의질` · 2021-02-21 · ClinicalTrials.gov · State Budget Public Health Institution Scientific Research Institute - Ochapovsky Regional Clinical Hospital · 중요도 0.71
-
-**NCT04763642** · 해당 없음 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT04763642.md)
-
-이 임상시험은 췌장암, 담도암, 바터팽대부암 환자를 대상으로 최소침습 췌십이지장절제술(MIPD)과 개복 췌십이지장절제술(OPD)의 수술 주기 결과와 단기 생존 결과를 비교했습니다. 최소침습 수술은 통증 감소와 입원 기간 단축 등의 장점이 있으나, 수술의 복잡성과 높은 학습 곡선으로 인해 췌장 수술에서의 도입이 느렸습니다. 연구진은 복강경 및 로봇 췌십이지장절제술을 포함한 최소침습 수술과 개복 수술의 성과를 분석했습니다. 목표 환자 수는 320명이며, 현재 완료(COMPLETED) 상태입니다.
-
-- 초록에 명시된 목표 인원은 320명입니다.
-- 연령 기준은 21세에서 75세 사이입니다.
-- 초록에 구체적인 생존기간, 반응률, 위험비 수치는 명시되지 않았습니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT04763642) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04763642)</small>
 
 ---

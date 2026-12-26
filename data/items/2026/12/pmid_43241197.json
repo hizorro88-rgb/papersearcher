@@ -1,0 +1,58 @@
+{
+ "abstract": "Health Economics and Outcomes Research methods can evaluate both long-standing therapeutics and interventions from clinical trials that are difficult to reproduce. While clinical trials are the gold standard for evaluating treatment efficacy, participating patients are often highly selected, decreasing applicability to the general population. Moreover, with rare and aggressive cancers such as pancreatic cancer, enrollment into traditional control arms may be challenging. Target trial emulation (TTE) is a methodological framework for generating causal inference about interventions by replicating clinical trials. The pancreatic cancer setting is well-positioned for the use of TTE given the evolving evidence needs and challenges with defining control arms within a trial setting. We discuss the opportunities and challenges with applying target trial emulation by considering clinical, healthcare utilization, and patient experience measures. We identify opportunities to provide details about trial measures that would support the conduct of future TTE and note opportunities to better align TTE methods with the trial's sampling process. More attention to measures, documentation, and data collection across trial and observational settings will improve our ability to generate meaningful and generalizable evidence of treatment effectiveness.",
+ "authors": [
+  "Parsa S",
+  "Jolissaint JS",
+  "Zafari Z",
+  "Onukwugha E"
+ ],
+ "categories": [
+  "trial",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-26",
+ "history": [
+  {
+   "date": "2026-12-26",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43241197",
+ "importance": 0.67,
+ "key_points_ko": [
+  "임상시험은 엄격하게 선별된 환자만을 대상으로 하여 실제 일반 환자군에 적용하기 어려운 한계가 있습니다.",
+  "췌장암은 질환 특성상 전통적인 무작위 대조군 모집이 어려워 실제 임상 데이터를 이용한 표적 임상시험 모사(TTE) 기법의 필요성이 높습니다.",
+  "임상 지표, 의료 이용도, 환자 경험 데이터의 체계적인 수집과 연계가 신뢰성 높은 치료 근거 마련에 중요합니다."
+ ],
+ "last_updated": "2026-12-26",
+ "links": {
+  "doi": "10.1016/j.clinthera.2026.11.018",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43241197"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-24",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Clin Ther",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43241197/"
+ },
+ "summary_ko": "본 논문은 실제 임상 데이터(RWD)를 활용해 임상시험을 모사하는 연구 기법인 표적 임상시험 모사(TTE)의 췌장암 적용 가능성을 다루었습니다. 췌장암은 진행이 빠르고 환자 모집이 까다로워 전통적인 임상시험 대조군 구축에 어려움이 큽니다. 저자들은 임상적 결과, 의료 이용 지표, 환자 경험 등을 고려하여 췌장암 연구에서 TTE 적용의 기회와 한계를 논의했습니다. 임상시험 및 실제 진료 환경 전반에서 데이터 수집과 기록을 개선하는 것이 치료 효과에 대한 일반화 가능한 근거를 확보하는 데 필수적이라고 제시했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Applicability of Target Trial Emulation Using Real-World Data: Considerations in Pancreatic Cancer",
+ "title_ko": "실제 임상 데이터(RWD)를 활용한 표적 임상시험 모사(Target Trial Emulation)의 적용 가능성: 췌장암에서의 고려사항",
+ "trial": null,
+ "type": "paper"
+}

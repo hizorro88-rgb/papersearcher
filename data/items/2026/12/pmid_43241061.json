@@ -1,0 +1,64 @@
+{
+ "abstract": "Pancreatic cancer remains one of the most lethal malignancies and is projected to become the second leading cause of cancer-related mortality in the United States by 2030. Although pancreatic ductal adenocarcinoma (PDAC) constitutes the vast majority of exocrine pancreatic tumors, rare histological variants, most notably primary squamous cell carcinoma of the pancreas (PSCC) and pancreatic adenosquamous carcinoma (PASC), pose distinct diagnostic and therapeutic challenges. PSCC and PASC account for approximately 0.005% to1.13% of all pancreatic cancers, with PASC occurring more frequently than pure PSCC. Notably, population-level data indicate that the incidence of PSCC tripled in the last two decades. Diagnosis and management are guided by poor evidence, primarily coming from retrospective case series, and there are currently no practice guidelines for these subtypes. The high frequency of advanced-stage presentation limits eligibility for potentially curative resection to ∼10% of patients. In the metastatic setting, retrospective series suggest modest efficacy of systemic therapy, primarily with chemotherapy regimens such as FOLFIRINOX and gemcitabine plus nab-paclitaxel. In contrast, available evidence does not demonstrate a clear survival benefit from adjuvant chemotherapy. This review synthesizes current evidence on diagnosis, classification, molecular characteristics, and therapeutic management of PSCC and PASC, and outlines priorities for multicenter registries to improve understanding and outcomes in these extremely rare pancreatic cancer subtypes.",
+ "authors": [
+  "Osmola M",
+  "Wysocki PT",
+  "Tyszka M",
+  "Kurek K",
+  "Matysiak-Budnik T"
+ ],
+ "categories": [
+  "treatment",
+  "basic",
+  "diagnosis"
+ ],
+ "entities": [
+  "folfirinox",
+  "gem-nabp"
+ ],
+ "evidence": "review",
+ "first_seen": "2026-12-26",
+ "history": [
+  {
+   "date": "2026-12-26",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43241061",
+ "importance": 0.62,
+ "key_points_ko": [
+  "원발성 편평세포암(PSCC)과 선편평세포암(PASC)은 전체 췌장암의 0.005%~1.13%를 차지하며 지난 20년간 PSCC의 발생률이 3배 증가했습니다.",
+  "대다수가 진행된 병기에 발견되어 근치적 절제 수술이 가능한 환자는 약 10%에 불과합니다.",
+  "전이성 병기에서는 FOLFIRINOX 및 gemcitabine과 nab-paclitaxel 병용요법 등의 전신 항암치료가 제한적인 효과를 보였으나, 수술 후 보조항암치료의 명확한 생존 이득은 관찰되지 않았습니다."
+ ],
+ "last_updated": "2026-12-26",
+ "links": {
+  "doi": "10.1016/j.bpg.2026.102117",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43241061"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-06-01",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Best Pract Res Clin Gastroenterol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43241061/"
+ },
+ "summary_ko": "췌장의 원발성 편평세포암(PSCC)과 선편평세포암(PASC)은 전체 췌장암의 약 0.005%에서 1.13%를 차지하는 매우 드문 아형입니다. 진단 당시 이미 진행된 상태로 발견되는 경우가 많아 근치적 절제 수술이 가능한 환자는 약 10%에 그칩니다. 전이 단계에서 FOLFIRINOX나 gemcitabine(젬시타빈) 병용 항암화학요법이 일부 효과를 나타냈으나, 수술 후 보조항암화학요법의 명확한 생존 혜택은 입증되지 않았습니다. 현재 표준 진료 지침이 부재하여 다기관 레지스트리 구축을 통한 임상 근거 확립이 필요한 상황입니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Pancreatic squamous and adenosquamous cell carcinomas: Rare histologies causing clinical challenges",
+ "title_ko": "췌장 편평세포암 및 선편평세포암: 임상적 난제를 유발하는 희귀 조직형",
+ "trial": null,
+ "type": "paper"
+}

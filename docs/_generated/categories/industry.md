@@ -16,12 +16,27 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 83건 · 최근 30일 37건
+전체 84건 · 최근 30일 38건
 
 월별 보기: [2026-12](industry/2026-12.md) · [2026-11](industry/2026-11.md) · [2026-10](industry/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43240157"></a>
+#### [비진단적 조직검사 후 의심되는 국소 자가면역성 췌장염: 임상의는 어떻게 대처해야 하는가?](https://pubmed.ncbi.nlm.nih.gov/43240157/)
+<small>Suspected focal autoimmune pancreatitis after a nondiagnostic biopsy: How should clinicians proceed?</small>
+
+`논문` `종설` `진단·조기발견` `치료 전반` `제약사·규제` · 2026-12-24 · PubMed · J Autoimmun · 중요도 0.72
+
+국소 자가면역성 췌장염(AIP)은 췌관선암(PDAC)과 매우 유사하여 불필요한 수술이나 암 치료 지연을 막기 위한 정확한 감별 진단이 필수적입니다. 내시경 초음파 유도하 세침생검(EUS-FNB)의 발전에도 불구하고 비진단적(결론을 내릴 수 없는) 조직검사 결과가 나올 수 있어 진단적 딜레마가 발생합니다. 본 종설은 1형 자가면역성 췌장염을 중심으로 비진단적 조직검사 소견의 해석 및 췌장 영상, 혈청학적 검사, 타 장기 침범 등을 종합한 재평가 방법을 다룹니다. 또한 재조직검사, 진단적 스테로이드 투여, 수술적 평가의 적절한 적용 시점과 실용적 진단 경로를 제시했습니다.
+
+- 비진단적 조직검사 결과는 자가면역성 췌장염(AIP)을 확진하지도 못하며 췌관선암(PDAC)을 완전히 배제하지도 못합니다.
+- 췌장 영상 검사, 혈청학적 검사, 타 장기 침범 여부 및 조직학적 소견을 통합하여 악성 종양과 자가면역성 췌장염의 가능성을 재평가해야 합니다.
+- 상황에 따라 최적화된 내시경 초음파 유도하 세침생검(EUS-FNB) 재시행, 면밀히 관찰된 진단적 스테로이드 투여, 또는 수술적 평가를 신중히 결정해야 합니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43240157/) · [DOI](https://doi.org/10.1016/j.jaut.2026.103685) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43240157)</small>
+
+---
 <a id="pmid-43235353"></a>
 #### [진행성 췌장암에서 젬시타빈 및 냅-파클리탁셀 2주 간격 투여 요법: 체계적 문헌고찰](https://pubmed.ncbi.nlm.nih.gov/43235353/)
 <small>Biweekly gemcitabine and nab-paclitaxel in advanced pancreatic cancer: a systematic review</small>
@@ -38,12 +53,19 @@ search:
 
 ---
 <a id="pmid-43236943"></a>
-#### [Drug-induced Interstitial Lung Disease After Chemotherapy in Pancreatic Cancer: A Systematic Review and Meta-analysis](https://pubmed.ncbi.nlm.nih.gov/43236943/)
-`논문` `메타분석` `치료 전반` `제약사·규제` · 2026-10-19 · PubMed · Ann Surg Open · 중요도 0.81
+#### [췌장암 항암치료 후 발생한 약물 유발성 간질성 폐질환에 대한 체계적 문헌고찰 및 메타분석](https://pubmed.ncbi.nlm.nih.gov/43236943/)
+<small>Drug-induced Interstitial Lung Disease After Chemotherapy in Pancreatic Cancer: A Systematic Review and Meta-analysis</small>
 
-OBJECTIVE: This systematic review and meta-analysis evaluated the incidence and mortality of drug-induced interstitial lung disease (DI-ILD) in pancreatic cancer patients treated with folinic acid, fluorouracil, irinotecan and oxaliplatin (FOLFIRINOX) or gemcitabine nab-paclitaxel (Gem-Nab), with a particular focus on the preoperative setting. BACKGROUND: Pancreatic cancer is an aggressive malignancy with limited curative options.
+`논문` `메타분석` `신약·치료제` `치료 전반` `제약사·규제` · 2026-10-19 · PubMed · Ann Surg Open · 중요도 0.81
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43236943/) · [DOI](https://doi.org/10.1097/AS9.0000000000000713) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13899027/) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43236943)</small>
+본 연구는 췌장암 환자에서 FOLFIRINOX(폴피리녹스) 및 gemcitabine/nab-paclitaxel(젬시타빈+냅팍리탁셀) 항암치료 후 발생하는 약물 유발성 간질성 폐질환(DI-ILD)의 발생률을 평가한 메타분석 연구입니다. 총 30개 연구에 포함된 9,575명의 췌장암 환자 데이터를 분석했습니다. 약물 유발성 간질성 폐질환의 추정 발생률은 FOLFIRINOX 치료군에서 1.06%, 젬시타빈+냅팍리탁셀 치료군에서 2.74%였습니다. 두 치료법 간의 발생 위험 차이는 통계적으로 유의하지 않았으나 치료 중 주의 깊은 모니터링이 필요함을 확인했습니다.
+
+- 총 30개 연구의 췌장암 환자 9,575명(FOLFIRINOX 961명, 젬시타빈+냅팍리탁셀 8,614명)을 통합 분석했습니다.
+- 약물 유발성 간질성 폐질환(DI-ILD) 추정 발생률은 FOLFIRINOX 1.06%, 젬시타빈+냅팍리탁셀 2.74%로 나타났습니다.
+- 두 치료 요법 간 발생 위험 비교(오즈비 2.136)는 통계적으로 유의미한 차이를 보이지 않았습니다(P = 0.1123).
+- 수술 전 선행 보조요법 환경에서 젬시타빈+냅팍리탁셀 투여 시 DI-ILD 발생률은 1.47%였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43236943/) · [DOI](https://doi.org/10.1097/AS9.0000000000000713) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13899027/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43236943)</small>
 
 ---
 <a id="pmid-43238007"></a>

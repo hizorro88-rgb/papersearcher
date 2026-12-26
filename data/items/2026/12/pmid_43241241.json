@@ -1,0 +1,60 @@
+{
+ "abstract": "Pancreatic cancer-associated cachexia (PCAC) is a multifactorial wasting syndrome; 45%-87% of patients with pancreatic ductal adenocarcinoma (PDAC) develop cachexia, which is estimated to account for about 30% of pancreatic cancer-related deaths, characterized by both a high prevalence and a dual mechanism of malabsorption and wasting. This consensus was developed by a multidisciplinary expert panel of Peking Union Medical College Hospital using a modified Delphi method, based on a systematic literature review and evidence from domestic and international guidelines, with recommendations graded using the GRADE approach. Twenty-five clinical questions were addressed, covering screening and assessment, nutritional support, exercise rehabilitation, pharmacotherapy, perioperative management, nursing and psychological support, and palliative care. Key recommendations include routine cachexia screening and multidimensional assessment at diagnosis and thereafter; individualized nutritional counseling combined with oral nutritional supplements, synchronized with adequate pancreatic enzyme replacement therapy taken with meals; low-dose olanzapine may be considered as a first-line appetite stimulant, although the quality of evidence is limited; aerobic combined with resistance exercise; and multimodal, multidisciplinary management throughout the disease course. This consensus provides evidence-based recommendations for the standardized diagnosis and treatment of PCAC and identifies evidence gaps and future research directions.",
+ "authors": [
+  "Zhang JC",
+  "Chen W",
+  "Wang X",
+  "Li XQ",
+  "Liu W",
+  "Zhu L",
+  "Chen LX",
+  "Liu WN"
+ ],
+ "categories": [
+  "diagnosis",
+  "treatment",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "guideline",
+ "first_seen": "2026-12-26",
+ "history": [
+  {
+   "date": "2026-12-26",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43241241",
+ "importance": 0.95,
+ "key_points_ko": [],
+ "last_updated": "2026-12-26",
+ "links": {
+  "doi": "10.3760/cma.j.cn112139-20261107-00440",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43241241"
+ },
+ "pub_types": [
+  "English Abstract",
+  "Journal Article"
+ ],
+ "published_at": "2026-12-25",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Zhonghua Wai Ke Za Zhi",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43241241/"
+ },
+ "summary_ko": "Pancreatic cancer-associated cachexia (PCAC) is a multifactorial wasting syndrome; 45%-87% of patients with pancreatic ductal adenocarcinoma (PDAC) develop cachexia, which is estimated to account for about 30% of pancreatic cancer-related deaths, characterized by both a high prevalence and a dual mechanism of malabsorption and wasting. This consensus was developed by a multidisciplinary expert panel of Peking Union Medical College Hospital using a modified Delphi method, based on a systematic li…",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "[Multidisciplinary diagnosis and treatment of pancreatic cancer cachexia: an expert consensus of Peking Union Medical College Hospital (2027)]",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,61 @@
+{
+ "abstract": "Tumor-associated macrophages (TAMs) with M2-like characteristics promote cancer invasion in pancreatic ductal adenocarcinoma (PDAC). Targeting TAMs is a promising strategy for anti-invasive chemotherapy. This study evaluated the impact of oxaliplatin (LOHP), known for its macrophage-specific toxicity, on M2 macrophage-induced cancer cell invasion in a 3D microchannel-based co-culture model of pancreatic tumor cells and M2 macrophages derived from THP-1 cells. Co-culture with M2 macrophages significantly increased cancer cell invasion and vimentin expression. LOHP was administered for 72 h after 1 day (early-exposure) or 3 days (late-exposure) of co-culture. Despite comparable TAM depletion (70-80%) in both schedules, cancer invasion was markedly inhibited (90%) only in early-exposure, whereas late-exposure led to a modest reduction (56%). These results highlight that the anti-invasive effect of LOHP via TAM depletion may depend on the stage of cancer cell-macrophage interaction, informing the timing significance of TAM-targeting therapies in PDAC.",
+ "authors": [
+  "Song J",
+  "Lee SB",
+  "Kim LH",
+  "Ahn J",
+  "Chung S",
+  "Park JK",
+  "Kuh HJ"
+ ],
+ "categories": [
+  "basic",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-26",
+ "history": [
+  {
+   "date": "2026-12-26",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43240320",
+ "importance": 0.57,
+ "key_points_ko": [
+  "옥살리플라틴(oxaliplatin)은 조기 및 후기 투여군 모두에서 종양 연관 대식세포를 70~80% 제거했습니다.",
+  "공배양 1일 후 투여한 조기 노출군에서는 암세포 침습이 90% 현저히 억제되었습니다.",
+  "공배양 3일 후 투여한 후기 노출군에서는 암세포 침습 억제율이 56%에 그쳤습니다."
+ ],
+ "last_updated": "2026-12-26",
+ "links": {
+  "doi": "10.1016/j.bbrc.2026.155054",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43240320"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-16",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Biochem Biophys Res Commun",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43240320/"
+ },
+ "summary_ko": "췌장관선암종(PDAC)에서 종양 연관 대식세포(TAM)는 암세포의 침습을 촉진합니다. 본 연구는 췌장암 세포와 M2 대식세포의 3차원 미세유체 공배양 모델을 이용하여 옥살리플라틴(oxaliplatin) 투여 시기에 따른 암세포 침습 억제 효과를 평가했습니다. 연구 결과 대식세포는 두 시점 모두 70~80% 제거되었으나, 조기 노출군에서만 암 침습이 90% 억제되었고 후기 노출군에서는 56% 억제에 그쳤습니다. 이는 대식세포를 표적으로 하는 치료에서 투여 시점이 중요할 수 있음을 보여줍니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Schedule-dependent inhibition of M2 macrophage-induced cancer cell invasion by oxaliplatin in a pancreatic tumor co-culture model",
+ "title_ko": "췌장암 공배양 모델에서 옥살리플라틴 투여 시점에 따른 M2 대식세포 유도 암세포 침습 억제 효과",
+ "trial": null,
+ "type": "paper"
+}

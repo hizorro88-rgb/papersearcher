@@ -1,0 +1,64 @@
+{
+ "abstract": "Objective: To evaluate the clinical application value of the infracolic-first modular resection concept in open pancreaticoduodenectomy combined with superior mesenteric vein-portal vein (SMV-PV) resection. Methods: This is a retrospective case series study. The clinical data of 27 patients who were treated at the Department of Pancreatic Cancer, Tianjin Medical University Cancer Institute and Hospital, and underwent open pancreaticoduodenectomy combined with SMV-PV resection between January and December 2025 were collected. There were 12 males (44.4%) and 15 females (55.6%), aged (M(IQR)) 67 (12) years (range:38 to 74 years). The body mass index was (24.8±3.6) kg/m² (range:18.8 to 32.5 kg/m²). All patients underwent the \"infracolic-first modular resection\" approach. Observed parameters included operative time, intraoperative blood loss, intraoperative transfusion rate, R0 resection rate, number of positive lymph nodes, total number of harvested lymph nodes, postoperative complications (such as pancreatic fistula, hemorrhage, delayed gastric emptying, etc.), postoperative hospital stay, 30-day unplanned readmission rate, and 90-day postoperative mortality. Results: All surgeries were successfully completed. The operative time was 250 (40) min (range:180 to 360 min), and the intraoperative blood loss was 150 (100) ml (range:100 to 600 ml). Three patients (11.1%) received intraoperative blood transfusion. The R0 resection rate was 92.6% (25/27). The total number of harvested lymph nodes was 35 (10) (range:22 to 52), and the number of metastatic lymph nodes was 2 (4) (range:0 to 12). Postoperative complications occurred in 8 patients (29.6%), all of which were Clavien-Dindo grade Ⅰ-Ⅱ. The postoperative hospital stay was 14 (3) d (range:10 to 21 d). One patient (3.7%) had an unplanned readmission within 30 days after discharge, and no patient died within 90 days after surgery. Conclusions: The \"infracolic-first modular resection\" approach provides a systematic operative procedure for open pancreaticoduodenectomy combined with SMV-PV resection. Preliminary results indicate that this procedure is technically feasible.",
+ "authors": [
+  "Liang YX",
+  "Gao CT",
+  "Gao S",
+  "Chen LM",
+  "Li S",
+  "Wang HW",
+  "Wang XC",
+  "Zhao TS"
+ ],
+ "categories": [
+  "surgery"
+ ],
+ "entities": [
+  "whipple"
+ ],
+ "evidence": "observational",
+ "first_seen": "2026-12-26",
+ "history": [
+  {
+   "date": "2026-12-26",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43241253",
+ "importance": 0.77,
+ "key_points_ko": [
+  "환자 27명 전원에서 수술이 성공적으로 완료되었으며 R0 절제율(완전 절제율)은 92.6%(25명/27명)였습니다.",
+  "수술 시간 중앙값은 250분, 출혈량 중앙값은 150ml였으며, 수술 중 수혈률은 11.1%(3명)였습니다.",
+  "수술 후 합병증 발생률은 29.6%(8명)였으나 모두 경증이었고 90일 내 수술 관련 사망 환자는 0명이었습니다."
+ ],
+ "last_updated": "2026-12-26",
+ "links": {
+  "doi": "10.3760/cma.j.cn112139-20260702-00297",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43241253"
+ },
+ "pub_types": [
+  "English Abstract",
+  "Journal Article"
+ ],
+ "published_at": "2026-12-25",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Zhonghua Wai Ke Za Zhi",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43241253/"
+ },
+ "summary_ko": "본 연구는 상장간막정맥-간문맥(SMV-PV) 절제가 필요한 췌장암 환자 27명을 대상으로 개복 췌십이지장절제술 시 '결장하부 우선 모듈식 절제(infracolic-first modular resection)' 기법을 적용한 결과를 후향적으로 분석했습니다. 수술을 받은 모든 환자에서 수술이 성공적으로 완료되었으며 R0 절제율은 92.6%를 기록했습니다. 수술 후 합병증은 29.6%에서 발생했으나 모두 경증(Clavien-Dindo 1-2등급)이었으며 90일 이내 사망 환자는 없었습니다. 연구진은 이 모듈식 접근법이 혈관 절제를 동반한 췌십이지장절제술에서 기술적으로 실행 가능한 표준적 수술 절차를 제공한다고 보고했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "[Technical points and experience summary of infracolic-first modular resection in open pancreaticoduodenectomy with superior mesenteric vein-portal vein resection]",
+ "title_ko": "상장간막정맥-간문맥 절제를 동반한 개복 췌십이지장절제술에서 결장하부 우선 모듈식 절제술의 기법 및 경험",
+ "trial": null,
+ "type": "paper"
+}

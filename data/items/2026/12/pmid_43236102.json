@@ -19,7 +19,12 @@
  ],
  "id": "pmid:43236102",
  "importance": 0.6,
- "key_points_ko": [],
+ "key_points_ko": [
+  "머신러닝 기반 다중 분석물 액체 생검 진단 모델 관련 연구 60개를 종합 분석했습니다.",
+  "외부 코호트 검증이 수행된 연구들에서 0.89~0.97 범위의 높은 진단 식별 성능을 보고했습니다.",
+  "평가 가능한 16개 연구 중 실제 위험 확률(검교정)을 명시한 연구는 3개에 불과했습니다.",
+  "이 모델들은 일반인 선별검사보다는 췌장암 고위험군의 영상 검사 진입 여부를 결정하는 선별 도구로 유용합니다."
+ ],
  "last_updated": "2026-12-25",
  "links": {
   "doi": "10.3389/fonc.2026.2018559",
@@ -42,11 +47,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43236102/"
  },
- "summary_ko": "Pancreatic ductal adenocarcinoma is usually found too late for resection, and carbohydrate antigen 19-9, the established serum marker, rises steeply only in the final two years before diagnosis, so machine learning applied to multianalyte liquid biopsy panels (circulating tumor DNA, extracellular vesicle cargo, microRNA, proteins and metabolites) has become a principal route pursued towards earlier detection. Reported discrimination is high, yet no such test is in routine use.",
- "summary_source": "excerpt",
+ "summary_ko": "췌장암(췌관선암)은 진단이 늦어 수술이 불가능한 경우가 많아, 머신러닝(machine learning)을 활용한 액체 생검(liquid biopsy) 다중 바이오마커 통합 진단 모델이 조기 발견의 핵심 연구 분야로 떠오르고 있습니다. 본 검토 연구는 다중 바이오마커 머신러닝 모델을 개발하거나 검증한 60개 연구를 분석했습니다. 분석 결과, 대다수 모델이 0.89~0.97의 높은 진단 식별력을 보고했으나, 엄격한 외부 코호트 검증 및 위험도 평가(검교정)가 수행된 연구는 매우 제한적이었습니다. 연구진은 이러한 머신러닝 진단 모델이 일반 대중 대상의 검진보다는 췌장암 고위험군 중 영상 검사 수행 여부를 결정하는 선별 도구로 활용되는 것이 가장 현실적이라고 지적했습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Machine learning-assisted integration of liquid biopsy biomarkers for early detection of pancreatic cancer: opportunities and challenges",
- "title_ko": null,
+ "title_ko": "췌장암 조기 진단을 위한 액체 생검 바이오마커의 머신러닝 기반 통합: 기회와 과제",
  "trial": null,
  "type": "paper"
 }

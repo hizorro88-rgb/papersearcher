@@ -1,0 +1,61 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) continues to be a leading cause of death globally. Claudin 18.2 (CLDN18.2) is an emerging therapeutic target in PDAC. Thus, its potential as a prognostic and therapeutic biomarker in PDAC is increasingly being explored. We retrospectively performed CLDN18.2 immunohistochemistry (IHC) on 35 resected PDACs from a single centre (2015-2024): 17 after neoadjuvant chemotherapy and 18 after upfront surgery. CLDN18.2 expression was assessed by IHC and scored as 0, 1+, 2+ or 3+. Associations with clinicopathological features and survival were evaluated. CLDN18.2 expression was detected in 10 of 35 tumours (29%), falling to 14% when restricted to moderate to strong (2+/3+) staining. Expression was not associated with clinicopathological features, recurrence-free survival (p=0.63) or overall survival (p=0.91). Expression was numerically less frequent after neoadjuvant chemotherapy (3/17 vs 7/18; p=0.551). In six paired cases, positivity fell from four of six pretreatment biopsies to none of six resections. CLDN18.2 is expressed in a minority of resected PDACs and does not appear prognostic. Its apparent reduction after neoadjuvant chemotherapy warrants prospective validation using standardised assays and tissue sampling.",
+ "authors": [
+  "Yeo N",
+  "Shivasabesan G",
+  "Haghighi KS",
+  "Waring D",
+  "Aghmesheh M"
+ ],
+ "categories": [
+  "diagnosis",
+  "drug",
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-26",
+ "history": [
+  {
+   "date": "2026-12-26",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43241180",
+ "importance": 0.67,
+ "key_points_ko": [
+  "절제된 췌관선암 조직 35건 중 29%(10건)에서 CLDN18.2 발현이 나타났으며, 중등도~강도(2+/3+) 발현은 14%였습니다.",
+  "CLDN18.2 발현 여부는 무재발 생존기간(p=0.63) 및 전체 생존기간(p=0.91)과 유의한 관련이 없었습니다.",
+  "선행항암치료를 받은 경우 수치상 발현 빈도가 낮았으며(17건 중 3건 vs 즉각 수술 18건 중 7건), 전후 비교가 가능한 6건 중 치료 전 양성 4건이 수술 검체에서는 모두 음성으로 관찰되었습니다."
+ ],
+ "last_updated": "2026-12-26",
+ "links": {
+  "doi": "10.1016/j.pathol.2026.11.003",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43241180"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-23",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Pathology",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43241180/"
+ },
+ "summary_ko": "단일 기관에서 수술로 절제된 췌관선암 환자 35명의 종양 조직을 대상으로 Claudin 18.2(CLDN18.2)의 발현율과 예후적 가치를 후향적으로 분석했습니다. 전체 환자 중 29%(10명)에서 CLDN18.2 발현이 확인되었고, 중등도 이상의 강한 발현은 14%였습니다. CLDN18.2 발현 여부는 무재발 생존기간이나 전체 생존기간과 유의한 연관성이 없었습니다. 또한 수술 전 선행항암화학요법을 받은 환자군과 치료 전후 조직을 비교한 결과, 항암치료 후 CLDN18.2 발현 검출률이 감소하는 경향을 보였습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Claudin 18.2 expression in resected pancreatic ductal adenocarcinoma: prevalence, heterogeneity and detectability following neoadjuvant chemotherapy",
+ "title_ko": "절제된 췌관선암에서 Claudin 18.2 발현: 선행항암치료 후의 유병률, 이질성 및 검출률",
+ "trial": null,
+ "type": "paper"
+}

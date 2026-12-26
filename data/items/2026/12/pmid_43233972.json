@@ -11,10 +11,12 @@
   "Mondal P"
  ],
  "categories": [
-  "drug"
+  "basic",
+  "drug",
+  "treatment"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "preclinical",
  "first_seen": "2026-12-25",
  "history": [
   {
@@ -24,8 +26,12 @@
   }
  ],
  "id": "pmid:43233972",
- "importance": 0.62,
- "key_points_ko": [],
+ "importance": 0.56,
+ "key_points_ko": [
+  "지속적인 자가포식 억제는 췌장암 세포의 피리미딘 유사체 항암제 감수성을 크게 증가시킵니다.",
+  "자가포식 억제 시 신규 피리미딘 합성 효소가 감소하고 회수 경로가 활성화되어 피리미딘 유사체 흡수가 늘어납니다.",
+  "ULK1/2 억제제를 포함한 자가포식 억제제와 피리미딘 유사체의 효과적인 병용 조합을 확인했습니다."
+ ],
  "last_updated": "2026-12-25",
  "links": {
   "doi": "10.1016/j.molcel.2026.12.003",
@@ -47,11 +53,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43233972/"
  },
- "summary_ko": "Autophagy inhibitors are promising compounds to treat pancreatic ductal adenocarcinoma (PDA), but their efficacy in patients is unclear, highlighting a need for new treatment strategies. Using PDA cells with acquired resistance to different autophagy inhibitors, we find that sustained autophagy depletion causes a robust increase in sensitivity to pyrimidine analogs.",
- "summary_source": "excerpt",
+ "summary_ko": "본 연구는 췌관선암(PDA)에서 자가포식(autophagy) 억제 시 발생하는 대사 적응 기전을 규명했습니다. 지속적인 자가포식 억제는 췌장암 세포의 피리미딘 대사 경로를 변화시켜 피리미딘 유사체(pyrimidine analogs) 항암제에 대한 감수성을 현저히 높였습니다. 연구진은 자가포식 활성화 키나아제 1/2(ULK1/2) 억제제와 피리미딘 유사체 항암제의 유효한 병용 치료 전략을 제시했습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Leveraging autophagy and pyrimidine metabolism to target pancreatic cancer",
- "title_ko": null,
+ "title_ko": "췌장암 치료를 위한 자가포식 및 피리미딘 대사의 활용",
  "trial": null,
  "type": "paper"
 }
