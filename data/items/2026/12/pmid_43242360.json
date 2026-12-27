@@ -1,0 +1,58 @@
+{
+ "abstract": "INTRODUCTION: Pancreatic cancer remains one of the most lethal malignancies with poor prognosis. This study aimed to externally validate previously trained radiomic-based [18F]FDG-PET models for predicting distant relapse-free survival in patients with unresectable locally advanced pancreatic cancer.\nMATERIAL AND METHODS: We retrospectively reviewed 42 patients with locally advanced pancreatic cancer from two external centers. All patients underwent induction chemotherapy followed by external radiotherapy. PET-based tumor volumes were segmented following a previously validated semi-automatic method and radiomic features were extracted in compliance with Imaging Biomarker Standardization Initiative guidelines and harmonized using the ComBat method to match the training dataset. Four internally validated models, based on Cox proportional hazards analysis, were tested to stratify survival risk through ROC and Kaplan-Meier analyses. Models were then retrained to optimize risk discrimination.\nRESULTS: Two out of four models were validated. The model incorporating Statistical-Percentile10 and Morphological-ComShift (Model 1: p=0.04, C-index=0.677) and the one with only Statistical-Percentile10 (Model 2: p=0.0005, C-index=0.766) confirmed moderate/high ability in stratifying the cohort in high/low-risk groups. The inclusion of the staging marginally enhanced the significance of the models. Model performances remained robust after retraining (C-index~0.74-0.78). In contrast, models incorporating more complex features were not confirmed (Model 3 and 4), showing similar performances of Models 1 and 2 only if retrained.\nCONCLUSIONS: External validation on a multicenter cohort confirmed that [18F]FDG-PET radiomic models based on simple first-order radiomic features are reliable and generalizable for predicting distant relapse-free survival. These findings support their clinical use as personalized decision-support tools for locally advanced pancreatic cancer.",
+ "authors": [
+  "Vincenzi MM",
+  "Mori M",
+  "Tummineri R",
+  "Boldrini L",
+  "Sanguineti G",
+  "Gambacorta MA",
+  "Placidi L",
+  "D'Urso P"
+ ],
+ "categories": [
+  "diagnosis",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-27",
+ "history": [
+  {
+   "date": "2026-12-27",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43242360",
+ "importance": 0.75,
+ "key_points_ko": [],
+ "last_updated": "2026-12-27",
+ "links": {
+  "doi": "10.1177/03008916261515504",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43242360"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-26",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Tumori",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43242360/"
+ },
+ "summary_ko": "INTRODUCTION: Pancreatic cancer remains one of the most lethal malignancies with poor prognosis. This study aimed to externally validate previously trained radiomic-based [18F]FDG-PET models for predicting distant relapse-free survival in patients with unresectable locally advanced pancreatic cancer.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Multicenter external validation of an FDG-PET-radiomic model for pancreatic adenocarcinoma",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

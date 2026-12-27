@@ -1,0 +1,60 @@
+{
+ "abstract": "<title>Abstract</title>  <p>  Background and aims:  Sarcopenia is an established prognostic factor in patients with various malignancies. We retrospectively evaluated whether sarcopenia predicts recurrent biliary obstruction (RBO) after self-expandable metal stent (SEMS) placement by endoscopic retrograde cholangiopancreatography (ERCP) for distal biliary obstruction due to unresectable pancreatic cancer (PC). Methods  We enrolled 160 consecutive patients who underwent SEMS placement by ERCP for PC-related biliary obstruction between April 2018 and March 2023 at four hospitals. The skeletal muscle index was calculated from computed tomography (CT) images before ERCP to define sarcopenia. The primary outcome was the cumulative incidence of RBO, compared between sarcopenia (  <italic>n</italic>   = 107) and non-sarcopenia (  <italic>n</italic>   = 53) groups. Secondary outcomes were clinical success, adverse events (AEs), overall survival, and risk factors for RBO. Competing risk analysis and the Fine–Gray subdistribution hazard model were used to compare cumulative RBO incidence and identify independent predictors. Results  RBO incidence was significantly higher in the sarcopenia group at 180 (30.6% vs. 12.0%) and 360 days (43.0% vs. 14.2%) (Gray’s test,  <italic>p</italic>   < 0.001). Multivariate analysis identified sarcopenia as an independent risk factor for RBO (hazard ratio = 3.69; 95% confidence interval: 1.89–7.23;  <italic>p</italic>   < 0.001). Biliary stone/sludge causing RBO was significantly more frequent in the sarcopenia group (18% vs. 4%;  <italic>p</italic>   = 0.013). No significant differences in non-RBO AEs were observed between groups. Conclusions  Sarcopenia is an independent risk factor for RBO after SEMS placement by ERCP for unresectable PC. CT-based skeletal muscle assessment before ERCP is recommended to identify high-risk patients.  </p>",
+ "authors": [
+  "Emori T",
+  "Itonaga M",
+  "Ashida R",
+  "Tamura T",
+  "Koutani H",
+  "Tsubota Y",
+  "Shima Y",
+  "Sugihara Y"
+ ],
+ "categories": [
+  "supportive",
+  "treatment",
+  "surgery",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-27",
+ "history": [
+  {
+   "date": "2026-12-27",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.21203/rs.3.rs-12123379/v1",
+ "importance": 0.64,
+ "key_points_ko": [],
+ "last_updated": "2026-12-27",
+ "links": {
+  "doi": "10.21203/rs.3.rs-12123379/v1",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-25",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Research Square",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1402820"
+ },
+ "summary_ko": "<title>Abstract</title>  <p>  Background and aims:  Sarcopenia is an established prognostic factor in patients with various malignancies. We retrospectively evaluated whether sarcopenia predicts recurrent biliary obstruction (RBO) after self-expandable metal stent (SEMS) placement by endoscopic retrograde cholangiopancreatography (ERCP) for distal biliary obstruction due to unresectable pancreatic cancer (PC).",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Sarcopenia as a predictor of recurrent biliary obstruction after self-expandable metal stent placement by ERCP for unresectable pancreatic cancer: a multicenter study",
+ "title_ko": null,
+ "trial": null,
+ "type": "preprint"
+}

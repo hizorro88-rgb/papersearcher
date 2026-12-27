@@ -16,12 +16,51 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 1063건 · 최근 30일 333건
+전체 1066건 · 최근 30일 325건
 
 월별 보기: [2026-12](drug/2026-12.md) · [2026-11](drug/2026-11.md) · [2026-10](drug/2026-10.md)
 
 ## 최근 30일
 
+<a id="doi-10.21203-rs.3.rs-12000233-v1"></a>
+#### [AG 2주기 치료 후 질병 통제를 달성한 국소진행성 또는 전이성 췌장암 환자에서 젬시타빈·납-파클리탁셀 요법에 수루파티닙(surufatinib) 병용 추가에 관한 연구](https://europepmc.org/article/PPR/PPR1403017)
+<small>Addition of Surufatinib to Nab-Paclitaxel Plus Gemcitabine in Patients With Locally Advanced or Metastatic Pancreatic Cancer Who Achieved Disease Control After Two Cycles of AG Induction: A Prospective, Single-Center, Two-Cohort Study</small>
+
+`프리프린트` `2상` `신약·치료제` `임상시험` `치료 전반` · 2026-12-25 · Europe PMC (preprint) · Research Square · 중요도 0.74
+
+수술이 불가능한 국소진행성 또는 전이성 췌관선암 환자를 대상으로, 1차 치료인 nab-paclitaxel(납-파클리탁셀) 및 gemcitabine(젬시타빈) 병용 요법(AG) 2주기 완료 후 종양이 줄거나 안정된 환자에게 surufatinib(수루파티닙)을 추가 병용하는 요법을 평가한 전향적 연구입니다. 환자들은 기존 AG 요법을 유지하거나 AG에 경구용 표적치료제인 surufatinib 250mg을 1일 1회 추가 병용했습니다. 분석 결과, 화학요법 시작 시점부터 측정한 무진행 생존기간(PFS1) 중앙값은 surufatinib 병용군 13.96개월, AG 단독군 10.15개월로 병용군에서 수치상 연장 경향을 보였으나 통계적 유의성은 없었습니다. 전체 생존기간(OS) 중앙값 역시 유의한 차이를 보이지 않았으며, 3등급 이상의 이상반응은 병용군에서 더 빈번하게 발생했습니다.
+
+- 화학요법 시작 기준 무진행 생존기간(PFS1) 중앙값은 surufatinib 병용군 13.96개월, AG 단독군 10.15개월이었습니다(가중 위험비 0.637, P=0.222).
+- surufatinib 투여 시작 기준 무진행 생존기간(PFS2) 중앙값은 12.48개월 대 8.05개월이었으며(위험비 0.628, P=0.202), 전체 생존기간 중앙값은 미도달(NR) 대 24.11개월이었습니다(위험비 0.770, P=0.553).
+- 3등급 이상의 중대한 치료 관련 이상반응은 surufatinib 병용군 80.77%, AG 단독군 65.38%에서 발생했으며, 고혈압·단백뇨 및 설사·코피의 발생률이 병용군에서 더 높았습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1403017) · [DOI](https://doi.org/10.21203/rs.3.rs-12000233/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-12000233/v1)</small>
+
+---
+<a id="pmid-43241885"></a>
+#### [옥살리플라틴 관련 동모양혈관 손상인가 췌장절제술 후 간 손상인가? 항암화학요법 관련 간부전의 원인 규명을 위한 분석 틀](https://pubmed.ncbi.nlm.nih.gov/43241885/)
+<small>Oxaliplatin-associated sinusoidal injury or post-pancreatectomy liver injury? An attribution framework for chemotherapy-related hepatic failure</small>
+
+`논문` `종설` `수술` `신약·치료제` `치료 전반` · 2026-12-25 · PubMed · Clin Res Hepatol Gastroenterol · 중요도 0.72
+
+FOLFIRINOX 등 oxaliplatin(옥살리플라틴) 기반 항암요법 후 췌장절제술을 받은 환자에서 발생하는 간 손상의 원인을 평가하기 위한 고찰 논문입니다. 간혈관 절제를 동반한 췌장절제술 코호트에서 임상적으로 유의한 간 손상(CR-PPLI)이 13%에서 발생했고 사망률은 47%에 달했습니다. 간 손상 사례의 40%에서는 명확한 혈관 합병증이 발견되지 않아 항암제로 인한 간 손상 기전 규명이 필요합니다. 연구진은 대장암 간전이 근거를 바탕으로 췌장절제술 전후 간 손상을 체계적으로 평가하기 위한 연구 분석 틀을 제안했습니다.
+
+- 간혈관 절제를 동반한 췌장절제술 환자의 13%에서 임상적으로 유의한 수술 후 간 손상이 발생했으며, 이 중 사망률은 47%였습니다.
+- 간 손상이 발생한 사례의 40%에서는 명확한 혈관 합병증이 확인되지 않았습니다.
+- 대장암 간전이 환자 분석에서 옥살리플라틴 항암치료 후 51%에서 동모양혈관 손상이 관찰되었으며 위해필요환자수(NNH)는 8이었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241885/) · [DOI](https://doi.org/10.1016/j.clinre.2026.102995) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241885)</small>
+
+---
+<a id="pmid-43242043"></a>
+#### [Disrupting Bacteria-Driven Glycolysis-Pyrimidine Hijacking to Sensitize Pancreatic Adenocarcinoma to Chemotherapy](https://pubmed.ncbi.nlm.nih.gov/43242043/)
+`논문` `기타` `치료 전반` `신약·치료제` · 2026-12-25 · PubMed · Adv Sci (Weinh) · 중요도 0.62
+
+Intratumoral bacterial colonization has emerged as a critical driver of chemoresistance in pancreatic adenocarcinoma (PAAD), yet the underlying host-microbiota metabolic crosstalk remains poorly understood. Here, we elucidated a novel resistance mechanism wherein Escherichia coli Nissle 1917 (EcN) colonization orchestrated a 'metabolic hijacking' of host cells, shifting central carbon metabolism toward a hyper-glycolytic state that fueled de novo pyrimidine biosynthesis.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43242043/) · [DOI](https://doi.org/10.1002/advs.79374) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43242043)</small>
+
+---
 <a id="pmid-43241247"></a>
 #### [[Evolution of systemic therapy for pancreatic cancer and frontier exploration in clinical research]](https://pubmed.ncbi.nlm.nih.gov/43241247/)
 `논문` `무작위` `신약·치료제` `수술` `치료 전반` `진단·조기발견` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.90
@@ -2378,49 +2417,5 @@ MUC1을 발현하는 진행성 고형암 환자를 대상으로 신약 항체-�
 - 평가 대상 변이는 KRAS/NRAS G12D, G12R, G12V, G12A, G12C, G12S, G13D를 포함합니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT05726864) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT05726864)</small>
-
----
-<a id="pmid-43171787"></a>
-#### [췌장암에서의 RAS 표적 치료: 빠르게 발전하는 분야](https://pubmed.ncbi.nlm.nih.gov/43171787/)
-<small>RAS-targeted therapies in pancreatic cancer, a rapidly evolving field</small>
-
-`논문` `종설` `신약·치료제` `치료 전반` · 2026-12-06 · PubMed · Eur J Cancer · 중요도 0.72
-
-췌관선암(PDAC)의 90% 이상에서 KRAS 돌연변이가 발견되며, 최근 다양한 RAS 억제제가 빠르게 개발되고 있습니다. daraxonrasib(다락소나십)을 비롯한 pan-RAS 및 KRAS G12D 표적 치료제들이 고무적인 종양 반응률을 보이고 있습니다. 특히 daraxonrasib은 무작위 3상 임상시험(RASolute-302)에서 표준 항암화학요법 대비 유의한 생존율 혜택을 보여 이전 치료를 받은 전이성 췌관선암을 대상으로 미국 FDA 승인을 받았습니다. 현재 항암화학요법이나 PRMT5 억제제와의 병용 치료 및 수술 전후 요법이 활발히 연구되고 있으나, 빠르게 발생하는 치료 내성 극복이 중요한 과제로 남아 있습니다.
-
-- 췌관선암의 90% 이상에서 KRAS 변이가 나타나며, pan-RAS 및 KRAS G12D 표적 억제제들이 활발히 개발되고 있습니다.
-- daraxonrasib(다락소나십)은 3상 임상(RASolute-302)에서 항암화학요법 대비 생존 이점을 입증하여 이전에 치료받은 전이성 췌관선암에 대해 FDA 승인을 받았습니다.
-- 30개 이상의 약제와 최소 8개의 3상 임상시험이 진행 중이며, 내성 극복을 위한 병용요법 연구가 집중되고 있습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43171787/) · [DOI](https://doi.org/10.1016/j.ejca.2026.118225) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43171787)</small>
-
----
-<a id="pmid-43170669"></a>
-#### [정정: 치료 전 KRAS 변이 순환 종양 DNA로 정의된 췌장암 조직의 DNA 저메틸화와 불량한 예후의 연관성](https://pubmed.ncbi.nlm.nih.gov/43170669/)
-<small>Erratum: DNA Hypomethylation in Pancreatic Cancer Tissues before Treatment, Defined by KRAS-mutated Circulating Tumor DNA, is Associated With Poor Prognosis</small>
-
-`논문` `관찰연구` `기초연구` `진단·조기발견` `신약·치료제` `치료 전반` · 2027-01-01 · PubMed · Pancreas · 중요도 0.67
-
-본 텍스트는 치료 전 KRAS 변이 순환 종양 DNA(ctDNA)로 정의된 췌장암 조직의 DNA 저메틸화(DNA Hypomethylation)와 예후의 연관성을 연구한 논문의 정정(Erratum) 고지입니다. 제공된 텍스트에 세부 초록 내용이 포함되어 있지 않습니다. 환자 수, 생존기간, 위험비 등 세부 수치 및 결론은 초록에 명시되지 않았습니다.
-
-- KRAS 변이 순환 종양 DNA(ctDNA) 분석 관련 췌장암 예후 연구의 정정 고지입니다.
-- 세부적인 수치, 분석 데이터 및 결과는 초록에 명시되지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43170669/) · [DOI](https://doi.org/10.1097/MPA.0000000000002701) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43170669)</small>
-
----
-<a id="pmid-43167816"></a>
-#### [골수성 세포 유래 HMGB1 단백질의 췌장암 FIRINOX 항암제 저항성 매개 기전](https://pubmed.ncbi.nlm.nih.gov/43167816/)
-<small>Myeloid cell-derived HMGB1 mediates resistance to FIRINOX chemotherapy in pancreatic cancer</small>
-
-`논문` `전임상` `기초연구` `치료 전반` `신약·치료제` · 2026-12-08 · PubMed · J Exp Clin Cancer Res · 중요도 0.64
-
-췌장암은 높은 자가포식(autophagy) 작용으로 인해 항암 치료에 대한 저항성을 흔히 보입니다. 본 연구진은 골수성 세포에서 분비되는 HMGB1 단백질이 췌장암 세포의 자가포식을 촉진하여 FIRINOX(5-fluorouracil, irinotecan, oxaliplatin) 항암제 저항성을 유발하는지 검증했습니다. 동물실험 모델에서 골수성 세포의 HMGB1을 결손시켰을 때 항암제로 유발되는 자가포식이 줄어들고 종양 성장이 억제되었습니다. 또한 HMGB1은 암세포의 TLR4(Toll-like receptor 4) 신호전달 경로를 통해 이러한 저항성을 유발하는 것으로 확인되었습니다.
-
-- 골수성 세포 유래 HMGB1 단백질이 췌장암 세포의 자가포식을 촉진하여 FIRINOX 항암 화학요법에 대한 저항성을 유발합니다.
-- 골수성 세포의 HMGB1을 제거한 마우스 모델에서 FIRINOX 치료 시 종양 증식이 억제되고 종양 무게가 감소했습니다.
-- 암세포의 TLR4 신호전달을 억제하면 HMGB1에 의한 자가포식이 차단되고 FIRINOX 치료 감수성이 향상되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43167816/) · [DOI](https://doi.org/10.1186/s13046-026-03882-5) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13857105/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43167816)</small>
 
 ---

@@ -16,12 +16,51 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 538건 · 최근 30일 188건
+전체 541건 · 최근 30일 179건
 
 월별 보기: [2026-12](surgery/2026-12.md) · [2026-11](surgery/2026-11.md) · [2026-10](surgery/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43241673"></a>
+#### [체부 췌장암의 원위 췌장절제술 후 예후 모델 비교: 다기관 후향적 연구](https://pubmed.ncbi.nlm.nih.gov/43241673/)
+<small>Prognostic model comparison after distal pancreatectomy for pancreatic body cancer using exhaustive AICc/BIC evaluation: A multicenter retrospective study</small>
+
+`논문` `관찰연구` `수술` `치료 전반` · 2026-12-21 · PubMed · Surg Oncol · 중요도 0.77
+
+본 연구는 췌장 체부의 췌관선암(PDAC)으로 원위 췌장절제술(distal pancreatectomy)을 받은 환자 135명을 대상으로 무재발 생존기간(RFS)과 관련된 예후 인자 구조를 분석했습니다. 총 117명의 완전 분석군에서 23가지 변수를 바탕으로 800만 개 이상의 콕스(Cox) 비례위험 모델을 전수 비교 평가했습니다. 전체 환자의 중앙 무재발 생존기간은 26.4개월이었으며, 5년 무재발 생존율은 31.2%였습니다. 치료 시기를 보정한 분석에서 수술 전 CA19-9 수치와 병리학적 림프절 전이(pN)가 무재발 생존기간과 가장 일관되게 연관된 인자로 확인되었습니다.
+
+- 원위 췌장절제술을 받은 췌장 체부암 환자의 중앙 무재발 생존기간(RFS)은 26.4개월, 5년 무재발 생존율은 31.2%였습니다.
+- 수술 전 기저 CA19-9 수치와 병리학적 림프절 전이(pN) 상태가 여러 분석 모델에서 무재발 생존과 가장 일관된 연관성을 보였습니다.
+- 어떤 변수와 통계적 기준을 선택하느냐에 따라 도출되는 예후 인자 조합에 큰 차이가 발생함을 확인했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241673/) · [DOI](https://doi.org/10.1016/j.suronc.2026.102632) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241673)</small>
+
+---
+<a id="pmid-43241885"></a>
+#### [옥살리플라틴 관련 동모양혈관 손상인가 췌장절제술 후 간 손상인가? 항암화학요법 관련 간부전의 원인 규명을 위한 분석 틀](https://pubmed.ncbi.nlm.nih.gov/43241885/)
+<small>Oxaliplatin-associated sinusoidal injury or post-pancreatectomy liver injury? An attribution framework for chemotherapy-related hepatic failure</small>
+
+`논문` `종설` `수술` `신약·치료제` `치료 전반` · 2026-12-25 · PubMed · Clin Res Hepatol Gastroenterol · 중요도 0.72
+
+FOLFIRINOX 등 oxaliplatin(옥살리플라틴) 기반 항암요법 후 췌장절제술을 받은 환자에서 발생하는 간 손상의 원인을 평가하기 위한 고찰 논문입니다. 간혈관 절제를 동반한 췌장절제술 코호트에서 임상적으로 유의한 간 손상(CR-PPLI)이 13%에서 발생했고 사망률은 47%에 달했습니다. 간 손상 사례의 40%에서는 명확한 혈관 합병증이 발견되지 않아 항암제로 인한 간 손상 기전 규명이 필요합니다. 연구진은 대장암 간전이 근거를 바탕으로 췌장절제술 전후 간 손상을 체계적으로 평가하기 위한 연구 분석 틀을 제안했습니다.
+
+- 간혈관 절제를 동반한 췌장절제술 환자의 13%에서 임상적으로 유의한 수술 후 간 손상이 발생했으며, 이 중 사망률은 47%였습니다.
+- 간 손상이 발생한 사례의 40%에서는 명확한 혈관 합병증이 확인되지 않았습니다.
+- 대장암 간전이 환자 분석에서 옥살리플라틴 항암치료 후 51%에서 동모양혈관 손상이 관찰되었으며 위해필요환자수(NNH)는 8이었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241885/) · [DOI](https://doi.org/10.1016/j.clinre.2026.102995) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241885)</small>
+
+---
+<a id="doi-10.21203-rs.3.rs-12123379-v1"></a>
+#### [Sarcopenia as a predictor of recurrent biliary obstruction after self-expandable metal stent placement by ERCP for unresectable pancreatic cancer: a multicenter study](https://europepmc.org/article/PPR/PPR1402820)
+`프리프린트` `관찰연구` `지지요법·삶의질` `치료 전반` `수술` `진단·조기발견` · 2026-12-25 · Europe PMC (preprint) · Research Square · 중요도 0.64
+
+<title>Abstract</title>  <p>  Background and aims:  Sarcopenia is an established prognostic factor in patients with various malignancies. We retrospectively evaluated whether sarcopenia predicts recurrent biliary obstruction (RBO) after self-expandable metal stent (SEMS) placement by endoscopic retrograde cholangiopancreatography (ERCP) for distal biliary obstruction due to unresectable pancreatic cancer (PC).
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1402820) · [DOI](https://doi.org/10.21203/rs.3.rs-12123379/v1) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-12123379/v1)</small>
+
+---
 <a id="pmid-43241240"></a>
 #### [중국항암협회 췌장암 전인적 통합 관리 진료지침 (2026년 축약본)](https://pubmed.ncbi.nlm.nih.gov/43241240/)
 <small>[China Anti-Cancer Association guidelines for the holistic integrative management of pancreatic cancer (2026 edition) (abridged version)]</small>
@@ -46,21 +85,6 @@ The overall prognosis for patients with pancreatic cancer is extremely poor, and
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241247/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20260528-00224) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241247)</small>
 
 ---
-<a id="pmid-43241253"></a>
-#### [상장간막정맥-간문맥 절제를 동반한 개복 췌십이지장절제술에서 결장하부 우선 모듈식 절제술의 기법 및 경험](https://pubmed.ncbi.nlm.nih.gov/43241253/)
-<small>[Technical points and experience summary of infracolic-first modular resection in open pancreaticoduodenectomy with superior mesenteric vein-portal vein resection]</small>
-
-`논문` `관찰연구` `수술` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.77
-
-본 연구는 상장간막정맥-간문맥(SMV-PV) 절제가 필요한 췌장암 환자 27명을 대상으로 개복 췌십이지장절제술 시 '결장하부 우선 모듈식 절제(infracolic-first modular resection)' 기법을 적용한 결과를 후향적으로 분석했습니다. 수술을 받은 모든 환자에서 수술이 성공적으로 완료되었으며 R0 절제율은 92.6%를 기록했습니다. 수술 후 합병증은 29.6%에서 발생했으나 모두 경증(Clavien-Dindo 1-2등급)이었으며 90일 이내 사망 환자는 없었습니다. 연구진은 이 모듈식 접근법이 혈관 절제를 동반한 췌십이지장절제술에서 기술적으로 실행 가능한 표준적 수술 절차를 제공한다고 보고했습니다.
-
-- 환자 27명 전원에서 수술이 성공적으로 완료되었으며 R0 절제율(완전 절제율)은 92.6%(25명/27명)였습니다.
-- 수술 시간 중앙값은 250분, 출혈량 중앙값은 150ml였으며, 수술 중 수혈률은 11.1%(3명)였습니다.
-- 수술 후 합병증 발생률은 29.6%(8명)였으나 모두 경증이었고 90일 내 수술 관련 사망 환자는 0명이었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241253/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20260702-00297) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241253)</small>
-
----
 <a id="pmid-43240342"></a>
 #### [국소진행성 췌장두부선암의 근치적 절제술 중 소장 자가이식술의 유형 및 임상 결과](https://pubmed.ncbi.nlm.nih.gov/43240342/)
 <small>Types and outcomes of small bowel autotransplantation during radical resection for locally advanced ductal adenocarcinoma of the pancreatic head</small>
@@ -74,6 +98,21 @@ The overall prognosis for patients with pancreatic cancer is extremely poor, and
 - 수술 환자의 66.7%(10명)가 수술 후 1년 이내에 조기 재발을 겪었으며, 24개월 이상 생존 환자는 13.3%(2명)였습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43240342/) · [DOI](https://doi.org/10.1016/j.ejso.2026.113319) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43240342)</small>
+
+---
+<a id="pmid-43241253"></a>
+#### [상장간막정맥-간문맥 절제를 동반한 개복 췌십이지장절제술에서 결장하부 우선 모듈식 절제술의 기법 및 경험](https://pubmed.ncbi.nlm.nih.gov/43241253/)
+<small>[Technical points and experience summary of infracolic-first modular resection in open pancreaticoduodenectomy with superior mesenteric vein-portal vein resection]</small>
+
+`논문` `관찰연구` `수술` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.77
+
+본 연구는 상장간막정맥-간문맥(SMV-PV) 절제가 필요한 췌장암 환자 27명을 대상으로 개복 췌십이지장절제술 시 '결장하부 우선 모듈식 절제(infracolic-first modular resection)' 기법을 적용한 결과를 후향적으로 분석했습니다. 수술을 받은 모든 환자에서 수술이 성공적으로 완료되었으며 R0 절제율은 92.6%를 기록했습니다. 수술 후 합병증은 29.6%에서 발생했으나 모두 경증(Clavien-Dindo 1-2등급)이었으며 90일 이내 사망 환자는 없었습니다. 연구진은 이 모듈식 접근법이 혈관 절제를 동반한 췌십이지장절제술에서 기술적으로 실행 가능한 표준적 수술 절차를 제공한다고 보고했습니다.
+
+- 환자 27명 전원에서 수술이 성공적으로 완료되었으며 R0 절제율(완전 절제율)은 92.6%(25명/27명)였습니다.
+- 수술 시간 중앙값은 250분, 출혈량 중앙값은 150ml였으며, 수술 중 수혈률은 11.1%(3명)였습니다.
+- 수술 후 합병증 발생률은 29.6%(8명)였으나 모두 경증이었고 90일 내 수술 관련 사망 환자는 0명이었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241253/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20260702-00297) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241253)</small>
 
 ---
 <a id="pmid-43241244"></a>
@@ -2320,49 +2359,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 수술 퇴원 1주 후부터 8주간 동일한 구성의 수술 후 재활 프로그램을 이어 진행합니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT06275737) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06275737)</small>
-
----
-<a id="pmid-43106652"></a>
-#### [ASO 저자 소견: 재발성 췌관선암 절제술 후 전체 생존율 분류를 위한 수술 전 CA19-9 및 숙주 면역영양 상태 통합](https://pubmed.ncbi.nlm.nih.gov/43106652/)
-<small>ASO Author Reflections: Integrating Preoperative CA19-9 and Host Immunonutritional Status to Stratify Overall Survival After Resection for Recurrent Pancreatic Ductal Adenocarcinoma</small>
-
-`논문` `종설` `수술` `치료 전반` `진단·조기발견` `지지요법·삶의질` · 2026-11-28 · PubMed · Ann Surg Oncol · 중요도 0.62
-
-이 논문은 재발성 췌관선암(pancreatic ductal adenocarcinoma) 절제술을 받은 환자들을 대상으로 수술 전 CA19-9 수치와 숙주의 면역영양 상태를 결합하여 전체 생존율(overall survival)을 계층화하는 방법을 다룹니다. 환자의 예후를 예측하기 위해 이러한 지표들을 통합하는 방안을 고찰했습니다. 초록에 세부 환자 수나 구체적인 수치 결과는 명시되지 않았습니다.
-
-- 수술 전 CA19-9 수치와 숙주의 면역영양 상태를 결합하여 재발성 췌관선암 절제술 후 전체 생존율을 예측합니다.
-- 구체적인 환자 수나 생존기간 수치는 초록에 명시되지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43106652/) · [DOI](https://doi.org/10.1245/s10434-026-20977-7) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43106652)</small>
-
----
-<a id="pmid-43104478"></a>
-#### [췌장 경부 및 체부 종양에 대한 중앙 췌장절제술: 증례 보고](https://pubmed.ncbi.nlm.nih.gov/43104478/)
-<small>Central pancreatectomy for neck and body tumors of the pancreas: a case report</small>
-
-`논문` `증례` `수술` `치료 전반` · 2026-09-07 · PubMed · J Med Case Rep · 중요도 0.54
-
-췌장 경부에 발생한 아데노마(선종) 환자를 대상으로 중앙 췌장절제술(CP)을 시행한 증례 보고입니다. 54세 가나 여성 환자에게 자원이 제한된 의료 환경에서 수술을 시행하여 양호한 결과를 얻었습니다. 중앙 췌장절제술은 췌장 경부 및 체부의 양성 또는 저등급 종양 환자에게 장기를 보존할 수 있는 안전한 치료 옵션이 될 수 있습니다.
-
-- 췌장 경부 아데노마를 진단받은 54세 여성 환자에게 중앙 췌장절제술(CP)을 시행했습니다.
-- 의료 자원이 제한된 환경에서도 성공적인 수술 경과를 확인했습니다.
-- 췌장의 경부 및 체부에 생긴 양성 및 저등급 종양 치료에서 장기 보존 수술로서의 유용성을 보여줍니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43104478/) · [DOI](https://doi.org/10.1186/s13256-026-06274-7) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13813534/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43104478)</small>
-
----
-<a id="pmid-43104233"></a>
-#### [절제된 췌장관선암에서 5-플루오로우라실 대 젬시타빈 기반 선행화학요법 후 예후 요인의 차이](https://pubmed.ncbi.nlm.nih.gov/43104233/)
-<small>Divergence of Prognostic Factors After 5-Fluorouracil- Versus Gemcitabine-Based Neoadjuvant Chemotherapy in Resected Pancreatic Ductal Adenocarcinoma</small>
-
-`논문` `관찰연구` `치료 전반` `수술` `신약·치료제` · 2026-11-27 · PubMed · Ann Surg Oncol · 중요도 0.77
-
-이 연구는 선행화학요법(neoadjuvant chemotherapy, NAT) 후 수술을 받은 췌장관선암(pancreatic ductal adenocarcinoma, PDAC) 환자들을 대상으로 5-플루오로우라실(5-fluorouracil, 5-FU) 기반 치료와 젬시타빈(gemcitabine) 기반 치료에 따른 예후 요인의 차이를 분석했습니다. 네덜란드 및 미국 의료기관에서 2014년부터 2019년까지 수술을 받은 총 694명의 환자 데이터가 포함되었습니다. 전체 생존기간(overall survival, OS)은 5-FU 기반 치료군이 29개월, 젬시타빈 기반 치료군이 24개월로 나타났습니다. 상호작용 분석 결과, 5-FU로 치료받은 환자의 경우 신경외침윤(perineural invasion)에 따른 위험도는 완화되었고, 불량하거나 중등도의 치료 반응에는 위험도가 증가했습니다.
-
-- 총 694명의 환자가 포함되었으며 527명(76%)이 5-FU 기반, 167명(24%)이 젬시타빈 기반 선행화학요법을 받았습니다.
-- 전체 생존기간은 5-FU 기반 치료군 29개월, 젬시타빈 기반 치료군 24개월로 유사했습니다(p = 0.119, 조정 위험비 0.65, 95% 신뢰구간 0.35-1.21).
-- 5-FU 치료 환자에서 신경외침윤은 위험도가 낮아졌고, 불량하거나 중등도의 치료 반응은 위험도가 높아졌습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43104233/) · [DOI](https://doi.org/10.1245/s10434-026-20717-x) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43104233)</small>
 
 ---

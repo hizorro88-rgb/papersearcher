@@ -1,0 +1,59 @@
+{
+ "abstract": "Oxaliplatin-based chemotherapy causes hepatic sinusoidal injury and sinusoidal obstruction syndrome, best characterized in colorectal liver metastasis (CRLM), where resected non-tumor liver supplies a histological reference standard. In pancreatic ductal adenocarcinoma (PDAC), FOLFIRINOX has extended resection, while clinically relevant post-pancreatectomy liver injury (CR-PPLI) occurred in 13% of pancreatectomies with hepatic vessel resection in the defining cohort and carried 47% mortality; no vascular complication was identified in 40% of cases, but the mechanism was not characterized. We mapped the colorectal evidence to determine what it supports in the pancreas. In CRLM, 51% of post-chemotherapy specimens show sinusoidal injury, and oxaliplatin carries a number needed to harm of 8 (95% confidence interval 6.4-13.6). In PDAC the liver is not removed, and tumor-related venous obstruction, resection or reconstruction can generate the same markers used to infer sinusoidal injury. We propose three falsifiable questions across the perioperative timeline and a prioritized dataset linking markers to exposure, venous anatomy and dynamic liver-function tests. Existing images and records can test clinical associations; determining the contribution of sinusoidal injury to CR-PPLI requires prospective cohorts with a histological reference standard. This framework is hypothesis-generating and does not provide a diagnostic algorithm.",
+ "authors": [
+  "Ye C"
+ ],
+ "categories": [
+  "surgery",
+  "drug",
+  "treatment"
+ ],
+ "entities": [
+  "folfirinox"
+ ],
+ "evidence": "review",
+ "first_seen": "2026-12-27",
+ "history": [
+  {
+   "date": "2026-12-27",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43241885",
+ "importance": 0.72,
+ "key_points_ko": [
+  "간혈관 절제를 동반한 췌장절제술 환자의 13%에서 임상적으로 유의한 수술 후 간 손상이 발생했으며, 이 중 사망률은 47%였습니다.",
+  "간 손상이 발생한 사례의 40%에서는 명확한 혈관 합병증이 확인되지 않았습니다.",
+  "대장암 간전이 환자 분석에서 옥살리플라틴 항암치료 후 51%에서 동모양혈관 손상이 관찰되었으며 위해필요환자수(NNH)는 8이었습니다."
+ ],
+ "last_updated": "2026-12-27",
+ "links": {
+  "doi": "10.1016/j.clinre.2026.102995",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43241885"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-25",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Clin Res Hepatol Gastroenterol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43241885/"
+ },
+ "summary_ko": "FOLFIRINOX 등 oxaliplatin(옥살리플라틴) 기반 항암요법 후 췌장절제술을 받은 환자에서 발생하는 간 손상의 원인을 평가하기 위한 고찰 논문입니다. 간혈관 절제를 동반한 췌장절제술 코호트에서 임상적으로 유의한 간 손상(CR-PPLI)이 13%에서 발생했고 사망률은 47%에 달했습니다. 간 손상 사례의 40%에서는 명확한 혈관 합병증이 발견되지 않아 항암제로 인한 간 손상 기전 규명이 필요합니다. 연구진은 대장암 간전이 근거를 바탕으로 췌장절제술 전후 간 손상을 체계적으로 평가하기 위한 연구 분석 틀을 제안했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Oxaliplatin-associated sinusoidal injury or post-pancreatectomy liver injury? An attribution framework for chemotherapy-related hepatic failure",
+ "title_ko": "옥살리플라틴 관련 동모양혈관 손상인가 췌장절제술 후 간 손상인가? 항암화학요법 관련 간부전의 원인 규명을 위한 분석 틀",
+ "trial": null,
+ "type": "paper"
+}

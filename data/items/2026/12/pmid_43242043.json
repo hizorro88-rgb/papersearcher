@@ -1,0 +1,58 @@
+{
+ "abstract": "Intratumoral bacterial colonization has emerged as a critical driver of chemoresistance in pancreatic adenocarcinoma (PAAD), yet the underlying host-microbiota metabolic crosstalk remains poorly understood. Here, we elucidated a novel resistance mechanism wherein Escherichia coli Nissle 1917 (EcN) colonization orchestrated a 'metabolic hijacking' of host cells, shifting central carbon metabolism toward a hyper-glycolytic state that fueled de novo pyrimidine biosynthesis. This hyperactivation of the 'glycolysis-pyrimidine' axis led to an overabundance of endogenous pyrimidines, which competitively compromised the efficacy of first-line gemcitabine (Gem) chemotherapy. To overcome this dual barrier of metabolic antagonism and bacterial drug degradation, we developed a hyaluronic acid-modified zinc gallate nanoparticle (HZGO) for bimetallic therapy. Mechanistically, HZGO acted as a 'one-stone-for-three-birds' platform: gallium ion (Ga3+) served as an iron-mimetic 'Trojan horse' to eradicate intratumoral bacteria and functionally inactivate the iron-dependent enzyme ribonucleotide reductase catalytic subunit M2 (RRM2) to block deoxynucleotide synthesis, while zinc ion (Zn2+) downregulated the expression of glycolytic enzymes to cut off the upstream carbon supply. Concurrently, the released bacterial fragments acted as intrinsic adjuvants that synergized with metal-induced immunoregulation. Consequently, HZGO effectively reversed chemoresistance, synergized with programmed cell death protein 1 (PD-1) blockade to elicit robust systemic immune memory, and significantly suppressed primary tumor growth and bacteria-driven peritoneal metastasis.",
+ "authors": [
+  "Yu F",
+  "Pei Z",
+  "Jiang N",
+  "Zhang X",
+  "Fang S",
+  "Li L",
+  "Sun S",
+  "Han Z"
+ ],
+ "categories": [
+  "treatment",
+  "drug"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-27",
+ "history": [
+  {
+   "date": "2026-12-27",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43242043",
+ "importance": 0.62,
+ "key_points_ko": [],
+ "last_updated": "2026-12-27",
+ "links": {
+  "doi": "10.1002/advs.79374",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43242043"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-25",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Adv Sci (Weinh)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43242043/"
+ },
+ "summary_ko": "Intratumoral bacterial colonization has emerged as a critical driver of chemoresistance in pancreatic adenocarcinoma (PAAD), yet the underlying host-microbiota metabolic crosstalk remains poorly understood. Here, we elucidated a novel resistance mechanism wherein Escherichia coli Nissle 1917 (EcN) colonization orchestrated a 'metabolic hijacking' of host cells, shifting central carbon metabolism toward a hyper-glycolytic state that fueled de novo pyrimidine biosynthesis.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Disrupting Bacteria-Driven Glycolysis-Pyrimidine Hijacking to Sensitize Pancreatic Adenocarcinoma to Chemotherapy",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

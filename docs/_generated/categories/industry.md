@@ -16,7 +16,7 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 84건 · 최근 30일 38건
+전체 84건 · 최근 30일 36건
 
 월별 보기: [2026-12](industry/2026-12.md) · [2026-11](industry/2026-11.md) · [2026-10](industry/2026-10.md)
 
@@ -567,37 +567,5 @@ search:
 - 내시경 초음파 하 미세침 생검(EUS-FNB)은 핵심 조직 채취에 우수하지만 위음성 가능성에 유의해야 합니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43088821/) · [DOI](https://doi.org/10.3390/diagnostics16223740) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13802315/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43088821)</small>
-
----
-<a id="doi-10.21203-rs.3.rs-11558725-v1"></a>
-#### [췌장암에서의 림프절 방사선 조사: 체계적 문헌고찰 및 메타분석](https://europepmc.org/article/PPR/PPR1377193)
-<small>Nodal Irradiation in Pancreatic Cancer: A Systematic Review and Meta-Analysis</small>
-
-`프리프린트` `메타분석` `치료 전반` `수술` `제약사·규제` `임상시험` · 2026-11-25 · Europe PMC (preprint) · Research Square · 중요도 0.79
-
-본 연구는 비전이성 췌장암(non-metastatic pancreatic cancer, NMPC) 환자를 대상으로 방사선 치료 시 침범영역 방사선치료(involved-field radiotherapy, IFRT)와 예방적 림프절 조사(elective nodal irradiation, ENI)의 효과와 안전성을 비교하기 위한 체계적 문헌고찰 및 메타분석입니다. 2000년부터 2026년 10월까지의 연구를 분석한 결과, 두 치료법 간의 국소 제어 실패율, R0 절제율, 전체 생존기간(OS) 등에서 유사한 결과를 보였습니다. 다만, 3~4등급의 식욕부진(anorexia) 발생률은 예방적 림프절 조사(ENI) 그룹에서 수치적으로 더 높았습니다. 저자들은 두 방식의 최적의 방사선 조사 범위를 확립하기 위해 추가적인 연구가 필요하다고 결론지었습니다.
-
-- 국소 제어 실패율(LRF)은 IFRT 그룹 23%, ENI 그룹 24이었습니다.
-- R0 절제율은 두 그룹 모두 85%를 상회했습니다.
-- 12개월 전체 생존율(OS)은 IFRT 58%, ENI 56이었고, 24개월 OS는 IFRT 22%, ENI 20이었습니다.
-- 3~4등급 식욕부진 발생률은 IFRT 4%, ENI 19%로 나타났습니다.
-
-<small>[원문](https://europepmc.org/article/PPR/PPR1377193) · [DOI](https://doi.org/10.21203/rs.3.rs-11558725/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-11558725/v1)</small>
-
----
-<a id="pmid-43084210"></a>
-#### [문맥 종양 혈전을 동반한 췌장 미분화암](https://pubmed.ncbi.nlm.nih.gov/43084210/)
-<small>Undifferentiated carcinoma of the pancreas with portal vein tumor thrombus</small>
-
-`논문` `증례` `치료 전반` `기초연구` `수술` `제약사·규제` · 2026-11-25 · PubMed · Clin J Gastroenterol · 중요도 0.64
-
-이 논문은 문맥 종양 혈전(PVTT)을 동반한 희귀한 췌장 미분화암(UC) 환자 1명의 증례를 보고합니다. 72세 여성 환자가 근치적 목적의 절제술을 받았으나, 수술 후 1개월 만에 다발성 간 전이가 발생했습니다. 전신 항암 치료에도 불구하고 병은 진행되었고, 환자는 수술 후 6개월 만에 사망했습니다. 저자들은 수술 단독으로는 지속적인 질병 조달이 불충분할 수 있음을 시사했습니다.
-
-- 72세 여성 환자가 췌장 체미부에 86mm 크기의 종양과 문맥계로 확장된 종양 혈전을 진단받았습니다.
-- 절제면 음성(R0)으로 근치적 절제술을 시행했으나, 수술 후 1개월 만에 다발성 간 전이가 발생했습니다.
-- 포괄적 유전체 프로파일링에서 임상적으로 적용 가능한 변이는 발견되지 않았습니다.
-- 환자는 수술 후 6개월 만에 사망했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43084210/) · [DOI](https://doi.org/10.1007/s12328-026-02494-y) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43084210)</small>
 
 ---

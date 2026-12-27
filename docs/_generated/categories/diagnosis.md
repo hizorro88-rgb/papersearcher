@@ -16,19 +16,28 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 829건 · 최근 30일 280건
+전체 831건 · 최근 30일 272건
 
 월별 보기: [2026-12](diagnosis/2026-12.md) · [2026-11](diagnosis/2026-11.md) · [2026-10](diagnosis/2026-10.md)
 
 ## 최근 30일
 
-<a id="pmid-43241241"></a>
-#### [[Multidisciplinary diagnosis and treatment of pancreatic cancer cachexia: an expert consensus of Peking Union Medical College Hospital (2027)]](https://pubmed.ncbi.nlm.nih.gov/43241241/)
-`논문` `가이드라인` `진단·조기발견` `치료 전반` `지지요법·삶의질` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.95
+<a id="pmid-43242360"></a>
+#### [Multicenter external validation of an FDG-PET-radiomic model for pancreatic adenocarcinoma](https://pubmed.ncbi.nlm.nih.gov/43242360/)
+`논문` `관찰연구` `진단·조기발견` `치료 전반` · 2026-12-26 · PubMed · Tumori · 중요도 0.75
 
-Pancreatic cancer-associated cachexia (PCAC) is a multifactorial wasting syndrome; 45%-87% of patients with pancreatic ductal adenocarcinoma (PDAC) develop cachexia, which is estimated to account for about 30% of pancreatic cancer-related deaths, characterized by both a high prevalence and a dual mechanism of malabsorption and wasting. This consensus was developed by a multidisciplinary expert panel of Peking Union Medical College Hospital using a modified Delphi method, based on a systematic li…
+INTRODUCTION: Pancreatic cancer remains one of the most lethal malignancies with poor prognosis. This study aimed to externally validate previously trained radiomic-based [18F]FDG-PET models for predicting distant relapse-free survival in patients with unresectable locally advanced pancreatic cancer.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241241/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20261107-00440) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241241)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43242360/) · [DOI](https://doi.org/10.1177/03008916261515504) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43242360)</small>
+
+---
+<a id="doi-10.21203-rs.3.rs-12123379-v1"></a>
+#### [Sarcopenia as a predictor of recurrent biliary obstruction after self-expandable metal stent placement by ERCP for unresectable pancreatic cancer: a multicenter study](https://europepmc.org/article/PPR/PPR1402820)
+`프리프린트` `관찰연구` `지지요법·삶의질` `치료 전반` `수술` `진단·조기발견` · 2026-12-25 · Europe PMC (preprint) · Research Square · 중요도 0.64
+
+<title>Abstract</title>  <p>  Background and aims:  Sarcopenia is an established prognostic factor in patients with various malignancies. We retrospectively evaluated whether sarcopenia predicts recurrent biliary obstruction (RBO) after self-expandable metal stent (SEMS) placement by endoscopic retrograde cholangiopancreatography (ERCP) for distal biliary obstruction due to unresectable pancreatic cancer (PC).
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1402820) · [DOI](https://doi.org/10.21203/rs.3.rs-12123379/v1) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-12123379/v1)</small>
 
 ---
 <a id="pmid-43241240"></a>
@@ -46,6 +55,15 @@ Pancreatic cancer-associated cachexia (PCAC) is a multifactorial wasting syndrom
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241240/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20261103-00436) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241240)</small>
 
 ---
+<a id="pmid-43241241"></a>
+#### [[Multidisciplinary diagnosis and treatment of pancreatic cancer cachexia: an expert consensus of Peking Union Medical College Hospital (2027)]](https://pubmed.ncbi.nlm.nih.gov/43241241/)
+`논문` `가이드라인` `진단·조기발견` `치료 전반` `지지요법·삶의질` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.95
+
+Pancreatic cancer-associated cachexia (PCAC) is a multifactorial wasting syndrome; 45%-87% of patients with pancreatic ductal adenocarcinoma (PDAC) develop cachexia, which is estimated to account for about 30% of pancreatic cancer-related deaths, characterized by both a high prevalence and a dual mechanism of malabsorption and wasting. This consensus was developed by a multidisciplinary expert panel of Peking Union Medical College Hospital using a modified Delphi method, based on a systematic li…
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241241/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20261107-00440) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241241)</small>
+
+---
 <a id="pmid-43241247"></a>
 #### [[Evolution of systemic therapy for pancreatic cancer and frontier exploration in clinical research]](https://pubmed.ncbi.nlm.nih.gov/43241247/)
 `논문` `무작위` `신약·치료제` `수술` `치료 전반` `진단·조기발견` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.90
@@ -53,21 +71,6 @@ Pancreatic cancer-associated cachexia (PCAC) is a multifactorial wasting syndrom
 The overall prognosis for patients with pancreatic cancer is extremely poor, and phase Ⅲ randomized controlled trials provide the key evidence for updating systemic treatment strategies. This article reviews advances in systemic therapy for unresectable locally advanced and metastatic pancreatic cancer, as well as for neoadjuvant, conversion, and adjuvant therapies.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241247/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20260528-00224) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241247)</small>
-
----
-<a id="pmid-43241244"></a>
-#### [중국의 췌장암 진단 및 치료 개선을 위한 노력과 국제적 기여](https://pubmed.ncbi.nlm.nih.gov/43241244/)
-<small>[Strive to improve the diagnosis and treatment of pancreatic cancer in China and make a Chinese contribution to the world]</small>
-
-`논문` `종설` `치료 전반` `수술` `진단·조기발견` `신약·치료제` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.72
-
-중국의 췌장암 치료 현황과 발전 방향을 정리한 종설 논문입니다. 2022년 기준 중국의 췌장암 신규 환자는 11만 8,700명, 사망자는 10만 6,300명으로 전 세계에서 가장 많은 환자 수를 기록했습니다. 최근 인공지능 기반 조기 검진, 고용량 센터의 최소침습 수술, CISPD-1 임상시험을 통한 선행화학요법 근거 확립, KRAS G12D 억제제 HRS-4642 개발 등 다양한 영역에서 성과를 거두었습니다. 저자들은 고위험군 조기 진단 체계 구축과 치료 표준화, 전주기 관리 강화를 주요 과제로 제시했습니다.
-
-- 2022년 전 세계 췌장암 5년 전체생존율은 9%~11%이며, 중국은 11만 8,700건의 신규 발생과 10만 6,300건의 사망을 기록했습니다.
-- 인공지능 비조영 CT 모델과 무세포 DNA(cfDNA) 분석을 통한 조기 검진 효율 개선 성과가 보고되었습니다.
-- 수술 가능 췌장암에서 선행보조요법 근거를 제시한 CISPD-1 임상시험 및 신약 KRAS G12D 억제제 HRS-4642 개발 등 복합 치료 연구가 진행 중입니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241244/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20261128-00469) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241244)</small>
 
 ---
 <a id="pmid-43240157"></a>
@@ -83,6 +86,21 @@ The overall prognosis for patients with pancreatic cancer is extremely poor, and
 - 상황에 따라 최적화된 내시경 초음파 유도하 세침생검(EUS-FNB) 재시행, 면밀히 관찰된 진단적 스테로이드 투여, 또는 수술적 평가를 신중히 결정해야 합니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43240157/) · [DOI](https://doi.org/10.1016/j.jaut.2026.103685) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43240157)</small>
+
+---
+<a id="pmid-43241244"></a>
+#### [중국의 췌장암 진단 및 치료 개선을 위한 노력과 국제적 기여](https://pubmed.ncbi.nlm.nih.gov/43241244/)
+<small>[Strive to improve the diagnosis and treatment of pancreatic cancer in China and make a Chinese contribution to the world]</small>
+
+`논문` `종설` `치료 전반` `수술` `진단·조기발견` `신약·치료제` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.72
+
+중국의 췌장암 치료 현황과 발전 방향을 정리한 종설 논문입니다. 2022년 기준 중국의 췌장암 신규 환자는 11만 8,700명, 사망자는 10만 6,300명으로 전 세계에서 가장 많은 환자 수를 기록했습니다. 최근 인공지능 기반 조기 검진, 고용량 센터의 최소침습 수술, CISPD-1 임상시험을 통한 선행화학요법 근거 확립, KRAS G12D 억제제 HRS-4642 개발 등 다양한 영역에서 성과를 거두었습니다. 저자들은 고위험군 조기 진단 체계 구축과 치료 표준화, 전주기 관리 강화를 주요 과제로 제시했습니다.
+
+- 2022년 전 세계 췌장암 5년 전체생존율은 9%~11%이며, 중국은 11만 8,700건의 신규 발생과 10만 6,300건의 사망을 기록했습니다.
+- 인공지능 비조영 CT 모델과 무세포 DNA(cfDNA) 분석을 통한 조기 검진 효율 개선 성과가 보고되었습니다.
+- 수술 가능 췌장암에서 선행보조요법 근거를 제시한 CISPD-1 임상시험 및 신약 KRAS G12D 억제제 HRS-4642 개발 등 복합 치료 연구가 진행 중입니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241244/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20261128-00469) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241244)</small>
 
 ---
 <a id="pmid-43241180"></a>
@@ -2336,40 +2354,5 @@ BACKGROUND: We investigated the clinical outcomes of stereotactic body proton be
 - 수술 후 6~12주 이내에 치료를 시작하며 이전에 전신 항암 치료를 받은 적이 없는 환자가 대상입니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT05968326) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT05968326)</small>
-
----
-<a id="nct-nct06428409"></a>
-#### [소화기암 환자를 대상으로 한 MK-2870(sacituzumab tirumotecan) 단독 또는 병용 요법의 임상 연구](https://clinicaltrials.gov/study/NCT06428409)
-<small>A Clinical Study of MK-2870 Alone or With Other Treatments to Treat Gastrointestinal Cancers (MK-9999-02A)</small>
-
-`임상시험` `2상` `신약·치료제` `치료 전반` `진단·조기발견` · 2024-05-24 · ClinicalTrials.gov · Merck Sharp & Dohme LLC · 중요도 0.85
-
-**NCT06428409** · 1상/2상 · 모집 중 · 국내 4곳 · [참여 조건·기관 보기](../../_generated/trials/NCT06428409.md)
-
-본 연구는 수술이 불가능하거나 전이성인 소화기암 환자를 대상으로 sacituzumab tirumotecan(다락소나십/MK-2870) 단독 또는 다른 약물과의 병용 요법을 평가하는 1/2상 임상시험입니다. 이전 항암 치료 경험이 있는 진행성 또는 전이성 췌관선암(PDAC) 환자 등이 대상에 포함됩니다. 약물의 안전성, 부작용 내약성 및 종양 감소율을 평가하는 것을 목적으로 합니다.
-
-- 수술 불가능 또는 전이성 췌관선암 환자 등을 대상으로 하는 1/2상 임상시험입니다.
-- 이전에 항암 치료를 받은 적이 있는 진행성 또는 전이성 췌장암 환자가 참여 대상입니다.
-- MK-2870 단독 또는 타 항암제 병용 투여 시의 안전성과 종양 반응률(ORR)을 측정합니다.
-- 목표 대상 인원은 220명이며, 한국 내 4개 기관이 포함되어 있습니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT06428409) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06428409)</small>
-
----
-<a id="nct-nct07969234"></a>
-#### [다양한 암종에서 MUC16 항원 발현의 PET 영상화 연구](https://clinicaltrials.gov/study/NCT07969234)
-<small>Study on PET Imaging of MUC16 Antigen Expression in Various Tumors</small>
-
-`임상시험` `1상` `진단·조기발견` `신약·치료제` · 2026-12-02 · ClinicalTrials.gov · Huashan Hospital · 중요도 0.84
-
-**NCT07969234** · 초기 1상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07969234.md)
-
-난소암, 췌장암, 위암 환자를 대상으로 MUC16 항원을 표적으로 하는 새로운 PET 영상 진단제인 [68Ga/18F]C03B의 안전성과 암 발견 능력을 평가하는 초기 1상(Early Phase 1) 임상시험입니다. MUC16은 혈액검사 표지자인 CA125로 측정되는 단백질로, 암세포에서 과다 발현되는 특성이 있습니다. 참가자들은 약물 투여 후 PET/CT를 촬영하고 계획된 수술을 받은 뒤, 절제된 조직 검사 결과와 영상 결과를 비교하게 됩니다.
-
-- 췌장암, 난소암, 위암 환자 총 30명(암종별 10명)을 대상으로 진행하는 진단 목적의 초기 임상연구입니다.
-- 정맥 주사 60분 후 PET/CT를 촬영하며, 수술로 제거한 암 조직의 pathologic 결과와 영상 결과를 직접 비교합니다.
-- PET/CT 촬영 전 항암 화학요법, 방사선 치료, 표적 치료를 받은 이력이 없어야 참여할 수 있습니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07969234) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07969234)</small>
 
 ---

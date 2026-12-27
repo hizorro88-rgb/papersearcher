@@ -1,0 +1,62 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) remains resistant to immunotherapy despite strategies that promote tumor antigen release and immune activation. Although radiofrequency ablation (RFA) can induce systemic antitumor responses, the mechanisms that constrain durable immunity after serial ablations remain undefined. Here, we demonstrate that serial RFA establishes a dual immune state characterized by enhanced cytotoxic lymphocyte activation and compensatory myeloid remodeling. In a bilateral KPC PDAC model, serial RFA promoted systemic tumor control through CD8-dependent immunity and increased infiltration of CD8+ and GzmB+ T-cells and NK cells. However, single-cell transcriptomic and proteomic profiling revealed concurrent activation of a CSF1/CSF1R-associated myeloid program characterized by immunosuppressive neutrophil and macrophage signatures. Therapeutic reprogramming of this myeloid response using CSF1R inhibition alone did not enhance the therapeutic efficacy of RFA or increase the infiltration of cytotoxic CD8+ T-cells. However, CSF1R inhibition in combination with PD-L1 blockade and CD73 inhibition enhanced the efficacy of serial RFA, increased cytotoxic lymphocyte and NK cell infiltration, and improved control of ablated and distant contralateral tumors. Human PDAC specimens following endoscopic ultrasound-guided RFA (EUS-RFA) demonstrated corresponding immune remodeling consisting of increased CD8+ T cells, and fewer PD-L1+ cells and fewer CD163+ macrophages in long-term survivors. These findings identify adaptive myeloid remodeling as a limiting mechanism of RFA-induced immunity and provide a rationale for myeloid-directed strategies to unlock the systemic antitumor potential of tumor ablation.",
+ "authors": [
+  "Strickland LN",
+  "Demmel MV",
+  "Liu W",
+  "Waller AM",
+  "Turabi K",
+  "Dash S",
+  "Mardik NR",
+  "Van Kirk CJ"
+ ],
+ "categories": [
+  "treatment",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-27",
+ "history": [
+  {
+   "date": "2026-12-27",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43241878",
+ "importance": 0.61,
+ "key_points_ko": [
+  "연속 RFA는 CD8+ T세포와 NK세포를 활성화하지만, CSF1/CSF1R 관련 경로를 통해 면역억제성 골수계 세포가 함께 증가하는 한계를 보였습니다.",
+  "CSF1R 억제제 단독은 효과가 없었으나, PD-L1 억제제 및 CD73 억제제를 함께 병용했을 때 RFA의 전신 항종양 효과 및 원격 종양 억제가 유의하게 개선되었습니다.",
+  "인체 EUS-RFA 조직 검체 분석 결과, 장기 생존 환자에서 CD8+ T세포가 증가하고 PD-L1+ 세포 및 CD163+ 대식세포가 감소하는 면역 리모델링이 확인되었습니다."
+ ],
+ "last_updated": "2026-12-27",
+ "links": {
+  "doi": "10.1016/j.canlet.2026.219051",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43241878"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-25",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Lett",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43241878/"
+ },
+ "summary_ko": "췌관선암(PDAC) 동물 모델 및 환자 검체를 통해 연속 고주파 열치료(RFA)가 유도하는 전신 항종양 면역과 면역억제 기전을 분석한 연구입니다. 동물 실험에서 연속 RFA는 CD8+ T세포 및 자연살해(NK) 세포 침윤을 유도해 종양을 억제했으나, 동시에 CSF1/CSF1R 경로를 통한 면역억제성 호중구 및 대식세포 침윤이 발생하는 한계가 나타났습니다. 이에 CSF1R 억제제, PD-L1 억제제, CD73 억제제를 병용 투여했을 때 RFA의 치료 효과가 향상되고 원격 종양 제어가 개선되었습니다. 내시경 초음파 유도 고주파 열치료(EUS-RFA)를 받은 췌장암 환자 검체에서도 장기 생존자의 경우 CD8+ T세포 증가 및 면역억제 대식세포 감소가 관찰되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Serial thermal ablation induces systemic antitumor immunity and reveals adaptive myeloid remodeling in pancreatic ductal adenocarcinoma",
+ "title_ko": "연속 고주파 열치료의 전신 항종양 면역 유도 및 췌관선암 내 적응성 골수계 리모델링 규명",
+ "trial": null,
+ "type": "paper"
+}

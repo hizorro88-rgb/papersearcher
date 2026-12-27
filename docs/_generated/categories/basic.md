@@ -16,12 +16,27 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 772건 · 최근 30일 294건
+전체 773건 · 최근 30일 286건
 
 월별 보기: [2026-12](basic/2026-12.md) · [2026-11](basic/2026-11.md) · [2026-10](basic/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43241878"></a>
+#### [연속 고주파 열치료의 전신 항종양 면역 유도 및 췌관선암 내 적응성 골수계 리모델링 규명](https://pubmed.ncbi.nlm.nih.gov/43241878/)
+<small>Serial thermal ablation induces systemic antitumor immunity and reveals adaptive myeloid remodeling in pancreatic ductal adenocarcinoma</small>
+
+`논문` `전임상` `치료 전반` `기초연구` · 2026-12-25 · PubMed · Cancer Lett · 중요도 0.61
+
+췌관선암(PDAC) 동물 모델 및 환자 검체를 통해 연속 고주파 열치료(RFA)가 유도하는 전신 항종양 면역과 면역억제 기전을 분석한 연구입니다. 동물 실험에서 연속 RFA는 CD8+ T세포 및 자연살해(NK) 세포 침윤을 유도해 종양을 억제했으나, 동시에 CSF1/CSF1R 경로를 통한 면역억제성 호중구 및 대식세포 침윤이 발생하는 한계가 나타났습니다. 이에 CSF1R 억제제, PD-L1 억제제, CD73 억제제를 병용 투여했을 때 RFA의 치료 효과가 향상되고 원격 종양 제어가 개선되었습니다. 내시경 초음파 유도 고주파 열치료(EUS-RFA)를 받은 췌장암 환자 검체에서도 장기 생존자의 경우 CD8+ T세포 증가 및 면역억제 대식세포 감소가 관찰되었습니다.
+
+- 연속 RFA는 CD8+ T세포와 NK세포를 활성화하지만, CSF1/CSF1R 관련 경로를 통해 면역억제성 골수계 세포가 함께 증가하는 한계를 보였습니다.
+- CSF1R 억제제 단독은 효과가 없었으나, PD-L1 억제제 및 CD73 억제제를 함께 병용했을 때 RFA의 전신 항종양 효과 및 원격 종양 억제가 유의하게 개선되었습니다.
+- 인체 EUS-RFA 조직 검체 분석 결과, 장기 생존 환자에서 CD8+ T세포가 증가하고 PD-L1+ 세포 및 CD163+ 대식세포가 감소하는 면역 리모델링이 확인되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241878/) · [DOI](https://doi.org/10.1016/j.canlet.2026.219051) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241878)</small>
+
+---
 <a id="pmid-43241250"></a>
 #### [높은 체질량지수, 높은 공복혈당, 흡연에 기인한 조기 발병 췌장암 사망 부담: 2000~2021년 추세, 2040년 예측 및 단일 기관 증례군 분석](https://pubmed.ncbi.nlm.nih.gov/43241250/)
 <small>[Mortality burden of early-onset pancreatic cancer attributable to high body mass index, high fasting plasma glucose, and smoking: trends from 2000 to 2021, projections to 2040, and a single-center case series]</small>
@@ -2270,20 +2285,5 @@ Molecules 저널은 XYL-1과 olaparib(올라파립)의 췌장암 성장 억제 �
 - 암 유전체 지도(TCGA) 데이터 분석에서도 높은 ERO1L mRNA 발현이 짧은 전체 생존기간 및 높은 병리적 병기와 연관됨을 확인했습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43150993/) · [DOI](https://doi.org/10.3389/fonc.2026.1994854) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13841424/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43150993)</small>
-
----
-<a id="doi-10.21203-rs.3.rs-11817008-v1"></a>
-#### [췌관선암종에서 환자 간 재현성을 보이는 인터페론 관련 대식세포 상태: 시스 조절 네트워크, RNA 속도론 및 공간 전사체 통합 분석](https://europepmc.org/article/PPR/PPR1387404)
-<small>Patient-reproducible interferon-associated macrophage states in pancreatic ductal adenocarcinoma: donor-aware integration of cis- regulatory networks, RNA velocity, and spatial transcriptomics</small>
-
-`프리프린트` `관찰연구` `기초연구` `지지요법·삶의질` · 2026-12-08 · Europe PMC (preprint) · Research Square · 중요도 0.69
-
-본 연구는 췌관선암종(PDAC) 환자에서 인터페론 반응성 대식세포의 전사적 특징이 재현되는지 확인하기 위해 247명의 환자와 270개 검체를 포함하는 5개 코호트를 통합 분석했습니다. 분석 결과, 췌관선암종 조직에서는 정상 췌장 조직보다 인터페론 활성이 높은 대식세포의 비율이 유의하게 높았으며 선행치료 후나 전이 병변에서도 관찰되었습니다. 또한 3개 코호트 전반에서 인터페론-고(high) 대식세포가 인터페론-저(low) 대식세포에 비해 CD47 발현 수준이 일관되게 높은 것으로 나타났습니다. 연구진은 이러한 결과가 췌장암 내 인터페론 관련 대식세포에서 CD47의 기능적 역할을 규명할 근거가 된다고 밝혔습니다.
-
-- 인터페론-고(high) 대식세포 비율 중앙값은 췌장암에서 29.9%로, 비악성 췌장 조직의 8.6%보다 유의하게 높았습니다(p=0.0010).
-- 3개 코호트의 환자-대조군 분석 결과, 다수 환자(각각 31명 중 22명, 34명 중 26명, 15명 중 14명)의 인터페론-고 대식세포에서 CD47 전사체 수준이 더 높았습니다.
-- 인터페론 관련 대식세포 상태는 선행치료(neoadjuvant therapy) 후 조직 및 전이성 병변 검체에서도 검출되었습니다.
-
-<small>[원문](https://europepmc.org/article/PPR/PPR1387404) · [DOI](https://doi.org/10.21203/rs.3.rs-11817008/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-11817008/v1)</small>
 
 ---

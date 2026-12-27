@@ -1,6 +1,6 @@
-<div class="ps-stats"><div class="ps-stat"><b>2,038</b><span>누적 수집<br><small>논문·소식 1,353 · 임상시험 685</small></span></div><div class="ps-stat"><b>+19</b><span>오늘 신규<br><small>갱신 0건</small></span></div><div class="ps-stat"><b>33</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
+<div class="ps-stats"><div class="ps-stat"><b>2,045</b><span>누적 수집<br><small>논문·소식 1,360 · 임상시험 685</small></span></div><div class="ps-stat"><b>+7</b><span>오늘 신규<br><small>갱신 0건</small></span></div><div class="ps-stat"><b>33</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
 
-최근 수집일: [2026-12-26](_generated/daily/2026/12/26.md)
+최근 수집일: [2026-12-27](_generated/daily/2026/12/27.md)
 
 <a id="nct-nct07491445"></a>
 #### [전이성 췌관선암 환자의 1차 치료로서 daraxonrasib 단독 및 daraxonrasib + GnP 병용요법에 대한 3상 연구](https://clinicaltrials.gov/study/NCT07491445)
@@ -19,30 +19,21 @@
 <small>[원문](https://clinicaltrials.gov/study/NCT07491445) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07491445)</small>
 
 ---
-<a id="nct-nct07562152"></a>
-#### [전이성 췌관선암 환자의 1차 치료로서 아테비메티닙(Atebimetinib)과 GnP 병용요법의 3상 임상시험](https://clinicaltrials.gov/study/NCT07562152)
-<small>Atebimetinib + GnP as a First Line Treatment in Patients With Metastatic Pancreatic Adenocarcinoma</small>
+<a id="nct-nct07565155"></a>
+#### [상동 재조합 결함(HRD)이 있는 췌장선암 환자를 대상 Lorigerlimab(로리겔리맙)의 2상 임상시험](https://clinicaltrials.gov/study/NCT07565155)
+<small>Lorigerlimab (MGD019) in Patients With Pancreatic Adenocarcinoma and Homologous Recombination Deficiency</small>
 
-`임상시험` `3상` `신약·치료제` `치료 전반` `진단·조기발견` · 2026-05-01 · ClinicalTrials.gov · Immuneering Corporation · 중요도 1.00
+`임상시험` `2상` `신약·치료제` `치료 전반` `진단·조기발견` · 2026-05-04 · ClinicalTrials.gov · Peter Hosein, MD · 중요도 1.00
 
-**NCT07562152** · 3상 · 모집 중 · 국내 1곳 · [참여 조건·기관 보기](_generated/trials/NCT07562152.md)
+**NCT07565155** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](_generated/trials/NCT07565155.md)
 
-본 임상시험은 전이성 췌관선암 환자를 대상으로 1차 치료로서 아테비메티닙(atebimetinib)과 변형된 용량 일정을 적용한 젬시타빈(gemcitabine) 및 냅-파클리탁셀(nab-paclitaxel, GnP) 병용요법의 유효성과 안전성을 검증합니다. 이전 전신 항암 치료를 받은 적 없는 환자 570명을 대상으로 진행되는 글로벌 무작위 배정 open-label 3상 연구입니다. 치료군인 아테비메티닙+변형 GnP 병용 투여군과 대조군인 표준 GnP 투여군을 비교하여 전체 생존기간(OS) 개선 효과를 확인합니다.
+이 연구는 상동 재조합 결함(HRD)을 가진 전이성 췌장선암(PDAC) 환자에서 Lorigerlimab(로리겔리맙)의 치료 효과와 안전성을 평가하는 2상 임상시험입니다. 백금 기반 항암화학요법(platinum-based chemotherapy) 치료 후 진행된 환자를 대상으로 합니다. 대상 환자는 BRCA1, BRCA2, PALB2, RAD51C, RAD51D 유전자의 생식세포 변이(germline mutation)를 보유해야 합니다. 총 40명의 환자를 모집할 예정입니다.
 
-- 이전에 전신 항암 치료를 받은 적이 없는 전이성 췌관선암 환자 570명을 대상으로 합니다.
-- 아테비메티닙(atebimetinib)과 변형된 GnP 병용요법을 표준 치료인 GnP 투여군과 비교 평가합니다.
-- 표준 치료 대비 전체 생존기간(OS)을 유의미하게 향상시키는지 평가하는 것이 주요 목적입니다.
+- 최소 1가지 이상의 백금 기반 항암화학요법 치료 후 진행된 전이성 췌장암 환자 40명을 대상으로 합니다.
+- BRCA1, BRCA2, PALB2, RAD51C, RAD51D 생식세포 변이가 확인된 환자만 참여할 수 있습니다.
+- 이전 PARP 억제제(PARP inhibitor) 치료 경험이 있는 환자도 참여 가능합니다.
 
-<small>[원문](https://clinicaltrials.gov/study/NCT07562152) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07562152)</small>
-
----
-<a id="pmid-43241241"></a>
-#### [[Multidisciplinary diagnosis and treatment of pancreatic cancer cachexia: an expert consensus of Peking Union Medical College Hospital (2027)]](https://pubmed.ncbi.nlm.nih.gov/43241241/)
-`논문` `가이드라인` `진단·조기발견` `치료 전반` `지지요법·삶의질` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.95
-
-Pancreatic cancer-associated cachexia (PCAC) is a multifactorial wasting syndrome; 45%-87% of patients with pancreatic ductal adenocarcinoma (PDAC) develop cachexia, which is estimated to account for about 30% of pancreatic cancer-related deaths, characterized by both a high prevalence and a dual mechanism of malabsorption and wasting. This consensus was developed by a multidisciplinary expert panel of Peking Union Medical College Hospital using a modified Delphi method, based on a systematic li…
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241241/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20261107-00440) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241241)</small>
+<small>[원문](https://clinicaltrials.gov/study/NCT07565155) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07565155)</small>
 
 ---
 <a id="pmid-43241240"></a>
@@ -58,6 +49,15 @@ Pancreatic cancer-associated cachexia (PCAC) is a multifactorial wasting syndrom
 - 해부학적, 생물학적, 전신 상태를 고려한 다차원적 절제 가능성 평가와 포괄적인 통증 관리 및 국소 치료법을 강조했습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241240/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20261103-00436) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241240)</small>
+
+---
+<a id="pmid-43241241"></a>
+#### [[Multidisciplinary diagnosis and treatment of pancreatic cancer cachexia: an expert consensus of Peking Union Medical College Hospital (2027)]](https://pubmed.ncbi.nlm.nih.gov/43241241/)
+`논문` `가이드라인` `진단·조기발견` `치료 전반` `지지요법·삶의질` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.95
+
+Pancreatic cancer-associated cachexia (PCAC) is a multifactorial wasting syndrome; 45%-87% of patients with pancreatic ductal adenocarcinoma (PDAC) develop cachexia, which is estimated to account for about 30% of pancreatic cancer-related deaths, characterized by both a high prevalence and a dual mechanism of malabsorption and wasting. This consensus was developed by a multidisciplinary expert panel of Peking Union Medical College Hospital using a modified Delphi method, based on a systematic li…
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241241/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20261107-00440) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241241)</small>
 
 ---
 <a id="pmid-43241247"></a>

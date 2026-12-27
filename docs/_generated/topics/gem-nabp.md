@@ -142,8 +142,23 @@ search:
 | [진행성 췌장관선암 환자를 위한 Gemcitabine, Nab-paclitaxel, PEGPH20 및 Rivaroxaban 병…](../trials/NCT02921022.md) | 해당 없음 | 진행 중(모집 종료) | - |
 | [수술 불가 췌장암 환자에서 젬시타빈, 냅-파클리탁셀, 메트포르민 및 표준화된 식이 보충제 병용 요법의 1상 임상시험](../trials/NCT02336087.md) | 1상 | 진행 중(모집 종료) | - |
 
-## 타임라인 (52)
+## 타임라인 (53)
 
+<a id="doi-10.21203-rs.3.rs-12000233-v1"></a>
+#### [AG 2주기 치료 후 질병 통제를 달성한 국소진행성 또는 전이성 췌장암 환자에서 젬시타빈·납-파클리탁셀 요법에 수루파티닙(surufatinib) 병용 추가에 관한 연구](https://europepmc.org/article/PPR/PPR1403017)
+<small>Addition of Surufatinib to Nab-Paclitaxel Plus Gemcitabine in Patients With Locally Advanced or Metastatic Pancreatic Cancer Who Achieved Disease Control After Two Cycles of AG Induction: A Prospective, Single-Center, Two-Cohort Study</small>
+
+`프리프린트` `2상` `신약·치료제` `임상시험` `치료 전반` · 2026-12-25 · Europe PMC (preprint) · Research Square · 중요도 0.74
+
+수술이 불가능한 국소진행성 또는 전이성 췌관선암 환자를 대상으로, 1차 치료인 nab-paclitaxel(납-파클리탁셀) 및 gemcitabine(젬시타빈) 병용 요법(AG) 2주기 완료 후 종양이 줄거나 안정된 환자에게 surufatinib(수루파티닙)을 추가 병용하는 요법을 평가한 전향적 연구입니다. 환자들은 기존 AG 요법을 유지하거나 AG에 경구용 표적치료제인 surufatinib 250mg을 1일 1회 추가 병용했습니다. 분석 결과, 화학요법 시작 시점부터 측정한 무진행 생존기간(PFS1) 중앙값은 surufatinib 병용군 13.96개월, AG 단독군 10.15개월로 병용군에서 수치상 연장 경향을 보였으나 통계적 유의성은 없었습니다. 전체 생존기간(OS) 중앙값 역시 유의한 차이를 보이지 않았으며, 3등급 이상의 이상반응은 병용군에서 더 빈번하게 발생했습니다.
+
+- 화학요법 시작 기준 무진행 생존기간(PFS1) 중앙값은 surufatinib 병용군 13.96개월, AG 단독군 10.15개월이었습니다(가중 위험비 0.637, P=0.222).
+- surufatinib 투여 시작 기준 무진행 생존기간(PFS2) 중앙값은 12.48개월 대 8.05개월이었으며(위험비 0.628, P=0.202), 전체 생존기간 중앙값은 미도달(NR) 대 24.11개월이었습니다(위험비 0.770, P=0.553).
+- 3등급 이상의 중대한 치료 관련 이상반응은 surufatinib 병용군 80.77%, AG 단독군 65.38%에서 발생했으며, 고혈압·단백뇨 및 설사·코피의 발생률이 병용군에서 더 높았습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1403017) · [DOI](https://doi.org/10.21203/rs.3.rs-12000233/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-12000233/v1)</small>
+
+---
 <a id="pmid-43241246"></a>
 #### [전신 항암 치료 시대의 국소진행성 췌장암 전환 치료](https://pubmed.ncbi.nlm.nih.gov/43241246/)
 <small>[Conversion therapy for locally advanced pancreatic cancer in the era of systemic therapy]</small>

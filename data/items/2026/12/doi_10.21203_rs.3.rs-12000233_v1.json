@@ -1,0 +1,64 @@
+{
+ "abstract": "<title>Abstract</title>  <p>  <bold>Background:</bold>  Nab-paclitaxel plus gemcitabine (AG) is standard first-line therapy for locally advanced or metastatic pancreatic ductal adenocarcinoma (PDAC), but essentially all patients progress. Antiangiogenic agents have repeatedly failed in unselected, treatment-naive populations, which suggests the population and timing, rather than the target, may have been wrong.  <bold>Methods:</bold>  In this prospective, single-centre, two-cohort study, patients with unresectable locally advanced or metastatic pancreatic ductal adenocarcinoma who had completed two cycles of first-line nab-paclitaxel plus gemcitabine (AG) and achieved a partial response or stable disease continued AG with or without surufatinib 250 mg once daily. The primary endpoint was progression-free survival from first chemotherapy (PFS1); PFS from the start of surufatinib (PFS2), overall survival, response and safety were secondary. Because assignment was not randomised, the primary comparison was adjusted by inverse probability of treatment weighting (IPTW).  <bold>Results:</bold>  After IPTW, median PFS1 was 13.96 months (95% CI, 7.43–17.38) versus 10.15 months (7.06–12.58) (weighted hazard ratio 0.637, 95% CI 0.396–1.027; weighted log-rank P = 0.222), and median PFS2 was 12.48 months (5.36–15.31) versus 8.05 months (5.29–10.58) (hazard ratio 0.628, 0.390–1.010; P = 0.202). Median overall survival was not reached (15.18–not estimable) versus 24.11 months (12.85–not estimable) (hazard ratio 0.770, 0.434–1.367; P = 0.553). Objective response rate was 76.92% versus 69.23% and disease control rate 100% in both cohorts; weighted rates were 76.07% versus 74.11%. Grade ≥3 treatment-related adverse events occurred in 80.77% versus 65.38%; hypertension and proteinuria occurred only with surufatinib, whereas diarrhoea (38.46% versus 3.85%) and epistaxis (19.23% versus 3.85%) were far more frequent than with AG alone.  <bold>Conclusions:</bold>  Adding surufatinib after AG induction gave a weighted hazard ratio for progression of about 0.63, but neither progression-free nor overall survival differed significantly in this small single-centre study. The strategy warrants randomised evaluation.  <bold>Trial registration:</bold>  ClinicalTrials.gov NCT05969171; registered 1 August 2023 (prospectively registered).  </p>",
+ "authors": [
+  "Li J",
+  "Wei M",
+  "Du N",
+  "Li S",
+  "Wang W",
+  "Yu X",
+  "Xu J."
+ ],
+ "categories": [
+  "drug",
+  "trial",
+  "treatment"
+ ],
+ "entities": [
+  "gem-nabp"
+ ],
+ "evidence": "phase2",
+ "first_seen": "2026-12-27",
+ "history": [
+  {
+   "date": "2026-12-27",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.21203/rs.3.rs-12000233/v1",
+ "importance": 0.74,
+ "key_points_ko": [
+  "화학요법 시작 기준 무진행 생존기간(PFS1) 중앙값은 surufatinib 병용군 13.96개월, AG 단독군 10.15개월이었습니다(가중 위험비 0.637, P=0.222).",
+  "surufatinib 투여 시작 기준 무진행 생존기간(PFS2) 중앙값은 12.48개월 대 8.05개월이었으며(위험비 0.628, P=0.202), 전체 생존기간 중앙값은 미도달(NR) 대 24.11개월이었습니다(위험비 0.770, P=0.553).",
+  "3등급 이상의 중대한 치료 관련 이상반응은 surufatinib 병용군 80.77%, AG 단독군 65.38%에서 발생했으며, 고혈압·단백뇨 및 설사·코피의 발생률이 병용군에서 더 높았습니다."
+ ],
+ "last_updated": "2026-12-27",
+ "links": {
+  "doi": "10.21203/rs.3.rs-12000233/v1",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-25",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Research Square",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1403017"
+ },
+ "summary_ko": "수술이 불가능한 국소진행성 또는 전이성 췌관선암 환자를 대상으로, 1차 치료인 nab-paclitaxel(납-파클리탁셀) 및 gemcitabine(젬시타빈) 병용 요법(AG) 2주기 완료 후 종양이 줄거나 안정된 환자에게 surufatinib(수루파티닙)을 추가 병용하는 요법을 평가한 전향적 연구입니다. 환자들은 기존 AG 요법을 유지하거나 AG에 경구용 표적치료제인 surufatinib 250mg을 1일 1회 추가 병용했습니다. 분석 결과, 화학요법 시작 시점부터 측정한 무진행 생존기간(PFS1) 중앙값은 surufatinib 병용군 13.96개월, AG 단독군 10.15개월로 병용군에서 수치상 연장 경향을 보였으나 통계적 유의성은 없었습니다. 전체 생존기간(OS) 중앙값 역시 유의한 차이를 보이지 않았으며, 3등급 이상의 이상반응은 병용군에서 더 빈번하게 발생했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Addition of Surufatinib to Nab-Paclitaxel Plus Gemcitabine in Patients With Locally Advanced or Metastatic Pancreatic Cancer Who Achieved Disease Control After Two Cycles of AG Induction: A Prospective, Single-Center, Two-Cohort Study",
+ "title_ko": "AG 2주기 치료 후 질병 통제를 달성한 국소진행성 또는 전이성 췌장암 환자에서 젬시타빈·납-파클리탁셀 요법에 수루파티닙(surufatinib) 병용 추가에 관한 연구",
+ "trial": null,
+ "type": "preprint"
+}

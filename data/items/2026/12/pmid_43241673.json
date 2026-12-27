@@ -1,0 +1,64 @@
+{
+ "abstract": "BACKGROUND: Pancreatic ductal adenocarcinoma (PDAC) of the pancreatic body remains clinically challenging, and anatomy-based resectability classifications may not fully capture its prognostic heterogeneity. We aimed to characterize its prognostic structure using exhaustive model comparison.\nMETHODS: This multicenter retrospective study included 135 patients who underwent distal pancreatectomy for PDAC of the pancreatic body. In a complete-case cohort of 117 patients, 23 prespecified variables were assessed across 8,388,607 Cox models for recurrence-free survival (RFS; 75 events), and selected models were identified using the corrected Akaike information criterion (AICc) and Bayesian information criterion (BIC). A conventional Cox model was also fitted. Sensitivity analyses examined exclusion of adjuvant therapy (AT) introduction from model selection, recalculation of BIC using 75 RFS events, adjustment for treatment era, and continuous modeling of baseline CA19-9. The selected models were internally validated using 500 bootstrap resamples.\nRESULTS: Median RFS was 26.4 months, and 5-year RFS rate was 31.2% (95% confidence interval, 23.0-40.9%). The AICc- and BIC-selected models included 11 and 6 variables, respectively. Excluding AT introduction changed the selected model structures. Event-based BIC selected the same models as patient-based BIC both when AT introduction was retained and when it was excluded. Baseline CA19-9 showed the most consistent association with RFS across the primary models, although it was not statistically significant in the BIC-selected model when modeled continuously. After treatment-era adjustment, baseline CA19-9 and pN remained associated with RFS across all three models. Optimism-corrected C-indices were 0.628 and 0.625 for the AICc- and BIC-selected models, respectively.\nCONCLUSIONS: Exhaustive AICc/BIC model comparison demonstrated substantial model dependence in prognostic factor selection for resected pancreatic body PDAC. These findings underscore the importance of considering model specification when interpreting prognostic associations and suggest that exhaustive model comparison may serve as an exploratory framework for examining differences among prognostic model structures.",
+ "authors": [
+  "Yoshida E",
+  "Kimura Y",
+  "Imamura M",
+  "Kato T",
+  "Murakami T",
+  "Kukita K",
+  "Tanaka K",
+  "Nakamura T"
+ ],
+ "categories": [
+  "surgery",
+  "treatment"
+ ],
+ "entities": [
+  "distal-pancreatectomy"
+ ],
+ "evidence": "observational",
+ "first_seen": "2026-12-27",
+ "history": [
+  {
+   "date": "2026-12-27",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43241673",
+ "importance": 0.77,
+ "key_points_ko": [
+  "원위 췌장절제술을 받은 췌장 체부암 환자의 중앙 무재발 생존기간(RFS)은 26.4개월, 5년 무재발 생존율은 31.2%였습니다.",
+  "수술 전 기저 CA19-9 수치와 병리학적 림프절 전이(pN) 상태가 여러 분석 모델에서 무재발 생존과 가장 일관된 연관성을 보였습니다.",
+  "어떤 변수와 통계적 기준을 선택하느냐에 따라 도출되는 예후 인자 조합에 큰 차이가 발생함을 확인했습니다."
+ ],
+ "last_updated": "2026-12-27",
+ "links": {
+  "doi": "10.1016/j.suronc.2026.102632",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43241673"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-21",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Surg Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43241673/"
+ },
+ "summary_ko": "본 연구는 췌장 체부의 췌관선암(PDAC)으로 원위 췌장절제술(distal pancreatectomy)을 받은 환자 135명을 대상으로 무재발 생존기간(RFS)과 관련된 예후 인자 구조를 분석했습니다. 총 117명의 완전 분석군에서 23가지 변수를 바탕으로 800만 개 이상의 콕스(Cox) 비례위험 모델을 전수 비교 평가했습니다. 전체 환자의 중앙 무재발 생존기간은 26.4개월이었으며, 5년 무재발 생존율은 31.2%였습니다. 치료 시기를 보정한 분석에서 수술 전 CA19-9 수치와 병리학적 림프절 전이(pN)가 무재발 생존기간과 가장 일관되게 연관된 인자로 확인되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Prognostic model comparison after distal pancreatectomy for pancreatic body cancer using exhaustive AICc/BIC evaluation: A multicenter retrospective study",
+ "title_ko": "체부 췌장암의 원위 췌장절제술 후 예후 모델 비교: 다기관 후향적 연구",
+ "trial": null,
+ "type": "paper"
+}

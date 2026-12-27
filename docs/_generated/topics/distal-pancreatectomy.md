@@ -25,8 +25,23 @@ search:
 | [국소 진행성 절제 불능 췌장암에서 선행화학요법 후 수술적 절제 결과를 평가하는 임상시험](../trials/NCT06132087.md) | 해당 없음 | 진행 중(모집 종료) | - |
 | [췌장 수술 전 사전 재활(Prehabilitation) 임상시험](../trials/NCT06069297.md) | 해당 없음 | 진행 중(모집 종료) | - |
 
-## 타임라인 (26)
+## 타임라인 (27)
 
+<a id="pmid-43241673"></a>
+#### [체부 췌장암의 원위 췌장절제술 후 예후 모델 비교: 다기관 후향적 연구](https://pubmed.ncbi.nlm.nih.gov/43241673/)
+<small>Prognostic model comparison after distal pancreatectomy for pancreatic body cancer using exhaustive AICc/BIC evaluation: A multicenter retrospective study</small>
+
+`논문` `관찰연구` `수술` `치료 전반` · 2026-12-21 · PubMed · Surg Oncol · 중요도 0.77
+
+본 연구는 췌장 체부의 췌관선암(PDAC)으로 원위 췌장절제술(distal pancreatectomy)을 받은 환자 135명을 대상으로 무재발 생존기간(RFS)과 관련된 예후 인자 구조를 분석했습니다. 총 117명의 완전 분석군에서 23가지 변수를 바탕으로 800만 개 이상의 콕스(Cox) 비례위험 모델을 전수 비교 평가했습니다. 전체 환자의 중앙 무재발 생존기간은 26.4개월이었으며, 5년 무재발 생존율은 31.2%였습니다. 치료 시기를 보정한 분석에서 수술 전 CA19-9 수치와 병리학적 림프절 전이(pN)가 무재발 생존기간과 가장 일관되게 연관된 인자로 확인되었습니다.
+
+- 원위 췌장절제술을 받은 췌장 체부암 환자의 중앙 무재발 생존기간(RFS)은 26.4개월, 5년 무재발 생존율은 31.2%였습니다.
+- 수술 전 기저 CA19-9 수치와 병리학적 림프절 전이(pN) 상태가 여러 분석 모델에서 무재발 생존과 가장 일관된 연관성을 보였습니다.
+- 어떤 변수와 통계적 기준을 선택하느냐에 따라 도출되는 예후 인자 조합에 큰 차이가 발생함을 확인했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241673/) · [DOI](https://doi.org/10.1016/j.suronc.2026.102632) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241673)</small>
+
+---
 <a id="pmid-43210585"></a>
 #### [SHURUI 단일공 로봇을 이용한 비장 절제 동반 원위부 췌장 절제술, 간 낭종 개창술 및 담낭 절제술 병합 수술: 증례 보고](https://pubmed.ncbi.nlm.nih.gov/43210585/)
 <small>SHURUI single-port robotic distal pancreatectomy with splenectomy, concomitant hepatic cyst fenestration and cholecystectomy: A case report</small>

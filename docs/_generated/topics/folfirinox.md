@@ -108,7 +108,7 @@ search:
 | [진행성 췌장선암 치료에서 항암화학요법과 비가역적 전기천공법(IRE)](../trials/NCT03484299.md) | 1상 | 모집 중 | - |
 | [경계성 절제 가능 췌장암 환자에서 방사선치료와 병용한 수술 전 선행치료로서 CAN-2409의 2상 임상시험](../trials/NCT02446093.md) | 2상 | 완료 | - |
 
-## 타임라인 (49)
+## 타임라인 (50)
 
 <a id="pmid-43241247"></a>
 #### [[Evolution of systemic therapy for pancreatic cancer and frontier exploration in clinical research]](https://pubmed.ncbi.nlm.nih.gov/43241247/)
@@ -117,6 +117,21 @@ search:
 The overall prognosis for patients with pancreatic cancer is extremely poor, and phase Ⅲ randomized controlled trials provide the key evidence for updating systemic treatment strategies. This article reviews advances in systemic therapy for unresectable locally advanced and metastatic pancreatic cancer, as well as for neoadjuvant, conversion, and adjuvant therapies.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241247/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20260528-00224) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241247)</small>
+
+---
+<a id="pmid-43241885"></a>
+#### [옥살리플라틴 관련 동모양혈관 손상인가 췌장절제술 후 간 손상인가? 항암화학요법 관련 간부전의 원인 규명을 위한 분석 틀](https://pubmed.ncbi.nlm.nih.gov/43241885/)
+<small>Oxaliplatin-associated sinusoidal injury or post-pancreatectomy liver injury? An attribution framework for chemotherapy-related hepatic failure</small>
+
+`논문` `종설` `수술` `신약·치료제` `치료 전반` · 2026-12-25 · PubMed · Clin Res Hepatol Gastroenterol · 중요도 0.72
+
+FOLFIRINOX 등 oxaliplatin(옥살리플라틴) 기반 항암요법 후 췌장절제술을 받은 환자에서 발생하는 간 손상의 원인을 평가하기 위한 고찰 논문입니다. 간혈관 절제를 동반한 췌장절제술 코호트에서 임상적으로 유의한 간 손상(CR-PPLI)이 13%에서 발생했고 사망률은 47%에 달했습니다. 간 손상 사례의 40%에서는 명확한 혈관 합병증이 발견되지 않아 항암제로 인한 간 손상 기전 규명이 필요합니다. 연구진은 대장암 간전이 근거를 바탕으로 췌장절제술 전후 간 손상을 체계적으로 평가하기 위한 연구 분석 틀을 제안했습니다.
+
+- 간혈관 절제를 동반한 췌장절제술 환자의 13%에서 임상적으로 유의한 수술 후 간 손상이 발생했으며, 이 중 사망률은 47%였습니다.
+- 간 손상이 발생한 사례의 40%에서는 명확한 혈관 합병증이 확인되지 않았습니다.
+- 대장암 간전이 환자 분석에서 옥살리플라틴 항암치료 후 51%에서 동모양혈관 손상이 관찰되었으며 위해필요환자수(NNH)는 8이었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241885/) · [DOI](https://doi.org/10.1016/j.clinre.2026.102995) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241885)</small>
 
 ---
 <a id="pmid-43241246"></a>

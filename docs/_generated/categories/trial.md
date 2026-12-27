@@ -16,12 +16,27 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 745건 · 최근 30일 206건
+전체 746건 · 최근 30일 197건
 
 월별 보기: [2026-12](trial/2026-12.md) · [2026-11](trial/2026-11.md) · [2026-10](trial/2026-10.md)
 
 ## 최근 30일
 
+<a id="doi-10.21203-rs.3.rs-12000233-v1"></a>
+#### [AG 2주기 치료 후 질병 통제를 달성한 국소진행성 또는 전이성 췌장암 환자에서 젬시타빈·납-파클리탁셀 요법에 수루파티닙(surufatinib) 병용 추가에 관한 연구](https://europepmc.org/article/PPR/PPR1403017)
+<small>Addition of Surufatinib to Nab-Paclitaxel Plus Gemcitabine in Patients With Locally Advanced or Metastatic Pancreatic Cancer Who Achieved Disease Control After Two Cycles of AG Induction: A Prospective, Single-Center, Two-Cohort Study</small>
+
+`프리프린트` `2상` `신약·치료제` `임상시험` `치료 전반` · 2026-12-25 · Europe PMC (preprint) · Research Square · 중요도 0.74
+
+수술이 불가능한 국소진행성 또는 전이성 췌관선암 환자를 대상으로, 1차 치료인 nab-paclitaxel(납-파클리탁셀) 및 gemcitabine(젬시타빈) 병용 요법(AG) 2주기 완료 후 종양이 줄거나 안정된 환자에게 surufatinib(수루파티닙)을 추가 병용하는 요법을 평가한 전향적 연구입니다. 환자들은 기존 AG 요법을 유지하거나 AG에 경구용 표적치료제인 surufatinib 250mg을 1일 1회 추가 병용했습니다. 분석 결과, 화학요법 시작 시점부터 측정한 무진행 생존기간(PFS1) 중앙값은 surufatinib 병용군 13.96개월, AG 단독군 10.15개월로 병용군에서 수치상 연장 경향을 보였으나 통계적 유의성은 없었습니다. 전체 생존기간(OS) 중앙값 역시 유의한 차이를 보이지 않았으며, 3등급 이상의 이상반응은 병용군에서 더 빈번하게 발생했습니다.
+
+- 화학요법 시작 기준 무진행 생존기간(PFS1) 중앙값은 surufatinib 병용군 13.96개월, AG 단독군 10.15개월이었습니다(가중 위험비 0.637, P=0.222).
+- surufatinib 투여 시작 기준 무진행 생존기간(PFS2) 중앙값은 12.48개월 대 8.05개월이었으며(위험비 0.628, P=0.202), 전체 생존기간 중앙값은 미도달(NR) 대 24.11개월이었습니다(위험비 0.770, P=0.553).
+- 3등급 이상의 중대한 치료 관련 이상반응은 surufatinib 병용군 80.77%, AG 단독군 65.38%에서 발생했으며, 고혈압·단백뇨 및 설사·코피의 발생률이 병용군에서 더 높았습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1403017) · [DOI](https://doi.org/10.21203/rs.3.rs-12000233/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-12000233/v1)</small>
+
+---
 <a id="pmid-43241197"></a>
 #### [실제 임상 데이터(RWD)를 활용한 표적 임상시험 모사(Target Trial Emulation)의 적용 가능성: 췌장암에서의 고려사항](https://pubmed.ncbi.nlm.nih.gov/43241197/)
 <small>Applicability of Target Trial Emulation Using Real-World Data: Considerations in Pancreatic Cancer</small>
@@ -2530,22 +2545,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 초록에 생존기간, 반응률 등의 효능 수치는 명시되지 않음
 
 <small>[원문](https://clinicaltrials.gov/study/NCT04161755) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04161755)</small>
-
----
-<a id="nct-nct07408505"></a>
-#### [진행성 췌장암 환자의 암 악액질에 대한 나노 메게스트롤 아세테이트의 임상시험](https://clinicaltrials.gov/study/NCT07408505)
-<small>Nano-Megestrol Acetate for Cancer Cachexia in Advanced Pancreatic Cancer</small>
-
-`임상시험` `기타` `신약·치료제` `지지요법·삶의질` `치료 전반` · 2026-02-13 · ClinicalTrials.gov · Shandong Cancer Hospital and Institute · 중요도 0.74
-
-**NCT07408505** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07408505.md)
-
-이 연구는 국소 진행성 또는 전이성 췌장암 환자 중 암 식욕부진-악액질 증후군(Cancer Anorexia-Cachexia Syndrome)이 있거나 전악액질 상태인 환자를 대상으로 나노결정질 메게스트롤 아세테이트(nanocrystalline megestrol acetate)와 표준 치료(Standard-of-Care, SoC) 병용요법의 유효성과 안전성을 평가하는 무작위 대조 임상시험입니다. 총 68명의 환자를 목표로 하며, 12주 동안 나노 메게스트롤 아세테이트를 투여하여 체중 증가, 식욕 개선, 영양 상태 및 삶의 질 변화를 표준 치료 단독 군과 비교합니다. 주요 평가지표는 12주 차에 기저치 대비 체중이 5% 이상 증가한 환자의 비율이며, 생존 기간과 종반응률 등도 함께 추적 관찰합니다.
-
-- 목표 환자 수는 총 68명이며, 국소 진행성 또는 전이성 췌장암을 진단받은 악액질 및 전악액질 환자를 대상으로 합니다.
-- 중재 군은 표준 치료와 함께 나노결정질 메게스트롤 아세테이트 625 mg/day를 최대 12주 동안 경구 투여받습니다.
-- 주요 평가지표는 12주 시점에 기저선 대비 체중이 5% 이상 증가한 환자의 비율입니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07408505) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07408505)</small>
 
 ---
