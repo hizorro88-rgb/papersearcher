@@ -16,12 +16,36 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 773건 · 최근 30일 286건
+전체 776건 · 최근 30일 253건
 
 월별 보기: [2026-12](basic/2026-12.md) · [2026-11](basic/2026-11.md) · [2026-10](basic/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43242985"></a>
+#### [The combination of emodin and 3-bromopyruvic acid cooperatively suppresses aerobic glycolysis via the HIF-1α/HK2 signalling pathway in pancreatic cancer](https://pubmed.ncbi.nlm.nih.gov/43242985/)
+`논문` `기타` `기초연구` · 2026-12-24 · PubMed · Phytomedicine · 중요도 0.68
+
+BACKGROUND: The hypoxic tumour microenvironment of pancreatic cancer drives sustained hypoxia-inducible factor 1α (HIF-1α) activation, which transcriptionally upregulates the rate-limiting enzyme hexokinase 2 (HK2). 3-Bromopyruvic acid (3-BrPA) inactivates HK2, while emodin downregulates HIF-1α expression.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43242985/) · [DOI](https://doi.org/10.1016/j.phymed.2026.159102) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43242985)</small>
+
+---
+<a id="pmid-43243213"></a>
+#### [YTHDF1, 종양 내재적 성장 및 면역 조절을 통해 췌장암 악성도 촉진](https://pubmed.ncbi.nlm.nih.gov/43243213/)
+<small>YTHDF1 enhances pancreatic cancer malignancy by regulating tumor-intrinsic growth and immune modulation</small>
+
+`논문` `전임상` `기초연구` `치료 전반` · 2026-12-26 · PubMed · Biochim Biophys Acta Mol Cell Res · 중요도 0.64
+
+췌장암(PDAC)에서 RNA 결합 단백질인 YTHDF1의 발현이 높으며 이는 불량한 생존율과 연관되어 있었습니다. 세포 실험 결과 YTHDF1 과발현은 종양 증식과 침윤을 증가시키고 젬시타빈(gemcitabine) 및 시스플라틴(cisplatin)에 대한 약물 감수성을 감소시켰습니다. 또한 면역 정상 쥐 모델에서 YTHDF1을 억제했을 때 종양 성장이 지연되고 CD8+ T 세포의 침윤이 증가했습니다. 이 연구는 YTHDF1이 췌장암 치료의 잠재적인 신규 표적이 될 수 있음을 보여줍니다.
+
+- YTHDF1 발현 상승은 췌장암 환자의 낮은 생존율과 연관이 있었습니다.
+- YTHDF1 과발현은 젬시타빈(gemcitabine) 및 시스플라틴(cisplatin) 치료 감수성을 감소시켰습니다.
+- 면역 정상 동물 모델에서 YTHDF1 억제 시 종양 성장이 지연되고 CD8+ T 세포 침윤이 증가했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43243213/) · [DOI](https://doi.org/10.1016/j.bbamcr.2026.120260) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43243213)</small>
+
+---
 <a id="pmid-43241878"></a>
 #### [연속 고주파 열치료의 전신 항종양 면역 유도 및 췌관선암 내 적응성 골수계 리모델링 규명](https://pubmed.ncbi.nlm.nih.gov/43241878/)
 <small>Serial thermal ablation induces systemic antitumor immunity and reveals adaptive myeloid remodeling in pancreatic ductal adenocarcinoma</small>
@@ -35,6 +59,21 @@ search:
 - 인체 EUS-RFA 조직 검체 분석 결과, 장기 생존 환자에서 CD8+ T세포가 증가하고 PD-L1+ 세포 및 CD163+ 대식세포가 감소하는 면역 리모델링이 확인되었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241878/) · [DOI](https://doi.org/10.1016/j.canlet.2026.219051) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241878)</small>
+
+---
+<a id="pmid-43242043"></a>
+#### [세균에 의한 해당작용-피리미딘 대사 탈취 억제를 통한 췌장암의 화학요법 감수성 개선](https://pubmed.ncbi.nlm.nih.gov/43242043/)
+<small>Disrupting Bacteria-Driven Glycolysis-Pyrimidine Hijacking to Sensitize Pancreatic Adenocarcinoma to Chemotherapy</small>
+
+`논문` `전임상` `신약·치료제` `기초연구` `치료 전반` · 2026-12-25 · PubMed · Adv Sci (Weinh) · 중요도 0.56
+
+종양 내 세균 증식은 췌관선암(PAAD)의 항암제 내성을 유발하는 주요 원인으로 꼽히지만 세부 기전은 잘 알려지지 않았습니다. 본 연구에서는 대장균 등의 세균이 숙주 세포의 탄소 대사를 과도한 해당작용과 피리미딘 합성 경로로 전환시켜 젬시타빈(gemcitabine)의 항암 효과를 방해하는 내성 기전을 규명했습니다. 연구진은 이를 극복하기 위해 히알루론산 변형 아연 갈륨 나노입자(HZGO)를 개발하여 세균 박멸, 뉴클레오티드 합성 억제, 해당작용 차단의 세 가지 효과를 동시에 확인했습니다. 전임상 결과 HZGO는 항암제 내성을 역전시키고 PD-1 면역관문억제제와의 병용 효과를 나타내어 종양 성장과 복막 전이를 크게 억제했습니다.
+
+- 종양 내 대장균 증식은 숙주의 피리미딘 합성을 과활성화하여 1차 치료제인 gemcitabine(젬시타빈)의 치료 효과를 경쟁적으로 저해했습니다.
+- 개발된 HZGO 나노입자의 갈륨 이온은 철 모방체로 작용해 세균을 제거하고 RRM2 효소를 억제했으며, 아연 이온은 해당작용 효소를 억제해 대사 경로를 차단했습니다.
+- HZGO 치료는 gemcitabine 내성을 역전시키고 PD-1 억제제와 시너지를 이루어 원발 종양과 세균 유발 복막 전이를 유의하게 억제했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43242043/) · [DOI](https://doi.org/10.1002/advs.79374) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43242043)</small>
 
 ---
 <a id="pmid-43241250"></a>
@@ -2240,50 +2279,5 @@ Molecules 저널은 XYL-1과 olaparib(올라파립)의 췌장암 성장 억제 �
 - 돌연변이 KRAS 백신과 이중 면역관문 억제제 치료에 GDF-15 차단을 추가하자 노화된 마우스에서 종양 부담이 더욱 감소했습니다.
 
 <small>[원문](https://europepmc.org/article/PPR/PPR1388985) · [DOI](https://doi.org/10.64898/2026.12.06.767341) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.06.767341)</small>
-
----
-<a id="pmid-43154610"></a>
-#### [대식세포 표적 STING 활성화를 통한 췌장암의 혈관-기질 장벽 재조형](https://pubmed.ncbi.nlm.nih.gov/43154610/)
-<small>Macrophage-targeted STING activation remodels the vascular-stromal barrier in pancreatic cancer</small>
-
-`논문` `전임상` `기초연구` `신약·치료제` · 2026-12-08 · PubMed · Gut · 중요도 0.54
-
-이 연구는 췌장암(pancreatic cancer)에서 대식세포(macrophage)를 표적 하는 STING 활성화가 종양의 혈관-기질 장벽(vascular-stromal barrier)을 어떻게 재조형하는지 조사했습니다. 췌장암 모델을 대상으로 대식세포 내 STING 경로를 자극하여 종양 미세환경의 변화를 관찰했습니다. 연구 결과, STING 활성화는 췌장암의 특징인 빽빽한 기질과 혈관 구조를 변화시키는 것으로 나타났습니다. 이는 향후 췌장암 치료에서 면역 반응을 개선할 수 있는 잠재적 기전을 보여줍니다.
-
-- 대식세포를 표적 하는 STING 활성화가 췌장암의 혈관-기질 장벽을 재조형합니다.
-- 초록에 명시되지 않음
-- 초록에 명시되지 않음
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43154610/) · [DOI](https://doi.org/10.1136/gutjnl-2026-338691) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43154610)</small>
-
----
-<a id="pmid-43155770"></a>
-#### [대사산물 하마라인을 통한 락토바실러스의 췌관선암 치료 효과 잠재성](https://pubmed.ncbi.nlm.nih.gov/43155770/)
-<small>Potential therapeutic effects of Lactobacillus on Pancreatic ductal adenocarcinoma through its metabolite Harmaline</small>
-
-`논문` `전임상` `기초연구` `치료 전반` · 2026-09-18 · PubMed · Nutr Metab (Lond) · 중요도 0.54
-
-췌관선암(PDAC)의 진행에 따라 장내 유익균인 락토바실러스(Lactobacillus)의 수치가 크게 감소하는 것으로 나타났습니다. 연구진은 췌장암 생쥐 모델에 락토바실러스를 구강 투여한 결과 종양 성장이 억제되고 세포 사멸이 유도됨을 확인했습니다. 락토바실러스의 대사산물인 하마라인(Harmaline)이 TNF-NFκB 신호 전달 경로를 통해 암세포 증식을 억제하는 핵심 물질로 밝혀졌습니다. 이 연구는 장내 미생물 조절을 통한 새로운 췌장암 치료법 개발 가능성을 보여줍니다.
-
-- 췌장암 생쥐 모델에서 락토바실러스(Lactobacillus) 구강 투여 시 종양 성장이 억제되고 암세포 사멸(apoptosis)이 유도되었습니다.
-- 락토바실러스 대사산물 처리 시 췌장암 세포주 및 오가노이드(organoid) 모델 모두에서 성장이 억제되었습니다.
-- 비표적 대사체학 분석을 통해 하마라인(Harmaline)이 TNF-NFκB 신호 경로를 거쳐 암세포 증식을 억제하는 핵심 대사산물로 확인되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43155770/) · [DOI](https://doi.org/10.1186/s12986-026-01205-1) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13849896/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43155770)</small>
-
----
-<a id="pmid-43150993"></a>
-#### [췌관선암에서 ERO1L 발현과 공격적인 임상병리적 특성 및 불량한 예후의 연관성](https://pubmed.ncbi.nlm.nih.gov/43150993/)
-<small>ERO1L expression in pancreatic ductal adenocarcinoma is associated with aggressive clinicopathologic features and poor prognosis</small>
-
-`논문` `관찰연구` `기초연구` `진단·조기발견` `치료 전반` · 2026-11-23 · PubMed · Front Oncol · 중요도 0.72
-
-본 연구는 췌관선암(PDAC) 환자에서 소포체 산화환원효소 1 유사체(ERO1L) 발현과 임상병리적 특징 및 예후의 연관성을 평가했습니다. 수술로 절제된 췌장암 환자 186명의 조직을 분석한 결과, 특징적인 주위핵 테두리 모양 면역반응(PPRI) 패턴이 높은 ERO1L 발현과 밀접하게 연관되어 있었습니다. 다변량 분석에서 PPRI 관찰군은 전체 생존기간(OS)과 무재발 생존기간(RFS)이 유의하게 짧은 독립적 위험 요인으로 확인되었습니다. 결론적으로 ERO1L 발현 및 PPRI 패턴은 췌장암 환자의 예후를 예측하는 면역조직화학 바이오마커로 활용될 수 있습니다.
-
-- 수술로 절제된 췌장암 환자 186명 중 주위핵 테두리 모양 면역반응(PPRI)을 보인 환자는 전체 생존기간(OS 위험비: 2.51)과 무재발 생존기간(RFS 위험비: 2.76)이 모두 크게 단축되었습니다.
-- 조직 면역조직화학 염색에서 ERO1L 단백질 발현 수준은 저발현 18.3%, 중등도 48.4%, 고발현 33.3%로 나타났습니다.
-- 암 유전체 지도(TCGA) 데이터 분석에서도 높은 ERO1L mRNA 발현이 짧은 전체 생존기간 및 높은 병리적 병기와 연관됨을 확인했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43150993/) · [DOI](https://doi.org/10.3389/fonc.2026.1994854) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13841424/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43150993)</small>
 
 ---

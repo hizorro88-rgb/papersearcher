@@ -1,0 +1,52 @@
+{
+ "abstract": "BACKGROUND: The hypoxic tumour microenvironment of pancreatic cancer drives sustained hypoxia-inducible factor 1α (HIF-1α) activation, which transcriptionally upregulates the rate-limiting enzyme hexokinase 2 (HK2). 3-Bromopyruvic acid (3-BrPA) inactivates HK2, while emodin downregulates HIF-1α expression.\nPURPOSE: We aimed to investigate whether the combination of 3-BrPA and emodin cooperatively inhibits aerobic glycolysis in pancreatic cancer through an \"upstream HIF-1α attenuation plus downstream HK2 blockade\" strategy.\nSTUDY DESIGN: A combined strategy integrating computational prediction (network pharmacology and bioinformatic survival analysis) with experimental validation at both the in vitro cellular and in vivo xenograft levels was employed.\nMETHODS: Network pharmacology was employed to predict the potential targets and signalling pathways involved in the regulation of aerobic glycolysis by this combination. The prognostic relevance of the identified targets was assessed via overall survival analysis. The combined effects and underlying mechanisms were experimentally validated in pancreatic cancer cell lines and xenograft models using CCK-8, western blotting, qRT-PCR, flow cytometry, gain/loss-of-function assays, and non-targeted metabolomics.\nRESULTS: Network pharmacology and survival analysis identified HIF-1α and HK2 as key prognostic targets. The emodin/3-BrPA combination synergistically suppressed aerobic glycolysis in vitro and exhibited enhanced inhibitory effects in vivo via the HIF-1α/HK2 pathway. We further confirmed that the combination reduced HIF-1α levels via the ubiquitin-proteasome pathway, with a potential indirect effect on its synthesis.\nCONCLUSION: This study provides, to our knowledge, the first systematic elucidation of how emodin and 3-BrPA cooperatively suppress aerobic glycolysis in pancreatic cancer via the HIF-1α/HK2 signalling axis in the hypoxic tumour microenvironment. This combination represents a promising therapeutic strategy that merits further preclinical investigation.",
+ "authors": [
+  "Li Q",
+  "Hu D",
+  "Sun Z"
+ ],
+ "categories": [
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-28",
+ "history": [
+  {
+   "date": "2026-12-28",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43242985",
+ "importance": 0.68,
+ "key_points_ko": [],
+ "last_updated": "2026-12-28",
+ "links": {
+  "doi": "10.1016/j.phymed.2026.159102",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43242985"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-24",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Phytomedicine",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43242985/"
+ },
+ "summary_ko": "BACKGROUND: The hypoxic tumour microenvironment of pancreatic cancer drives sustained hypoxia-inducible factor 1α (HIF-1α) activation, which transcriptionally upregulates the rate-limiting enzyme hexokinase 2 (HK2). 3-Bromopyruvic acid (3-BrPA) inactivates HK2, while emodin downregulates HIF-1α expression.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "The combination of emodin and 3-bromopyruvic acid cooperatively suppresses aerobic glycolysis via the HIF-1α/HK2 signalling pathway in pancreatic cancer",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

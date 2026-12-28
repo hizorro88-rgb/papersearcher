@@ -16,28 +16,49 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 831건 · 최근 30일 272건
+전체 832건 · 최근 30일 239건
 
 월별 보기: [2026-12](diagnosis/2026-12.md) · [2026-11](diagnosis/2026-11.md) · [2026-10](diagnosis/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43243382"></a>
+#### [A novel galactoarabinoglucan from Astragalus membranaceus inhibits pancreatic cancer cell growth as a potential senolytic by targeting G3BP1 and suppressing mTOR/4EBP1 signaling](https://pubmed.ncbi.nlm.nih.gov/43243382/)
+`논문` `기타` `진단·조기발견` · 2026-12-01 · PubMed · Carbohydr Polym · 중요도 0.65
+
+Aging associated organ dysfunction and multiple chronic diseases such as cancer are partially attributed to the accumulation of senescent cells. Senolytics, agents that specifically eliminate the accumulated senescent cells, have emerged as a promising therapeutic strategy for refractory tumor such as pancreatic cancer.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43243382/) · [DOI](https://doi.org/10.1016/j.carbpol.2026.126090) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43243382)</small>
+
+---
 <a id="pmid-43242360"></a>
-#### [Multicenter external validation of an FDG-PET-radiomic model for pancreatic adenocarcinoma](https://pubmed.ncbi.nlm.nih.gov/43242360/)
+#### [췌관선암 환자를 위한 FDG-PET 라디오믹스 예측 모델의 다기관 외부 검증](https://pubmed.ncbi.nlm.nih.gov/43242360/)
+<small>Multicenter external validation of an FDG-PET-radiomic model for pancreatic adenocarcinoma</small>
+
 `논문` `관찰연구` `진단·조기발견` `치료 전반` · 2026-12-26 · PubMed · Tumori · 중요도 0.75
 
-INTRODUCTION: Pancreatic cancer remains one of the most lethal malignancies with poor prognosis. This study aimed to externally validate previously trained radiomic-based [18F]FDG-PET models for predicting distant relapse-free survival in patients with unresectable locally advanced pancreatic cancer.
+수술이 불가능한 국소진행성 췌장암 환자에서 원격 재발 없는 생존기간을 예측하기 위해 개발된 FDG-PET 기반 라디오믹스(radiomics) 모델을 다기관 환자 코호트를 통해 외부 검증한 후향적 연구입니다. 외부 2개 기관에서 유도 항암화학요법 및 방사선 치료를 받은 국소진행성 췌장암 환자 42명의 데이터를 분석했습니다. 사전에 내부 검증을 거쳤던 4개의 예측 모델 중 단순한 1차 통계 특징을 활용한 2개 모델이 환자의 재발 위험도를 성공적으로 계층화하는 것으로 검증되었습니다. 연구진은 단순한 영상 특징 기반의 모델이 국소진행성 췌장암 환자의 맞춤형 의사결정 보조 도구로 유용하게 활용될 수 있다고 결론지었습니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43242360/) · [DOI](https://doi.org/10.1177/03008916261515504) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43242360)</small>
+- 외부 2개 기관의 국소진행성 췌장암 환자 42명을 대상으로 4개의 FDG-PET 라디오믹스 모델을 검증했습니다.
+- 통계적 10번째 백분위수 단독 모델(Model 2)이 C-index 0.766(p=0.0005)으로 원격 재발 위험을 가장 우수하게 구분했습니다.
+- 복잡한 특징을 사용한 모델보다 단순한 1차 영상 특징 기반 모델이 외부 데이터셋에서 더 신뢰성 있고 일반화 가능한 성능을 보였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43242360/) · [DOI](https://doi.org/10.1177/03008916261515504) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43242360)</small>
 
 ---
 <a id="doi-10.21203-rs.3.rs-12123379-v1"></a>
-#### [Sarcopenia as a predictor of recurrent biliary obstruction after self-expandable metal stent placement by ERCP for unresectable pancreatic cancer: a multicenter study](https://europepmc.org/article/PPR/PPR1402820)
+#### [수술 불가능한 췌장암 환자에서 ERCP를 통한 자가팽창형 금속 스텐트 삽입 후 재발성 담도 폐쇄의 예측 인자로서의 근감소증: 다기관 연구](https://europepmc.org/article/PPR/PPR1402820)
+<small>Sarcopenia as a predictor of recurrent biliary obstruction after self-expandable metal stent placement by ERCP for unresectable pancreatic cancer: a multicenter study</small>
+
 `프리프린트` `관찰연구` `지지요법·삶의질` `치료 전반` `수술` `진단·조기발견` · 2026-12-25 · Europe PMC (preprint) · Research Square · 중요도 0.64
 
-<title>Abstract</title>  <p>  Background and aims:  Sarcopenia is an established prognostic factor in patients with various malignancies. We retrospectively evaluated whether sarcopenia predicts recurrent biliary obstruction (RBO) after self-expandable metal stent (SEMS) placement by endoscopic retrograde cholangiopancreatography (ERCP) for distal biliary obstruction due to unresectable pancreatic cancer (PC).
+이 연구는 수술이 불가능한 췌장암으로 담도 폐쇄가 발생하여 내시경적 역행성 담췌관조영술(ERCP)을 통해 자가팽창형 금속 스텐트(SEMS)를 삽입한 환자 160명을 대상으로 근감소증(sarcopenia)의 영향을 분석했습니다. 치료 전 컴퓨터단층촬영(CT) 영상으로 근감소증 여부를 판정하여 근감소증군(107명)과 비근감소증군(53명)의 스텐트 재폐쇄 발생률을 비교했습니다. 분석 결과, 근감소증이 있는 환자에서 스텐트 재폐쇄(RBO) 발생 위험이 유의하게 더 높았습니다. 연구진은 고위험 환자를 조기에 선별하기 위해 스텐트 시술 전 CT를 통한 골격근량 평가가 유용하다고 결론지었습니다.
 
-<small>[원문](https://europepmc.org/article/PPR/PPR1402820) · [DOI](https://doi.org/10.21203/rs.3.rs-12123379/v1) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-12123379/v1)</small>
+- 근감소증 환자군은 비근감소증군에 비해 180일(30.6% 대 12.0%) 및 360일(43.0% 대 14.2%) 누적 담도 재폐쇄 발생률이 유의하게 높았습니다(p < 0.001).
+- 다변량 분석에서 근감소증은 담도 재폐쇄의 독립적인 위험 인자로 확인되었습니다(위험비 3.69, 95% 신뢰구간: 1.89–7.23, p < 0.001).
+- 담도 결석이나 찌꺼기(sludge)로 인한 담도 재폐쇄 빈도 역시 근감소증군에서 18%로 비근감소증군(4%)보다 유의하게 많았습니다(p = 0.013).
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1402820) · [DOI](https://doi.org/10.21203/rs.3.rs-12123379/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-12123379/v1)</small>
 
 ---
 <a id="pmid-43241240"></a>
@@ -56,21 +77,18 @@ INTRODUCTION: Pancreatic cancer remains one of the most lethal malignancies with
 
 ---
 <a id="pmid-43241241"></a>
-#### [[Multidisciplinary diagnosis and treatment of pancreatic cancer cachexia: an expert consensus of Peking Union Medical College Hospital (2027)]](https://pubmed.ncbi.nlm.nih.gov/43241241/)
-`논문` `가이드라인` `진단·조기발견` `치료 전반` `지지요법·삶의질` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.95
+#### [췌장암 악액질의 다학제적 진단 및 치료: 베이징 협화의원 전문가 합의](https://pubmed.ncbi.nlm.nih.gov/43241241/)
+<small>[Multidisciplinary diagnosis and treatment of pancreatic cancer cachexia: an expert consensus of Peking Union Medical College Hospital (2027)]</small>
 
-Pancreatic cancer-associated cachexia (PCAC) is a multifactorial wasting syndrome; 45%-87% of patients with pancreatic ductal adenocarcinoma (PDAC) develop cachexia, which is estimated to account for about 30% of pancreatic cancer-related deaths, characterized by both a high prevalence and a dual mechanism of malabsorption and wasting. This consensus was developed by a multidisciplinary expert panel of Peking Union Medical College Hospital using a modified Delphi method, based on a systematic li…
+`논문` `가이드라인` `지지요법·삶의질` `치료 전반` `진단·조기발견` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.95
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241241/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20261107-00440) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241241)</small>
+췌장관선암(PDAC) 환자의 45~87%에서 나타나는 췌장암 관련 악액질(PCAC) 관리를 위해 다학제 전문가 합의 지침이 마련되었습니다. 베이징 협화의원 다학제 전문가 패널이 수정 델파이 기법과 GRADE 접근법을 사용하여 선별, 영양 지원, 운동, 약물 치료 등 25가지 임상 질문에 대한 권고사항을 도출했습니다. 진단 시점부터 정기적인 선별 검사 및 다차원 평가를 시행하고, 식사와 함께 충분한 췌장 효소 대체 요법과 개별화된 경구 영양 보충을 병행할 것을 권고했습니다. 또한 근거의 질은 제한적이지만 저용량 olanzapine(올란자핀)을 1차 식욕 촉진제로 고려할 수 있으며, 유산소 및 저항성 운동과 전 질환 주기에 걸친 다학제 관리가 강조되었습니다.
 
----
-<a id="pmid-43241247"></a>
-#### [[Evolution of systemic therapy for pancreatic cancer and frontier exploration in clinical research]](https://pubmed.ncbi.nlm.nih.gov/43241247/)
-`논문` `무작위` `신약·치료제` `수술` `치료 전반` `진단·조기발견` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.90
+- 췌관선암 환자의 45~87%에서 악액질이 발생하며, 전체 췌장암 관련 사망의 약 30%를 차지하는 것으로 추정됩니다.
+- 정기적 선별 평가와 함께 식사와 동시에 복용하는 적절한 췌장 효소 대체 요법 및 경구 영양 보충이 핵심으로 권고되었습니다.
+- 근거의 질은 제한적이나 저용량 olanzapine(올란자핀)을 1차 식욕 촉진제로 고려할 수 있으며, 유산소 및 근력 운동 병행이 권장됩니다.
 
-The overall prognosis for patients with pancreatic cancer is extremely poor, and phase Ⅲ randomized controlled trials provide the key evidence for updating systemic treatment strategies. This article reviews advances in systemic therapy for unresectable locally advanced and metastatic pancreatic cancer, as well as for neoadjuvant, conversion, and adjuvant therapies.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241247/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20260528-00224) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241247)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241241/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20261107-00440) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241241)</small>
 
 ---
 <a id="pmid-43240157"></a>
@@ -101,6 +119,21 @@ The overall prognosis for patients with pancreatic cancer is extremely poor, and
 - 수술 가능 췌장암에서 선행보조요법 근거를 제시한 CISPD-1 임상시험 및 신약 KRAS G12D 억제제 HRS-4642 개발 등 복합 치료 연구가 진행 중입니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241244/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20261128-00469) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241244)</small>
+
+---
+<a id="pmid-43241247"></a>
+#### [췌장암 전신 요법의 발전과 임상 연구의 최신 동향](https://pubmed.ncbi.nlm.nih.gov/43241247/)
+<small>[Evolution of systemic therapy for pancreatic cancer and frontier exploration in clinical research]</small>
+
+`논문` `종설` `치료 전반` `신약·치료제` `수술` `진단·조기발견` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.72
+
+췌장암의 전신 항암 치료 발전 과정과 최근 임상 연구 현황을 정리한 종설(리뷰) 논문입니다. 절제 불가능한 국소 진행성 및 전이성 췌장암의 1·2차 표준 항암 화학요법과 함께 수술 전 선행 요법 및 전환 치료의 주요 3상 임상 근거를 다루었습니다. 아울러 pan-RAS 억제제, KRAS G12D 표적 치료, 생식세포 BRCA 변이 대상 PARP 억제제 유지요법 등 최신 표적치료와 면역치료의 현주소를 소개합니다.
+
+- 진행성 췌장암의 1차 항암 요법으로 FOLFIRINOX, 알부민 결합 파클리탁셀+젬시타빈(gemcitabine), NALIRIFOX가 주요 치료 옵션이며, 2차 요법으로는 리포솜 이리노테칸 병용 요법이 표준으로 확립되어 있습니다.
+- 다수의 3상 임상시험을 통해 수술 전 선행치료 및 전환치료가 종양 병기를 낮춰 수술 기회를 제공함을 확인하였고, CISPD-1 3상 시험에서는 절제 가능 췌장암의 생존율 개선이 입증되었습니다.
+- 표적치료 분야에서는 pan-RAS 억제제 및 KRAS G12D 분해제 연구가 돌파구를 찾고 있으며, 생식세포 BRCA 변이 환자에게는 PARP 억제제 유지요법이 권고됩니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241247/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20260528-00224) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241247)</small>
 
 ---
 <a id="pmid-43241180"></a>
@@ -235,12 +268,18 @@ The overall prognosis for patients with pancreatic cancer is extremely poor, and
 
 ---
 <a id="pmid-43235237"></a>
-#### [Prognostic Impact of Early Skeletal Muscle Loss and CA19-9 Levels After Proton Beam Therapy for Pancreatic Cancer](https://pubmed.ncbi.nlm.nih.gov/43235237/)
-`논문` `관찰연구` `치료 전반` `진단·조기발견` · 2026-12-01 · PubMed · J Cachexia Sarcopenia Muscle · 중요도 0.70
+#### [췌장암에 대한 양성자치료 후 조기 골격근량 감소 및 CA19-9 수치가 예후에 미치는 영향](https://pubmed.ncbi.nlm.nih.gov/43235237/)
+<small>Prognostic Impact of Early Skeletal Muscle Loss and CA19-9 Levels After Proton Beam Therapy for Pancreatic Cancer</small>
 
-BACKGROUND: We investigated the clinical outcomes of stereotactic body proton beam therapy (SBPT) for pancreatic ductal adenocarcinoma (PDAC) and evaluated whether early changes in the skeletal muscle index (SMI) and CA19-9 provide additional prognostic information beyond baseline status. METHODS: We retrospectively reviewed 147 patients with histologically confirmed PDAC treated with SBPT (biologically effective dose ≥ 100 GyE delivered in five fractions) between 2017 and 2024.
+`논문` `관찰연구` `치료 전반` `지지요법·삶의질` `진단·조기발견` · 2026-12-01 · PubMed · J Cachexia Sarcopenia Muscle · 중요도 0.70
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43235237/) · [DOI](https://doi.org/10.1002/jcsm.70468) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43235237)</small>
+췌장관선암(PDAC) 환자 147명을 대상으로 정위 신체 양성자치료(SBPT) 후 조기 골격근량 지수(SMI) 변화와 CA19-9 수치가 환자의 예후에 미치는 영향을 후향적으로 분석한 연구입니다. 치료 후 1개월 시점에 골격근량이 5.3% 이상 감소하거나 치료 후 CA19-9 수치가 200 U/mL 이상인 경우 무진행 생존기간(PFS)과 전체 생존기간(OS)이 유의하게 짧아졌습니다. 두 지표를 결합했을 때 환자들을 서로 다른 예후를 가진 3개 군으로 계층화할 수 있었습니다. 다만 골격근량 변화 기준치는 탐색적 지표로 임상 적용을 위해서는 추가적인 외부 검증이 필요하다고 결론지었습니다.
+
+- 양성자치료(SBPT)를 받은 췌장암 환자 147명의 2년 전체 생존율은 44.5%, 2년 무진행 생존율은 25.9%, 2년 국소 무진행률은 72.2%였습니다.
+- 치료 1개월 후 골격근량이 5.3% 이상 감소한 환자는 생존기간 위험비가 유의하게 높았습니다(무진행 생존 위험비 2.12, 전체 생존 위험비 2.56).
+- 치료 후 CA19-9 수치가 200 U/mL 이상인 경우에도 예후가 크게 저하되었습니다(무진행 생존 위험비 3.05, 전체 생존 위험비 4.52).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43235237/) · [DOI](https://doi.org/10.1002/jcsm.70468) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43235237)</small>
 
 ---
 <a id="pmid-43234941"></a>
@@ -2337,22 +2376,5 @@ BACKGROUND: We investigated the clinical outcomes of stereotactic body proton be
 - 동일 적응증으로 이전에 BRAF 억제제와 MEK 억제제 병용 치료를 받은 환자는 참여할 수 없습니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07440290) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07440290)</small>
-
----
-<a id="nct-nct05968326"></a>
-#### [수술을 받은 췌장관선암 환자에서 보조요법으로서 autogene cevumeran, atezolizumab, mFOLFIRINOX 병용요법과 mFOLFIRINOX 단독요법의 유효성 및 안전성을 비교하는 연구](https://clinicaltrials.gov/study/NCT05968326)
-<small>A Study of the Efficacy and Safety of Adjuvant Autogene Cevumeran Plus Atezolizumab and mFOLFIRINOX Versus mFOLFIRINOX Alone in Participants With Resected PDAC</small>
-
-`임상시험` `2상` `신약·치료제` `치료 전반` `진단·조기발견` · 2023-08-01 · ClinicalTrials.gov · Genentech, Inc. · 중요도 0.92
-
-**NCT05968326** · 2상 · 진행 중(모집 종료) · 국내 5곳 · [참여 조건·기관 보기](../../_generated/trials/NCT05968326.md)
-
-이 임상시험은 수술 후 질병 잔여가 없고 이전에 전신 항암치료를 받지 않은 췌장관선암(PDAC) 환자를 대상으로 진행됩니다. 수술 후 보조요법으로 autogene cevumeran, atezolizumab(아테졸리주맙), mFOLFIRINOX 병용요법의 효과 및 안전성을 mFOLFIRINOX 단독요법과 비교 평가합니다. 총 260명의 환자를 대상으로 시행되는 2상 임상시험입니다.
-
-- 절제술을 시행받은 췌장관선암 환자 260명을 대상으로 수술 후 보조 항암 치료 효과를 비교하는 2상 연구입니다.
-- 수술 후 백신 치료제인 autogene cevumeran, 면역항암제 atezolizumab, 항암화학요법 mFOLFIRINOX 병용 치료를 검증합니다.
-- 수술 후 6~12주 이내에 치료를 시작하며 이전에 전신 항암 치료를 받은 적이 없는 환자가 대상입니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT05968326) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT05968326)</small>
 
 ---

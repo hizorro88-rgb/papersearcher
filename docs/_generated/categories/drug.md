@@ -16,7 +16,7 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 1066건 · 최근 30일 325건
+전체 1066건 · 최근 30일 290건
 
 월별 보기: [2026-12](drug/2026-12.md) · [2026-11](drug/2026-11.md) · [2026-10](drug/2026-10.md)
 
@@ -53,21 +53,18 @@ FOLFIRINOX 등 oxaliplatin(옥살리플라틴) 기반 항암요법 후 췌장절
 
 ---
 <a id="pmid-43242043"></a>
-#### [Disrupting Bacteria-Driven Glycolysis-Pyrimidine Hijacking to Sensitize Pancreatic Adenocarcinoma to Chemotherapy](https://pubmed.ncbi.nlm.nih.gov/43242043/)
-`논문` `기타` `치료 전반` `신약·치료제` · 2026-12-25 · PubMed · Adv Sci (Weinh) · 중요도 0.62
+#### [세균에 의한 해당작용-피리미딘 대사 탈취 억제를 통한 췌장암의 화학요법 감수성 개선](https://pubmed.ncbi.nlm.nih.gov/43242043/)
+<small>Disrupting Bacteria-Driven Glycolysis-Pyrimidine Hijacking to Sensitize Pancreatic Adenocarcinoma to Chemotherapy</small>
 
-Intratumoral bacterial colonization has emerged as a critical driver of chemoresistance in pancreatic adenocarcinoma (PAAD), yet the underlying host-microbiota metabolic crosstalk remains poorly understood. Here, we elucidated a novel resistance mechanism wherein Escherichia coli Nissle 1917 (EcN) colonization orchestrated a 'metabolic hijacking' of host cells, shifting central carbon metabolism toward a hyper-glycolytic state that fueled de novo pyrimidine biosynthesis.
+`논문` `전임상` `신약·치료제` `기초연구` `치료 전반` · 2026-12-25 · PubMed · Adv Sci (Weinh) · 중요도 0.56
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43242043/) · [DOI](https://doi.org/10.1002/advs.79374) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43242043)</small>
+종양 내 세균 증식은 췌관선암(PAAD)의 항암제 내성을 유발하는 주요 원인으로 꼽히지만 세부 기전은 잘 알려지지 않았습니다. 본 연구에서는 대장균 등의 세균이 숙주 세포의 탄소 대사를 과도한 해당작용과 피리미딘 합성 경로로 전환시켜 젬시타빈(gemcitabine)의 항암 효과를 방해하는 내성 기전을 규명했습니다. 연구진은 이를 극복하기 위해 히알루론산 변형 아연 갈륨 나노입자(HZGO)를 개발하여 세균 박멸, 뉴클레오티드 합성 억제, 해당작용 차단의 세 가지 효과를 동시에 확인했습니다. 전임상 결과 HZGO는 항암제 내성을 역전시키고 PD-1 면역관문억제제와의 병용 효과를 나타내어 종양 성장과 복막 전이를 크게 억제했습니다.
 
----
-<a id="pmid-43241247"></a>
-#### [[Evolution of systemic therapy for pancreatic cancer and frontier exploration in clinical research]](https://pubmed.ncbi.nlm.nih.gov/43241247/)
-`논문` `무작위` `신약·치료제` `수술` `치료 전반` `진단·조기발견` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.90
+- 종양 내 대장균 증식은 숙주의 피리미딘 합성을 과활성화하여 1차 치료제인 gemcitabine(젬시타빈)의 치료 효과를 경쟁적으로 저해했습니다.
+- 개발된 HZGO 나노입자의 갈륨 이온은 철 모방체로 작용해 세균을 제거하고 RRM2 효소를 억제했으며, 아연 이온은 해당작용 효소를 억제해 대사 경로를 차단했습니다.
+- HZGO 치료는 gemcitabine 내성을 역전시키고 PD-1 억제제와 시너지를 이루어 원발 종양과 세균 유발 복막 전이를 유의하게 억제했습니다.
 
-The overall prognosis for patients with pancreatic cancer is extremely poor, and phase Ⅲ randomized controlled trials provide the key evidence for updating systemic treatment strategies. This article reviews advances in systemic therapy for unresectable locally advanced and metastatic pancreatic cancer, as well as for neoadjuvant, conversion, and adjuvant therapies.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241247/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20260528-00224) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241247)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43242043/) · [DOI](https://doi.org/10.1002/advs.79374) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43242043)</small>
 
 ---
 <a id="pmid-43241244"></a>
@@ -83,6 +80,21 @@ The overall prognosis for patients with pancreatic cancer is extremely poor, and
 - 수술 가능 췌장암에서 선행보조요법 근거를 제시한 CISPD-1 임상시험 및 신약 KRAS G12D 억제제 HRS-4642 개발 등 복합 치료 연구가 진행 중입니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241244/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20261128-00469) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241244)</small>
+
+---
+<a id="pmid-43241247"></a>
+#### [췌장암 전신 요법의 발전과 임상 연구의 최신 동향](https://pubmed.ncbi.nlm.nih.gov/43241247/)
+<small>[Evolution of systemic therapy for pancreatic cancer and frontier exploration in clinical research]</small>
+
+`논문` `종설` `치료 전반` `신약·치료제` `수술` `진단·조기발견` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.72
+
+췌장암의 전신 항암 치료 발전 과정과 최근 임상 연구 현황을 정리한 종설(리뷰) 논문입니다. 절제 불가능한 국소 진행성 및 전이성 췌장암의 1·2차 표준 항암 화학요법과 함께 수술 전 선행 요법 및 전환 치료의 주요 3상 임상 근거를 다루었습니다. 아울러 pan-RAS 억제제, KRAS G12D 표적 치료, 생식세포 BRCA 변이 대상 PARP 억제제 유지요법 등 최신 표적치료와 면역치료의 현주소를 소개합니다.
+
+- 진행성 췌장암의 1차 항암 요법으로 FOLFIRINOX, 알부민 결합 파클리탁셀+젬시타빈(gemcitabine), NALIRIFOX가 주요 치료 옵션이며, 2차 요법으로는 리포솜 이리노테칸 병용 요법이 표준으로 확립되어 있습니다.
+- 다수의 3상 임상시험을 통해 수술 전 선행치료 및 전환치료가 종양 병기를 낮춰 수술 기회를 제공함을 확인하였고, CISPD-1 3상 시험에서는 절제 가능 췌장암의 생존율 개선이 입증되었습니다.
+- 표적치료 분야에서는 pan-RAS 억제제 및 KRAS G12D 분해제 연구가 돌파구를 찾고 있으며, 생식세포 BRCA 변이 환자에게는 PARP 억제제 유지요법이 권고됩니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241247/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20260528-00224) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241247)</small>
 
 ---
 <a id="pmid-43241180"></a>

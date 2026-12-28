@@ -16,19 +16,25 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 346건 · 최근 30일 132건
+전체 347건 · 최근 30일 122건
 
 월별 보기: [2026-12](supportive/2026-12.md) · [2026-11](supportive/2026-11.md) · [2026-10](supportive/2026-10.md)
 
 ## 최근 30일
 
 <a id="doi-10.21203-rs.3.rs-12123379-v1"></a>
-#### [Sarcopenia as a predictor of recurrent biliary obstruction after self-expandable metal stent placement by ERCP for unresectable pancreatic cancer: a multicenter study](https://europepmc.org/article/PPR/PPR1402820)
+#### [수술 불가능한 췌장암 환자에서 ERCP를 통한 자가팽창형 금속 스텐트 삽입 후 재발성 담도 폐쇄의 예측 인자로서의 근감소증: 다기관 연구](https://europepmc.org/article/PPR/PPR1402820)
+<small>Sarcopenia as a predictor of recurrent biliary obstruction after self-expandable metal stent placement by ERCP for unresectable pancreatic cancer: a multicenter study</small>
+
 `프리프린트` `관찰연구` `지지요법·삶의질` `치료 전반` `수술` `진단·조기발견` · 2026-12-25 · Europe PMC (preprint) · Research Square · 중요도 0.64
 
-<title>Abstract</title>  <p>  Background and aims:  Sarcopenia is an established prognostic factor in patients with various malignancies. We retrospectively evaluated whether sarcopenia predicts recurrent biliary obstruction (RBO) after self-expandable metal stent (SEMS) placement by endoscopic retrograde cholangiopancreatography (ERCP) for distal biliary obstruction due to unresectable pancreatic cancer (PC).
+이 연구는 수술이 불가능한 췌장암으로 담도 폐쇄가 발생하여 내시경적 역행성 담췌관조영술(ERCP)을 통해 자가팽창형 금속 스텐트(SEMS)를 삽입한 환자 160명을 대상으로 근감소증(sarcopenia)의 영향을 분석했습니다. 치료 전 컴퓨터단층촬영(CT) 영상으로 근감소증 여부를 판정하여 근감소증군(107명)과 비근감소증군(53명)의 스텐트 재폐쇄 발생률을 비교했습니다. 분석 결과, 근감소증이 있는 환자에서 스텐트 재폐쇄(RBO) 발생 위험이 유의하게 더 높았습니다. 연구진은 고위험 환자를 조기에 선별하기 위해 스텐트 시술 전 CT를 통한 골격근량 평가가 유용하다고 결론지었습니다.
 
-<small>[원문](https://europepmc.org/article/PPR/PPR1402820) · [DOI](https://doi.org/10.21203/rs.3.rs-12123379/v1) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-12123379/v1)</small>
+- 근감소증 환자군은 비근감소증군에 비해 180일(30.6% 대 12.0%) 및 360일(43.0% 대 14.2%) 누적 담도 재폐쇄 발생률이 유의하게 높았습니다(p < 0.001).
+- 다변량 분석에서 근감소증은 담도 재폐쇄의 독립적인 위험 인자로 확인되었습니다(위험비 3.69, 95% 신뢰구간: 1.89–7.23, p < 0.001).
+- 담도 결석이나 찌꺼기(sludge)로 인한 담도 재폐쇄 빈도 역시 근감소증군에서 18%로 비근감소증군(4%)보다 유의하게 많았습니다(p = 0.013).
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1402820) · [DOI](https://doi.org/10.21203/rs.3.rs-12123379/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-12123379/v1)</small>
 
 ---
 <a id="pmid-43241240"></a>
@@ -47,12 +53,18 @@ search:
 
 ---
 <a id="pmid-43241241"></a>
-#### [[Multidisciplinary diagnosis and treatment of pancreatic cancer cachexia: an expert consensus of Peking Union Medical College Hospital (2027)]](https://pubmed.ncbi.nlm.nih.gov/43241241/)
-`논문` `가이드라인` `진단·조기발견` `치료 전반` `지지요법·삶의질` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.95
+#### [췌장암 악액질의 다학제적 진단 및 치료: 베이징 협화의원 전문가 합의](https://pubmed.ncbi.nlm.nih.gov/43241241/)
+<small>[Multidisciplinary diagnosis and treatment of pancreatic cancer cachexia: an expert consensus of Peking Union Medical College Hospital (2027)]</small>
 
-Pancreatic cancer-associated cachexia (PCAC) is a multifactorial wasting syndrome; 45%-87% of patients with pancreatic ductal adenocarcinoma (PDAC) develop cachexia, which is estimated to account for about 30% of pancreatic cancer-related deaths, characterized by both a high prevalence and a dual mechanism of malabsorption and wasting. This consensus was developed by a multidisciplinary expert panel of Peking Union Medical College Hospital using a modified Delphi method, based on a systematic li…
+`논문` `가이드라인` `지지요법·삶의질` `치료 전반` `진단·조기발견` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.95
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241241/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20261107-00440) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241241)</small>
+췌장관선암(PDAC) 환자의 45~87%에서 나타나는 췌장암 관련 악액질(PCAC) 관리를 위해 다학제 전문가 합의 지침이 마련되었습니다. 베이징 협화의원 다학제 전문가 패널이 수정 델파이 기법과 GRADE 접근법을 사용하여 선별, 영양 지원, 운동, 약물 치료 등 25가지 임상 질문에 대한 권고사항을 도출했습니다. 진단 시점부터 정기적인 선별 검사 및 다차원 평가를 시행하고, 식사와 함께 충분한 췌장 효소 대체 요법과 개별화된 경구 영양 보충을 병행할 것을 권고했습니다. 또한 근거의 질은 제한적이지만 저용량 olanzapine(올란자핀)을 1차 식욕 촉진제로 고려할 수 있으며, 유산소 및 저항성 운동과 전 질환 주기에 걸친 다학제 관리가 강조되었습니다.
+
+- 췌관선암 환자의 45~87%에서 악액질이 발생하며, 전체 췌장암 관련 사망의 약 30%를 차지하는 것으로 추정됩니다.
+- 정기적 선별 평가와 함께 식사와 동시에 복용하는 적절한 췌장 효소 대체 요법 및 경구 영양 보충이 핵심으로 권고되었습니다.
+- 근거의 질은 제한적이나 저용량 olanzapine(올란자핀)을 1차 식욕 촉진제로 고려할 수 있으며, 유산소 및 근력 운동 병행이 권장됩니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241241/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20261107-00440) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241241)</small>
 
 ---
 <a id="nct-nct04888312"></a>
@@ -70,6 +82,21 @@ Pancreatic cancer-associated cachexia (PCAC) is a multifactorial wasting syndrom
 - 이전 치료 경험이 없는 전이성 췌장선암 환자를 대상으로 평가가 이루어졌습니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT04888312) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04888312)</small>
+
+---
+<a id="pmid-43235237"></a>
+#### [췌장암에 대한 양성자치료 후 조기 골격근량 감소 및 CA19-9 수치가 예후에 미치는 영향](https://pubmed.ncbi.nlm.nih.gov/43235237/)
+<small>Prognostic Impact of Early Skeletal Muscle Loss and CA19-9 Levels After Proton Beam Therapy for Pancreatic Cancer</small>
+
+`논문` `관찰연구` `치료 전반` `지지요법·삶의질` `진단·조기발견` · 2026-12-01 · PubMed · J Cachexia Sarcopenia Muscle · 중요도 0.70
+
+췌장관선암(PDAC) 환자 147명을 대상으로 정위 신체 양성자치료(SBPT) 후 조기 골격근량 지수(SMI) 변화와 CA19-9 수치가 환자의 예후에 미치는 영향을 후향적으로 분석한 연구입니다. 치료 후 1개월 시점에 골격근량이 5.3% 이상 감소하거나 치료 후 CA19-9 수치가 200 U/mL 이상인 경우 무진행 생존기간(PFS)과 전체 생존기간(OS)이 유의하게 짧아졌습니다. 두 지표를 결합했을 때 환자들을 서로 다른 예후를 가진 3개 군으로 계층화할 수 있었습니다. 다만 골격근량 변화 기준치는 탐색적 지표로 임상 적용을 위해서는 추가적인 외부 검증이 필요하다고 결론지었습니다.
+
+- 양성자치료(SBPT)를 받은 췌장암 환자 147명의 2년 전체 생존율은 44.5%, 2년 무진행 생존율은 25.9%, 2년 국소 무진행률은 72.2%였습니다.
+- 치료 1개월 후 골격근량이 5.3% 이상 감소한 환자는 생존기간 위험비가 유의하게 높았습니다(무진행 생존 위험비 2.12, 전체 생존 위험비 2.56).
+- 치료 후 CA19-9 수치가 200 U/mL 이상인 경우에도 예후가 크게 저하되었습니다(무진행 생존 위험비 3.05, 전체 생존 위험비 4.52).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43235237/) · [DOI](https://doi.org/10.1002/jcsm.70468) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43235237)</small>
 
 ---
 <a id="pmid-43237049"></a>
@@ -1898,176 +1925,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 구체적인 연구 수치나 상세 변경 내역은 초록에 명시되지 않았습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43102748/) · [DOI](https://doi.org/10.1007/s10147-026-03260-3) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43102748)</small>
-
----
-<a id="pmid-43084910"></a>
-#### [쇠약한 진행성 췌장암 환자를 위한 긴급 통합 지지요법 프로그램: 전향적 GERCOR ARCAD 연구](https://pubmed.ncbi.nlm.nih.gov/43084910/)
-<small>Emergency Integrative Supportive Care Program for Frail Patients With Advanced Pancreatic Cancer: A Prospective GERCOR ARCAD Study</small>
-
-`논문` `관찰연구` `지지요법·삶의질` `치료 전반` `진단·조기발견` · 2026-11-25 · PubMed · J Natl Compr Canc Netw · 중요도 0.77
-
-전신 상태가 저하된(ECOG 수행능력 점수 2 이상) 진행성 췌장암 환자를 대상으로 14일간 개인 맞춤형 긴급 통합 지지요법 프로그램(14-EISCP)을 적용한 연구입니다. 통증 관리, 영양 공급, 스텐트 시술 등을 시행하여 환자의 59.1%에서 임상적 이점이 나타났습니다. 지지요법 이후 환자의 73.1%가 30일 이내에 항암 화학요법을 시작할 수 있었습니다. 이 프로그램은 상태가 좋지 않은 환자가 항암 치료를 받을 수 있도록 돕는 실용적인 프레임워크를 제공합니다.
-
-- 14일 긴급 통합 지지요법 프로그램(14-EISCP)의 임상적 이점 달성 성공률은 59.1%였습니다.
-- 프로그램을 마친 환자의 73.1%가 30일 이내에 항암 화학요법을 시작했습니다.
-- 전체 환자의 중앙 전체 생존기간(mOS)은 4.1개월이었습니다.
-- 초기 수행능력 점수 2점 환자 중 2제 또는 3제 병용 항암제 치료를 받은 환자는 단일 항암제 치료군보다 생존기간이 길었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43084910/) · [DOI](https://doi.org/10.6004/jnccn.2026.7069) · [NCT02979483](https://clinicaltrials.gov/study/NCT02979483) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43084910)</small>
-
----
-<a id="pmid-43097075"></a>
-#### [췌장두십이지장절제술 후 수술 후 면역영양요법의 합병증 경감 효과: 성향점수 매칭 분석](https://pubmed.ncbi.nlm.nih.gov/43097075/)
-<small>Postoperative immunonutrition following pancreatoduodenectomy mitigates the consequences of postoperative complications: a propensity score-matched analysis</small>
-
-`논문` `관찰연구` `수술` `지지요법·삶의질` `치료 전반` · 2026-11-26 · PubMed · Updates Surg · 중요도 0.75
-
-췌장두십이지장절제술(PD)을 받은 204명의 환자를 대상으로 수술 후 경장 면역영양요법(Post-IN)의 효과를 분석한 연구입니다. 성향점수 매칭을 통해 면역영양요법군과 표준 영양관리군 각 51명을 비교했습니다. 수술 후 면역영양요법은 합병증 발생률 자체를 줄이지는 못했으나 90일 사망률과 합병증 관리 실패율(FTR)을 유의하게 감소시켰습니다. 이는 면역영양요법이 합병증 예방보다는 합병증에 대한 환자의 대처 능력을 향상시킬 수 있음을 시사합니다.
-
-- 성향점수 매칭 분석 결과 면역영양요법군은 표준 영양관리군에 비해 90일 사망률이 유의하게 낮았습니다(OR < 0.01, p = 0.013).
-- 합병증 발생 후 사망에 이르는 비율인 합병증 관리 실패율(FTR) 역시 면역영양요법군에서 유의하게 감소했습니다(OR < 0.01, p = 0.002).
-- 췌장 누출(POPF), 위 배출 지연, 수술 후 출혈, 재수술률 및 입원 기간은 두 그룹 간 유의한 차이가 없었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43097075/) · [DOI](https://doi.org/10.1007/s13304-026-02952-9) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43097075)</small>
-
----
-<a id="pmid-43088243"></a>
-#### [췌장 및 팽대부 주변 종양에서 총 췌장 절제술과 췌두십이지장 절제술 후 삶의 질 비교: 서술적 고찰](https://pubmed.ncbi.nlm.nih.gov/43088243/)
-<small>Quality of Life After Total Pancreatectomy Versus Pancreaticoduodenectomy for Pancreatic and Periampullary Neoplasms: A Narrative Review</small>
-
-`논문` `종설` `수술` `치료 전반` `지지요법·삶의질` · 2026-11-20 · PubMed · Cancers (Basel) · 중요도 0.72
-
-본 연구는 췌장 및 팽대부 주변 종양 환자에서 총 췌장 절제술(TP)과 췌두십이지장 절제술(PD)을 시행한 후 환자가 보고한 삶의 질(QoL)을 직접 비교한 10개 연구(총 TP 251명, PD 438명)를 분석했습니다. 분석 결과 두 수술 그룹 간의 전반적인 건강 상태에는 통계적으로 유의미한 차이가 관찰되지 않았습니다. 그러나 수술 후 첫 1년 동안 TP 환자에서 신체, 사회, 역할 기능의 저하와 피로, 불면증, 당뇨 관련 스트레스 및 저혈당 위험이 더 높은 경향을 보였습니다. 현재 연구 데이터의 근거 수준은 낮으며 추가적인 전향적 연구가 필요합니다.
-
-- 10개 비교 연구(TP 251명, PD 438명) 분석 결과, 전반적 건강 상태(QoL)에서 두 수술 간 통계적으로 유의미한 차이는 발견되지 않았습니다.
-- 수술 후 1년 이내에는 TP 환자군에서 역할·사회·신체 기능 저하 및 당뇨 관련 스트레스, 저혈당 부담이 더 높게 보고되었습니다.
-- 대부분의 연구가 소규모 단면 연구이고 근거의 확실성이 낮아, 수술 전 기준선과 반복 측정을 포함한 전향적 연구가 필요합니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43088243/) · [DOI](https://doi.org/10.3390/cancers18223714) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13800798/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43088243)</small>
-
----
-<a id="nct-nct07772258"></a>
-#### [췌장암 수술 환자를 위한 웨어러블 기반 수술 전·후 재활 프로그램](https://clinicaltrials.gov/study/NCT07772258)
-<small>Wearable-Supported Prehabilitation and Rehabilitation for Patients Undergoing Surgery for Pancreatic Cancer</small>
-
-`임상시험` `기타` `지지요법·삶의질` `치료 전반` `수술` · 2026-08-19 · ClinicalTrials.gov · Manchester University NHS Foundation Trust · 중요도 0.71
-
-**NCT07772258** · 해당 없음 · 모집 예정 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07772258.md)
-
-이 임상시험은 췌장암 또는 관련 췌장/주유두부(periampullary) 질환으로 수술을 받는 성인 환자를 대상으로 웨어러블 기기를 연계한 수술 전 재활(prehabilitation) 및 수술 후 재활(rehabilitation) 경로가 회복과 수술 후 예후를 개선할 수 있는지 평가합니다. 연구진은 전향적 중재 코호트(목표 인원 60명)와 후향적 성향 점수 매칭 대조군을 비교하여 수술 후 합병증, 사망률, 재원 기간 등을 분석합니다. 참가자들은 Corsano CardioWatch 웨어러블 기기와 가정용 모니터링 장비를 사용하며 Prehab4Cancer 프로그램에 참여합니다.
-
-- 목표 인원은 총 120명이며, 그중 중재 코호트에 최대 60명이 모집됩니다.
-- Prehab4Cancer 운동, 영양 및 웰빙 지원 프로그램과 Corsano CardioWatch 원격 모니터링을 결합한 디지털 강화 재활 경로의 효과를 평가합니다.
-- 주요 평가지표는 수술 후 30일 및 90일 이내의 합병증 수치(이병률)로 표준 치료와 비교합니다.
-- 수술 후 최대 12개월 동안 추적 관찰을 진행하여 회복, 합병증, 병원 이용률, 생존율을 평가합니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07772258) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07772258)</small>
-
----
-<a id="pmid-43087745"></a>
-#### [췌장관선암 및 2형 당뇨병에서 리코찰콘의 역할: 공유 신호 전달 경로의 상황 의존적 조절 및 증거 계층화 프레임워크](https://pubmed.ncbi.nlm.nih.gov/43087745/)
-<small>Licochalcones in Pancreatic Ductal Adenocarcinoma and Type 2 Diabetes Mellitus: Context-Dependent Modulation of Shared Signaling Pathways and an Evidence-Stratified Framework</small>
-
-`논문` `종설` `기초연구` `신약·치료제` `지지요법·삶의질` · 2026-10-29 · PubMed · Biomedicines · 중요도 0.68
-
-본 리뷰 논문은 췌장관선암(PDAC)과 2형 당뇨병(T2DM)이 공유하는 만성 염증, 인슐린 저항성, 대사 재편성 등 공통 분자 경로를 분석했습니다. 감초(Glycyrrhiza Radix) 뿌리 추출물인 리코찰콘(Licochalcones, LCs) 성분이 이러한 경로에 미치는 약리적 효과를 종합적으로 다루었습니다. 리코찰콘이 대사 장애 조직에서는 인슐린 신호를 회복하고 췌장암 세포에서는 암 신호를 억제할 수 있다는 가능성이 제시되었으나, 실제 동시 효과에 대한 임상 검증은 아직 부족한 상황입니다.
-
-- 리코찰콘은 췌장암과 2형 당뇨병이 공유하는 NF-κB, PI3K/Akt, AMPK/mTOR 등 주요 신호 전달 경로를 조절합니다.
-- 대사 장애 모델에서는 인슐린 신호를 회복시키고 췌장암 모델에서는 종양 신호를 억제하는 상황 의존적 분자 작용이 보고되었습니다.
-- 췌장암과 당뇨병이 동반된 환자에서 리코찰콘의 동시 항암 및 대사 개선 이점은 추가 검증이 필요한 가설 단계입니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43087745/) · [DOI](https://doi.org/10.3390/biomedicines14112489) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13799507/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43087745)</small>
-
----
-<a id="pmid-43088821"></a>
-#### [만성 췌장염과 관련된 고형 췌장 병변의 수술 전 평가](https://pubmed.ncbi.nlm.nih.gov/43088821/)
-<small>Preoperative Assessment of Solid Pancreatic Lesions Associated with Chronic Pancreatitis</small>
-
-`논문` `종설` `진단·조기발견` `치료 전반` `지지요법·삶의질` `제약사·규제` · 2026-11-12 · PubMed · Diagnostics (Basel) · 중요도 0.68
-
-만성 췌장염(chronic pancreatitis) 상태에서 발생하는 고형 췌장 병변은 염증성 종괴와 췌장암(pancreatic ductal adenocarcinoma)의 특징이 겹쳐 진단이 어렵습니다. 이 리뷰는 컴퓨터단층촬영(CT), 자기공명영상(MRI), 내시경 초음파(EUS) 및 조직 검사의 역할을 다룹니다. 내시경 초음파 하 미세침 생검(EUS-FNB)이 우선적인 조직 진단법이지만, 섬유화나 적은 세포수로 인해 위음성이 발생할 수 있으므로 다학제 팀의 신중한 평가가 필요합니다.
-
-- 만성 췌장염의 섬유화 및 석회화는 췌장암을 모방하거나 작은 악성 병변을 가릴 수 있습니다.
-- 신규 당뇨, 체중 감소, 황달, CA19-9 상승 등의 위험 신호가 나타나면 시급히 정밀 검사를 시행해야 합니다.
-- 내시경 초음파 하 미세침 생검(EUS-FNB)은 핵심 조직 채취에 우수하지만 위음성 가능성에 유의해야 합니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43088821/) · [DOI](https://doi.org/10.3390/diagnostics16223740) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13802315/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43088821)</small>
-
----
-<a id="pmid-43090954"></a>
-#### [전이성 췌장암의 악성 위출구 폐쇄에서 위 분할을 동반한 위공장문합술과 일반 위공장문합술의 비교: 단일 기관 후향적 증례 대조 연구](https://pubmed.ncbi.nlm.nih.gov/43090954/)
-<small>Gastroenterostomy With or Without Gastric Partitioning for Malignant Gastric Outlet Obstruction in Metastatic Pancreatic Cancer with Locally Advanced Primary Tumors: A Single-Center Comparative Case Series with Video Technique</small>
-
-`논문` `관찰연구` `수술` `지지요법·삶의질` `치료 전반` · 2026-11-14 · PubMed · J Clin Med · 중요도 0.66
-
-이 연구는 전이성 췌장암 환자의 악성 위출구 폐쇄(GOO)에서 위 분할을 동반한 위공장문합술(GEAP)과 일반 위공장문합술(GEA)의 수술 후 초기 결과 및 기능을 비교했습니다. 총 20명의 환자(각 그룹당 10명)를 대상으로 분석을 진행했습니다. 연구 결과, GEAP 그룹은 일반 GEA 그룹에 비해 경구 식이 재개까지 걸리는 시간 단축 및 수술 후 위배출 지연(DGE) 감소 경향을 보였습니다. 그러나 표본 크기가 작고 통계적 유의성이 부족하여 추가적인 대규모 전향적 연구가 필요합니다.
-
-- 총 20명의 환자가 포함되었으며 GEA 그룹과 GEAP 그룹에 각각 10명씩 배정되었습니다.
-- 중앙값 기준 경구 식이 재개 시간은 GEA 4.5일, GEAP 1.5일이었습니다.
-- 위배출 지연(DGE)은 GEA 그룹의 40%, GEAP 그룹의 10명 중 10%(초록에 명시되지 않음, 비율상 10%)에서 발생했습니다.
-- 30일 이내 수술 후 합병증은 GEA 그룹 90%, GEAP 그룹 60%에서 발생했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43090954/) · [DOI](https://doi.org/10.3390/jcm15228921) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13803411/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43090954)</small>
-
----
-<a id="pmid-43091077"></a>
-#### [진행성 췌장암 및 담도암 환자에서의 혈청 아연 결핍과 생존율](https://pubmed.ncbi.nlm.nih.gov/43091077/)
-<small>Serum Zinc Deficiency and Survival in Patients with Advanced Pancreatic and Biliary Tract Cancer</small>
-
-`논문` `관찰연구` `치료 전반` `지지요법·삶의질` · 2026-11-18 · PubMed · J Clin Med · 중요도 0.64
-
-진행성 췌장암(APC) 및 담도암(BTC) 환자를 대상으로 치료 전(기저 시점)과 3개월 시점의 혈청 아연 결핍이 예후에 미치는 영향을 평가한 전향적 관찰 코호트의 사후 분석입니다. 134명의 췌장암 환자와 41명의 담도암 환자가 포함되었습니다. 연구 결과, 기저 시점의 아연 결핍은 생존 기간과 유의한 연관이 없었으나, 3개월 시점의 아연 결핍은 두 환자군 모두에서 이후의 짧은 전체 생존기간(OS)과 유의한 연관이 있었습니다. 췌장암 환자에서 3개월 시점의 아연 결핍은 다변량 분석 후에도 짧은 생존기간과 독립적으로 연관되었습니다.
-
-- 기저 시점의 혈청 아연 결핍(< 60 μg/dL)은 췌장암 환자의 10%(13/134명), 담도암 환자의 22%(9/41명)에서 관찰되었으며 생존기간과 유의한 연관이 없었습니다.
-- 3개월 시점의 아연 결핍은 췌장암 환자의 28%(25/90명), 담도암 환자의 45%(15/33명)에서 관찰되었습니다.
-- 3개월 시점의 아연 결핍은 이후의 전체 생존기간을 유의하게 단축시켰습니다(췌장암: 5.2개월 대 13.8개월, p < 0.001; 담도암: 3.7개월 대 14.9개월, p = 0.006).
-- 췌장암에서 3개월 시점 아연 결핍은 수행능력, 종양 위치, 질병 조절, 저알부민혈증, C-반응성 단백질을 보정한 후에도 전체 생존기간과 연관되었습니다(위험비 1.93, 95% 신뢰구간 1.12-3.32).
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43091077/) · [DOI](https://doi.org/10.3390/jcm15229042) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13803167/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43091077)</small>
-
----
-<a id="pmid-43081472"></a>
-#### [80세 이상 췌장암 환자의 가치 기반 수술 결정: 타당성에서 적절성까지](https://pubmed.ncbi.nlm.nih.gov/43081472/)
-<small>Value-Based Surgical Decision-Making in Octogenarians with Pancreatic Cancer: From Feasibility to Appropriateness</small>
-
-`논문` `종설` `수술` `치료 전반` `지지요법·삶의질` · 2026-11-02 · PubMed · Geriatrics (Basel) · 중요도 0.62
-
-이 문헌 고찰은 80세 이상 고령 환자의 췌장암 수술 타당성과 적절성을 평가했습니다. 종양학적 이점과 수술 위험, 기능 회복, 환자의 가치관을 저울질하는 것이 중요하다고 밝혔습니다. 노쇠 상태, 영양, 인지 기능, 사회적 지지가 환자 간의 차이를 설명하는 데 도움이 됩니다. 연령에 따른 배제나 무조건적인 수술 대신 개별화된 권고사항을 지지하는 가치 기반 프레임워크를 제시했습니다.
-
-- 80세 이상 고령 환자에서 췌장암 절제술은 기술적으로 가능하지만 수술 후 사망률과 합병증 위험이 증가할 수 있습니다.
-- 노쇠 상태, 영양, 인지 기능 및 기저 기능은 동일한 연령의 환자들 사이에서도 큰 차이를 설명합니다.
-- 수술 결정은 기술적 가능성뿐만 아니라 예상되는 이점이 부담과 환자의 목표에 부합하는지에 초점을 맞춰야 합니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43081472/) · [DOI](https://doi.org/10.3390/geriatrics11060157) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13797727/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43081472)</small>
-
----
-<a id="pmid-43088194"></a>
-#### [간담췌암의 절제 불가능성 극복: 이식 기법을 통합한 제약 기반 수술 결정 알고리즘](https://pubmed.ncbi.nlm.nih.gov/43088194/)
-<small>Beyond Unresectability in Hepatopancreatobiliary Cancer: A Constraint-Based Surgical Decision Algorithm Integrating Transplant Techniques</small>
-
-`논문` `종설` `수술` `치료 전반` `지지요법·삶의질` · 2026-11-17 · PubMed · Cancers (Basel) · 중요도 0.62
-
-이 문헌 고찰은 간담췌 악성종양에서 절제 불가능성을 유발하는 생물학적, 기술적 장벽을 분석합니다. 정맥 유출로, 동맥 유입로, 간 용적 또는 기능 부족, 원발 간 보존 불가의 네 가지 제약 요소를 중심으로 수술적 접근법을 단계별로 정리한 실용적인 결정 알고리즘을 제안합니다. 이식 기법에서 유래한 다양한 수술적 대안을 재조합하여 다학제적 치료 계획을 세우는 프레임워크를 제시합니다. 본 연구는 저자의 판단에 기반한 제안으로 전향적 검증이 필요합니다.
-
-- 수술 계획의 네 가지 제약 조건으로 정맥 유출로, 혈관 유입로, 간 용적 또는 기능 부족, 원발 간 보존 불가 상황을 제시했습니다.
-- 정맥 유출 제약에 대해 혈관 보존 박리부터 총혈관차단 및 생체외 절제(ex vivo resection)까지의 단계를 다룹니다.
-- 간 용적 부족에 대응하여 문맥 embolization(색전증), ALPPS 등을 포함한 등급별 선택지를 제시했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43088194/) · [DOI](https://doi.org/10.3390/cancers18223666) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13801194/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43088194)</small>
-
----
-<a id="pmid-43097066"></a>
-#### [십이지장 하부 폐쇄에 대한 전환 가능한 완화적 우회술로서의 루프 간공장문합술 및 위공장문합술: 증례 시리즈](https://pubmed.ncbi.nlm.nih.gov/43097066/)
-<small>Loop hepaticojejunostomy and gastrojejunostomy with Braun anastomosis and decompressing duodenojejunostomy: a case series for a convertible palliative bypass for infra-ampullary duodenal obstruction</small>
-
-`논문` `증례` `수술` `치료 전반` `지지요법·삶의질` · 2026-11-26 · PubMed · Updates Surg · 중요도 0.54
-
-본 연구는 십이지장(duodenum) 제3부 및 제4부의 하부 폐쇄를 겪는 환자들을 대상으로 Nikfarjam 우회술을 시행한 5명의 증례를 보고합니다. 이 수술은 담즙 역류성 담관염과 십이지장 팽만을 방지하면서, 향후 종양이 절제 가능해질 경우 췌십이지장절제술(pancreaticoduodenectomy)로 쉽게 전환할 수 있도록 고안되었습니다. 대상 환자 5명 중 췌장암(pancreatic adenocarcinoma) 환자는 3명이었습니다. 초기 경험에서 증상 완화가 달성되었으며 재시술이 필요한 환자는 없었습니다.
-
-- 총 5명의 환자(췌장암 3명 포함)가 Nikfarjam 우회술을 받았습니다.
-- 모든 환자에서 증상 완화가 이루어졌으며 재시술은 필요하지 않았습니다.
-- 1명의 환자는 이후 췌십이지장절제술로 성공적으로 전환되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43097066/) · [DOI](https://doi.org/10.1007/s13304-026-02901-6) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43097066)</small>
 
 ---

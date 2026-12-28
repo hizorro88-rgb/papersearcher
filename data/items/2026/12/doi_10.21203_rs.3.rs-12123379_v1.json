@@ -28,7 +28,11 @@
  ],
  "id": "doi:10.21203/rs.3.rs-12123379/v1",
  "importance": 0.64,
- "key_points_ko": [],
+ "key_points_ko": [
+  "근감소증 환자군은 비근감소증군에 비해 180일(30.6% 대 12.0%) 및 360일(43.0% 대 14.2%) 누적 담도 재폐쇄 발생률이 유의하게 높았습니다(p < 0.001).",
+  "다변량 분석에서 근감소증은 담도 재폐쇄의 독립적인 위험 인자로 확인되었습니다(위험비 3.69, 95% 신뢰구간: 1.89–7.23, p < 0.001).",
+  "담도 결석이나 찌꺼기(sludge)로 인한 담도 재폐쇄 빈도 역시 근감소증군에서 18%로 비근감소증군(4%)보다 유의하게 많았습니다(p = 0.013)."
+ ],
  "last_updated": "2026-12-27",
  "links": {
   "doi": "10.21203/rs.3.rs-12123379/v1",
@@ -50,11 +54,11 @@
   "name": "Europe PMC (preprint)",
   "url": "https://europepmc.org/article/PPR/PPR1402820"
  },
- "summary_ko": "<title>Abstract</title>  <p>  Background and aims:  Sarcopenia is an established prognostic factor in patients with various malignancies. We retrospectively evaluated whether sarcopenia predicts recurrent biliary obstruction (RBO) after self-expandable metal stent (SEMS) placement by endoscopic retrograde cholangiopancreatography (ERCP) for distal biliary obstruction due to unresectable pancreatic cancer (PC).",
- "summary_source": "excerpt",
+ "summary_ko": "이 연구는 수술이 불가능한 췌장암으로 담도 폐쇄가 발생하여 내시경적 역행성 담췌관조영술(ERCP)을 통해 자가팽창형 금속 스텐트(SEMS)를 삽입한 환자 160명을 대상으로 근감소증(sarcopenia)의 영향을 분석했습니다. 치료 전 컴퓨터단층촬영(CT) 영상으로 근감소증 여부를 판정하여 근감소증군(107명)과 비근감소증군(53명)의 스텐트 재폐쇄 발생률을 비교했습니다. 분석 결과, 근감소증이 있는 환자에서 스텐트 재폐쇄(RBO) 발생 위험이 유의하게 더 높았습니다. 연구진은 고위험 환자를 조기에 선별하기 위해 스텐트 시술 전 CT를 통한 골격근량 평가가 유용하다고 결론지었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Sarcopenia as a predictor of recurrent biliary obstruction after self-expandable metal stent placement by ERCP for unresectable pancreatic cancer: a multicenter study",
- "title_ko": null,
+ "title_ko": "수술 불가능한 췌장암 환자에서 ERCP를 통한 자가팽창형 금속 스텐트 삽입 후 재발성 담도 폐쇄의 예측 인자로서의 근감소증: 다기관 연구",
  "trial": null,
  "type": "preprint"
 }

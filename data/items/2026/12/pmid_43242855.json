@@ -1,0 +1,57 @@
+{
+ "abstract": "Pancreatic cancer is a highly aggressive malignancy with limited therapeutic options. ZEB1 is a key driver of pancreatic cancer progression and chemoresistance, yet its posttranslational regulation remains largely unknown. Here, we show that SUMOylation promotes ZEB1 degradation and thereby suppresses pancreatic cancer progression and chemoresistance. Mechanistically, lysine 348 was identified as the principal SUMOylation site responsible for ZEB1 destabilization. Furthermore, PIAS2α directly interacted with ZEB1 and enhanced its SUMOylation, whereas SENP2 mediated ZEB1 deSUMOylation, indicating that ZEB1 stability is dynamically controlled by reversible SUMOylation. Functionally, SUMOylation-dependent degradation of ZEB1 inhibited pancreatic cancer cell proliferation, migration, and invasion, and enhanced gemcitabine sensitivity. Together, these findings identify a novel PIAS2α/SENP2-ZEB1 regulatory axis that controls ZEB1 stability via reversible SUMOylation, highlighting ZEB1 SUMOylation as a potential therapeutic vulnerability in pancreatic cancer.",
+ "authors": [
+  "Chen L",
+  "Liu Z",
+  "Xu S",
+  "Liu Y",
+  "Shi Y",
+  "Bai Y",
+  "Liao Y",
+  "Xia Q"
+ ],
+ "categories": [
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-28",
+ "history": [
+  {
+   "date": "2026-12-28",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43242855",
+ "importance": 0.7,
+ "key_points_ko": [],
+ "last_updated": "2026-12-28",
+ "links": {
+  "doi": "10.1016/j.canlet.2026.219066",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43242855"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-26",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Lett",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43242855/"
+ },
+ "summary_ko": "Pancreatic cancer is a highly aggressive malignancy with limited therapeutic options. ZEB1 is a key driver of pancreatic cancer progression and chemoresistance, yet its posttranslational regulation remains largely unknown.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "SUMOylation-dependent degradation of ZEB1 suppresses pancreatic cancer progression and chemoresistance",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

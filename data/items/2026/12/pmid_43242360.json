@@ -26,7 +26,11 @@
  ],
  "id": "pmid:43242360",
  "importance": 0.75,
- "key_points_ko": [],
+ "key_points_ko": [
+  "외부 2개 기관의 국소진행성 췌장암 환자 42명을 대상으로 4개의 FDG-PET 라디오믹스 모델을 검증했습니다.",
+  "통계적 10번째 백분위수 단독 모델(Model 2)이 C-index 0.766(p=0.0005)으로 원격 재발 위험을 가장 우수하게 구분했습니다.",
+  "복잡한 특징을 사용한 모델보다 단순한 1차 영상 특징 기반 모델이 외부 데이터셋에서 더 신뢰성 있고 일반화 가능한 성능을 보였습니다."
+ ],
  "last_updated": "2026-12-27",
  "links": {
   "doi": "10.1177/03008916261515504",
@@ -48,11 +52,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43242360/"
  },
- "summary_ko": "INTRODUCTION: Pancreatic cancer remains one of the most lethal malignancies with poor prognosis. This study aimed to externally validate previously trained radiomic-based [18F]FDG-PET models for predicting distant relapse-free survival in patients with unresectable locally advanced pancreatic cancer.",
- "summary_source": "excerpt",
+ "summary_ko": "수술이 불가능한 국소진행성 췌장암 환자에서 원격 재발 없는 생존기간을 예측하기 위해 개발된 FDG-PET 기반 라디오믹스(radiomics) 모델을 다기관 환자 코호트를 통해 외부 검증한 후향적 연구입니다. 외부 2개 기관에서 유도 항암화학요법 및 방사선 치료를 받은 국소진행성 췌장암 환자 42명의 데이터를 분석했습니다. 사전에 내부 검증을 거쳤던 4개의 예측 모델 중 단순한 1차 통계 특징을 활용한 2개 모델이 환자의 재발 위험도를 성공적으로 계층화하는 것으로 검증되었습니다. 연구진은 단순한 영상 특징 기반의 모델이 국소진행성 췌장암 환자의 맞춤형 의사결정 보조 도구로 유용하게 활용될 수 있다고 결론지었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Multicenter external validation of an FDG-PET-radiomic model for pancreatic adenocarcinoma",
- "title_ko": null,
+ "title_ko": "췌관선암 환자를 위한 FDG-PET 라디오믹스 예측 모델의 다기관 외부 검증",
  "trial": null,
  "type": "paper"
 }

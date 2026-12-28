@@ -55,12 +55,18 @@ search:
 ## 타임라인 (9)
 
 <a id="pmid-43241247"></a>
-#### [[Evolution of systemic therapy for pancreatic cancer and frontier exploration in clinical research]](https://pubmed.ncbi.nlm.nih.gov/43241247/)
-`논문` `무작위` `신약·치료제` `수술` `치료 전반` `진단·조기발견` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.90
+#### [췌장암 전신 요법의 발전과 임상 연구의 최신 동향](https://pubmed.ncbi.nlm.nih.gov/43241247/)
+<small>[Evolution of systemic therapy for pancreatic cancer and frontier exploration in clinical research]</small>
 
-The overall prognosis for patients with pancreatic cancer is extremely poor, and phase Ⅲ randomized controlled trials provide the key evidence for updating systemic treatment strategies. This article reviews advances in systemic therapy for unresectable locally advanced and metastatic pancreatic cancer, as well as for neoadjuvant, conversion, and adjuvant therapies.
+`논문` `종설` `치료 전반` `신약·치료제` `수술` `진단·조기발견` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.72
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241247/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20260528-00224) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241247)</small>
+췌장암의 전신 항암 치료 발전 과정과 최근 임상 연구 현황을 정리한 종설(리뷰) 논문입니다. 절제 불가능한 국소 진행성 및 전이성 췌장암의 1·2차 표준 항암 화학요법과 함께 수술 전 선행 요법 및 전환 치료의 주요 3상 임상 근거를 다루었습니다. 아울러 pan-RAS 억제제, KRAS G12D 표적 치료, 생식세포 BRCA 변이 대상 PARP 억제제 유지요법 등 최신 표적치료와 면역치료의 현주소를 소개합니다.
+
+- 진행성 췌장암의 1차 항암 요법으로 FOLFIRINOX, 알부민 결합 파클리탁셀+젬시타빈(gemcitabine), NALIRIFOX가 주요 치료 옵션이며, 2차 요법으로는 리포솜 이리노테칸 병용 요법이 표준으로 확립되어 있습니다.
+- 다수의 3상 임상시험을 통해 수술 전 선행치료 및 전환치료가 종양 병기를 낮춰 수술 기회를 제공함을 확인하였고, CISPD-1 3상 시험에서는 절제 가능 췌장암의 생존율 개선이 입증되었습니다.
+- 표적치료 분야에서는 pan-RAS 억제제 및 KRAS G12D 분해제 연구가 돌파구를 찾고 있으며, 생식세포 BRCA 변이 환자에게는 PARP 억제제 유지요법이 권고됩니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241247/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20260528-00224) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241247)</small>
 
 ---
 <a id="pmid-43102748"></a>

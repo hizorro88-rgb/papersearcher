@@ -1,6 +1,6 @@
-<div class="ps-stats"><div class="ps-stat"><b>2,045</b><span>누적 수집<br><small>논문·소식 1,360 · 임상시험 685</small></span></div><div class="ps-stat"><b>+7</b><span>오늘 신규<br><small>갱신 0건</small></span></div><div class="ps-stat"><b>33</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
+<div class="ps-stats"><div class="ps-stat"><b>2,049</b><span>누적 수집<br><small>논문·소식 1,364 · 임상시험 685</small></span></div><div class="ps-stat"><b>+4</b><span>오늘 신규<br><small>갱신 1건</small></span></div><div class="ps-stat"><b>33</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
 
-최근 수집일: [2026-12-27](_generated/daily/2026/12/27.md)
+최근 수집일: [2026-12-28](_generated/daily/2026/12/28.md)
 
 <a id="nct-nct07491445"></a>
 #### [전이성 췌관선암 환자의 1차 치료로서 daraxonrasib 단독 및 daraxonrasib + GnP 병용요법에 대한 3상 연구](https://clinicaltrials.gov/study/NCT07491445)
@@ -52,20 +52,33 @@
 
 ---
 <a id="pmid-43241241"></a>
-#### [[Multidisciplinary diagnosis and treatment of pancreatic cancer cachexia: an expert consensus of Peking Union Medical College Hospital (2027)]](https://pubmed.ncbi.nlm.nih.gov/43241241/)
-`논문` `가이드라인` `진단·조기발견` `치료 전반` `지지요법·삶의질` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.95
+#### [췌장암 악액질의 다학제적 진단 및 치료: 베이징 협화의원 전문가 합의](https://pubmed.ncbi.nlm.nih.gov/43241241/)
+<small>[Multidisciplinary diagnosis and treatment of pancreatic cancer cachexia: an expert consensus of Peking Union Medical College Hospital (2027)]</small>
 
-Pancreatic cancer-associated cachexia (PCAC) is a multifactorial wasting syndrome; 45%-87% of patients with pancreatic ductal adenocarcinoma (PDAC) develop cachexia, which is estimated to account for about 30% of pancreatic cancer-related deaths, characterized by both a high prevalence and a dual mechanism of malabsorption and wasting. This consensus was developed by a multidisciplinary expert panel of Peking Union Medical College Hospital using a modified Delphi method, based on a systematic li…
+`논문` `가이드라인` `지지요법·삶의질` `치료 전반` `진단·조기발견` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.95
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241241/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20261107-00440) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241241)</small>
+췌장관선암(PDAC) 환자의 45~87%에서 나타나는 췌장암 관련 악액질(PCAC) 관리를 위해 다학제 전문가 합의 지침이 마련되었습니다. 베이징 협화의원 다학제 전문가 패널이 수정 델파이 기법과 GRADE 접근법을 사용하여 선별, 영양 지원, 운동, 약물 치료 등 25가지 임상 질문에 대한 권고사항을 도출했습니다. 진단 시점부터 정기적인 선별 검사 및 다차원 평가를 시행하고, 식사와 함께 충분한 췌장 효소 대체 요법과 개별화된 경구 영양 보충을 병행할 것을 권고했습니다. 또한 근거의 질은 제한적이지만 저용량 olanzapine(올란자핀)을 1차 식욕 촉진제로 고려할 수 있으며, 유산소 및 저항성 운동과 전 질환 주기에 걸친 다학제 관리가 강조되었습니다.
+
+- 췌관선암 환자의 45~87%에서 악액질이 발생하며, 전체 췌장암 관련 사망의 약 30%를 차지하는 것으로 추정됩니다.
+- 정기적 선별 평가와 함께 식사와 동시에 복용하는 적절한 췌장 효소 대체 요법 및 경구 영양 보충이 핵심으로 권고되었습니다.
+- 근거의 질은 제한적이나 저용량 olanzapine(올란자핀)을 1차 식욕 촉진제로 고려할 수 있으며, 유산소 및 근력 운동 병행이 권장됩니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241241/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20261107-00440) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241241)</small>
 
 ---
-<a id="pmid-43241247"></a>
-#### [[Evolution of systemic therapy for pancreatic cancer and frontier exploration in clinical research]](https://pubmed.ncbi.nlm.nih.gov/43241247/)
-`논문` `무작위` `신약·치료제` `수술` `치료 전반` `진단·조기발견` · 2026-12-25 · PubMed · Zhonghua Wai Ke Za Zhi · 중요도 0.90
+<a id="pmid-43233992"></a>
+#### [췌장암 환자에서 오가노이드 약물 감수성 기반 보조 항암치료와 의사 결정 치료의 비교(ORACLE): 단일 기관, 공개, 2상 무작위 대조 임상시험](https://pubmed.ncbi.nlm.nih.gov/43233992/)
+<small>Organoid drug sensitivity-guided adjuvant chemotherapy versus physicians&#x27; choice adjuvant chemotherapy for pancreatic cancer (ORACLE): a single-centre, open-label, phase 2, randomised controlled trial</small>
 
-The overall prognosis for patients with pancreatic cancer is extremely poor, and phase Ⅲ randomized controlled trials provide the key evidence for updating systemic treatment strategies. This article reviews advances in systemic therapy for unresectable locally advanced and metastatic pancreatic cancer, as well as for neoadjuvant, conversion, and adjuvant therapies.
+`논문` `2상` `임상시험` `신약·치료제` `치료 전반` `수술` · 2026-12-23 · PubMed · Lancet Oncol · 중요도 0.89
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43241247/) · [DOI](https://doi.org/10.3760/cma.j.cn112139-20260528-00224) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43241247)</small>
+췌장 절제술을 받은 췌장암 환자를 대상으로 환자 유래 오가노이드(patient-derived organoid) 기반 약물 감수성 검사를 통한 보조 항암치료와 의사의 경험적 선택 치료를 비교한 2상 무작위 대조 임상시험입니다. 오가노이드 검사 결과에 따라 약물(AG 또는 mFOLFIRINOX)을 선택한 치료군은 의사 결정군에 비해 질병무진행 생존기간(DFS)과 전체생존기간(OS)이 통계적으로 유의하게 향상되었습니다. 특히 오가노이드 검사에서 민감성이 높은 것으로 예측된 약물을 투여받은 환자의 생존 성과가 가장 우수했습니다. 이 연구는 췌장암 수술 후 맞춤형 정밀 치료의 임상적 유용성을 보여줍니다.
+
+- 오가노이드 치료군의 중앙 질병무진행 생존기간(DFS)은 23.5개월로 의사 결정군(18.2개월) 대비 재발 또는 사망 위험이 31% 감소했습니다(위험비 0.69, p=0.031).
+- 오가노이드 치료군의 중앙 전체생존기간(OS)은 도달하지 않은 반면, 의사 결정군은 32.1개월이었습니다(위험비 0.49, p=0.0027).
+- 오가노이드 민감성 예측 약물을 투여받은 환자의 중앙 DFS는 31.3개월로 중간 감수성군(22.5개월) 및 내성군(14.8개월)보다 현저히 길었습니다.
+- 3-4등급 부작용 발생률은 오가노이드 치료군 50%, 의사 결정군 53%로 두 군 간에 유의한 차이가 없었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43233992/) · [DOI](https://doi.org/10.1016/S1470-2045(26)00558-9) · [NCT04931394](https://clinicaltrials.gov/study/NCT04931394) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43233992)</small>
 
 ---

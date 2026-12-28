@@ -11,9 +11,9 @@
   "Liu WN"
  ],
  "categories": [
-  "diagnosis",
+  "supportive",
   "treatment",
-  "supportive"
+  "diagnosis"
  ],
  "entities": [],
  "evidence": "guideline",
@@ -27,7 +27,11 @@
  ],
  "id": "pmid:43241241",
  "importance": 0.95,
- "key_points_ko": [],
+ "key_points_ko": [
+  "췌관선암 환자의 45~87%에서 악액질이 발생하며, 전체 췌장암 관련 사망의 약 30%를 차지하는 것으로 추정됩니다.",
+  "정기적 선별 평가와 함께 식사와 동시에 복용하는 적절한 췌장 효소 대체 요법 및 경구 영양 보충이 핵심으로 권고되었습니다.",
+  "근거의 질은 제한적이나 저용량 olanzapine(올란자핀)을 1차 식욕 촉진제로 고려할 수 있으며, 유산소 및 근력 운동 병행이 권장됩니다."
+ ],
  "last_updated": "2026-12-26",
  "links": {
   "doi": "10.3760/cma.j.cn112139-20261107-00440",
@@ -50,11 +54,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43241241/"
  },
- "summary_ko": "Pancreatic cancer-associated cachexia (PCAC) is a multifactorial wasting syndrome; 45%-87% of patients with pancreatic ductal adenocarcinoma (PDAC) develop cachexia, which is estimated to account for about 30% of pancreatic cancer-related deaths, characterized by both a high prevalence and a dual mechanism of malabsorption and wasting. This consensus was developed by a multidisciplinary expert panel of Peking Union Medical College Hospital using a modified Delphi method, based on a systematic li…",
- "summary_source": "excerpt",
+ "summary_ko": "췌장관선암(PDAC) 환자의 45~87%에서 나타나는 췌장암 관련 악액질(PCAC) 관리를 위해 다학제 전문가 합의 지침이 마련되었습니다. 베이징 협화의원 다학제 전문가 패널이 수정 델파이 기법과 GRADE 접근법을 사용하여 선별, 영양 지원, 운동, 약물 치료 등 25가지 임상 질문에 대한 권고사항을 도출했습니다. 진단 시점부터 정기적인 선별 검사 및 다차원 평가를 시행하고, 식사와 함께 충분한 췌장 효소 대체 요법과 개별화된 경구 영양 보충을 병행할 것을 권고했습니다. 또한 근거의 질은 제한적이지만 저용량 olanzapine(올란자핀)을 1차 식욕 촉진제로 고려할 수 있으며, 유산소 및 저항성 운동과 전 질환 주기에 걸친 다학제 관리가 강조되었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "[Multidisciplinary diagnosis and treatment of pancreatic cancer cachexia: an expert consensus of Peking Union Medical College Hospital (2027)]",
- "title_ko": null,
+ "title_ko": "췌장암 악액질의 다학제적 진단 및 치료: 베이징 협화의원 전문가 합의",
  "trial": null,
  "type": "paper"
 }

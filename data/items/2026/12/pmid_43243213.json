@@ -1,0 +1,62 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is a highly malignant and treatment-resistant disease. The RNA-binding protein YTHDF1 plays a crucial role in various tumors, but its comprehensive effect in PDAC has not been fully characterized. In this study, YTHDF1 expression was elevated in PDAC and was associated with poor survival. Multiple functional experiments in PDAC demonstrated that ablation of YTHDF1 inhibited proliferation, invasion, and migration, whereas YTHDF1 overexpression enhanced these malignant behaviors and reduced sensitivity to gemcitabine and cisplatin. Integrative transcriptomic and proteomic analyses linked YTHDF1 to key oncogenic pathways related to cell growth and apoptosis. Moreover, in immunocompetent mouse models, YTHDF1 knockdown significantly delayed tumor growth and was associated with increased CD8+ T-cell infiltration. Single-cell transcriptomic profiling further showed that this process was closely related to the redistribution of CD8+ T-cell subpopulations. In conclusion, our research indicates that YTHDF1 promotes malignant progression of PDAC through both tumor-intrinsic regulation and extrinsic immune modulation, and suggests that YTHDF1 may represent a candidate target for further therapeutic exploration in PDAC.",
+ "authors": [
+  "Liu Z",
+  "Chen L",
+  "Xu S",
+  "Xiao Y",
+  "Jia R",
+  "Luo Q",
+  "Luo X",
+  "Gong J"
+ ],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-28",
+ "history": [
+  {
+   "date": "2026-12-28",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43243213",
+ "importance": 0.64,
+ "key_points_ko": [
+  "YTHDF1 발현 상승은 췌장암 환자의 낮은 생존율과 연관이 있었습니다.",
+  "YTHDF1 과발현은 젬시타빈(gemcitabine) 및 시스플라틴(cisplatin) 치료 감수성을 감소시켰습니다.",
+  "면역 정상 동물 모델에서 YTHDF1 억제 시 종양 성장이 지연되고 CD8+ T 세포 침윤이 증가했습니다."
+ ],
+ "last_updated": "2026-12-28",
+ "links": {
+  "doi": "10.1016/j.bbamcr.2026.120260",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43243213"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-26",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Biochim Biophys Acta Mol Cell Res",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43243213/"
+ },
+ "summary_ko": "췌장암(PDAC)에서 RNA 결합 단백질인 YTHDF1의 발현이 높으며 이는 불량한 생존율과 연관되어 있었습니다. 세포 실험 결과 YTHDF1 과발현은 종양 증식과 침윤을 증가시키고 젬시타빈(gemcitabine) 및 시스플라틴(cisplatin)에 대한 약물 감수성을 감소시켰습니다. 또한 면역 정상 쥐 모델에서 YTHDF1을 억제했을 때 종양 성장이 지연되고 CD8+ T 세포의 침윤이 증가했습니다. 이 연구는 YTHDF1이 췌장암 치료의 잠재적인 신규 표적이 될 수 있음을 보여줍니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "YTHDF1 enhances pancreatic cancer malignancy by regulating tumor-intrinsic growth and immune modulation",
+ "title_ko": "YTHDF1, 종양 내재적 성장 및 면역 조절을 통해 췌장암 악성도 촉진",
+ "trial": null,
+ "type": "paper"
+}
