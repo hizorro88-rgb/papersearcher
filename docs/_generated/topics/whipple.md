@@ -39,8 +39,24 @@ search:
 | [수술 가능 췌장선암 환자에서 수술 전 mFOLFIRINOX와 경구 하이드록시클로로퀸 병용 임상시험](../trials/NCT04911816.md) | 1상/2상 | 모집 중 | - |
 | [췌담도 부위 암 환자에서의 최소침습 췌십이지장절제술과 개복 췌십이지장절제술의 비교](../trials/NCT04763642.md) | 해당 없음 | 완료 | - |
 
-## 타임라인 (67)
+## 타임라인 (68)
 
+<a id="pmid-43245206"></a>
+#### [상장간막동맥 접촉이 있는 경계성 수술 가능 췌장암 환자에서 선행보조요법 후 동맥주위 신경총 잔류 종양의 임상병리적 의의: 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43245206/)
+<small>Clinicopathological significance of periarterial nerve plexus tumor persistence after neoadjuvant therapy for borderline resectable pancreatic cancer with superior mesenteric artery abutment: A retrospective cohort study</small>
+
+`논문` `관찰연구` `수술` `치료 전반` `진단·조기발견` · 2026-12-28 · PubMed · Medicine (Baltimore) · 중요도 0.73
+
+상장간막동맥(SMA)에 접촉되어 있는 경계성 수술 가능 췌장암 환자 41명을 대상으로 선행보조요법(NAT) 후 절제 수술을 시행한 결과를 분석했습니다. 수술 표본 검사 결과 19명(46.3%)에서 상장간막동맥 신경총(PLsma) 잔류 종양 양성 소견이 확인되었습니다. PLsma 잔류 종양이 양성인 환자군은 음성 환자군에 비해 국소 재발률이 유의하게 높았습니다. 수술 전 당사슬항원 19-9(CA19-9) 수치와 영상 소견을 결합하여 PLsma 종양 잔류 위험성을 예측하는 위험 점수를 제시했습니다.
+
+- 선행보조요법을 받은 41명의 환자 중 19명(46.3%)에서 상장간막동맥 신경총(PLsma) 잔류 종양이 관찰되었습니다.
+- PLsma 잔류 종양 양성 환자군은 음성 환자군에 비해 국소 재발률이 유의하게 높았습니다(42% 대 9%, P = .026).
+- 전체 재발률, 전체 생존기간(OS), 무병 생존기간(DFS)에서는 두 그룹 간 통계적으로 유의한 차이가 관찰되지 않았습니다.
+- 치료 전 CA19-9 수치와 치료 후 CT 영상 소견을 결합한 위험 점수가 PLsma 종양 잔류율과 상관관계를 보였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43245206/) · [DOI](https://doi.org/10.1097/MD.0000000000052101) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43245206)</small>
+
+---
 <a id="pmid-43241253"></a>
 #### [상장간막정맥-간문맥 절제를 동반한 개복 췌십이지장절제술에서 결장하부 우선 모듈식 절제술의 기법 및 경험](https://pubmed.ncbi.nlm.nih.gov/43241253/)
 <small>[Technical points and experience summary of infracolic-first modular resection in open pancreaticoduodenectomy with superior mesenteric vein-portal vein resection]</small>

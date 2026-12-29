@@ -1,0 +1,56 @@
+{
+ "abstract": "Malignant tumors are characterized by their metastatic ability, but this is not solely a random and passive process, but mutual relationships exist between the tumor cells and the recipient organ. The liver, lung, bone, brain, e.g., are the frequent and preferential sites of the secondary deposits, while some other organs are very occasionally hit, which phenomenon was first revealed by S. Paget, as a \"seed and soil theory\". Although in the everyday practice these facts are well appreciated by the oncologists, but the data about the pathological-molecular backgrounds are still fragmentary, despite the extensive investigations. Even much less is known about the metastatic process in the underrepresented organs, like the pancreas. In this review the metastases to the pancreas reported in the literature between 1952 and 2026 are scrutinized, supplemented with our institutional cases and the potentially relevant molecular mechanisms are discussed. During the evaluated period near 3,600 such cases have been published, in the majority (59%) the renal cancer was the donor neoplasm, even after decades of the tumor removal. Among the other tumors a broad histological distribution is noticed; carcinomas, sarcomas, neuroendocrine or hematological malignancies, equally. In our pathological material 17 pancreatic metastatic cases have been found. The determining factors favoring the secondary deposits in pancreas are highly diverse. Communications between the tumor cells and the metastatic site require involvement of specific gene expressions, extracellular vesicles, cytokines, adhesion molecules, specific microRNAs, matching metabolic patterns, etc., but because the capillaries are the first tissue compartments confronted with the tumor cells, the potential role of the endothelial cells, basement membrane or the pericytes should also be taken into considerations. The significance of these aspects is also discussed.",
+ "authors": [
+  "Zalatnai A"
+ ],
+ "categories": [
+  "basic",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-29",
+ "history": [
+  {
+   "date": "2026-12-29",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43245404",
+ "importance": 0.66,
+ "key_points_ko": [
+  "1952년부터 2026년까지 약 3,600건의 췌장 전이 사례가 보고되었습니다.",
+  "췌장 전이의 원발 종양 중 신장암이 59%로 가장 큰 비중을 차지했습니다.",
+  "저자들의 병리 자료에서는 총 17건의 췌장 전이 사례가 확인되었습니다."
+ ],
+ "last_updated": "2026-12-29",
+ "links": {
+  "doi": "10.3389/pore.2026.1612615",
+  "nct": [],
+  "pmcid": "PMC13899437",
+  "pmid": "43245404"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-10",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Pathol Oncol Res",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43245404/"
+ },
+ "summary_ko": "이 문헌 고찰 연구는 1952년부터 2026년까지 문헌에 보고된 췌장 전이 사례들과 기관 내 사례들을 분석하여 병리학적 및 분자적 배경을 논의했습니다. 평가 기간 동안 약 3,600건의 췌장 전이 사례가 발표되었으며, 그중 다수(59%)는 신장암이 원발 종양이었습니다. 또한 다양한 조직학적 분포를 가진 암종, 육종, 신경내분비 또는 혈액암 등이 췌장 전이를 일으키는 것으로 나타났습니다. 저자들은 종양 세포와 전이 부위 사이의 상호작용에 관여하는 유전자 발현, 세포외 소포, 사이토카인, 미세 RNA 등의 잠재적 분자 기전을 고찰했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Pancreas - as a \"soil\" for metastases from distal primary malignancies. Review and insight into the pathological backgrounds",
+ "title_ko": "원발성 원격 악성종양의 전이 토양으로서의 췌장: 병리학적 배경에 대한 고찰 및 통찰",
+ "trial": null,
+ "type": "paper"
+}

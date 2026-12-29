@@ -17,15 +17,17 @@ search:
 - 종류: 시술·수술
 - 별칭: distal pancreatectomy, 원위췌장절제술
 
-## 관련 임상시험 (3)
+## 관련 임상시험 (5)
 
 | 시험 | 단계 | 상태 | 국내 |
 |---|---|---|---|
+| [비뇨기, 간담췌, 하부 위장관 수술에서 Sentire Surgical System (C5000) 연구](../trials/NCT08012628.md) | 해당 없음 | 모집 예정 | - |
 | [수술 전 lanreotide 투여가 췌장 절제술 후 췌장 누공 예방에 미치는 효과를 평가하는 3상 임상시험](../trials/NCT06807437.md) | 3상 | 모집 중 | - |
 | [국소 진행성 절제 불능 췌장암에서 선행화학요법 후 수술적 절제 결과를 평가하는 임상시험](../trials/NCT06132087.md) | 해당 없음 | 진행 중(모집 종료) | - |
 | [췌장 수술 전 사전 재활(Prehabilitation) 임상시험](../trials/NCT06069297.md) | 해당 없음 | 진행 중(모집 종료) | - |
+| [악성 종양에 대한 최소침습 대 개복 췌장체미부절제술(DIPLOMA 임상시험)](../trials/NCT04483726.md) | 해당 없음 | 완료 | - |
 
-## 타임라인 (27)
+## 타임라인 (28)
 
 <a id="pmid-43241673"></a>
 #### [체부 췌장암의 원위 췌장절제술 후 예후 모델 비교: 다기관 후향적 연구](https://pubmed.ncbi.nlm.nih.gov/43241673/)
@@ -55,6 +57,22 @@ search:
 - 주요 합병증 없이 수술 28일 후 퇴원하였으며, 최종 병리는 췌장 장액성 낭선종과 저등급 췌장 상피내종양으로 확인되었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43210585/) · [DOI](https://doi.org/10.1097/MD.0000000000051856) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43210585)</small>
+
+---
+<a id="pmid-43245597"></a>
+#### [췌장 선방세포-신경내분비-도관 암종: 증례 보고 및 문헌 고찰](https://pubmed.ncbi.nlm.nih.gov/43245597/)
+<small>Pancreatic acinar-neuroendocrine-ductal carcinoma: A case report and literature review</small>
+
+`논문` `증례` `진단·조기발견` `수술` `치료 전반` · 2026-12-11 · PubMed · Oncol Lett · 중요도 0.59
+
+본 증례 보고는 췌장의 드문 혼합 종양인 췌장 선방세포-신경내분비-도관 암종 환자의 사례를 다룹니다. 60세 여성 환자가 복부 팽만감과 좌상복부 불편감 등으로 내원하여 췌장 꼬리 부위 병변으로 원위부 췌장 절제술 및 비장 절제술을 받았습니다. 수술 후 조직병리학적 검사에서 선방세포 암종, 신경내분비 종양, 췌장 도관 선암종의 성분이 모두 확인되었습니다. 환자는 수술 후 보조 항암치료나 방사선 치료 없이 보존적 치료를 받으며 밀접한 추적 관찰을 진행했습니다.
+
+- 60세 여성 환자가 췌장 꼬리 부위의 드문 복합 종양으로 진단되었습니다.
+- 육안 검사에서는 고형 결절 없이 낭성 벽 형태만 관찰되었습니다.
+- 병리학적 검사 결과 선방세포 암종(acinar cell carcinoma), 신경내분비 종양(neuroendocrine tumor), 췌장 도관 선암종(pancreatic ductal adenocarcinoma) 성분이 혼합된 것으로 확인되었습니다.
+- 수술 후 항암화학요법이나 방사선 치료 없이 증상 완화 및 지지요법(supportive treatment)과 함께 경과 관찰을 시행했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43245597/) · [DOI](https://doi.org/10.3892/ol.2026.15995) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13899914/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43245597)</small>
 
 ---
 <a id="pmid-43147507"></a>

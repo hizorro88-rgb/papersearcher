@@ -19,11 +19,12 @@ search:
 - 표적/기전: RAS(ON) multi-selective inhibitor
 - 개발사: Revolution Medicines
 
-## 관련 임상시험 (10)
+## 관련 임상시험 (12)
 
 | 시험 | 단계 | 상태 | 국내 |
 |---|---|---|---|
-| [수술 가능 췌관선암 환자를 대상으로 하는 daraxonrasib 1상 임상시험](../trials/NCT07898813.md) | 1상 | 모집 예정 | - |
+| [췌장암 환자를 위한 종양 연관 항원 특이적 세포독성 T 림프구(TACTOPS 2.0) 임상시험](../trials/NCT08014110.md) | 1상 | 모집 예정 | - |
+| [수술 가능한 췌관선암 환자 대상 daraxonrasib 1상 임상시험](../trials/NCT07898813.md) | 1상 | 모집 중 | - |
 | [췌장암 환자에서 daraxonrasib(다락소나십) 유발 피부 독성에 대한 ivermectin(이베르멕틴) 병용 표준 예방…](../trials/NCT07895498.md) | 2상 | 모집 중 | - |
 | [KRAS G12D 변이 전이성 췌관선암 환자의 1차 치료로서 Zoldonrasib(RMC-9805) 및 Daraxonrasi…](../trials/NCT07805954.md) | 3상 | 모집 중 | - |
 | [진행성 췌장암 환자를 위한 SNV1521과 RAS 억제제 병용요법의 최초 인체 대상 임상시험](../trials/NCT07756281.md) | 1상 | 모집 중 | - |
@@ -32,10 +33,26 @@ search:
 | [수술을 받은 췌장관선암(PDAC) 환자를 대상으로 한 daraxonrasib(다락소나십, RMC-6236) 연구](../trials/NCT07252232.md) | 3상 | 모집 중 | 4 |
 | [췌장암 및 비소세포폐암 환자에서 TNG462 병용 투여의 안전성, 내인성, 약동학 및 유효성을 평가하기 위한 임상시험](../trials/NCT06922591.md) | 1상/2상 | 모집 중 | - |
 | [KRAS 변이가 있는 진행성 고형암 성인 환자를 대상으로 한 ALTA3263 연구](../trials/NCT06835569.md) | 1상 | 모집 중 | - |
+| [이전 치료를 받은 전이성 췌관선암 환자를 대상으로 한 다락소나십(RMC-6236) 3상 임상시험](../trials/NCT06625320.md) | 3상 | 진행 중(모집 종료) | - |
 | [특정 RAS 변이가 있는 진행성 고형암 환자를 대상으로 한 RMC-6236 연구](../trials/NCT05379985.md) | 1상/2상 | 모집 중 | - |
 
-## 타임라인 (22)
+## 타임라인 (23)
 
+<a id="pmid-43248269"></a>
+#### [췌장관선암에서의 정밀 표적 치료: 종양 의존성과 표적 접근성 및 약물 노출의 조화](https://pubmed.ncbi.nlm.nih.gov/43248269/)
+<small>Precision targeting in pancreatic ductal adenocarcinoma: matching tumor dependency with target accessibility and drug exposure</small>
+
+`논문` `종설` `치료 전반` `신약·치료제` `기초연구` · 2026-12-11 · PubMed · Front Pharmacol · 중요도 0.66
+
+이 논문은 췌장관선암(PDAC)에서 정밀 표적 치료의 성공 조건을 분석하기 위한 4가지 차원의 틀을 제시합니다. 모달리티별 생물학적 요구사항, 물리적 접근성, 국소 노출, 지속적인 약력학적 효과를 중심 분석 차원으로 다룹니다. RAS(ON) 다중 선택적 억제제인 daraxonrasib(다락소나십)과 KRAS G12C 및 KRAS G12D 대립유전자 특이적 억제제의 임상적 발전과 한계를 논의합니다. 또한 항체-약물 복합체(ADC), 이중특이항체, 표적 단백질 분해제 등 새로운 치료 양식과 저항성 기전을 검토합니다.
+
+- RAS 직접 억제제가 임상적으로 검증되었으며, RAS(ON) 다중 선택적 억제제 daraxonrasib(다락소나십)은 이전에 치료받은 전이성 질환의 무작위 3상 임상시험에서 화학요법 대비 전체 생존기간을 개선했습니다.
+- 분자적 유전적 변이만으로는 치료 가능한 표적을 정의하기에 충분하지 않으며, 물리적 접근성과 약물 노출 등 추가적인 4가지 분석적 차원이 중요합니다.
+- 동일 종양 내 클론성 진화와 세포 상태 가소성이 치료 전체 과정에 작용하여 치료 반응의 지속 시간을 결정합니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43248269/) · [DOI](https://doi.org/10.3389/fphar.2026.2050434) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13913385/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43248269)</small>
+
+---
 <a id="doi-10.64898-2026.12.09.772646"></a>
 #### [BET 및 MNK 억제제 병용을 통한 췌장암 내 Myc 표적화 효과](https://europepmc.org/article/PPR/PPR1391009)
 <small>Effective targeting of Myc in pancreatic cancer with the combination of BET and MNK inhibitors</small>

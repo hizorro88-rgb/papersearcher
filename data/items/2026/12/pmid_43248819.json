@@ -1,0 +1,58 @@
+{
+ "abstract": "While lower pancreatic cancer incidence has been observed among users of glucagon-like peptide-1 (GLP-1) receptor agonists (RAs), it is not consistent. Randomized trials have not established a preventive effect. Treatment-selection bias, differential cancer surveillance, and reverse causation related to occult cancer-associated diabetes complicate causal interpretation. Experimental evidence also addresses distinct outcomes, including tumor initiation, precursor-lesion progression, established tumor growth, and immune responses, which cannot be considered interchangeable evidence of cancer prevention. Functional GLP-1 receptor expression in human pancreatic ductal adenocarcinoma remains uncertain, while metabolic, immune, and endocrine-exocrine pathways provide testable but unconfirmed explanations for the observed epidemiological associations. Future research should combine rigorous new-user, active-comparator designs with appropriate lag periods, negative controls, quantitative bias assessments, and experiments testing receptor localization and stage-specific biological mechanisms. Until clinical and mechanistic evidence converge, observational associations should not be interpreted as proof of pancreatic cancer chemoprevention.",
+ "authors": [
+  "Zavaleta-Monestel E",
+  "Castro Gamboa JA",
+  "Mora-Jiménez J"
+ ],
+ "categories": [
+  "drug",
+  "basic",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-29",
+ "history": [
+  {
+   "date": "2026-12-29",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43248819",
+ "importance": 0.59,
+ "key_points_ko": [
+  "GLP-1 수용체 작용제 사용자에서 췌장암 발생 감소가 일관되게 관찰되지 않았으며, 무작위 대조 임상시험에서는 예방 효과가 입증되지 않았습니다.",
+  "진단되지 않은 암으로 인한 당뇨병 및 치료 선택 편향이 관찰 연구의 해석을 왜곡했을 가능성이 있습니다.",
+  "인간 췌관선암(PDAC) 세포 내 기능적 GLP-1 수용체의 발현 및 기전적 역할은 아직 불확실합니다."
+ ],
+ "last_updated": "2026-12-29",
+ "links": {
+  "doi": "10.7759/cureus.120300",
+  "nct": [],
+  "pmcid": "PMC13914534",
+  "pmid": "43248819"
+ },
+ "pub_types": [
+  "Editorial"
+ ],
+ "published_at": "2026-11-26",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cureus",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43248819/"
+ },
+ "summary_ko": "본 논설은 글루카곤 유사 펩타이드-1(GLP-1) 수용체 작용제 사용과 췌장암 발생 감소 연관성에 대한 연구 결과를 검토했습니다. 일부 관찰 연구에서 GLP-1 수용체 작용제 사용자의 췌장암 발생률이 낮게 관찰되었으나 무작위 대조 임상시험에서는 예방 효과가 입증되지 않았습니다. 역인과관계 및 추적관찰 편향 등 여러 요인이 인과관계 해석을 어렵게 만듭니다. 임상적·기전적 근거가 상충되므로 현재로서는 GLP-1 수용체 작용제를 췌장암 화학예방제 증거로 해석해서는 안 됩니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Glucagon-Like Peptide-1 Receptor Agonists and Pancreatic Cancer: Epidemiological Associations and Potential Host-Mediated Pathways",
+ "title_ko": "글루카곤 유사 펩타이드-1(GLP-1) 수용체 작용제와 췌장암: 역학적 연관성 및 잠재적 생물학적 경로",
+ "trial": null,
+ "type": "paper"
+}

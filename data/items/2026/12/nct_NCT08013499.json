@@ -1,0 +1,132 @@
+{
+ "abstract": "The goal of this study is to learn about the safety of KT-300 and how well people tolerate it. KT-300 is an experimental medicine taken by mouth. It is being tested in adults with advanced solid tumors that have a change (mutation) in a RAS gene. The study also aims to find the best dose of KT-300 to use in future studies.\n\nThe main questions the study aims to answer are:\n\n* What side effects do participants have, how serious are they, and how many participants have to stop KT-300 because of them?\n* How many participants have side effects serious enough to limit the dose (dose-limiting toxicities) in the first 21 days?\n\nResearchers will also measure how much KT-300 is in the blood over time, and whether tumors shrink or stop growing.\n\nThis is the first time KT-300 is being given to people. All participants will receive KT-300; there is no placebo or comparison group. Small groups of participants will take KT-300 at a starting dose. If that dose is safe, the next group will take a higher dose. More participants may then be added at doses that have been found to be safe.\n\nParticipants will:\n\n* Take KT-300 tablets by mouth once a day on an empty stomach, in 21-day cycles\n* Keep taking KT-300 until their cancer gets worse, they have side effects they cannot tolerate, or they meet another reason to stop\n* Visit the clinic for check-ups, blood tests, heart tracings (ECGs), and scans of their tumors\n* Have a follow-up visit about 30 days after their last dose, and then a phone call every 12 weeks to check on their health\n\nSome participants may also take part in a sub-study that tests how a high-fat meal changes the amount of KT-300 in the blood. Some may agree, through a separate consent, to give tumor biopsies before and during treatment.\n\nKT-300 is a small-molecule inhibitor of TRIM7, an E3 ubiquitin ligase downstream of RAS, RAF, MEK and ERK in the RTK-RAS pathway. TRIM7 is upregulated in tumors driven by RTK-RAS alterations. Inhibiting TRIM7 is expected to reduce RACO-1-driven cell proliferation and to restore tumor-intrinsic interferon responsiveness by stabilizing STING and MAVS. In nonclinical models, KT-300 had anti-tumor activity in non-small cell lung cancer (NSCLC), colorectal cancer (CRC), pancreatic ductal adenocarcinoma (PDAC) and melanoma, including in the setting of KRAS-inhibitor resistance.\n\nStudy KT300-101 is a first-in-human, open-label, Phase 1, dose-escalation study. It will evaluate the safety, tolerability, pharmacokinetics (PK), preliminary anti-tumor activity and pharmacodynamics of KT-300, estimate the maximum tolerated dose (MTD), and identify a recommended Phase 2 dose (RP2D). Participants have locally advanced or metastatic RAS-mutated NSCLC, CRC, PDAC, endometrial cancer, cholangiocarcinoma or malignant melanoma.\n\nDose escalation: Escalation follows a Bayesian Optimal Interval (BOIN) design with a target dose-limiting toxicity (DLT) rate of 30%. Participants are enrolled in cohorts of 3, and up to 6 more (maximum 9) may be added per dose level to support decisions to escalate, stay or de-escalate. Decisions are based on DLTs observed during the 21-day DLT evaluation period (Cycle 1) and on review by the Safety Monitoring Committee (SMC). Planned total daily doses are 120 mg (starting dose), 240 mg, 400 mg, 600 mg and 800 mg, with 80 mg as a de-escalation level. Increments follow a modified Fibonacci scheme. Intermediate dose levels and alternative schedules (for example, twice daily or alternate-day dosing) may be explored on SMC recommendation. Escalation stops when the highest planned dose has been evaluated or a BOIN stopping criterion is met, including a posterior probability of 95% or more that the DLT rate is 30% or more.\n\nBackfill: Once a dose level has been declared safe by the SMC, selected cohorts may be backfilled to 12 to 24 participants each. Backfill can be restricted to tumor types in which activity was seen during escalation.\n\nSub-studies within backfill:\n\n* Food effect: up to 24 backfill participants (including 12 at the highest dose level established for backfill) take KT-300 after a standardized high-fat meal on Cycle 2 Day 1. PK under fed conditions is compared with fasted PK on Cycle 1 Day 8.\n* Paired biopsies: up to 6 backfill participants in 2 cohorts give a fresh tumor biopsy at Screening (unless a recent archival biopsy is available) and on Cycle 2 Day 1 (+/-7 days), under a separate consent.\n\nCardiac monitoring: Approximately 34 participants (the first 2 per escalation cohort plus the food effect participants) undergo centrally read triplicate ECGs with continuous 24-hour Holter monitoring on Cycle 1 Days 1 and 8, and on Cycle 2 Day 1 for food effect participants. These data support a concentration-QTc analysis.\n\nTreatment and follow-up: KT-300 is taken once daily in 21-day cycles on an empty stomach (no food or liquid except water from 2 hours before to 1 hour after dosing). Treatment continues until disease progression, intolerable toxicity or another discontinuation criterion is met. Treatment beyond RECIST-defined progression is allowed after discussion with the Medical Monitor and separate written consent. Tumors are assessed by RECIST 1.1 every 6 weeks through Week 25, every 12 weeks through Week 73, and every 6 months thereafter. A Safety Follow-up visit occurs 30 days (+/-7 days) after the last dose, followed by survival follow-up by phone every 12 weeks (+/-14 days).\n\nSafety oversight: Continuous Bayesian safety monitoring pauses enrollment if the posterior probability that the Grade 4 TEAE rate at a dose level is 20% or more exceeds 80%. Toxicities are graded by NCI CTCAE v6.0.\n\nApproximately 60 participants will be enrolled at about 9 sites in the United States.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "drug",
+  "treatment",
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "phase1",
+ "first_seen": "2026-12-29",
+ "history": [
+  {
+   "date": "2026-12-29",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT08013499",
+ "importance": 0.8,
+ "key_points_ko": [
+  "목표 인원은 약 60명이며 미국 내 약 9개 기관에서 진행됩니다.",
+  "계획된 1일 총 투여 용량은 120 mg에서 시작하여 240 mg, 400 mg, 600 mg, 800 mg 등으로 증량합니다.",
+  "연구의 주요 목적은 용량 제한 독성(dose-limiting toxicities)과 부작용을 평가하고 최대 용량을 추정하는 것입니다."
+ ],
+ "last_updated": "2026-12-29",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT08013499"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:PHASE1"
+ ],
+ "published_at": "2026-12-28",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Kayak Therapeutics Inc",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT08013499"
+ },
+ "summary_ko": "이 연구는 RAS 유전자 변이가 있는 진행성 고형암 성인 환자를 대상으로 경구용 실험 약물인 KT-300의 안전성과 내성을 평가하기 위한 최초의 인체 대상(first-in-human) 제1상 임상시험입니다. 췌장관선암(pancreatic ductal adenocarcinoma)을 포함한 비소세포폐암, 대장암 등의 환자들을 대상으로 하며, 부작용을 확인하고 최대 용량 및 제2상 권장 용량을 찾는 것을 목표로 합니다. 환자들은 공복 상태로 21일 주기에 맞춰 매일 경구로 KT-300을 복용하게 됩니다. 총 목표 인원은 약 60명이며 미국 내 약 9개 기관에서 진행됩니다.",
+ "summary_source": "llm",
+ "tags": [
+  "KT-300",
+  "TRIM7",
+  "E3 ubiquitin ligase",
+  "RAS mutation",
+  "KRAS",
+  "NRAS",
+  "HRAS",
+  "RTK-RAS pathway",
+  "first-in-human",
+  "dose escalation"
+ ],
+ "title": "A Study of KT-300 in Adults With Advanced Solid Tumors That Have a RAS Mutation",
+ "title_ko": "RAS 변이 진행성 고형암 환자를 대상으로 하는 KT-300의 제1상 임상시험",
+ "trial": {
+  "conditions": [
+   "Solid Tumor, Adult",
+   "Carcinoma, Non-Small-Cell Lung",
+   "Colorectal Neoplasms",
+   "Carcinoma, Pancreatic Ductal",
+   "Endometrial Neoplasms",
+   "Cholangiocarcinoma",
+   "Melanoma"
+  ],
+  "contacts": [
+   {
+    "email": "asaunders.c@kayaktherapeutics.com",
+    "name": "Andrew Saunders, CMO, MD",
+    "phone": "+19848494400"
+   }
+  ],
+  "eligibility_ko": "선정 기준:\n- 만 18세 이상 성인.\n- 국소 진행성 또는 전이성 RAS 변이 고형암(췌장관선암 포함)으로 병리학적 진단을 받은 환자.\n- 표준 치료 또는 승인된 치료를 모두 받았으며, 국소 진행성 또는 전이성 질환에 대해 최소 1가지 이상의 전신 항암 치료를 받은 환자.\n- ECOG 수행능력 점수가 0 또는 1인 환자.\n- RECIST 1.1 기준에 따른 측정 가능한 병변이 있는 환자.\n- 기대 여명이 12주를 초과하는 환자.\n\n제외 기준:\n- 1일 차 기준 28일 이내에 화학요법, 면역요법, 생물학적 제제, 분자표적치료제 등을 투여받은 환자.\n- 3개월 이내에 표적 병원에 방사선 치료를 받은 환자.\n- 1일 차 기준 28일 이내에 대수술을 받은 환자.\n- 탈모를 제외하고 이전 암 치료로 인한 독성이 정상 또는 1등급으로 회복되지 않은 환자.\n- 임상적으로 유의미하거나 조절되지 않는 심장 질환이 있는 환자.",
+  "eligibility_text": "Inclusion Criteria:\n\n1. Has given written informed consent in accordance with International Council for Harmonisation (ICH) Good Clinical Practice (GCP) guidelines and applicable local regulations.\n2. Is 18 years of age or older.\n3. Has pathologically documented, locally advanced or metastatic RAS-mutated solid tumor (NSCLC, CRC, PDAC, endometrial cancer, cholangiocarcinoma, or malignant melanoma), identified through DNA sequencing of an archival biopsy, ctDNA, or fresh biopsy performed locally or via a central laboratory.\n4. Has received all standard of care/approved therapy and at least 1 prior systemic treatment for locally advanced or metastatic disease (as appropriate), unless contraindicated or deemed unsuitable by the treating physician.\n5. Is able to take oral medications and willing to record daily dosing in a Sponsor-provided diary.\n6. Has an ECOG performance status of 0 or 1.\n7. Has measurable disease by RECIST 1.1.\n8. Has a life expectancy of more than 12 weeks.\n9. Has QTcF of 450 msec or less for men or 470 msec or less for women (average of Screening triplicate ECGs).\n10. Women of childbearing potential must have a negative serum pregnancy test at Screening, agree to use a highly effective method of contraception, and agree not to donate eggs during treatment and for 90 days after the last dose of KT-300.\n11. Men who are sexually active with a woman of childbearing potential must agree to use a highly effective method of contraception and not to donate sperm during treatment and for 90 days after the last dose of KT-300.\n\nExclusion Criteria:\n\n1. Has received chemotherapy, immunotherapy, biologic therapy, molecular targeted therapy, hormonal therapy (except adjuvant endocrine therapy for a history of breast or prostate cancer), or an investigational agent within 28 days of Day 1. Concurrent hormones for non-cancer conditions are allowed.\n2. Has received radiation therapy to a target lesion within 3 months, unless the lesion is progressing. Palliative radiation of isolated non-target lesions is allowed.\n3. Has had major surgery within 28 days of Day 1.\n4. Has unresolved toxicity from prior cancer therapy (not resolved to normal or Grade 1), except alopecia.\n5. Has a history of pneumonitis, interstitial lung disease, or organizing pneumonia that required systemic corticosteroids, or current evidence of pneumonitis/interstitial lung disease on Screening imaging.\n6. Has clinically significant or uncontrolled cardiac disease, including myocarditis; unstable angina within 6 months of Screening; myocardial infarction within 6 months of Day 1; uncontrolled hypertension; symptomatic congestive heart failure (NYHA Class III or IV); or clinically significant (symptomatic) cardiac arrhythmia.\n7. Has GI disease causing inability to take oral medication, malabsorption syndrome, need for intravenous alimentation, or uncontrolled inflammatory GI disease (for example, Crohn's disease, ulcerative colitis).\n8. Is breastfeeding.\n9. Has psychiatric illness or social circumstances that would limit compliance with study requirements and substantially increase the risk of adverse events, or compromised ability to give written informed consent.\n10. Has a known history of, or positive test for, human immunodeficiency virus.",
+  "enrollment": 60,
+  "has_results": false,
+  "interventions": [
+   "KT-300"
+  ],
+  "last_update_posted": "2026-12-28",
+  "location_countries": [
+   "United States"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [
+    "KRAS_mutant"
+   ],
+   "ecog_max": 1,
+   "key_exclusions_ko": [
+    "조절되지 않는 심장 질환",
+    "간질성 폐질환 또는 폐렴 병력",
+    "경구 약물 복용을 방해하는 위장관 질환",
+    "인체면역결핍바이러스(HIV) 감염 병력"
+   ],
+   "max_prior_lines": 1,
+   "measurable_required": true,
+   "min_prior_lines": 1,
+   "notes_ko": "이전 치료를 1가지 이상 받은 RAS 변이 진행성 췌장암 환자를 위한 시험입니다.",
+   "prior_excluded": [],
+   "prior_required": [],
+   "setting": [
+    "metastatic",
+    "locally_advanced"
+   ],
+   "source": "llm"
+  },
+  "max_age": null,
+  "min_age": "18 Years",
+  "n_locations": 7,
+  "nct_id": "NCT08013499",
+  "phase": "PHASE1",
+  "primary_completion_date": "2028-07-13",
+  "sex": "ALL",
+  "sponsor": "Kayak Therapeutics Inc",
+  "start_date": "2026-11-25",
+  "status": "RECRUITING",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

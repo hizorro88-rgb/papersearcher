@@ -1,0 +1,137 @@
+{
+ "abstract": "The purpose of this study is to evaluate the safety and efficacy of a novel RAS(ON) inhibitor compared to standard(s) of care (SOC) treatment.\n\nThis is a global, randomized, open-label, Phase 3 study designed to evaluate whether treatment with RMC-6236 will improve progression free survival (PFS) or overall survival (OS) compared to Investigator's choice of standard of care chemotherapy in patients with metastatic PDAC who were previously treated with one prior line of therapy with 5-fluorouracil (5-FU) based or gemcitabine-based regimen.\n\nPatients will be randomized in a 1:1 ratio to receive RMC-6236 (Arm A) or Investigator's choice of standard of care chemotherapy (Arm B).",
+ "authors": [],
+ "categories": [
+  "trial",
+  "drug",
+  "treatment"
+ ],
+ "entities": [
+  "daraxonrasib",
+  "nalirifox",
+  "gem-nabp"
+ ],
+ "evidence": "phase3",
+ "first_seen": "2026-12-29",
+ "history": [
+  {
+   "date": "2026-12-29",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT06625320",
+ "importance": 0.96,
+ "key_points_ko": [
+  "5-FU 또는 젬시타빈 기반의 1차 치료를 받은 전이성 췌관선암 환자 약 500명을 대상으로 진행하는 3상 임상시험입니다.",
+  "경구용 RAS(ON) 억제제인 다락소나십(RMC-6236)과 기존 표준 항암요법(젬시타빈/납-파클리탁셀 또는 5-FU/이리노테칸/옥살리플라틴 등)의 무진행 생존기간(PFS) 및 전체 생존기간(OS)을 비교합니다.",
+  "이전에 직접적인 RAS 표적 치료제를 투여받은 이력이 있는 환자는 참여할 수 없습니다."
+ ],
+ "last_updated": "2026-12-29",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT06625320"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:PHASE3"
+ ],
+ "published_at": "2024-10-03",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Revolution Medicines, Inc.",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT06625320"
+ },
+ "summary_ko": "이 연구는 이전에 1차 전신 항암 치료를 받은 전이성 췌관선암 환자를 대상으로 진행되는 글로벌 3상 임상시험입니다. 새로운 RAS(ON) 억제제인 다락소나십(RMC-6236)의 효과와 안전성을 연구진이 선택한 표준 항암화학요법과 비교 평가합니다. 참여 환자는 1:1 비율로 다락소나십 투여군 또는 표준 항암화학요법 투여군으로 무작위 배정됩니다. 주요 목표는 무진행 생존기간(PFS) 및 전체 생존기간(OS)의 개선 여부를 확인하는 것입니다.",
+ "summary_source": "llm",
+ "tags": [
+  "Pancreatic Cancer",
+  "PDAC",
+  "Pancreatic Ductal Adenocarcinoma",
+  "RAS",
+  "KRAS",
+  "NRAS",
+  "HRAS",
+  "RAS Wild-Type",
+  "RAS Q61 Mutation",
+  "RAS G12 Mutation"
+ ],
+ "title": "Phase 3 Study of Daraxonrasib (RMC-6236) in Patients With Previously Treated Metastatic Pancreatic Ductal Adenocarcinoma (PDAC)",
+ "title_ko": "이전 치료를 받은 전이성 췌관선암 환자를 대상으로 한 다락소나십(RMC-6236) 3상 임상시험",
+ "trial": {
+  "conditions": [
+   "Pancreatic Cancer",
+   "PDAC",
+   "PDAC - Pancreatic Ductal Adenocarcinoma"
+  ],
+  "contacts": [],
+  "eligibility_ko": "선정 기준:\n* 만 18세 이상으로 연구 참여에 동의한 환자\n* ECOG 수행능력 점수 0점 또는 1점\n* 조직학적 또는 세포학적으로 확인된 전이성 췌관선암(PDAC)\n* RECIST 1.1 기준에 부합하는 측정 가능한 병변 보유\n* 5-FU 기반 또는 젬시타빈(gemcitabine) 기반 요법으로 1회의 이전 전신 치료를 받은 환자\n* 적절한 장기 기능(골수, 간, 신장, 혈액응고 기능)\n* RAS 변이 여부(변이형 또는 야생형)가 문서로 확인된 환자\n* 경구 약물 복용이 가능한 환자\n\n제외 기준:\n* 이전에 직접적인 RAS 표적 치료제(분해제 또는 억제제)를 투여받은 병력\n* 중추신경계(뇌) 전이 병력이 있거나 확인된 경우\n* 연구 약물의 복용 또는 흡수를 방해할 수 있는 질환\n* 무작위 배정 전 4주 이내에 주요 수술을 받은 경우",
+  "eligibility_text": "Inclusion Criteria:\n\n* At least 18 years old and has provided informed consent.\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1.\n* Histologically or cytologically confirmed PDAC with metastatic disease.\n* Measurable disease per RECIST 1.1.\n* Adequate organ function (bone marrow, liver, kidney, coagulation)\n* Documented RAS mutation status, either mutant or wild-type. RAS mutations defined as nonsynonymous mutations in KRAS, NRAS, or HRAS at codons 12, 13, or 61 (G12, G13, or Q61).\n* Able to take oral medications.\n\nExclusion Criteria:\n\n* Prior therapy with direct RAS-targeted therapy (eg. degraders and/or inhibitors).\n* History of or known central nervous system metastatic disease.\n* Any conditions that may affect the ability to take or absorb study treatment\n* Major surgery within 4 weeks prior to randomization.\n* Patient is unable or unwilling to comply with protocol-required study visits or procedures",
+  "enrollment": 500,
+  "has_results": false,
+  "interventions": [
+   "RMC-6236",
+   "Gemcitabine",
+   "nab-paclitaxel",
+   "Irinotecan",
+   "Liposomal irinotecan",
+   "5-fluorouracil",
+   "leucovorin",
+   "Oxaliplatin"
+  ],
+  "last_update_posted": "2026-12-28",
+  "location_countries": [
+   "France",
+   "Germany",
+   "Italy",
+   "Japan",
+   "Puerto Rico",
+   "Spain",
+   "United States"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [],
+   "ecog_max": 1,
+   "key_exclusions_ko": [
+    "중추신경계(뇌) 전이 병력 또는 현존",
+    "이전 직접적 RAS 표적 치료제 투여 이력",
+    "임상 참여 4주 이내의 주요 수술 이력",
+    "경구 약물 흡수에 영향을 주는 질환"
+   ],
+   "max_prior_lines": 1,
+   "measurable_required": true,
+   "min_prior_lines": 1,
+   "notes_ko": "이전 1차 치료(5-FU 또는 젬시타빈 기반)를 받은 전이성 췌관선암 환자",
+   "prior_excluded": [
+    "KRAS_inhibitor"
+   ],
+   "prior_required": [],
+   "setting": [
+    "metastatic"
+   ],
+   "source": "llm"
+  },
+  "max_age": null,
+  "min_age": "18 Years",
+  "n_locations": 60,
+  "nct_id": "NCT06625320",
+  "phase": "PHASE3",
+  "primary_completion_date": "2026-06-15",
+  "sex": "ALL",
+  "sponsor": "Revolution Medicines, Inc.",
+  "start_date": "2024-10-16",
+  "status": "ACTIVE_NOT_RECRUITING",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

@@ -1,0 +1,63 @@
+{
+ "abstract": "Pancreatic composite neoplasms represent a rare clinicopathological entity. The present case report describes an infrequent, pancreatic mixed tumor, characterized macroscopically by a non-solid lesion exhibiting only cyst wall-like morphology. Histologically, the tumor comprised acinar cell carcinoma, neuroendocrine tumor and pancreatic ductal adenocarcinoma components. A 60-year-old female patient presented with a 2-day history of intractable abdominal distension, left upper quadrant discomfort and constipation. Upper abdominal MRI identified a pancreatic tail lesion, and the patient underwent a distal pancreatectomy with splenectomy. Although gross examination of the excised specimen revealed only cystic wall-like tissue devoid of solid nodularity, postoperative histopathological examination confirmed a pancreatic acinar-neuroendocrine-ductal carcinoma. Postoperatively, only symptomatic and supportive treatment including antimicrobial, analgesic and antiemetic therapy was administered. No adjuvant chemotherapy or radiotherapy was performed, and close surveillance was arranged for the patient. The aim of the present case report is to raise awareness of this rare neoplasm and improve diagnostic accuracy.",
+ "authors": [
+  "Gao Y",
+  "Zhang YF",
+  "Zhao JW",
+  "Wang LX"
+ ],
+ "categories": [
+  "diagnosis",
+  "surgery",
+  "treatment"
+ ],
+ "entities": [
+  "distal-pancreatectomy"
+ ],
+ "evidence": "case",
+ "first_seen": "2026-12-29",
+ "history": [
+  {
+   "date": "2026-12-29",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43245597",
+ "importance": 0.59,
+ "key_points_ko": [
+  "60세 여성 환자가 췌장 꼬리 부위의 드문 복합 종양으로 진단되었습니다.",
+  "육안 검사에서는 고형 결절 없이 낭성 벽 형태만 관찰되었습니다.",
+  "병리학적 검사 결과 선방세포 암종(acinar cell carcinoma), 신경내분비 종양(neuroendocrine tumor), 췌장 도관 선암종(pancreatic ductal adenocarcinoma) 성분이 혼합된 것으로 확인되었습니다.",
+  "수술 후 항암화학요법이나 방사선 치료 없이 증상 완화 및 지지요법(supportive treatment)과 함께 경과 관찰을 시행했습니다."
+ ],
+ "last_updated": "2026-12-29",
+ "links": {
+  "doi": "10.3892/ol.2026.15995",
+  "nct": [],
+  "pmcid": "PMC13899914",
+  "pmid": "43245597"
+ },
+ "pub_types": [
+  "Case Reports",
+  "Journal Article"
+ ],
+ "published_at": "2026-12-11",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Oncol Lett",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43245597/"
+ },
+ "summary_ko": "본 증례 보고는 췌장의 드문 혼합 종양인 췌장 선방세포-신경내분비-도관 암종 환자의 사례를 다룹니다. 60세 여성 환자가 복부 팽만감과 좌상복부 불편감 등으로 내원하여 췌장 꼬리 부위 병변으로 원위부 췌장 절제술 및 비장 절제술을 받았습니다. 수술 후 조직병리학적 검사에서 선방세포 암종, 신경내분비 종양, 췌장 도관 선암종의 성분이 모두 확인되었습니다. 환자는 수술 후 보조 항암치료나 방사선 치료 없이 보존적 치료를 받으며 밀접한 추적 관찰을 진행했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Pancreatic acinar-neuroendocrine-ductal carcinoma: A case report and literature review",
+ "title_ko": "췌장 선방세포-신경내분비-도관 암종: 증례 보고 및 문헌 고찰",
+ "trial": null,
+ "type": "paper"
+}

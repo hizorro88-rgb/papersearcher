@@ -1,0 +1,64 @@
+{
+ "abstract": "INTRODUCTION: Monocytes are macrophage and dendritic cell precursors that circulate in blood until recruited to tissue to differentiate. Human monocytes exist along a transitionary spectrum of three subsets based on surface receptor expression: classical (CD14+ CD16-), intermediate (CD14+ CD16+), and nonclassical (CD14 -/low CD16+). It remains incompletely understood how blood monocyte subsets are altered in pancreatic ductal adenocarcinoma (PDAC) and after common PDAC treatment strategies, including chemotherapy and surgical resection. Further, it is unknown if such changes influence long-term survival.\nMETHODS: Blood samples were collected from 67 PDAC patients over three timepoints: at diagnosis (prior to neoadjuvant chemotherapy (NAT)), immediately prior to surgical resection (post-NAT), and at outpatient post-surgical follow-up. Blood from 20 patients with non-malignant pancreatic disorders was used for comparison. Blood was processed, immunostained for the three monocyte subsets, and analyzed by spectral flow cytometry. Monocyte subsets were FACS-sorted for bulk RNA sequencing to determine PDAC- and chemotherapy- induced transcriptional changes. The impact of chemotherapy on the abundance of monocyte-affecting cytokines and chemokines was quantified in matched pre/post NAT plasma.\nRESULTS: Intermediate monocytes were elevated in the blood of PDAC patients relative to those with non-malignant pancreatic disorders. This elevation correlated with decreased survival in patients. After NAT, intermediate monocytes were further elevated. Intermediate monocytes were enriched in pathways for proliferation and differentiation relative to classical monocytes regardless of disease or NAT status. However, there was differential expression of individual genes between intermediate monocytes from non-malignant, untreated PDAC, or NAT-treated PDAC samples, suggestive of a subtle disease- and treatment-induced transcriptional shift toward expression of genes associated with poor survival when expressed in PDAC tumors. Chemokine analysis of matched plasma pre/post NAT revealed a chemotherapy-driven increase in CCL2 and decrease in CCL5, both known to affect monocyte production and recruitment. Importantly, monocyte percentages shifted back toward homeostasis after tumor resection.\nDISCUSSION: Our exploratory study demonstrates an elevation in intermediate monocytes in PDAC, driven potentially by both the tumor and chemotherapy treatment, may be associated with poor survival. Future causal studies should further define a mechanism and validate the clinical measurement of intermediate monocytes as a prognostic marker in PDAC.",
+ "authors": [
+  "Stevens AM",
+  "Espinosa C",
+  "Ranson K",
+  "Hopen Q",
+  "Hoblitzell EH",
+  "Szomolay B",
+  "Ward P",
+  "Goodney HG"
+ ],
+ "categories": [
+  "basic",
+  "diagnosis",
+  "treatment",
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-29",
+ "history": [
+  {
+   "date": "2026-12-29",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43247953",
+ "importance": 0.72,
+ "key_points_ko": [
+  "중간형 단핵구는 비악성 췌장 질환 환자에 비해 췌장암 환자에서 증가되어 있었습니다.",
+  "중간형 단핵구의 상승은 환자의 생존율 감소와 상관관계를 보였습니다.",
+  "선행항암치료(NAT) 이후 중간형 단핵구가 추가로 증가하였으며, 종양 절제술 후에는 정상화되었습니다."
+ ],
+ "last_updated": "2026-12-29",
+ "links": {
+  "doi": "10.3389/fimmu.2026.1954004",
+  "nct": [],
+  "pmcid": "PMC13913017",
+  "pmid": "43247953"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-11",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Immunol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43247953/"
+ },
+ "summary_ko": "본 연구는 췌관선암(PDAC) 환자 67명을 대상으로 혈중 단핵구 하위 집군의 변화와 이것이 생존율에 미치는 영향을 조사했습니다. 연구 결과, 중간형 단핵구(intermediate monocytes)는 양성 췌장 질환 환자에 비해 췌장암 환자의 혈중에서 유의하게 상승했으며, 이러한 상승은 생존율 감소와 연관되었습니다. 또한 선행항암치료(neoadjuvant chemotherapy) 후에 중간형 단핵구는 더욱 증가하였으나, 종양 절제술 후에는 정상 수준으로 회복되는 경향을 보였습니다. 본 탐색적 연구는 중간형 단핵구의 상승이 예후 예측 마커로서 활용될 잠재력이 있음을 시사합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Intermediate monocytes are elevated in pancreatic cancer and have potential prognostic significance",
+ "title_ko": "중간형 단핵구는 췌장암에서 증가하며 잠재적인 예후적 의미를 가집니다",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,118 @@
+{
+ "abstract": "Robotic assisted surgery has been performed for more than two decades with good success and safety profile. However, there was only one dominating robotic surgical system available in the past which led to high cost for robotic surgery. Recently, a new robotic surgical system (Sentire Robotic Surgical System) was introduced by researchers of The Chinese University of Hong Kong (CUHK). This new robotic surgical system aims to achieve similar outcomes and standards of robotic surgery performed using the dominating system but with a significantly lower cost. The technologic innovation and development of this new robotic system is made by the Cornerstone Robotics Limited, which is based in Hong Kong. In a pilot clinical study conducted at Prince of Wales Hospital involving 55 patients, the Sentire Surgical System C1000 had demonstrated high success rate with minimal complications in patients who underwent robotic colorectal surgery. Recently, a new component of the system - the Patient Side Single Arm, is developed. It is an independent robotic arm designed for compatibility with the Sentire Surgical System, creating the hybrid surgical system known as the C5000. The new component may enhance port placement flexibility, minimize arm collisions with the patient or operating table, and optimize docking for seamless integration into the operating room. The Patient Side Single Arm was proven by a preclinical study using cadaveric models to be safe and effective. The investigators would therefore like to conduct a prospective clinical study to evaluate the efficacy and safety of Sentire Surgical System (C5000) in Urological, Hepato-Biliary \\& Pancreatic, and Lower Gastrointestinal Surgeries. The representative procedures include prostatectomy, radical/partial nephrectomy, right hemi-colectomy/extended right hemicolectomy, low anterior resection/anterior resection, hepatectomy, distal pancreatectomy, and cholecystectomy, etc.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "surgery",
+  "supportive",
+  "diagnosis"
+ ],
+ "entities": [
+  "distal-pancreatectomy"
+ ],
+ "evidence": "other",
+ "first_seen": "2026-12-29",
+ "history": [
+  {
+   "date": "2026-12-29",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT08012628",
+ "importance": 0.71,
+ "key_points_ko": [
+  "목표 인원은 총 60명입니다.",
+  "중재 방법은 Sentire Surgical System C5000을 사용한 로봇 수술입니다.",
+  "원정에 명시된 췌장 절제술(distal pancreatectomy) 등을 포함한 간담췌 수술이 대상에 포함됩니다."
+ ],
+ "last_updated": "2026-12-29",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT08012628"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:NA"
+ ],
+ "published_at": "2026-12-28",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Chinese University of Hong Kong",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT08012628"
+ },
+ "summary_ko": "본 임상시험은 비뇨기, 간담췌 및 하부 위장관 질환 환자를 대상으로 새로운 로봇 수술 시스템인 Sentire Surgical System (C5000)의 유효성과 안전성을 평가하기 위해 진행됩니다. 홍콩중문대학교(Chinese University of Hong Kong)에서 주관하며 총 60명의 환자를 목표로 합니다. 새로운 환자측 단일 팔(Patient Side Single Arm)이 포함된 하이브리드 수술 시스템 C5000을 이용한 로봇 수술을 시행합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "A Study of Sentire Surgical System (C5000) in Urological, Hepato-Biliary & Pancreatic, and Lower Gastrointestinal Surgeries",
+ "title_ko": "비뇨기, 간담췌, 하부 위장관 수술에서 Sentire Surgical System (C5000) 연구",
+ "trial": {
+  "conditions": [
+   "Prostate Cancer",
+   "Kidney Neoplasms",
+   "Colorectal Neoplasms",
+   "Hepatobiliary Neoplasms",
+   "Pancreatic Neoplasms",
+   "Gallbladder Diseases"
+  ],
+  "contacts": [
+   {
+    "email": "simonng@surgery.cuhk.edu.hk",
+    "name": "Simon SM Ng, MD",
+    "phone": "+852-35051495"
+   }
+  ],
+  "eligibility_ko": "선정 기준:\n* 연구자에 의해 비뇨기, 간담췌, 또는 하부 위장관 로봇 수술 대상자로 적합하다고 확인된 환자\n* 자발적으로 임상시험 참여에 동의하고 서면 동의서에 서명한 자\n* 임상시험 추적 관찰 및 관련 검사에 협조하고 완료할 의사가 있는 자\n\n제외 기준:\n* 응급 수술이 필요한 경우\n* 수술 전 영상 검사에서 종전의 원격 전이가 확인된 경우\n* 연구자가 부적합하다고 판단하는 수술력 또는 다른 악성종양 병력\n* 기복(pneumoperitoneum)이나 수술 중 체위를 견디지 못할 것으로 예상되는 상태",
+  "eligibility_text": "Inclusion Criteria:\n\n* Patients confirmed by the investigator as eligible for urological, hepato-biliary \\& pancreatic, or lower gastrointestinal robotic surgeries\n* The individual voluntarily agrees to participate in the clinical trial, and informed consent has been obtained and documented by the signature of the subject or his/her legally authorized representative\n* Willing to cooperate with and complete the trial follow-up and relevant examinations\n\nExclusion Criteria:\n\n* Requirement for emergency surgery (e.g., colorectal cancer complicated by perforation, hemorrhage, or obstruction)\n* Preoperative imaging suggests confirmed distant metastasis of the tumor\n* Surgical history or past history of other malignancies deemed by the investigator as unsuitable for enrolment\n* Conditions with anticipated intolerance to pneumoperitoneum, or inability to tolerate the required intraoperative positioning\n* Severe comorbidities (e.g., cardiac, pulmonary, hepatic, cerebral, or renal diseases), general debilitation, or other conditions resulting in intolerance to surgery\n* Presence of severe bleeding tendency or coagulopathy\n* Chronic use of anticoagulant or antiplatelet medications, or planned use of prophylactic anticoagulation (e.g. low molecular weight heparin). Low dose Aspirin (\\<= 100mg daily) is allowed\n* Active infectious diseases or other severe non-communicable infections, such as individuals testing positive for Human Immunodeficiency Virus (HIV) antibody, or those with positive Treponema pallidum results in the active phase\n* History of severe allergic predisposition, or suspected or confirmed alcohol, prescription drug, or illicit drug abuse\n* History of epilepsy, psychiatric disorders, or cognitive impairment judged by the investigator as unsuitable for participation\n* Pregnancy, lactation, or planning pregnancy during the investigation period\n* Participation in any other clinical trial (excluding non-interventional trials) within 3 months prior to signing the informed consent form (ICF), planning to undergo other major surgeries during the investigation period, or failure to recover from the side effects of previous surgeries\n* Any other circumstances considered by the investigators as inappropriate for participation in this clinical investigation",
+  "enrollment": 60,
+  "has_results": false,
+  "interventions": [
+   "Robotic surgery using the Sentire Surgical System C5000"
+  ],
+  "last_update_posted": "2026-12-28",
+  "location_countries": [
+   "China"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [],
+   "ecog_max": null,
+   "key_exclusions_ko": [
+    "응급 수술이 필요한 경우",
+    "원격 전이가 확인된 경우",
+    "임신, 수유 중이거나 임신 계획이 있는 경우",
+    "뇌전이, 정신 질환 또는 인지 장애",
+    "기타 연구자가 부적합하다고 판단하는 경우"
+   ],
+   "max_prior_lines": null,
+   "measurable_required": null,
+   "min_prior_lines": null,
+   "notes_ko": "로봇 수술(원위부 췌장 절제술 등 간담췌 수술 포함)이 가능한 비뇨기, 간담췌, 하부 위장관 질환 환자",
+   "prior_excluded": [],
+   "prior_required": [],
+   "setting": [],
+   "source": "llm"
+  },
+  "max_age": "80 Years",
+  "min_age": "18 Years",
+  "n_locations": 1,
+  "nct_id": "NCT08012628",
+  "phase": "NA",
+  "primary_completion_date": "2027-12",
+  "sex": "ALL",
+  "sponsor": "Chinese University of Hong Kong",
+  "start_date": "2026-12",
+  "status": "NOT_YET_RECRUITING",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

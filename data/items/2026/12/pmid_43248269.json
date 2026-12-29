@@ -1,0 +1,63 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) remains one of the most lethal solid tumors. Historically, targeted strategies produced limited survival gains in broadly enrolled populations, and treatment remained dominated by cytotoxic chemotherapy. Two developments have changed the terms of the discussion. Direct inhibition of RAS is now clinically validated, with the RAS(ON) multi-selective inhibitor daraxonrasib improving overall survival over chemotherapy in a randomized phase 3 trial in previously treated metastatic disease, and single-agent activity has been demonstrated for allele-specific inhibitors of KRAS G12C and KRAS G12D. At the same time, the modest and short-lived benefit seen with several earlier matched therapies has made clear that a molecular alteration alone does not define an actionable target. We propose, as an analytical framework rather than a set of validated criteria, that precision targeting in PDAC be judged against four analytical dimensions: a modality-specific biological requirement, physical accessibility, local exposure and sustained pharmacodynamic effect. Clonal evolution and cell-state plasticity act on all four throughout treatment and determine how long a benefit lasts. Applying this framework, we examine allele-specific and multi-selective RAS inhibitors, degraders of KRAS G12D, therapies directed at the small subset of KRAS wild-type tumors, synthetic lethality in homologous recombination-deficient disease, and newer modalities including antibody-drug conjugates, bispecific antibodies, targeted protein degradation, nanoparticle delivery and cell-based therapy. We treat the desmoplastic microenvironment and tumor metabolism as determinants of the accessibility and local exposure rather than as separate topics. Throughout, we distinguish regulatory status from the supporting evidence, including randomized phase 3 trials, early clinical and basket-trial studies, preclinical observations and mechanistic hypotheses, and we identify explicitly which resistance mechanisms derive from PDAC itself and which are inferred from other tumor types. We conclude by linking resistance mechanisms by drug class to measurable pharmacodynamic readouts and to the investigational combinations that each readout may help to prioritize.",
+ "authors": [
+  "Xiang H",
+  "Ren N",
+  "Li N",
+  "Zheng X",
+  "Zhang L"
+ ],
+ "categories": [
+  "treatment",
+  "drug",
+  "basic"
+ ],
+ "entities": [
+  "daraxonrasib"
+ ],
+ "evidence": "review",
+ "first_seen": "2026-12-29",
+ "history": [
+  {
+   "date": "2026-12-29",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43248269",
+ "importance": 0.66,
+ "key_points_ko": [
+  "RAS 직접 억제제가 임상적으로 검증되었으며, RAS(ON) 다중 선택적 억제제 daraxonrasib(다락소나십)은 이전에 치료받은 전이성 질환의 무작위 3상 임상시험에서 화학요법 대비 전체 생존기간을 개선했습니다.",
+  "분자적 유전적 변이만으로는 치료 가능한 표적을 정의하기에 충분하지 않으며, 물리적 접근성과 약물 노출 등 추가적인 4가지 분석적 차원이 중요합니다.",
+  "동일 종양 내 클론성 진화와 세포 상태 가소성이 치료 전체 과정에 작용하여 치료 반응의 지속 시간을 결정합니다."
+ ],
+ "last_updated": "2026-12-29",
+ "links": {
+  "doi": "10.3389/fphar.2026.2050434",
+  "nct": [],
+  "pmcid": "PMC13913385",
+  "pmid": "43248269"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-11",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Pharmacol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43248269/"
+ },
+ "summary_ko": "이 논문은 췌장관선암(PDAC)에서 정밀 표적 치료의 성공 조건을 분석하기 위한 4가지 차원의 틀을 제시합니다. 모달리티별 생물학적 요구사항, 물리적 접근성, 국소 노출, 지속적인 약력학적 효과를 중심 분석 차원으로 다룹니다. RAS(ON) 다중 선택적 억제제인 daraxonrasib(다락소나십)과 KRAS G12C 및 KRAS G12D 대립유전자 특이적 억제제의 임상적 발전과 한계를 논의합니다. 또한 항체-약물 복합체(ADC), 이중특이항체, 표적 단백질 분해제 등 새로운 치료 양식과 저항성 기전을 검토합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Precision targeting in pancreatic ductal adenocarcinoma: matching tumor dependency with target accessibility and drug exposure",
+ "title_ko": "췌장관선암에서의 정밀 표적 치료: 종양 의존성과 표적 접근성 및 약물 노출의 조화",
+ "trial": null,
+ "type": "paper"
+}

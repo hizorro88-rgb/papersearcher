@@ -11,10 +11,12 @@
   "Xia Q"
  ],
  "categories": [
+  "basic",
+  "drug",
   "treatment"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "preclinical",
  "first_seen": "2026-12-28",
  "history": [
   {
@@ -24,9 +26,13 @@
   }
  ],
  "id": "pmid:43242855",
- "importance": 0.7,
- "key_points_ko": [],
- "last_updated": "2026-12-28",
+ "importance": 0.64,
+ "key_points_ko": [
+  "ZEB1의 SUMO화는 췌장암 세포의 증식, 이동, 침윤을 억제하고 gemcitabine(젬시타빈) 감수성을 향상시켰습니다.",
+  "라이신 348(lysine 348) 부위가 ZEB1 불안정화를 유도하는 핵심 SUMO화 부위로 규명되었습니다.",
+  "PIAS2α는 ZEB1과 상호작용하여 SUMO화를 촉진하고, SENP2는 탈SUMO화를 매개하여 ZEB1 안정성을 조절합니다."
+ ],
+ "last_updated": "2026-12-29",
  "links": {
   "doi": "10.1016/j.canlet.2026.219066",
   "nct": [],
@@ -47,11 +53,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43242855/"
  },
- "summary_ko": "Pancreatic cancer is a highly aggressive malignancy with limited therapeutic options. ZEB1 is a key driver of pancreatic cancer progression and chemoresistance, yet its posttranslational regulation remains largely unknown.",
- "summary_source": "excerpt",
+ "summary_ko": "본 연구는 ZEB1 단백질의 SUMO화(SUMOylation)가 단백질 분해를 촉진하여 췌장암의 진행과 항암제 내성을 억제한다는 사실을 밝혔습니다. 연구진은 라이신 348(lysine 348) 부위가 ZEB1 불안정화를 유발하는 주된 SUMO화 부위임을 확인했습니다. 또한 PIAS2α와 SENP2가 각각 ZEB1의 SUMO화와 탈SUMO화를 조절하여 ZEB1의 안정성을 동적으로 제어함을 보였습니다. 기능적으로 ZEB1의 SUMO화 의존적 분해는 암세포의 증식, 이동, 침침윤을 억제하고 젬시타빈(gemcitabine) 감수성을 높였습니다.",
+ "summary_source": "llm",
  "tags": [],
- "title": "SUMOylation-dependent degradation of ZEB1 suppresses pancreatic cancer progression and chemoresistance",
- "title_ko": null,
+ "title": "SUMOylation-Dependent Degradation of ZEB1 Suppresses Pancreatic Cancer Progression and Chemoresistance",
+ "title_ko": "ZEB1의 SUMO화 의존적 분해는 췌장암 진행과 항암제 내성을 억제합니다",
  "trial": null,
  "type": "paper"
 }

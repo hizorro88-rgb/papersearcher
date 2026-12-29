@@ -16,12 +16,61 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 347건 · 최근 30일 122건
+전체 350건 · 최근 30일 120건
 
 월별 보기: [2026-12](supportive/2026-12.md) · [2026-11](supportive/2026-11.md) · [2026-10](supportive/2026-10.md)
 
 ## 최근 30일
 
+<a id="nct-nct03487016"></a>
+#### [전이성 췌관선암 환자를 대상으로 한 1차 치료 요법 비교 2상 임상시험](https://clinicaltrials.gov/study/NCT03487016)
+<small>First-line Therapy in Metastatic PDAC</small>
+
+`임상시험` `2상` `신약·치료제` `치료 전반` `지지요법·삶의질` · 2018-04-03 · ClinicalTrials.gov · Ludwig-Maximilians - University of Munich · 중요도 0.87
+
+**NCT03487016** · 2상 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT03487016.md)
+
+이 임상시험은 전이성 췌장암(췌관선암) 환자를 대상으로 나노리포좀 이리노테칸(nal-Iri) 기반의 NAPOLI 요법 및 NAPOLI와 mFOLFOX6 교대 요법(seq-NAPOLI-FOLFOX)을 기존 표준 치료인 젬시타빈(gemcitabine)+나브-파클리탁셀(nab-paclitaxel)과 비교 평가하는 무작위 배정 2상 시험입니다. 이전에 전이 상태에서 완화 목적의 전신 치료를 받지 않은 성인 환자를 대상으로 1차 치료로서의 유효성과 안전성을 평가했습니다. 궁극적으로 1차 치료 기간을 연장하고 2차 치료로의 전환율을 높일 수 있는 최적의 1차 치료 전략을 탐색하고자 진행되었습니다.
+
+- 전이성 췌장암 환자 274명을 대상으로 나노리포좀 이리노테칸 기반 요법과 젬시타빈+나브-파클리탁셀 병용 요법을 1차 치료 환경에서 비교 평가했습니다.
+- 기존 전이성 환경에서 완화 항암화학요법을 받지 않은 1차 치료 대상 환자들을 모집했습니다.
+- 초록 본문에는 해당 임상시험의 최종 유효성 및 생존기간 분석 결과 수치가 아직 명시되지 않았습니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT03487016) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT03487016)</small>
+
+---
+<a id="nct-nct08012628"></a>
+#### [비뇨기, 간담췌, 하부 위장관 수술에서 Sentire Surgical System (C5000) 연구](https://clinicaltrials.gov/study/NCT08012628)
+<small>A Study of Sentire Surgical System (C5000) in Urological, Hepato-Biliary &amp; Pancreatic, and Lower Gastrointestinal Surgeries</small>
+
+`임상시험` `기타` `수술` `지지요법·삶의질` `진단·조기발견` · 2026-12-28 · ClinicalTrials.gov · Chinese University of Hong Kong · 중요도 0.71
+
+**NCT08012628** · 해당 없음 · 모집 예정 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT08012628.md)
+
+본 임상시험은 비뇨기, 간담췌 및 하부 위장관 질환 환자를 대상으로 새로운 로봇 수술 시스템인 Sentire Surgical System (C5000)의 유효성과 안전성을 평가하기 위해 진행됩니다. 홍콩중문대학교(Chinese University of Hong Kong)에서 주관하며 총 60명의 환자를 목표로 합니다. 새로운 환자측 단일 팔(Patient Side Single Arm)이 포함된 하이브리드 수술 시스템 C5000을 이용한 로봇 수술을 시행합니다.
+
+- 목표 인원은 총 60명입니다.
+- 중재 방법은 Sentire Surgical System C5000을 사용한 로봇 수술입니다.
+- 원정에 명시된 췌장 절제술(distal pancreatectomy) 등을 포함한 간담췌 수술이 대상에 포함됩니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT08012628) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT08012628)</small>
+
+---
+<a id="pmid-43248819"></a>
+#### [글루카곤 유사 펩타이드-1(GLP-1) 수용체 작용제와 췌장암: 역학적 연관성 및 잠재적 생물학적 경로](https://pubmed.ncbi.nlm.nih.gov/43248819/)
+<small>Glucagon-Like Peptide-1 Receptor Agonists and Pancreatic Cancer: Epidemiological Associations and Potential Host-Mediated Pathways</small>
+
+`논문` `종설` `신약·치료제` `기초연구` `지지요법·삶의질` · 2026-11-26 · PubMed · Cureus · 중요도 0.59
+
+본 논설은 글루카곤 유사 펩타이드-1(GLP-1) 수용체 작용제 사용과 췌장암 발생 감소 연관성에 대한 연구 결과를 검토했습니다. 일부 관찰 연구에서 GLP-1 수용체 작용제 사용자의 췌장암 발생률이 낮게 관찰되었으나 무작위 대조 임상시험에서는 예방 효과가 입증되지 않았습니다. 역인과관계 및 추적관찰 편향 등 여러 요인이 인과관계 해석을 어렵게 만듭니다. 임상적·기전적 근거가 상충되므로 현재로서는 GLP-1 수용체 작용제를 췌장암 화학예방제 증거로 해석해서는 안 됩니다.
+
+- GLP-1 수용체 작용제 사용자에서 췌장암 발생 감소가 일관되게 관찰되지 않았으며, 무작위 대조 임상시험에서는 예방 효과가 입증되지 않았습니다.
+- 진단되지 않은 암으로 인한 당뇨병 및 치료 선택 편향이 관찰 연구의 해석을 왜곡했을 가능성이 있습니다.
+- 인간 췌관선암(PDAC) 세포 내 기능적 GLP-1 수용체의 발현 및 기전적 역할은 아직 불확실합니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43248819/) · [DOI](https://doi.org/10.7759/cureus.120300) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13914534/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43248819)</small>
+
+---
 <a id="doi-10.21203-rs.3.rs-12123379-v1"></a>
 #### [수술 불가능한 췌장암 환자에서 ERCP를 통한 자가팽창형 금속 스텐트 삽입 후 재발성 담도 폐쇄의 예측 인자로서의 근감소증: 다기관 연구](https://europepmc.org/article/PPR/PPR1402820)
 <small>Sarcopenia as a predictor of recurrent biliary obstruction after self-expandable metal stent placement by ERCP for unresectable pancreatic cancer: a multicenter study</small>
@@ -1848,82 +1897,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 세부적인 연구 결과 및 구체적인 수치는 초록에 명시되지 않았습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43104234/) · [DOI](https://doi.org/10.1245/s10434-026-20976-8) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43104234)</small>
-
----
-<a id="pmid-43097948"></a>
-#### [췌관선암 절제술 후 새로 발생한 지방간과 생존율 저하의 연관성](https://pubmed.ncbi.nlm.nih.gov/43097948/)
-<small>Postoperative De Novo Hepatic Steatosis Is Associated With Worse Survival After PDAC Resection</small>
-
-`논문` `관찰연구` `수술` `지지요법·삶의질` · 2026-11-26 · PubMed · J Surg Res · 중요도 0.77
-
-췌관선암(PDAC)의 근치적 절제 수술 후 새로 발생한 지방간이 환자 예후에 미치는 영향을 평가한 연구입니다. 수술 후 6개월 이상 생존한 366명의 환자를 분석한 결과, 36.1%(132명)에서 수술 후 3~6개월 내에 새로운 지방간이 발생했습니다. 분석 결과 수술 후 새로운 지방간 발생은 전체 생존기간(OS)과 무재발 생존기간(RFS) 단축과 유의한 연관성을 보였습니다.
-
-- 근치적 수술을 받은 췌장암 환자의 36.1%(132명)에서 수술 후 새로 지방간이 발생했습니다.
-- 지방간 발생군은 내부 코호트(위험비 1.79)와 외부 코호트(위험비 1.94) 모두에서 전체 생존기간이 유의하게 감소했습니다.
-- 수술 후 지방간이 발생한 환자는 무재발 생존기간도 유의하게 짧았습니다(통합 보정 위험비 1.68).
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43097948/) · [DOI](https://doi.org/10.1016/j.jss.2026.10.060) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43097948)</small>
-
----
-<a id="pmid-43101452"></a>
-#### [췌장관선암과 당뇨병의 접점에 있는 공유 miRNA 조절 네트워크](https://pubmed.ncbi.nlm.nih.gov/43101452/)
-<small>Shared miRNA regulatory network at the interface of pancreatic ductal adenocarcinoma and diabetes</small>
-
-`논문` `종설` `기초연구` `진단·조기발견` `지지요법·삶의질` · 2026-11-12 · PubMed · Front Oncol · 중요도 0.68
-
-췌장관선암(PDAC)과 제2형 당뇨병(T2DM)은 임상 연관성이 높지만 생물학적 기전은 명확히 밝혀지지 않았습니다. 본 종설 논문은 췌장 암화 과정과 대사 기능 장애를 연결하는 마이크로RNA(miRNA) 조절 네트워크를 탐구했습니다. β-세포 정체성, 인슐린/IGF 신호전달, PI3K/AKT 신호전달, 염증 리모델링 등 주요 경로에서 miRNA 이상 조절이 두 질환 모두에 영향을 미침을 확인했습니다. 이는 대사 장애와 췌장암을 연결하는 분자적 가교로서 공통 miRNA 네트워크의 중요성을 강조합니다.
-
-- 제2형 당뇨병(T2DM)은 췌장관선암(PDAC) 진단에 앞서 다수 발생하며, miRNA 이상 조절이 두 질환을 연결하는 기전으로 제시되었습니다.
-- β-세포 정체성, 인슐린/IGF 및 PI3K/AKT 신호전달, 염증 리모델링 등의 경로에서 공통적인 miRNA 수렴 증거가 확인되었습니다.
-- 연구 간 이질성과 바이오마커 치중 현상으로 인해 정확한 인과관계 및 발생 시점 입증에는 한계가 존재합니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43101452/) · [DOI](https://doi.org/10.3389/fonc.2026.1934820) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13809964/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43101452)</small>
-
----
-<a id="nct-nct07494994"></a>
-#### [SURGIMEDIA: 수술 동의서 작성 과정의 이해도 향상을 위한 멀티미디어 활용](https://clinicaltrials.gov/study/NCT07494994)
-<small>SURGIMEDIA: Utilization of Multimedia for Enhanced Surgical Consent</small>
-
-`임상시험` `기타` `지지요법·삶의질` `수술` · 2026-03-27 · ClinicalTrials.gov · UNC Lineberger Comprehensive Cancer Center · 중요도 0.64
-
-**NCT07494994** · 해당 없음 · 일시 중단 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07494994.md)
-
-이 연구는 췌장십이지장절제술(Whipple operation, 휘플 수술)을 앞둔 췌장암(Pancreas Cancer) 환자를 대상으로 합니다. 표준적인 수술 전 설명 외에 교육용 동영상(멀티미디어 비디오)을 활용하여 환자의 이해도, 편안함, 전반적인 만족도가 높아지는지 평가합니다. 연구의 목표는 수술 동의서 작성 과정을 표준화하고 의료 장벽의 영향을 완화하는 것입니다. 총 60명의 목표 인원으로 진행되며 현재 중단(SUSPENDED) 상태입니다.
-
-- 대상 질환은 췌장암(Pancreas Cancer)이며 표준 치료로 휘플 수술(pancreaticoduodenectomy)을 앞둔 환자 60명을 대상으로 합니다.
-- 중재 방법으로 표준적인 사전 동의서(Standard Informed Consent)와 멀티미디어 비디오 기반 사전 동의서(Multimedia Video - Based Informed Consent)를 비교 평가합니다.
-- 연구의 주요 목적은 수술 동의 과정에서 멀티미디어 비디오를 활용하여 환자 만족도를 높이고 이해도를 증진하는지 확인하는 것입니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07494994) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07494994)</small>
-
----
-<a id="pmid-43097938"></a>
-#### [영국 췌장암 환자의 임종 임박 시기 치료 실태 연구](https://pubmed.ncbi.nlm.nih.gov/43097938/)
-<small>Treatment Near the End of Life in Pancreatic Cancer in England</small>
-
-`논문` `관찰연구` `치료 전반` `지지요법·삶의질` · 2026-11-11 · PubMed · Clin Oncol (R Coll Radiol) · 중요도 0.64
-
-영국에서 2015년부터 2019년 사이에 사망한 췌장암 환자 10,835명의 데이터를 분석한 인구 기반 회고적 연구입니다. 전체 환자 중 사망 전 30일 이내에 화학요법(chemotherapy)을 받은 환자는 14%였으며, 방사선 치료를 받은 환자는 2%였습니다. 완화적 치료 목적으로 기록된 환자 8,222명 중에서는 17.4%가 사망 전 30일 이내에 전신 항암 치료를 받았습니다. 사망 임박 시기의 치료 개입은 응급실 방문 및 입원율 증가와 관련이 있었습니다.
-
-- 사망 전 30일 이내에 화학요법을 받은 환자는 14%, 방사선 치료를 받은 환자는 2%였습니다.
-- 완화 목적 치료 대상자 8,222명 중 17.4%가 사망 전 30일 이내에 전신 항암 치료를 받았습니다.
-- 사망 임박 시기의 항암 치료는 응급실 방문 위험(교차비 1.51) 및 입원 위험(교차비 2.32)을 높였습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43097938/) · [DOI](https://doi.org/10.1016/j.clon.2026.104366) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43097938)</small>
-
----
-<a id="pmid-43102748"></a>
-#### [일본 PMDA의 항암제 승인 및 사용상의 주의사항 개정 현황: 췌장암에 대한 liposomal irinotecan 등](https://pubmed.ncbi.nlm.nih.gov/43102748/)
-<small>PMDA regulatory update on approval and revision of the precautions for use of anticancer drugs in Japan; zongertinib for lung cancer, borofalan for meningioma, tucatinib for biliary tract cancer, talaporfin for cervical intraepithelial neoplasia, liposomal irinotecan for pancreatic cancer, and pirtobrutinib and blinatumomab for leukemia</small>
-
-`논문` `기타` `신약·치료제` `제약사·규제` `지지요법·삶의질` · 2026-11-27 · PubMed · Int J Clin Oncol · 중요도 0.60
-
-본 글은 일본 의약품의료기기종합기구(PMDA)의 최신 항암제 승인 및 사용상의 주의사항 개정 현황을 다룬 사설(Editorial)입니다. 췌장암 치료제인 liposomal irinotecan(리포소말 이리노테칸)을 포함해 여러 암종 치료제의 규제 업데이트 내용을 전달합니다. 구체적인 임상 수치나 세부 변경 사항은 제시된 원문에 명시되지 않았습니다.
-
-- 일본 PMDA의 항암제 승인 및 사용상의 주의사항 개정 현황을 다룬 사설입니다.
-- 췌장암 분야에서는 liposomal irinotecan(리포소말 이리노테칸) 관련 규제 정보가 포함되었습니다.
-- 구체적인 연구 수치나 상세 변경 내역은 초록에 명시되지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43102748/) · [DOI](https://doi.org/10.1007/s10147-026-03260-3) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43102748)</small>
 
 ---

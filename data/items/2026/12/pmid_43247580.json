@@ -1,0 +1,64 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) remains among the most lethal malignancies, with late diagnosis, rapid progression and resistance to systemic therapy. The interleukin-6/signal transducer and activator of transcription 3 (IL-6/STAT3) axis is a central hub in this setting, linking chronic inflammation, metabolic reprogramming, immune evasion, and microbiota-associated regulation. IL-6 produced by tumor cells, cancer-associated fibroblasts, and myeloid cells activates STAT3 to support tumor-cell survival, epithelial-mesenchymal transition, and the recruitment of immunosuppressive myeloid populations; STAT3 in turn drives glycolysis, cholesterol synthesis, and autophagic remodeling, while lipid accumulation and hypoxia feedback on NF-κB and JAK/STAT3 to close a metabolic-immune circuit that shapes the tumor microenvironment. Despite this centrality, agents directed at IL-6, the interleukin-6 receptor (IL-6R), Janus kinase (JAK), or STAT3 have not produced reproducible clinical benefit in largely unselected patients, and this review takes that discordance as its organizing question. We summarize the molecular basis of IL-6/STAT3 signaling in PDAC and its roles in metabolic-immune crosstalk, microbiota-associated regulation, and therapeutic resistance, distinguishing PDAC-specific evidence from extrapolated or emerging observations. We argue that the axis is better understood as a buffered node than as an isolated bottleneck, since its inhibition can be bypassed through cytokine redundancy and stromal plasticity, metabolic and myeloid feedback, and microbiota-associated heterogeneity. We then discuss emerging strategies targeting the axis, particularly in combination with immune checkpoint blockade, and outline a prospectively testable framework of mechanism-matched combinations.",
+ "authors": [
+  "Yang X",
+  "Zhang Y",
+  "Wang C",
+  "Fang X",
+  "Wu L",
+  "Hu J",
+  "Hu B",
+  "Chen D"
+ ],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-29",
+ "history": [
+  {
+   "date": "2026-12-29",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43247580",
+ "importance": 0.66,
+ "key_points_ko": [
+  "IL-6/STAT3 축은 췌관선암(PDAC)에서 종양 생존, 대사 재프로그래밍, 면역 회피를 매개합니다.",
+  "기존의 IL-6, IL-6R, JAK, STAT3 표적 치료제들은 환자 선별이 이루어지지 않은 임상에서 재현 가능한 임상적 이점을 보여주지 못했습니다.",
+  "이 신호전달 축은 사이토카인 중복성, 기질 가소성, 대사 및 골수세포 피드백 등으로 인해 단일 억제로는 우회될 수 있습니다.",
+  "저자들은 면역관문억제제(immune checkpoint blockade)와의 병용 등 기전에 기반한 새로운 병용 전략을 제시합니다."
+ ],
+ "last_updated": "2026-12-29",
+ "links": {
+  "doi": "10.3389/fimmu.2026.1973609",
+  "nct": [],
+  "pmcid": "PMC13912647",
+  "pmid": "43247580"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-11",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Immunol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43247580/"
+ },
+ "summary_ko": "이 논문은 췌관선암(PDAC)에서 인터루킨-6/신호전달 및 전사활성화제 3(IL-6/STAT3) 축의 역할을 다룬 리뷰 논문입니다. 이 신호전달 축은 만성 염증, 대사 재프로그래밍, 면역 회피, 마이크로바이옴 연관 조절을 연결하는 중심 역할을 합니다. 기존의 단일 표적 억제제가 임상적 이점을 보이지 못한 원인을 분석하고, 면역관문억제제와의 병용 등 새로운 치료 전략을 논의합니다. 초록에 구체적인 환자 수, 생존기간, 반응률 등의 수치는 명시되지 않았습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "The IL-6/STAT3 axis in pancreatic cancer: from metabolic-immune coupling and microbiota-associated regulation to combination therapy",
+ "title_ko": "췌장암의 IL-6/STAT3 축: 대사-면역 연계 및 마이크로바이옴 연관 조절부터 병용요법까지",
+ "trial": null,
+ "type": "paper"
+}

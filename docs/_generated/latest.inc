@@ -1,22 +1,22 @@
-<div class="ps-stats"><div class="ps-stat"><b>2,049</b><span>누적 수집<br><small>논문·소식 1,364 · 임상시험 685</small></span></div><div class="ps-stat"><b>+4</b><span>오늘 신규<br><small>갱신 1건</small></span></div><div class="ps-stat"><b>33</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
+<div class="ps-stats"><div class="ps-stat"><b>2,074</b><span>누적 수집<br><small>논문·소식 1,377 · 임상시험 697</small></span></div><div class="ps-stat"><b>+25</b><span>오늘 신규<br><small>갱신 17건</small></span></div><div class="ps-stat"><b>34</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
 
-최근 수집일: [2026-12-28](_generated/daily/2026/12/28.md)
+최근 수집일: [2026-12-29](_generated/daily/2026/12/29.md)
 
-<a id="nct-nct07491445"></a>
-#### [전이성 췌관선암 환자의 1차 치료로서 daraxonrasib 단독 및 daraxonrasib + GnP 병용요법에 대한 3상 연구](https://clinicaltrials.gov/study/NCT07491445)
-<small>Study of Daraxonrasib and Daraxonrasib + GnP as First-line Treatment in Patients With Metastatic Pancreatic Adenocarcinoma</small>
+<a id="nct-nct07409272"></a>
+#### [전이성 췌장암 환자에서 setidegrasib와 mFOLFIRINOX 또는 NALIRIFOX 병용 투여의 유효성과 안전성 평가 연구](https://clinicaltrials.gov/study/NCT07409272)
+<small>A Study to Evaluate the Effectiveness and Safety of Setidegrasib, Given With Either mFOLFIRINOX or NALIRIFOX Chemotherapies, in People With Pancreatic Cancer</small>
 
-`임상시험` `3상` `신약·치료제` `치료 전반` · 2026-03-24 · ClinicalTrials.gov · Revolution Medicines, Inc. · 중요도 1.00
+`임상시험` `3상` `신약·치료제` `치료 전반` `진단·조기발견` · 2026-02-13 · ClinicalTrials.gov · Astellas Pharma Global Development, Inc. · 중요도 1.00
 
-**NCT07491445** · 3상 · 모집 중 · 국내 6곳 · [참여 조건·기관 보기](_generated/trials/NCT07491445.md)
+**NCT07409272** · 3상 · 모집 중 · 국내 10곳 · [참여 조건·기관 보기](_generated/trials/NCT07409272.md)
 
-이 연구는 이전 치료 경험이 없는 전이성 췌장암(췌관선암) 환자를 대상으로 daraxonrasib(다락소나십) 단독요법 또는 젬시타빈/나브-팍리탁셀(GnP) 병용요법의 효과와 안전성을 기존 표준 치료법(GnP 단독)과 비교 평가하는 무작위 배정, 공개 3상 임상시험입니다. 환자들은 다락소나십 단독(Arm A), 다락소나십과 GnP 병용(Arm B), GnP 단독(Arm C)의 세 그룹 중 하나로 무작위 배정됩니다. 전 세계 900명의 환자를 대상으로 진행하며, 국내 6개 기관이 참여합니다.
+이 임상시험은 KRAS G12D 유전자 변이가 있는 전이성 췌장암(metastatic pancreatic cancer) 환자를 대상으로 setidegrasib와 표준 화학요법(mFOLFIRINOX 또는 NALIRIFOX)을 병용 투여했을 때의 효과와 안전성을 평가합니다. 환자들은 무작위로 배정되어 setidegrasib 또는 위약(placebo)을 화학요법과 함께 투여받게 됩니다. 주요 목적은 setidegrasib 병용군이 위약 병용군에 비해 질병 악화 없이 생존하는 기간이 더 긴지 확인하는 것입니다. 목표 인원은 350명이며 국내 10개 기관이 참여합니다.
 
-- 이전 전신 항암 치료 경험이 없는 전이성 췌장암 환자 900명을 대상으로 하는 글로벌 3상 임상시험입니다.
-- 새로운 RAS(ON) 억제제인 daraxonrasib(다락소나십) 단독 및 chemotherapy(항암화학요법) 병용의 효과를 표준치료와 비교합니다.
-- 국내 6개 의료기관에서 대상 환자를 모집 중입니다.
+- 목표 환자 수는 총 350명이며 국내 10개 기관에서 참여합니다.
+- 대상 환자는 KRAS G12D 유전자 변이가 있는 전이성 췌장암 성인 환자입니다.
+- 주요 평가지표는 setidegrasib와 화학요법 병용 투여 시 무진행 생존기간(PFS) 등입니다.
 
-<small>[원문](https://clinicaltrials.gov/study/NCT07491445) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07491445)</small>
+<small>[원문](https://clinicaltrials.gov/study/NCT07409272) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07409272)</small>
 
 ---
 <a id="nct-nct07565155"></a>

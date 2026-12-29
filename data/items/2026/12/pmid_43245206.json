@@ -1,0 +1,66 @@
+{
+ "abstract": "The significance of residual tumors within the superior mesenteric artery nerve plexus (PLsma) after neoadjuvant therapy (NAT) for borderline resectable pancreatic cancer with arterial abutment remains unclear. We retrospectively analyzed patients who underwent pancreatoduodenectomy with PLsma dissection after NAT for borderline resectable pancreatic cancer with superior mesenteric artery (SMA) abutment (2012-2021). Resected PLsma specimens were assessed histologically for residual tumor. Patients were classified as PLsma+ or PLsma-. Clinicopathological and survival data were compared. Among 41 patients, 19 were PLsma+. PLsma+ patients had higher pre-NAT carbohydrate antigen 19-9 (CA19-9; 125 vs 53 U/mL, P = .036) and more frequently showed a peri-SMA soft tissue pattern (mass-like soft tissue density) on post-NAT computed tomography (84% vs 18%, P < .001). Local recurrence was higher in PLsma+ patients (42% vs 9%, P = .026). No statistically significant differences were detected in overall recurrence, overall survival, or disease-free survival between the 2 groups. A risk score combining pre-NAT CA19-9 and post-NAT peri-SMA soft tissue pattern stratified PLsma tumor persistence (score 0, 11%; score 1, 63%; and score 2, 100%). Residual tumors within PLsma were common after NAT and associated with increased local recurrence. The exploratory risk score correlated with PLsma tumor persistence, although further validation in an independent cohort is needed.",
+ "authors": [
+  "Sakashita K",
+  "Otsuka S",
+  "Ohike N",
+  "Norose T",
+  "Kakuda Y",
+  "Aramaki T",
+  "Ashida R",
+  "Ohgi K"
+ ],
+ "categories": [
+  "surgery",
+  "treatment",
+  "diagnosis"
+ ],
+ "entities": [
+  "whipple"
+ ],
+ "evidence": "observational",
+ "first_seen": "2026-12-29",
+ "history": [
+  {
+   "date": "2026-12-29",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43245206",
+ "importance": 0.73,
+ "key_points_ko": [
+  "선행보조요법을 받은 41명의 환자 중 19명(46.3%)에서 상장간막동맥 신경총(PLsma) 잔류 종양이 관찰되었습니다.",
+  "PLsma 잔류 종양 양성 환자군은 음성 환자군에 비해 국소 재발률이 유의하게 높았습니다(42% 대 9%, P = .026).",
+  "전체 재발률, 전체 생존기간(OS), 무병 생존기간(DFS)에서는 두 그룹 간 통계적으로 유의한 차이가 관찰되지 않았습니다.",
+  "치료 전 CA19-9 수치와 치료 후 CT 영상 소견을 결합한 위험 점수가 PLsma 종양 잔류율과 상관관계를 보였습니다."
+ ],
+ "last_updated": "2026-12-29",
+ "links": {
+  "doi": "10.1097/MD.0000000000052101",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43245206"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-28",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Medicine (Baltimore)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43245206/"
+ },
+ "summary_ko": "상장간막동맥(SMA)에 접촉되어 있는 경계성 수술 가능 췌장암 환자 41명을 대상으로 선행보조요법(NAT) 후 절제 수술을 시행한 결과를 분석했습니다. 수술 표본 검사 결과 19명(46.3%)에서 상장간막동맥 신경총(PLsma) 잔류 종양 양성 소견이 확인되었습니다. PLsma 잔류 종양이 양성인 환자군은 음성 환자군에 비해 국소 재발률이 유의하게 높았습니다. 수술 전 당사슬항원 19-9(CA19-9) 수치와 영상 소견을 결합하여 PLsma 종양 잔류 위험성을 예측하는 위험 점수를 제시했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Clinicopathological significance of periarterial nerve plexus tumor persistence after neoadjuvant therapy for borderline resectable pancreatic cancer with superior mesenteric artery abutment: A retrospective cohort study",
+ "title_ko": "상장간막동맥 접촉이 있는 경계성 수술 가능 췌장암 환자에서 선행보조요법 후 동맥주위 신경총 잔류 종양의 임상병리적 의의: 후향적 코호트 연구",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,34 +1,6 @@
 {
  "runs": [
   {
-   "date": "2026-10-30",
-   "llm": {
-    "attempted": 53,
-    "cache_read_tokens": 0,
-    "errors": [
-     "nct:NCT06503146: ReadTimeout: The read operation timed out",
-     "nct:NCT07254091: ReadTimeout: The read operation timed out",
-     "nct:NCT05057715: ReadTimeout: The read operation timed out",
-     "nct:NCT06984562: ReadTimeout: The read operation timed out",
-     "pmid:42950464: ReadTimeout: The read operation timed out"
-    ],
-    "failed": 5,
-    "input_tokens": 105579,
-    "model": "gemini-3.5-flash-lite",
-    "models_used": {
-     "gemini-3.5-flash-lite": 29,
-     "gemini-3.6-flash": 11,
-     "gemini-3.8-flash": 8
-    },
-    "output_tokens": 34462,
-    "provider": "gemini",
-    "succeeded": 48
-   },
-   "new": 22,
-   "total": 921,
-   "updated": 1
-  },
-  {
    "date": "2026-10-31",
    "llm": {
     "attempted": 59,
@@ -1679,24 +1651,48 @@
    "new": 4,
    "total": 2049,
    "updated": 0
+  },
+  {
+   "date": "2026-12-29",
+   "llm": {
+    "attempted": 44,
+    "cache_read_tokens": 0,
+    "errors": [
+     "nct:NCT06465069: RuntimeError: gemini-3.5-flash-lite: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later / gemi"
+    ],
+    "failed": 1,
+    "input_tokens": 99482,
+    "model": "gemini-3.5-flash-lite",
+    "models_used": {
+     "gemini-3.5-flash-lite": 33,
+     "gemini-3.6-flash": 6,
+     "gemini-3.8-flash": 4
+    },
+    "output_tokens": 32184,
+    "provider": "gemini",
+    "succeeded": 43
+   },
+   "new": 25,
+   "total": 2074,
+   "updated": 6
   }
  ],
  "sources": {
   "clinicaltrials": {
-   "at": "2026-12-28T00:25:25+00:00",
-   "count": 0,
+   "at": "2026-12-29T03:18:59+00:00",
+   "count": 31,
    "error": null,
    "ok": true
   },
   "europepmc": {
-   "at": "2026-12-28T00:25:25+00:00",
-   "count": 2,
+   "at": "2026-12-29T03:19:00+00:00",
+   "count": 0,
    "error": null,
    "ok": true
   },
   "pubmed": {
-   "at": "2026-12-28T00:25:25+00:00",
-   "count": 13,
+   "at": "2026-12-29T03:18:59+00:00",
+   "count": 21,
    "error": null,
    "ok": true
   }

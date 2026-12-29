@@ -1,0 +1,56 @@
+{
+ "abstract": "BACKGROUND: The cellular sources and molecular correlates of NME2 expression in pancreatic ductal adenocarcinoma (PDAC) remain incompletely defined. We examined its cellular distribution, cross-cohort expression pattern and genomic and epigenomic associations.\nMETHODS: GSE212966 single-cell profiles were analyzed using a common workflow and summarized by tissue specimen. Bulk transcriptomic cohorts and patient-linked RNA, copy-number and DNA-methylation measurements from The Cancer Genome Atlas (TCGA-PAAD) were examined separately. Clinical Proteomic Tumor Analysis Consortium (CPTAC) pancreatic cancer data provided external RNA and copy-number comparisons. Cell-line measurements following shared-target shRNA treatment were summarized descriptively.\nRESULTS: NME2 RNA was higher in GSE71729 tumors than in normal pancreas (145 versus 46 samples; standardized effect 0.79, 95% CI 0.44-1.13) and in 21 matched CPTAC tumor-normal pairs (0.84, 95% CI 0.34-1.34). Copy number was positively associated with RNA in TCGA-PAAD (176 complete cases; standardized beta 0.26, 95% CI 0.02-0.51) and CPTAC (Spearman rho 0.42, 95% CI 0.26-0.56). The TCGA association persisted after purity and aneuploidy adjustment, although estimates were imprecise in the smaller chromosome-arm subset. Single-cell profiles detected NME2 across epithelial, stromal and immune compartments. Specimen-level summaries showed heterogeneous NME2 expression and variation in epithelial program scores. Two of 15 promoter-proximal CpGs retained inverse associations after false-discovery-rate correction, whereas aggregate methylation associations were less consistent. Shared-target shRNA treatment was accompanied by lower RNA signal, CCK-8 absorbance and wound closure.\nCONCLUSION: Elevated NME2 RNA and positive copy-number-RNA associations recur across PDAC cohorts. Single-cell localization and probe-specific methylation associations define the cellular and molecular context of this expression pattern.",
+ "authors": [
+  "Miao X",
+  "Song S",
+  "Xu C"
+ ],
+ "categories": [
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-29",
+ "history": [
+  {
+   "date": "2026-12-29",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43246075",
+ "importance": 0.59,
+ "key_points_ko": [
+  "NME2 RNA 발현량은 정상 췌장 조직에 비해 췌장암 조직에서 유의하게 높았습니다.",
+  "유전자 복제수(copy number) 증가가 NME2 RNA 발현 상승과 양의 상관관계를 보였습니다.",
+  "세포주 모델에서 shRNA 치료를 통한 NME2 억제 시 세포 증식 및 이동 능력이 감소했습니다."
+ ],
+ "last_updated": "2026-12-29",
+ "links": {
+  "doi": "10.3389/fgene.2026.1964135",
+  "nct": [],
+  "pmcid": "PMC13907848",
+  "pmid": "43246075"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-11",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Genet",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43246075/"
+ },
+ "summary_ko": "본 연구는 췌장관선암종(PDAC)에서 NME2 유전자의 세포별 발현 위치와 유전체적 특성을 분석했습니다. 다수의 환자 데이터베이스 분석 결과, NME2 RNA 발현은 정상 췌장 조직보다 췌장암 조직에서 유의하게 높았습니다. 단일 세포(single-cell) 분석 결과 NME2는 상피 세포, 간질 세포, 면역 세포 모두에서 관찰되었습니다. 세포주 실험에서 NME2를 억제(shRNA)했을 때 암세포의 증식과 이동 능력이 감소했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Single-cell and multi-omics analysis of NME2 expression in pancreatic ductal adenocarcinoma",
+ "title_ko": "췌장관선암종에서 NME2 발현의 단일 세포 및 다중 오믹스 분석",
+ "trial": null,
+ "type": "paper"
+}

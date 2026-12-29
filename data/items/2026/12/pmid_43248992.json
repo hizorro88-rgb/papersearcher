@@ -1,0 +1,62 @@
+{
+ "abstract": "BACKGROUND: Translating plasma extracellular vesicle (EV) profiling into routine clinical liquid biopsy (LB) applications for pancreatic ductal adenocarcinoma (PDAC) requires robust isolation workflows that are compatible with micro-input volume biofluid samples while ensuring the removal of matrix-derived contaminants. Conventional bulk characterization methods often fail to capture single-vesicle heterogeneity or to overcome epitope masking caused by co-isolated matrix proteins.\nMETHODS: Five commercially available EV isolation platforms (Exofaster-500, Apex MM, ExoQuick ULTRA, EXO-Prep, and SmartSEC Mini), based on distinct separation principles, were benchmarked using plasma from a patient with advanced PDAC. In accordance with MISEV2023 guidelines, EVs were characterized using an orthogonal analytical approach, by combining Nanoparticle Tracking Analysis, for assessing particle yield and size distribution, with high-resolution single-vesicle flow cytometry, for CD81 surface profiling.\nRESULTS: Total particle recovery varied substantially across isolation platforms, with polymer precipitation (ExoQuick ULTRA) yielding the highest EV concentration (1.7 × 1011 particles/mL). Bin-size analysis, focusing on the enrichment of small EVs (50-160 nm range), identified SmartSEC Mini fraction 1 as the fraction with the highest recovery. Interestingly, single-vesicle CD81 surface profiling revealed marked differences in labeling efficiency across isolation methods and fractions, highlighting substantial variability in the accessibility of EV surface epitopes.\nCONCLUSIONS: This study demonstrates that micro-volume SEC successfully combines low sample input requirements with improved EV purity and quality, by potentially reducing protein corona-associated epitope masking. Furthermore, our findings highlight the importance of orthogonal, single-vesicle characterization to overcome bulk analytical artifacts, and guide the selection of EV isolation workflows for precision liquid biopsy applications.",
+ "authors": [
+  "Menicacci B",
+  "Petroni G",
+  "Tonelli E",
+  "Parrini M",
+  "Bernini A",
+  "Bernardini G",
+  "Lavacchi D",
+  "Cantini G"
+ ],
+ "categories": [
+  "diagnosis",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-29",
+ "history": [
+  {
+   "date": "2026-12-29",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43248992",
+ "importance": 0.5,
+ "key_points_ko": [
+  "총 입자 회수율은 분리 플랫폼에 따라 크게 달랐으며, ExoQuick ULTRA가 가장 높은 EV 농도인 1.7 × 1011 particles/mL를 기록했습니다.",
+  "50~160 nm 범위의 소형 EV 농축 분석에서는 SmartSEC Mini 분획 1이 가장 높은 회수율을 보였습니다.",
+  "단일 소포 CD81 표면 프로파일링에서 분리 방법에 따른 라벨링 효율의 현저한 차이가 확인되었습니다."
+ ],
+ "last_updated": "2026-12-29",
+ "links": {
+  "doi": "10.1016/j.jlb.2026.100694",
+  "nct": [],
+  "pmcid": "PMC13914733",
+  "pmid": "43248992"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-27",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Liq Biopsy",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43248992/"
+ },
+ "summary_ko": "이 연구는 췌관선암(PDAC) 환자의 혈장 세포외소포체(EV) 분석을 위한 5가지 상용 분리 플랫폼을 비교 평가했습니다. 연구진은 나노입자 추적 분석법과 고해상도 단일 소포 유세포 분석을 결합하여 입자 수율과 표면 단백질(CD81) 발현을 측정했습니다. 폴리머 침전법인 ExoQuick ULTRA가 가장 높은 EV 농도를 보인 반면, SmartSEC Mini는 소형 EV의 회수율이 높았습니다. 단일 소포 표면 프로파일링 결과 분리 방법에 따라 표면 항원 접근성에 큰 차이가 나타났습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Bulk concentration and single-vesicle surface profiling strategies to overcome critical pitfalls in optimization of extracellular vesicle characterization in pancreatic ductal adenocarcinoma liquid biopsy",
+ "title_ko": "췌장암 액체생검에서 세포외소포체 특성 분석의 최적화를 위한 벌크 농도 및 단일 소포 표면 프로파일링 전략",
+ "trial": null,
+ "type": "paper"
+}

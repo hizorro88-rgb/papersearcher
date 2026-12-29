@@ -1,0 +1,141 @@
+{
+ "abstract": "This Phase 1, open-label study will evaluate two investigational radiopharmaceuticals in adults with selected advanced or metastatic solid tumors. SKL35502 is an imaging agent used with SPECT scans to identify tumors with neurotensin receptor 1 (NTSR1), a protein found on some cancer cells, and to assess where the agent travels in the body and the radiation dose delivered to tissues. Participants with sufficient SKL35502 tumor uptake may receive SKL35501, a treatment designed to deliver targeted alpha radiation to NTSR1-expressing tumor cells.\n\nPart A will evaluate the safety and imaging performance of SKL35502 and the safety, tolerability, pharmacokinetics, biodistribution, dosimetry, and biologically active dose range of SKL35501, as well as preliminary antitumor activity. Part B will further evaluate selected SKL35501 dose levels, including randomized low- and high-dose groups in participants with colorectal cancer, and will expand evaluation in selected tumor types. The study will also examine relationships among SKL35502 imaging, NTSR1 expression, SKL35501 tumor uptake, and treatment outcomes.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "drug",
+  "diagnosis",
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "phase1",
+ "first_seen": "2026-12-29",
+ "history": [
+  {
+   "date": "2026-12-29",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT07812805",
+ "importance": 0.89,
+ "key_points_ko": [
+  "NTSR1 단백질을 표적으로 하는 방사성 동위원소 진단제(SKL35502)와 치료제(SKL35501)를 연계한 1상 임상시험입니다.",
+  "최소 1차 이상의 이전 치료 후 진행한 췌장암 등 진행성/전이성 고형암 환자 약 100명을 대상으로 진행됩니다.",
+  "SKL35502 영상 검사에서 1개 이상의 측정 가능한 병변에 NTSR1 양성 섭취가 확인되어야 임상 치료에 참여할 수 있습니다."
+ ],
+ "last_updated": "2026-12-29",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT07812805"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:PHASE1"
+ ],
+ "published_at": "2026-09-10",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "SK Life Science, Inc.",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT07812805"
+ },
+ "summary_ko": "본 임상시험은 췌장암을 포함한 진행성 또는 전이성 고형암 환자를 대상으로 방사선의약품인 SKL35501 및 SKL35502의 안전성과 치료 효과를 평가하는 1상 연구입니다. SKL35502 SPECT 영상 검사를 통해 신경텐신 수용체 1(NTSR1) 발현을 확인한 후 치료 적합성을 평가합니다. NTSR1 양성으로 확인된 환자는 알파 방사선을 방출하여 암세포를 공격하는 SKL35501 치료제를 투여받습니다. 연구를 통해 용량 반응성, 안전성, 약동학 및 초기 항암 활성을 종합적으로 평가합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "SKL35501 With SKL35502 Imaging in Adults With NTSR1 Positive Advanced Solid Tumors",
+ "title_ko": "NTSR1 양성 진행성 고형암 환자를 대상으로 한 SKL35501 및 SKL35502 영상 진단·치료 1상 임상시험",
+ "trial": {
+  "conditions": [
+   "Selected Advanced Solid Tumors",
+   "Colorectal Cancer (CRC)",
+   "Pancreatic Ductal Adenocarcinoma (PDAC)",
+   "Biliary Tract Cancer (BTC)",
+   "Gastric Cancer (GC)",
+   "Esophageal Cancer (EC)",
+   "Head and Neck Squamous Cell Cancer (HNSCC)"
+  ],
+  "contacts": [
+   {
+    "email": "avilla@sklsi.com",
+    "name": "Ashley Villa",
+    "phone": "240-448-6111"
+   }
+  ],
+  "eligibility_ko": "선정 기준: • 만 18세 이상(한국은 만 19세 이상) • 조직학적 또는 세포학적으로 진단된 진행성/전이성 췌장암 등 고형암 환자 • 최소 1차 이상의 이전 치료 후 진행했거나 표준 치료가 없는 환자 • SKL35502 영상 검사에서 최소 1개 이상의 RECIST v1.1 측정 가능 병변에 NTSR1 섭취가 확인된 환자 • ECOG 수행능력 평가 0~2점 • 예상 수명이 12주 이상인 환자 제외 기준: • 수신증(hydronephrosis) 증거가 있는 환자 • 연구 등록 전 3년 이내에 진단된 다른 악성 종양 병력이 있는 환자(완치된 피부 기저세포암 등 제외) • 치료되지 않거나 증상이 있는 뇌전이 환자",
+  "eligibility_text": "Inclusion Criteria\n\nParticipants are eligible to be included in the study only if all the following criteria apply:\n\n1. Signed ICF.\n2. Participants should be ≥ 18 years (in the US) or ≥19 years (in South Korea) of age at the time of signing the ICF.\n3. Histologically and/or cytologically confirmed diagnosis of selected advanced or metastatic solid tumors (relapsed/refractory disease).\n4. Selected advanced solid tumors (PDAC, CRC, BTC, HNSCC, EC, and GC) with sufficient target (NTSR1) expression confirmed by SKL35502 imaging as defined in Inclusion Criterion 5, that have progressed following at least one prior line of therapy or for which no other standard therapy with proven clinical benefit is currently available or recommended based on the Investigator's individual risk-benefit assessment. Patients with MSI-H/dMMR CRC must have previously received and progressed on, been intolerant to, or been deemed ineligible for an FDA-approved immune checkpoint inhibitor, unless such therapy is contraindicated.\n5. Sufficient target (NTSR1) expression on SKL35502 imaging, defined as uptake above background in at least 1 RECIST v1.1 measurable lesion, with background activity defined in accordance with the Imaging Charter. For study eligibility, NTSR1 positivity will be determined locally at the site by the Investigator based on review by a qualified site nuclear medicine physician/radiologist, as applicable. SKL35502 images and required lesion documentation will also be submitted for central review for dosimetry, biodistribution, lesion alignment, image quality control, and consistency of image analyses across sites. Central review will not replace the site determination of eligibility except in equivocal cases requiring adjudication.\n6. Patients with secondary metastasis to the CNS are eligible if they have had all brain metastases resected or have received radiation therapy ending at least 4 weeks prior to C1D1 and they meet all of the following criteria:\n\n   1. Residual neurological symptoms ≤ Grade 1\n   2. No glucocorticoids requirement or patients may be receiving low doses of glucocorticoids (not exceeding a dose equivalent to prednisone 10 mg daily), provided the dose has been stable for at least 2 weeks prior to C1D1\n   3. Follow-up MRI or CT scan shows no progression of treated lesions and no new lesions.\n7. Measurable disease on imaging, as assessed by RECIST v1.1 and/or RANO-BM for brain metastases (Eisenhauer et al, 2009).\n8. ECOG performance status ≤ 2.\n9. Minimum life expectancy ≥ 12 weeks at enrollment as determined by investigator\n10. Willing to follow the contraception requirements as outlined:\n\n    1. For females:\n\n       WOCBP:\n       * Must have a negative serum pregnancy test performed within (≤) 14 days prior to dosing with SKL35502 (where demanded by local regulations; test may be required within 24 hrs. prior to dosing).\n       * Compliant with at least 2 highly effective contraceptive methods (e.g., oral contraceptives, IUD, condom with spermicide, etc.) throughout the study and for at least 8 months (i.e., corresponding to 5 half-lives + 6 months) following the last dose of SKL35501.\n       * Female patients must not be pregnant or lactating at study screening and during the course of the study and must not become pregnant for at least 8 months (i.e., corresponding to 5 half-lives + 6 months) following the last dose of SKL35501.\n       * Abstinence is not considered an adequate contraceptive method on its own.\n       * Women of non-childbearing potential:\n       * Must be surgically sterile (e.g., tubal occlusion, hysterectomy, bilateral salpingectomy) or postmenopausal (defined as no menstrual cycle for at least 12 consecutive months).\n    2. For males:\n\n       * Must be surgically sterile, or compliant with a contraceptive method (effective barrier contraception, such as a condom with spermicide) during the study and then for at least 5 months (i.e., corresponding to 5 half-lives + 3 months) after the last dose of SKL35501.\n       * Must agree not to donate sperm during the study until 90 days after the last dose of SKL35501.\n       * Male patients with female partner(s) of childbearing potential:\n       * Female partner must use a highly effective method of contraception (e.g., oral contraceptives, IUD, diaphragm, etc.) during the study and 5 months (i.e., corresponding to 5 half-lives + 3 months) following the male patient's last dose of SKL35501.\n       * Male patients with female partner(s) of non-childbearing potential (i.e., postmenopausal or surgically sterile for at least 6 months prior to Screening):\n       * No additional contraception method is required.\n11. Adequate hematologic and end-organ function, defined based on the following laboratory results obtained within (≤) 14 days prior to C1D1:\n\n    1. ANC ≥ 1.5 × 109/L (1500/μL), without G-CSF support. G-CSF may be administered until (\\>) 14 days prior to C1D1.\n    2. Platelet counts ≥ 100 × 109/L (100,000/μL) without receiving any thrombopoietin receptor agonists, other therapies for thrombocytopenia or platelet transfusion for ≥ 14 days prior to C1D1.\n    3. Hemoglobin ≥ 90 g/L (9 g/dL). Patients may be transfused or receive erythropoietic treatment to meet this criterion until (\\>) 14 days prior to C1D1.\n    4. AST and ALT ≤ 3 × ULN (≤ 5 × ULN for patients with documented liver metastases).\n    5. Total bilirubin ≤ 1.5 × ULN (≤ 3 × ULN for patients with Gilbert's syndrome).\n    6. eGFR ≥ 60 mL/min (multiply the estimate of GFR by individual's BSA (calculated using an appropriate formula) and divide by 1.73 m2).\n    7. Albumin \\> 28 g/L\n\nExclusion Criteria\n\nPatients are excluded from the study if any of the following criteria apply:\n\nMedical Conditions:\n\n1. Patients with evidence of hydronephrosis.\n2. History of solid tumor malignancy other than the diseases under study, diagnosed within (≤) the last 3 years of study enrollment, excluding adequately treated basal cell carcinoma of the skin, squamous cell carcinoma of the skin, or in situ cervical cancer, in situ breast cancer, in situ prostate cancer (patients must have shown no evidence of active disease for 2 years prior to enrollment).\n3. History of ascites or pleural effusion, unless successfully treated, asymptomatic, and not requiring treatment for \\> 2 months prior to C1D1.\n4. History of and/or current cardiovascular events or conditions:\n\n   1. History of myocardial infarction, unstable or severe angina, or arterial thrombotic event (such as CVA or TIA) within (≤) 12 months prior to C1D1\n   2. Current NYHA stage II-IV congestive heart failure\n   3. Unstable arrhythmia, or history or presence of a clinically significant (in the Investigator's opinion) ECG abnormality\n   4. Screening QT (QTc) interval (average of triplicate measurements; corrected for heart rate using Fridericia's formula) \\> 470 msec\n   5. Uncontrolled hypertension, defined as SBP \\> 150 mm Hg and/or DBP \\> 100 mm Hg at screening, despite optimal antihypertensive therapy.\n5. Positive tests at screening for the following:\n\n   1. HIV: HIV patients on established ART for at least 4 weeks and have a viral load less than 400 copies/mL and CD4+ T-cell counts ≥350 μL may be eligible.\n   2. HBsAg: Patients with positive HBV test and HBV DNA \\< 500 copies being treated with antivirals may participate.\n\n   i. HBcAb: Patients with a positive HBcAb test followed by a negative HBV DNA test at screening may be enrolled.\n\n   ii. HCV antibody test: Patients with a positive HCV antibody test followed by a negative HCV RNA test at screening may be enrolled.\n6. Active thrombophlebitis, thromboembolism, hypercoagulability states, bleeding:\n\n   1. Patients with a history of DVT may participate if successfully treated, completely resolved, and no treatment has been given for \\> 2 months.\n   2. Patients who suffered a thromboembolism \\> 6 months prior and who are stable on anticoagulation may participate.\n7. Uncontrolled diabetes.\n8. Chronic severe liver disease or liver cirrhosis.\n9. Any active or symptomatic persistent infection (bacterial, viral, or fungal) requiring systemic therapy within (≤) 14 days prior to C1D1.\n10. Any psychiatric illness or social situation that would limit compliance with study requirements.\n11. Any other significant co-morbidity, disease, metabolic dysfunction, physical examination, or clinical laboratory finding that contraindicates the use of an investigational drug, or may represent an unacceptable risk from treatment complications, or may affect adherence to the study procedures or the interpretation of the results.\n\n    Ineligible prior and ongoing treatment requirements:\n12. Treatment with previous cancer therapies (including investigational cancer treatment) ≤ 28 days or 5 half-lives prior to C1D1, or radiation therapy within (≤) 4 weeks prior to start of SKL35502 (palliative radiation or stereotactic radiosurgery within (≤) 7 days prior to start of SKL35502). Patients must have recovered from all acute radiotherapy-related toxicities.\n13. Prior radiopharmaceutical or radioligand therapy.\n14. Patients who are receiving treatment with medications known to prolong the QT/QTc interval.\n15. Live, attenuated vaccine within (≤) 28 days prior to C1D1, or anticipation of need for such a vaccine during the course of the study. COVID-19 vaccination is acceptable.\n16. Any other therapy that is prohibited during the study. Refer to Section 6.9.1.\n\n    Other Exclusion Criteria:\n17. Known hypersensitivity to SKL35502 or SKL35501 or any component(s) of SKL35502 or SKL35501.\n18. Contraindications to or inability to perform the imaging procedures required in this study.\n19. History of drug-induced anaphylactic or other severe hypersensitivity reactions.\n20. History of any of the following: drug-induced SCAR; including but not limited to SJS/TEN, or DRESS syndrome), or dose-limiting immune-mediated reactions.\n21. Current pregnancy and/or breast-feeding.",
+  "enrollment": 100,
+  "has_results": false,
+  "interventions": [
+   "SKL35501",
+   "SKL35502"
+  ],
+  "last_update_posted": "2026-12-28",
+  "location_countries": [
+   "South Korea",
+   "United States"
+  ],
+  "locations_kr": [
+   {
+    "city": "Seoul",
+    "country": "South Korea",
+    "facility": "Seoul National University Hospital",
+    "status": "RECRUITING"
+   },
+   {
+    "city": "Seoul",
+    "country": "South Korea",
+    "facility": "Asan Medical Center",
+    "status": "RECRUITING"
+   },
+   {
+    "city": "Seoul",
+    "country": "South Korea",
+    "facility": "The Catholic University of Korea, Seoul St. Mary's Hospital",
+    "status": "NOT_YET_RECRUITING"
+   }
+  ],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [
+    "other"
+   ],
+   "ecog_max": 2,
+   "key_exclusions_ko": [
+    "3년 이내 다른 암 병력",
+    "수신증(hydronephrosis) 소견",
+    "치료되지 않거나 증상이 있는 뇌전이"
+   ],
+   "max_prior_lines": 1,
+   "measurable_required": true,
+   "min_prior_lines": 1,
+   "notes_ko": "이전 전신 항암 치료 후 진행한 NTSR1 양성 진행성 또는 전이성 췌장암 환자",
+   "prior_excluded": [],
+   "prior_required": [],
+   "setting": [
+    "metastatic",
+    "locally_advanced"
+   ],
+   "source": "llm"
+  },
+  "max_age": null,
+  "min_age": "18 Years",
+  "n_locations": 5,
+  "nct_id": "NCT07812805",
+  "phase": "PHASE1",
+  "primary_completion_date": "2030-07",
+  "sex": "ALL",
+  "sponsor": "SK Life Science, Inc.",
+  "start_date": "2026-09-10",
+  "status": "RECRUITING",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

@@ -6,10 +6,11 @@
   "Sun Z"
  ],
  "categories": [
+  "drug",
   "basic"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "preclinical",
  "first_seen": "2026-12-28",
  "history": [
   {
@@ -19,8 +20,12 @@
   }
  ],
  "id": "pmid:43242985",
- "importance": 0.68,
- "key_points_ko": [],
+ "importance": 0.61,
+ "key_points_ko": [
+  "네트워크 약리학과 생존 분석을 통해 HIF-1α와 HK2가 핵심 예후 표적으로 확인되었습니다.",
+  "emodin과 3-BrPA 병용은 HIF-1α/HK2 경로를 통해 호기성 해당작용을 상승적으로 억제했습니다.",
+  "해당 병용요법은 유비퀴틴-프로테아좀 경로를 통해 HIF-1α 수치를 감소시켰습니다."
+ ],
  "last_updated": "2026-12-28",
  "links": {
   "doi": "10.1016/j.phymed.2026.159102",
@@ -42,11 +47,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43242985/"
  },
- "summary_ko": "BACKGROUND: The hypoxic tumour microenvironment of pancreatic cancer drives sustained hypoxia-inducible factor 1α (HIF-1α) activation, which transcriptionally upregulates the rate-limiting enzyme hexokinase 2 (HK2). 3-Bromopyruvic acid (3-BrPA) inactivates HK2, while emodin downregulates HIF-1α expression.",
- "summary_source": "excerpt",
+ "summary_ko": "본 연구는 저산소 췌장암 미세환경에서 emodin(에모딘)과 3-bromopyruvic acid(3-BrPA) 병용요법이 호기성 해당작용(aerobic glycolysis)을 억제하는 기전을 조사했습니다. 네트워크 약리학, 세포 실험, 그리고 생체 내(in vivo) 이종이식 모델을 활용하여 연구를 진행했습니다. 연구 결과, 두 약물의 병용은 HIF-1α/HK2 경로를 통해 세포외 및 생체 내에서 호기성 해당작용을 상승적으로 억제하는 것으로 나타났습니다. 이는 추가적인 전임상 연구가 필요한 유망한 치료 전략입니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "The combination of emodin and 3-bromopyruvic acid cooperatively suppresses aerobic glycolysis via the HIF-1α/HK2 signalling pathway in pancreatic cancer",
- "title_ko": null,
+ "title_ko": "에모딘과 3-브로모피루브산의 병용은 췌장암에서 HIF-1α/HK2 신호전달 경로를 통해 호기성 해당작용을 협력적으로 억제합니다",
  "trial": null,
  "type": "paper"
 }

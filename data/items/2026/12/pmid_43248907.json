@@ -1,0 +1,62 @@
+{
+ "abstract": "BACKGROUND AND AIMS: Assigning one-size-fits-all normal/abnormal tumor markers cutoffs does not account for interindividual variability, which limits their performance as early detection tests. We determined if individualized normal/abnormal cutoffs for CA19-9 and the related tumor marker DUPAN-2, derived from longitudinal within-person measurements, improve diagnostic performance for pancreatic cancer.\nMETHODS: Using a retrospective cohort study design, we analyzed longitudinal tumor marker measurements (Group I; 5+ timepoints; Group II; 3 or 4) from 311 patients undergoing pancreatic surveillance at Johns Hopkins Hospital. Diagnostic sensitivity and specificity of normal/abnormal cutoffs for patients that progressed to pancreatic cancer vs nonprogressors were determined from individual longitudinal mean tumor marker levels, reserving the latest measurement for diagnostic performance. Twice-the-tumor-marker-mean-rounded cutoffs were compared to parametric empirical Bayes models that incorporate population biomarker trends, conventional cutoffs, and tumor marker gene test-defined cutoffs.\nRESULTS: Within-individual longitudinal CA19-9 levels were stable (median individual coefficient of variation in Group I nonprogressors: 17.6% [interquartile range, 12.7%]; median measurement period 9.9 years). Individualized twice-the-mean-rounded cutoffs achieved 70.0% sensitivity, 99.0% specificity (standard deviation, 1.5%), comparable to parametric empirical Bayes model (sensitivity, 70.0%; specificity, 98.7% [standard deviation, 1.4%]), vs tumor marker gene test-stratified (sensitivity: 55.5%; specificity: 97.3%), and the clinical lab cutoff (sensitivity: 60.0%; specificity: 89.0%). Across all nonprogressor measurements (n = 1375) used to derive individualized cutoffs, CA19-9 specificity with uniform cutoffs (92.0%) improved to 99.9% with individualized cutoffs. DUPAN-2 also had low within-person variability (median coefficient of variation, 21.1% [interquartile range, 20.2%]) and provided complementary diagnostic information to CA19-9.\nCONCLUSION: Calculating longitudinal mean CA19-9 levels to create individualized cutoffs reduces false-positive results while preserving diagnostic sensitivity for early pancreatic cancer detection. This individualized approach to the management of tumor marker trends for pancreatic surveillance merits prospective validation.",
+ "authors": [
+  "Hayashi M",
+  "Blackford AL",
+  "Varadhan R",
+  "Ando Y",
+  "Abou Sleiman E",
+  "Fawaz N",
+  "Sinan H",
+  "Yoshida T"
+ ],
+ "categories": [
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-29",
+ "history": [
+  {
+   "date": "2026-12-29",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43248907",
+ "importance": 0.67,
+ "key_points_ko": [
+  "개인별 맞춤형 CA19-9 기준치(평균의 2배 반올림)는 70.0%의 민감도와 99.0%의 특이도를 보였습니다.",
+  "기존 임상 실험실의 일률적 기준치는 민감도 60.0%, 특이도 89.0%를 기록했습니다.",
+  "모든 비진행자 측정치에서 CA19-9의 특이도는 획일적 기준치 사용 시 92.0%였으나, 개별화된 기준치 적용 시 99.9%로 향상되었습니다.",
+  "DUPAN-2 역시 개인 내 변동성이 낮았으며(중앙값 21.1%), CA19-9에 보완적인 진단 정보를 제공했습니다."
+ ],
+ "last_updated": "2026-12-29",
+ "links": {
+  "doi": "10.1016/j.gastha.2026.101144",
+  "nct": [],
+  "pmcid": "PMC13914664",
+  "pmid": "43248907"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-20",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Gastro Hep Adv",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43248907/"
+ },
+ "summary_ko": "이 연구는 췌장암 감시 과정에서 CA19-9 및 DUPAN-2 같은 종양표지자의 개인별 장기 측정을 바탕으로 맞춤형 정상/비정상 기준치를 설정하여 진단 성능을 평가했습니다. 존스홉킨스 병원에서 췌장 감시를 받은 311명의 환자 데이터를 활용한 후향적 코호트 연구입니다. 연구 결과, 개인별 평균을 기반으로 한 맞춤형 기준치는 기존의 일률적 기준치에 비해 진단 특이도를 크게 향상시키면서도 민감도를 유지했습니다. 이를 통해 위양성(false-positive) 결과를 줄이고 췌장암 조기 진단의 정확도를 높일 수 있음을 확인했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Individualized Normal Tumor Marker Cutoffs Determined by Longitudinal Mean Levels for Pancreas Surveillance",
+ "title_ko": "췌장 감시를 위한 종단적 평균 수치 기반 개인별 정상 종양표지자 기준치",
+ "trial": null,
+ "type": "paper"
+}

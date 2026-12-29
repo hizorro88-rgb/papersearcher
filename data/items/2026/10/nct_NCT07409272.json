@@ -1,5 +1,5 @@
 {
- "abstract": "Pancreatic cancer is difficult to diagnose early. By the time people have been diagnosed, the cancer has usually spread to other parts of the body (metastatic). The standard treatment is chemotherapy, but other treatments are needed to improve outcomes in people with pancreatic cancer. The first treatment that people usually receive is chemotherapy. At the time this study started, some of the main standard chemotherapies for pancreatic cancer were mFOLFIRINOX or NALIRIFOX.\n\nGenes give your body instructions on how to make proteins. Proteins are needed to keep the body working properly. Many types of cancer are caused by changes in certain genes, making them faulty. Many people with pancreatic cancer have a faulty KRAS gene. One such change in the KRAS gene is called a G12D mutation. Researchers are looking for ways to stop the actions of abnormal proteins made from the KRAS G12D mutation.\n\nThis study is about setidegrasib given with chemotherapy in people with pancreatic cancer who have the KRAS G12D mutation. Before setidegrasib can become an approved treatment, clinical studies need to be completed to understand how it works and how safe it is.\n\nThe main aim is to learn if people who are given setidegrasib with chemotherapy live for longer than people who are given placebo with chemotherapy. Other aims are to learn if setidegrasib delays the cancer and symptoms returning, how the body processes setidegrasib, and its safety, when given with chemotherapy.\n\nPeople in this study will be adults with metastatic pancreatic cancer with the G12D mutation in their KRAS gene. Surgery or radiotherapy will not be an option to cure their cancer.\n\nPeople cannot take part if the cancer cells have spread to the thin tissue covering the brain and spinal cord (leptomeningeal disease), have symptoms of cancer in the brain or nervous system, or have recently had some other cancers that required treatment.\n\nIn this study, people are given either setidegrasib with mFOLFIRINOX or NALIRIFOX chemotherapy, or a placebo with mFOLFIRINOX or NALIRIFOX chemotherapy. Whether people receive setidegrasib or placebo is decided by chance. The study doctor decides which chemotherapy (mFOLFIRINOX or NALIRIFOX) people receive. People will only receive NALIRIFOX chemotherapy (with setidegrasib or placebo) after the safety of setidegrasib with NALIRIFOX chemotherapy has been confirmed in another ongoing setidegrasib study. All of the study treatments are given slowly through a tube into a vein (infusion). People will continue to receive study treatment until their cancer gets worse, they can't tolerate the study treatment, they start other cancer treatment, they or the doctor decides the person should stop receiving study treatment, or sadly they pass away. There will be safety checks at each visit, and the doctors will continue to check for medical problems and people's wellbeing throughout the study.",
+ "abstract": "Pancreatic cancer is difficult to diagnose early. By the time people have been diagnosed, the cancer has usually spread to other parts of the body (metastatic). The standard treatment is chemotherapy, but other treatments are needed to improve outcomes in people with pancreatic cancer. The first treatment that people usually receive is chemotherapy. At the time this study started, some of the main standard chemotherapies for pancreatic cancer were mFOLFIRINOX or NALIRIFOX.\n\nGenes give your body instructions on how to make proteins. Proteins are needed to keep the body working properly. Many types of cancer are caused by changes in certain genes, making them faulty. Many people with pancreatic cancer have a faulty KRAS gene. One such change in the KRAS gene is called a G12D mutation. Researchers are looking for ways to stop the actions of abnormal proteins made from the KRAS G12D mutation.\n\nThis study is about setidegrasib given with chemotherapy in people with pancreatic cancer who have the KRAS G12D mutation. Before setidegrasib can become an approved treatment, clinical studies need to be completed to understand how it works and how safe it is.\n\nThe main aims are to learn if people who are given setidegrasib with chemotherapy live longer without their cancer getting worse than people who are given placebo with chemotherapy. The placebo looks like setidegrasib but without the active ingredient in it. Other aims are to learn how the body processes setidegrasib, and its safety, when given with chemotherapy.\n\nPeople in this study will be adults with metastatic pancreatic cancer with the G12D mutation in their KRAS gene. Surgery or radiotherapy will not be an option to cure their cancer. They will not have previously been treated for their metastatic pancreatic cancer.\n\nPeople cannot take part if the cancer cells have spread to the thin tissue covering the brain and spinal cord (leptomeningeal disease), have symptoms of cancer in the brain or nervous system, or have recently had some other cancers that required treatment.\n\nIn this study, people are given either setidegrasib with mFOLFIRINOX or NALIRIFOX chemotherapy, or a placebo with mFOLFIRINOX or NALIRIFOX chemotherapy. Whether people receive setidegrasib or placebo is decided by chance. The study doctor decides which chemotherapy (mFOLFIRINOX or NALIRIFOX) people receive. People will only receive NALIRIFOX chemotherapy (with setidegrasib or placebo) after the safety of setidegrasib with NALIRIFOX chemotherapy has been confirmed in another ongoing setidegrasib study. All of the study treatments are given slowly through a tube into a vein (infusion). People will continue to receive study treatment until their cancer gets worse, they can't tolerate the study treatment, they start other cancer treatment, they or the doctor decides the person should stop receiving study treatment, or sadly they pass away. There will be safety checks at each visit, and the doctors will continue to check for medical problems and people's wellbeing throughout the study. After people stop receiving the study treatment, clinic staff will telephone people to check on their cancer.",
  "authors": [],
  "categories": [
   "trial",
@@ -18,16 +18,21 @@
    "date": "2026-10-06",
    "detail": null,
    "event": "created"
+  },
+  {
+   "date": "2026-12-29",
+   "detail": "참여 조건 변경",
+   "event": "eligibility_changed"
   }
  ],
  "id": "nct:NCT07409272",
  "importance": 1.0,
  "key_points_ko": [
-  "대상 질환: KRAS G12D 변이가 있는 전이성 췌장암 환자 614명",
-  "시험 치료: setidegrasib 또는 위약을 mFOLFIRINOX 또는 NALIRIFOX 화학요법과 병용 투여",
-  "주요 평가목표: 위약 병용 대비 생존기간 연장 및 암 진행 지연 효과 평가"
+  "목표 환자 수는 총 350명이며 국내 10개 기관에서 참여합니다.",
+  "대상 환자는 KRAS G12D 유전자 변이가 있는 전이성 췌장암 성인 환자입니다.",
+  "주요 평가지표는 setidegrasib와 화학요법 병용 투여 시 무진행 생존기간(PFS) 등입니다."
  ],
- "last_updated": "2026-11-06",
+ "last_updated": "2026-12-29",
  "links": {
   "doi": null,
   "nct": [
@@ -50,7 +55,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT07409272"
  },
- "summary_ko": "이 임상시험은 KRAS G12D 변이가 있는 전이성 췌장암(metastatic pancreatic cancer) 환자를 대상으로 세티데그라시브(setidegrasib)와 화학요법의 병행 치료 효과를 평가합니다. mFOLFIRINOX 또는 NALIRIFOX 화학요법과 함께 setidegrasib 또는 위약(placebo)을 투여하여 생존기간 연장 및 암 진행 지연 여부를 확인합니다. 연구의 주요 목표는 setidegrasib 병용 투여 시 위약 병용 대비 환자가 더 오래 생존하는지 확인하는 것입니다. 목표 참여 인원은 614명이며 국내 8곳의 기관이 참여합니다.",
+ "summary_ko": "이 임상시험은 KRAS G12D 유전자 변이가 있는 전이성 췌장암(metastatic pancreatic cancer) 환자를 대상으로 setidegrasib와 표준 화학요법(mFOLFIRINOX 또는 NALIRIFOX)을 병용 투여했을 때의 효과와 안전성을 평가합니다. 환자들은 무작위로 배정되어 setidegrasib 또는 위약(placebo)을 화학요법과 함께 투여받게 됩니다. 주요 목적은 setidegrasib 병용군이 위약 병용군에 비해 질병 악화 없이 생존하는 기간이 더 긴지 확인하는 것입니다. 목표 인원은 350명이며 국내 10개 기관이 참여합니다.",
  "summary_source": "llm",
  "tags": [
   "Pancreatic Cancer",
@@ -64,7 +69,7 @@
   "NALIRIFOX"
  ],
  "title": "A Study to Evaluate the Effectiveness and Safety of Setidegrasib, Given With Either mFOLFIRINOX or NALIRIFOX Chemotherapies, in People With Pancreatic Cancer",
- "title_ko": "전이성 췌장암 환자에서 mFOLFIRINOX 또는 NALIRIFOX 화학요법과 병용한 setidegrasib의 효과와 안전성을 평가하는 3상 임상시험",
+ "title_ko": "전이성 췌장암 환자에서 setidegrasib와 mFOLFIRINOX 또는 NALIRIFOX 병용 투여의 유효성과 안전성 평가 연구",
  "trial": {
   "conditions": [
    "Pancreatic Cancer",
@@ -78,9 +83,9 @@
     "phone": "800-888-7704"
    }
   ],
-  "eligibility_ko": "선정 기준:\n- 조직학적으로 확인된 전이성 췌관선암(PDAC)이며 국소 또는 중앙 검사를 통해 KRAS G12D 변이가 문서로 확인된 환자\n- 근치 목적의 수술적 절제나 방사선 치료가 불가능한 환자\n- 스크리닝 기간 동안 연구를 위한 베이스라인 종양 조직 검체 제공에 동의한 환자\n- 무작위 배정 전 7일 이내에 ECOG 수행능력(PS)이 0 또는 1인 환자\n- 무작위 배정 전 7일 이내에 적절한 장기 기능을 갖춘 환자\n- 현재 연구 중 다른 중재적 임상시험에 참여하지 않는 것에 동의한 환자\n\n제외 기준:\n- 신경내분비암, 선방세포 췌장암, 편평세포/선편평세포 특성이 있는 췌장암 환자\n- 지난 2년 이내에 치료가 필요한 다른 활성 악성 종양이 있었던 환자\n- 만성 염증성 장질환, 장폐색 및/또는 조절되지 않는 심한 설사가 있는 환자\n- 기능적 장애를 동반한 말초 감각신경병증이 있는 환자\n- 뇌척수막 질환, 뇌 또는 신경계의 암 증상이 있는 환자",
-  "eligibility_text": "Inclusion Criteria:\n\n* Participant has histologically confirmed metastatic pancreatic ductal adenocarcinoma (PDAC) with documented Kirsten rat sarcoma viral oncogene homolog (KRAS) G12D mutation based on local or central testing (confirmation of a participant's positive KRAS G12D mutation result must be available prior to randomization).\n* Participant has no option for surgical resection or radiotherapy with curative intent.\n* Participant consents to and provides a baseline tumor tissue specimen for the study during screening. The sample must meet the requirements described in the laboratory manual and the tumor sample guidance.\n* Participant has an Eastern Cooperative Oncology Group (ECOG) performance status (PS) of 0 or 1 within 7 days prior to randomization.\n* Participant has adequate organ function as indicated by the following laboratory values within 7 days prior to randomization (if a participant has received a recent blood transfusion, the latest laboratory tests must be obtained ≥ 14 days after any blood transfusion). The laboratory values prior to the initiation of the first dose of setidegrasib/placebo (or mFOLFIRINOX/NALIRIFOX, if chemotherapy is administered during the screening period) should be used to determine eligibility. Participants who receive mFOLFIRINOX/NALIRIFOX during the screening period must meet these criteria within 7 days prior to the start of on-treatment chemotherapy (i.e., C1D1).\n* Participant agrees not to participate in another interventional study while receiving study intervention in the present study (participant who is currently in the follow-up period of an interventional clinical trial is allowed).\n\nExclusion Criteria:\n\n* Participant has neuroendocrine, acinar pancreatic carcinoma or pancreatic cancer with squamous/adenosquamous features.\n* Participant has another prior malignancy active (i.e., requiring treatment, including hormonal therapies, or intervention) within the previous 2 years different from the primary malignancy for this study, except for local malignancies that have been apparently cured, such as basal or squamous cell skin cancer, superficial bladder cancer or carcinoma in situ of the cervix or breast, which are allowed.\n* Participant has chronic inflammatory bowel disease, bowel obstruction and/or severe uncontrolled diarrhea.\n* Participant has peripheral sensory neuropathy with functional impairment.\n* Participant has ascites and/or pleural effusion that require invasive interventions within 30 days prior to randomization or have an indwelling drainage catheter.\n* Participant has symptomatic pulmonary embolism or pulmonary embolism not being treated with anticoagulation.\n* Participant has a history of interstitial lung disease or pulmonary fibrosis.\n* Participant has uncontrolled seizure disorder or refractory to antiepileptics.\n* Participant has known homozygous uridine diphosphate glucuronosyltransferase 1A1 (UGT1A1) polymorphism.\n* Participant has had a myocardial infarction, unstable angina or coronary artery bypass surgery within 6 months prior to randomization or currently has an uncontrolled illness including but not limited to symptomatic congestive heart failure, clinically significant cardiac disease (e.g., cardiomyopathy, infiltrative cardiac disease, etc.), unstable angina pectoris, cardiac arrhythmia, obligate use of a cardiac pacemaker or long QT interval (QT) syndrome.\n* Participant has received any prior systemic therapy for their metastatic PDAC (except with up to 2 doses \\[i.e., 28 days; 1 cycle\\] of mFOLFIRINOX or NALIRIFOX during the screening period. If a participant received \\[neo\\]adjuvant chemotherapy, tumor recurrence or disease progression must have occurred ≥ 6 months after completing the last dose of the \\[neo\\]adjuvant therapy).\n* Participant has had prior treatment with a KRAS G12D-targeted agent.\n* Participant has a corrected QT interval by Fridericia (QTcF) (single electrocardiogram \\[ECG\\]) \\> 470 msec during the screening period.",
-  "enrollment": 614,
+  "eligibility_ko": "선정 기준:\n- 조직학적 또는 세포학적으로 확진된 전이성 췌관선암(PDAC) 환자\n- 국소 또는 중앙 검사를 통해 KRAS G12D 변이가 확인된 환자\n- 근치적 목적의 수술적 절제나 방사선 치료의 옵션이 없는 환자\n- 무작위 배정 전 7일 이내 동유럽협력종양학그룹(ECOG) 수행능력 상태가 0 또는 1인 환자\n- 고형암 치료 평가 기준(RECIST) v1.1에 따른 측정 가능한 병변이 1개 이상 있는 환자\n\n제외 기준:\n- 신경내분비종양, 선방세포 췌장암, 편평세포/선편평세포 특징이 있는 췌장암 환자\n- 뇌척수막 질환이 있거나 뇌 또는 신경계에 암 증상이 있는 환자\n- 과거 2년 이내에 활성화된 다른 악성 종양이 있는 환자\n- 펠리시토증, 간질성 폐질환 또는 폐섬유증 병력이 있는 환자\n- 이전에 전이성 췌관선암을 위해 전신 치료를 받은 적이 있는 환자 (단, 무작위 배정 전 45일 이내에 시작된 mFOLFIRINOX 또는 NALIRIFOX 최대 2회 투여는 예외)",
+  "eligibility_text": "Inclusion Criteria:\n\n* Participant has histologically or cytologically confirmed metastatic pancreatic ductal adenocarcinoma (PDAC), documented Kirsten rat sarcoma viral oncogene homolog (KRAS) G12D mutation based on local or central testing (a participant's positive KRAS G12D mutation status result by plasma circulating tumor DNA \\[ctDNA\\] from blood \\[local testing only\\] or tumor tissue \\[local or central testing\\] must be available prior to randomization).\n* Participant has no option for surgical resection or radiotherapy with curative intent.\n* Participant consents to and provides a baseline tumor tissue specimen and blood specimen for the study during screening. The samples must meet the requirements described in the laboratory manual and the tumor sample guidance.\n* Participant has an Eastern Cooperative Oncology Group (ECOG) performance status (PS) of 0 or 1 within 7 days prior to randomization.\n* Participant has adequate organ and marrow function (transfusion or growth factor support is permitted when mFOLFIRINOX/NALIRIFOX is given prior to cycle 1 day 1 \\[C1D1\\]) as indicated by the central laboratory values within 7 days prior to randomization (if a participant has received a recent blood transfusion, the latest laboratory tests must be obtained ≥ 14 days after any blood transfusion). The central laboratory values collected within 7 days prior to randomization should be used to determine eligibility.\n* Participant has ≥ 1 measurable lesion per Response Evaluation Criteria in Solid Tumors (RECIST) v1.1. Lesions situated in a previously irradiated area are considered measurable if progression has been demonstrated in such lesions. If a biopsy of a target lesion is performed, then that lesion cannot be a target lesion.\n* Participant agrees not to participate in another interventional study while receiving study intervention in the present study (participant who is currently in the follow-up period of an interventional clinical trial is allowed).\n\nExclusion Criteria:\n\n* Participant has neuroendocrine, acinar pancreatic carcinoma or pancreatic cancer with squamous/adenosquamous features.\n* Participant has another prior malignancy active within the previous 2 years different from the primary malignancy for this study, except for local malignancies that have been apparently cured, such as basal or squamous cell skin cancer, superficial bladder cancer or carcinoma in situ of the cervix or breast, which are allowed.\n* Participant has chronic inflammatory bowel disease, bowel obstruction and/or severe uncontrolled diarrhea.\n* Participant has peripheral sensory neuropathy with functional impairment.\n* Participant has ascites and/or pleural effusion that require invasive interventions within 30 days prior to randomization or have an indwelling drainage catheter.\n* Participant has symptomatic pulmonary embolism or pulmonary embolism not being treated with anticoagulation.\n* Participant has a history of interstitial lung disease or pulmonary fibrosis.\n* Participant has uncontrolled seizure disorder or refractory to antiepileptics.\n* Participant has homozygous uridine diphosphate glucuronosyltransferase 1A1 (UGT1A1) polymorphism (testing for UGT1A1 status must be performed using a validated method that is recommended by local health authorities).\n* Participant has had a myocardial infarction, unstable angina or coronary artery bypass surgery within 6 months prior to randomization or currently has an uncontrolled illness including but not limited to symptomatic congestive heart failure, clinically significant cardiac disease (e.g., cardiomyopathy, infiltrative cardiac disease, etc.), unstable angina pectoris, cardiac arrhythmia, obligate use of a cardiac pacemaker or long QT interval (QT) syndrome.\n* Participant has received any prior systemic therapy for their metastatic PDAC (except with up to 2 doses \\[i.e., 28 days; 1 cycle\\] of mFOLFIRINOX or NALIRIFOX, administered according to local prescribing information and institutional guidelines, provided that the first dose of mFOLFIRINOX or NALIRIFOX is administered within 45 days prior to C1D1. If a participant received \\[neo\\]adjuvant chemotherapy, tumor recurrence or disease progression must have occurred ≥ 6 months after completing the last dose of the \\[neo\\]adjuvant therapy).\n* Participant has had prior treatment with a pan-(K)RAS inhibitor or KRAS G12D-targeted agent.\n* Participant has a corrected QT interval by Fridericia (QTcF) (single electrocardiogram \\[ECG\\]) \\> 470 msec during the screening period.",
+  "enrollment": 350,
   "has_results": false,
   "interventions": [
    "Setidegrasib",
@@ -91,12 +96,13 @@
    "liposomal irinotecan",
    "Placebo"
   ],
-  "last_update_posted": "2026-11-03",
+  "last_update_posted": "2026-12-28",
   "location_countries": [
    "Brazil",
    "China",
    "France",
    "Germany",
+   "Italy",
    "Japan",
    "Poland",
    "South Korea",
@@ -110,6 +116,12 @@
     "city": "Cheongju-si",
     "country": "South Korea",
     "facility": "Site KR82004",
+    "status": "RECRUITING"
+   },
+   {
+    "city": "Gyeonggi-do",
+    "country": "South Korea",
+    "facility": "Site KR82003",
     "status": "RECRUITING"
    },
    {
@@ -139,6 +151,12 @@
    {
     "city": "Seoul",
     "country": "South Korea",
+    "facility": "Site KR82011",
+    "status": "RECRUITING"
+   },
+   {
+    "city": "Seoul",
+    "country": "South Korea",
     "facility": "Site KR82012",
     "status": "RECRUITING"
    },
@@ -162,16 +180,15 @@
    ],
    "ecog_max": 1,
    "key_exclusions_ko": [
-    "뇌척수막 질환 또는 뇌·신경계 전이 증상",
-    "지난 2년 이내 다른 암 치료 병력",
-    "조절되지 않는 심장 질환 또는 심근경색 병력",
-    "만성 염증성 장질환 또는 장폐색",
-    "간질성 폐질환 또는 폐섬유증 병력"
+    "뇌척수막 질환 또는 뇌·신경계 암 증상",
+    "과거 2년 이내 다른 악성 종양 병력",
+    "간질성 폐질환 또는 폐섬유증 병력",
+    "심근경색, 불안정성 협심증 등 심장 질환 병력"
    ],
    "max_prior_lines": 0,
-   "measurable_required": null,
+   "measurable_required": true,
    "min_prior_lines": 0,
-   "notes_ko": "이전 전신 치료를 받지 않은 KRAS G12D 변이 전이성 췌장암 환자 (스크리닝 기간 중 mFOLFIRINOX 또는 NALIRIFOX 최대 2회 투여는 허용)",
+   "notes_ko": "이전 전신 항암 치료를 받지 않은 KRAS G12D 변이 전이성 췌장암 환자",
    "prior_excluded": [
     "KRAS_inhibitor"
    ],
@@ -183,7 +200,7 @@
   },
   "max_age": null,
   "min_age": "18 Years",
-  "n_locations": 104,
+  "n_locations": 165,
   "nct_id": "NCT07409272",
   "phase": "PHASE3",
   "primary_completion_date": "2029-08-31",
