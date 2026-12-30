@@ -27,12 +27,11 @@
  "id": "nct:NCT06913218",
  "importance": 0.94,
  "key_points_ko": [
-  "대상 질환은 수술로 절제된 췌관선암(PDAC)입니다.",
-  "중재 방법은 mRNA 백신 AK154 단독, AK104/AK112 병용 및 순차적 mFOLFIRINOX 화학요법입니다.",
-  "목표 등록 환자 수는 60명입니다.",
-  "초록에 구체적인 치료 효과나 생존기간 수치는 명시되지 않았습니다."
+  "수술로 절제된 췌관선암 환자 60명을 대상으로 한 1상 임상시험입니다.",
+  "맞춤형 mRNA 백신 AK154 단독 또는 AK104/AK112 면역항암제 병용 후 mFOLFIRINOX를 순차 투여합니다.",
+  "수술 전후 항암치료나 방사선치료를 받지 않은 환자를 대상으로 안전성과 효과를 탐색합니다."
  ],
- "last_updated": "2026-12-29",
+ "last_updated": "2026-12-30",
  "links": {
   "doi": null,
   "nct": [
@@ -55,7 +54,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT06913218"
  },
- "summary_ko": "이 연구는 수술로 절제된 췌관선암(PDAC) 환자를 대상으로 신항원 개인맞춤형 mRNA 백신인 AK154 단독 투여, AK104 또는 AK112와의 병용 투여, 그리고 순차적인 mFOLFIRINOX 수술 후 보조치료(adjuvant therapy)의 안전성과 효능을 평가하기 위한 1상 임상시험입니다. 전향적, 공개, 단일기관, 탐색적 임상시험으로 진행되며 총 60명의 환자를 대상으로 합니다. 초록에 구체적인 생존기간이나 반응률 수치는 명시되지 않았습니다.",
+ "summary_ko": "이 연구는 수술로 완전 절제된 췌관선암(PDAC) 환자를 대상으로 하는 수술 후 보조요법 1상 임상시험입니다. 신항원 맞춤형 mRNA 백신인 AK154 단독 투여 또는 AK104/AK112 병용 투여 후 순차적으로 mFOLFIRINOX 항암화학요법을 진행합니다. 총 60명의 환자에서 치료의 안전성, 내약성, 효능 및 면역원성을 평가하는 것을 목적으로 합니다.",
  "summary_source": "llm",
  "tags": [
   "adjuvant",
@@ -63,7 +62,7 @@
   "mRNA"
  ],
  "title": "A Study of mRNA Vaccines AK154 Monotherapy or in Combination With AK104/AK112,and Sequential mFOLFIRINOX in Surgically Resected PDAC",
- "title_ko": "수술로 절제된 췌관선암(PDAC) 환자를 대상으로 한 신항원 개인맞춤형 mRNA 백신 AK154 단독 또는 병용 요법 및 순차적 mFOLFIRINOX 임상시험",
+ "title_ko": "수술로 절제된 췌관선암 환자에서 mRNA 백신 AK154 단독 또는 AK104/AK112 병용 및 이어서 mFOLFIRINOX를 투여하는 임상연구",
  "trial": {
   "conditions": [
    "Pancreas Cancer",
@@ -76,7 +75,7 @@
     "phone": "+86 (0760) 8987 3999"
    }
   ],
-  "eligibility_ko": "선정 기준:\n- 자발적으로 동의서에 서명하고 프로토콜 요구사항을 준수할 수 있는 환자\n- 영상학적으로 절제 가능한 원발성 췌장 종양이 있는 환자\n- 육안적 완전 절제(R0 및 R1)를 시행한 조직병리학적 또는 세포학적 확진된 절제된 췌관선암(PDAC) 환자\n- AJCC 제8판 기준 췌장암 수술적 병기: T 1-3, N0-2, M0\n- ECOG 수행능력 0 또는 1\n- 기대여명 6개월 이상\n\n제외 기준:\n- 다른 병리학적 유형의 존재\n- 다른 임상시험에 참여 중인 경우\n- 화학요법, 방사선 치료, 표적 치료, 면역요법 등 췌장암 치료를 받은 적이 있는 경우\n- 활동성 자가면역 질환이 있는 경우\n- 지난 3년 이내에 활동성 악성 종양이 있는 경우",
+  "eligibility_ko": "선정 기준: - 서면 동의서를 작성하고 연구 절차를 준수할 수 있는 환자 - 영상학적으로 절제 가능한 원발성 췌장암 환자 - 조직학적 또는 세포학적으로 완전 절제(R0 및 R1)가 확인된 췌관선암(PDAC) 환자 - 병기가 AJCC 8판 기준 T1-3, N0-2, M0에 해당하는 환자 - ECOG 수행능력 평가 점수가 0점 또는 1점인 환자 - 예상 수명이 6개월 이상이고 수술 합병증에서 회복된 환자 제외 기준: - 이전 췌장암 치료(항암화학요법, 방사선 치료, 표적치료, 면역치료 등)를 받은 환자 - 활동성 자가면역 질환 또는 간질성 폐질환 이력이 있는 환자 - 동종 장기 이식, 동종 조혈모세포 이식 또는 비장 절제술 이력이 있는 환자 - 조절되지 않거나 심각한 심혈관 질환 또는 간 질환 환자 - 최근 3년 이내에 다른 활동성 악성 종양이 있던 환자",
   "eligibility_text": "Inclusion Criteria:\n\n* Voluntarily signed the informed consent form and complied with protocols requirements\n* Patients with radiographically resectable primary pancreatic tumors\n* Histopathology or cytology confirmed resected PDAC with macroscopic complete resection (R0 and R1)\n* Pancreatic cancer surgical staging per AJCC 8th edition staging: T 1-3, N0-2, M0\n* ECOG 0 or 1\n* Life expectancy ≥ 6 months\n* Surgical complications have recovered,\n* Adequate organ function\n* Patients with fertility are willing to use an adequate method of contraception.\n\nExclusion Criteria:\n\n* The presence of other pathologic types\n* Participating in another clinical study\n* Have received treatment for pancreatic cancer, including chemotherapy, radiation therapy, targeted therapy, immunotherapy,etc\n* Plan to receive a live-attenuated vaccine within 28 days prior to initiation of study treatment or during the study treatment or within 90 days after the end of study treatment\n* Severe infection occurs within 4 weeks prior to the first dose\n* Requiring systemic therapy with glucocorticoids or other immunosuppressive drugs within 14 days prior to initial administration.\n* Acute pancreatitis or subclinical pancreatitis\n* Active autoimmune disease\n* Allergic to immunotherapies and related drugs\n* History of allogeneic organ transplantation or allogeneic hematopoietic stem cell transplantation.\n* Splenectomy history\n* Active tuberculosis\n* Known or highly suspected history of interstitial pneumonia.\n* Clinically significant liver disease\n* Uncontrolled or severe cardiovascular disease.\n* Severe bleeding tendency or history of coagulopathy\n* Active malignancy within the last 3 years\n* Active syphilis infection\n* Any other situations that are not suitable for inclusion in this study judged by investigator.",
   "enrollment": 60,
   "has_results": false,
@@ -96,15 +95,15 @@
    "biomarkers_required": [],
    "ecog_max": 1,
    "key_exclusions_ko": [
-    "다른 췌장암 치료 이력이 있는 경우",
-    "활동성 자가면역 질환이 있는 경우",
-    "최근 3년 이내 활동성 악성 종양 병력이 있는 경우",
-    "조절되지 않거나 심각한 심혈관 질환이 있는 경우"
+    "이전 췌장암 치료(항암화학요법, 방사선 치료, 면역치료 등)를 받은 적이 있는 경우",
+    "활동성 자가면역 질환 또는 간질성 폐질환 이력이 있는 경우",
+    "동종 장기 이식 또는 조혈모세포 이식 이력이 있는 경우",
+    "최근 3년 이내에 다른 활동성 암 치료 이력이 있는 경우"
    ],
    "max_prior_lines": 0,
-   "measurable_required": null,
+   "measurable_required": false,
    "min_prior_lines": 0,
-   "notes_ko": "이전 치료력이 없는 수술로 절제된 췌관선암 환자를 위한 임상시험입니다.",
+   "notes_ko": "수술로 암을 완전 절제한 후 이전에 항암치료를 받지 않은 췌관선암 환자를 위한 수술 후 보조 치료 1상 임상시험입니다.",
    "prior_excluded": [
     "gemcitabine",
     "FOLFIRINOX",

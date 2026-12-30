@@ -1,0 +1,164 @@
+{
+ "abstract": "The goal of this trial is to learn about the antibody GEN1042 when it is used alone and when it is used together with another antibody cancer drug, pembrolizumab (with or without chemotherapy), for treatment of participants with certain types of cancer.\n\nThis is an open-label, multicenter phase 1/2 study designed to assess the safety, pharmacokinetics, pharmacodynamics and anti-tumor activity of GEN1042 administered as a monotherapy or in combination in participants with metastatic or locally advanced solid tumors.\n\nParticipants will receive either GEN1042 alone, GEN1042 with pembrolizumab, or GEN1042 with pembrolizumab and chemotherapy. All participants will receive active drug; no one will receive placebo.\n\nThis trial has 2 parts. The purpose of the first part is to find out if GEN1042 is safe and to find out the best doses of GEN1042 to use. The purpose of the second part is to give GEN1042 to more participants to see how well the dose(s) of GEN1042 selected in the first part work against cancer with GEN1042 when given alone or in combination with pembrolizumab or in combination with pembrolizumab and chemotherapy.\n\nTrial details include:\n\n* The average trial duration will be about 2 years and 4 months.\n* The treatment duration will be up to 2 years (when GEN1042 is combined with pembrolizumab).\n* The visit frequency will be weekly at first and lessening over time until visits are only once every 3 weeks.\n\nA long-term extension phase (LTEP) has been added to allow continued access to trial treatment for up to 2 years from the individual participant's Cycle 1 Day 1 visit.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "drug",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "phase2",
+ "first_seen": "2026-12-30",
+ "history": [
+  {
+   "date": "2026-12-30",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT04083599",
+ "importance": 0.92,
+ "key_points_ko": [],
+ "last_updated": "2026-12-30",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT04083599"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:PHASE1/PHASE2"
+ ],
+ "published_at": "2019-09-10",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Genmab",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT04083599"
+ },
+ "summary_ko": "The goal of this trial is to learn about the antibody GEN1042 when it is used alone and when it is used together with another antibody cancer drug, pembrolizumab (with or without chemotherapy), for treatment of participants with certain types of cancer. This is an open-label, multicenter phase 1/2 study designed to assess the safety, pharmacokinetics, pharmacodynamics and anti-tumor activity of GEN1042 administered as a monotherapy or in combination in participants with metastatic or locally adv…",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "GEN1042 Safety Trial and Anti-tumor Activity in Participants With Malignant Solid Tumors",
+ "title_ko": null,
+ "trial": {
+  "conditions": [
+   "Malignant Solid Tumor",
+   "Non-Small Cell Lung Cancer (NSCLC)",
+   "Colorectal Cancer (CRC)",
+   "Melanoma",
+   "Head and Neck Squamous Cell Carcinoma (HNSCC)",
+   "Pancreatic Ductal Adenocarcinoma (PDAC)"
+  ],
+  "contacts": [],
+  "eligibility_ko": null,
+  "eligibility_text": "Key Inclusion Criteria:\n\nMonotherapy - Dose Escalation and Dose Expansion Parts\n\n* Participants with non-CNS solid tumors that is metastatic or unresectable and for whom there is no available standard therapy.\n* Participants with a confirmed diagnosis of relapsed or refractory, advanced and/or metastatic melanoma, NSCLC, or CRC and for whom there is no available standard therapy\n\nCombination Therapy - Dose Expansion Part\n\n* Participants with unresectable Stage III or Stage IV melanoma with no prior systemic anticancer therapy for unresectable or metastatic disease. Primary ocular or mucosal melanoma is excluded.\n* Participants with Stage IV metastatic or recurrent NSCLC with no prior systemic anticancer therapy, no actionable mutation.\n* Participants with recurrent or metastatic HNSCC with no prior systemic therapy administered in the recurrent or metastatic setting.\n* Participants with confirmed metastatic PDAC with no previous radiotherapy, surgery, chemotherapy, or investigational therapy for the treatment of metastatic disease.\n\nGeneral (all phases):\n\n* Must be age ≥ 18 years of age on the day of signing informed consent, or the legal age of consent in the jurisdiction in which the trial is taking place.\n* Measurable disease according to RECIST 1.1\n* Eastern Cooperative Oncology Group (ECOG) 0-1\n* Normal or adequate liver, renal, cardiac and bone marrow function\n\nKey Exclusion Criteria:\n\nMonotherapy - Dose Escalation and Dose Expansion Parts\n\n* Treatment with an anti-cancer agent (within 21 days or after at least 5 half-lives of the drug, whichever is shorter), prior to GEN1042 administration\n* Radiotherapy within 14 days prior to first GEN1042 administration\n* Toxicities from previous anti-cancer therapies that have not resolved\n\nCombination Therapy - Dose Expansion Part\n\n* Has received prior systemic cytotoxic chemotherapy, biological therapy, OR major surgery within 3 weeks or at least 5 half-lives of the drug (whichever is shorter) of the first dose of trial treatment.\n* Radiotherapy within 14 days of start of trial treatment or received lung radiation therapy of \\> 30 Gy within 6 months of the first dose of trial treatment.\n\nGeneral (all phases)\n\n* Participants has an active, known, or suspected autoimmune disease.\n* History of non-infectious pneumonitis that required steroids or currently has pneumonitis.\n* History of ≥ grade 3 allergic reactions to monoclonal antibody (mAb) therapy\n* Participants with a condition requiring systemic treatment with either corticosteroids (\\>10 mg daily prednisone equivalent) or other immunosuppressive medications within 14 days of first treatment.\n\nNOTE: Other protocol defined Inclusion/Exclusion criteria may apply.",
+  "enrollment": 350,
+  "has_results": true,
+  "interventions": [
+   "GEN1042",
+   "Pembrolizumab",
+   "Cisplatin",
+   "Carboplatin",
+   "5-FU",
+   "Gemcitabine",
+   "Nab paclitaxel",
+   "Pemetrexed",
+   "Paclitaxel"
+  ],
+  "last_update_posted": "2026-12-29",
+  "location_countries": [
+   "Denmark",
+   "France",
+   "Georgia",
+   "Germany",
+   "Israel",
+   "Italy",
+   "Moldova",
+   "South Korea",
+   "Spain",
+   "Taiwan",
+   "United Kingdom",
+   "United States"
+  ],
+  "locations_kr": [
+   {
+    "city": "Cheongju-si",
+    "country": "South Korea",
+    "facility": "Chungbuk National University Hospital",
+    "status": null
+   },
+   {
+    "city": "Jeonju",
+    "country": "South Korea",
+    "facility": "Jeonbuk National University Hospital",
+    "status": null
+   },
+   {
+    "city": "Namdong",
+    "country": "South Korea",
+    "facility": "Gachon University Gil Medical Center",
+    "status": null
+   },
+   {
+    "city": "Seoul",
+    "country": "South Korea",
+    "facility": "Korea University Guro Hospital",
+    "status": null
+   },
+   {
+    "city": "Seoul",
+    "country": "South Korea",
+    "facility": "Samsung Medical Center",
+    "status": null
+   },
+   {
+    "city": "Seoul",
+    "country": "South Korea",
+    "facility": "Severance Hospital, Yonsei University Health System",
+    "status": null
+   },
+   {
+    "city": "Yangsan",
+    "country": "South Korea",
+    "facility": "Pusan National University Yangsan Hospital",
+    "status": null
+   }
+  ],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [],
+   "ecog_max": 1,
+   "key_exclusions_ko": [],
+   "max_prior_lines": null,
+   "measurable_required": true,
+   "min_prior_lines": null,
+   "notes_ko": "",
+   "prior_excluded": [],
+   "prior_required": [],
+   "setting": [
+    "metastatic",
+    "locally_advanced"
+   ],
+   "source": "rules"
+  },
+  "max_age": null,
+  "min_age": "18 Years",
+  "n_locations": 76,
+  "nct_id": "NCT04083599",
+  "phase": "PHASE1/PHASE2",
+  "primary_completion_date": "2025-12-30",
+  "sex": "ALL",
+  "sponsor": "Genmab",
+  "start_date": "2019-09-17",
+  "status": "COMPLETED",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

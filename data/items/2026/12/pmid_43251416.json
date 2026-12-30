@@ -1,0 +1,66 @@
+{
+ "abstract": "BACKGROUND: Neoadjuvant therapy (NAT) has been established as a preferred strategy for resectable (R)/borderline resectable (BR) pancreatic ductal adenocarcinoma (PDAC). The randomized CASSANDRA phase III trial demonstrated PAXG superiority over mFOLFIRINOX for surgical outcomes and event-free survival (EFS). However, real-world data are lacking.\nMETHODS: This retrospective multicentric study included 100 patients with R/BR PDAC treated with neoadjuvant PAXG or mFOLFIRINOX. Primary endpoint was EFS; secondary endpoints included objective response rate (ORR), resection rate, post-treatment pathological stage and CA19.9 response.\nRESULTS: Median EFS was longer with PAXG (19.8 vs 11.4 months; p = 0.004) and this benefit was consistent across clinical stage I-II and III subgroups. PAXG achieved higher ORR (54.2% vs 30.8%, p = 0.018) and CA19.9 reduction (≥50%: 87.9% vs 61.0%, p = 0.005). Surgical resections were higher with PAXG (72.9% vs 53.8%, p = 0.044), with improved post-treatment stage < II (47.9% vs 17.3%, p = 0.001) and ypN0 rates (54.2% vs 23.1%, p = 0.002). High neutrophil-to-lymphocyte ratio and PAXG treatment were independently associated with EFS. Considering adverse events, PAXG was associated with higher hematological toxicity, while mFOLFIRINOX with gastrointestinal toxicity and neuropathy.\nCONCLUSIONS: In this retrospective real-world cohort, PAXG was associated with longer EFS and favorable clinical outcomes compared with mFOLFIRINOX, supporting its activity in routine clinical practice.",
+ "authors": [
+  "Giordano G",
+  "Villano G",
+  "Prete AA",
+  "Valgiusti M",
+  "Cocule MT",
+  "Agnetti V",
+  "Laera L",
+  "Masucci M"
+ ],
+ "categories": [
+  "drug",
+  "treatment",
+  "surgery"
+ ],
+ "entities": [
+  "folfirinox"
+ ],
+ "evidence": "observational",
+ "first_seen": "2026-12-30",
+ "history": [
+  {
+   "date": "2026-12-30",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43251416",
+ "importance": 0.73,
+ "key_points_ko": [
+  "중앙 무사건 생존기간(EFS)은 PAXG군 19.8개월 대 mFOLFIRINOX군 11.4개월로 PAXG가 유의하게 길었습니다(p=0.004).",
+  "객관적 반응률(54.2% 대 30.8%)과 수술 절제율(72.9% 대 53.8%) 모두 PAXG군에서 더 높았습니다.",
+  "PAXG군은 수술 후 림프절 음성(ypN0) 비율(54.2% 대 23.1%)과 CA19-9 50% 이상 감소율(87.9% 대 61.0%)에서도 유의한 우위를 보였습니다.",
+  "부작용으로 PAXG는 혈액학적 독성이, mFOLFIRINOX는 위장관 독성 및 신경병증 발생률이 더 높았습니다."
+ ],
+ "last_updated": "2026-12-30",
+ "links": {
+  "doi": "10.1016/j.dld.2026.11.043",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43251416"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-28",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Dig Liver Dis",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43251416/"
+ },
+ "summary_ko": "수술 가능(R) 및 경계성 절제 가능(BR) 췌관선암(PDAC) 환자 100명을 대상으로 선행요법인 PAXG와 mFOLFIRINOX의 치료 성적을 후향적으로 비교한 연구입니다. 중앙 무사건 생존기간(EFS)은 PAXG 치료군이 19.8개월로 mFOLFIRINOX 치료군의 11.4개월보다 유의하게 길었습니다(p=0.004). PAXG 치료군은 반응률, 수술 절제율, 림프절 전이가 없는 비율(ypN0) 등 여러 수술 및 종양학적 지표에서 더 우수한 결과를 보였습니다. 부작용 측면에서 PAXG는 혈액학적 독성이 더 높았던 반면, mFOLFIRINOX는 위장관 독성 및 신경병증이 더 흔했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Neoadjuvant PAXG versus mFOLFIRINOX in resectable and borderline resectable pancreatic ductal adenocarcinoma: a multicenter real-world comparative study",
+ "title_ko": "수술 가능 및 경계성 절제 가능 췌관선암 환자에서 선행화학요법 PAXG 대 mFOLFIRINOX 비교: 다기관 실제임상 비교 연구",
+ "trial": null,
+ "type": "paper"
+}

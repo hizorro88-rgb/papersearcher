@@ -3,32 +3,6 @@
   {
    "date": "2026-10-31",
    "llm": {
-    "attempted": 59,
-    "cache_read_tokens": 0,
-    "errors": [
-     "nct:NCT05093231: ReadTimeout: The read operation timed out",
-     "nct:NCT07591571: ReadTimeout: The read operation timed out",
-     "pmid:42956982: ReadTimeout: The read operation timed out"
-    ],
-    "failed": 3,
-    "input_tokens": 120600,
-    "model": "gemini-3.5-flash-lite",
-    "models_used": {
-     "gemini-3.5-flash-lite": 41,
-     "gemini-3.6-flash": 9,
-     "gemini-3.8-flash": 6
-    },
-    "output_tokens": 38787,
-    "provider": "gemini",
-    "succeeded": 56
-   },
-   "new": 28,
-   "total": 949,
-   "updated": 4
-  },
-  {
-   "date": "2026-10-31",
-   "llm": {
     "attempted": 42,
     "cache_read_tokens": 0,
     "errors": [
@@ -1675,24 +1649,51 @@
    "new": 25,
    "total": 2074,
    "updated": 6
+  },
+  {
+   "date": "2026-12-30",
+   "llm": {
+    "attempted": 46,
+    "cache_read_tokens": 1247,
+    "errors": [
+     "nct:NCT04083599: ReadTimeout: The read operation timed out",
+     "nct:NCT05846516: ReadTimeout: The read operation timed out",
+     "nct:NCT07259317: ReadTimeout: The read operation timed out"
+    ],
+    "failed": 3,
+    "input_tokens": 107833,
+    "model": "gemini-3.5-flash-lite",
+    "models_used": {
+     "gemini-3.5-flash-lite": 18,
+     "gemini-3.6-flash": 7,
+     "gemini-3.7-flash": 2,
+     "gemini-3.8-flash": 16
+    },
+    "output_tokens": 35604,
+    "provider": "gemini",
+    "succeeded": 43
+   },
+   "new": 12,
+   "total": 2086,
+   "updated": 1
   }
  ],
  "sources": {
   "clinicaltrials": {
-   "at": "2026-12-29T03:18:59+00:00",
-   "count": 31,
+   "at": "2026-12-30T01:44:21+00:00",
+   "count": 41,
    "error": null,
    "ok": true
   },
   "europepmc": {
-   "at": "2026-12-29T03:19:00+00:00",
+   "at": "2026-12-30T01:44:22+00:00",
    "count": 0,
    "error": null,
    "ok": true
   },
   "pubmed": {
-   "at": "2026-12-29T03:18:59+00:00",
-   "count": 21,
+   "at": "2026-12-30T01:44:20+00:00",
+   "count": 28,
    "error": null,
    "ok": true
   }

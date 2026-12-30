@@ -1,0 +1,64 @@
+{
+ "abstract": "BACKGROUND: Pancreatic cancer is highly metastatic, and neutrophil extracellular traps (NETs) contribute to disease progression. This study investigated the role and mechanism of enolase 2 (ENO2) in regulating NET formation and pancreatic cancer metastasis.\nMETHODS: Single-cell RNA sequencing, spatial transcriptomics, immunohistochemistry, and immunofluorescence were used to characterise ENO2 expression and neutrophil infiltration/NET formation. ENO2 was knocked out using CRISPR-Cas9 in pancreatic cancer cells, and its effects were evaluated by in vitro assays and orthotopic pancreatic tumour models. Glycolysis, macrophage migration inhibitory factor (MIF) secretion, and downstream signalling pathways were investigated through molecular analyses and rescue experiments.\nRESULTS: Eno2 deficiency reduced cancer-cell migration, NET formation, tumour growth, liver metastasis, and neutrophil infiltration. Mechanistically, Eno2 deficiency reduced the expression of WNT/c-Myc-HIF-1α and MIF. ChIP-qPCR further supported HIF-1α occupancy at the Mif promoter, which was reduced after Eno2 depletion. Together with the pharmacological inhibition and recombinant-MIF rescue experiments, these findings support an ENO2-associated WNT/c-Myc-HIF-1α/MIF regulatory axis that contributes to neutrophil recruitment and NET formation.\nCONCLUSIONS: ENO2 is associated with pancreatic cancer metastasis and may promote neutrophil recruitment and NET formation through a WNT/c-Myc-HIF-1α/MIF regulatory program. These findings identify ENO2 as a potential biomarker and therapeutic target, although the direct causal relationships within this pathway require further validation.",
+ "authors": [
+  "Chen X",
+  "Gao Z",
+  "Song Y",
+  "Feng Z",
+  "Han L",
+  "Ma Q",
+  "Wu Z",
+  "Wang Z"
+ ],
+ "categories": [
+  "basic",
+  "trial"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-30",
+ "history": [
+  {
+   "date": "2026-12-30",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43251713",
+ "importance": 0.56,
+ "key_points_ko": [
+  "ENO2 결핍은 췌장암 세포의 이동, 호중구 세포외 덫(NET) 형성, 종양 성장, 호중구 침윤 및 간 전이를 억제했습니다.",
+  "기전 분석 결과, ENO2 결핍은 WNT/c-Myc-HIF-1α 신호전달과 MIF 분비를 유의하게 감소시켰습니다.",
+  "HIF-1α는 Mif 촉진자 부위에 결합하며, 약리학적 억제 및 보충 실험을 통해 ENO2 관련 WNT/c-Myc-HIF-1α/MIF 조절 축이 확인되었습니다."
+ ],
+ "last_updated": "2026-12-30",
+ "links": {
+  "doi": "10.1002/ctm2.70915",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43251713"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2027-01-01",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Clin Transl Med",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43251713/"
+ },
+ "summary_ko": "본 연구는 에놀라아제 2(ENO2)가 호중구 세포외 덫(NET) 형성 및 췌장암 전이에 미치는 영향과 기전을 조사한 기초 연구입니다. 세포 및 췌장암 동물 모델에서 CRISPR-Cas9을 이용해 ENO2를 억제한 결과, 암세포 이동, 종양 성장, 간 전이 및 호중구 침윤이 감소했습니다. 기전적으로 ENO2 결핍은 WNT/c-Myc-HIF-1α 축과 대식세포 이동 억제 인자(MIF)의 분비를 감소시키는 것으로 나타났습니다. 연구진은 ENO2가 췌장암의 잠재적인 바이오마커이자 치료 표적이 될 수 있다고 결론지었습니다.",
+ "summary_source": "llm",
+ "tags": [
+  "신경내분비종양"
+ ],
+ "title": "ENO2 promotes pancreatic cancer metastasis through neutrophil recruitment and NET formation",
+ "title_ko": "ENO2가 호중구 유입과 호중구 세포외 덫 형성을 통해 췌장암 전이를 촉진함",
+ "trial": null,
+ "type": "paper"
+}

@@ -23,11 +23,11 @@
  "id": "nct:NCT06625320",
  "importance": 0.96,
  "key_points_ko": [
-  "5-FU 또는 젬시타빈 기반의 1차 치료를 받은 전이성 췌관선암 환자 약 500명을 대상으로 진행하는 3상 임상시험입니다.",
-  "경구용 RAS(ON) 억제제인 다락소나십(RMC-6236)과 기존 표준 항암요법(젬시타빈/납-파클리탁셀 또는 5-FU/이리노테칸/옥살리플라틴 등)의 무진행 생존기간(PFS) 및 전체 생존기간(OS)을 비교합니다.",
-  "이전에 직접적인 RAS 표적 치료제를 투여받은 이력이 있는 환자는 참여할 수 없습니다."
+  "1차 전신 항암 치료를 진행한 전이성 췌관선암 환자 500명을 대상으로 진행하는 3상 임상시험입니다.",
+  "신약 다락소나십(RMC-6236)과 기존 표준 화학요법의 치료 효과를 1:1 무작위 비교합니다.",
+  "주요 평가 지표는 무진행 생존기간(PFS) 및 전체 생존기간(OS) 개선 여부입니다."
  ],
- "last_updated": "2026-12-29",
+ "last_updated": "2026-12-30",
  "links": {
   "doi": null,
   "nct": [
@@ -50,7 +50,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT06625320"
  },
- "summary_ko": "이 연구는 이전에 1차 전신 항암 치료를 받은 전이성 췌관선암 환자를 대상으로 진행되는 글로벌 3상 임상시험입니다. 새로운 RAS(ON) 억제제인 다락소나십(RMC-6236)의 효과와 안전성을 연구진이 선택한 표준 항암화학요법과 비교 평가합니다. 참여 환자는 1:1 비율로 다락소나십 투여군 또는 표준 항암화학요법 투여군으로 무작위 배정됩니다. 주요 목표는 무진행 생존기간(PFS) 및 전체 생존기간(OS)의 개선 여부를 확인하는 것입니다.",
+ "summary_ko": "이 연구는 이전 치료를 받은 적이 있는 전이성 췌관선암(PDAC) 환자를 대상으로 새로운 RAS(ON) 억제제인 daraxonrasib(다락소나십, RMC-6236)의 효과와 안전성을 평가하는 3상 임상시험입니다. 5-fluorouracil(5-FU) 기반 또는 gemcitabine(젬시타빈) 기반 항암제로 1차 치료를 받은 환자들이 참여합니다. 환자들은 1:1 비율로 무작위 배정되어 다락소나십 또는 연구자가 선택한 표준 화학요법을 받게 됩니다. 무진행 생존기간(PFS)과 전체 생존기간(OS)의 개선 여부를 비교 검증하는 것이 목적입니다.",
  "summary_source": "llm",
  "tags": [
   "Pancreatic Cancer",
@@ -65,7 +65,7 @@
   "RAS G12 Mutation"
  ],
  "title": "Phase 3 Study of Daraxonrasib (RMC-6236) in Patients With Previously Treated Metastatic Pancreatic Ductal Adenocarcinoma (PDAC)",
- "title_ko": "이전 치료를 받은 전이성 췌관선암 환자를 대상으로 한 다락소나십(RMC-6236) 3상 임상시험",
+ "title_ko": "이전 치료를 받은 전이성 췌관선암(PDAC) 환자 대상 daraxonrasib(다락소나십, RMC-6236)의 3상 임상시험",
  "trial": {
   "conditions": [
    "Pancreatic Cancer",
@@ -73,7 +73,7 @@
    "PDAC - Pancreatic Ductal Adenocarcinoma"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n* 만 18세 이상으로 연구 참여에 동의한 환자\n* ECOG 수행능력 점수 0점 또는 1점\n* 조직학적 또는 세포학적으로 확인된 전이성 췌관선암(PDAC)\n* RECIST 1.1 기준에 부합하는 측정 가능한 병변 보유\n* 5-FU 기반 또는 젬시타빈(gemcitabine) 기반 요법으로 1회의 이전 전신 치료를 받은 환자\n* 적절한 장기 기능(골수, 간, 신장, 혈액응고 기능)\n* RAS 변이 여부(변이형 또는 야생형)가 문서로 확인된 환자\n* 경구 약물 복용이 가능한 환자\n\n제외 기준:\n* 이전에 직접적인 RAS 표적 치료제(분해제 또는 억제제)를 투여받은 병력\n* 중추신경계(뇌) 전이 병력이 있거나 확인된 경우\n* 연구 약물의 복용 또는 흡수를 방해할 수 있는 질환\n* 무작위 배정 전 4주 이내에 주요 수술을 받은 경우",
+  "eligibility_ko": "선정 기준:\n* 18세 이상이며 췌관선암(PDAC) 전이성 질환이 조직학적 또는 세포학적으로 확증된 환자\n* ECOG 수행능력 평가 점수 0점 또는 1점\n* RECIST 1.1 기준 측정 가능한 병변을 보유한 환자\n* 5-FU 기반 또는 젬시타빈 기반 치료제로 1차 전신 항암 치료를 받은 환자\n* RAS 변이 상태(KRAS, NRAS, HRAS 코돈 12, 13, 61 변이 또는 정상형)가 기록으로 확인된 환자\n* 경구 약물 복용이 가능하고 장기 기능이 적절한 환자\n\n제외 기준:\n* 이전에 직접적 RAS 표적 치료(억제제 또는 분해제)를 받은 적이 있는 환자\n* 중추신경계(뇌) 전이 병력이 있거나 확인된 환자\n* 무작위 배정 전 4주 이내에 주요 수술을 받은 환자\n* 임상시험 약물 복용 및 흡수에 영향을 줄 수 있는 질환이 있는 환자",
   "eligibility_text": "Inclusion Criteria:\n\n* At least 18 years old and has provided informed consent.\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1.\n* Histologically or cytologically confirmed PDAC with metastatic disease.\n* Measurable disease per RECIST 1.1.\n* Adequate organ function (bone marrow, liver, kidney, coagulation)\n* Documented RAS mutation status, either mutant or wild-type. RAS mutations defined as nonsynonymous mutations in KRAS, NRAS, or HRAS at codons 12, 13, or 61 (G12, G13, or Q61).\n* Able to take oral medications.\n\nExclusion Criteria:\n\n* Prior therapy with direct RAS-targeted therapy (eg. degraders and/or inhibitors).\n* History of or known central nervous system metastatic disease.\n* Any conditions that may affect the ability to take or absorb study treatment\n* Major surgery within 4 weeks prior to randomization.\n* Patient is unable or unwilling to comply with protocol-required study visits or procedures",
   "enrollment": 500,
   "has_results": false,
@@ -103,15 +103,15 @@
    "biomarkers_required": [],
    "ecog_max": 1,
    "key_exclusions_ko": [
-    "중추신경계(뇌) 전이 병력 또는 현존",
-    "이전 직접적 RAS 표적 치료제 투여 이력",
-    "임상 참여 4주 이내의 주요 수술 이력",
-    "경구 약물 흡수에 영향을 주는 질환"
+    "이전에 RAS 표적 치료제를 받은 환자",
+    "뇌전이 병력이 있거나 현재 뇌전이가 확인된 환자",
+    "최근 4주 이내에 대수술을 받은 환자",
+    "경구 약물 복용이나 흡수에 장애가 있는 환자"
    ],
    "max_prior_lines": 1,
    "measurable_required": true,
    "min_prior_lines": 1,
-   "notes_ko": "이전 1차 치료(5-FU 또는 젬시타빈 기반)를 받은 전이성 췌관선암 환자",
+   "notes_ko": "1차 항암 치료(5-FU 또는 젬시타빈 기반)를 시행받은 전이성 췌장암 환자",
    "prior_excluded": [
     "KRAS_inhibitor"
    ],

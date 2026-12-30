@@ -19,11 +19,11 @@
  "id": "nct:NCT07689539",
  "importance": 0.99,
  "key_points_ko": [
-  "이전 전신 항암 치료를 받은 KRAS G12D 변이 진행성 또는 전이성 췌장암 환자 360명을 대상으로 합니다.",
-  "DN022150 단독요법과 연구자 선택 화학요법의 효과를 1대 1 무작위 배정하여 비교합니다.",
-  "이전에 KRAS G12D 표적치료를 받은 적이 없는 환자만 참여할 수 있습니다."
+  "KRAS G12D 변이가 확인된 이전에 치료받은 진행성 췌장암 환자를 대상으로 합니다.",
+  "참여 환자는 DN022150 단독요법 또는 연구자 선택 항암화학요법군으로 1:1 무작위 배정됩니다.",
+  "목표 환자 수는 360명이며, 만 18세부터 75세까지 환자를 모집합니다."
  ],
- "last_updated": "2026-12-29",
+ "last_updated": "2026-12-30",
  "links": {
   "doi": null,
   "nct": [
@@ -46,11 +46,11 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT07689539"
  },
- "summary_ko": "본 임상시험은 이전 전신 항암 치료를 받은 이력이 있고 KRAS G12D 변이가 중앙 검사로 확인된 진행성 췌장암 환자를 대상으로 진행됩니다. 참여 환자는 1대 1 비율로 무작위 배정되어 DN022150 단독요법 또는 연구자 선택 화학요법을 투여받습니다. 총 360명의 환자를 대상으로 유효성과 안전성을 비교 평가하는 3상 연구입니다.",
+ "summary_ko": "이 임상시험은 이전에 전신 항암치료를 받은 적이 있는 KRAS G12D 변이 진행성 또는 전이성 췌장암 환자를 대상으로 합니다. 참여 환자는 신약 후보물질인 DN022150 단독요법 또는 연구자 선택 항암화학요법에 1:1 비율로 무작위 배정되어 치료를 받습니다. 총 360명의 환자를 모집할 예정인 3상 임상시험입니다.",
  "summary_source": "llm",
  "tags": [],
  "title": "Trial of DN022150 Versus Chemotherapy in Previously Treated Advanced Pancreatic Cancer With KRAS G12D Mutation",
- "title_ko": "이전 치료를 받은 KRAS G12D 변이 진행성 췌장암 환자에서 DN022150과 화학요법을 비교하는 3상 임상시험",
+ "title_ko": "이전에 치료받은 KRAS G12D 변이 진행성 췌장암 환자를 대상으로 한 DN022150 대 항암화학요법 비교 3상 임상시험",
  "trial": {
   "conditions": [
    "Pancreatic Cancer"
@@ -62,7 +62,7 @@
     "phone": "+86 19979703650"
    }
   ],
-  "eligibility_ko": "선정 기준:\n• 18세 이상 75세 이하의 환자\n• 진행성 또는 전이성 췌장암으로 이전 전신 항암 치료를 받은 이력이 있고 KRAS G12D 변이가 확인된 경우\n• ECOG 수행능력(ECOG PS) 점수가 0~1점인 환자\n• RECIST v1.1 기준 측정 가능한 병변이 1개 이상 있는 환자\n• 예상 수명이 12주 이상인 환자\n\n제외 기준:\n• 이전에 KRAS G12D 표적치료를 받은 적이 있는 환자\n• 중추신경계(CNS) 전이가 있는 환자\n• 조절되지 않는 복수나 흉수 등 체액 축적이 있는 환자\n• 등록 전 5년 이내 치료가 필요했던 다른 악성종양 병력이 있는 환자\n• 임상적으로 유의한 심혈관 질환 또는 급성/단성 감염 질환이 있는 환자",
+  "eligibility_ko": "선정 기준:\n• 만 18세 이상 75세 이하인 환자\n• 진행성 또는 전이성 췌장암으로 이전에 전신 치료를 받았으며 KRAS G12D 변이가 중앙 검사로 확인된 환자\n• 기대여명이 12주 이상인 환자\n• ECOG 수행능력 평가 점수 0~1점인 환자\n• RECIST v1.1 기준 최소 1개 이상의 측정 가능 병변이 있는 환자\n• 적절한 장기 기능을 보유한 환자\n\n제외 기준:\n• 이전에 KRAS G12D 표적치료를 받은 환자\n• 중추신경계(뇌) 전이가 있는 환자\n• 등록 전 5년 이내 치료가 필요했거나 진행한 다른 암 병력이 있는 환자\n• 조절되지 않는 체액 저류(복수, 흉수 등)가 있는 환자\n• 임상적으로 유의한 심혈관 질환 또는 급·만성 주요 감염 질환이 있는 환자\n• 진단 목적 외의 주요 수술을 최근에 받았거나 시험 중 예정된 환자",
   "eligibility_text": "Inclusion Criteria:\n\n1. Voluntarily signed informed consent form\n2. Age 18-75 years (inclusive), male or female, at the time of signing informed consent\n3. Life expectancy ≥ 12 weeks\n4. Subjects with confirmed KRAS G12D who have received prior systemic therapy for advanced or metastatic pancreatic cancer\n5. ECOG score of performance status 0 \\~ 1\n6. At least one measurable lesion by RECIST v1.1 criteria\n7. Adequate organ function\n8. Effective methods of contraception during the study\n\nExclusion Criteria:\n\n1. Progression or other malignancy requiring treatment within 5 years prior to enrollment\n2. Prior targeted therapy for KRAS G12D\n3. With central nervous system metastasis\n4. Uncontrolled fluid accumulation\n5. Other anticancer therapy within 4 or 5 half-lives (whichever is shorter) before treatment\n6. Concomitant clinically significant cardiovascular disease\n7. Concurrent major acute or chronic infectious disease\n8. Subjects who have undergone other major surgery other than diagnostic or biopsy, or are expected to undergo major surgery during the study;\n9. History of severe mental or psychological illness or drug abuse or a history of severe alcohol abuse\n10. Other situations not suitable for the study judged by the investigator",
   "enrollment": 360,
   "has_results": false,
@@ -82,16 +82,16 @@
    ],
    "ecog_max": 1,
    "key_exclusions_ko": [
-    "이전 KRAS G12D 표적치료를 받은 적이 있는 경우",
-    "중추신경계(뇌) 전이가 있는 경우",
-    "조절되지 않는 체액 축적(복수, 흉수 등)이 있는 경우",
-    "최근 5년 이내 치료가 필요했던 다른 암 병력이 있는 경우",
-    "임상적으로 유의한 심혈관 질환이 있는 경우"
+    "뇌 전이",
+    "이전 KRAS G12D 표적치료 이력",
+    "5년 이내 다른 암 병력",
+    "조절되지 않는 체액 저류(복수, 흉수 등)",
+    "심근질환 등 유의한 심혈관 질환 또는 중증 감염증"
    ],
    "max_prior_lines": null,
    "measurable_required": true,
    "min_prior_lines": 1,
-   "notes_ko": "이전 전신 항암 치료 경험이 있고 KRAS G12D 변이가 확인된 진행성 또는 전이성 췌장암 환자",
+   "notes_ko": "이전 전신 항암치료를 받은 적이 있는 KRAS G12D 변이 진행성 또는 전이성 췌장암 환자",
    "prior_excluded": [
     "KRAS_inhibitor"
    ],

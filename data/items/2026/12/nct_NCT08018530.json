@@ -1,0 +1,124 @@
+{
+ "abstract": "This phase 1/2 study will evaluate the safety of combining continuous daraxonrasib with repeat stereotactic body radiation therapy (SBRT) in patients with metastatic pancreatic ductal adenocarcinoma (PDAC). Participants will receive standard-of-care daraxonrasib 300 mg once daily and, if eligible at restaging, repeat multi-site SBRT approximately every 3 months until disease progression or discontinuation of daraxonrasib. The study will enroll up to 24 patients in two sequential parts. Phase 1 will assess acute toxicity in the first 6 patients following one course of radiation. If no more than 2 patients experience a dose-limiting toxicity (DLT), the study will proceed to Phase 2 and enroll an additional 18 patients. The primary objective is to establish the safety and tolerability of combining repeat radiation with continuous daraxonrasib.\n\nThis is a Phase 1/2 single-institution trial. This study seeks to evaluate the safety of repeat radiation combined with continuous daraxonrasib across all 24 patients and all treatment cycles in patients with metastatic PDAC. The safety of this specific combination has not been previously characterized in a prospective trial. While ablative radiation combined with chemotherapy has an established safety profile, the interaction between RAS pathway inhibition and radiation at the level of normal tissue radiosensitivity, GI toxicity, and cumulative multi-course effects is unknown. Establishing the safety of this combination is a prerequisite for any efficacy evaluation and for future Phase 3 trial development.\n\nPatients enrolled will receive SOC daraxonrasib 300 mg QD (continuous) in combination with SOC metronomic, multi-site SBRT every 3 months (if eligible at restaging) progression or stopping daraxonrasib.\n\nThe study is conducted in two sequential parts, Phase 1 and Phase 2. In Phase 1, acute toxicity will be evaluated in 6 patients treated with daraxonrasib and 1 course of radiation. The study will proceed to Phase 2 (n=18) if no more than 2 of the first 6 patients experience a DLT (defined per protocol). If 3 or more Phase 1 patients experience a DLT, the trial will be suspended for safety review before any further enrollment.",
+ "authors": [],
+ "categories": [
+  "trial",
+  "drug",
+  "treatment",
+  "diagnosis"
+ ],
+ "entities": [
+  "daraxonrasib",
+  "sbrt"
+ ],
+ "evidence": "phase2",
+ "first_seen": "2026-12-30",
+ "history": [
+  {
+   "date": "2026-12-30",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "nct:NCT08018530",
+ "importance": 0.87,
+ "key_points_ko": [
+  "전이성 췌관선암 환자 최대 24명을 대상으로 daraxonrasib과 약 3개월 간격 반복 SBRT 병용 요법의 안전성을 확인합니다.",
+  "1상 단계의 환자 6명 중 용량 제한 독성(DLT)이 2명 이하일 경우 2상 단계로 18명을 추가 등록합니다.",
+  "이전에 RAS 억제제 치료를 받은 이력이 있거나 복막 전이가 있는 환자는 참여할 수 없습니다."
+ ],
+ "last_updated": "2026-12-30",
+ "links": {
+  "doi": null,
+  "nct": [
+   "NCT08018530"
+  ],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Trial:PHASE1/PHASE2"
+ ],
+ "published_at": "2026-12-29",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "University of Cincinnati",
+  "name": "ClinicalTrials.gov",
+  "url": "https://clinicaltrials.gov/study/NCT08018530"
+ },
+ "summary_ko": "전이성 췌관선암(PDAC) 환자를 대상으로 표적치료제 daraxonrasib(다락소나십)과 다발 부위 정위적 체부 방사선 치료(SBRT) 병용 요법의 안전성을 평가하는 1/2상 임상시험입니다. 참여 환자는 daraxonrasib 300mg을 매일 복용하며, 병기 재평가 결과에 따라 약 3개월마다 반복적으로 SBRT를 질병 진행 시까지 시행받게 됩니다. 연구는 총 24명을 대상으로 1상(6명)에서 급성 독성과 용량 제한 독성(DLT)을 확인한 뒤 2상(18명)으로 확대 진행합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Preserving Effective RAS Inhibition Via Stereotactic Body Radiation Therapy",
+ "title_ko": "정위적 체부 방사선 치료(SBRT) 병용을 통한 daraxonrasib 치료 효과 유지 1/2상 임상시험",
+ "trial": {
+  "conditions": [
+   "PDAC",
+   "PDAC - Pancreatic Ductal Adenocarcinoma"
+  ],
+  "contacts": [
+   {
+    "email": "cancer@uchealth.com",
+    "name": "UCCC Clinical Trials Office",
+    "phone": "513-584-7698"
+   },
+   {
+    "email": "mccordce@ucmail.uc.edu",
+    "name": "Christine Vollmer",
+    "phone": null
+   }
+  ],
+  "eligibility_ko": "선정 기준:\n- 만 18세 이상\n- ECOG 수행능력 평가 0~2점\n- 조직학적 또는 세포학적으로 진단된 전이성 췌관선암\n- 표준 치료로 daraxonrasib 1일 1회 복용 중이거나 시작 예정인 환자 (첫 투약 후 최대 4개월 이내 등록 가능)\n- daraxonrasib 시작 전 CT 검사 기준 최소 1개 이상의 RECIST 1.1 측정 가능 전이 병변 보유\n- 연구 기간 동안 적절한 피임에 동의한 남성 및 가임기 여성\n\n제외 기준:\n- 동의 시점에 복막 암종증(복막 전이)이 있는 환자\n- 이전에 RAS 억제제 치료를 받은 이력이 있는 환자\n- 참여가 위험하다고 판단되는 조절되지 않는 동반 질환이 있는 환자\n- 임신 중이거나 수유 중인 여성\n- 연구 프로토콜과 상충되는 다른 중재 임상시험에 참여 중인 환자",
+  "eligibility_text": "Inclusion Criteria:\n\n1. Age ≥18 years.\n2. ECOG performance status 0-2.\n3. Histologically or cytologically confirmed metastatic pancreatic ductal adenocarcinoma (PDAC).\n4. Currently receiving daraxonrasib QD as standard of care OR planned to initiate daraxonrasib.\n\n   a. Note: Patients may enroll at any point from the time of daraxonrasib initiation up to 4 months after the first daraxonrasib dose. Enrollment after this window requires PI approval.\n5. At least one measurable metastatic lesion per RECIST 1.1 on baseline CT imaging obtained prior to initiation of daraxonrasib.\n\n   a. Note: Any CT imaging obtained up to 3 months prior to initiation of daraxonrasib is acceptable.\n6. Women of child-bearing potential and men must agree to use adequate contraception prior to study entry and for the duration of study participation.\n7. Ability to understand and willingness to sign a written informed consent document.\n\nExclusion Criteria:\n\n1. Peritoneal carcinomatosis at time of consent.\n2. Previously treated with a RAS inhibitor.\n3. Patients with uncontrolled intercurrent illness that would make participation unreasonably hazardous, in the Investigator's opinion.\n4. Pregnant or breastfeeding women.\n5. Patients currently enrolled in another interventional clinical trial that would conflict with the PERSIST protocol in the opinion of the Investigator.",
+  "enrollment": 24,
+  "has_results": false,
+  "interventions": [
+   "Daraxonrasib",
+   "Radiation Therapy- Metronomic, multi-site SBRT."
+  ],
+  "last_update_posted": "2026-12-29",
+  "location_countries": [
+   "United States"
+  ],
+  "locations_kr": [],
+  "match": {
+   "biomarkers_excluded": [],
+   "biomarkers_required": [],
+   "ecog_max": 2,
+   "key_exclusions_ko": [
+    "복막 전이(복막 암종증)",
+    "이전 RAS 억제제 치료 이력",
+    "조절되지 않는 심각한 동반 질환",
+    "임신 또는 수유 중"
+   ],
+   "max_prior_lines": null,
+   "measurable_required": true,
+   "min_prior_lines": null,
+   "notes_ko": "daraxonrasib 복용을 시작하거나 계획 중이며 이전 RAS 억제제 치료 경험이 없는 전이성 췌장암 환자",
+   "prior_excluded": [
+    "KRAS_inhibitor"
+   ],
+   "prior_required": [],
+   "setting": [
+    "metastatic"
+   ],
+   "source": "llm"
+  },
+  "max_age": null,
+  "min_age": "18 Years",
+  "n_locations": 1,
+  "nct_id": "NCT08018530",
+  "phase": "PHASE1/PHASE2",
+  "primary_completion_date": "2031-01-01",
+  "sex": "ALL",
+  "sponsor": "University of Cincinnati",
+  "start_date": "2027-01-01",
+  "status": "NOT_YET_RECRUITING",
+  "study_type": "INTERVENTIONAL"
+ },
+ "type": "trial"
+}

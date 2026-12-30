@@ -17,10 +17,11 @@ search:
 - 종류: 시술·수술
 - 별칭: SBRT, stereotactic body radiotherapy, stereotactic body radiation, 정위체부방사선
 
-## 관련 임상시험 (24)
+## 관련 임상시험 (25)
 
 | 시험 | 단계 | 상태 | 국내 |
 |---|---|---|---|
+| [정위적 체부 방사선 치료(SBRT) 병용을 통한 daraxonrasib 치료 효과 유지 1/2상 임상시험](../trials/NCT08018530.md) | 1상/2상 | 모집 예정 | - |
 | [국소 진행성 췌장암 환자에서 전신 항암화학요법과 정위적 자기공명유도 적응방사선치료(SMART)를 비교하는 제3상 임상시험(M…](../trials/NCT07983924.md) | 3상 | 모집 예정 | - |
 | [경계성 절제 가능한 췌장암에서 정위체부방사선치료(SBRT)와 gemcitabine 및 iparomlimab-toripalim…](../trials/NCT07945782.md) | 1상/2상 | 모집 예정 | - |
 | [국소진행성 췌장암 환자의 1차 치료로서 QL1706(iparomlimab 및 tuvonralimab 주사)과 항암화학요법(A…](../trials/NCT07938658.md) | 2상 | 진행 중(모집 종료) | - |

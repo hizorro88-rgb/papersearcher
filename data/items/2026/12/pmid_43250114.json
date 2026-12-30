@@ -32,11 +32,11 @@
   "MM-GBSA 결합 에너지 계산에서 stepholidine(-26.16 kcal/mol), miltirone(-22.83 kcal/mol), protopine(-19.18 kcal/mol)은 대조군(-3.95 kcal/mol)보다 유리한 결합 에너지를 보였습니다.",
   "초록에 임상 환자 수, 반응률, 생존기간 등의 수치는 명시되지 않았습니다."
  ],
- "last_updated": "2026-12-29",
+ "last_updated": "2026-12-30",
  "links": {
   "doi": "10.1371/journal.pone.0364785",
   "nct": [],
-  "pmcid": null,
+  "pmcid": "PMC13916918",
   "pmid": "43250114"
  },
  "pub_types": [

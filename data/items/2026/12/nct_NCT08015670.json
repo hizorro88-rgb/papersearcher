@@ -20,11 +20,11 @@
  "id": "nct:NCT08015670",
  "importance": 0.72,
  "key_points_ko": [
-  "HLA-A*11:01 유전자형과 KRAS G12V 변이를 동시 보유한 진행성 고형암 환자를 대상으로 합니다.",
-  "췌장암 환자는 이전 2가지 이상의 표준 항암 치료 경험이 필요합니다.",
-  "림프구 고갈 항암요법 후 XLS-103 투여 및 인터루킨-2(IL-2) 병용 투여 방식으로 진행됩니다."
+  "목표 인원은 약 12명에서 30명의 진행성 고형암 환자입니다.",
+  "4단계의 용량 수준(5×10^8에서 1.2×10^10개의 생존 가능한 TCR 양성 세포)으로 용량 증량 연구가 진행됩니다.",
+  "일차 목적은 용량제한독성(DLT)과 최대내성용량(MTD)을 포함한 안전성과 내약성을 평가하는 것입니다."
  ],
- "last_updated": "2026-12-29",
+ "last_updated": "2026-12-30",
  "links": {
   "doi": null,
   "nct": [
@@ -47,7 +47,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT08015670"
  },
- "summary_ko": "이 연구는 HLA-A*11:01 유전자형과 KRAS G12V 변이를 동시에 가진 진행성 고형암 환자를 대상으로 XLS-103 TCR-T 세포 치료의 안전성과 초기 효과를 평가하는 1상 임상시험입니다. 환자 자신의 T 세포를 채취하여 KRAS G12V 변이를 표적으로 하도록 유전자를 조작한 뒤 주입하는 치료법입니다. 췌장암 환자의 경우 2가지 이상의 표준 항암치료에 실패했거나 내약성이 없는 환자가 대상입니다. 약 12명에서 30명의 환자를 대상으로 용량 증량 시험을 거쳐 안전성과 최고 내약 용량을 평가합니다.",
+ "summary_ko": "이 연구는 KRAS G12V 변이와 HLA-A*11:01 유전자형을 가진 진행성 고형암 성인 환자를 대상으로 XLS-103 주사의 안전성, 내약성 및 예비 유효성을 평가하는 제1상 용량 증량 임상시험입니다. XLS-103은 KRAS G12V 변이 연관 신항원을 표적하는 고친화도 T세포 수용체(TCR)를 발현하도록 유전자 조작된 자가 T세포 치료제입니다. 환자들은 림프구 고갈 화학요법 후 XLS-103을 정맥 투여받으며, 세포 주입 후 저용량 인터루킨-2(IL-2)를 투여받습니다. 연구의 목표 인원은 약 12명에서 30명이며, 3+3 설계에 따라 4단계의 용량 수준으로 진행됩니다.",
  "summary_source": "llm",
  "tags": [
   "XLS-103",
@@ -62,7 +62,7 @@
   "Cellular Immunotherapy"
  ],
  "title": "XLS-103 TCR-T Cells in HLA-A*11:01-Positive, KRAS G12V-Mutated Advanced Solid Tumors",
- "title_ko": "HLA-A*11:01 양성 및 KRAS G12V 변이 진행성 고형암 환자를 대상으로 한 XLS-103 TCR-T 세포 치료제의 1상 임상시험",
+ "title_ko": "HLA-A*11:01 양성 및 KRAS G12V 변이 진행성 고형암 환자를 대상으로 하는 XLS-103 TCR-T 세포 임상 1상 시험",
  "trial": {
   "conditions": [
    "Advanced Non-Small Cell Lung Cancer",
@@ -77,7 +77,7 @@
     "phone": "021-64175590 ext 13524491606"
    }
   ],
-  "eligibility_ko": "선정 기준:\n- 만 18세 이상 75세 이하의 진행성 고형암 환자\n- 조직검사를 통해 HLA-A*11:01 양성 및 KRAS G12V 변이가 확인된 환자\n- 췌장암 환자의 경우 2가지 이상의 표준 항암 치료에 실패했거나 내약성이 없는 경우\n- RECIST v1.1 기준 측정 가능한 병변이 1개 이상 존재\n- ECOG 수행능력 평가 점수 0점 또는 1점\n- 예상 수명이 4개월 이상이며 적절한 장기 및 골수 기능을 가진 환자\n\n제외 기준:\n- 6개월 이내 심각한 중추신경계 질환 병력이 있고 증상이 지속되는 경우\n- 최근 1년 이내 면역억제 치료가 필요한 중증 자가면역질환 병력\n- 이전에 유전자 치료제 또는 세포 치료제를 투여받은 적이 있는 경우\n- B형 간염, C형 간염, HIV 등 활동성 전신 감염이 있는 경우\n- 세포 채집 전 일정 기간 내 타 임상시험 참여, 대수술, 항암치료를 받은 경우",
+  "eligibility_ko": "선정 기준:\n- 동의 시점 연령 18세에서 75세.\n- 조직학적으로 확진된 진행성 고형암 (진행성 췌장암의 경우 표준 치료에 실패하거나 불내성인 절제 불가능 또는 재발성 질환이며 최소 2차 이상의 표준 치료 경험 필요).\n- HLA-A*11:01 양성 및 종양 조직의 KRAS G12V 변이 양성.\n- RECIST 버전 1.1에 따른 최소 1개의 측정 가능한 병변.\n- 동유럽암연구협력그룹(ECOG) 수행능력 상태 0 또는 1.\n\n제외 기준:\n- 임신부 또는 수유부.\n- 세포 주입 전 6개월 이내의 임상적으로 유의미한 중추신경계 질환 병력.\n- 최근 1년 이내의 전신 코르티코스테로이드 또는 면역억제 치료가 필요한 중증 만성 또는 재발성 자가면역 질환.\n- 활동성 전신 감염, 알려진 HIV 양성, 활동성 B형 또는 C형 간염.\n- 과거 통합 벡터, 유전자 조작 유전자 치료, 또는 세포 치료를 받은 적이 있는 경우.",
   "eligibility_text": "Inclusion Criteria:\n\n* Participants must meet all of the following criteria to be eligible for enrollment:\n\n  1. Must provide written informed consent before any study-related procedures, including separate informed consent for HLA genotyping and tumor antigen prescreening and for the main study screening.\n  2. Age 18 to 75 years, inclusive, at the time of consent.\n  3. Histologically confirmed advanced solid tumor. According to the detailed inclusion criteria currently provided in the protocol, eligible tumor types are:\n\n     Advanced non-small cell lung cancer (NSCLC): unresectable or recurrent Stage IIIB to Stage IV NSCLC that has failed or is intolerant to standard therapy.\n\n     For participants with EGFR mutations: must have received at least one EGFR tyrosine kinase inhibitor (TKI) appropriate for the sensitizing mutation and platinum-containing chemotherapy, with no other available standard targeted treatment option.\n\n     For participants with ALK, ROS1, or RET fusions: must have received at least one corresponding ALK, ROS1, or RET inhibitor and platinum-containing chemotherapy.\n\n     For participants without actionable driver mutations: must have experienced failure or intolerance to at least one line of standard therapy.\n\n     Advanced pancreatic cancer: unresectable or recurrent advanced pancreatic cancer that has failed or is intolerant to at least two lines of standard therapy.\n  4. Must meet both of the following molecular prescreening criteria:\n\n     * Positive for HLA-A\\*11:01.\n     * Positive for the KRAS G12V mutation in tumor tissue.\n  5. At least one measurable lesion according to RECIST version 1.1 before lymphodepleting chemotherapy.\n  6. Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1.\n  7. Life expectancy greater than 4 months.\n  8. Left ventricular ejection fraction (LVEF) of at least 50%, as assessed by echocardiography.\n  9. Adequate organ and bone marrow function, including:\n\n     * White blood cell count ≥3.0 × 10\\^9/L.\n     * Absolute neutrophil count ≥1.5 × 10\\^9/L, without G-CSF or GM-CSF support or other transfusion support within at least 14 days before lymphodepleting chemotherapy.\n     * Absolute lymphocyte count ≥0.7 × 10\\^9/L.\n     * Platelet count ≥50 × 10\\^9/L, without platelet transfusion within 14 days before lymphodepleting chemotherapy.\n     * Creatinine clearance ≥50 mL/min.\n     * AST ≤2.5 × the upper limit of normal (ULN), or ≤5 × ULN in participants with liver metastases.\n     * ALT ≤2.5 × ULN, or ≤5 × ULN in participants with liver metastases.\n     * Total bilirubin ≤2.0 × ULN.\n  10. Participants of reproductive potential must agree to use effective contraception from the start of lymphodepleting chemotherapy through 1 year after the last XLS-103 infusion. Women of childbearing potential must have a negative serum pregnancy test within 14 days before the first XLS-103 infusion. Male participants who have not undergone sterilization must also agree to use effective contraception during the specified period.\n\nExclusion Criteria:\n\n* Participants meeting any of the following criteria will be excluded:\n\n  1. Pregnant or breastfeeding women.\n  2. Individuals who are legally incapacitated or have limited legal capacity.\n  3. A history of a clinically significant central nervous system disorder within 6 months before cell infusion, with persistent significant symptoms.\n  4. Severe chronic or recurrent autoimmune or immune-mediated disease within the past year requiring systemic corticosteroids or other immunosuppressive treatment. A history of idiopathic autoimmune hepatitis is not excluded; however, hepatitis occurring during immune checkpoint inhibitor treatment is included in this exclusion criterion.\n  5. Significant bleeding tendency, including active gastrointestinal bleeding or coagulation disorders.\n  6. Known contraindications to cyclophosphamide, fludarabine, G-CSF, or other medications required for study treatment.\n  7. Receipt of the following treatments or procedures before leukapheresis:\n\n     * Participation in any clinical trial, including investigator-initiated studies, within 4 weeks.\n     * Major surgery within 4 weeks.\n     * Corticosteroids or other immunosuppressive therapy within 2 weeks, including inhaled or topical corticosteroids; sorafenib, regorafenib, or lenvatinib within 1 week; or cabozantinib within 2 weeks.\n     * Locoregional therapy, chemotherapy, immunotherapy (including PD-1/PD-L1 antibodies), or biological therapy within 3 weeks.\n     * Tumor vaccine treatment within 2 months if no antitumor efficacy was observed, or within 6 months if antitumor efficacy was observed.\n     * Live or attenuated vaccine within 4 weeks before the first infusion, or anticipated need for such vaccination during the study; COVID-19 vaccination is exempted according to the protocol.\n     * Previous treatment with an integrating vector, genetically engineered gene therapy, or cell therapy.\n     * Other anticancer treatment with an inadequate washout period, as determined by the investigator and sponsor.\n  8. Treatment-related toxicity from previous surgery or treatment of Grade 2 or higher according to NCI CTCAE Version 5.0, excluding clinically insignificant toxicities such as alopecia or vitiligo. Stable or irreversible Grade 2 toxicities, such as peripheral neuropathy, require sponsor review and assessment.\n  9. Bacterial or opportunistic infection within 3 months before treatment, excluding upper respiratory tract infection and uncomplicated urinary tract infection.\n  10. Active systemic infection requiring treatment, including active tuberculosis. Known HIV-positive participants and participants with clinically active hepatitis A, B, or C, including viral carriers, are excluded.\n  11. History of autoimmune disease considered unsuitable by the investigator, including inflammatory bowel disease, systemic lupus erythematosus, vasculitis, or interstitial lung disease. Participants with vitiligo are exempted.\n  12. Use of systemic corticosteroids, hydroxyurea, or immunomodulatory agents within 4 weeks before cell infusion, or planned use during the study if used chronically. Examples include alpha- or gamma-interferon, GM-CSF, mTOR inhibitors, cyclosporine, and thymosin.\n  13. History of solid organ transplantation, allogeneic stem cell transplantation, or renal replacement therapy.\n  14. Uncontrolled diabetes mellitus, pulmonary fibrosis, interstitial lung disease, acute lung disease, or liver failure.\n  15. Requirement for anticoagulation during the period from lymphodepletion until platelet recovery to normal levels; prophylactic heparin is permitted.\n  16. Clinically significant electrocardiographic abnormality, or QTc interval ≥450 milliseconds in men or ≥470 milliseconds in women. For participants with bundle branch block, QTc ≥480 milliseconds is exclusionary.\n  17. Uncontrolled or difficult-to-control comorbidities that may significantly increase study risk, including:\n\n      * Clinically significant cardiac disease with New York Heart Association (NYHA) functional class greater than II; clinically significant uncontrolled arrhythmia within 6 months; or acute coronary syndrome, angina, or myocardial infarction within 6 months.\n      * History of stroke or central nervous system hemorrhage; or transient ischemic attack (TIA) or reversible ischemic neurological deficit (RIND) within 6 months.\n  18. Any other condition that, in the investigator's judgment, makes the participant unsuitable for the study.",
   "enrollment": 30,
   "has_results": false,
@@ -94,21 +94,23 @@
   "match": {
    "biomarkers_excluded": [],
    "biomarkers_required": [
-    "KRAS_G12V",
-    "other"
+    "KRAS_G12V"
    ],
    "ecog_max": 1,
    "key_exclusions_ko": [
-    "이전에 유전자 치료 또는 세포 치료를 받은 적이 있는 경우",
-    "최근 6개월 이내 심각한 중추신경계 질환 병력이 있는 경우",
-    "면역억제제 치료가 필요한 중증 자가면역질환이 있는 경우",
-    "B형 간염, C형 간염, HIV 등 활동성 감염이 있는 경우"
+    "임신 또는 수유 중인 여성",
+    "중추신경계 질환 병력",
+    "자가면역 질환",
+    "활동성 감염 (HIV, 간염 등)",
+    "과거 세포 치료 또는 유전자 치료 이력"
    ],
    "max_prior_lines": null,
    "measurable_required": true,
    "min_prior_lines": 2,
-   "notes_ko": "2가지 이상의 이전 항암 치료를 받았으며 HLA-A*11:01 및 KRAS G12V 변이가 확인된 진행성 췌장암 환자",
-   "prior_excluded": [],
+   "notes_ko": "표준 치료에 실패한 2차 이상 치료 경험이 있는 HLA-A*11:01 양성 및 KRAS G12V 변이 진행성 췌장암 환자",
+   "prior_excluded": [
+    "immunotherapy"
+   ],
    "prior_required": [],
    "setting": [
     "metastatic",

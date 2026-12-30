@@ -1,0 +1,69 @@
+{
+ "abstract": "BACKGROUND: Peritoneal metastases from pancreatic cancer (PCPM) are associated with poor prognosis, and effective treatment options remain limited. Pressurized intraperitoneal aerosol chemotherapy (PIPAC) represents a novel locoregional strategy that may enhance drug delivery. This study reports the interim analysis of a prospective phase II trial evaluating a bidirectional approach combining systemic Nab-paclitaxel-gemcitabine with intraperitoneal Nab-paclitaxel (Nab-PIPAC).\nMETHODS: This interim analysis included the first 12 patients with PCPM enrolled in the first stage of the Nab-PIPAC trial (NCT05371223). Patients received three combined courses of systemic chemotherapy and PIPAC. The primary endpoint was disease control rate (DCR) at ≥16 weeks according to RECIST 1.1. Secondary endpoints included safety, survival, pathological response (PRGS), changes in peritoneal cancer index (PCI), and quality of life (QoL).\nRESULTS: In the intention-to-treat population, 9 of 12 patients (75%) achieved DCR, meeting the predefined threshold for continuation to the second stage. Among evaluable patients, histological tumor regression was observed in 67%, and PCI reduction in 33%. Median overall survival was 16 months, and median progression-free survival from enrollment was 10 months. The overall postoperative complication rate was 12.5%, with no procedure-related deaths. Toxicities were consistent with systemic chemotherapy and did not appear related to the intraperitoneal treatment. Quality of life significantly improved, with clinically meaningful gains in global health status and reductions in pain, fatigue, and appetite loss.\nCONCLUSIONS: The Nab-PIPAC trial met its primary endpoint at interim analysis, supporting continuation to the second stage. This bidirectional strategy appears feasible, safe, and associated with encouraging antitumor activity and QoL improvement in patients with PCPM. Further validation in larger, controlled studies is warranted.",
+ "authors": [
+  "Ferracci F",
+  "Lodoli C",
+  "Santullo F",
+  "Rodolfino E",
+  "Bagalà C",
+  "Salvatore L",
+  "Arciuolo D",
+  "Carbone C"
+ ],
+ "categories": [
+  "drug",
+  "treatment",
+  "trial",
+  "supportive"
+ ],
+ "entities": [
+  "gem-nabp"
+ ],
+ "evidence": "phase2",
+ "first_seen": "2026-12-30",
+ "history": [
+  {
+   "date": "2026-12-30",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43250550",
+ "importance": 0.68,
+ "key_points_ko": [
+  "환자 12명 중 75%(9명)에서 16주 이상 질병 통제(DCR)가 확인되어 2단계 임상시험 진행 기준을 달성했습니다.",
+  "중앙 전체 생존기간(mOS)은 16개월, 중앙 무진행 생존기간(mPFS)은 10개월로 나타났습니다.",
+  "평가 가능 환자 중 조직학적 종양 퇴행은 67%, 복막 암 지수(PCI) 감소는 33%에서 관찰되었습니다.",
+  "수술 후 합병증 발생률은 12.5%였으며, 시술과 관련된 사망은 발생하지 않았습니다."
+ ],
+ "last_updated": "2026-12-30",
+ "links": {
+  "doi": "10.1016/j.ejso.2026.113129",
+  "nct": [
+   "NCT05371223"
+  ],
+  "pmcid": null,
+  "pmid": "43250550"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-26",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Eur J Surg Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43250550/"
+ },
+ "summary_ko": "췌장암 복막 전이 환자를 대상으로 전신 항암치료(나브-파클리탁셀+젬시타빈)와 복강 내 가압 에어로졸 화학요법(Nab-PIPAC)을 함께 시행하는 2상 임상시험의 1단계 중간 분석 결과입니다. 환자 12명을 분석한 결과, 16주 이상 질병 통제율(DCR)은 75%(9명)로 사전에 설정한 기준을 충족했습니다. 중앙 전체 생존기간(mOS)은 16개월, 무진행 생존기간(mPFS)은 10개월이었으며 시술 관련 사망은 없었습니다. 또한 통증, 피로, 식욕 부진이 줄어들며 삶의 질이 유의미하게 개선된 것으로 나타났습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Bidirectional chemotherapy combining Nab-paclitaxel-PIPAC with systemic Nab-paclitaxel-Gemcitabine for pancreatic cancer peritoneal metastases: interim analysis of the prospective phase II Nab-PIPAC trial",
+ "title_ko": "췌장암 복막 전이 환자 대상 전신 항암요법과 복강 내 나브-파클리탁셀 가압 분무 요법(Nab-PIPAC) 병용: 전향적 2상 임상시험 중간 분석",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,63 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is an aggressive malignancy and the discovery of markers that enable the detection of cancer in asymptomatic patients may facilitate earlier and more effective treatment. Data indicate that exosomal biomarkers may contribute to earlier detection of PDAC. Exosomes are extracellular vesicles released by most cell types, including PDAC cells, and they mediate communication between tumor cells and their microenvironment through various proteins. Candidate exosomal markers proposed for PDAC include insulin-like growth factor (IGF) axis proteins, in particular insulin-like growth factor-binding protein 3 (IGFBP-3), migration inhibitory factor (MIF), adrenomedullin (ADM), autoantibodies against pyruvate kinase M2 isoform (PKM2) and galectin-3-binding protein (LGALS3BP), lipocalin-2 (LCN2) and galectin 3 (Gal-3) None of these has so far bevalidated prospectively, and the evidence behind each differs in sample type, cohort size and degree of analytical standardization. Insulin resistance and diabetes may increase a considerable risk for developing pancreatic cancer. Both metabolic states are associated with elevated levels of IGFBP-3. Exosomal MIF triggers metastases in the liver and may be seen as a prognostic marker for pancreatic cancer progression. In PDAC, ADM is over-expressed and could be used as a tumor biomarker. Proteins such as autoantibodies against PKM2 and LGALS3BP indicate poor prognosis in patients with PDAC and could be potential factors contributing to tumor growth. LCN2 acts within the tumor microenvironment and is correlated with obesity, inflammation, and PDAC development. Galectin-3 is modulated by microenvironmental factors and may play a pivotal role in the adaptive mechanisms of PDAC cells when confronted with extreme environmental stressors.",
+ "authors": [
+  "Wlodarczyk B",
+  "Durko L",
+  "Klos P",
+  "Hossa K",
+  "Walczak K",
+  "Talar-Wojnarowska R",
+  "Malecka-Wojciesko E"
+ ],
+ "categories": [
+  "diagnosis",
+  "basic",
+  "supportive"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-30",
+ "history": [
+  {
+   "date": "2026-12-30",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43251964",
+ "importance": 0.68,
+ "key_points_ko": [
+  "당뇨병 및 인슐린 저항성과 관련된 IGFBP-3를 포함하여 MIF, ADM, LCN2, Gal-3 등이 췌관선암 엑소좀 후보 마커로 제시되었습니다.",
+  "엑소좀 유래 MIF는 간 전이를 촉진할 수 있어 췌장암 진행의 예후 마커로 평가됩니다.",
+  "현재까지 제시된 엑소좀 마커 중 전향적(prospective)으로 검증을 완료한 마커는 아직 없습니다."
+ ],
+ "last_updated": "2026-12-30",
+ "links": {
+  "doi": "10.3389/fendo.2026.2033599",
+  "nct": [],
+  "pmcid": "PMC13916298",
+  "pmid": "43251964"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2026-12-14",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Endocrinol (Lausanne)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43251964/"
+ },
+ "summary_ko": "췌관선암(PDAC)의 조기 발견을 돕기 위해 세포 외 소포체인 엑소좀(exosome) 내 단백질 바이오마커의 활용 가능성을 검토한 종설 논문입니다. 당뇨병과 인슐린 저항성은 췌장암 위험을 높이며, 이와 연관된 IGFBP-3를 비롯해 MIF, ADM, PKM2 및 LGALS3BP 자가항체, LCN2, Gal-3 등이 주요 후보 물질로 제시되었습니다. 이들 단백질은 종양 미세환경에서 간 전이 유발, 스트레스 적응, 불량한 예후 등과 연관되어 있습니다. 그러나 현재까지 제시된 후보 마커 중 전향적으로 임상 검증을 마친 것은 없으며 추가 표준화 연구가 필요한 상태입니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Exosomal proteins in the detection of pancreatic adenocarcinoma in the context of diabetes",
+ "title_ko": "당뇨병 환경에서 췌관선암 발견을 위한 엑소좀 단백질의 역할",
+ "trial": null,
+ "type": "paper"
+}

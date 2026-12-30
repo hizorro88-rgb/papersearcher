@@ -1,0 +1,61 @@
+{
+ "abstract": "BACKGROUND: Adrenergic β-signaling has been implicated in pancreatic cancer progression, but clinical evidence concerning β-agonist exposure remains limited. We aimed to investigate the association between the chronic use of β-agonists (βA) and oncologic outcomes in PDAC patients by using a multi-institutional research network and by performing complementary in vitro experiments.\nSTUDY DESIGN: Adults diagnosed with pancreatic cancer from 2010 through 2023 were identified in TriNetX. Patients with chronic β-agonist, β-blocker, or angiotensin-converting enzyme inhibitor/angiotensin receptor blocker exposure were compared with respective controls using propensity score matching. Overall survival was the primary outcome; metastasis-free survival was assessed among patients undergoing curative-intent surgery. A sensitivity analysis examined patients with chronic pulmonary disease. To provide translational validation, MiaPaCa-2 and Panc-1 cells were treated with adrenaline (epinephrine, a β/α-adrenergic agonist), and growth, invasion, and cell migration were assessed.\nRESULTS: Matching yielded 3,779 β-agonist-exposed and control pairs. Median overall survival was 18.3 vs 24.6 months, respectively (p < 0.0001). Among patients with chronic pulmonary disease, β-agonist exposure remained associated with mortality after multivariable adjustment (HR 1.253, 95% CI 1.17-1.34; p < 0.0001). In the unmatched curative-intent surgery subgroup, β-agonist exposure was associated with an increased risk of metastatic recurrence (HR 1.37, 95%CI 1.16-1.60, P<0.0001). Epinephrine exposure increased proliferation, migration, and invasion in pancreatic cancer cell lines.\nCONCLUSIONS: Chronic β-agonist exposure was associated with poor survival in patients with pancreatic cancer and lower metastasis-free survival among those undergoing curative-intent surgery. Residual confounding and potential immortal time bias limit causal interpretation; further study is warranted.",
+ "authors": [
+  "Darawsha B",
+  "Manca EB",
+  "Lavu H",
+  "Hanna N",
+  "Yeo CJ",
+  "Nevler A"
+ ],
+ "categories": [
+  "drug",
+  "treatment",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-30",
+ "history": [
+  {
+   "date": "2026-12-30",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43252994",
+ "importance": 0.77,
+ "key_points_ko": [
+  "성향 점수 매칭을 거친 3,779쌍의 분석에서 베타 작용제 복용군의 중앙 전체 생존기간은 18.3개월로 대조군의 24.6개월에 비해 유의하게 짧았습니다(p < 0.0001).",
+  "만성 폐질환 환자를 대상으로 한 다변량 분석에서도 베타 작용제 복용은 사망 위험 증가와 연관되었습니다(위험비 1.253, 95% 신뢰구간 1.17-1.34, p < 0.0001).",
+  "근치적 수술을 받은 환자군에서 베타 작용제 노출은 전이성 재발 위험을 37% 증가시켰습니다(위험비 1.37, 95% 신뢰구간 1.16-1.60, p < 0.0001)."
+ ],
+ "last_updated": "2026-12-30",
+ "links": {
+  "doi": "10.1097/XCS.0000000000002357",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43252994"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-29",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Am Coll Surg",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43252994/"
+ },
+ "summary_ko": "다기관 연구 네트워크인 TriNetX 데이터를 활용하여 2010년부터 2023년까지 진단된 췌장암 성인 환자에서 베타 작용제(β-agonist) 만성 복용과 예후 간의 관계를 분석했습니다. 성향 점수 매칭을 통해 베타 작용제 투약군과 대조군 3,779쌍을 비교한 결과, 투약군의 전체 생존기간이 유의하게 짧았습니다. 근치적 절제 수술을 받은 환자군에서도 베타 작용제 복용은 전이성 재발 위험을 높이는 것으로 나타났습니다. 추가 세포 실험(MiaPaCa-2, Panc-1)에서도 아드레날린(에피네프린) 처리가 췌장암 세포의 증식, 이동, 침습을 촉진함을 확인했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "β-Agonist Use Is Associated with Worse Outcomes in Pancreatic Ductal Adenocarcinoma: A Population-Based Study with In Vitro Translational Validation",
+ "title_ko": "베타 작용제 사용과 췌관선암의 불량한 예후의 연관성: 인구 기반 연구 및 시험관 내 중개 검증",
+ "trial": null,
+ "type": "paper"
+}

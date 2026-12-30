@@ -1,0 +1,63 @@
+{
+ "abstract": "BACKGROUND: Skeletal muscle status may affect survival outcomes in cancer patients, but the underlying mechanisms remain underexplored. This study examined the differential association of skeletal muscle status with survival in patients with pancreatic ductal adenocarcinoma (PDAC) according to tumor TP53 expression status.\nMETHODS: In a multi-institutional cohort of 1,084 patients with resected PDAC, we calculated skeletal muscle density (SMD) and skeletal muscle index (SMI) to estimate muscle quality and quantity, respectively, using preoperative computed tomography images. We examined the associations of skeletal muscle status with disease-free survival (DFS) and overall survival (OS) in strata of tumor TP53 expression status, which was categorized as intact or aberrant (overexpressed or lost) on immunohistochemistry. Hazard ratios (HRs) were calculated using the Cox proportional hazards regression model with adjustment for potential confounders, including KRAS mutation, CDKN2A [p16] expression, and SMAD4 expression.\nRESULTS: The association of SMD with survival times differed by tumor TP53 expression status (P  interaction, < .001 for DFS and .003 for OS). Low SMD was associated with short DFS in PDAC with intact TP53 expression (multivariable HR, 1.32; 95% confidence interval [CI], 1.04-1.67), but not in PDAC with aberrant TP53 expression (multivariable HR, 1.00; 95% CI, 0.79-1.26). Such interaction was not observed for SMI. Aberrant TP53 expression was associated with low SMI at cancer diagnosis (multivariable odds ratio, 1.48; 95% CI, 1.11-1.98).\nCONCLUSIONS: Decreased skeletal muscle quality was associated with unfavorable survival outcomes, specifically in TP53-intact PDAC, raising the hypothesis that the skeletal muscle-survival relationship may differ by tumor TP53 expression status.",
+ "authors": [
+  "Takeda T",
+  "Inoue Y",
+  "Uemura S",
+  "Kawaguchi Y",
+  "Takamatsu M",
+  "Tanaka M",
+  "Hara K",
+  "Kurebayashi Y"
+ ],
+ "categories": [
+  "supportive",
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-30",
+ "history": [
+  {
+   "date": "2026-12-30",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43251575",
+ "importance": 0.77,
+ "key_points_ko": [
+  "수술을 받은 췌관선암 환자 1,084명에서 골격근 밀도와 생존기간 간의 관계는 TP53 발현 상태에 따라 유의한 차이를 보였습니다(상호작용 P값 DFS < 0.001, OS = 0.003).",
+  "정상 TP53 발현 환자에서 낮은 골격근 밀도는 무병 생존기간 단축 위험을 1.32배 높였으나(HR 1.32, 95% CI 1.04-1.67), 비정상 TP53 환자에서는 위험 증가가 관찰되지 않았습니다(HR 1.00, 95% CI 0.79-1.26).",
+  "진단 당시 비정상적인 TP53 발현을 가진 환자는 낮은 골격근 지수(근육량 감소)를 보일 가능성이 높았습니다(다변량 오즈비 1.48, 95% CI 1.11-1.98)."
+ ],
+ "last_updated": "2026-12-30",
+ "links": {
+  "doi": "10.1093/jncics/pkag143",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43251575"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-28",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "JNCI Cancer Spectr",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43251575/"
+ },
+ "summary_ko": "수술을 받은 췌관선암(PDAC) 환자 1,084명을 대상으로 수술 전 CT를 통해 근육의 질을 나타내는 골격근 밀도(SMD)와 근육의 양을 나타내는 골격근 지수(SMI)가 생존율에 미치는 영향을 분석했습니다. 분석 결과, 낮은 골격근 밀도는 종양의 TP53 발현이 정상인 환자군에서만 무병 생존기간(DFS) 단축과 유의하게 연관되어 있었습니다. 반면 비정상적 TP53 발현 환자군에서는 골격근 밀도와 생존기간 간의 연관성이 관찰되지 않았습니다. 근육의 질과 생존율 간의 관계가 종양의 TP53 유전자 발현 상태에 따라 달라질 수 있음을 시사합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Skeletal muscles and patient survival in pancreatic ductal adenocarcinoma according to tumor TP53 expression",
+ "title_ko": "종양의 TP53 발현 상태에 따른 췌관선암 환자의 골격근과 생존율 분석",
+ "trial": null,
+ "type": "paper"
+}

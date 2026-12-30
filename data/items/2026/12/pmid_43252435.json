@@ -1,0 +1,63 @@
+{
+ "abstract": "BACKGROUND AND AIMS: Pancreatic cancer is usually diagnosed at an advanced stage, when management is primarily palliative. Pancreatic duct (PD) stenting relieves chronic pancreatitis pain and has been proposed for pancreatic cancer pain relief. This prospective randomized pilot study evaluated its feasibility and analgesic efficacy in inoperable pancreatic cancer. Secondary aims assessed weight loss, nutritional status, quality of life and survival.\nMETHODS: Patients with inoperable pancreatic cancer, PD dilatation ≥6 mm and significant upper abdominal pain treated at Helsinki University Hospital were included. Participants were allocated to PD stenting plus standard care or standard care alone. Pain scores, analgesic use, weight, pancreatic enzyme supplementation and EORTC QLQ-C30 quality-of-life measures were recorded every four weeks for up to 24 weeks. Baseline-adjusted between-group treatment effects were estimated at four weeks. Survival and quality-adjusted survival were analyzed.\nRESULTS: Twenty patients (10 per group) were analyzed. PD stenting was feasible with one mild post-ERCP pancreatitis. At four weeks, baseline-adjusted between-group differences (stent minus control) were 1.00 NRS points (95% CI -0.98 to 2.98) for average pain and 0.99 points (95% CI -0.59 to 2.57) for maximum pain. No clear benefit was demonstrated in pain intensity, analgesic use, weight loss, pancreatic enzyme use, quality of life, or survival. Overall mortality during follow-up was 70% in both groups.\nCONCLUSION: In patients with inoperable pancreatic cancer and PD obstruction, PD stenting was feasible but did not demonstrate a clear benefit in pain relief or other clinical outcomes. The small sample size and advanced disease stage limit conclusions.",
+ "authors": [
+  "Bäck M",
+  "Vehviläinen S",
+  "Kuuliala A",
+  "Rainio M",
+  "Johansson K",
+  "Kylänpää L",
+  "Lindström O",
+  "Udd M"
+ ],
+ "categories": [
+  "supportive",
+  "treatment",
+  "trial"
+ ],
+ "entities": [],
+ "evidence": "rct",
+ "first_seen": "2026-12-30",
+ "history": [
+  {
+   "date": "2026-12-30",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43252435",
+ "importance": 0.9,
+ "key_points_ko": [
+  "시술 4주 시점의 평균 통증 점수 차이는 1.00점(95% CI -0.98~2.98), 최대 통증 점수 차이는 0.99점(95% CI -0.59~2.57)으로 뚜렷한 통증 완화 효과가 없었습니다.",
+  "추적 관찰 기간 동안 전체 사망률은 스텐트 시술군과 표준 치료군 모두 동일하게 70%였습니다.",
+  "시술 관련 합병증으로 역행성 췌담관 조영술(ERCP) 후 경미한 췌장염 1건이 보고되었습니다."
+ ],
+ "last_updated": "2026-12-30",
+ "links": {
+  "doi": "10.1080/00365521.2026.2782025",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43252435"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-29",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Scand J Gastroenterol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43252435/"
+ },
+ "summary_ko": "수술이 불가능하고 췌관 확장이 있는 췌장암 환자를 대상으로 완화적 췌관 스텐트(PD stenting) 삽입술의 타당성과 통증 완화 효과를 평가한 전향적 무작위 배정 연구입니다. 20명의 환자를 췌관 스텐트 시술군(10명)과 표준 치료 단독군(10명)으로 나누어 최대 24주간 비교 관찰했습니다. 시술은 가능했으나 통증 점수, 진통제 사용량, 체중 감소, 삶의 질, 생존율에서 뚜렷한 이점을 보이지 못했습니다. 연구진은 작은 표본 수와 진행된 병기로 인해 명확한 결론을 내리기에는 한계가 있다고 결론지었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "A prospective randomized pilot study of palliative pancreatic duct stenting in patients with inoperable pancreatic cancer",
+ "title_ko": "수술 불가능한 췌장암 환자에서 완화적 췌관 스텐트 삽입술의 전향적 무작위 배정 파일럿 연구",
+ "trial": null,
+ "type": "paper"
+}

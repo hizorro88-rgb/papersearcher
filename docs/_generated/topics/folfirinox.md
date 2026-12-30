@@ -22,7 +22,7 @@ search:
 | 시험 | 단계 | 상태 | 국내 |
 |---|---|---|---|
 | [국소 진행성 췌장암 환자에서 전신 항암화학요법과 정위적 자기공명유도 적응방사선치료(SMART)를 비교하는 제3상 임상시험(M…](../trials/NCT07983924.md) | 3상 | 모집 예정 | - |
-| [새로 진단된 전이성 췌관선암 환자를 대상으로 VS-7375를 평가하기 위한 3상 연구](../trials/NCT07963059.md) | 3상 | 모집 중 | - |
+| [새로 진단된 전이성 췌관선암 환자를 대상으로 한 경구용 KRAS G12D 억제제 VS-7375 평가 3상 임상시험](../trials/NCT07963059.md) | 3상 | 모집 중 | - |
 | [췌장 췌관선암 환자의 췌십이지장절제술 시 전중췌장절제술의 효과를 평가하는 임상시험](../trials/NCT07946380.md) | 해당 없음 | 모집 중 | - |
 | [MTAP 결손 췌장암 환자에서 수술 전후 navlimetostat와 변형 FOLFIRINOX 병용요법에 대한 연구](../trials/NCT07905131.md) | 1상/2상 | 모집 예정 | - |
 | [췌장암 치료를 위한 항말라리아제 메플로퀸(Mefloquine) 약물 재창출 1상 임상시험](../trials/NCT07875907.md) | 1상 | 모집 예정 | - |
@@ -30,7 +30,7 @@ search:
 | [췌장암 환자의 근육량 유지와 항암 치료 내성을 돕는 영양 보조제 임상시험](../trials/NCT07870421.md) | 해당 없음 | 모집 예정 | - |
 | [KRAS G12D 변이 진행성·전이성 췌장암 및 대장암 환자에서 GDC-7035의 안전성과 활성을 평가하는 임상시험](../trials/NCT07859085.md) | 1상 | 모집 예정 | - |
 | [진행성 및 전이성 췌장암에서 변형 FOLFIRINOX와 펜타미딘 병용 임상 1상](../trials/NCT07829185.md) | 1상 | 모집 중 | - |
-| [췌장관선암에서 아부토메티닙/데파티닙 및 mFOLFIRINOX 병용 요법의 선행치료 임상시험](../trials/NCT07824960.md) | 1상/2상 | 모집 중 | - |
+| [췌관선암에서 아부토메티닙/데팍티닙 및 mFOLFIRINOX 병용요법의 1/2상 임상시험](../trials/NCT07824960.md) | 1상/2상 | 모집 중 | - |
 | [수술 가능 및 경계성 수술 가능 췌장암 환자에서 SMAD4 유전자형 맞춤형 선행치료를 평가하는 SMART-PANC 2상 임상…](../trials/NCT07748611.md) | 2상 | 모집 중 | - |
 | [전이성 췌장관선암 2차 치료로서 serplulimab, bevacizumab, FOLFIRINOX 또는 NALIRIFOX 병…](../trials/NCT07733050.md) | 2상 | 모집 예정 | - |
 | [KRAS 변이 췌장암 환자를 대상으로 티스렐리주맙 병용 여부에 따른 ELI-002 7P 및 mFOLFIRINOX 치료의 안전…](../trials/NCT07671339.md) | 1상 | 모집 중 | - |
@@ -39,8 +39,8 @@ search:
 | [경계성 절제 가능 또는 절제 불능 췌장암 환자를 위한 종양 내 MMR 백신 주사 임상시험](../trials/NCT07539155.md) | 1상/2상 | 모집 중 | - |
 | [경계성 절제 가능 췌장암 환자에서 선행치료 후 동맥내 미세관류 젬시타빈(gemcitabine)을 평가하는 제1/2상 PRIS…](../trials/NCT07477418.md) | 1상/2상 | 초대 모집 | - |
 | [CLDN18.2 양성 국소 진행성 절제 불가능 또는 전이성 췌장암 환자를 위한 화학요법과 병용한 ANO31905 1/2상 임…](../trials/NCT07444541.md) | 1상/2상 | 모집 중 | - |
-| [전이성 췌장암 환자에서 setidegrasib와 mFOLFIRINOX 또는 NALIRIFOX 병용 투여의 유효성과 안전성 평…](../trials/NCT07409272.md) | 3상 | 모집 중 | 10 |
-| [MTAP 결손 췌장암 환자를 대상으로 BMS-986504를 평가하는 2상 임상시험](../trials/NCT07283705.md) | 2상 | 모집 중 | - |
+| [KRAS G12D 변이 전이성 췌장암 1차 치료에서 세티데그라십(Setidegrasib)과 mFOLFIRINOX 또는 NAL…](../trials/NCT07409272.md) | 3상 | 모집 중 | 10 |
+| [MTAP 유전자 결손 췌장암 환자를 대상으로 한 BMS-986504 2상 임상시험](../trials/NCT07283705.md) | 2상 | 모집 중 | - |
 | [전이성 췌장암 환자를 위한 종양치료전자기장(TTFields)과 화학요법(modFOLFIRINOX) 병용 임상시험](../trials/NCT07284277.md) | 1상/2상 | 모집 중 | - |
 | [전이성 췌장암 환자에서 펠세타코플란과 mFOLFIRINOX 병용 요법을 평가하는 1/2상 임상시험](../trials/NCT07214298.md) | 1상/2상 | 모집 중 | - |
 | [경계성 절제 가능 및 국소 진행성 췌장암 환자에서 PD-L1 항체와 병용한 AG 요법 후 FOLFIRINOX 요법을 시행하는…](../trials/NCT07208539.md) | 2상 | 모집 예정 | - |
@@ -54,7 +54,7 @@ search:
 | [전이성 췌장암 및 악액질 환자를 위한 ponsegromab 평가 제2b/3상 임상시험](../trials/NCT06989437.md) | 2상/3상 | 모집 중 | 10 |
 | [치료 전이가 없는 전이성 췌장암 환자에서 NC410 및 FOLFIRINOX와 Nivolumab(± Ipilimumab) 병용…](../trials/NCT06941857.md) | 2상 | 모집 중 | - |
 | [췌장암 및 비소세포폐암 환자에서 TNG462 병용 투여의 안전성, 내인성, 약동학 및 유효성을 평가하기 위한 임상시험](../trials/NCT06922591.md) | 1상/2상 | 모집 중 | - |
-| [수술로 절제된 췌관선암(PDAC) 환자를 대상으로 한 신항원 개인맞춤형 mRNA 백신 AK154 단독 또는 병용 요법 및 순…](../trials/NCT06913218.md) | 1상 | 모집 중 | - |
+| [수술로 절제된 췌관선암 환자에서 mRNA 백신 AK154 단독 또는 AK104/AK112 병용 및 이어서 mFOLFIRINO…](../trials/NCT06913218.md) | 1상 | 모집 중 | - |
 | [진행성 췌장암 1차 치료 후 젬시타빈+냅-파클리탁셀 유지치료와 mFOLFIRINOX 지속치료를 비교하는 3상 임상시험](../trials/NCT06897644.md) | 3상 | 모집 중 | - |
 | [진행성 췌장선암 환자를 위한 9-ING-41, retifanlimab 및 변형 FOLFIRINOX 병용 요법 (RiLEY)](../trials/NCT06896188.md) | 1상 | 모집 중 | - |
 | [진행성 췌장암 환자를 위한 맞춤형 종양 신항원 mRNA 치료제](../trials/NCT06888648.md) | 1상/2상 | 모집 예정 | - |
@@ -105,12 +105,28 @@ search:
 | [수술 가능한 췌장암 환자에서 개인 맞춤형 종양 백신(PCV)과 PD-L1 억제제 연구](../trials/NCT04161755.md) | 1상 | 진행 중(모집 종료) | - |
 | [수술 가능한 췌장암 환자를 대상으로 한 FOLFIRINOX 병용 digoxin 임상 2상 시험](../trials/NCT04141995.md) | 2상 | 조기 종료 | - |
 | [중국 췌장암 환자에서 수술 후 보조 항암화학요법으로서의 mFOLFIRINOX](../trials/NCT04084496.md) | 2상 | 모집 중 | - |
-| [전이성 췌관선암 환자를 대상으로 한 1차 치료 요법 비교 2상 임상시험](../trials/NCT03487016.md) | 2상 | 완료 | - |
+| [전이성 췌관선암 환자를 위한 1차 치료 임상시험](../trials/NCT03487016.md) | 2상 | 완료 | - |
 | [진행성 췌장선암 치료에서 항암화학요법과 비가역적 전기천공법(IRE)](../trials/NCT03484299.md) | 1상 | 모집 중 | - |
 | [경계성 절제 가능 췌장암 환자에서 방사선치료와 병용한 수술 전 선행치료로서 CAN-2409의 2상 임상시험](../trials/NCT02446093.md) | 2상 | 완료 | - |
 
-## 타임라인 (50)
+## 타임라인 (51)
 
+<a id="pmid-43251416"></a>
+#### [수술 가능 및 경계성 절제 가능 췌관선암 환자에서 선행화학요법 PAXG 대 mFOLFIRINOX 비교: 다기관 실제임상 비교 연구](https://pubmed.ncbi.nlm.nih.gov/43251416/)
+<small>Neoadjuvant PAXG versus mFOLFIRINOX in resectable and borderline resectable pancreatic ductal adenocarcinoma: a multicenter real-world comparative study</small>
+
+`논문` `관찰연구` `신약·치료제` `치료 전반` `수술` · 2026-12-28 · PubMed · Dig Liver Dis · 중요도 0.73
+
+수술 가능(R) 및 경계성 절제 가능(BR) 췌관선암(PDAC) 환자 100명을 대상으로 선행요법인 PAXG와 mFOLFIRINOX의 치료 성적을 후향적으로 비교한 연구입니다. 중앙 무사건 생존기간(EFS)은 PAXG 치료군이 19.8개월로 mFOLFIRINOX 치료군의 11.4개월보다 유의하게 길었습니다(p=0.004). PAXG 치료군은 반응률, 수술 절제율, 림프절 전이가 없는 비율(ypN0) 등 여러 수술 및 종양학적 지표에서 더 우수한 결과를 보였습니다. 부작용 측면에서 PAXG는 혈액학적 독성이 더 높았던 반면, mFOLFIRINOX는 위장관 독성 및 신경병증이 더 흔했습니다.
+
+- 중앙 무사건 생존기간(EFS)은 PAXG군 19.8개월 대 mFOLFIRINOX군 11.4개월로 PAXG가 유의하게 길었습니다(p=0.004).
+- 객관적 반응률(54.2% 대 30.8%)과 수술 절제율(72.9% 대 53.8%) 모두 PAXG군에서 더 높았습니다.
+- PAXG군은 수술 후 림프절 음성(ypN0) 비율(54.2% 대 23.1%)과 CA19-9 50% 이상 감소율(87.9% 대 61.0%)에서도 유의한 우위를 보였습니다.
+- 부작용으로 PAXG는 혈액학적 독성이, mFOLFIRINOX는 위장관 독성 및 신경병증 발생률이 더 높았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43251416/) · [DOI](https://doi.org/10.1016/j.dld.2026.11.043) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43251416)</small>
+
+---
 <a id="pmid-43241247"></a>
 #### [췌장암 전신 요법의 발전과 임상 연구의 최신 동향](https://pubmed.ncbi.nlm.nih.gov/43241247/)
 <small>[Evolution of systemic therapy for pancreatic cancer and frontier exploration in clinical research]</small>

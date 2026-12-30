@@ -1,0 +1,62 @@
+{
+ "abstract": "BACKGROUND: O-GalNAc glycosylation exerts pivotal functions in tumor progression. Although ginsenoside Rg3 possesses anti-tumor activities, it remains unclear whether it modulates glycosylation to interfere with pancreatic cancer (PC) metastasis.\nMETHODS: TCGA database analysis was performed to assess the correlation between GALNT12 expression and clinical prognosis in PC patients. Immunohistochemistry (IHC) was utilized to detect GALNT12 and O-GalNAc glycosylation marker Vicia villosa agglutinin (VVA) in clinical tissue specimens. Cell migration, invasion and glycolysis assays were conducted to evaluate the pro-metastatic malignant phenotypes induced by GALNT12, and animal models were adopted to validate its in vivo metastatic regulatory effects. CETSA, DARTS assays, and in vitro recombinant GALNT12 enzyme activity assays were used to verify the binding of Rg3 to GALNT12 and its inhibitory effect on glycosyltransferase activity, with in vitro and in vivo functional assays jointly confirming the anti-metastatic mechanism of Rg3.\nRESULTS: GALNT12 was overexpressed in PC and positively associated with dismal patient prognosis. GALNT12 overexpression amplified O-GalNAc glycosylation, triggering aberrant glycolysis, cellular migration and invasion in tumor cells. GALNT12 knockdown alleviated pulmonary metastasis. Rg3 targeted and interacted with GALNT12, repressed GALNT12-dependent O-GalNAc glycosylation and glycolysis, and consequently suppressed PC metastasis.\nCONCLUSION: Ginsenoside Rg3 targets GALNT12-mediated O-GalNAc glycosylation to inhibit glycolysis, thereby restraining PC metastasis.",
+ "authors": [
+  "Mo Z",
+  "Xie J",
+  "Cai X",
+  "Chen D",
+  "Zhang X",
+  "Wang Z",
+  "Lin S"
+ ],
+ "categories": [
+  "basic",
+  "drug",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-30",
+ "history": [
+  {
+   "date": "2026-12-30",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43250322",
+ "importance": 0.51,
+ "key_points_ko": [
+  "췌장암 조직에서 GALNT12 발현 증가는 암 환자의 불량한 예후와 유의한 상관관계를 보였습니다.",
+  "GALNT12 과발현은 O-GalNAc 당화를 증가시켜 비정상적 당분해와 암세포 이동 및 침습을 촉진했습니다.",
+  "진세노사이드 Rg3는 GALNT12를 표적하여 활성을 억제함으로써 당분해 및 췌장암의 전이를 억제하는 효과를 보였습니다."
+ ],
+ "last_updated": "2026-12-30",
+ "links": {
+  "doi": "10.1016/j.carres.2026.110219",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43250322"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-21",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Carbohydr Res",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43250322/"
+ },
+ "summary_ko": "본 연구는 인삼 사포닌 성분인 진세노사이드 Rg3(ginsenoside Rg3)가 췌장암의 전이를 억제하는 분자 기전을 규명한 전임상 연구입니다. 연구진은 췌장암 환자 데이터와 조직 분석을 통해 당화 효소인 GALNT12의 과발현이 환자의 불량한 예후와 관련이 있음을 확인했습니다. 세포 및 동물 실험 결과, GALNT12는 비정상적인 당분해(glycolysis)와 암세포 이동 및 침습을 촉진하여 전이를 유발하는 것으로 나타났습니다. 진세노사이드 Rg3는 GALNT12와 직접 결합하여 당화 효소 활성과 당분해 과정을 억제함으로써 췌장암의 전이를 억제했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Ginsenoside Rg3 targets GALNT12-mediated O-GalNAc glycosylation to suppress pancreatic cancer metastasis via inhibiting glycolysis",
+ "title_ko": "진세노사이드 Rg3의 GALNT12 매개 당화 억제를 통한 당분해 및 췌장암 전이 억제 효과",
+ "trial": null,
+ "type": "paper"
+}

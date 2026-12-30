@@ -20,11 +20,11 @@
  "id": "nct:NCT08013499",
  "importance": 0.8,
  "key_points_ko": [
-  "목표 인원은 약 60명이며 미국 내 약 9개 기관에서 진행됩니다.",
-  "계획된 1일 총 투여 용량은 120 mg에서 시작하여 240 mg, 400 mg, 600 mg, 800 mg 등으로 증량합니다.",
-  "연구의 주요 목적은 용량 제한 독성(dose-limiting toxicities)과 부작용을 평가하고 최대 용량을 추정하는 것입니다."
+  "목표 인원은 약 60명의 성인 진행성 고형암 환자입니다.",
+  "계획된 1일 총 투여 용량은 120 mg부터 시작하여 최대 800 mg까지 단계적으로 증량합니다.",
+  "환자들은 질병이 진행되거나 참을 수 없는 부작용이 발생할 때까지 21일 주기로 빈속에 경구 복용합니다."
  ],
- "last_updated": "2026-12-29",
+ "last_updated": "2026-12-30",
  "links": {
   "doi": null,
   "nct": [
@@ -47,7 +47,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT08013499"
  },
- "summary_ko": "이 연구는 RAS 유전자 변이가 있는 진행성 고형암 성인 환자를 대상으로 경구용 실험 약물인 KT-300의 안전성과 내성을 평가하기 위한 최초의 인체 대상(first-in-human) 제1상 임상시험입니다. 췌장관선암(pancreatic ductal adenocarcinoma)을 포함한 비소세포폐암, 대장암 등의 환자들을 대상으로 하며, 부작용을 확인하고 최대 용량 및 제2상 권장 용량을 찾는 것을 목표로 합니다. 환자들은 공복 상태로 21일 주기에 맞춰 매일 경구로 KT-300을 복용하게 됩니다. 총 목표 인원은 약 60명이며 미국 내 약 9개 기관에서 진행됩니다.",
+ "summary_ko": "이 연구는 RAS 유전자 변이가 있는 진행성 고형암 성인 환자를 대상으로 경구용 실험적 약물인 KT-300의 안전성과 내성을 평가하는 임상 1상 시험입니다. 췌장관선암(PDAC)을 포함한 다양한 암 환자를 대상으로 최대 용량 내성(MTD)과 제2상 권장 용량(RP2D)을 확인하는 것을 목표로 합니다. 모든 참가자는 위약 없이 KT-300을 투여받으며, 약동학과 예비 항종양 활성도 함께 측정합니다. 미국 내 약 9개 기관에서 약 60명을 목표로 환자를 모집합니다.",
  "summary_source": "llm",
  "tags": [
   "KT-300",
@@ -62,7 +62,7 @@
   "dose escalation"
  ],
  "title": "A Study of KT-300 in Adults With Advanced Solid Tumors That Have a RAS Mutation",
- "title_ko": "RAS 변이 진행성 고형암 환자를 대상으로 하는 KT-300의 제1상 임상시험",
+ "title_ko": "RAS 변이가 있는 진행성 고형암 성인 환자를 대상으로 한 KT-300 연구",
  "trial": {
   "conditions": [
    "Solid Tumor, Adult",
@@ -80,7 +80,7 @@
     "phone": "+19848494400"
    }
   ],
-  "eligibility_ko": "선정 기준:\n- 만 18세 이상 성인.\n- 국소 진행성 또는 전이성 RAS 변이 고형암(췌장관선암 포함)으로 병리학적 진단을 받은 환자.\n- 표준 치료 또는 승인된 치료를 모두 받았으며, 국소 진행성 또는 전이성 질환에 대해 최소 1가지 이상의 전신 항암 치료를 받은 환자.\n- ECOG 수행능력 점수가 0 또는 1인 환자.\n- RECIST 1.1 기준에 따른 측정 가능한 병변이 있는 환자.\n- 기대 여명이 12주를 초과하는 환자.\n\n제외 기준:\n- 1일 차 기준 28일 이내에 화학요법, 면역요법, 생물학적 제제, 분자표적치료제 등을 투여받은 환자.\n- 3개월 이내에 표적 병원에 방사선 치료를 받은 환자.\n- 1일 차 기준 28일 이내에 대수술을 받은 환자.\n- 탈모를 제외하고 이전 암 치료로 인한 독성이 정상 또는 1등급으로 회복되지 않은 환자.\n- 임상적으로 유의미하거나 조절되지 않는 심장 질환이 있는 환자.",
+  "eligibility_ko": "선정 기준:\n- 18세 이상 성인.\n- 국소진행성 또는 전이성 RAS 변이 고형암(비소세포폐암, 대장암, 췌장관선암, 자궁내막암, 담관암, 악성흑색종)으로 확인된 환자.\n- 국소진행성 또는 전이성 질환에 대해 표준 치료/승인된 치료를 모두 받았으며 최소 1가지 이상의 이전 전신 치료를 받은 환자.\n- ECOG 수행능력 점수 0 또는 1.\n- RECIST 1.1 기준에 따른 측정 가능한 병변이 있는 환자.\n\n제외 기준:\n- 첫 투여 전 28일 이내에 항암화학요법, 면역요법, 생물학적요법, 표적치료제 등을 투여받은 환자.\n- 이전 항암 치료로 인한 독성이 정상 또는 1등급으로 회복되지 않은 환자(탈모 제외).\n- 임상적으로 유의미하거나 조절되지 않는 심장 질환이 있는 환자.\n- 경구 약물 복용을 불가능하게 하는 위장관 질환이 있는 환자.\n- 인간면역결핍바이러스(HIV) 양성 병력이 있는 환자.",
   "eligibility_text": "Inclusion Criteria:\n\n1. Has given written informed consent in accordance with International Council for Harmonisation (ICH) Good Clinical Practice (GCP) guidelines and applicable local regulations.\n2. Is 18 years of age or older.\n3. Has pathologically documented, locally advanced or metastatic RAS-mutated solid tumor (NSCLC, CRC, PDAC, endometrial cancer, cholangiocarcinoma, or malignant melanoma), identified through DNA sequencing of an archival biopsy, ctDNA, or fresh biopsy performed locally or via a central laboratory.\n4. Has received all standard of care/approved therapy and at least 1 prior systemic treatment for locally advanced or metastatic disease (as appropriate), unless contraindicated or deemed unsuitable by the treating physician.\n5. Is able to take oral medications and willing to record daily dosing in a Sponsor-provided diary.\n6. Has an ECOG performance status of 0 or 1.\n7. Has measurable disease by RECIST 1.1.\n8. Has a life expectancy of more than 12 weeks.\n9. Has QTcF of 450 msec or less for men or 470 msec or less for women (average of Screening triplicate ECGs).\n10. Women of childbearing potential must have a negative serum pregnancy test at Screening, agree to use a highly effective method of contraception, and agree not to donate eggs during treatment and for 90 days after the last dose of KT-300.\n11. Men who are sexually active with a woman of childbearing potential must agree to use a highly effective method of contraception and not to donate sperm during treatment and for 90 days after the last dose of KT-300.\n\nExclusion Criteria:\n\n1. Has received chemotherapy, immunotherapy, biologic therapy, molecular targeted therapy, hormonal therapy (except adjuvant endocrine therapy for a history of breast or prostate cancer), or an investigational agent within 28 days of Day 1. Concurrent hormones for non-cancer conditions are allowed.\n2. Has received radiation therapy to a target lesion within 3 months, unless the lesion is progressing. Palliative radiation of isolated non-target lesions is allowed.\n3. Has had major surgery within 28 days of Day 1.\n4. Has unresolved toxicity from prior cancer therapy (not resolved to normal or Grade 1), except alopecia.\n5. Has a history of pneumonitis, interstitial lung disease, or organizing pneumonia that required systemic corticosteroids, or current evidence of pneumonitis/interstitial lung disease on Screening imaging.\n6. Has clinically significant or uncontrolled cardiac disease, including myocarditis; unstable angina within 6 months of Screening; myocardial infarction within 6 months of Day 1; uncontrolled hypertension; symptomatic congestive heart failure (NYHA Class III or IV); or clinically significant (symptomatic) cardiac arrhythmia.\n7. Has GI disease causing inability to take oral medication, malabsorption syndrome, need for intravenous alimentation, or uncontrolled inflammatory GI disease (for example, Crohn's disease, ulcerative colitis).\n8. Is breastfeeding.\n9. Has psychiatric illness or social circumstances that would limit compliance with study requirements and substantially increase the risk of adverse events, or compromised ability to give written informed consent.\n10. Has a known history of, or positive test for, human immunodeficiency virus.",
   "enrollment": 60,
   "has_results": false,
@@ -100,14 +100,14 @@
    "ecog_max": 1,
    "key_exclusions_ko": [
     "조절되지 않는 심장 질환",
-    "간질성 폐질환 또는 폐렴 병력",
-    "경구 약물 복용을 방해하는 위장관 질환",
-    "인체면역결핍바이러스(HIV) 감염 병력"
+    "이전 암 치료로 인한 미회복 독성",
+    "경구 약물 흡수 장애 등 위장관 질환",
+    "인간면역결핍바이러스(HIV) 감염 병력"
    ],
    "max_prior_lines": 1,
    "measurable_required": true,
    "min_prior_lines": 1,
-   "notes_ko": "이전 치료를 1가지 이상 받은 RAS 변이 진행성 췌장암 환자를 위한 시험입니다.",
+   "notes_ko": "이전 치료를 1가지 이상 받은 RAS 변이 국소진행성 또는 전이성 췌장암 환자",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [

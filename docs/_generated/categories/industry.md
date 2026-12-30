@@ -16,12 +16,29 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 84건 · 최근 30일 29건
+전체 84건 · 최근 30일 28건
 
 월별 보기: [2026-12](industry/2026-12.md) · [2026-11](industry/2026-11.md) · [2026-10](industry/2026-10.md)
 
 ## 최근 30일
 
+<a id="nct-nct07671937"></a>
+#### [다학제 종양 위원회에 체계적인 환자 보고 평가 통합: INSPIRE 연구](https://clinicaltrials.gov/study/NCT07671937)
+<small>INtegrating Systematic PatIent-Reported Evaluations in Multi-Disciplinary Tumor Boards: The INSPIRE Study</small>
+
+`임상시험` `기타` `지지요법·삶의질` `치료 전반` `제약사·규제` · 2026-06-26 · ClinicalTrials.gov · University of Alabama at Birmingham · 중요도 0.65
+
+**NCT07671937** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07671937.md)
+
+췌장암, 유방암, 부인과암 환자를 대상으로 다학제 종양 위원회(MDTB) 논의 시 전자 환자 보고 결과(ePRO)를 체계적으로 통합하는 중재의 효과를 평가하는 임상시험입니다. 전향적 관찰 코호트에 이어 무작위 배정 비교 연구(RCT)로 진행되며 총 2,748명을 등록할 예정입니다. 참여 환자는 등록 시점, 3개월, 6개월에 신체 기능, 삶의 질, 영양, 인지 기능 및 치료 선호도 등에 관한 설문지를 작성하게 됩니다. 중재군으로 배정된 환자의 설문 요약 정보는 다학제 진료 논의 시 슬라이드 형태로 의료진에게 제공되어 치료 결정에 활용됩니다.
+
+- 다학제 종양 위원회 논의 과정에서 전자 환자 보고 결과(ePRO)를 제공하는 INSPIRE 중재의 효과를 검증하는 연구입니다.
+- 총 2,748명의 암 환자를 대상으로 등록 시점과 3개월, 6개월 뒤 신체 기능, 삶의 질, 치료 선호도 설문을 수집합니다.
+- 중재군 환자의 전신 쇠약도, 치료 선호도, 병원 방문 거리 정보가 다학제 회의 슬라이드로 요약되어 공유됩니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT07671937) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07671937)</small>
+
+---
 <a id="pmid-43240157"></a>
 #### [비진단적 조직검사 후 의심되는 국소 자가면역성 췌장염: 임상의는 어떻게 대처해야 하는가?](https://pubmed.ncbi.nlm.nih.gov/43240157/)
 <small>Suspected focal autoimmune pancreatitis after a nondiagnostic biopsy: How should clinicians proceed?</small>
@@ -431,36 +448,5 @@ search:
 - 중등도 신체활동은 통계적으로 유의하지 않았습니다(위험비[HR] 0.85, 95% 신뢰구간 0.71-1.03).
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43106688/) · [DOI](https://doi.org/10.1002/cnr2.70777) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13816339/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43106688)</small>
-
----
-<a id="pmid-43102982"></a>
-#### [췌장암 임상시험에서의 비용 평가: 고가치 치료를 위한 시사점](https://pubmed.ncbi.nlm.nih.gov/43102982/)
-<small>Cost Evaluation in Pancreatic Cancer Clinical Trials: Implications for High-Value Care</small>
-
-`논문` `종설` `치료 전반` `지지요법·삶의질` `제약사·규제` `임상시험` · 2026-11-27 · PubMed · Am Surg · 중요도 0.72
-
-이 연구는 ClinicalTrials.gov를 통해 췌장암 임상시험에서 비용이 어떻게 평가되고 있는지 조사했습니다. 총 4773개의 췌장암 임상시험 중 비용을 주요 결과로 다룬 경우는 5건(0.1%), 부차적 결과로 다룬 경우는 53건(1.1%)에 불과했습니다. 비용을 결과로 포함한 임상시험 중 대부분은 중재적 연구였으며, 주로 지지 요법(supportive care)이나 수술(surgery)과 관련이 있었습니다. 연구진은 췌장암 임상시험에서 비용 평가의 부족이 환자와 의료 시스템에 미치는 영향을 평가하기 어렵게 만든다고 지적했습니다.
-
-- 총 4773개의 췌장암 임상시험 중 비용을 주요 결과로 포함한 경우는 5건(0.1%)뿐이었습니다.
-- 비용을 결과로 다룬 74건의 임상시험 중 53건(1.1%)은 부차적 결과, 16건(0.3%)은 탐색적 결과였습니다.
-- 비용을 포함한 임상시험 중 52건(70%)이 중재적 연구였으며, 주요 중재는 수술(38%)과 지지 요법(37%)이었습니다.
-- 비용 결과와 비용 효과 분석의 부족은 환자, 보험사, 의료 시스템에 미치는 영향을 평가하는 데 장애물이 됩니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43102982/) · [DOI](https://doi.org/10.1177/00031348261513880) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43102982)</small>
-
----
-<a id="pmid-43105805"></a>
-#### [조기 발병 췌장암: 뚜렷한 종양 아형에 대한 근거 - 체계적 문헌고찰 및 메타분석](https://pubmed.ncbi.nlm.nih.gov/43105805/)
-<small>Early-onset pancreatic cancer: evidence for a distinct tumor subtype-a systematic review and meta-analysis</small>
-
-`논문` `종설` `진단·조기발견` `기초연구` `신약·치료제` `제약사·규제` · 2026-11-18 · PubMed · ESMO Gastrointest Oncol · 중요도 0.68
-
-55세 이하에서 발생하는 조기 발병 췌장암(EOPC)과 일반 발병 췌장암(AOPC)의 특성을 비교 분석한 체계적 문헌고찰 및 메타분석 연구입니다. 총 25개의 관찰 연구에서 조기 발병 환자 18,366명과 일반 발병 환자 295,317명의 데이터를 종합 분석했습니다. 연구 결과 조기 발병 췌장암은 남성과 흡연자에서 더 흔하게 발생했습니다. 또한 일반 발병 환자에 비해 KRAS, TP53, CDKN2A, SMAD4 등 주요 유전자 변이의 빈도가 더 낮았습니다.
-
-- 조기 발병 췌장암은 남성(교차비 1.38)과 흡연자(교차비 1.52)에서 발생 비율이 더 높았습니다.
-- 조기 발병 환자군은 일반 발병 환자군에 비해 KRAS 유전자 변이 빈도가 유의하게 낮았습니다(교차비 0.54, 95% 신뢰구간 0.46-0.65).
-- TP53, CDKN2A, SMAD4 등 주요 체세포 드라이버 유전자 변이 비율도 조기 발병 환자에서 더 낮게 보고되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43105805/) · [DOI](https://doi.org/10.1016/j.esmogo.2026.100432) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13813825/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43105805)</small>
 
 ---

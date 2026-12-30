@@ -1,0 +1,62 @@
+{
+ "abstract": "BACKGROUND: Blood proteomic biomarkers may provide etiologic insights into pancreatic ductal adenocarcinoma (PDAC). We investigated associations between genetically predicted plasma proteins and PDAC risk using Mendelian randomization (MR) and examined identified proteins with incident PDAC using proteomics data from two prospective cohorts.\nMETHODS: We used cis-acting protein quantitative trait loci (pQTLs, P<5 × 10-8) as instrumental variables for 1985 plasma proteins from UK Biobank (UKB, n=34,557) and 1725 proteins (1789 aptamers) from deCODE (n=35,559) and applied to PDAC summary statistics from PanScan1-3/PanC4 and FinnGen genome-wide association meta-analyses (10,463 cases/387,576 controls of European ancestry). Top MR-identified proteins were further confirmed using Cox proportional hazard models within UKB (n=50,068, 122 PDAC cases) and Atherosclerosis Risk in Communities Study (ARIC) (n=9476, 88 PDAC cases).\nRESULTS: MR identified 36 genetucally predicted proteins associated with PDAC after Bonferroni correction (P  UKB<2.5 × 10-5; P  deCODE<2.8 × 10-5), of which 15 were cross-validated. Ten proteins were previously identified (BGAT, CTRB1, REG1A, FUT3, AMY2A, AMY2B, GRP, IDUA, LGR4, and KRT18), while 26 (e.g., LEFTY2, MST1, and ITIH3) were newly identified (OR = 0.26-2.18). Plasma BGAT and ITIH3 levels were nominally associated with incident PDAC in UKB-ARIC meta-analysis (HR = 1.20 and 1.17, P<0.05), but these associations did not remain significant after false discovery rate correction.\nCONCLUSIONS: Multiple genetically predicted plasma proteins were associated with PDAC. Associations for plasma BGAT (determines non-O blood group) and ITIH3 (inflammation and extracellular matrix remodeling) were normal in prospective cohorts.",
+ "authors": [
+  "Zhang T",
+  "Godbole D",
+  "Wang Z",
+  "Wang X",
+  "Dutta D",
+  "Liu J",
+  "Mohindroo C",
+  "Katta S"
+ ],
+ "categories": [
+  "diagnosis",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-30",
+ "history": [
+  {
+   "date": "2026-12-30",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43251564",
+ "importance": 0.77,
+ "key_points_ko": [
+  "멘델 무작위 배정 분석을 통해 췌장암 발병 위험과 유의미하게 연관된 혈장 단백질 36개를 확인했습니다.",
+  "발견된 단백질 중 10개(BGAT, CTRB1 등)는 기존에 보고된 것이며, 26개(LEFTY2, MST1, ITIH3 등)는 새로 확인되었습니다(오즈비 0.26~2.18).",
+  "전향적 코호트 메타분석에서 혈장 BGAT(HR 1.20) 및 ITIH3(HR 1.17) 수치가 췌장암 발생과 연관성을 보였습니다(P<0.05)."
+ ],
+ "last_updated": "2026-12-30",
+ "links": {
+  "doi": "10.1093/jnci/djag510",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43251564"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-28",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Natl Cancer Inst",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43251564/"
+ },
+ "summary_ko": "이 연구는 혈액 내 단백질 바이오마커와 췌관선암(PDAC) 발병 위험 간의 인과적 연관성을 규명하기 위해 진행되었습니다. 연구진은 대규모 유전체 및 단백체 데이터를 기반으로 멘델 무작위 배정(Mendelian randomization) 분석을 시행하여 췌장암 위험과 연관된 36개의 단백질을 확인했습니다. 이 중 10개는 기존에 보고된 단백질이었으며 26개는 새롭게 확인된 단백질입니다. 전향적 코호트 분석에서는 BGAT와 ITIH3 단백질 수치가 췌장암 발생과 잠재적 연관성을 보였습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Plasma proteome and pancreatic ductal adenocarcinoma risk: a mendelian randomization and observational analysis",
+ "title_ko": "혈장 단백체와 췌관선암 발병 위험: 멘델 무작위 배정 및 관찰 연구",
+ "trial": null,
+ "type": "paper"
+}

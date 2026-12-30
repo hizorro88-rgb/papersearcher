@@ -29,7 +29,7 @@
   "목표 연구 대상자 수는 총 171명입니다.",
   "연구 치료는 내약성이 유지되는 동안 또는 최대 1년까지 지속됩니다."
  ],
- "last_updated": "2026-12-29",
+ "last_updated": "2026-12-30",
  "links": {
   "doi": null,
   "nct": [
@@ -52,8 +52,8 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT05846516"
  },
- "summary_ko": "이 연구는 진행성 췌장암(advanced pancreatic cancer) 성인 환자를 대상으로 면역요법의 안전성과 내약성을 평가하는 1상 임상시험입니다. 환자들은 암세포를 파괴하고 면역계를 돕는 단백질 치료제(ATP150/ATP152/ATP162) 및 바이러스(VSV-GP154)를 면역관문억제제 후보 물질인 ezabenlimab과 병용하여 투여받습니다. 연구의 주 목적은 단독 또는 병용 시 환자가 견딜 수 있는 최고 용량을 찾는 것입니다. 초록에 따르면 본 연구의 환자 모집은 중단되었습니다.",
- "summary_source": "llm",
+ "summary_ko": "This study has stopped recruitment. Adults with advanced pancreatic cancer participate in this study.",
+ "summary_source": "excerpt",
  "tags": [],
  "title": "A Study to Evaluate ATP150/ATP152/ATP162, VSV-GP154 and Ezabenlimab in Patients With Pancreatic Ductal Adenocarcinoma",
  "title_ko": "진행성 췌장암 환자에서 ATP150/ATP152/ATP162, VSV-GP154 및 ezabenlimab을 평가하는 임상시험",
@@ -91,32 +91,20 @@
    "biomarkers_excluded": [],
    "biomarkers_required": [],
    "ecog_max": 1,
-   "key_exclusions_ko": [
-    "위장관 폐쇄",
-    "지난 3년 이내의 다른 악성 종양",
-    "면역요법 치료력",
-    "활동성 자가면역 질환"
-   ],
+   "key_exclusions_ko": [],
    "max_prior_lines": null,
    "measurable_required": null,
-   "min_prior_lines": 1,
-   "notes_ko": "표준 치료 후 진행이 없거나 절제술을 받은 췌장관선암 환자를 위한 1상 임상시험입니다.",
+   "min_prior_lines": null,
+   "notes_ko": "",
    "prior_excluded": [
     "immunotherapy"
    ],
-   "prior_required": [
-    "gemcitabine",
-    "FOLFIRINOX",
-    "platinum",
-    "fluoropyrimidine",
-    "irinotecan"
-   ],
+   "prior_required": [],
    "setting": [
     "metastatic",
-    "locally_advanced",
     "adjuvant"
    ],
-   "source": "llm"
+   "source": "rules"
   },
   "max_age": null,
   "min_age": "18 Years",

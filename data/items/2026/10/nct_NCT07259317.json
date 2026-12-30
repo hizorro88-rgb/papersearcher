@@ -27,7 +27,7 @@
   "중재 약물은 relacorilant, nab-paclitaxel, gemcitabine입니다.",
   "이전에 전이성 PDAC에 대한 전신 항암 화학요법을 받지 않은 환자를 대상으로 합니다."
  ],
- "last_updated": "2026-12-29",
+ "last_updated": "2026-12-30",
  "links": {
   "doi": null,
   "nct": [
@@ -50,8 +50,8 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT07259317"
  },
- "summary_ko": "이 임상시험은 이전에 전신 항암 치료를 받지 않은 전이성 췌장관선암(PDAC) 환자를 대상으로 relacorilant와 nab-paclitaxel, gemcitabine 병용 요법의 안전성과 내독성, 용량, 약동학(PK), 유효성을 평가하기 위한 2부 구성의 제2상 연구입니다. 1부(용량 탐색)에서는 약 6명의 환자를 대상으로 적정 용량과 일정을 찾고, 2부(확대)에서는 1부에서 확인된 최적의 용량으로 치료를 진행합니다. 목표 환자 수는 총 80명이며, 현재 환자를 모집 중입니다.",
- "summary_source": "llm",
+ "summary_ko": "This is a 2-part, Phase 2 study to evaluate the safety, tolerability, dosing, pharmacokinetics (PK), and efficacy of relacorilant in combination with nab-paclitaxel and gemcitabine in chemotherapy-naïve patients with metastatic pancreatic adenocarcinoma (PDAC). This study will include 2 parts.",
+ "summary_source": "excerpt",
  "tags": [
   "Pancreatic",
   "Adenocarcinoma",
@@ -92,25 +92,17 @@
    ],
    "biomarkers_required": [],
    "ecog_max": 1,
-   "key_exclusions_ko": [
-    "이전에 gemcitabine 또는 nab-paclitaxel 치료를 받은 병력",
-    "BRCA 유전자 변이",
-    "1등급을 초과하는 말초 신경병증",
-    "3년 이내의 다른 암 병력"
-   ],
+   "key_exclusions_ko": [],
    "max_prior_lines": 0,
-   "measurable_required": true,
-   "min_prior_lines": 0,
-   "notes_ko": "이전 치료를 받지 않은 전이성 췌장관선암 환자를 위한 임상시험입니다.",
-   "prior_excluded": [
-    "gemcitabine",
-    "taxane"
-   ],
+   "measurable_required": null,
+   "min_prior_lines": null,
+   "notes_ko": "",
+   "prior_excluded": [],
    "prior_required": [],
    "setting": [
     "metastatic"
    ],
-   "source": "llm"
+   "source": "rules"
   },
   "max_age": null,
   "min_age": "18 Years",
