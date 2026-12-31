@@ -31,11 +31,11 @@
   "기전 분석 결과, ENO2 결핍은 WNT/c-Myc-HIF-1α 신호전달과 MIF 분비를 유의하게 감소시켰습니다.",
   "HIF-1α는 Mif 촉진자 부위에 결합하며, 약리학적 억제 및 보충 실험을 통해 ENO2 관련 WNT/c-Myc-HIF-1α/MIF 조절 축이 확인되었습니다."
  ],
- "last_updated": "2026-12-30",
+ "last_updated": "2026-12-31",
  "links": {
   "doi": "10.1002/ctm2.70915",
   "nct": [],
-  "pmcid": null,
+  "pmcid": "PMC13918005",
   "pmid": "43251713"
  },
  "pub_types": [

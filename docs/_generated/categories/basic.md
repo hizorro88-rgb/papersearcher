@@ -16,42 +16,102 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 795건 · 최근 30일 254건
+전체 798건 · 최근 30일 256건
 
 월별 보기: [2026-12](basic/2026-12.md) · [2026-11](basic/2026-11.md) · [2026-10](basic/2026-10.md)
 
 ## 최근 30일
 
 <a id="nct-nct07906691"></a>
-#### [건강한 참가자를 대상으로 정맥 투여 후 HRS-4642의 약동학에 미치는 Itraconazole의 영향을 평가하기 위한 연구](https://clinicaltrials.gov/study/NCT07906691)
+#### [건강한 참가자를 대상으로 정맥 투여된 HRS-4642의 약동학에 미치는 Itraconazole의 영향을 평가하기 위한 연구](https://clinicaltrials.gov/study/NCT07906691)
 <small>A Study to Assess the Effect of Itraconazole on the Pharmacokinetics of HRS-4642 Following Intravenous Infusion in Healthy Participants</small>
 
 `임상시험` `1상` `신약·치료제` `기초연구` · 2026-10-30 · ClinicalTrials.gov · Shanghai Hengrui Pharmaceutical Co., Ltd. · 중요도 0.80
 
 **NCT07906691** · 1상 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07906691.md)
 
-본 임상시험은 건강한 성인 참가자를 대상으로 정맥 주사로 투여된 시험약 HRS-4642의 약동학(pharmacokinetics)에 Itraconazole이 미치는 영향을 평가하기 위한 단일기관, 단일군, 공개, 고정 순서 연구입니다. 대상 질환은 췌장암(pancreatic cancer)과 관련이 있으나, 본 연구 자체는 건강한 참가자 18명을 대상으로 진행됩니다. 초록에 명시된 효능이나 생존기간 결과는 없습니다.
+본 임상시험은 건강한 성인 참가자를 대상으로 Itraconazole이 HRS-4642 정맥 주사의 약동학(pharmacokinetics)에 미치는 영향을 조사하기 위해 진행되는 단일기관, 단일군, 공개, 고정 순서 연구입니다. 18세에서 45세 사이의 건강한 참가자 18명을 목표로 하며, 시험약으로 HRS-4642와 Itraconazole 캡슐이 사용됩니다. 본 연구는 건강한 자원자를 대상으로 하며 환자를 대상으로 하지 않습니다. 초록에 명시되지 않은 임상적 효과 및 결과는 초록에 명시되지 않았습니다.
 
-- 목표 인원은 18명이며 건강한 참가자를 대상으로 진행하는 1상 임상시험입니다.
-- 정맥 주사된 HRS-4642의 약동학 변화를 Itraconazole 투여와 함께 평가합니다.
-- 국내 기관은 참여하지 않습니다.
+- 목표 인원은 18명입니다.
+- 대상 연령은 18세부터 45세까지의 건강한 참가자입니다.
+- 국내 기관 수는 0곳입니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07906691) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07906691)</small>
 
 ---
-<a id="pmid-43252994"></a>
-#### [베타 작용제 사용과 췌관선암의 불량한 예후의 연관성: 인구 기반 연구 및 시험관 내 중개 검증](https://pubmed.ncbi.nlm.nih.gov/43252994/)
-<small>β-Agonist Use Is Associated with Worse Outcomes in Pancreatic Ductal Adenocarcinoma: A Population-Based Study with In Vitro Translational Validation</small>
+<a id="pmid-43254511"></a>
+#### [암에서 WISP1/CCN4의 맥락 의존적 역할과 췌관선암종에 대한 시사점](https://pubmed.ncbi.nlm.nih.gov/43254511/)
+<small>Context-dependent Roles of WISP1/CCN4 in Cancer and Their Implications for Pancreatic Ductal Adenocarcinoma</small>
 
-`논문` `관찰연구` `신약·치료제` `치료 전반` `기초연구` · 2026-12-29 · PubMed · J Am Coll Surg · 중요도 0.77
+`논문` `종설` `기초연구` `치료 전반` · 2027-01-01 · PubMed · Anticancer Res · 중요도 0.71
 
-다기관 연구 네트워크인 TriNetX 데이터를 활용하여 2010년부터 2023년까지 진단된 췌장암 성인 환자에서 베타 작용제(β-agonist) 만성 복용과 예후 간의 관계를 분석했습니다. 성향 점수 매칭을 통해 베타 작용제 투약군과 대조군 3,779쌍을 비교한 결과, 투약군의 전체 생존기간이 유의하게 짧았습니다. 근치적 절제 수술을 받은 환자군에서도 베타 작용제 복용은 전이성 재발 위험을 높이는 것으로 나타났습니다. 추가 세포 실험(MiaPaCa-2, Panc-1)에서도 아드레날린(에피네프린) 처리가 췌장암 세포의 증식, 이동, 침습을 촉진함을 확인했습니다.
+이 논문은 여러 암종에서 WISP1(CCN4) 단백질이 암을 촉진하거나 억제하는 상반된 역할에 대한 연구 결과를 정리한 종설(Review)입니다. WISP1은 대부분의 암에서 증식, 침습, 혈관 신생 및 약물 저항성을 촉진하지만, 일부 흑색종이나 간세포암에서는 종양 억제 효과도 보고되었습니다. 췌관선암(PDAC)의 경우 높은 WISP1 발현이 진행된 병기, 간 전이, 짧은 생존기간과 연관되어 있는 것으로 나타났습니다. 저자들은 췌장암의 기질 환경에서 암세포, 췌장 성상세포, 암 연관 섬유아세포 등 세포 기원에 따른 세부적인 역할 규명이 필요하다고 결론지었습니다.
 
-- 성향 점수 매칭을 거친 3,779쌍의 분석에서 베타 작용제 복용군의 중앙 전체 생존기간은 18.3개월로 대조군의 24.6개월에 비해 유의하게 짧았습니다(p < 0.0001).
-- 만성 폐질환 환자를 대상으로 한 다변량 분석에서도 베타 작용제 복용은 사망 위험 증가와 연관되었습니다(위험비 1.253, 95% 신뢰구간 1.17-1.34, p < 0.0001).
-- 근치적 수술을 받은 환자군에서 베타 작용제 노출은 전이성 재발 위험을 37% 증가시켰습니다(위험비 1.37, 95% 신뢰구간 1.16-1.60, p < 0.0001).
+- WISP1은 대부분의 암에서 Akt, ERK, Hippo 경로 등을 통해 암세포 증식, 전이 및 약물 저항성을 촉진합니다.
+- 췌관선암(PDAC)에서 WISP1의 높은 발현은 진행된 병기, 간 전이 발생 및 짧은 생존기간과 유의한 연관성을 보였습니다.
+- 췌장암 내 암세포와 기질세포(성상세포, 암 연관 섬유아세포) 중 어느 세포에서 유래했는지에 따라 명확한 종양 촉진 혹은 억제 역할을 밝히는 추가 연구가 필요합니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43252994/) · [DOI](https://doi.org/10.1097/XCS.0000000000002357) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43252994)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43254511/) · [DOI](https://doi.org/10.21873/anticanres.18524) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43254511)</small>
+
+---
+<a id="pmid-43253678"></a>
+#### [기전적으로 구별되는 스트레스 요인이 유발하는 췌장암 세포의 자극 및 세포주 특이적 노화 프로그램](https://pubmed.ncbi.nlm.nih.gov/43253678/)
+<small>Mechanistically distinct stressors induce stimulus- and cell line-specific senescence programs in pancreatic cancer</small>
+
+`논문` `전임상` `기초연구` · 2026-12-29 · PubMed · Acta Histochem · 중요도 0.61
+
+췌장암 세포주(Panc-1 및 MiaPaCa-2)에서 DNA 손상, 복제 스트레스, 산화 스트레스 등 서로 다른 자극이 세포 노화(cellular senescence)에 미치는 분자적·기능적 영향을 비교한 기초 연구입니다. 연구진은 doxorubicin(독소루비신), hydroxyurea(하이드록시우레아), H2O2(과산화수소)를 이용해 각 스트레스에 따른 세포 반응을 분석했습니다. 모든 자극이 세포 증식 정지를 유도했으나, DNA 손상 자극은 주로 DNA 손상 반응(DDR)을 활성화했고 산화 스트레스는 활성산소(ROS) 축적을 두드러지게 유발했습니다. 이러한 차이는 향후 췌장암의 노화 유도 요법 및 세놀리틱(노화세포 제거) 병용 치료 전략 개발에 기초 정보를 제공합니다.
+
+- 세 가지 스트레스 자극 모두 췌장암 세포에서 SA-β-gal 양성률 약 94%, C12FDG 활성 약 81%, G0/G1기 정지 최대 76%를 보이며 안정적인 세포 노화를 유도했습니다.
+- 독소루비신과 하이드록시우레아는 DNA 손상 반응 지표(γ-H2AX)를 유의하게 증가시켰고(Panc-1에서 각각 3.9배, 3.3배 증가), 과산화수소는 가장 높은 활성산소 수준을 유도했습니다.
+- 노화가 유도된 세포에서는 노화 연관 분비 표현형(SASP)인 IL-6(최대 89pg/mL) 및 IL-8(최대 152pg/mL)의 분비가 유의하게 증가했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43253678/) · [DOI](https://doi.org/10.1016/j.acthis.2026.152396) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43253678)</small>
+
+---
+<a id="pmid-43255412"></a>
+#### [췌장암 종양 미세환경 모델링을 위한 표준화된 췌장 성상세포 유래 기질 플랫폼 개발](https://pubmed.ncbi.nlm.nih.gov/43255412/)
+<small>Development of a Standardized Pancreatic Stellate Cell-Derived Matrix Platform for Pancreatic Tumor Microenvironment Modeling</small>
+
+`논문` `전임상` `기초연구` · 2026-12-14 · PubMed · Res Sq · 중요도 0.59
+
+본 연구는 췌장암의 치료 저항성을 유발하는 종양 미세환경을 모사하기 위해 췌장 성상세포(PSC) 유래 기질 플랫폼을 개발했습니다. 췌장 성상세포에 비타민 C(아스코르브산)를 투여하여 8일간 세포외 기질(ECM) 분비를 유도한 후 세포를 제거하는 방식으로 3차원 세포 유래 기질(CDM)을 제작했습니다. 이렇게 제작된 기질 위에서 BxPC-3 췌장암 세포가 11일 동안 안정적으로 성장하는 것을 확인했습니다. 본 플랫폼은 종양과 기질 간 상호작용 및 약물 저항성을 연구하는 데 유용하게 활용될 수 있습니다.
+
+- 췌장 성상세포에 50 μg/mL의 아스코르브산을 처리하여 8일 동안 배양한 후 세포외 기질을 보존한 기질을 제작했습니다.
+- 면역세포화학(ICC) 검사를 통해 콜라겐 I(collagen I) 및 피브로넥틴(fibronectin) 세포외 기질 성분이 풍부하게 형성되었음을 확인했습니다.
+- 세포가 제거된 기질 플랫폼 상에서 BxPC-3 췌장암 세포주가 11일 동안 지속적으로 성장했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43255412/) · [DOI](https://doi.org/10.21203/rs.3.rs-11950111/v1) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13916822/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43255412)</small>
+
+---
+<a id="pmid-43251713"></a>
+#### [ENO2가 호중구 유입과 호중구 세포외 덫 형성을 통해 췌장암 전이를 촉진함](https://pubmed.ncbi.nlm.nih.gov/43251713/)
+<small>ENO2 promotes pancreatic cancer metastasis through neutrophil recruitment and NET formation</small>
+
+`논문` `전임상` `기초연구` `임상시험` `신경내분비종양` · 2027-01-01 · PubMed · Clin Transl Med · 중요도 0.56
+
+본 연구는 에놀라아제 2(ENO2)가 호중구 세포외 덫(NET) 형성 및 췌장암 전이에 미치는 영향과 기전을 조사한 기초 연구입니다. 세포 및 췌장암 동물 모델에서 CRISPR-Cas9을 이용해 ENO2를 억제한 결과, 암세포 이동, 종양 성장, 간 전이 및 호중구 침윤이 감소했습니다. 기전적으로 ENO2 결핍은 WNT/c-Myc-HIF-1α 축과 대식세포 이동 억제 인자(MIF)의 분비를 감소시키는 것으로 나타났습니다. 연구진은 ENO2가 췌장암의 잠재적인 바이오마커이자 치료 표적이 될 수 있다고 결론지었습니다.
+
+- ENO2 결핍은 췌장암 세포의 이동, 호중구 세포외 덫(NET) 형성, 종양 성장, 호중구 침윤 및 간 전이를 억제했습니다.
+- 기전 분석 결과, ENO2 결핍은 WNT/c-Myc-HIF-1α 신호전달과 MIF 분비를 유의하게 감소시켰습니다.
+- HIF-1α는 Mif 촉진자 부위에 결합하며, 약리학적 억제 및 보충 실험을 통해 ENO2 관련 WNT/c-Myc-HIF-1α/MIF 조절 축이 확인되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43251713/) · [DOI](https://doi.org/10.1002/ctm2.70915) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13918005/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43251713)</small>
+
+---
+<a id="pmid-43251564"></a>
+#### [혈장 단백체와 췌관선암 발병 위험: 멘델 무작위 배정 및 관찰 연구](https://pubmed.ncbi.nlm.nih.gov/43251564/)
+<small>Plasma proteome and pancreatic ductal adenocarcinoma risk: a mendelian randomization and observational analysis</small>
+
+`논문` `관찰연구` `진단·조기발견` `기초연구` · 2026-12-28 · PubMed · J Natl Cancer Inst · 중요도 0.77
+
+이 연구는 혈액 내 단백질 바이오마커와 췌관선암(PDAC) 발병 위험 간의 인과적 연관성을 규명하기 위해 진행되었습니다. 연구진은 대규모 유전체 및 단백체 데이터를 기반으로 멘델 무작위 배정(Mendelian randomization) 분석을 시행하여 췌장암 위험과 연관된 36개의 단백질을 확인했습니다. 이 중 10개는 기존에 보고된 단백질이었으며 26개는 새롭게 확인된 단백질입니다. 전향적 코호트 분석에서는 BGAT와 ITIH3 단백질 수치가 췌장암 발생과 잠재적 연관성을 보였습니다.
+
+- 멘델 무작위 배정 분석을 통해 췌장암 발병 위험과 유의미하게 연관된 혈장 단백질 36개를 확인했습니다.
+- 발견된 단백질 중 10개(BGAT, CTRB1 등)는 기존에 보고된 것이며, 26개(LEFTY2, MST1, ITIH3 등)는 새로 확인되었습니다(오즈비 0.26~2.18).
+- 전향적 코호트 메타분석에서 혈장 BGAT(HR 1.20) 및 ITIH3(HR 1.17) 수치가 췌장암 발생과 연관성을 보였습니다(P<0.05).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43251564/) · [DOI](https://doi.org/10.1093/jnci/djag510) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43251564)</small>
 
 ---
 <a id="pmid-43251575"></a>
@@ -69,19 +129,19 @@ search:
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43251575/) · [DOI](https://doi.org/10.1093/jncics/pkag143) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43251575)</small>
 
 ---
-<a id="pmid-43251564"></a>
-#### [혈장 단백체와 췌관선암 발병 위험: 멘델 무작위 배정 및 관찰 연구](https://pubmed.ncbi.nlm.nih.gov/43251564/)
-<small>Plasma proteome and pancreatic ductal adenocarcinoma risk: a mendelian randomization and observational analysis</small>
+<a id="pmid-43252994"></a>
+#### [베타 작용제 사용과 췌관선암의 불량한 예후의 연관성: 인구 기반 연구 및 시험관 내 중개 검증](https://pubmed.ncbi.nlm.nih.gov/43252994/)
+<small>β-Agonist Use Is Associated with Worse Outcomes in Pancreatic Ductal Adenocarcinoma: A Population-Based Study with In Vitro Translational Validation</small>
 
-`논문` `관찰연구` `진단·조기발견` `기초연구` · 2026-12-28 · PubMed · J Natl Cancer Inst · 중요도 0.77
+`논문` `관찰연구` `신약·치료제` `치료 전반` `기초연구` · 2026-12-29 · PubMed · J Am Coll Surg · 중요도 0.77
 
-이 연구는 혈액 내 단백질 바이오마커와 췌관선암(PDAC) 발병 위험 간의 인과적 연관성을 규명하기 위해 진행되었습니다. 연구진은 대규모 유전체 및 단백체 데이터를 기반으로 멘델 무작위 배정(Mendelian randomization) 분석을 시행하여 췌장암 위험과 연관된 36개의 단백질을 확인했습니다. 이 중 10개는 기존에 보고된 단백질이었으며 26개는 새롭게 확인된 단백질입니다. 전향적 코호트 분석에서는 BGAT와 ITIH3 단백질 수치가 췌장암 발생과 잠재적 연관성을 보였습니다.
+다기관 연구 네트워크인 TriNetX 데이터를 활용하여 2010년부터 2023년까지 진단된 췌장암 성인 환자에서 베타 작용제(β-agonist) 만성 복용과 예후 간의 관계를 분석했습니다. 성향 점수 매칭을 통해 베타 작용제 투약군과 대조군 3,779쌍을 비교한 결과, 투약군의 전체 생존기간이 유의하게 짧았습니다. 근치적 절제 수술을 받은 환자군에서도 베타 작용제 복용은 전이성 재발 위험을 높이는 것으로 나타났습니다. 추가 세포 실험(MiaPaCa-2, Panc-1)에서도 아드레날린(에피네프린) 처리가 췌장암 세포의 증식, 이동, 침습을 촉진함을 확인했습니다.
 
-- 멘델 무작위 배정 분석을 통해 췌장암 발병 위험과 유의미하게 연관된 혈장 단백질 36개를 확인했습니다.
-- 발견된 단백질 중 10개(BGAT, CTRB1 등)는 기존에 보고된 것이며, 26개(LEFTY2, MST1, ITIH3 등)는 새로 확인되었습니다(오즈비 0.26~2.18).
-- 전향적 코호트 메타분석에서 혈장 BGAT(HR 1.20) 및 ITIH3(HR 1.17) 수치가 췌장암 발생과 연관성을 보였습니다(P<0.05).
+- 성향 점수 매칭을 거친 3,779쌍의 분석에서 베타 작용제 복용군의 중앙 전체 생존기간은 18.3개월로 대조군의 24.6개월에 비해 유의하게 짧았습니다(p < 0.0001).
+- 만성 폐질환 환자를 대상으로 한 다변량 분석에서도 베타 작용제 복용은 사망 위험 증가와 연관되었습니다(위험비 1.253, 95% 신뢰구간 1.17-1.34, p < 0.0001).
+- 근치적 수술을 받은 환자군에서 베타 작용제 노출은 전이성 재발 위험을 37% 증가시켰습니다(위험비 1.37, 95% 신뢰구간 1.16-1.60, p < 0.0001).
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43251564/) · [DOI](https://doi.org/10.1093/jnci/djag510) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43251564)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43252994/) · [DOI](https://doi.org/10.1097/XCS.0000000000002357) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43252994)</small>
 
 ---
 <a id="pmid-43251964"></a>
@@ -113,21 +173,6 @@ search:
 - 초록에 임상 환자 수, 반응률, 생존기간 등의 수치는 명시되지 않았습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43250114/) · [DOI](https://doi.org/10.1371/journal.pone.0364785) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13916918/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43250114)</small>
-
----
-<a id="pmid-43251713"></a>
-#### [ENO2가 호중구 유입과 호중구 세포외 덫 형성을 통해 췌장암 전이를 촉진함](https://pubmed.ncbi.nlm.nih.gov/43251713/)
-<small>ENO2 promotes pancreatic cancer metastasis through neutrophil recruitment and NET formation</small>
-
-`논문` `전임상` `기초연구` `임상시험` `신경내분비종양` · 2027-01-01 · PubMed · Clin Transl Med · 중요도 0.56
-
-본 연구는 에놀라아제 2(ENO2)가 호중구 세포외 덫(NET) 형성 및 췌장암 전이에 미치는 영향과 기전을 조사한 기초 연구입니다. 세포 및 췌장암 동물 모델에서 CRISPR-Cas9을 이용해 ENO2를 억제한 결과, 암세포 이동, 종양 성장, 간 전이 및 호중구 침윤이 감소했습니다. 기전적으로 ENO2 결핍은 WNT/c-Myc-HIF-1α 축과 대식세포 이동 억제 인자(MIF)의 분비를 감소시키는 것으로 나타났습니다. 연구진은 ENO2가 췌장암의 잠재적인 바이오마커이자 치료 표적이 될 수 있다고 결론지었습니다.
-
-- ENO2 결핍은 췌장암 세포의 이동, 호중구 세포외 덫(NET) 형성, 종양 성장, 호중구 침윤 및 간 전이를 억제했습니다.
-- 기전 분석 결과, ENO2 결핍은 WNT/c-Myc-HIF-1α 신호전달과 MIF 분비를 유의하게 감소시켰습니다.
-- HIF-1α는 Mif 촉진자 부위에 결합하며, 약리학적 억제 및 보충 실험을 통해 ENO2 관련 WNT/c-Myc-HIF-1α/MIF 조절 축이 확인되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43251713/) · [DOI](https://doi.org/10.1002/ctm2.70915) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43251713)</small>
 
 ---
 <a id="pmid-43250322"></a>
@@ -2243,50 +2288,5 @@ Molecules 저널은 XYL-1과 olaparib(올라파립)의 췌장암 성장 억제 �
 - 아형 2는 유리한 '고전적' 표현형에도 불구하고 GBP5⁺ 중성구로 인해 예후가 나쁜 것으로 나타났고, 공격적인 아형 4는 THBS1⁺ 단세포가 주도하며 미세소관 표적 약물에 대한 예측 감수성을 보였습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43167316/) · [DOI](https://doi.org/10.1038/s41698-026-01673-x) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13855934/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43167316)</small>
-
----
-<a id="pmid-43170869"></a>
-#### [췌장암에서 microRNA 검출 및 억제를 위한 금 나노비콘 기술](https://pubmed.ncbi.nlm.nih.gov/43170869/)
-<small>Gold Nanobeacons for miRNA Detection and Silencing in Pancreatic Cancer</small>
-
-`논문` `전임상` `기초연구` `진단·조기발견` `신약·치료제` `치료 전반` · 2027-01-01 · PubMed · Methods Mol Biol · 중요도 0.56
-
-본 연구는 췌장암에서 microRNA(miRNA) 검출과 유전자 억제를 동시에 수행하는 금 나노비콘(Au-nanobeacons) 기술을 제시합니다. 금 나노입자에 헤어핀 안티센스 올리고뉴클레오타이드(ASO)를 결합하여 높은 생체 적합성과 세포 흡수율을 확보했습니다. 췌관선암(PDAC)의 발암 microRNA인 miR-21-5p를 표적으로 3차원 암 스페로이드(3D cancer spheroids) 모델에서 억제 프로토콜을 설명합니다. 이 기법은 in vitro 상에서 miRNA 활성을 모니터링하고 조절하는 테라노스틱스(진단·치료) 플랫폼을 제공합니다.
-
-- 금 나노비콘은 핵산 검출과 유전자 억제 기능을 하나로 결합한 테라노스틱스 기술입니다.
-- 췌관선암 유발 microRNA인 miR-21-5p를 표적으로 하여 3차원 암 스페로이드 모델에 전달하는 프로토콜을 제시했습니다.
-- 공초점 형광 현미경과 RT-qPCR을 활용해 세포 내 실시간 위치 확인 및 유전자 억제 효율을 측정했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43170869/) · [DOI](https://doi.org/10.1007/978-1-0716-5715-7_4) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43170869)</small>
-
----
-<a id="pmid-43169026"></a>
-#### [환자 유래 췌장암 오가노이드에서 대사 표현형 및 비구아니드 사전 처치에 의한 항암제 민감성 증대](https://pubmed.ncbi.nlm.nih.gov/43169026/)
-<small>Metabolic phenotype and chemosensitization by biguanide priming in patient-derived pancreatic cancer organoids</small>
-
-`논문` `전임상` `기초연구` `신약·치료제` `치료 전반` · 2026-12-02 · PubMed · iScience · 중요도 0.51
-
-췌장암의 대사적 이질성은 항암화학요법 반응성에 영향을 줄 수 있습니다. 본 연구는 5개의 환자 유래 오가노이드(patient-derived organoid)를 사용하여 비구아니드(biguanide)계 약물인 펜포르민(phenformin)과 메트포르민(metformin)의 단기 사전 처치가 항암제 민감도를 높이는지 분석했습니다. 연구 결과 펜포르민은 강력한 미토콘드리아 억제 작용을 통해 총 25개 오가노이드-약물 조합 중 22개에서 항암 민감화 효과를 보였습니다. 이러한 효과는 특히 기저 산화 대사 활동이 활발한 오가노이드에서 뚜렷하게 나타났습니다.
-
-- 5개의 환자 유래 췌장암 오가노이드에서 펜포르민(1 μM)과 메트포르민(10 μM) 사전 처치 후 5종의 항암제 민감도 변화를 평가했습니다.
-- 펜포르민 사전 처치는 25개 오가노이드-약물 조합 중 22개에서 항암 민감성을 증대시켰습니다.
-- 약물별 민감화 효과는 5-플루오로우라실(5-fluorouracil)과 옥살리플라틴(oxaliplatin)에서 유의미하게 관찰되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43169026/) · [DOI](https://doi.org/10.1016/j.isci.2026.118383) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13852718/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43169026)</small>
-
----
-<a id="pmid-43172361"></a>
-#### [거대음작용을 통한 C53의 mTORC1 활성 조절 기전](https://pubmed.ncbi.nlm.nih.gov/43172361/)
-<small>mTORC1 activity is regulated by C53 through macropinocytosis</small>
-
-`논문` `전임상` `기초연구` `신약·치료제` · 2026-12-11 · PubMed · J Biol Chem · 중요도 0.49
-
-이 연구는 포유류 라파마이신 표적 복합체 1(mTORC1) 신호 전달 과정을 조절하는 새로운 단백질인 C53의 작용 기전을 규명했습니다. 연구진은 세포 외 단백질의 거대음작용(macropinocytosis)이 C53과 SNAT7 운반체 및 mTORC1 간의 상호작용을 촉진함을 확인했습니다. 또한 C53이 mTORC1 신호 전달을 조절하여 췌장암 세포의 성장과 자가포식(autophagy)을 제어함을 밝혔습니다. 특히 C53은 KRAS 변이로 유도된 췌장암 세포의 성장에 중요한 역할을 하는 것으로 나타났습니다.
-
-- C53 단백질이 리소좀 운반체인 SNAT7 의존성 mTORC1 신호 전달의 새로운 조절자로 확인되었습니다.
-- 세포 외 단백질의 거대음작용이 C53과 SNAT7, mTORC1 간의 상호작용을 촉진함을 밝혔습니다.
-- C53은 KRAS 변이 기반 췌장암 세포의 성장과 자가포식을 조절하는 중요한 역할을 합니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43172361/) · [DOI](https://doi.org/10.1016/j.jbc.2026.113834) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43172361)</small>
 
 ---

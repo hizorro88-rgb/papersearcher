@@ -1,0 +1,57 @@
+{
+ "abstract": "BACKGROUND/AIM: The association between chemotherapy regimen and survival may differ among older patients with advanced pancreatic cancer (APC). We explored variation in observed survival associations for gemcitabine plus nab-paclitaxel (GnP) versus gemcitabine monotherapy (GEM) according to age, performance status (PS), and Geriatric 8 (G8) score.\nPATIENTS AND METHODS: We retrospectively reviewed 122 consecutive patients aged ≥75 years with APC who received GEM or GnP as first-line treatment from 2017 to 2023. Overall survival (OS) was the primary endpoint. Regimen-survival associations were explored across combined age/PS subgroups. Among patients aged ≥80 years with PS 0-1, treatment-by-continuous G8 interaction was evaluated.\nRESULTS: Sixty patients received GEM and 62 received GnP. Median OS was 11.4 months with GnP and 9.1 months with GEM [hazard ratio (HR)=0.80; 95% confidence interval (CI)=0.56-1.16]. GnP was associated with a higher objective response rate than GEM (37% vs. 6%, p<0.001), but more frequent adverse event-related treatment discontinuation (32% vs. 15%, p=0.033). The observed regimen-survival association differed across three combined age/PS subgroups (global interaction p=0.025). Among patients aged ≥80 years with PS 0-1, a treatment-by-continuous G8 interaction was observed (HR=1.43; 95%CI=1.11-1.86; p=0.005).\nCONCLUSION: Exploratory analyses suggested that the association between treatment regimens (gemcitabine plus nab-paclitaxel versus gemcitabine) and survival varied across G8 scores among patients aged ≥80 years with PS 0-1. These findings are hypothesis-generating and do not establish a treatment-selection rule.",
+ "authors": [
+  "Lee L",
+  "Niina Y",
+  "Hisano T",
+  "Sugimoto R",
+  "Furukawa M"
+ ],
+ "categories": [
+  "drug",
+  "treatment"
+ ],
+ "entities": [
+  "gem-nabp"
+ ],
+ "evidence": "observational",
+ "first_seen": "2026-12-31",
+ "history": [
+  {
+   "date": "2026-12-31",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43254516",
+ "importance": 0.69,
+ "key_points_ko": [],
+ "last_updated": "2026-12-31",
+ "links": {
+  "doi": "10.21873/anticanres.18554",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43254516"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2027-01-01",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Anticancer Res",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43254516/"
+ },
+ "summary_ko": "BACKGROUND/AIM: The association between chemotherapy regimen and survival may differ among older patients with advanced pancreatic cancer (APC). We explored variation in observed survival associations for gemcitabine plus nab-paclitaxel (GnP) versus gemcitabine monotherapy (GEM) according to age, performance status (PS), and Geriatric 8 (G8) score.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Heterogeneity in Observed Survival Associations With Gemcitabine Plus Nab-paclitaxel Versus Gemcitabine in Older Patients With Advanced Pancreatic Cancer",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

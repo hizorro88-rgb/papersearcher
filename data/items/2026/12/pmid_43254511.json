@@ -1,0 +1,58 @@
+{
+ "abstract": "Cellular communication network factor 4/WNT1-inducible-signaling pathway protein 1 (CCN4/WISP1), a matricellular protein, is a downstream target of the Wnt/β-catenin pathway and acts through integrins and heparan sulfate proteoglycans. This review summarizes the current evidence on the pro- and anti-tumorigenic roles of WISP1 across multiple cancer types. WISP1 promotes proliferation, epithelial-mesenchymal transition, invasion, angiogenesis, and drug resistance in most cancers through signaling pathways, including protein kinase B, extracellular signal-regulated kinase, the Hippo pathway, and integrin-mediated cascades. In contrast, tumor-suppressive effects have been reported in specific melanoma and hepatocellular carcinoma contexts. Collectively, these studies indicate that the functional role of WISP1 is not determined solely by its expression level but also varies by tumor type, cellular origin, and genetic background. These findings have direct implications for pancreatic ductal adenocarcinoma (PDAC), a disease characterized by a dense desmoplastic stroma in which cancer cells and stromal cells interact extensively. In PDAC, high WISP1 expression has been associated with advanced stage, liver metastasis, and shorter survival, but its cell-type-specific function remains unresolved; studies distinguishing tumor cell-, pancreatic stellate cell-, and cancer-associated fibroblast-derived WISP1 are needed to determine whether WISP1 acts as a tumor promoter or suppressor in this disease.",
+ "authors": [
+  "Shin J",
+  "Choi KC",
+  "Lee HK"
+ ],
+ "categories": [
+  "basic",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2026-12-31",
+ "history": [
+  {
+   "date": "2026-12-31",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43254511",
+ "importance": 0.71,
+ "key_points_ko": [
+  "WISP1은 대부분의 암에서 Akt, ERK, Hippo 경로 등을 통해 암세포 증식, 전이 및 약물 저항성을 촉진합니다.",
+  "췌관선암(PDAC)에서 WISP1의 높은 발현은 진행된 병기, 간 전이 발생 및 짧은 생존기간과 유의한 연관성을 보였습니다.",
+  "췌장암 내 암세포와 기질세포(성상세포, 암 연관 섬유아세포) 중 어느 세포에서 유래했는지에 따라 명확한 종양 촉진 혹은 억제 역할을 밝히는 추가 연구가 필요합니다."
+ ],
+ "last_updated": "2026-12-31",
+ "links": {
+  "doi": "10.21873/anticanres.18524",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43254511"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Review"
+ ],
+ "published_at": "2027-01-01",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Anticancer Res",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43254511/"
+ },
+ "summary_ko": "이 논문은 여러 암종에서 WISP1(CCN4) 단백질이 암을 촉진하거나 억제하는 상반된 역할에 대한 연구 결과를 정리한 종설(Review)입니다. WISP1은 대부분의 암에서 증식, 침습, 혈관 신생 및 약물 저항성을 촉진하지만, 일부 흑색종이나 간세포암에서는 종양 억제 효과도 보고되었습니다. 췌관선암(PDAC)의 경우 높은 WISP1 발현이 진행된 병기, 간 전이, 짧은 생존기간과 연관되어 있는 것으로 나타났습니다. 저자들은 췌장암의 기질 환경에서 암세포, 췌장 성상세포, 암 연관 섬유아세포 등 세포 기원에 따른 세부적인 역할 규명이 필요하다고 결론지었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Context-dependent Roles of WISP1/CCN4 in Cancer and Their Implications for Pancreatic Ductal Adenocarcinoma",
+ "title_ko": "암에서 WISP1/CCN4의 맥락 의존적 역할과 췌관선암종에 대한 시사점",
+ "trial": null,
+ "type": "paper"
+}

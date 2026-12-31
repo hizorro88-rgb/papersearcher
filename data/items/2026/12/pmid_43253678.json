@@ -1,0 +1,60 @@
+{
+ "abstract": "BACKGROUND: Stress-induced senescence is currently gaining attention as a heterogenous cellular program that significantly affects tumor growth, treatment response, and disease recurrence. However, it is still unclear whether different triggers of senescence, such as DNA damage, replication stress, and oxidative stress, leads to distinct molecular and functional senescence types in pancreatic cancer.\nOBJECTIVE: To systematically establish and compare DNA damage-, replication stress- and oxidative stress-induced senescence models in Panc-1 and MiaPaCa-2 pancreatic cancer cells and characterize their distinct molecular and functional profiles.\nMETHODS: Senescence establishment was evaluated by morphological assessment, senescence-associated β-gal (SA-β-gal) staining, and C12FDG- flow cytometry. Mechanistic pathways were analyzed via γ-H2AX immunofluorescence, senescence-associated gene expression, intracellular ROS and mitochondrial superoxide accumulation, cell-cycle profiling, and ELISA-based quantification of key SASP cytokines (IL-6 and IL-8). Functional outcomes were assessed through Annexin V/PI apoptosis assays, clonogenic survival, and scratch wound-healing assays.\nRESULTS: All three stressors successfully induced stable senescence in Panc-1 and MiaPaCa-2 cells, evidenced by marked cellular enlargement/flattening, increased SA-β-gal positivity (∼94%), elevated C12FDG activity (∼81%), G0/G1 cell-cycle arrest (up to 76%), and suppression of both clonogenic plating efficiency (11-22%) and lateral cell migration. Mechanistically, doxorubicin (genotoxic stress) and hydroxyurea (replication stress) preferentially activated the DNA damage response (DDR), with γ-H2AX fluorescence increasing to 3.9±0.80-fold and 3.3±0.36-fold in Panc-1, and 3.5±0.22-fold in MiaPaCa-2 cells following doxorubicin (p<0.05). Conversely, H2O2 (oxidative stress) triggered the highest intracellular ROS levels (5406±402MFI in Panc-1 and 4821±267MFI in MiaPaCa-2; p<0.05) alongside comparatively weaker DDR signaling and lower SASP cytokine secretion. Furthermore, senescence induction engaged the p16INK4a/p53 pathway and significantly boosted SASP secretion (IL-6 up to 89pg/mL; IL-8 up to 152pg/mL), with MiaPaCa-2 cells showing greater overall inflammatory and apoptotic susceptibility than Panc-1 cells.\nCONCLUSION: The present study establishes a comparative framework for stress-induced senescence in pancreatic cancer, showing that distinct stress modalities converge to a common growth-arrested phenotype, but utilize different molecular pathways (DDR vs ROS) and exhibit cell line specific variability. These stimulus- dependent differences are relevant to the understanding of pancreatic cancer heterogeneity, and inform the rational design of pro-senescence treatment regimens in combination with targeted senolytics or senomorphics.",
+ "authors": [
+  "Semwal A",
+  "Sharma M",
+  "Sharma V",
+  "Sharma K",
+  "Jacob J",
+  "Bhattacharyya S",
+  "Aggarwal A"
+ ],
+ "categories": [
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-31",
+ "history": [
+  {
+   "date": "2026-12-31",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43253678",
+ "importance": 0.61,
+ "key_points_ko": [
+  "세 가지 스트레스 자극 모두 췌장암 세포에서 SA-β-gal 양성률 약 94%, C12FDG 활성 약 81%, G0/G1기 정지 최대 76%를 보이며 안정적인 세포 노화를 유도했습니다.",
+  "독소루비신과 하이드록시우레아는 DNA 손상 반응 지표(γ-H2AX)를 유의하게 증가시켰고(Panc-1에서 각각 3.9배, 3.3배 증가), 과산화수소는 가장 높은 활성산소 수준을 유도했습니다.",
+  "노화가 유도된 세포에서는 노화 연관 분비 표현형(SASP)인 IL-6(최대 89pg/mL) 및 IL-8(최대 152pg/mL)의 분비가 유의하게 증가했습니다."
+ ],
+ "last_updated": "2026-12-31",
+ "links": {
+  "doi": "10.1016/j.acthis.2026.152396",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43253678"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-29",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Acta Histochem",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43253678/"
+ },
+ "summary_ko": "췌장암 세포주(Panc-1 및 MiaPaCa-2)에서 DNA 손상, 복제 스트레스, 산화 스트레스 등 서로 다른 자극이 세포 노화(cellular senescence)에 미치는 분자적·기능적 영향을 비교한 기초 연구입니다. 연구진은 doxorubicin(독소루비신), hydroxyurea(하이드록시우레아), H2O2(과산화수소)를 이용해 각 스트레스에 따른 세포 반응을 분석했습니다. 모든 자극이 세포 증식 정지를 유도했으나, DNA 손상 자극은 주로 DNA 손상 반응(DDR)을 활성화했고 산화 스트레스는 활성산소(ROS) 축적을 두드러지게 유발했습니다. 이러한 차이는 향후 췌장암의 노화 유도 요법 및 세놀리틱(노화세포 제거) 병용 치료 전략 개발에 기초 정보를 제공합니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Mechanistically distinct stressors induce stimulus- and cell line-specific senescence programs in pancreatic cancer",
+ "title_ko": "기전적으로 구별되는 스트레스 요인이 유발하는 췌장암 세포의 자극 및 세포주 특이적 노화 프로그램",
+ "trial": null,
+ "type": "paper"
+}

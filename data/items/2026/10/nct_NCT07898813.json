@@ -27,11 +27,11 @@
  "id": "nct:NCT07898813",
  "importance": 0.94,
  "key_points_ko": [
-  "수술 가능한 췌관선암 환자 30명을 대상으로 수술 전 daraxonrasib(다락소나십) 선행 투여의 안전성을 평가하는 1상 연구입니다.",
-  "수술 전 일정 기간 동안 경구 약물을 복용하고 수술을 진행한 뒤, 수술 후 표준 보조 항암치료 및 선택적 daraxonrasib 투여가 이어집니다.",
-  "참여를 위해 사전 RAS 유전자 변이 여부를 반드시 확인할 필요는 없습니다."
+  "수술 가능한 췌관선암 환자 30명을 대상으로 수술 전후 daraxonrasib(다락소나십) 투여의 안전성을 평가합니다.",
+  "수술 전 선행 요법으로 다락소나십을 복용한 후 수술 및 수술 후 보조 치료를 진행합니다.",
+  "이전에 췌장암 치료를 받은 적이 없어야 하며 ECOG 수행능력 평가 점수 0~1점인 환자가 대상입니다."
  ],
- "last_updated": "2026-12-30",
+ "last_updated": "2026-12-31",
  "links": {
   "doi": null,
   "nct": [
@@ -54,7 +54,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT07898813"
  },
- "summary_ko": "수술이 가능한 췌관선암 환자를 대상으로 수술 전 선행 치료로서 경구용 표적치료제 daraxonrasib(다락소나십)의 안전성과 효능을 평가하는 1상 임상시험입니다. 환자들은 수술 전 daraxonrasib 투여 기간이 다른 두 그룹 중 하나에 배정되어 약물을 복용한 후 수술을 받게 됩니다. 수술 후에는 표준 보조 화학요법을 받으며, 선택적으로 최대 24개월(32주기) 동안 daraxonrasib을 추가로 투여받을 수 있습니다. 총 30명의 환자를 모집하여 치료 후 최대 5년간 추적 관찰을 진행할 예정입니다.",
+ "summary_ko": "이 임상시험은 수술이 가능한 췌관선암(PDAC) 환자를 대상으로 선행 보조요법으로서 구강 투여 약물인 daraxonrasib(다락소나십)의 안전성과 효과를 평가하는 1상 연구입니다. 환자들은 수술 전 다락소나십을 투여받은 후 수술을 진행하며, 수술 후 보조 항암화학요법 및 선택적으로 다락소나십 치료를 받게 됩니다. 총 30명의 환자를 모집하여 24개월 동안 치료 및 추적 관찰을 진행할 예정입니다.",
  "summary_source": "llm",
  "tags": [
   "Pancreatic Ductal Adenocarcinoma",
@@ -69,7 +69,7 @@
   "targeted therapy"
  ],
  "title": "Daraxonrasib in Resectable PDAC",
- "title_ko": "수술 가능한 췌관선암 환자를 대상으로 한 daraxonrasib(다락소나십)의 1상 임상시험",
+ "title_ko": "수술 가능한 췌관선암 환자를 대상으로 한 다락소나십(daraxonrasib)의 1상 임상시험",
  "trial": {
   "conditions": [
    "Pancreatic Ductal Adenocarcinoma",
@@ -83,7 +83,7 @@
     "phone": "857-215-2351"
    }
   ],
-  "eligibility_ko": "선정 기준:\n• NCCN 가이드라인 기준 수술 가능한(resectable) 췌관선암 진단을 받은 환자\n• 만 18세 이상\n• ECOG 수행능력 평가 점수 0점 또는 1점\n• 적절한 장기 및 골수 기능을 가진 환자\n• 경구 약물 복용이 가능하고 준수 기록을 작성할 수 있는 환자\n\n제외 기준:\n• 전이성 췌장암, 국소진행성 또는 경계성 수술 가능 췌장암 환자\n• 이전 췌장암 관련 치료 전력이 있거나 MAPK/RAS 표적 치료제를 투여받은 환자\n• 수술 전 primary 췌장 종양에 대한 방사선 치료가 필요한 환자\n• 좌심실 박출률 50% 미만, 6개월 이내 급성 관상동맥 증후군, 조절되지 않는 고혈압 등 심장 질환이 있는 환자\n• 경구 약물 흡수를 방해하는 위장관 장애 또는 3개월 이내 전신 치료가 필요한 활성 자가면역 질환이 있는 환자",
+  "eligibility_ko": "선정 기준:\n• NCCN 기준 수술 가능한 췌관선암, 선편평세포암, 미분화암 진단을 받은 환자\n• 만 18세 이상\n• ECOG 수행능력 평가 점수 0점 또는 1점\n• 구강 약물 복용이 가능한 환자\n• 적절한 장기 및 골수 기능을 가진 환자\n\n제외 기준:\n• 전이성 췌장암 환자 또는 수술 전 방사선 치료가 필요한 환자\n• 이전에 췌장암 관련 치료를 받은 적이 있는 환자\n• 이전에 MAPK 표적치료제(KRAS, BRAF, MEK, ERK 억제제 등)를 투여받은 환자\n• 알려진 BRAF 활성 변이가 있는 환자\n• 심혈관계 질환(좌심실 박출률 50% 미만, 울혈성 심부전, 고혈압 조절 불량 등) 또는 폐질환(간질성 폐질환 등) 병력이 있는 환자",
   "eligibility_text": "Inclusion Criteria:\n\n* The clinical, radiographic, and pathologic evidence support a diagnosis of pancreatic adenocarcinoma, with histology confirmatory for adenocarcinoma, adenosquamous carcinoma, or poorly differentiated carcinoma.\n* Subjects must be determined to meet the criteria for resectable pancreatic cancer based on National Comprehensive Cancer Network (NCCN) criteria at initial diagnosis (Table 2). Patients with borderline resectable, locally advanced, or metastatic disease are not eligible for this trial.\n\nResectability status\n\n* Resectable\n* Borderline resectable\n* Locally advanced\n\nArterial\n\n* No arterial tumor contact (celiac axis (CA), superior mesenteric artery (SMA), or common hepatic artery (CHA))\n* Pancreatic head/uncinate process:\n* Solid tumor contact with CHA without extension to CA or hepatic artery bifurcation allowing for safe and complete resection and reconstruction.\n* Solid tumor contact with the SMA of ≤180°.\n* Solid tumor contact with variant arterial anatomy (eg, accessory right hepatic artery, replaced right hepatic artery, replaced CHA, and the origin of replaced or accessory artery) and the presence and degree of tumor contact should be noted if present, as it may affect surgical planning.\n\nPancreatic body/tail:\n\n* Solid tumor contact with the CA of ≤180°.\n\nHead/uncinate process:\n\n* Solid tumor contact \\>180° with the SMA or CA.\n\nPancreatic body/tail:\n\n* Solid tumor contact of \\>180° with the SMA or CA.\n* Solid tumor contact with the CA and aortic involvement.\n\nVenous -No tumor contact with the superior mesenteric vein (SMV) or portal vein (PV) OR ≤ 180° of contact without vein contour irregularity.\n\nSolid tumor contact with the SMV or PV of \\>180°, contact of ≤180° with contour irregularity of the vein or thrombosis of the vein but with suitable vessel proximal and distal to the site of involvement allowing for safe and complete resection and vein reconstruction.\n\nSolid tumor contact with the inferior vena cava (IVC). Not currently amenable to resection and primary reconstruction due to complete occlusion of SMV/PV\n\n\\*NCCN guideline definition of resectability status\n\n* Prospective determination of RAS mutation status is not required\n* Participants must be ≥ 18 years old\n* Participants must have an ECOG performance status of 0 or 1\n\nParticipants must have adequate organ and marrow function as defined as:\n\n* Absolute neutrophil count ≥1,500/mcL\n* Platelets ≥100,000/mcL\n* Hemoglobin ≥ 8 g/dL\n* Total bilirubin ≤1.5 × institutional upper limit of normal (ULN) or \\<2 x ULN in patients with Gilbert syndrome\n* AST(SGOT)/ALT(SGPT) ≤3 × institutional ULN\n* Creatinine Calculated estimated glomerular filtration rate ≥60 mL/min\n* Coagulation function PT/INR/PTT \\<1.5 x ULN, or ≤ 2 x ULN for those on anticoagulation\n\n  * Female subjects of childbearing potential should have a negative urine or serum pregnancy within 72 hours prior to receiving the first dose of study medication. If the urine test is positive or cannot be confirmed as negative, a serum pregnancy test will be required. Female subjects of childbearing potential should be willing to use 2 methods of birth control or be surgically sterile or abstain from heterosexual activity for the course of the study through 9 months after the last dose of study medication. Subjects of childbearing potential are those who have not been surgically sterilized or have not been free from menses for \\> 1 year.\n  * Male subjects should agree to use an adequate method of contraception starting with the first dose of study therapy through 6 months after the last dose of study therapy.\n  * Ability to swallow oral medications and willing to keep daily adherence record.\n  * Ability to understand and the willingness to sign a written informed consent document\n  * Participants with a prior or concurrent malignancy whose natural history or treatment does not have the potential to interfere with the safety or efficacy assessment of the investigational regimen are eligible for this trial.\n  * Ability to understand and the willingness to sign a written informed consent document.\n\nExclusion Criteria:\n\n* Presence of metastatic disease\n* Requirement of pre-operative or neoadjuvant radiation therapy to primary pancreatic tumor as determined by multi-disciplinary tumor board.\n* Tumors with the following histologic features in addition to an adenocarcinoma component are excluded: neuroendocrine, undifferentiated with osteoclast like giant cells, acinar, hepatoid, medullary carcinomas.\n* Known BRAF activating mutation or gene rearrangement that is suggestive of resistance to daraxonrasib\n* Prior treatment with MAPK targeted therapy including pan-RAS, pan-KRAS, KRAS mutant allele specific, BRAF, MEK, or ERK inhibitors.\n* Treatment with any investigational agents within the last 14 days or 5 half-lives, whichever is shorter, from C1D1 of this trial drug. No prior treatment for pancreatic cancer is allowed.\n* Has a left ventricular ejection fraction \\<50% within 4 weeks, symptomatic heart failure within 4 weeks, acute coronary syndrome within 6 months or medically uncontrolled hypertension (\\>160 mmHg systolic blood pressure or \\>100 diastolic blood pressure) based on average of 3 readings.\n* Prolonged QTc interval \\>470ms, averaged from 3 electrocardiograms (EKGs).\n* History of or active interstitial lung disease, pneumonitis, pulmonary fibrosis which required steroid treatment within 6 months.\n* Known or suspected gastrointestinal disorder which may hinder ability to take PO drug or hinder absorption\n* Requires treatment with systemic cyclosporine A or derivative\n* Has had consumption within the last 14 days or 5 half-lives, whichever is shorter, from C1D1 of this trial drug or requires ongoing consumption of P-gp or CYP3A inducers or inhibitor (See APPENDIX B)\n* Has an active autoimmune disease requiring systemic treatment within the past 3 months or a documented history of clinically severe autoimmune disease, or a syndrome that requires systemic steroids or immunosuppressive agents. Subjects with vitiligo or resolved childhood asthma/atopy would be an exception to this rule. Subjects that require intermittent use of bronchodilators or local steroid injections would not be excluded from the study. Subjects with hypothyroidism stable on hormone replacement or Sjogren's syndrome will not be excluded from the study.\n* Has a history of other cancers diagnosed or treated within last 3 years. Clinically insignificant cancers which require no significant treatment or tumors treated with definitive intent and with low risk of recurrence are not excluded. Discussion with sponsor investigator is encouraged.\n* Subject is unable or unwilling to participate in a study related procedure.\n* Has an active serious infection requiring systemic therapy\n* Is pregnant or breastfeeding or expecting to conceive or father children within the projected duration of the trial, starting with the pre-screening or screening visit through 120 days after the last dose of trial treatment\n* Has known psychiatric or substance abuse disorders that would interfere with cooperation with the requirements of the trial",
   "enrollment": 30,
   "has_results": false,
@@ -103,26 +103,18 @@
    "biomarkers_required": [],
    "ecog_max": 1,
    "key_exclusions_ko": [
-    "전이성, 국소진행성 또는 경계성 수술 가능 췌장암 환자",
-    "췌장암에 대해 이전 항암 치료나 표적 치료를 받은 적이 있는 환자",
-    "수술 전 췌장 종양에 방사선 치료가 필요한 환자",
-    "심부전, 6개월 이내 급성 관상동맥 증후군, 조절되지 않는 고혈압 등 심장 질환이 있는 환자",
-    "약물 흡수를 방해하는 위장관 장애 또는 전신 치료가 필요한 자가면역 질환 환자"
+    "전이성 췌장암 또는 수술 전 방사선 치료가 필요한 경우",
+    "이전에 췌장암 치료 또는 KRAS/MAPK 표적치료제를 받은 적이 있는 경우",
+    "심부전, 조절되지 않는 고혈압 등 심혈관 질환이 있는 경우",
+    "간질성 폐질환 또는 폐섬유증 병력이 있는 경우",
+    "약물 흡수를 방해하는 위장관 장애가 있는 경우"
    ],
    "max_prior_lines": 0,
    "measurable_required": null,
    "min_prior_lines": 0,
-   "notes_ko": "이전 치료를 받은 적이 없고 수술이 가능한 췌관선암 환자를 위한 수술 전 선행 치료 1상 임상시험",
+   "notes_ko": "이전 치료 경험이 없고 수술이 가능한 췌관선암 환자",
    "prior_excluded": [
-    "gemcitabine",
-    "FOLFIRINOX",
-    "platinum",
-    "fluoropyrimidine",
-    "irinotecan",
-    "taxane",
-    "immunotherapy",
-    "KRAS_inhibitor",
-    "radiotherapy"
+    "KRAS_inhibitor"
    ],
    "prior_required": [],
    "setting": [

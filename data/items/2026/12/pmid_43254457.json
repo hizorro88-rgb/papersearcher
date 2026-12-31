@@ -1,0 +1,58 @@
+{
+ "abstract": "BACKGROUND: Accurate detection and precise surgical resection of pancreatic cancer are essential for improving patient survival outcomes. Research has demonstrated that cancer cells exhibit markedly elevated intracellular H2S levels/viscosity relative to normal cells, suggesting these parameters have potential utility as diagnostic biomarkers for cancer. Although dual-activatable NIR fluorescent probes for both parameters have garnered increasing interest owing to their ability to minimize false-positive signals in biomedical imaging, the majority of current probes lack tumor-targeting moieties, which may compromise their specificity for cancer cell recognition. Consequently, developing dual-activatable probes integrated with tumor-targeting capabilities is crucial for enhancing diagnostic accuracy.\nRESULTS: In this study, we constructed a novel biotin-guided dual-activatable NIR fluorescent probe (BHV-N3) for the simultaneous detection of H2S and viscosity, featuring an H2S-specific azido group and a viscosity-sensitive twistable CC bond moiety. The free probe exhibits weak fluorescence emission at 510 nm, upon exposure to both H2S and high-viscosity conditions, H2S-triggered conversion of the azide group into an amine group initiates a D-π-A-π-D type intramolecular charge transfer (ICT) process, while viscosity-restricted molecular rotation suppresses the twisted ICT (TICT) process, thereby eliciting strong fluorescence enhancement at 690 nm. Furthermore, in vitro validation demonstrated that BHV-N3 achieves superior tumor-selective accumulation via biotin receptor-mediated endocytosis, enabling clear differentiation between pancreatic cancer cells and normal cells. Crucially, the probe further proved capable of accurate tumor diagnosis and fluorescence-guided resection in vivo.\nSIGNIFICANCE: We report a biotin-guided dual-activatable NIR fluorescent probe (BHV-N3) that improves the tumor specificity of conventional dual-responsive probes. BHV-N3 not only enables selective accumulation in pancreatic cancer cells and precise tumor imaging both in vitro and in vivo, but also supports accurate tumor diagnosis and fluorescence-guided surgical resection. Together, this design provides a promising strategy for the precise visualization and complete surgical resection of pancreatic cancer.",
+ "authors": [
+  "Qin J",
+  "Bian X",
+  "Kong F",
+  "Shen Y",
+  "Zou B",
+  "Yang M",
+  "Shao C",
+  "Bian Y"
+ ],
+ "categories": [
+  "diagnosis",
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-31",
+ "history": [
+  {
+   "date": "2026-12-31",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43254457",
+ "importance": 0.63,
+ "key_points_ko": [],
+ "last_updated": "2026-12-31",
+ "links": {
+  "doi": "10.1016/j.aca.2026.346674",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43254457"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-11",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Anal Chim Acta",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43254457/"
+ },
+ "summary_ko": "BACKGROUND: Accurate detection and precise surgical resection of pancreatic cancer are essential for improving patient survival outcomes. Research has demonstrated that cancer cells exhibit markedly elevated intracellular H2S levels/viscosity relative to normal cells, suggesting these parameters have potential utility as diagnostic biomarkers for cancer.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Biotin-targeted NIR fluorescent probe for dual imaging of H2S and viscosity in pancreatic tumor detection and image-guided resection",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,56 @@
+{
+ "abstract": "IMPORTANCE: Pancreatic ductal adenocarcinoma (PDAC) has few modifiable risk factors. Hepatitis C virus (HCV), an oncovirus, is associated with PDAC in observational studies, but it is unclear whether treating HCV with curative direct-acting antiviral (DAA) therapy is associated with lower PDAC risk.\nOBJECTIVE: To examine whether treatment of HCV with DAA is associated with decreased risk of PDAC incidence.\nDESIGN, SETTING, AND PARTICIPANTS: This retrospective cohort study used data from the national Veterans Health Administration (VA) electronic health record, the largest integrated health care system in the US and a leader in HCV screening and treatment. Data were obtained for 2014 through 2022 from individuals with chronic HCV who had not previously received interferon treatment. Data analysis occurred from May 2025 to October 2026.\nEXPOSURES: Receipt of DAA treatment vs no antiviral treatment.\nMAIN OUTCOMES AND MEASURES: Adjusted hazard ratios (AHRs) were estimated for PDAC risk among individuals with chronic HCV, accounting for potential confounders using stabilized inverse probability of treatment weights and risk factors of PDAC with multivariable Cox regression. Additionally, risk differences and relative risk were estimated for PDAC from IPTW-weighted Kaplan-Meier estimators.\nRESULTS: Of 7 416 222 individuals tested for HCV, 178 579 (2%) had chronic HCV (97% male; median age, 62 [IQR, 58-66] years). Of these, 62 702 (35%) remained untreated and 115 877 (65%) received DAA treatment. A total of 1094 patients with incident PDAC (504 [1%] untreated; 590 [1%] treated) were identified. DAA treatment was associated with reduced risk of PDAC (AHR, 0.84; 95% CI, 0.74-0.96). At 4 years of follow-up, the absolute risk difference between treated and untreated individuals was 0.06% (95% CI, 0.0%-0.13%), corresponding to a 14.06% (95% CI, -0.20% to 28.04%) relative risk reduction among treated individuals.\nCONCLUSION AND RELEVANCE: In this large propensity-weighted cohort study of individuals with chronic HCV, hazards for PDAC were modestly lower among DAA-treated individuals compared with those who remained untreated. Future research is needed to determine whether HCV may be a modifiable risk factor for pancreatic cancer.",
+ "authors": [
+  "Bushman R",
+  "Saini J",
+  "Tate JP",
+  "Yang YX",
+  "Lu H",
+  "Justice AC",
+  "Wang L"
+ ],
+ "categories": [
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-31",
+ "history": [
+  {
+   "date": "2026-12-31",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43257636",
+ "importance": 0.81,
+ "key_points_ko": [],
+ "last_updated": "2026-12-31",
+ "links": {
+  "doi": "10.1001/jamaoncol.2026.5513",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43257636"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-30",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "JAMA Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43257636/"
+ },
+ "summary_ko": "IMPORTANCE: Pancreatic ductal adenocarcinoma (PDAC) has few modifiable risk factors. Hepatitis C virus (HCV), an oncovirus, is associated with PDAC in observational studies, but it is unclear whether treating HCV with curative direct-acting antiviral (DAA) therapy is associated with lower PDAC risk.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Risk of Pancreatic Cancer After Treatment of Hepatitis C Virus With Direct-Acting Antivirals",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

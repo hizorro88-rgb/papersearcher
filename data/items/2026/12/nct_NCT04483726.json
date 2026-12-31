@@ -21,12 +21,11 @@
  "id": "nct:NCT04483726",
  "importance": 0.71,
  "key_points_ko": [
-  "초록에 명시된 연구 대상 총인원은 258명(각 그룹당 129명)입니다.",
-  "중재 치료는 최소침습 원위부 췌장 절제술(복강경 또는 로봇 보조)입니다.",
-  "대조군은 개복 원위부 췌장 절제술입니다.",
-  "주요 평가지표는 R0(>1mm) 절제율입니다."
+  "총 목표 환자 수는 258명이며, 두 그룹에 각각 129명씩 배정되었습니다.",
+  "주요 평가지표는 1mm 초과의 현미경적 근치 절제율(R0)입니다.",
+  "주요 이차 평가지표에는 생존율, 림프절 획득 수, 수술 후 합병증 및 삶의 질이 포함됩니다."
  ],
- "last_updated": "2026-12-30",
+ "last_updated": "2026-12-31",
  "links": {
   "doi": null,
   "nct": [
@@ -49,7 +48,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT04483726"
  },
- "summary_ko": "이 임상시험은 췌장 체부 또는 미부에 췌관선암(PDAC)이 있는 환자를 대상으로 최소침습 원위부 췌장 절제술(MIDP)과 개복 원위부 췌장 절제술(ODP)의 근치적 절제율을 비교하기 위해 진행되었습니다. 범유럽 다기관 무작위 대조 비열등성 임상시험으로 총 258명의 환자를 대상으로 설계되었습니다. 주요 평가지표는 현미경적 근치 절제율(R0)이며, 생존율, 림프절 채취, 수술 후 합병증 및 삶의 질을 부차적으로 평가합니다.",
+ "summary_ko": "이 연구는 췌장 체부 또는 미부에 췌장관선암(PDAC)이 있는 환자를 대상으로 최소침습 원위부 췌장 절제술(MIDP)과 개복 원위부 췌장 절제술(ODP)의 근치적 절제율을 비교하는 무작위 대조 임상시험입니다. 범유럽 다기관 연구로 총 258명의 환자를 두 그룹으로 나누어 진행합니다. 주요 평가지표는 현미경적 근치 절제율(R0)이며, 생존율, 림프절 획득 수, 수술 후 합병증 및 삶의 질을 함께 평가합니다.",
  "summary_source": "llm",
  "tags": [
   "pancreas",
@@ -63,13 +62,13 @@
   "prospective"
  ],
  "title": "Distal Pancreatectomy, Minimally Invasive or Open, for Malignancy (DIPLOMA)",
- "title_ko": "악성 종양에 대한 최소침습 대 개복 원위부 췌장 절제술 (DIPLOMA 임상시험)",
+ "title_ko": "악성 종양에 대한 최소침습 원위부 췌장 절제술 대 개복술(DIPLOMA)",
  "trial": {
   "conditions": [
    "Pancreatic Ductal Adenocarcinoma"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n- 18세 이상\n- 확진되거나 의심되는 췌관선암(PDAC)으로 인한 선택적 원위부 췌장 절제술 적응증\n- 췌장 체부 또는 미부에 위치하며 유도 항암/방사선 치료 없이 일차적으로 절제 가능한 췌관선암(PDAC)\n- 현지 치료 팀의 판단에 따라 최소침습 수술과 개복 수술 모두로 근치적 절제 가능한 종양\n- 개복 및 최소침습 원위부 췌장 절제술을 모두 받을 수 있는 신체 상태\n\n제외 기준:\n- 미국마취과학회(ASA) 점수 3 초과\n- 만성 췌장염 병력\n- 동일 수술 중 절제가 필요한 두 번째 악성 종양\n- 원격 림프절 침범을 포함한 원격 전이(M1)\n- 주요 혈관(복강동맥, 장간막동맥 또는 문맥-장간막정맥)의 종양 침범 또는 접촉\n- 임신\n- 연구 결과에 간섭을 주는 다른 연구 참여\n- 악성 변화를 겪은 낭성 병변",
+  "eligibility_ko": "선정 기준:\n- 18세 이상\n- 확진되었거나 의심되는 PDAC로 인해 선택적 원위부 절제술이 필요한 경우\n- 췌장 체부 또는 미부에 위치하며 선행 항암/방사선 치료 없이 일차적으로 절제 가능한 PDAC\n- 현지 치료팀의 판단에 따라 최소침습 수술과 개복 수술 모두로 근치적 절제 수술이 가능한 경우\n- 개복 및 최소침습 원위부 췌장 절제술을 모두 받을 수 있는 건강 상태인 경우\n\n제외 기준:\n- 미국마취과학회(ASA) 점수 3 초과\n- 만성 췌장염 병력\n- 동일 수술 중 절제가 필요한 두 번째 악성 종양\n- 원격 림프절 침굴을 포함한 원격 전이(M1) 존재\n- 주요 혈관(복강동맥, 장간막동맥, 문맥-장간막정맥)의 종양 침습 또는 접촉\n- 임신 상태\n- 연구 결과에 영향을 미칠 수 있는 다른 연구 참여\n- 악성 변화를 겪은 낭성 병변",
   "eligibility_text": "Inclusion Criteria:\n\n* ≥ 18 years;\n* Elective indication for distal pancreatectomy for proven or suspected PDAC;\n* Upfront (without induction / down-sizing radio- and/or chemotherapy) resectable PDAC in the pancreatic body or tail;\n* The tumor can be radically resected via both minimally invasive or open surgery according to the local treating team;\n* The patient is fit to undergo both open and minimally invasive distal pancreatectomy\n\nExclusion Criteria:\n\n* score of American society of anaesthesiologists (ASA) \\>3;\n* A medical history of chronic pancreatitis (according to the M-ANNHEIM criteria);\n* Second malignancy necessitating resection during the same procedure;\n* Distant metastases (M1) including involved distant lymph nodes;\n* Tumor involvement or abutment of major vessels (celiac trunk\\*, mesenteric artery or portomesenteric vein);\n* Pregnancy;\n* Participation in another study with interference of study outcomes.\n* Cystic lesion having undergone malignant transformation\n\n  * the celiac trunk should be 5mm clear from tumor",
   "enrollment": 9,
   "has_results": false,
@@ -88,14 +87,14 @@
    "ecog_max": null,
    "key_exclusions_ko": [
     "원격 전이(M1)가 있는 경우",
-    "주요 혈관(복강동맥, 장간막동맥 등) 침범이 있는 경우",
+    "주요 혈관(복강동맥, 장간막동맥, 문맥-장간막정맥)에 종양이 침습된 경우",
     "만성 췌장염 병력이 있는 경우",
     "임신 중인 경우"
    ],
    "max_prior_lines": 0,
    "measurable_required": null,
    "min_prior_lines": 0,
-   "notes_ko": "수술이 가능한 일차성 췌장 체부/미부 췌관선암 환자",
+   "notes_ko": "선행 치료를 받지 않은 수술 가능한 췌장 체부/미부 췌장관선암(PDAC) 환자",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [

@@ -1,0 +1,62 @@
+{
+ "abstract": "PURPOSE: Accurate pre-operative diagnosis and prognosis are critical in suspected pancreatic adenocarcinoma (PDAC) and cholangiocarcinoma (CCA), where surgery carries substantial morbidity and mortality yet may not translate to survival benefit for all patients. Despite its importance, achieving diagnostic accuracy remains a challenge in pancreaticobiliary malignancies. Artificial intelligence (AI) has shown increasing potential in the analysis of cytopathological and histopathological specimens. This scoping review aimed to map the current evidence on AI approaches applied to digitised pre-operative PDAC/CCA tissue and to summarise reported diagnostic and prognostic performance.\nMETHODOLOGY: This study was conducted in accordance with PRISMA extension for scoping reviews. A systematic search was conducted in five databases. Full, peer-reviewed articles published in English between September 2015 and 2026 assessing AI-models on digitised pre-operative tissues of suspected PDAC or CCA were extracted.\nRESULTS: Of the 744 records screened, 16 met the inclusion criteria. Fourteen studies were single centre, and two multicentre. Model performance varied across studies and reporting was heterogeneous. Convolutional neural networks were the predominant model architecture. Two studies underwent external diagnostic validation. Four studies assessed performance of AI with human interpretation with relative performance varying when tested directly, against varying seniority of cytopathologists and when AI was used as an adjunct. No studies specifically evaluated the role of AI in deriving prognostic information from pre-operative pancreaticobiliary specimens.\nCONCLUSION: Early studies suggest AI has potential to play a valuable role in supporting the accuracy, efficiency and feasibility of pre-operative tissue analysis for suspected PDAC and CCA.\nSYSTEMATIC REVIEW REGISTRATION: OSF, DOI: 10.17605/OSF.IO/SERD7.",
+ "authors": [
+  "Kim H",
+  "Morley-Bunker A",
+  "Richards S",
+  "Russell P",
+  "Miller A",
+  "Pearson J",
+  "Connor S",
+  "Eglinton T"
+ ],
+ "categories": [
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "meta",
+ "first_seen": "2026-12-31",
+ "history": [
+  {
+   "date": "2026-12-31",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43255474",
+ "importance": 0.9,
+ "key_points_ko": [
+  "선정된 16개 연구 중 14개는 단일 기관 연구였으며 2개는 다기관 연구였습니다.",
+  "합성신경망(CNN)이 가장 주로 사용된 모델 구조였으며, 외부 진단 검증을 거친 연구는 2개였습니다.",
+  "수술 전 표본을 통해 예후 정보를 도출하는 인공지능의 역할을 평가한 연구는 없었습니다."
+ ],
+ "last_updated": "2026-12-31",
+ "links": {
+  "doi": "10.3389/fmed.2026.1998062",
+  "nct": [],
+  "pmcid": "PMC13917371",
+  "pmid": "43255474"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Systematic Review"
+ ],
+ "published_at": "2026-12-15",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Med (Lausanne)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43255474/"
+ },
+ "summary_ko": "본 연구는 췌장암 및 담도암 의증 환자의 수술 전 디지털 세포·조직 병리 표본 분석에 인공지능(AI)을 적용한 연구들을 종합 분석한 범위 검토 논문입니다. 총 744개의 문헌 중 기준을 충족한 16개 연구를 검토했습니다. 초기 연구 결과들은 인공지능이 수술 전 조직 분석의 정확도와 효율성을 지원할 가능성을 보여주었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "The utility of artificial intelligence in analysis of digitised pre-operative tissue in suspected pancreatic and bile duct cancer: a scoping review",
+ "title_ko": "췌장암 및 담도암 의증 환자의 수술 전 디지털 조직 분석에서 인공지능의 활용성: 범위 검토",
+ "trial": null,
+ "type": "paper"
+}

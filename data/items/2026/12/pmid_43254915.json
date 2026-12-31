@@ -1,0 +1,62 @@
+{
+ "abstract": "PURPOSE: This study aimed to evaluate the incremental diagnostic value of integrating serum and tissue mucin 5AC (MUC5AC) with conventional serum tumour markers carbohydrate antigen 19-9 (CA19-9), carcinoembryonic antigen (CEA), and carbohydrate antigen 242 (CA242) alongside multidetector computed tomography (MDCT) to improve the differentiation between malignant and inflammatory pancreatic masses.\nMETHODS: In this case-control observational study, 76 participants with pancreatic masses initially detected by MDCT were prospectively enrolled. Based on the definitive histopathological diagnosis, 46 participants were confirmed to have pancreatic ductal adenocarcinoma (PDAC), while 30 were diagnosed with chronic pancreatitis (CP). All participants underwent serum measurements of CA19-9, CEA, CA242, and MUC5AC. Tissue expression of MUC5AC was assessed using immunohistochemistry (IHC).\nRESULTS: Serum levels of CA19-9, CEA, CA242, and MUC5AC were significantly higher in participants with PDAC than in those with CP (P < 0.001). Immunohistochemical analysis revealed MUC5AC positivity in 73.9% of PDAC tissue samples, whereas no expression was observed in CP specimens. MDCT alone demonstrated a sensitivity of 83.3% and a specificity of 84.8% for diagnosing PDAC. Notably, combining serum and tissue MUC5AC with conventional tumour markers and MDCT findings significantly improved diagnostic performance, achieving an area under the curve (AUC) of 0.99, with a sensitivity of 96% and a specificity of 97%.\nCONCLUSION: The integration of serum and tissue MUC5AC with conventional tumour markers and MDCT may represent a promising multimodal diagnostic approach that outperforms individual modalities in differentiating malignant from inflammatory pancreatic masses.",
+ "authors": [
+  "Osman EA",
+  "Nessim IG",
+  "Mohammed JG",
+  "Madbouly M",
+  "Desoukey SHI",
+  "Hanna A",
+  "Montasser AY",
+  "Hammam O"
+ ],
+ "categories": [
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-31",
+ "history": [
+  {
+   "date": "2026-12-31",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43254915",
+ "importance": 0.72,
+ "key_points_ko": [
+  "조직 내 MUC5AC 발현율은 췌관선암 환자에서 73.9%였던 반면 만성 췌장염 조직에서는 전혀 발현되지 않았습니다.",
+  "MDCT 단독 검사의 췌관선암 진단 민감도는 83.3%, 특이도는 84.8%였습니다.",
+  "MDCT에 혈청 및 조직 MUC5AC와 기존 종양표지자들을 결합했을 때 곡선하면적(AUC) 0.99, 민감도 96%, 특이도 97%의 높은 진단 정확도를 달성했습니다."
+ ],
+ "last_updated": "2026-12-31",
+ "links": {
+  "doi": "10.31557/APJCP.2026.27.12.4643",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43254915"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Observational Study"
+ ],
+ "published_at": "2026-12-01",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Asian Pac J Cancer Prev",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43254915/"
+ },
+ "summary_ko": "다중검출기 컴퓨터단층촬영(MDCT)으로 발견된 췌장 종괴에서 악성 췌관선암(PDAC)과 만성 췌장염을 정확히 구별하기 위해 MUC5AC 및 기존 종양표지자의 가치를 평가한 연구입니다. 췌관선암 환자 46명과 만성 췌장염 환자 30명을 대상으로 혈청 종양표지자(CA19-9, CEA, CA242, MUC5AC) 및 조직 MUC5AC 발현을 분석했습니다. 기존의 MDCT 검사에 혈청 및 조직 MUC5AC와 종양표지자들을 결합했을 때 진단 민감도 96%, 특이도 97%로 진단 성능이 크게 향상되었습니다. 연구진은 이러한 다중 병합 접근법이 췌장의 악성 종양과 염증성 질환을 감별하는 데 유용할 수 있다고 결론지었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Diagnostic Value of Serum and Tissue MUC5AC Combined with Conventional Tumour Markers in Differentiating MDCT-Detected Pancreatic Masses",
+ "title_ko": "다중검출기 CT에서 발견된 췌장 종괴의 감별 진단에서 혈청 및 조직 MUC5AC와 기존 종양표지자 결합의 진단적 가치",
+ "trial": null,
+ "type": "paper"
+}

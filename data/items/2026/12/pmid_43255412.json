@@ -1,0 +1,57 @@
+{
+ "abstract": "Pancreatic cancer is characterized by a dense, fibrotic tumor microenvironment promoted by pancreatic stellate cells (PSCs) that contribute to therapeutic resistance and poor patient survival. Crosstalk between stellate and tumor cells contributes to phenotypic plasticity and resistance, but current in vitro platforms for pancreatic cancer do not include matrisomal components from PSCs. Three-dimensional cell-derived matrices (CDMs) offer a powerful platform for examining how stromal cells drive desmoplasia, yet pancreatic stellate CDMs remain underdeveloped, and methods are poorly defined. Our goal was to generate and refine a process to develop CDM models that recapitulate the ECM contribution to pancreatic cancer. A PSC-derived matrix method was developed using treated culture plates. PSCs were cultured with 50 μg/mL of ascorbic acid for 8 days to encourage ECM deposition and decellularized in Triton-X solution to preserve the ECM. Immunocytochemistry (ICC) revealed matrix deposition through abundant presence of collagen I and fibronectin. BxPC-3 pancreatic cancer cells sustained growth for 11 days on a decellularized stellate CDM, and ICC confirmed similar results. Such a model could aid in tumor-stromal and therapeutic resistance studies with a pancreatic-specific platform that emphasizes the effects of ECM composition.",
+ "authors": [
+  "Lehel A",
+  "Cremer M",
+  "Ferrall-Fairbanks M"
+ ],
+ "categories": [
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2026-12-31",
+ "history": [
+  {
+   "date": "2026-12-31",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43255412",
+ "importance": 0.59,
+ "key_points_ko": [
+  "췌장 성상세포에 50 μg/mL의 아스코르브산을 처리하여 8일 동안 배양한 후 세포외 기질을 보존한 기질을 제작했습니다.",
+  "면역세포화학(ICC) 검사를 통해 콜라겐 I(collagen I) 및 피브로넥틴(fibronectin) 세포외 기질 성분이 풍부하게 형성되었음을 확인했습니다.",
+  "세포가 제거된 기질 플랫폼 상에서 BxPC-3 췌장암 세포주가 11일 동안 지속적으로 성장했습니다."
+ ],
+ "last_updated": "2026-12-31",
+ "links": {
+  "doi": "10.21203/rs.3.rs-11950111/v1",
+  "nct": [],
+  "pmcid": "PMC13916822",
+  "pmid": "43255412"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Preprint"
+ ],
+ "published_at": "2026-12-14",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Res Sq",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43255412/"
+ },
+ "summary_ko": "본 연구는 췌장암의 치료 저항성을 유발하는 종양 미세환경을 모사하기 위해 췌장 성상세포(PSC) 유래 기질 플랫폼을 개발했습니다. 췌장 성상세포에 비타민 C(아스코르브산)를 투여하여 8일간 세포외 기질(ECM) 분비를 유도한 후 세포를 제거하는 방식으로 3차원 세포 유래 기질(CDM)을 제작했습니다. 이렇게 제작된 기질 위에서 BxPC-3 췌장암 세포가 11일 동안 안정적으로 성장하는 것을 확인했습니다. 본 플랫폼은 종양과 기질 간 상호작용 및 약물 저항성을 연구하는 데 유용하게 활용될 수 있습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Development of a Standardized Pancreatic Stellate Cell-Derived Matrix Platform for Pancreatic Tumor Microenvironment Modeling",
+ "title_ko": "췌장암 종양 미세환경 모델링을 위한 표준화된 췌장 성상세포 유래 기질 플랫폼 개발",
+ "trial": null,
+ "type": "paper"
+}

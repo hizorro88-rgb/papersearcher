@@ -1,0 +1,54 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is a highly aggressive malignancy with a poor prognosis. To investigate the cellular and molecular dynamics underlying progression, an integrated single-cell RNA sequencing analysis was performed on 156,611 cells derived from 26 treatment-na&#239;ve patients (accession numbers: GSE202051, GSE231535, GSE197177, and GSE281288), stratified into non-metastatic, lymph node-metastatic, and distant-metastasis cohorts. Utilizing a computational framework including high-dimensional clustering and InferCNV, seven distinct ductal clusters were identified, with malignant clusters (c1&#8211;c4) exhibiting high copy number variations. The analysis focused on the identification of cell subpopulation changes, revealing a shift from NR5A2&#8314; stem-like ductal cells in early stages to TFF1&#8314; stem-like ductal cells in the distant-metastasis group. Monocle2-based pseudotemporal trajectory analysis suggested a possible transcriptional ordering, with NR5A2&#8314; cells at the start of the inferred trajectory and TFF1&#8314; cells at later pseudotime. Furthermore, CellChat-mediated cell-cell communication analysis suggested enhanced autocrine signaling in ductal c2 cells in the distant-metastasis group, particularly through GDF and PARs pathways. Functional enrichment analysis (GO) highlighted cluster-specific metabolic adaptations, including oxidative phosphorylation in ductal c2 and ubiquitin-mediated proteolysis in ductal c1. These findings provide insights into the signaling features associated with PDAC metastatic progression and suggest candidate stage-associated therapeutic targets.",
+ "authors": [
+  "Zhao L",
+  "Wang L",
+  "Yang J",
+  "Wang X"
+ ],
+ "categories": [
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-31",
+ "history": [
+  {
+   "date": "2026-12-31",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43257164",
+ "importance": 0.63,
+ "key_points_ko": [],
+ "last_updated": "2026-12-31",
+ "links": {
+  "doi": "10.3791/75215",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43257164"
+ },
+ "pub_types": [
+  "Journal Article",
+  "Video-Audio Media"
+ ],
+ "published_at": "2026-11-27",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Vis Exp",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43257164/"
+ },
+ "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) is a highly aggressive malignancy with a poor prognosis. To investigate the cellular and molecular dynamics underlying progression, an integrated single-cell RNA sequencing analysis was performed on 156,611 cells derived from 26 treatment-na&#239;ve patients (accession numbers: GSE202051, GSE231535, GSE197177, and GSE281288), stratified into non-metastatic, lymph node-metastatic, and distant-metastasis cohorts.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Single-Cell Analysis Reveals Ductal Cell Heterogeneity and Stemness-Associated Remodeling During PDAC Metastatic Progression",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

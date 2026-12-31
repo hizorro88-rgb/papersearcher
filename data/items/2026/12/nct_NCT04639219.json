@@ -19,12 +19,11 @@
  "id": "nct:NCT04639219",
  "importance": 0.82,
  "key_points_ko": [
-  "목표 환자 수는 102명이며 국내 3개 기관이 참여합니다.",
-  "절제 불가능 및/또는 전이성 고형암 환자를 대상으로 합니다.",
-  "사전 지정된 HER2 활성 돌연변이가 확인된 환자가 대상입니다.",
-  "이전에 치료를 받았거나 만족스러운 대안 치료가 없는 환자를 대상으로 합니다."
+  "목표 환자 수는 102명이며, 국내 3개 기관이 참여합니다.",
+  "HER2 활성 변이가 있는 진행성 고형암 환자를 대상으로 합니다.",
+  "trastuzumab deruxtecan(T-DXd)의 유효성과 안전성을 평가합니다."
  ],
- "last_updated": "2026-12-30",
+ "last_updated": "2026-12-31",
  "links": {
   "doi": null,
   "nct": [
@@ -47,7 +46,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT04639219"
  },
- "summary_ko": "이 연구는 암의 종류와 상관없이 특정 HER2 활성 돌연변이가 있는 절제 불가능 및/또는 전이성(metastatic) 고형암 환자를 대상으로 트라스투주마브 데룩스테칸(trastuzumab deruxtecan, T-DXd)의 유효성과 안전성을 평가하는 공개 라벨, 다기관, 단일군 제2상 임상시험입니다. 대상 환자는 이전 치료 후에 진행되었거나 승인된 2차 치료를 포함하여 만족스러운 대안 치료 옵션이 없는 환자들입니다. 사전 지정된 HER2 돌연변이는 차세대 염기서열 분석(NGS) 검사 또는 대체 방법을 사용하여 국소적으로 평가됩니다. 이전 HER2 표적 치료는 허용됩니다.",
+ "summary_ko": "이 연구는 종양 조직학에 상관없이 특정 HER2 활성 변이가 있는 절제 불가능 및/또는 전이성(metastatic) 고형암 환자를 대상으로 trastuzumab deruxtecan(T-DXd)의 유효성과 안전성을 평가하는 공개 라벨, 다기관, 단일군, 2상 임상시험입니다. 대상 환자는 이전 치료 후에 진행되었거나 승인된 2차 치료제를 포함하여 만족스러운 대안 치료 옵션이 없는 환자입니다. 목표 인원은 102명이며 국내 3개 기관이 참여합니다.",
  "summary_source": "llm",
  "tags": [
   "HER2",
@@ -59,13 +58,13 @@
   "Histology Agnostic"
  ],
  "title": "A Study of T-DXd for the Treatment of Solid Tumors Harboring HER2 Activating Mutations",
- "title_ko": "HER2 활성 돌연변이가 있는 고형암 치료를 위한 트라스투주마브 데룩스테칸(T-DXd) 연구",
+ "title_ko": "HER2 활성 변이가 있는 고형암 환자를 위한 T-DXd 연구",
  "trial": {
   "conditions": [
    "Advanced Solid Tumors With HER2 Mutation,eg:Colorectal,Urothelial,Gastric, Hepatobiliary,Endometrial,Melanoma,Ovarian,Cervical,Salivary Gland,Pancreatic,Breast"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n* 18세 이상의 성인.\n* NGS 또는 검증된 핵산 기반 방법으로 국소적으로 확인된 사전 지정된 HER2 돌연변이를 가진 절제 불가능 및/또는 전이성 고형암 환자로서, 이전 치료 후 진행되었거나 만족스러운 대안 치료 옵션이 없는 환자.\n* 이전 HER2 표적 치료 허용됨.\n* 후향적 중앙 HER2 검사를 위해 FFPE 종양 검체 제공 필수.\n* 좌심실 구혈률(LVEF) 50% 이상.\n* ECOG 수행능력 0~1.\n* RECIST v1.1에 따른 측정 가능 병변 존재.\n\n제외 기준:\n* HER2 과발현(IHC 3+ 또는 IHC 2+/ISH+) 유방암, 위암 또는 위식도접합부 선암.\n* HER2 변이 비소세포폐암(NSCLC).\n* 무작위 배정/등록 전 6개월 이내의 심근경색, 증상성 울혈성 심부전, 불안정성 협심증, 임상적으로 중요한 부정맥 또는 뇌졸중을 포함한 최근 6개월 이내의 심혈관 질환 병력.\n* 비감염성 폐렴/간질성 폐질환(ILD) 병력, 현재 ILD, 또는 스크리닝 영상에서 의심되는 ILD를 배제할 수 없는 경우.\n* 뇌척수압박 또는 임상적으로 활성인 중추신경계 전이가 있는 경우.",
+  "eligibility_ko": "선정 기준:\n* 만 18세 이상 성인\n* 차세대 염기서열 분석(NGS) 또는 검증된 핵산 기반 방법으로 국소 확인된, 사전 지정된 HER2 변이를 가진 절제 불가능 및/또는 전이성 고형암 환자\n* 이전 치료 후 진행되었거나 만족스러운 대안 치료 옵션이 없는 환자\n* 이전 HER2 표적 치료 허용됨\n* 후향적 중앙 HER2 검사를 위한 FFPE 종양 검체 제공 필수\n* 좌심실 구혈률(LVEF) 50% 이상\n* ECOG 수행능력 0-1\n* RECIST v1.1에 따른 측정 가능한 표적 병변 보유\n\n제외 기준:\n* HER2 과발현(IHC 3+ 또는 IHC 2+/ISH+) 유방암, 위암 또는 위식도접합부 선암\n* HER2 변이 비소세포폐암(NSCLC)\n* 무작위 배정/등록 전 6개월 이내의 심근경색 병력, 증상성 울혈성 심부전, 불안정성 협심증, 임상적으로 중요한 부정맥, 또는 뇌졸중을 포함한 최근(6개월 이내) 심혈관 사건\n* 비감염성 폐렴/간질성폐질환(ILD) 병력, 현재 ILD, 또는 스크리닝 영상에서 ILD 배제 불가한 경우\n* QTcF 연장 (여성 > 470 msec, 남성 > 450 msec)\n* 폐 관련 임상적으로 유의미한 중증 질환\n* 활동성 원발성 면역결핍, HIV, 활동성 B형 또는 C형 간염 감염력\n* 정맥(IV) 항생제, 항바이러스제, 항진균제가 필요한 조절되지 않는 감염\n* 배액, 복막 셔틀, CART 등이 필요한 흉수, 복수 또는 심낭 삼출\n* 척수 압박 또는 임상적으로 활동성인 중추신경계 전이",
   "eligibility_text": "Inclusion Criteria:\n\n* Adults ≥18 years old. Other age restrictions may apply as per local regulations.\n* Unresectable and/or metastatic solid tumors with pre-specified HER2 mutations (S310F, S310Y, G660D, R678Q, D769Y, D769H, V777L, Y772\\_A775dup / A775\\_G776insYVMA, L755S, G778\\_P780dup / P780\\_Y781insGSP, T862A, and V842I locally determined by NGS or a validated nucleic acid-based methodology (eg, qPCR, digital PCR) on tumor tissue, who have progressed following prior treatment or who have no satisfactory alternative treatment options.\n* Prior HER2 targeted therapy is permitted.\n* All patients must provide an FFPE tumor sample for retrospective central HER2 testing.\n* LVEF ≥50%\n* ECOG 0-1\n* All patients have measurable target disease assessed by the Investigator based on RECIST v1.1\n\nExclusion Criteria:\n\n* HER2 overexpressing (IHC3+ or IHC2+/ISH+) breast, gastric or gastroesophageal junction adenocarcinoma.\n* HER2 mutant NSCLC.\n* Medical history of myocardial infarction within 6 months before randomization/enrolment, symptomatic CHF, unstable angina pectoris, clinically important cardiac arrhythmias, or a recent (\\< 6 months) cardiovascular event including stroke.\n* History of non-infectious pneumonitis/ILD, current ILD, or where suspected ILD cannot be ruled out by imaging at screening\n* Corrected QT interval by Fridericia's formula (QTcF) prolongation to \\> 470 msec (females) or \\> 450 msec (males) based on average of the screening triplicate 12-lead ECG.\n* Lung-specific intercurrent clinically significant severe illnesses.\n* History of active primary immunodeficiency, known HIV, active HBV or HCV infection\n* Uncontrolled infection requiring intravenous (IV) antibiotics, antivirals, or antifungals\n* Pleural effusion, ascites or pericardial effusion that requires drainage, peritoneal shunt, or Cell-free and Concentrated Ascites Reinfusion Therapy (CART).\n* Has spinal cord compression or clinically active central nervous system metastases.",
   "enrollment": 102,
   "has_results": true,
@@ -107,19 +106,19 @@
   "match": {
    "biomarkers_excluded": [],
    "biomarkers_required": [
-    "HER2"
+    "other"
    ],
    "ecog_max": 1,
    "key_exclusions_ko": [
-    "HER2 과발현 유방암, 위암, 위식도접합부 선암 및 HER2 변이 비소세포폐암",
-    "최근 6개월 이내 심근경색, 뇌졸중 등 심혈관 질환 병력",
-    "간질성 폐질환(ILD) 병력 또는 현재 발생",
-    "뇌척수압박 또는 활성 중추신경계 전이"
+    "활동성 중추신경계 전이 또는 척수 압박",
+    "간질성폐질환(ILD) 병력 또는 현재 ILD",
+    "심근경색 등 최근 심혈관 질환 병력",
+    "활동성 감염 또는 바이러스 감염(HIV, HBV, HCV)"
    ],
    "max_prior_lines": null,
    "measurable_required": true,
    "min_prior_lines": 1,
-   "notes_ko": "이전 치료 경험이 있고 특정 HER2 돌연변이가 확인된 절제 불가능 및/또는 전이성 고형암 환자",
+   "notes_ko": "이전 치료 후 진행된 특정 HER2 변이 전이성 및/또는 국소 진행성 췌장암을 포함한 고형암 환자",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [

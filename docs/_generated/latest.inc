@@ -1,20 +1,20 @@
-<div class="ps-stats"><div class="ps-stat"><b>2,086</b><span>누적 수집<br><small>논문·소식 1,386 · 임상시험 700</small></span></div><div class="ps-stat"><b>+12</b><span>오늘 신규<br><small>갱신 34건</small></span></div><div class="ps-stat"><b>34</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
+<div class="ps-stats"><div class="ps-stat"><b>2,099</b><span>누적 수집<br><small>논문·소식 1,399 · 임상시험 700</small></span></div><div class="ps-stat"><b>+13</b><span>오늘 신규<br><small>갱신 36건</small></span></div><div class="ps-stat"><b>34</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
 
-최근 수집일: [2026-12-30](_generated/daily/2026/12/30.md)
+최근 수집일: [2026-12-31](_generated/daily/2026/12/31.md)
 
 <a id="nct-nct07409272"></a>
-#### [KRAS G12D 변이 전이성 췌장암 1차 치료에서 세티데그라십(Setidegrasib)과 mFOLFIRINOX 또는 NALIRIFOX 병용요법의 유효성 및 안전성을 평가하는 3상 임상시험](https://clinicaltrials.gov/study/NCT07409272)
+#### [KRAS G12D 변이 전이성 췌장암 환자를 대상으로 mFOLFIRINOX 또는 NALIRIFOX 병용 setidegrasib의 유효성 및 안전성을 평가하는 3상 임상시험](https://clinicaltrials.gov/study/NCT07409272)
 <small>A Study to Evaluate the Effectiveness and Safety of Setidegrasib, Given With Either mFOLFIRINOX or NALIRIFOX Chemotherapies, in People With Pancreatic Cancer</small>
 
 `임상시험` `3상` `신약·치료제` `치료 전반` `진단·조기발견` · 2026-02-13 · ClinicalTrials.gov · Astellas Pharma Global Development, Inc. · 중요도 1.00
 
 **NCT07409272** · 3상 · 모집 중 · 국내 10곳 · [참여 조건·기관 보기](_generated/trials/NCT07409272.md)
 
-KRAS G12D 변이가 확인된 전이성 췌관선암 환자를 대상으로 세티데그라십(setidegrasib)을 표준 항암화학요법(mFOLFIRINOX 또는 NALIRIFOX)과 병용 투여하는 글로벌 3상 임상시험입니다. 환자들은 무작위 배정을 통해 세티데그라십 병용군 또는 위약 병용군으로 나뉘어 정맥 주사로 치료를 받게 됩니다. 전이성 단계에서 이전에 전신 항암치료를 받지 않은 환자를 대상으로 무진행 생존기간(PFS) 연장 및 안전성을 비교 평가합니다.
+이 임상시험은 KRAS G12D 유전자 변이가 확인된 전이성 췌장암 환자를 대상으로 신약 후보물질 setidegrasib(세티데그라십)과 화학요법(mFOLFIRINOX 또는 NALIRIFOX)을 함께 투여했을 때의 효과와 안전성을 위약 대조군과 비교하는 3상 연구입니다. 전이성 췌장암으로 이전 전신 치료를 받지 않은 환자들이 참여 대상입니다. 무작위 배정을 통해 setidegrasib 또는 위약을 표준 화학요법과 함께 투여받게 됩니다. 주요 목적은 암이 진행되지 않고 생존하는 기간(무진행 생존기간, PFS)과 안전성을 확인하는 것입니다.
 
-- KRAS G12D 변이를 동반한 전이성 췌장암 환자 350명을 대상으로 진행되는 글로벌 3상 임상시험입니다.
-- 표준 항암화학요법인 mFOLFIRINOX 또는 NALIRIFOX와 함께 세티데그라십(setidegrasib) 또는 위약을 병용 투여하여 질병 진행 억제 효과를 비교합니다.
-- 국내 10개 기관이 참여하여 1차 치료를 시작하는 환자를 모집 중입니다.
+- KRAS G12D 변이가 확인된 전이성 췌장암 환자 350명을 대상으로 하는 3상 임상시험입니다.
+- 표준 화학요법(mFOLFIRINOX 또는 NALIRIFOX)에 setidegrasib 또는 위약을 병용 투여하여 치료 효과를 비교합니다.
+- 이전 전신 항암 치료 경험이 없는 1차 치료 환자를 대상으로 합니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07409272) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07409272)</small>
 

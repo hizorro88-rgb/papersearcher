@@ -22,10 +22,9 @@
  "id": "nct:NCT07259317",
  "importance": 0.9,
  "key_points_ko": [
-  "목표 환자 수는 총 80명이며, 현재 환자 모집 중입니다(RECRUITING).",
-  "대상 질환은 전이성 췌장관선암(metastatic pancreatic adenocarcinoma, PDAC)입니다.",
-  "중재 약물은 relacorilant, nab-paclitaxel, gemcitabine입니다.",
-  "이전에 전이성 PDAC에 대한 전신 항암 화학요법을 받지 않은 환자를 대상으로 합니다."
+  "전신 항암 화학요법 치료 경험이 없는 전이성 췌장암 환자 80명을 대상으로 진행하는 2상 임상시험입니다.",
+  "relacorilant(렐라코릴란트)는 나브-팍리탁셀 및 젬시타빈 투여 전날, 당일, 다음날에 걸쳐 3일간 1일 1회 경구 복용합니다.",
+  "파트 1에서 최적 용량과 투여 일정을 결정한 후 파트 2 확장 단계를 진행하여 유효성을 평가합니다."
  ],
  "last_updated": "2026-12-30",
  "links": {
@@ -50,8 +49,8 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT07259317"
  },
- "summary_ko": "This is a 2-part, Phase 2 study to evaluate the safety, tolerability, dosing, pharmacokinetics (PK), and efficacy of relacorilant in combination with nab-paclitaxel and gemcitabine in chemotherapy-naïve patients with metastatic pancreatic adenocarcinoma (PDAC). This study will include 2 parts.",
- "summary_source": "excerpt",
+ "summary_ko": "이 임상시험은 항암 화학요법 치료 경험이 없는 전이성 췌장관선암(PDAC) 환자를 대상으로 relacorilant(렐라코릴란트)와 nab-paclitaxel(나브-팍리탁셀) 및 gemcitabine(젬시타빈) 병용 요법의 안전성과 유효성을 평가하는 2상 연구입니다. 연구는 용량 탐색 단계인 파트 1과 확장 단계인 파트 2로 나누어 진행됩니다. 총 80명의 환자를 대상으로 약물의 용량, 약동학 및 부작용을 면밀히 확인합니다.",
+ "summary_source": "llm",
  "tags": [
   "Pancreatic",
   "Adenocarcinoma",
@@ -59,7 +58,7 @@
   "Pancreas"
  ],
  "title": "Relacorilant With Nab-Paclitaxel and Gemcitabine in Patients With Metastatic Pancreatic Adenocarcinoma",
- "title_ko": "전이성 췌장관선암 환자에서 relacorilant와 nab-paclitaxel 및 gemcitabine 병용 요법 임상시험",
+ "title_ko": "전이성 췌장암 환자를 대상으로 한 relacorilant와 nab-paclitaxel 및 gemcitabine 병용 요법의 2상 임상시험",
  "trial": {
   "conditions": [
    "Adenocarcinoma",
@@ -72,7 +71,7 @@
     "phone": "(714) 721-1505"
    }
   ],
-  "eligibility_ko": "선정 기준:\n* 선별 절차 전에 서면 동의서를 작성한 환자\n* 췌장관선암(PDAC)의 조직학적 또는 세포학적 진단\n* 등록 9주 이내에 전이성 질환을 처음 진단받은 경우\n* 기대 여명이 3개월 이상인 환자\n* RECIST v1.1 기준에 따라 방사선학적으로 확인된 1개 이상의 원격 전이 병변이 있는 경우\n* ECOG 수행능력 상태가 0 또는 1인 환자\n* 전이성 PDAC에 대해 이전에 전신 항암 화학요법을 받지 않은 환자 (단일 약물 RAS 억제제 치료는 허용됨)\n\n제외 기준:\n* 등록 전 4주 이내에 주요 수술을 받은 경우\n* 이전에 gemcitabine 또는 nab-paclitaxel 치료를 받은 적이 있는 경우\n* 알려진 생식세포 또는 체세포 BRCA 유전자 변이가 있는 경우\n* 1등급을 초과하는 말초 신경병증이 있는 경우\n* 만성 또는 빈번한 코르티코스테로이드(corticosteroid) 치료가 필요한 의학적 상태가 있는 경우\n* 3년 이내에 다른 악성 종양 병력이 있는 경우",
+  "eligibility_ko": "선정 기준:\n- 조직학적 또는 세포학적으로 확진된 췌장관선암(PDAC)\n- 임상시험 등록 전 9주 이내에 전이성 질환으로 최초 진단됨\n- RECIST 1.1 기준 최소 1개 이상의 측정 가능한 전이성 병변 보유\n- ECOG 수행능력 평가 점수 0점 또는 1점\n- 전이성 췌장암에 대해 이전 전신 항암 화학요법 치료 경험이 없음 (단, 수술 후 보조항암의 경우 종료 후 12개월 초과 경과 시 참여 가능)\n- 기대 여명 3개월 이상\n\n제외 기준:\n- 등록 전 4주 이내 주요 수술을 받은 경우\n- 전이성 질환에 대해 이전 항암 화학요법, 방사선 치료, 면역치료 등을 받은 경우\n- 췌장암 치료로 젬시타빈 또는 나브-팍리탁셀을 투여받은 적이 있는 경우\n- 알려진 BRCA(생식세포 또는 체세포) 유전자 변이가 있는 경우\n- 1등급 초과(Grade > 1)의 말초 신경병증이 있는 경우\n- 치료되지 않은 뇌전이 또는 조절되지 않는 중추신경계 전이가 있는 경우",
   "eligibility_text": "Inclusion Criteria:\n\n* Signed and dated informed consent form prior to screening procedures\n* Histologic diagnosis or cytologic diagnosis of pancreatic adenocarcinoma (PDAC)\n* Initial diagnosis of metastatic disease occurred ≤9 weeks prior to enrollment in the study\n* Life expectancy of ≥3 months\n* Radiographic confirmation of metastatic disease with at least 1 distant tumor metastasis measurable on radiology imaging per RECIST version 1.1 criteria\n* Eastern Cooperative Oncology Group (ECOG) performance status 0 or 1\n* Able to provide informed consent and comply with protocol requirements\n* Able to swallow and retain oral medication and does not have uncontrolled emesis\n* Has adequate gastrointestinal absorption\n* Received no prior systemic anticancer chemotherapy to treat metastatic PDAC. Treatment of PDAC with a single agent RAS inhibitor is permitted.\n* If a patient received prior treatment of PDAC with chemotherapy, disease progression must have occurred \\>12 months after completing the last dose, and no persistent treatment-related toxicities can be present.\n* Adequate organ function\n* Negative pregnancy test for patients of childbearing potential\n* Agree to use protocol defined precautions to avoid pregnancy\n\nExclusion Criteria:\n\n* Any major surgery within 4 weeks prior to enrollment\n* Prior treatment as follows:\n\n  1. Radiotherapy, surgery, chemotherapy, immunotherapy, investigational therapy for the treatment of metastatic disease\n  2. Systemic, inhaled, or prescription strength topical corticosteroids within 5 times the half-life of the corticosteroid used prior to first dose of study drug\n* Received gemcitabine or nab-paclitaxel to treat their PDAC\n* Known germline or somatic breast cancer gene (BRCA) mutation\n* Peripheral neuropathy from any cause \\>Grade 1\n* Medical conditions requiring chronic or frequent treatment with corticosteroids\n* History of severe hypersensitivity or severe reaction to any of study drugs or their excipients\n* Concurrent treatment with mifepristone or other glucocorticoid receptor modulators.\n* Uncontrolled condition(s) which, may confound the results of the trial or interfere with the patient's safety or participation\n* Active infection with HIV, hepatitis C or hepatitis B virus\n* Known untreated parenchymal brain metastasis or uncontrolled central nervous system metastases\n* History of other malignancy within 3 years prior to enrollment\n* Taking protocol-prohibited medications\n* Concurrent treatment with other investigational treatment studies for cancer\n* Has received a live vaccine within 30 days prior to the study start date",
   "enrollment": 80,
   "has_results": false,
@@ -92,17 +91,29 @@
    ],
    "biomarkers_required": [],
    "ecog_max": 1,
-   "key_exclusions_ko": [],
+   "key_exclusions_ko": [
+    "전이성 질환에 대해 이전 항암 치료, 방사선 치료, 면역치료를 받은 경우",
+    "이전 췌장암 치료로 젬시타빈 또는 나브-팍리탁셀을 투여받은 경우",
+    "알려진 BRCA 유전자 변이가 있는 경우",
+    "1등급 초과(Grade > 1)의 말초 신경병증이 있는 경우",
+    "치료되지 않은 뇌전이 또는 조절되지 않는 중추신경계 전이가 있는 경우",
+    "활성 B형 간염, C형 간염 또는 HIV 감염이 있는 경우"
+   ],
    "max_prior_lines": 0,
-   "measurable_required": null,
-   "min_prior_lines": null,
-   "notes_ko": "",
-   "prior_excluded": [],
+   "measurable_required": true,
+   "min_prior_lines": 0,
+   "notes_ko": "이전 전신 항암 치료 경험이 없고 BRCA 변이가 없는 전이성 췌장암 환자 대상 1차 치료 임상시험",
+   "prior_excluded": [
+    "gemcitabine",
+    "taxane",
+    "immunotherapy",
+    "radiotherapy"
+   ],
    "prior_required": [],
    "setting": [
     "metastatic"
    ],
-   "source": "rules"
+   "source": "llm"
   },
   "max_age": null,
   "min_age": "18 Years",

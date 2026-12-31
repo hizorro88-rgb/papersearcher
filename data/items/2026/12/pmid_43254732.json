@@ -1,0 +1,61 @@
+{
+ "abstract": "INTRODUCTION: Neoadjuvant chemotherapy (NAC) has been utilized to improve outcomes of patients with pancreatic ductal adenocarcinoma. It is unknown whether having favorable pathologic characteristics after NAC is equivalent to having them present at the time of upfront surgery (US). We sought to investigate whether pathologic features after NAC confer similar survival outcomes to those present at US.\nMETHODS: A retrospective analysis was performed at a high-volume pancreatic cancer center. Patients were grouped as either US or NAC if they received ≥ 2 months of neoadjuvant chemotherapy, and all patients with pre-op radiation were excluded. Overall survival (OS) was compared between groups stratified by disease stage and pathologic features. Multivariate analysis identified predictors of OS.\nRESULTS: Included were 781 patients who underwent pancreatic resection for PDAC between 2010 and 2022. Of those, 439 (56.2%) received at least 2 months of NAC, most commonly FOLFIRINOX or gemcitabine/nab-paclitaxel (95.1%). Patients receiving NAC had clinically more advanced tumors, but on final pathology had a more favorable disease stage. When comparing equivalent pathologic stages, margin status, nodal status, and lymphovascular and perineural invasion, patients treated with NAC had equivalent or better survival than those with US. Pathologic nodal stage and margin status were significant predictors of OS on multivariate analysis both for patients treated with NAC and US.\nCONCLUSION: NAC was associated with improved pathologic findings portending improved survival. Favorable pathologic features remain predictive of overall survival regardless of whether they are present at diagnosis or achieved through the delivery of effective neoadjuvant chemotherapy.",
+ "authors": [
+  "Kolbeinsson HM",
+  "Hodges JC",
+  "Qian J",
+  "Tirukkovalur N",
+  "Chopra A",
+  "Asmar RE",
+  "Bachman W",
+  "Nunns GR"
+ ],
+ "categories": [
+  "treatment",
+  "surgery"
+ ],
+ "entities": [
+  "folfirinox",
+  "gem-nabp"
+ ],
+ "evidence": "observational",
+ "first_seen": "2026-12-31",
+ "history": [
+  {
+   "date": "2026-12-31",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43254732",
+ "importance": 0.75,
+ "key_points_ko": [],
+ "last_updated": "2026-12-31",
+ "links": {
+  "doi": "10.1002/jso.70505",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43254732"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-29",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Surg Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43254732/"
+ },
+ "summary_ko": "INTRODUCTION: Neoadjuvant chemotherapy (NAC) has been utilized to improve outcomes of patients with pancreatic ductal adenocarcinoma. It is unknown whether having favorable pathologic characteristics after NAC is equivalent to having them present at the time of upfront surgery (US).",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Pathologic Predictors of Survival in Pancreatic Ductal Adenocarcinoma After Neoadjuvant Chemotherapy and Upfront Surgery",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

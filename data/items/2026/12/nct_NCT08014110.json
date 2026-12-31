@@ -21,12 +21,12 @@
  "id": "nct:NCT08014110",
  "importance": 0.81,
  "key_points_ko": [
-  "표적 항원: NY-ESO-1, MAGEA4, PRAME, Survivin, SSX2, WT1, MAGEC1, MSLN, KRAS (G12D/V/R) 등 9가지 종양 연관 항원",
-  "투여 방법: T세포 주입 24~48전 cyclophosphamide와 fludarabine으로 전처치를 시행한 후 multiTAA-T 세포를 단회 정맥 주사",
-  "목표 환자 수: 총 27명",
-  "연구 목적: multiTAA 특이적 T 세포 치료의 안전성 확인 및 용량 증량"
+  "목표 환자 수는 총 27명입니다.",
+  "다중 종양 연관 항원 특이적 T 림프구(multiTAA-specific T lymphocytes) 세포 치료제를 평가합니다.",
+  "환자는 표준 치료제인 daraxonrasib(다락소나십)과 함께 이 시험 치료를 받습니다.",
+  "T 세포 주입 전 cyclophosphamide와 fludarabine을 투여하여 림프구를 감소시킵니다."
  ],
- "last_updated": "2026-12-30",
+ "last_updated": "2026-12-31",
  "links": {
   "doi": null,
   "nct": [
@@ -49,7 +49,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT08014110"
  },
- "summary_ko": "이 임상시험은 표준 치료제인 daraxonrasib(다락소나십)을 투여받는 전이성 췌장암(metastatic pancreatic cancer) 환자를 대상으로 합니다. 다중 종양 연관 항원(multi-tumor-associated antigen, multiTAA) 특이적 T 림프구 세포 치료제의 안전성과 면역계에 미치는 영향, 치료 효과를 평가하는 1상(phase1) 용량 증량 시험입니다. 환자의 혈액에서 세포를 추출해 실험실에서 배양한 뒤, 림프구 감소 유도를 위한 전처치 후에 정맥 주사로 투여합니다. 연구 기간은 마지막 투여 후 약 1년이며 장기 반응 평가를 위해 최대 5년까지 추적 관찰합니다.",
+ "summary_ko": "이 임상시험은 표준 치료제인 daraxonrasib(다락소나십)을 투여받는 전이성 췌장암 환자를 대상으로 합니다. 다중 종양 연관 항원(multi-tumor-associated antigen, multiTAA) 특이적 T 림프구 세포 치료제의 안전성과 면역계에 미치는 영향, 치료 효과를 평가합니다. 환자의 혈액에서 T 세포를 채취하여 실험실에서 배양한 뒤, 림프구 감소 유도 전처치 후에 정맥 주사로 투여합니다. 이 연구는 안전한 최고 용량을 찾기 위한 용량 증량(dose escalation) 1상 임상시험입니다.",
  "summary_source": "llm",
  "tags": [
   "Pancreatic Cancer",
@@ -74,7 +74,7 @@
     "phone": "832-824-3855"
    }
   ],
-  "eligibility_ko": "선정 기준:\n- 생검으로 확진된 전이성 췌관선암(metastatic pancreatic adenocarcinoma)으로 표준 치료 daraxonrasib 투여 대상인 환자\n- 기대 여명 6개월 초과\n- 연령 18세 이상\n- RECIST 1.1 기준에 따른 측정 가능 또는 평가 가능한 병변 보유\n- ECOG 수행능력 점수 2 이하\n- 충분한 장기 기능 및 혈액 수치 기준 충족\n- 사전 동의서 서면 동의\n\n제외 기준:\n- 조절되지 않는 동반 질환 또는 연구 순응도를 저해할 수 있는 정신 질환 및 사회적 상황\n- HIV 감염 양성\n- 전신 스테로이드(프레드니솔론 환산 0.5mg/kg/day 초과)의 지속적 사용\n- 활동성이며 조절되지 않는 세균, 바이러스, 진균 감염\n- 임신 중이거나 모유 수유 중인 여성\n- 최근 2년 이내 다른 악성 종양 병력 (일부 기저세포암, 초기 전립선암 등 제외)",
+  "eligibility_ko": "선정 기준:\n- 생검으로 확진된 전이성 췌장암 환자로서 표준 치료인 daraxonrasib(다락소나십) 치료 대상인 자\n- RECIST 1.1 기준에 따른 측정 가능 또는 평가 가능 병변 보유\n- 연령 18세 이상\n- ECOG 수행능력 상태 2 이하\n- 예상 여명 6개월 초과\n\n제외 기준:\n- 조절되지 않는 동반 질환 또는 HIV 감염\n- 활성 및 조절되지 않는 세균, 바이러스, 진균 감염\n- 전신 스테로이드(프레드니손 환산 0.5mg/kg/초과) 또는 세포독성 약물의 지속적 사용\n- 임신 또는 수유 중인 여성\n- 지난 2년 이내에 발생한 다른 악성 종양",
   "eligibility_text": "Procurement Inclusion Criteria:\n\n1. Any patient with biopsy-proven metastatic pancreatic adenocarcinoma eligible for treatment with standard of care daraxonrasib\n2. Life expectancy \\>6 months\n3. Age ≥18 years\n4. Hgb ≥8.0 g/dl (transfusions allowed)\n5. Informed consent obtained\n\nProcurement Exclusion Criteria:\n\n1. Patients with uncontrolled intercurrent illness including but not limited to psychiatric illness/social situations that in the opinion of the investigator would compromise compliance of the study requirements or put the patient at unacceptable risk.\n2. HIV infection (test can be pending at this time)\n3. Patients with current use of systemic corticosteroids (Prednisone equivalent \\>0.5mg/kg/day)\n4. Active and uncontrolled bacterial, viral, or fungal infection\n\nTreatment Inclusion Criteria:\n\n1. Any patient with biopsy-proven metastatic pancreatic cancer receiving standard of care daraxonrasib\n2. Patients must have measurable or evaluable disease per RECIST 1.1 criteria\n3. Age ≥18 years\n4. ECOG Performance Status score ≤ 2\n5. Adequate kidney, liver, bone marrow function, and immune function, as follows, within 28 days prior to registration:\n\n   1. Hemoglobin ≥ 8.0gm/dL\n   2. Absolute neutrophil count (ANC) ≥1,500 cells/mm3\n   3. Platelet count ≥75,000 /mm3\n   4. Total bilirubin ≤ 2x upper limit of normal (ULN)\n   5. Asparate transaminase AST (SGOT) and alanine aminotransferase ALT (SGPT) ≤ 3x the ULN\n   6. Adequate renal function with creatinine clearance \\> 45 mL/min as estimated by either the Cockcroft-Gault equation (males CGGFR = \\[(140 age) x weight in kg\\]/(72xserum creatinine in mg/dL); females CGGFR = (above for males) x 0.85) or the CKD-EPI Creatinine Equation (2021)\n6. Patients should have been off other investigational therapy for one month prior to receiving treatment on this study\n7. Informed consent obtained\n8. Due to unknown effects of this therapy on a fetus, pregnant women are excluded from this research. The male partner should use a condom. Females of child-bearing potential must be willing to utilize one of the more effective birth control methods during the study unless female has had a hysterectomy or tubal ligation.\n\nTreatment Exclusion Criteria:\n\n1. Patients with severe intercurrent infection\n2. Any concurrent treatment that would compromise the study including but not limited to continuous corticosteroids (prednisone equivalent \\>0.5mg/kg/day), cytotoxic agents. Patients off steroids for at least 48 hours are eligible.\n3. Pregnant or breastfeeding\n4. HIV positivity\n5. Uncontrolled intercurrent illness including but not limited to psychiatric illness/social situations that in the opinion of the Investigator would compromise compliance of study requirements or put the patient at unacceptable risk.\n6. Other malignancies within the past 2 years (not including basal cell carcinoma of the skin, early-stage prostate cancer, hormone-positive stage 1 breast cancer, or in situ cervix carcinoma).",
   "enrollment": 27,
   "has_results": false,
@@ -91,15 +91,16 @@
    "biomarkers_required": [],
    "ecog_max": 2,
    "key_exclusions_ko": [
-    "활동성 및 조절되지 않는 감염 질환",
-    "HIV 감염",
+    "조절되지 않는 동반 질환 또는 HIV 감염",
+    "활성 및 조절되지 않는 감염",
+    "지속적인 전신 스테로이드 또는 세포독성 약물 치료",
     "임신 또는 수유 중",
     "최근 2년 이내 다른 암 병력"
    ],
    "max_prior_lines": null,
    "measurable_required": true,
    "min_prior_lines": null,
-   "notes_ko": "표준 치료 daraxonrasib을 투여받는 전이성 췌장암 환자",
+   "notes_ko": "표준 치료인 daraxonrasib을 투여받는 전이성 췌장암 환자",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [

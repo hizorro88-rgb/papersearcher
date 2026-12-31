@@ -25,9 +25,9 @@
  "id": "nct:NCT05846516",
  "importance": 0.94,
  "key_points_ko": [
-  "대상 질환은 조직학적 또는 세포학적으로 확진된 췌장관선암(PDAC)입니다.",
-  "목표 연구 대상자 수는 총 171명입니다.",
-  "연구 치료는 내약성이 유지되는 동안 또는 최대 1년까지 지속됩니다."
+  "진행성/전이성 췌장암 또는 수술 후 표준 항암치료를 마친 환자를 대상으로 면역항암 병용 요법의 안전성을 평가합니다.",
+  "암세포 살상 바이러스(VSV-GP154), 단백질 치료제, 면역관문억제제 ezabenlimab을 함께 투여합니다.",
+  "본 임상시험의 모집은 중단되었습니다."
  ],
  "last_updated": "2026-12-30",
  "links": {
@@ -52,11 +52,11 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT05846516"
  },
- "summary_ko": "This study has stopped recruitment. Adults with advanced pancreatic cancer participate in this study.",
- "summary_source": "excerpt",
+ "summary_ko": "진행성 또는 수술 후 췌장암 환자를 대상으로 암세포 살상 바이러스(VSV-GP154) 및 단백질 치료제(ATP150/ATP152/ATP162)로 구성된 면역항암제와 ezabenlimab 병용 요법의 안전성을 평가하는 임상 1상 연구입니다. 단독 또는 병용 투여 시 환자가 견딜 수 있는 최대 용량을 확인하고 부작용을 평가합니다. 현재 본 임상시험의 모집은 중단된 상태입니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "A Study to Evaluate ATP150/ATP152/ATP162, VSV-GP154 and Ezabenlimab in Patients With Pancreatic Ductal Adenocarcinoma",
- "title_ko": "진행성 췌장암 환자에서 ATP150/ATP152/ATP162, VSV-GP154 및 ezabenlimab을 평가하는 임상시험",
+ "title_ko": "췌장관선암 환자를 대상으로 한 ATP150/ATP152/ATP162, VSV-GP154 및 ezabenlimab 병용 요법 평가 임상 1상 연구",
  "trial": {
   "conditions": [
    "Pancreatic Ductal Adenocarcinoma"
@@ -68,7 +68,7 @@
     "phone": "1-800-243-0127"
    }
   ],
-  "eligibility_ko": "선정 기준:\n* 조직학적 또는 세포학적으로 확진된 췌장관선암(PDAC)\n* ECOG 수행능력 상태 0 또는 1\n* 표준 전신 항암화학요법/방사선치료를 최소 16주간 마치고 부분 관해 또는 안정병변을 보인 진행성 또는 전이성 환자\n* R0 또는 R1 절제술을 받고 최소 3개월의 복합 보조항암화학요법을 마친 환자\n* 질병 진행이나 재발의 증거가 없음\n\n제외 기준:\n* 수술 후 아직 회복되지 않은 경우(절제된 PDAC)\n* 위장관 폐쇄\n* 지난 3년 이내의 다른 악성 종양\n* 면역관문억제제나 VSV 기반 제제를 포함한 면역요법 치료력\n* 활동성 자가면역 질환",
+  "eligibility_ko": "선정 기준: • 조직학적 또는 세포학적으로 확진된 췌장관선암 환자 • ECOG 수행능력 평가 점수 0점 또는 1점 • 최소 16주간의 표준 항암치료 후 반응(부분완해 또는 안정)을 유지 중인 진행성/전이성 환자 • 수술(R0/R1) 후 최소 3개월 이상의 보조 항암치료를 완료하고 재발이 없는 환자 • 보조, 선행 또는 수술전후 요법으로 FOLFIRINOX(폴피리녹스) 요법을 8~12주기 완료한 환자 제외 기준: • 이전 면역항암제(면역관문억제제, VSV 기반 제제 등) 치료 경험이 있는 환자 • 최근 3년 이내에 다른 악성 종양 병력이 있는 환자 • 위장관 폐쇄가 있는 환자 • 활동성 자가면역 질환이 있거나 스테로이드 등 면역억제제를 투여 중인 환자",
   "eligibility_text": "Key inclusion criteria\n\n* Histologically or cytologically confirmed pancreatic ductal adenocarcinoma (PDAC)\n* ECOG performance status of 0 or 1.\n* Patients with advanced or metastatic disease who completed at least 16 weeks of standard of care systemic chem-/chemoradiotherapy and achieved a partial response or stable disease.\n* Patients who underwent confirmed R0 or R1 resection and completed at least 3 months of combined peri-adjuvant multiagent chemotherapy.\n* No evidence of disease progression or recurrence.\n* Start of study treatment within 12 weeks from the last curative treatment (resected PDAC).\n* Patient must have completed 8-12 cycles of FOLFIRINOX or mFOLFIRINOX either as adjuvant, neoadjuvant, or perioperative (Part C)\n* Life expectancy at least 12 months (resected PDAC), or at least 6 months (advanced/metastatic PDAC).\n* Archival tumor tissue availability for central KRAS analysis and research.\n\nKey exclusion criteria\n\n* Not yet recovered from surgery (resected PDAC).\n* Gastro-intestinal bowel obstruction.\n* Other malignancy within the last 3 years.\n* Prior chemotherapy or targeted small molecule therapy within 14 (locally advanced/metastatic PDAC) or 28 (resected PDAC) days from initiation of study treatment.\n* Prior radiotherapy within 14 days (advanced/metastatic PDAC). No prior radiotherapy. in resected PDAC\n* Prior use of immunotherapeutic agents, including but not limited to checkpoint inhibitors or VSV-based agents.\n* Diagnosis of immunodeficiency, and/or history of allogeneic organ transplant\n* Chronic systemic treatment with steroids or other immunosuppressive medications.\n* Active autoimmune disease requiring systemic treatment within the last 2 years.\n* Chronic or concurrent active infectious disease requiring systemic antibodies, antifungal, or antiviral treatment\n* Major (according to the Investigator's judgment) surgery within 12 weeks from initiation of study treatment\n* Use of Tamoxifen within 1 month prior to start of study treatment",
   "enrollment": 171,
   "has_results": false,
@@ -91,20 +91,29 @@
    "biomarkers_excluded": [],
    "biomarkers_required": [],
    "ecog_max": 1,
-   "key_exclusions_ko": [],
+   "key_exclusions_ko": [
+    "이전 면역항암제(면역관문억제제 등) 치료 병력",
+    "최근 3년 이내 다른 암 병력",
+    "위장관 폐쇄",
+    "활동성 자가면역 질환 또는 면역억제제 복용"
+   ],
    "max_prior_lines": null,
    "measurable_required": null,
-   "min_prior_lines": null,
-   "notes_ko": "",
+   "min_prior_lines": 1,
+   "notes_ko": "표준 항암치료(FOLFIRINOX)를 마친 진행성/전이성 또는 수술 후 췌장암 환자",
    "prior_excluded": [
     "immunotherapy"
    ],
-   "prior_required": [],
+   "prior_required": [
+    "FOLFIRINOX"
+   ],
    "setting": [
     "metastatic",
+    "locally_advanced",
+    "resectable",
     "adjuvant"
    ],
-   "source": "rules"
+   "source": "llm"
   },
   "max_age": null,
   "min_age": "18 Years",

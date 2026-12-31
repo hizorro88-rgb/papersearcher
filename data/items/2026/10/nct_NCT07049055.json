@@ -27,11 +27,11 @@
  "id": "nct:NCT07049055",
  "importance": 0.97,
  "key_points_ko": [
-  "FOLFIRINOX 또는 NALIRIFOX 등 1차 치료 후 진행된 EGFR 발현 전이성 췌장암 환자 144명을 대상으로 합니다.",
-  "나노셀 표적 치료제 E-EDV-D682/GC와 gemcitabine(젬시타빈), nab-paclitaxel(나브-팍리탁셀) 병용군을 대조군과 2:1로 비교 평가합니다.",
-  "전체 생존기간(OS) 및 객관적 반응률, 안전성을 주요 평가 지표로 확인합니다."
+  "1차 FOLFIRINOX 또는 NALIRIFOX 치료 실패 후 질병이 진행된 EGFR 양성 전이성 췌장암 환자 144명을 대상으로 합니다.",
+  "EGFR 표적 나노셀 치료제 E-EDV-D682와 면역 자극 나노셀 EDV-GC 병용 투여의 안전성과 유효성을 평가합니다.",
+  "2상 무작위 배정 단계에서는 시험군(E-EDV-D682/GC + 젬시타빈 + 냅-파클리탁셀)과 대조군(젬시타빈 + 냅-파클리탁셀 + 위약)을 2:1 비율로 비교합니다."
  ],
- "last_updated": "2026-12-30",
+ "last_updated": "2026-12-31",
  "links": {
   "doi": null,
   "nct": [
@@ -54,7 +54,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT07049055"
  },
- "summary_ko": "이 임상시험은 1차 치료 후 진행된 전이성 췌관선암(PDAC) 환자를 대상으로 표적 나노셀 치료제의 안전성과 유효성을 평가합니다. 상피세포 성장인자 수용체(EGFR)를 표적하는 나노셀 치료제 E-EDV-D682/GC와 gemcitabine(젬시타빈), nab-paclitaxel(나브-팍리탁셀) 병용요법을 표준 치료와 비교합니다. 총 144명의 환자를 대상으로 안전성 평가 후 무작위 배정 임상이 진행됩니다. 현재 이 임상시험의 상태는 일시 중단(SUSPENDED) 상태입니다.",
+ "summary_ko": "이 임상시험은 1차 항암 치료(FOLFIRINOX 또는 NALIRIFOX) 후 질병이 진행된 EGFR 양성 전이성 췌장선암(PDAC) 환자를 대상으로 진행됩니다. 표적 나노셀 치료제인 E-EDV-D682/GC를 젬시타빈(gemcitabine) 및 냅-파클리탁셀(nab-paclitaxel)과 병용 투여할 때의 안전성, 내약성 및 전체 생존기간(OS)을 평가합니다. 임상시험은 안전성을 확인하는 1상 단계와 효과를 무작위로 비교하는 2상 단계로 구성되어 있습니다.",
  "summary_source": "llm",
  "tags": [
   "PDAC",
@@ -68,14 +68,14 @@
   "Disease Progression"
  ],
  "title": "A Clinical Trial to Evaluate EDV Nanocell Therapy With Gemcitabine and Nab-paclitaxel in Pancreatic Cancer",
- "title_ko": "전이성 췌장암 환자를 대상으로 한 EDV 나노셀 치료제와 젬시타빈 및 나브-팍리탁셀 병용요법의 1/2상 임상시험",
+ "title_ko": "전이성 췌장암 환자를 대상으로 한 EDV 나노셀 치료제와 젬시타빈 및 냅-파클리탁셀 병용요법 평가 임상시험",
  "trial": {
   "conditions": [
    "Pancreatic Cancer, Metastatic",
    "PDAC - Pancreatic Ductal Adenocarcinoma"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준: • 조직학 또는 병리학적으로 확진된 전이성 췌관선암 환자 • 만 18세 이상 • ECOG 수행능력 평가 점수 0~1점 • 1차 치료(FOLFIRINOX 또는 NALIRIFOX) 중 또는 종료 후 3개월 이내 질병 진행 확인 • 전이성 췌장암에 대한 이전 전신 항암 치료 1회 이하 • 종양 내 EGFR 발현 확인 • iRECIST 기준에 따른 측정 가능한 병변 보유 제외 기준: • 뇌 또는 중추신경계(CNS) 전이 병력 • 최근 4주 이내 배액이 필요했던 복수, 흉수 또는 심낭 삼출 • 조절되지 않는 심장 질환 또는 고혈압 • 조절되지 않는 중증 감염(HIV, 간염 등) • 최근 2년 이내 다른 악성 종양 병력",
+  "eligibility_ko": "선정 기준:\n• 조직학적 또는 병리학적으로 확진된 전이성 췌장선암\n• 만 18세 이상\n• ECOG 수행능력 점수 0~1점\n• 종양 표면에 EGFR 발현 확인\n• 1차 FOLFIRINOX 또는 NALIRIFOX 치료 중 또는 치료 종료 후 3개월 이내 질병 진행 확인\n• 이전 전이성 췌장암에 대한 전신 항암 치료 1차례 이하\n\n제외 기준:\n• 최근 4주 이내 배액 처치가 필요한 복수, 흉수, 심낭삼출\n• 뇌전이 또는 중추신경계 전이 병력\n• 최근 2년 이내 다른 악성 종양 병력\n• 조절되지 않는 심혈관 질환, 고혈압 또는 중증 감염\n• 첫 투여 전 21일 이내 주요 수술, 방사선 치료 또는 타 임상시험 약물 투여",
   "eligibility_text": "Inclusion Criteria:\n\n* Histological or pathological confirmation of metastatic pancreas adenocarcinoma. Cytological or histological evidence of metastatic disease is required.\n* Male or Female greater than or equal to 18 years of age.\n* Eastern Cooperative Oncology Group (ECOG) performance score of 0-1.\n* Life expectancy ≥ 3 months in the opinion of the Investigator.\n* Measurable disease as per iRECIST criteria.\n* Subjects must have tumors that express EGFR.\n* Documented disease progression with first line FOLFIRINOX or NALIRIFOX therapy, during or within 3 months (+/- 15 days) after end of therapy.\n* No more than one line of prior systemic therapy for metastatic PDAC allowed.\n* Albumin level \\> 3.0 g/dl\n* Adequate hematological function.\n* Adequate renal function.\n* Adequate hepatic function.\n* Adequate cardiac function with LVEF ≥ 50% at baseline.\n* Reproductive criteria as follows:\n* Female subjects who are of non-reproductive potential\n* Female subjects of childbearing potential must have a negative serum pregnancy test within 14 days of the first dose.\n* Female subjects must be willing to use highly effective methods of birth control during the period of therapy and for 6 months following the last study drug administration.\n* Male subjects must be willing to use highly effective methods of birth control during the period of therapy and for 6 months following the last study drug administration.\n* All study subjects must be willing to ensure that corresponding sexual partners practice these same methods of highly effective birth control for the same duration.\n* The subject (or subject's legally authorized representative) has provided voluntary signed informed consent.\n* According to the investigator's assessment, subject will be able to comply with the study protocol.\n\nExclusion Criteria:\n\n* Subjects currently receiving any other investigational agent.\n* Unresolved (≥ Grade 1) non-hematological adverse events from prior anti-cancer therapy that is not controlled on maximal supportive therapy.\n* Significant pericardial effusions, pleural effusions, or ascites that requires intervention. Subjects who require drainage within the last four weeks are ineligible.\n* History of leptomeningeal or brain/CNS metastases.\n* Ongoing treatment for other malignancies (hormone therapy acceptable).\n* Patient may not have a history of malignancy other than PDAC within two years prior to screening except in circumstances where the risk of recurrence, metastasis or death in 5-years is \\<10%.\n* Concurrent unstable diabetes mellitus or other contraindications for the use of corticosteroids that requires active titration of insulin.\n* Subject has experienced a history of uncontrolled coronary artery disease, with or without angina pectoris or myocardial infarction, symptomatic congestive heart failure (New York Heart Association \\> Class II)\n* Uncontrolled hypertension (systolic \\> 180 mmHg or diastolic \\> 100 mmHg) within two weeks.\n* Uncontrolled cardiac arrhythmias requiring anti-arrhythmic therapy within the last four weeks.\n* Baseline QTcF ≥ 450 ms (males) or ≥ 470 ms (females).\n* Uncontrolled HIV infection. Patients without a prior diagnosis of HIV infection will undergo HIV testing unless not permitted to do so under local regulations. Patients with known HIV who have controlled infection (viral load undetectable and a CD4 count \\>350 either spontaneously or on a stable antiviral regimen) are permitted.\n* Uncontrolled Hepatitis B virus (HBV) infection (chronic or acute).\n* Uncontrolled Hepatitis C virus (HCV) infection.\n* Uncontrolled arterial or venous thrombosis.\n* Active or uncontrolled severe infection.\n* Uncontrolled hypercalcemia (\\>2.6mmol/L or \\>10.3mg/dL) or symptomatic hypercalcemia requiring continued treatment for hypercalcemia.\n* Received the following procedures within 21 days to receiving their first dose (or has not recovered from the toxic effects of such therapy) including:\n* other investigational therapy\n* radiotherapy\n* any major surgery.\n* Prior other therapies or procedures prior to receiving their first dose:\n* QTc interval prolonging medicines should be reviewed and where possible their use should be minimized and alternate medicines that are not QTc interval prolonging, considered as substitutes.\n* Known allergy/hypersensitivity to investigational components or excipients (trehalose, monoclonal antibody infusions, interferon therapy, or ciprofloxacin HCl (or other quinolones).\n* Female who is pregnant or breastfeeding.\n* Subject who cannot comply with protocol scheduled study visits or procedures, to the best of the subject and Investigator's knowledge.\n* Any kind of disorder that, in the opinion of the Investigator, may compromise the ability of the subject to give written informed consent and/or to comply with all required study procedures.\n* History or evidence of any other clinically significant disorder, condition, or disease (except for those outlined above) that, in the opinion of the Investigator would pose a risk to subject safety or interfere with the study evaluation, procedures or completion.",
   "enrollment": 144,
   "has_results": false,
@@ -98,21 +98,18 @@
    "ecog_max": 1,
    "key_exclusions_ko": [
     "뇌전이 또는 중추신경계 전이 병력",
-    "최근 4주 이내 배액이 필요했던 복수, 흉수 또는 심낭 삼출",
-    "조절되지 않는 심장 질환 또는 고혈압",
-    "조절되지 않는 중증 감염",
-    "최근 2년 이내 다른 암 병력"
+    "최근 4주 이내 배액이 필요한 복수, 흉수, 심낭삼출",
+    "2년 이내 다른 암 병력",
+    "조절되지 않는 심혈관 질환 또는 고혈압",
+    "활성 또는 조절되지 않는 중증 감염"
    ],
    "max_prior_lines": 1,
    "measurable_required": true,
    "min_prior_lines": 1,
-   "notes_ko": "FOLFIRINOX 등 1차 항암 치료 후 진행된 EGFR 발현 전이성 췌장암 환자",
+   "notes_ko": "1차 FOLFIRINOX 또는 NALIRIFOX 치료에 실패한 EGFR 양성 전이성 췌장암 환자",
    "prior_excluded": [],
    "prior_required": [
-    "FOLFIRINOX",
-    "platinum",
-    "fluoropyrimidine",
-    "irinotecan"
+    "FOLFIRINOX"
    ],
    "setting": [
     "metastatic"

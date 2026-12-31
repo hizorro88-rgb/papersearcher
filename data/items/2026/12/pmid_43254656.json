@@ -1,0 +1,57 @@
+{
+ "abstract": "RATIONALE AND OBJECTIVES: To develop a dual-path quantitative ultrasound framework that combines supervised assessment of vascular invasion with unsupervised characterization of imaging heterogeneity in resected pancreatic ductal adenocarcinoma (PDAC).\nMATERIALS AND METHODS: This retrospective study included 251 patients with resected PDAC, including 77 with postoperatively documented involvement of major named peripancreatic vessels. A patient-level random split assigned 175 patients (54 positive cases) to training and 76 (23 positive cases) to a locked test set. Radiomic and ResNet-50-derived feature vectors were modeled separately with penalized logistic regression and combined by probability averaging. A pathology-blinded three-level CT tumor-vessel contact score provided same-patient imaging context. In parallel, multi-view consensus clustering integrated radiomic and deep features without using vascular-involvement or clinical labels.\nRESULTS: In the held-out test set, AUCs were 0.868 (95% CI, 0.777-0.943) for radiomics, 0.799 (0.673-0.906) for deep features, and 0.861 (0.762-0.943) for probability fusion. At the training-derived threshold, fusion achieved 82.6% sensitivity (62.9%-93.0%), 73.6% specificity (60.4%-83.6%), and 90.7% negative predictive value (78.4%-96.3%). Five exploratory imaging phenotypes showed distinct feature profiles and an association with four-category vessel-involvement patterns (Monte Carlo P = 0.0195; Cramér's V = 0.178). CS3 had the highest involvement prevalence (48.7%) and enrichment of arterial-only involvement, whereas CS5 showed the strongest within-phenotype cohesion and enrichment of venous-only involvement.\nCONCLUSION: The dual-path framework extracted complementary information from routine ultrasound: the supervised models quantified vascular-involvement risk, while label-free phenotyping revealed imaging patterns associated with tumor size and vessel-involvement distribution. These internally tested and hypothesis-generating findings support focused preoperative image review and further investigation of PDAC imaging heterogeneity.",
+ "authors": [
+  "Su Y",
+  "Lin P",
+  "Hu Q",
+  "Gan Y",
+  "Zhuo M",
+  "Tang Y",
+  "Shen Q",
+  "Wang X"
+ ],
+ "categories": [
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2026-12-31",
+ "history": [
+  {
+   "date": "2026-12-31",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43254656",
+ "importance": 0.77,
+ "key_points_ko": [],
+ "last_updated": "2026-12-31",
+ "links": {
+  "doi": "10.1016/j.acra.2026.12.014",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43254656"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-29",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Acad Radiol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43254656/"
+ },
+ "summary_ko": "RATIONALE AND OBJECTIVES: To develop a dual-path quantitative ultrasound framework that combines supervised assessment of vascular invasion with unsupervised characterization of imaging heterogeneity in resected pancreatic ductal adenocarcinoma (PDAC). MATERIALS AND METHODS: This retrospective study included 251 patients with resected PDAC, including 77 with postoperatively documented involvement of major named peripancreatic vessels.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Quantitative Ultrasound for Vascular Invasion in Resected Pancreatic Ductal Adenocarcinoma: Supervised Prediction and Unsupervised Phenotyping",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

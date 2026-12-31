@@ -22,7 +22,7 @@ search:
 | 시험 | 단계 | 상태 | 국내 |
 |---|---|---|---|
 | [CLDN18.2 양성 진행성 췌장암 1차 치료로서 IBI343과 항암화학요법 병용요법 임상 3상 연구](../trials/NCT07973394.md) | 3상 | 모집 예정 | - |
-| [새로 진단된 전이성 췌관선암 환자를 대상으로 한 경구용 KRAS G12D 억제제 VS-7375 평가 3상 임상시험](../trials/NCT07963059.md) | 3상 | 모집 중 | - |
+| [새로 진단된 전이성 췌장관암종 환자를 대상으로 VS-7375를 평가하는 3상 임상시험](../trials/NCT07963059.md) | 3상 | 모집 중 | - |
 | [국소 진행성 췌장암 환자를 대상으로 한 nimotuzumab, serplulimab 및 항암화학요법 병용 임상 2상 시험](../trials/NCT07961447.md) | 2상 | 모집 예정 | - |
 | [젬시타빈 및 냅-파클리탁셀과 병행하는 변조 전기고주파온열치료(mEHT)의 2/3상 임상시험](../trials/NCT07952802.md) | 2상/3상 | 철회 | - |
 | [국소진행성 췌장암 환자의 1차 치료로서 QL1706(iparomlimab 및 tuvonralimab 주사)과 항암화학요법(A…](../trials/NCT07938658.md) | 2상 | 진행 중(모집 종료) | - |
@@ -46,7 +46,7 @@ search:
 | [국소 진행성 췌장암 환자를 대상으로 한 SBRT 후 ipilimumab N01, sintilimab, nab-paclitax…](../trials/NCT07683221.md) | 2상 | 모집 중 | - |
 | [전이성 기저형 췌장암 환자를 위한 samuraciclib와 gemcitabine/nab-paclitaxel 병용 임상시험](../trials/NCT07665684.md) | 1상/2상 | 모집 예정 | - |
 | [KRAS 유전자 변이가 있는 전이성 췌관선암 환자를 대상으로 JAB-23E73과 항암화학요법을 병용하는 연구](../trials/NCT07640295.md) | 1상/2상 | 모집 중 | - |
-| [KRAS G12D 변이 전이성 췌관선암 환자의 1차 치료로서 졸돈라십 및 연구자 선택 항암화학요법 병용의 3상 임상시험 (R…](../trials/NCT07621718.md) | 3상 | 모집 중 | 7 |
+| [KRAS G12D 변이 전이성 췌관선암 환자의 1차 치료로서 zoldonrasib(졸돈라십) 및 연구자 선택 항암화학요법 병…](../trials/NCT07621718.md) | 3상 | 모집 중 | 7 |
 | [경계성 수술 가능 췌관선암 환자를 위한 유전자 서명 기반 맞춤형 선행 항암화학요법 임상시험](../trials/NCT07616362.md) | 2상 | 모집 중 | - |
 | [이전 치료를 받지 않은 진행성 췌장암 환자를 위한 새로운 치료 전략 평가 임상시험](../trials/NCT07578337.md) | 2상 | 모집 예정 | - |
 | [ODM-212에 대한 제1/2상 공개 임상시험](../trials/NCT07563738.md) | 1상/2상 | 모집 중 | - |
@@ -60,15 +60,15 @@ search:
 | [Claudin18.2 양성 췌장암 환자에서 FG-M108과 항암화학요법 대 위약과 항암화학요법을 비교하는 임상시험](../trials/NCT07383922.md) | 3상 | 모집 예정 | - |
 | [진행성 및 전이성 췌관선암 환자를 대상으로 한 OMTX705, 젬시타빈/납-파클리탁셀, 티슬렐리주맙 병용요법의 1b상 임상시험](../trials/NCT07377045.md) | 1상 | 모집 중 | - |
 | [고형암 환자에서 HRS-4642 병용 요법의 임상 1/2상 시험](../trials/NCT07296341.md) | 1상/2상 | 진행 중(모집 종료) | - |
-| [MTAP 유전자 결손 췌장암 환자를 대상으로 한 BMS-986504 2상 임상시험](../trials/NCT07283705.md) | 2상 | 모집 중 | - |
-| [전이성 췌장관선암 환자에서 relacorilant와 nab-paclitaxel 및 gemcitabine 병용 요법 임상시험](../trials/NCT07259317.md) | 2상 | 모집 중 | - |
+| [MTAP 결손 췌장암 환자를 대상으로 BMS-986504를 평가하는 2상 임상시험](../trials/NCT07283705.md) | 2상 | 모집 중 | - |
+| [전이성 췌장암 환자를 대상으로 한 relacorilant와 nab-paclitaxel 및 gemcitabine 병용 요법의…](../trials/NCT07259317.md) | 2상 | 모집 중 | - |
 | [전이성 췌장암 1차 치료로서 이리노테칸 리포좀 주사제(II)·옥살리플라틴·5-FU/LV 병용요법과 젬시타빈·nab-파클리탁셀…](../trials/NCT07238283.md) | 3상 | 모집 중 | - |
 | [국소 진행성 또는 전이성 췌관선암(PDAC) 1차 치료 후 MR001과 항암화학요법 병용 임상시험](../trials/NCT07235202.md) | 1상/2상 | 모집 중 | - |
 | [진행성 췌장암에서 serplulimab과 bevacizumab을 잰 복합 순차적 AG 및 mFOLFOX 요법 대 AG 단독…](../trials/NCT07235930.md) | 3상 | 모집 중 | - |
 | [진행성 고형암 환자를 대상으로 BMS-986523 단독 요법 및 항암제 병용 요법의 안전성, 내인성, 유효성을 평가하는 임상…](../trials/NCT07223047.md) | 1상/2상 | 모집 중 | - |
 | [전이성 췌관선암 환자의 1차 치료로서 매월 교대하는 NALIRIFOX와 GnP 요법](../trials/NCT07163273.md) | 2상 | 모집 중 | - |
 | [국소 진행성 및 전이성 췌장암 환자에서 NALIRIFOX와 변형 젬시타빈·나브-파클리탁셀·시스플라틴(mGAP)을 비교하는 2…](../trials/NCT07076212.md) | 2상 | 모집 중 | - |
-| [전이성 췌장암 환자를 대상으로 한 EDV 나노셀 치료제와 젬시타빈 및 나브-팍리탁셀 병용요법의 1/2상 임상시험](../trials/NCT07049055.md) | 1상/2상 | 일시 중단 | - |
+| [전이성 췌장암 환자를 대상으로 한 EDV 나노셀 치료제와 젬시타빈 및 냅-파클리탁셀 병용요법 평가 임상시험](../trials/NCT07049055.md) | 1상/2상 | 일시 중단 | - |
 | [경계성 절제 가능 췌장암 환자에서 GnP와 mFOLFIRINOX 교대 선행화학요법 2상 임상시험](../trials/NCT07043270.md) | 2상 | 모집 중 | - |
 | [수술 전 ASP2138 투여 및 수술 후 보조 항암화학요법을 평가하는 췌관선암 환자 대상 1상 임상시험](../trials/NCT07024615.md) | 1상 | 모집 중 | - |
 | [KRAS G12D 변이 고형암 환자를 대상으로 하는 VS-7375의 제1/2상 연구](../trials/NCT07020221.md) | 1상/2상 | 모집 중 | - |
@@ -90,7 +90,7 @@ search:
 | [전이성 췌장암 환자를 위한 YL-13027 및/또는 HY-0102와 AG 요법 병용 임상 1/2상 시험](../trials/NCT06662669.md) | 1상/2상 | 모집 예정 | - |
 | [전이성 췌장암 1차 치료를 위한 AK112 및 카도닐리맙(Cadonilimab)과 항암화학요법 병용 1b/2상 임상시험](../trials/NCT06646055.md) | 1상/2상 | 진행 중(모집 종료) | - |
 | [수술 가능 췌장관선암 환자에서의 수술 전후 fostamatinib, gemcitabine, nab-paclitaxel 병용…](../trials/NCT06639724.md) | 1상 | 모집 중 | - |
-| [이전 치료를 받은 전이성 췌관선암(PDAC) 환자 대상 daraxonrasib(다락소나십, RMC-6236)의 3상 임상시험](../trials/NCT06625320.md) | 3상 | 진행 중(모집 종료) | - |
+| [이전 치료 경험이 있는 전이성 췌장관선암 환자를 대상으로 한 daraxonrasib(다락소나십, RMC-6236)의 3상 임…](../trials/NCT06625320.md) | 3상 | 진행 중(모집 종료) | - |
 | [전이성 췌관선암 환자를 대상으로 quemliclustat와 항암화학요법 대 위약과 항암화학요법을 비교하는 임상시험](../trials/NCT06608927.md) | 3상 | 진행 중(모집 종료) | 3 |
 | [MOONRAY-01: KRAS G12D 변이 진행성 고형암 환자를 위한 LY3962673 연구](../trials/NCT06586515.md) | 1상 | 진행 중(모집 종료) | - |
 | [전이성 췌장암 환자를 대상으로 ONO-7475, ONO-4538 및 젬시타빈/납-파클리탁셀(GnP) 병용요법의 내인성 및 안…](../trials/NCT06532331.md) | 1상 | 진행 중(모집 종료) | - |
@@ -137,16 +137,34 @@ search:
 | [진행성 췌장암 환자에서 NaliCap(리포조말 리리노테칸/카페시타빈) 대 NAPOLI(리포조말 이리노테칸/5-FU/LV) 비…](../trials/NCT04371224.md) | 2상 | 진행 중(모집 종료) | 2 |
 | [위장관·췌장 및 원발부위 불명의 전이성 3등급 저분화 신경내분비암종 환자를 대상으로 한 항암화학요법 2상 임상시험](../trials/NCT04325425.md) | 2상 | 모집 중 | - |
 | [PRIMUS 001: 전이성 췌장암 환자를 대상으로 두 가지 항암화학요법 요법을 비교하는 연구](../trials/NCT04151277.md) | 2상 | 완료 | - |
-| [전이성 췌장암 환자를 위한 젬시타빈 및 냅-파클리탁셀 생물학적 최적 투여 일정의 2상 임상시험](../trials/NCT04115163.md) | 2상 | 진행 중(모집 종료) | - |
-| [진행성 췌장암 환자의 체중 안정화를 위한 텔로트리스타트 에틸(Telotristat Ethyl) 임상 2상](../trials/NCT03910387.md) | 2상 | 완료 | - |
+| [전이성 췌장암 치료를 위한 젬시타빈과 냅-파클리탁셀의 생물학적 최적화 투여 일정 연구](../trials/NCT04115163.md) | 2상 | 진행 중(모집 종료) | - |
+| [진행성 췌장암 환자의 체중 안정화를 위한 Telotristat Ethyl 임상시험](../trials/NCT03910387.md) | 2상 | 완료 | - |
 | [전이성 췌장암 성인 환자를 대상으로 한 졸베툭시맙(zolbetuximab) 연구](../trials/NCT03816163.md) | 2상 | 완료 | 10 |
 | [수술 전 젬시타빈,  nab-paclitaxel 및 방사선 치료를 병용하는 수술 가능 췌장암 2상 임상시험](../trials/NCT03492671.md) | 2상 | 모집 중 | - |
-| [전이성 췌관선암 환자를 위한 1차 치료 임상시험](../trials/NCT03487016.md) | 2상 | 완료 | - |
+| [전이성 췌장암 환자를 위한 1차 치료 임상시험](../trials/NCT03487016.md) | 2상 | 완료 | - |
 | [진행성 췌장관선암 환자를 위한 Gemcitabine, Nab-paclitaxel, PEGPH20 및 Rivaroxaban 병…](../trials/NCT02921022.md) | 해당 없음 | 진행 중(모집 종료) | - |
 | [수술 불가 췌장암 환자에서 젬시타빈, 냅-파클리탁셀, 메트포르민 및 표준화된 식이 보충제 병용 요법의 1상 임상시험](../trials/NCT02336087.md) | 1상 | 진행 중(모집 종료) | - |
 
-## 타임라인 (54)
+## 타임라인 (56)
 
+<a id="pmid-43254516"></a>
+#### [Heterogeneity in Observed Survival Associations With Gemcitabine Plus Nab-paclitaxel Versus Gemcitabine in Older Patients With Advanced Pancreatic Cancer](https://pubmed.ncbi.nlm.nih.gov/43254516/)
+`논문` `관찰연구` `신약·치료제` `치료 전반` · 2027-01-01 · PubMed · Anticancer Res · 중요도 0.69
+
+BACKGROUND/AIM: The association between chemotherapy regimen and survival may differ among older patients with advanced pancreatic cancer (APC). We explored variation in observed survival associations for gemcitabine plus nab-paclitaxel (GnP) versus gemcitabine monotherapy (GEM) according to age, performance status (PS), and Geriatric 8 (G8) score.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43254516/) · [DOI](https://doi.org/10.21873/anticanres.18554) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43254516)</small>
+
+---
+<a id="pmid-43254732"></a>
+#### [Pathologic Predictors of Survival in Pancreatic Ductal Adenocarcinoma After Neoadjuvant Chemotherapy and Upfront Surgery](https://pubmed.ncbi.nlm.nih.gov/43254732/)
+`논문` `관찰연구` `치료 전반` `수술` · 2026-12-29 · PubMed · J Surg Oncol · 중요도 0.75
+
+INTRODUCTION: Neoadjuvant chemotherapy (NAC) has been utilized to improve outcomes of patients with pancreatic ductal adenocarcinoma. It is unknown whether having favorable pathologic characteristics after NAC is equivalent to having them present at the time of upfront surgery (US).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43254732/) · [DOI](https://doi.org/10.1002/jso.70505) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43254732)</small>
+
+---
 <a id="doi-10.21203-rs.3.rs-12000233-v1"></a>
 #### [AG 2주기 치료 후 질병 통제를 달성한 국소진행성 또는 전이성 췌장암 환자에서 젬시타빈·납-파클리탁셀 요법에 수루파티닙(surufatinib) 병용 추가에 관한 연구](https://europepmc.org/article/PPR/PPR1403017)
 <small>Addition of Surufatinib to Nab-Paclitaxel Plus Gemcitabine in Patients With Locally Advanced or Metastatic Pancreatic Cancer Who Achieved Disease Control After Two Cycles of AG Induction: A Prospective, Single-Center, Two-Cohort Study</small>

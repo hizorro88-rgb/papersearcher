@@ -18,7 +18,11 @@
  ],
  "id": "nct:NCT04083599",
  "importance": 0.92,
- "key_points_ko": [],
+ "key_points_ko": [
+  "이전 치료 경험이 없는 전이성 췌장암 환자 등이 포함되어 GEN1042 단독 및 병용 요법을 평가했습니다.",
+  "GEN1042 단독 투여, pembrolizumab 병용, 또는 pembrolizumab 및 화학요법 병용 치료가 진행되었습니다.",
+  "참여 환자의 ECOG 수행능력 점수는 0~1점이며 측정 가능한 병변을 보유해야 했습니다."
+ ],
  "last_updated": "2026-12-30",
  "links": {
   "doi": null,
@@ -42,11 +46,11 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT04083599"
  },
- "summary_ko": "The goal of this trial is to learn about the antibody GEN1042 when it is used alone and when it is used together with another antibody cancer drug, pembrolizumab (with or without chemotherapy), for treatment of participants with certain types of cancer. This is an open-label, multicenter phase 1/2 study designed to assess the safety, pharmacokinetics, pharmacodynamics and anti-tumor activity of GEN1042 administered as a monotherapy or in combination in participants with metastatic or locally adv…",
- "summary_source": "excerpt",
+ "summary_ko": "이 임상시험은 진행성 또는 전이성 고형암 환자를 대상으로 단일 항체 약물인 GEN1042의 단독 요법 및 pembrolizumab(펨브롤리주맙) 또는 항암화학요법과의 병용 요법을 평가한 1/2상 연구입니다. 췌장암 코호트에는 전이성 질환에 대해 이전 치료 경험이 없는 전이성 췌관선암 환자가 포함되었습니다. 연구는 용량 증량 단계와 용량 확장 단계로 나누어 안전성과 항암 효과를 확인했습니다. 위약 없이 모든 참여 환자에게 활성 약물이 투여되었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "GEN1042 Safety Trial and Anti-tumor Activity in Participants With Malignant Solid Tumors",
- "title_ko": null,
+ "title_ko": "악성 고형암 환자를 대상으로 한 GEN1042의 안전성 및 항암 활성 임상시험",
  "trial": {
   "conditions": [
    "Malignant Solid Tumor",
@@ -57,7 +61,7 @@
    "Pancreatic Ductal Adenocarcinoma (PDAC)"
   ],
   "contacts": [],
-  "eligibility_ko": null,
+  "eligibility_ko": "선정 기준: • 만 18세 이상 • 전이성 질환에 대해 이전 방사선, 수술, 항암화학요법 또는 임상시험 치료 경험이 없는 전이성 췌관선암 환자 • RECIST 1.1 기준 측정 가능한 병변 보유 • ECOG 수행능력 평가 점수 0~1점 • 적절한 간, 신장, 심장 및 골수 기능 제외 기준: • 활동성 또는 의심되는 자가면역 질환 • 스테로이드 치료가 필요했던 비감염성 폐렴 병력 또는 현재 폐렴 환자 • 단클론 항체 치료에 3등급 이상의 알레르기 반응 병력 • 첫 투여 전 14일 이내 면역억제제 또는 스테로이드 치료 환자",
   "eligibility_text": "Key Inclusion Criteria:\n\nMonotherapy - Dose Escalation and Dose Expansion Parts\n\n* Participants with non-CNS solid tumors that is metastatic or unresectable and for whom there is no available standard therapy.\n* Participants with a confirmed diagnosis of relapsed or refractory, advanced and/or metastatic melanoma, NSCLC, or CRC and for whom there is no available standard therapy\n\nCombination Therapy - Dose Expansion Part\n\n* Participants with unresectable Stage III or Stage IV melanoma with no prior systemic anticancer therapy for unresectable or metastatic disease. Primary ocular or mucosal melanoma is excluded.\n* Participants with Stage IV metastatic or recurrent NSCLC with no prior systemic anticancer therapy, no actionable mutation.\n* Participants with recurrent or metastatic HNSCC with no prior systemic therapy administered in the recurrent or metastatic setting.\n* Participants with confirmed metastatic PDAC with no previous radiotherapy, surgery, chemotherapy, or investigational therapy for the treatment of metastatic disease.\n\nGeneral (all phases):\n\n* Must be age ≥ 18 years of age on the day of signing informed consent, or the legal age of consent in the jurisdiction in which the trial is taking place.\n* Measurable disease according to RECIST 1.1\n* Eastern Cooperative Oncology Group (ECOG) 0-1\n* Normal or adequate liver, renal, cardiac and bone marrow function\n\nKey Exclusion Criteria:\n\nMonotherapy - Dose Escalation and Dose Expansion Parts\n\n* Treatment with an anti-cancer agent (within 21 days or after at least 5 half-lives of the drug, whichever is shorter), prior to GEN1042 administration\n* Radiotherapy within 14 days prior to first GEN1042 administration\n* Toxicities from previous anti-cancer therapies that have not resolved\n\nCombination Therapy - Dose Expansion Part\n\n* Has received prior systemic cytotoxic chemotherapy, biological therapy, OR major surgery within 3 weeks or at least 5 half-lives of the drug (whichever is shorter) of the first dose of trial treatment.\n* Radiotherapy within 14 days of start of trial treatment or received lung radiation therapy of \\> 30 Gy within 6 months of the first dose of trial treatment.\n\nGeneral (all phases)\n\n* Participants has an active, known, or suspected autoimmune disease.\n* History of non-infectious pneumonitis that required steroids or currently has pneumonitis.\n* History of ≥ grade 3 allergic reactions to monoclonal antibody (mAb) therapy\n* Participants with a condition requiring systemic treatment with either corticosteroids (\\>10 mg daily prednisone equivalent) or other immunosuppressive medications within 14 days of first treatment.\n\nNOTE: Other protocol defined Inclusion/Exclusion criteria may apply.",
   "enrollment": 350,
   "has_results": true,
@@ -135,18 +139,22 @@
    "biomarkers_excluded": [],
    "biomarkers_required": [],
    "ecog_max": 1,
-   "key_exclusions_ko": [],
-   "max_prior_lines": null,
+   "key_exclusions_ko": [
+    "활동성 자가면역 질환",
+    "스테로이드 치료가 필요했던 비감염성 폐렴 병력",
+    "단클론 항체 치료에 중증 알레르기 반응 병력",
+    "최근 면역억제제 또는 스테로이드 치료"
+   ],
+   "max_prior_lines": 0,
    "measurable_required": true,
-   "min_prior_lines": null,
-   "notes_ko": "",
+   "min_prior_lines": 0,
+   "notes_ko": "이전 전신 치료 경험이 없는 전이성 췌장암 환자",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [
-    "metastatic",
-    "locally_advanced"
+    "metastatic"
    ],
-   "source": "rules"
+   "source": "llm"
   },
   "max_age": null,
   "min_age": "18 Years",

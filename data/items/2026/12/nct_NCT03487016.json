@@ -24,11 +24,11 @@
  "id": "nct:NCT03487016",
  "importance": 0.87,
  "key_points_ko": [
-  "과거 연구에서 gemcitabine 및 nab-paclitaxel 병용요법의 전체 생존기간(OS)은 8.7개월이었습니다.",
-  "FOLFIRINOX 요법의 전체 생존기간(OS)은 11.1개월이었습니다.",
-  "본 임상시험의 목표 참여 인원은 274명입니다."
+  "과거 연구에서 gemcitabine/nab-paclitaxel 병용 요법은 전체 생존기간(OS) 8.7개월을 기록했습니다.",
+  "과거 연구에서 FOLFIRINOX 요법은 전체 생존기간(OS) 11.1개월을 기록했습니다.",
+  "본 임상시험의 목표 참여 인원은 274명이며 2상(Phase 2) 단계로 완료되었습니다."
  ],
- "last_updated": "2026-12-30",
+ "last_updated": "2026-12-31",
  "links": {
   "doi": null,
   "nct": [
@@ -51,7 +51,7 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT03487016"
  },
- "summary_ko": "본 임상시험은 전이성 췌장암(metastatic pancreatic cancer) 환자를 대상으로 NAPOLI지요법(liposomal irinotecan, 5-FU, folinic acid) 및 NAPOLI와 mFOLFOX6의 교대 병용 요법이 표준 치료인 gemcitabine 및 nab-paclitaxel 요법에 비해 우수한지 평가합니다. 환자들에게 유리한 안전성 프로파일을 제공하고 더 긴 1차 치료 및 2차 치료로의 전환율을 높이는 것을 목표로 합니다. 총 274명의 환자를 대상으로 진행되었습니다.",
+ "summary_ko": "본 임상시험은 전이성 췌장암(metastatic pancreatic cancer) 환자를 대상으로 NAPOLI지요법 및 NAPOLI와 mFOLFOX6의 교대 병용 요법이 기존 표준 치료인 gemcitabine/nab-paclitaxel에 비해 우수한지 평가합니다. 18세 이상 75세 이하의 성인을 대상으로 하며, 새로운 1차 치료 전략의 유효성과 안전성을 비교하고자 합니다. 상세한 결과 데이터는 본 초록에 명시되지 않았습니다.",
  "summary_source": "llm",
  "tags": [
   "Pancreatic Cancer",
@@ -59,13 +59,13 @@
   "Metastatic"
  ],
  "title": "First-line Therapy in Metastatic PDAC",
- "title_ko": "전이성 췌관선암 환자를 위한 1차 치료 임상시험",
+ "title_ko": "전이성 췌장암 환자를 위한 1차 치료 임상시험",
  "trial": {
   "conditions": [
    "Metastatic Pancreatic Cancer"
   ],
   "contacts": [],
-  "eligibility_ko": "선정 기준:\n* 18세 이상 75세 이하의 성인 환자\n* 조직학적으로 확진된 전이성 췌관선암(PDAC) (UICC TNM 8판 기준 Stage IV)\n* 근치적 목적의 수술적 절제 또는 방사선 치료 옵션이 없는 환자\n* RECIST 1.1 기준 최소 1개의 단경 측정 가능 종괴 존재\n* ECOG 수행능력 상태 0~1\n* 기대여명 최소 3개월 이상\n\n제외 기준:\n* 전이가 없는 국소 진행성 PDAC\n* 증상이 있거나 임상적으로 유의미한 복수\n* 뇌 전이 기왕력\n* 전이성 PDAC에 대한 이전의 고혈압 완화 항암화학요법 또는 기타 완화적 전신 종양 치료\n* 6개월 이내에 종료된 수술 전후 보조치료를 제외하고 이전 gemcitabine 또는 5-FU 기반 치료 이력이 있는 경우\n* 연구 약물에 과민증이 있거나 강력한 CYP3A4 저해제를 사용하는 경우",
+  "eligibility_ko": "선정 기준:\n- 18세 이상 75세 이하의 성인 환자\n- 조직학적으로 확진된 전이성 췌관선암(PDAC, Stage IV)\n- 수술적 절제 또는 근치적 목적의 방사선 치료가 불가능한 환자\n- RECIST 1.1 기준에 따른 적어도 1개의 측정 가능한 종양 병변\n- ECOG 수행능력 상태 0~1\n\n제외 기준:\n- 전이가 없는 국소 진행성 췌장암(PDAC)\n- 뇌전이가 확인된 환자\n- 전이성 질환에 대해 이전에 팔레이티브 항암화학요법이나 전신 종양 치료를 받은 경우\n- 6개월 이내에 종료된 수술 전/후 보조요법을 제외하고, 이전에 젬시타빈(gemcitabine) 또는 5-FU 기반 치료를 받은 경우\n- 최근 4주 이내의 주요 수술 이력",
   "eligibility_text": "Inclusion Criteria:\n\n* Adult patients ≥ 18 years of age and ≤ 75 years\n* Histologically (not cytologically) confirmed diagnosis of metastatic pancreatic ductal adenocarcinoma (PDAC) \\[Stage IV according to UICC TNM edition 8 of 201622: each T, each N, M1\\]\n* No option for surgical resection or radiation in curative intent\n* At least one unidimensionally measurable tumor lesion (according to RECIST 1.1)\n* ECOG performance status 0 - 1\n* Life expectancy at least 3 months\n* Adequate hepatic, renal and bone marrow function, defined as:\n* Absolute neutrophil count (ANC) ≥ 1.5 x 109/L\n* Haemoglobin ≥ 9 g/dL\n* Thrombocytes ≥ 100 x 109/L\n* Total bilirubin ≤ 1.5 x ULN. Patients with a biliary stent may be included provided that bilirubin level after stent insertion decreased to ≤ 1.5 x ULN and there is no cholangitis.\n* AST/GOT and/or ALT/GPT ≤ 2.5 x ULN or in case of liver metastasis ≤ 5 x ULN)\n* Serum creatinine within normal limits or creatinine clearance ≥ 60 mL/min/1.73 m2 as calculated by CKD-EPI formula for patients with serum creatinine levels above or below the institutional normal value.\n* Females of childbearing potential (FCBP) must have a negative highly sensitive serum pregnancy test within 7 days of the first administration of study treatment and they must agree to undergo a further pregnancy tests at monthly intervals and at the end of treatment visit and FCBP must either agree to use and be able to take highly effective contraceptive birth control methods (Pearl Index \\< 1) during the course of the study and for at least 1 month after last administration of study treatment. Complete sexual abstinence is acceptable as a highly effective contraceptive method only if the subject is refraining from heterosexual intercourse during the entire study treatment and at least one month after the discontinuation of study treatment and the reliability of sexual abstinence is in line with the preferred and usual lifestyle of the subject. A female subject following menarche is considered to be of childbearing potential unless she is naturally amenorrhoeic for ≥ 1 year without an alternative medical reason, or unless she is permanently sterile.\n* Males must agree to use condoms during the course of the trial and for at least 6 months after last administration of study drugs or practice complete abstinence from heterosexual intercourse.\n* Signed and dated informed consent before the start of any specific protocol procedures\n* Patient's legal capacity to consent to study participation\n\nExclusion Criteria:\n\n* Locally advanced PDAC without metastasis\n* Symptomatic/clinically significant ascites (expected indication for repeated paracentesis)\n* Known metastatic disease to the brain. Brain imaging is required in symptomatic patients to rule out brain metastases, but is not required in asymptomatic patients.\n* Previous palliative chemotherapy or other palliative systemic tumor therapy for metastatic disease of PDAC\n* Previous gemcitabine or 5-FU based treatment with exception of gemcitabine/fluoropyrimidine based treatment applied in the neoadjuvant or adjuvant setting (before/after potential curative R0 or R1 resection) and if the neoadjuvant/adjuvant chemotherapy was terminated at least 6 months before randomization\n* Previous radiotherapy of PDAC with exception of radiotherapy in the context of a neoadjuvant or adjuvant treatment setting that was terminated at least 6 months before randomization\n* Any major surgery within the last 4 weeks before randomization\n* Clinically significant decrease in performance status within 2 weeks of intended first administration of study medication (by medical history)\n* Severe tumor-related cachexia and/or known weight loss \\> 15% within one month before study enrollment\n* Pre-existing polyneuropathy ≥ grade 2 according to CTCAE version 4.03\n* Gastrointestinal disorders that might interfere with the absorption of the study drug and gastrointestinal disorders with diarrhoea as a major symptom (e.g. Crohn's disease, malabsorption), and chronic diarrhoea of any aetiology CTCAE version 4.03 grade ≥ 2\n* Any other severe concomitant disease or disorder, which could influence patient's ability to participate in the study and his/her safety during the study or interfere with interpretation of study results e.g. active infection, uncontrolled hypertension, clinically significant cardiovascular disease e.g. cerebrovascular accident (≤ 6 months before study start), myocardial infarction (≤ 6 months before study start), unstable angina, heart failure ≥ NYHA functional classification system grade 2, severe cardiac arrhythmia requiring medication, metabolic dysfunction, severe renal disorder.\n* Any other malignancies than PDAC within the last 5 years before study start, except for adequately treated carcinoma in situ of the cervix, basal or squamous cell skin cancer\n* Hypersensitivity to the study drugs or to any of the excipients or to compounds with similar chemical or biologic composition\n* Use of strong CYP3A4 inhibitors (CYP3A4 inhibitors have to be discontinued at least one week prior to start of study treatment).\n\nUse or strong UGT1A1 inhibitors or strong CYP3A4 inducers unless there are no therapeutic alternatives.\n\n* Known glucuronidation deficiency (Gilbert's syndrome) (specific screening not required)\n* Known DPD deficiency (specific screening not required)\n* Requirement for concomitant antiviral treatment with sorivudine or brivudine\n* Continuing abuse of alcohol, drugs, or medical drugs\n* Pregnant or breast-feeding females or FCBPs unable to either perform highly effective contraceptive measures or practice complete abstinence from heterosexual intercourse\n* Current or recent (within 4 weeks prior to randomization) treatment with an investigational drug or participation in an investigational clinical trial",
   "enrollment": 274,
   "has_results": false,
@@ -87,15 +87,15 @@
    "biomarkers_required": [],
    "ecog_max": 1,
    "key_exclusions_ko": [
-    "뇌 전이가 있는 경우",
-    "조절되지 않는 심혈관 질환 또는 활성 감염",
-    "최근 5년 이내 다른 악성 종양 병력",
-    "알코올 또는 약물 남용"
+    "뇌전이가 있는 경우",
+    "이전에 전이성 질환으로 항암 치료를 받은 경우",
+    "조절되지 않는 심혈관 질환 또는 활성 감염이 있는 경우",
+    "최근 5년 이내에 다른 암 병력이 있는 경우"
    ],
    "max_prior_lines": 0,
    "measurable_required": true,
    "min_prior_lines": 0,
-   "notes_ko": "전이성 췌장암 1차 치료를 위한 임상시험으로 이전 전신 항암 치료 이력이 없어야 합니다.",
+   "notes_ko": "이전 전신 항암 치료를 받지 않은 전이성 췌장암 환자를 위한 1차 치료 임상시험입니다.",
    "prior_excluded": [
     "gemcitabine",
     "fluoropyrimidine",

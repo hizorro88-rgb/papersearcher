@@ -1,0 +1,54 @@
+{
+ "abstract": "Pancreatic ductal adenocarcinoma (PDAC) remains one of the most lethal malignancies, characterized by late-stage diagnosis, aggressive biologic behavior, and poor prognosis despite treatment. There is an unmet clinical need to improve the diagnostic and therapeutic armamentarium in combating PDAC. Theranostics, defined as rationally selected biologically targeted paired diagnostic and therapeutic agents, is emerging rapidly as a novel pillar in cancer management. Recent major strides in theranostics using radiopharmaceuticals may improve PDAC diagnosis and treatment and align well with the concept of precision oncology. Here, we summarize current progress in PDAC theranostics, highlighting preclinical and early clinical data across a spectrum of targets. Together, these approaches reflect a growing repertoire of biologically informed targets with potential for both imaging and therapy. Although most strategies remain investigational, ongoing advances in ligand engineering, improved tumor retention, and rational combination approaches are expected to accelerate clinical translation. As next-generation radiopharmaceuticals move into more rigorous clinical testing, PDAC theranostics is poised to transition from early promise to meaningful clinical impact.",
+ "authors": [
+  "Jadvar H",
+  "Iravani A",
+  "Azadbakht J",
+  "Heidari P",
+  "Esfahani SA"
+ ],
+ "categories": [
+  "diagnosis"
+ ],
+ "entities": [],
+ "evidence": "other",
+ "first_seen": "2026-12-31",
+ "history": [
+  {
+   "date": "2026-12-31",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43254554",
+ "importance": 0.7,
+ "key_points_ko": [],
+ "last_updated": "2026-12-31",
+ "links": {
+  "doi": "10.2967/jnumed.126.272675",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43254554"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-29",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Nucl Med",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43254554/"
+ },
+ "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) remains one of the most lethal malignancies, characterized by late-stage diagnosis, aggressive biologic behavior, and poor prognosis despite treatment. There is an unmet clinical need to improve the diagnostic and therapeutic armamentarium in combating PDAC.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Pancreatic Ductal Adenocarcinoma Theranostics: Progress and Prospects",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

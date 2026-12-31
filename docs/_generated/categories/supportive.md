@@ -16,12 +16,78 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 354건 · 최근 30일 123건
+전체 354건 · 최근 30일 120건
 
 월별 보기: [2026-12](supportive/2026-12.md) · [2026-11](supportive/2026-11.md) · [2026-10](supportive/2026-10.md)
 
 ## 최근 30일
 
+<a id="nct-nct03487016"></a>
+#### [전이성 췌장암 환자를 위한 1차 치료 임상시험](https://clinicaltrials.gov/study/NCT03487016)
+<small>First-line Therapy in Metastatic PDAC</small>
+
+`임상시험` `2상` `신약·치료제` `치료 전반` `지지요법·삶의질` · 2018-04-03 · ClinicalTrials.gov · Ludwig-Maximilians - University of Munich · 중요도 0.87
+
+**NCT03487016** · 2상 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT03487016.md)
+
+본 임상시험은 전이성 췌장암(metastatic pancreatic cancer) 환자를 대상으로 NAPOLI지요법 및 NAPOLI와 mFOLFOX6의 교대 병용 요법이 기존 표준 치료인 gemcitabine/nab-paclitaxel에 비해 우수한지 평가합니다. 18세 이상 75세 이하의 성인을 대상으로 하며, 새로운 1차 치료 전략의 유효성과 안전성을 비교하고자 합니다. 상세한 결과 데이터는 본 초록에 명시되지 않았습니다.
+
+- 과거 연구에서 gemcitabine/nab-paclitaxel 병용 요법은 전체 생존기간(OS) 8.7개월을 기록했습니다.
+- 과거 연구에서 FOLFIRINOX 요법은 전체 생존기간(OS) 11.1개월을 기록했습니다.
+- 본 임상시험의 목표 참여 인원은 274명이며 2상(Phase 2) 단계로 완료되었습니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT03487016) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT03487016)</small>
+
+---
+<a id="nct-nct03910387"></a>
+#### [진행성 췌장암 환자의 체중 안정화를 위한 Telotristat Ethyl 임상시험](https://clinicaltrials.gov/study/NCT03910387)
+<small>Telotristat Ethyl to Promote Weight Stability in Patients With Advanced Stage Pancreatic Cancer</small>
+
+`임상시험` `2상` `신약·치료제` `지지요법·삶의질` `치료 전반` · 2019-04-10 · ClinicalTrials.gov · Emory University · 중요도 0.87
+
+**NCT03910387** · 2상 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT03910387.md)
+
+이 2상 임상시험은 진행성 췌장암 환자에서 telotristat ethyl(텔로트리스타트 에틸)이 체중 안정화에 미치는 효과를 평가합니다. 체중 감소가 10% 이상 발생한 환자군(그룹 1)에게 gemcitabine(젬시타빈) 및 nab-paclitaxel(납-파클리탁셀) 병용 항암치료와 함께 telotristat ethyl을 투여합니다. 연구를 통해 체중 안정화가 항암치료 내성과 생존 기간에 미치는 영향, 그리고 세로토닌 대사 물질(5-HIAA)의 변화를 확인하고자 합니다. 목표 환자 수는 23명이며, 완료된 연구입니다.
+
+- 목표 인원은 총 23명이며, 2상 단계로 완료된 임상시험입니다.
+- 그룹 1 환자들은 체중이 10% 이상 감소한 진행성 췌장암 환자로 구성되었습니다.
+- 치료는 gemcitabine, nab-paclitaxel 병용요법과 telotristat ethyl 경구 투여를 포함합니다.
+- 주요 평가지표로 3개월 후의 체중 안정화 여부 및 5-HIAA 수치 변화를 평가합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT03910387) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT03910387)</small>
+
+---
+<a id="pmid-43254651"></a>
+#### [췌장암 질환 영향 점수(PACADI)의 효용성 측정 - EQ-5D-3L과의 매핑](https://pubmed.ncbi.nlm.nih.gov/43254651/)
+<small>Utility measures of the Pancreatic Cancer Disease Impact (PACADI) score - mapping with EQ-5D-3L</small>
+
+`논문` `관찰연구` `지지요법·삶의질` `치료 전반` · 2026-12-24 · PubMed · Pancreatology · 중요도 0.67
+
+본 논문은 췌장암 질환 영향 점수(PACADI)를 삶의 질 측정 도구인 EQ-5D-3L과 매핑하여 효용성을 측정한 연구입니다. 국제 학술지 Pancreatology에 게재된 논문입니다. 구체적인 환자 수, 효용 가치 수치 및 연구 결과는 초록에 명시되지 않았습니다.
+
+- 췌장암 질환 영향 점수(PACADI)와 EQ-5D-3L 평가 도구 간 매핑 분석 연구입니다.
+- 구체적인 수치 및 세부 결론은 제공된 초록에 명시되지 않았습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43254651/) · [DOI](https://doi.org/10.1016/j.pan.2026.12.007) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43254651)</small>
+
+---
+<a id="nct-nct07671937"></a>
+#### [다학제 암 위원회에서 체계적인 환자 보고 평가 통합: INSPIRE 연구](https://clinicaltrials.gov/study/NCT07671937)
+<small>INtegrating Systematic PatIent-Reported Evaluations in Multi-Disciplinary Tumor Boards: The INSPIRE Study</small>
+
+`임상시험` `기타` `지지요법·삶의질` `치료 전반` `제약사·규제` · 2026-06-26 · ClinicalTrials.gov · University of Alabama at Birmingham · 중요도 0.65
+
+**NCT07671937** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07671937.md)
+
+이 연구는 다학제 암 위원회(multidisciplinary tumor board, MDTB)에서 전자 환자 보고 성과(ePROs)를 활용하는 INSPIRE 중재의 영향을 평가하기 위한 임상시험입니다. 췌장암, 유방암, 부인과 암 등 다양한 암 환자 2,748명을 대상으로 진행됩니다. 환자는 설문조사를 통해 건강, 신체 기능, 삶의 질 등을 보고하며, 이 정보는 다학제 암 위원회 논의에 활용됩니다.
+
+- 목표 인원은 총 2,748명입니다.
+- 췌장암, 유방암, 부인과 암 등 다양한 병기의 환자가 참여합니다.
+- 환자 보고 성과(ePROs)를 다학제 암 위원회 논의에 통합하여 치료 권고사항, 의료 이용 등을 평가합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT07671937) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07671937)</small>
+
+---
 <a id="pmid-43252435"></a>
 #### [수술 불가능한 췌장암 환자에서 완화적 췌관 스텐트 삽입술의 전향적 무작위 배정 파일럿 연구](https://pubmed.ncbi.nlm.nih.gov/43252435/)
 <small>A prospective randomized pilot study of palliative pancreatic duct stenting in patients with inoperable pancreatic cancer</small>
@@ -37,40 +103,6 @@ search:
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43252435/) · [DOI](https://doi.org/10.1080/00365521.2026.2782025) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43252435)</small>
 
 ---
-<a id="nct-nct03487016"></a>
-#### [전이성 췌관선암 환자를 위한 1차 치료 임상시험](https://clinicaltrials.gov/study/NCT03487016)
-<small>First-line Therapy in Metastatic PDAC</small>
-
-`임상시험` `2상` `신약·치료제` `치료 전반` `지지요법·삶의질` · 2018-04-03 · ClinicalTrials.gov · Ludwig-Maximilians - University of Munich · 중요도 0.87
-
-**NCT03487016** · 2상 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT03487016.md)
-
-본 임상시험은 전이성 췌장암(metastatic pancreatic cancer) 환자를 대상으로 NAPOLI지요법(liposomal irinotecan, 5-FU, folinic acid) 및 NAPOLI와 mFOLFOX6의 교대 병용 요법이 표준 치료인 gemcitabine 및 nab-paclitaxel 요법에 비해 우수한지 평가합니다. 환자들에게 유리한 안전성 프로파일을 제공하고 더 긴 1차 치료 및 2차 치료로의 전환율을 높이는 것을 목표로 합니다. 총 274명의 환자를 대상으로 진행되었습니다.
-
-- 과거 연구에서 gemcitabine 및 nab-paclitaxel 병용요법의 전체 생존기간(OS)은 8.7개월이었습니다.
-- FOLFIRINOX 요법의 전체 생존기간(OS)은 11.1개월이었습니다.
-- 본 임상시험의 목표 참여 인원은 274명입니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT03487016) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT03487016)</small>
-
----
-<a id="nct-nct03910387"></a>
-#### [진행성 췌장암 환자의 체중 안정화를 위한 텔로트리스타트 에틸(Telotristat Ethyl) 임상 2상](https://clinicaltrials.gov/study/NCT03910387)
-<small>Telotristat Ethyl to Promote Weight Stability in Patients With Advanced Stage Pancreatic Cancer</small>
-
-`임상시험` `2상` `신약·치료제` `지지요법·삶의질` `치료 전반` · 2019-04-10 · ClinicalTrials.gov · Emory University · 중요도 0.87
-
-**NCT03910387** · 2상 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT03910387.md)
-
-이 임상 2상 시험은 진행성 췌장암 환자에서 telotristat ethyl(텔로트리스타트 에틸)이 체중 안정화에 미치는 효과를 평가합니다. 10% 이상의 유의한 체중 감소가 있는 전이성 또는 재발성 췌장암 환자(그룹 1)에게 gemcitabine(젬시타빈) 및 nab-paclitaxel(나브-파클리탁셀)과 함께 telotristat ethyl을 투여합니다. 대조군(그룹 2)은 체중 감소가 적거나 없는 환자를 대상으로 항암 치료를 진행합니다. 연구진은 3개월 후의 체중 안정화 여부와 세로토닌/5-HIAA 수치 변화 등을 평가합니다.
-
-- 목표 인원은 23명의 진행성 췌장암 환자입니다.
-- 그룹 1은 10% 이상의 체중 감소를 보인 전이성 및 재발성 췌장암 환자를 대상으로 telotristat ethyl과 gemcitabine/nab-paclitaxel 병용 요법을 평가합니다.
-- 주요 평가목적은 3개월 치료 후 체중 안정화 평가 및 세로토닌/5-HIAA 수치 변화 평가입니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT03910387) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT03910387)</small>
-
----
 <a id="pmid-43251575"></a>
 #### [종양의 TP53 발현 상태에 따른 췌관선암 환자의 골격근과 생존율 분석](https://pubmed.ncbi.nlm.nih.gov/43251575/)
 <small>Skeletal muscles and patient survival in pancreatic ductal adenocarcinoma according to tumor TP53 expression</small>
@@ -84,38 +116,6 @@ search:
 - 진단 당시 비정상적인 TP53 발현을 가진 환자는 낮은 골격근 지수(근육량 감소)를 보일 가능성이 높았습니다(다변량 오즈비 1.48, 95% CI 1.11-1.98).
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43251575/) · [DOI](https://doi.org/10.1093/jncics/pkag143) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43251575)</small>
-
----
-<a id="nct-nct08012628"></a>
-#### [비뇨기, 간담췌 및 하부 위장관 수술에서 Sentire Surgical System (C5000)에 대한 연구](https://clinicaltrials.gov/study/NCT08012628)
-<small>A Study of Sentire Surgical System (C5000) in Urological, Hepato-Biliary &amp; Pancreatic, and Lower Gastrointestinal Surgeries</small>
-
-`임상시험` `기타` `수술` `치료 전반` `지지요법·삶의질` · 2026-12-28 · ClinicalTrials.gov · Chinese University of Hong Kong · 중요도 0.71
-
-**NCT08012628** · 해당 없음 · 모집 예정 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT08012628.md)
-
-본 연구는 비뇨기, 간담췌(Hepato-Biliary & Pancreatic), 하부 위장관 수술을 받는 환자를 대상으로 새로운 로봇 수술 시스템인 Sentire Surgical System (C5000)의 유효성과 안전성을 평가하기 위한 전향적 임상시험입니다. 기존의 단독 지배적 로봇 수술 시스템을 대체하여 유사한 결과를 내면서도 비용을 낮추는 것을 목표로 합니다. 홍콩의 Chinese University of Hong Kong에서 진행되며, 목표 인원은 60명입니다. 췌장암(Pancreatic Neoplasms) 환자 등을 포함한 다양한 적응증에서 원위 췌장절제술(distal pancreatectomy) 등의 수술에 적용됩니다.
-
-- 새로운 로봇 수술 시스템인 Sentire Surgical System C5000의 유효성과 안전성을 평가합니다.
-- 목표 환자 수는 총 60명입니다.
-- 비뇨기, 간담췌, 하부 위장관 영역의 수술(원위 췌장절제술 포함)에 사용됩니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT08012628) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT08012628)</small>
-
----
-<a id="pmid-43251964"></a>
-#### [당뇨병 환경에서 췌관선암 발견을 위한 엑소좀 단백질의 역할](https://pubmed.ncbi.nlm.nih.gov/43251964/)
-<small>Exosomal proteins in the detection of pancreatic adenocarcinoma in the context of diabetes</small>
-
-`논문` `종설` `진단·조기발견` `기초연구` `지지요법·삶의질` · 2026-12-14 · PubMed · Front Endocrinol (Lausanne) · 중요도 0.68
-
-췌관선암(PDAC)의 조기 발견을 돕기 위해 세포 외 소포체인 엑소좀(exosome) 내 단백질 바이오마커의 활용 가능성을 검토한 종설 논문입니다. 당뇨병과 인슐린 저항성은 췌장암 위험을 높이며, 이와 연관된 IGFBP-3를 비롯해 MIF, ADM, PKM2 및 LGALS3BP 자가항체, LCN2, Gal-3 등이 주요 후보 물질로 제시되었습니다. 이들 단백질은 종양 미세환경에서 간 전이 유발, 스트레스 적응, 불량한 예후 등과 연관되어 있습니다. 그러나 현재까지 제시된 후보 마커 중 전향적으로 임상 검증을 마친 것은 없으며 추가 표준화 연구가 필요한 상태입니다.
-
-- 당뇨병 및 인슐린 저항성과 관련된 IGFBP-3를 포함하여 MIF, ADM, LCN2, Gal-3 등이 췌관선암 엑소좀 후보 마커로 제시되었습니다.
-- 엑소좀 유래 MIF는 간 전이를 촉진할 수 있어 췌장암 진행의 예후 마커로 평가됩니다.
-- 현재까지 제시된 엑소좀 마커 중 전향적(prospective)으로 검증을 완료한 마커는 아직 없습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43251964/) · [DOI](https://doi.org/10.3389/fendo.2026.2033599) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13916298/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43251964)</small>
 
 ---
 <a id="pmid-43250550"></a>
@@ -134,21 +134,19 @@ search:
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43250550/) · [DOI](https://doi.org/10.1016/j.ejso.2026.113129) · [NCT05371223](https://clinicaltrials.gov/study/NCT05371223) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43250550)</small>
 
 ---
-<a id="nct-nct07671937"></a>
-#### [다학제 종양 위원회에 체계적인 환자 보고 평가 통합: INSPIRE 연구](https://clinicaltrials.gov/study/NCT07671937)
-<small>INtegrating Systematic PatIent-Reported Evaluations in Multi-Disciplinary Tumor Boards: The INSPIRE Study</small>
+<a id="pmid-43251964"></a>
+#### [당뇨병 환경에서 췌관선암 발견을 위한 엑소좀 단백질의 역할](https://pubmed.ncbi.nlm.nih.gov/43251964/)
+<small>Exosomal proteins in the detection of pancreatic adenocarcinoma in the context of diabetes</small>
 
-`임상시험` `기타` `지지요법·삶의질` `치료 전반` `제약사·규제` · 2026-06-26 · ClinicalTrials.gov · University of Alabama at Birmingham · 중요도 0.65
+`논문` `종설` `진단·조기발견` `기초연구` `지지요법·삶의질` · 2026-12-14 · PubMed · Front Endocrinol (Lausanne) · 중요도 0.68
 
-**NCT07671937** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07671937.md)
+췌관선암(PDAC)의 조기 발견을 돕기 위해 세포 외 소포체인 엑소좀(exosome) 내 단백질 바이오마커의 활용 가능성을 검토한 종설 논문입니다. 당뇨병과 인슐린 저항성은 췌장암 위험을 높이며, 이와 연관된 IGFBP-3를 비롯해 MIF, ADM, PKM2 및 LGALS3BP 자가항체, LCN2, Gal-3 등이 주요 후보 물질로 제시되었습니다. 이들 단백질은 종양 미세환경에서 간 전이 유발, 스트레스 적응, 불량한 예후 등과 연관되어 있습니다. 그러나 현재까지 제시된 후보 마커 중 전향적으로 임상 검증을 마친 것은 없으며 추가 표준화 연구가 필요한 상태입니다.
 
-췌장암, 유방암, 부인과암 환자를 대상으로 다학제 종양 위원회(MDTB) 논의 시 전자 환자 보고 결과(ePRO)를 체계적으로 통합하는 중재의 효과를 평가하는 임상시험입니다. 전향적 관찰 코호트에 이어 무작위 배정 비교 연구(RCT)로 진행되며 총 2,748명을 등록할 예정입니다. 참여 환자는 등록 시점, 3개월, 6개월에 신체 기능, 삶의 질, 영양, 인지 기능 및 치료 선호도 등에 관한 설문지를 작성하게 됩니다. 중재군으로 배정된 환자의 설문 요약 정보는 다학제 진료 논의 시 슬라이드 형태로 의료진에게 제공되어 치료 결정에 활용됩니다.
+- 당뇨병 및 인슐린 저항성과 관련된 IGFBP-3를 포함하여 MIF, ADM, LCN2, Gal-3 등이 췌관선암 엑소좀 후보 마커로 제시되었습니다.
+- 엑소좀 유래 MIF는 간 전이를 촉진할 수 있어 췌장암 진행의 예후 마커로 평가됩니다.
+- 현재까지 제시된 엑소좀 마커 중 전향적(prospective)으로 검증을 완료한 마커는 아직 없습니다.
 
-- 다학제 종양 위원회 논의 과정에서 전자 환자 보고 결과(ePRO)를 제공하는 INSPIRE 중재의 효과를 검증하는 연구입니다.
-- 총 2,748명의 암 환자를 대상으로 등록 시점과 3개월, 6개월 뒤 신체 기능, 삶의 질, 치료 선호도 설문을 수집합니다.
-- 중재군 환자의 전신 쇠약도, 치료 선호도, 병원 방문 거리 정보가 다학제 회의 슬라이드로 요약되어 공유됩니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07671937) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07671937)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43251964/) · [DOI](https://doi.org/10.3389/fendo.2026.2033599) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13916298/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43251964)</small>
 
 ---
 <a id="pmid-43248819"></a>
@@ -1898,52 +1896,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 4~5주의 단기 트레이닝 프로그램 전후의 혈청은 세포 생존력이나 사이토카인 수치에 차이를 보이지 않았습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43111442/) · [DOI](https://doi.org/10.1177/10732748261511115) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43111442)</small>
-
----
-<a id="nct-nct06275737"></a>
-#### [국소 췌장관선암 및 식도위암 환자를 대상으로 한 8주간의 3재조합 수술 전 재활 프로그램의 타당성 연구 (POP-UP)](https://clinicaltrials.gov/study/NCT06275737)
-<small>POP-UP: a Single-arm, Two-cohort Study: an 8-week Trimodal Pre-habilitation Program for Patients With Pancreatic Ductal Adenocarcinoma and Oesogastric</small>
-
-`임상시험` `기타` `지지요법·삶의질` `치료 전반` `수술` · 2024-02-23 · ClinicalTrials.gov · GERCOR - Multidisciplinary Oncology Cooperative Group · 중요도 0.71
-
-**NCT06275737** · 해당 없음 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT06275737.md)
-
-본 연구는 수술 전 3제 항암화학요법을 받고 수술이 예정된 국소 췌장관선암 및 식도위암 환자를 대상으로 8주간의 3재조합(영양, 심리, 맞춤형 신체 활동) 수술 전후 재활 프로그램의 타당성을 평가하는 단일군 임상시험입니다. 환자는 수술 전 8주 동안 주 3회 신체 활동 프로그램, 영양 평가, 심리 지원 및 원격 모니터링을 받습니다. 수술 퇴원 1주 후부터는 수술 후 합병증 관리와 연계된 8주간의 수술 후 재활 프로그램이 진행됩니다. 치료 전 과정에 걸쳐 재활 프로그램의 순응도와 원격 관리의 실행 가능성을 종합적으로 확인합니다.
-
-- 절제 가능 또는 경계성 절제 가능 췌장관선암 환자를 대상으로 8주간의 3재조합(영양·심리·신체활동) 수술 전 재활 프로그램의 타당성을 평가합니다.
-- 수술 전 선행 3제 항암화학요법과 병행하여 주 3회 맞춤형 운동, 영양 및 심리적 지원, 원격 모니터링을 제공합니다.
-- 수술 퇴원 1주 후부터 8주간 동일한 구성의 수술 후 재활 프로그램을 이어 진행합니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT06275737) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT06275737)</small>
-
----
-<a id="pmid-43106888"></a>
-#### [저소득 및 중소득 국가에서 췌장암의 경제적 복지 부담](https://pubmed.ncbi.nlm.nih.gov/43106888/)
-<small>Economic welfare burden of pancreatic cancer in low- and middle-income countries</small>
-
-`논문` `관찰연구` `기초연구` `지지요법·삶의질` `치료 전반` · 2026-11-20 · PubMed · iScience · 중요도 0.68
-
-저소득 및 중소득 국가(LMIC)에서 췌장암이 초래하는 건강 손실과 경제적 복지 부담을 측정하기 위해 연구를 진행했습니다. 2023년 기준 췌장암은 122개 저소득 및 중소득 국가에서 647만 건의 장애보정생존연수(DALY)와 7,720억 달러의 손실 복지 가치(VLW)를 발생시켰습니다. 상위 중소득 국가가 절대적 손실 복지 가치의 88.3%를 기여했습니다. 2050년까지 주요 시나리오에 따르면 DALY는 1,088만 건, 손실 복지 가치는 1조 2,000억 달러에 이를 것으로 전망되었습니다.
-
-- 2023년 췌장암은 122개 저소득 및 중소득 국가에서 6.47 million DALYs(장애보정생존연수)를 발생시켰습니다.
-- 2023년 소득 탄력성(IE) = 1.0 기준 손실 복지 가치(VLW)는 US$772 billion으로 전체 GDP의 0.80%에 달했습니다.
-- 상위 중소득 국가는 절대적 손실 복지 가치의 88.3%를 차지했습니다.
-- 2050년에는 10.88 million DALYs와 US$1.20 trillion의 손실 복지 가치(VLW)에 도달할 것으로 전망되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43106888/) · [DOI](https://doi.org/10.1016/j.isci.2026.118312) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13815196/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43106888)</small>
-
----
-<a id="pmid-43106652"></a>
-#### [ASO 저자 소견: 재발성 췌관선암 절제술 후 전체 생존율 분류를 위한 수술 전 CA19-9 및 숙주 면역영양 상태 통합](https://pubmed.ncbi.nlm.nih.gov/43106652/)
-<small>ASO Author Reflections: Integrating Preoperative CA19-9 and Host Immunonutritional Status to Stratify Overall Survival After Resection for Recurrent Pancreatic Ductal Adenocarcinoma</small>
-
-`논문` `종설` `수술` `치료 전반` `진단·조기발견` `지지요법·삶의질` · 2026-11-28 · PubMed · Ann Surg Oncol · 중요도 0.62
-
-이 논문은 재발성 췌관선암(pancreatic ductal adenocarcinoma) 절제술을 받은 환자들을 대상으로 수술 전 CA19-9 수치와 숙주의 면역영양 상태를 결합하여 전체 생존율(overall survival)을 계층화하는 방법을 다룹니다. 환자의 예후를 예측하기 위해 이러한 지표들을 통합하는 방안을 고찰했습니다. 초록에 세부 환자 수나 구체적인 수치 결과는 명시되지 않았습니다.
-
-- 수술 전 CA19-9 수치와 숙주의 면역영양 상태를 결합하여 재발성 췌관선암 절제술 후 전체 생존율을 예측합니다.
-- 구체적인 환자 수나 생존기간 수치는 초록에 명시되지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43106652/) · [DOI](https://doi.org/10.1245/s10434-026-20977-7) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43106652)</small>
 
 ---

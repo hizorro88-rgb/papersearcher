@@ -18,11 +18,11 @@
  "id": "nct:NCT03711890",
  "importance": 0.74,
  "key_points_ko": [
-  "목표 인원은 75명이며 현재 환자를 모집 중입니다.",
-  "수술로 절제된 췌장 검체를 대상으로 광학 간섭 단층촬영(OCT)의 진단 정확도를 평가합니다.",
-  "OCT 영상 진단 결과를 표준 조직학적 소견과 비교하여 상관관계를 분석합니다."
+  "목표 인원은 75명이며, 현재 환자 모집 중입니다.",
+  "절제된 췌장 검체(specimen)를 대상으로 초고해상도 광학 간섭 단층촬영(OCT)의 진단 유효성을 평가합니다.",
+  "초고해상도 광학 간섭 단층촬영(OCT)은 절제된 췌장 검체에서 췌장암을 정확히 식별하는 데 도움을 줄 수 있습니다."
  ],
- "last_updated": "2026-12-30",
+ "last_updated": "2026-12-31",
  "links": {
   "doi": null,
   "nct": [
@@ -45,11 +45,11 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT03711890"
  },
- "summary_ko": "이 임상시험은 초고해상도 광학 간섭 단층촬영(OCT)이 절제된 췌장 검체에서 마이크로미터 크기의 조기 췌장암을 얼마나 잘 찾아내는지 평가합니다. 췌장암 또는 췌관 내 유두상 점액성 종양(IPMN)으로 인해 수술을 받는 성인 환자 75명을 대상으로 합니다. 연구진은 수술 후 절제된 췌장 검체의 췌관을 OCT로 촬영하여 조직학적 검사 결과와 비교하고자 합니다. 이를 통해 향후 내시경을 이용한 생체 내(in vivo) 조기 췌장암 진단 기술 개발의 기반을 마련하고자 합니다.",
+ "summary_ko": "이 임상시험은 초고해상도 광학 간섭 단층촬영(OCT)이 절제된 췌장 검체에서 마이크로미터 크기의 조기 췌장암을 얼마나 잘 검출하는지 평가합니다. 췌장암 또는 췌장 낭성 종자인 췌장 십이지장 내 유두상 점액성 종양(IPMN)으로 수술을 받는 성인 환자를 대상으로 합니다. 연구자들은 OCT 영상 진단 결과를 인간 췌장관의 조직학적 소견과 비교하고자 합니다. 이를 통해 향후 내시경을 이용한 생체 내(in vivo) 조기 췌장암 진단 기술의 발전을 도모합니다.",
  "summary_source": "llm",
  "tags": [],
  "title": "Ultra-High Resolution Optical Coherence Tomography in Detecting Micrometer Sized Early Stage Pancreatic Cancer in Participants With Pancreatic Cancer",
- "title_ko": "췌장암 환자에서 초고해상도 광학 간섭 단층촬영을 이용한 마이크로미터 크기의 조기 췌장암 검출 연구",
+ "title_ko": "초고해상도 광학 간섭 단층촬영을 이용한 췌장암 환자의 마이크로미터 크기 조기 췌장암 검출 연구",
  "trial": {
   "conditions": [
    "Pancreatic Carcinoma",
@@ -62,7 +62,7 @@
     "phone": "800-293-5066"
    }
   ],
-  "eligibility_ko": "선정 기준:\n* 췌장암 또는 췌관 내 유두상 점액성 종양(IPMN)이 있는 성인 환자\n* 즉시 수술 코호트에 참여\n* 동의서 서면 획득\n* IPMN 의증으로 췌장 절제술을 받는 성인 환자\n\n제외 기준:\n* 임신부",
+  "eligibility_ko": "선정 기준:\n- 췌장암 또는 췌장 십이지장 내 유두상 점액성 종양(IPMN)이 있는 성인 환자 (즉각적인 수술 코호트)\n- 동의서(Informed consent)를 획득한 환자\n- 추정되는 IPMN으로 인해 췌장 절제술을 받는 성인 환자\n\n제외 기준:\n- 임신부",
   "eligibility_text": "Inclusion Criteria:\n\n* Immediate surgery cohort: Adult patients with pancreatic cancer or IPMN\n* Immediate surgery cohort: Informed consent will be obtained\n* Adult patients undergoing pancreatic resection for a presumed IPMN\n\nExclusion Criteria:\n\n* Pregnant",
   "enrollment": 75,
   "has_results": false,
@@ -86,7 +86,7 @@
    "max_prior_lines": null,
    "measurable_required": null,
    "min_prior_lines": null,
-   "notes_ko": "췌장암 또는 IPMN으로 수술을 앞둔 성인 환자",
+   "notes_ko": "췌장암 또는 IPMN으로 수술을 받는 성인 환자",
    "prior_excluded": [],
    "prior_required": [],
    "setting": [
