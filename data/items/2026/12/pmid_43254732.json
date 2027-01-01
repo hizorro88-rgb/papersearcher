@@ -11,8 +11,8 @@
   "Nunns GR"
  ],
  "categories": [
-  "treatment",
-  "surgery"
+  "surgery",
+  "treatment"
  ],
  "entities": [
   "folfirinox",
@@ -29,7 +29,11 @@
  ],
  "id": "pmid:43254732",
  "importance": 0.75,
- "key_points_ko": [],
+ "key_points_ko": [
+  "절제술 환자 781명 중 439명(56.2%)이 2개월 이상의 선행항암 치료를 받았으며, 95.1%가 FOLFIRINOX 또는 젬시타빈/납-파클리탁셀을 투여받았습니다.",
+  "선행항암을 받은 환자들은 임상적으로 더 진행된 종양이었음에도 최종 병리 검사에서 더 양호한 병기를 기록했습니다.",
+  "병리학적 림프절 병기 및 절제연 상태는 선행항암군과 즉각 수술군 모두에서 전체 생존기간(OS)을 예측하는 유의미한 인자였습니다."
+ ],
  "last_updated": "2026-12-31",
  "links": {
   "doi": "10.1002/jso.70505",
@@ -51,11 +55,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43254732/"
  },
- "summary_ko": "INTRODUCTION: Neoadjuvant chemotherapy (NAC) has been utilized to improve outcomes of patients with pancreatic ductal adenocarcinoma. It is unknown whether having favorable pathologic characteristics after NAC is equivalent to having them present at the time of upfront surgery (US).",
- "summary_source": "excerpt",
+ "summary_ko": "2010년부터 2022년 사이 췌관선암으로 췌장 절제술을 받은 환자 781명을 대상으로 선행항암화학요법(NAC)과 즉각 수술(US) 후 병리학적 특성과 생존 결과를 비교 분석한 연구입니다. NAC를 받은 439명의 환자는 대부분 FOLFIRINOX(폴피리녹스) 또는 젬시타빈/납-파클리탁셀을 2개월 이상 투여받았습니다. NAC를 받은 환자들은 진단 시 더 진행된 상태였으나 최종 수술 병리에서는 더 양호한 병기를 보였습니다. 동일한 병리학적 조건에서 NAC군은 즉각 수술군과 비교하여 동등하거나 더 우수한 생존 결과를 나타냈습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Pathologic Predictors of Survival in Pancreatic Ductal Adenocarcinoma After Neoadjuvant Chemotherapy and Upfront Surgery",
- "title_ko": null,
+ "title_ko": "선행항암화학요법 후 및 즉각 수술 후 췌관선암의 생존을 예측하는 병리학적 요인",
  "trial": null,
  "type": "paper"
 }

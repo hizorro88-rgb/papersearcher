@@ -11,6 +11,7 @@
   "Wang X"
  ],
  "categories": [
+  "diagnosis",
   "treatment"
  ],
  "entities": [],
@@ -25,7 +26,11 @@
  ],
  "id": "pmid:43254656",
  "importance": 0.77,
- "key_points_ko": [],
+ "key_points_ko": [
+  "수술을 시행한 췌관선암 환자 251명(수술 후 혈관 침범 확인 77명)의 초음파 영상을 분석했습니다.",
+  "라디오믹스와 딥러닝 융합 모델의 혈관 침범 예측 성능은 AUC 0.861, 민감도 82.6%, 특이도 73.6%, 음성 예측도 90.7%였습니다.",
+  "초음파 영상 특성에 따라 5개의 표현형을 도출했으며, 그중 한 유형(CS3)은 혈관 침범 비율이 48.7%로 가장 높았습니다."
+ ],
  "last_updated": "2026-12-31",
  "links": {
   "doi": "10.1016/j.acra.2026.12.014",
@@ -47,11 +52,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43254656/"
  },
- "summary_ko": "RATIONALE AND OBJECTIVES: To develop a dual-path quantitative ultrasound framework that combines supervised assessment of vascular invasion with unsupervised characterization of imaging heterogeneity in resected pancreatic ductal adenocarcinoma (PDAC). MATERIALS AND METHODS: This retrospective study included 251 patients with resected PDAC, including 77 with postoperatively documented involvement of major named peripancreatic vessels.",
- "summary_source": "excerpt",
+ "summary_ko": "수술을 받은 췌관선암 환자 251명의 일반 복부 초음파 영상을 바탕으로 췌장 주변 주요 혈관 침범 여부를 예측하고 종양의 영상 이질성을 분석한 후향적 연구입니다. 라디오믹스(영상 특징 분석)와 딥러닝(ResNet-50) 기법을 결합한 모델을 개발하여 혈관 침범 위험도를 평가했습니다. 평가 결과, 두 모델을 결합한 융합 모델은 테스트 세트에서 곡선하면적(AUC) 0.861, 민감도 82.6%, 음성 예측도 90.7%의 성능을 보였습니다. 또한 비지도 군집 분석을 통해 종양의 5가지 영상 표현형을 식별하고 각 표현형별 혈관 침범 양상의 차이를 확인했습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Quantitative Ultrasound for Vascular Invasion in Resected Pancreatic Ductal Adenocarcinoma: Supervised Prediction and Unsupervised Phenotyping",
- "title_ko": null,
+ "title_ko": "수술된 췌관선암의 혈관 침범 평가를 위한 정량적 초음파: 지도학습 기반 예측 및 비지도학습 기반 표현형 분석",
  "trial": null,
  "type": "paper"
 }

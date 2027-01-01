@@ -1,0 +1,53 @@
+{
+ "abstract": "Very late recurrence of epithelial ovarian carcinoma is exceptionally uncommon, and involvement of the stomach and pancreas may create substantial diagnostic challenges by mimicking primary gastrointestinal or pancreatic neoplasms. We report a 44-year-old woman who presented with hematemesis and hemodynamic instability approximately 23 years after bilateral oophorectomy and omentectomy for ovarian serous carcinoma with omental involvement. Her hemoglobin concentration decreased from 11.7 to 7.5 g/dL, requiring transfusion of four units of packed red blood cells. Upper gastrointestinal endoscopy revealed a large, ulcerated, actively bleeding subepithelial gastric mass initially suspected to be a gastrointestinal stromal tumor (GIST). Contrast-enhanced computed tomography demonstrated a heterogeneous 77 × 93 mm exophytic gastric mass with internal necrosis and active intratumoral hemorrhage. Following unsuccessful endoscopic hemostasis, the patient underwent total gastrectomy, subtotal pancreatectomy, and splenectomy. Histopathologic examination revealed high-grade serous carcinoma with contiguous gastric and pancreatic involvement, complex papillary architecture, marked cytologic atypia, numerous psammoma bodies, lymphovascular invasion, and metastatic involvement of 2 of 10 regional lymph nodes. Immunohistochemically, the tumor was positive for CK7, WT1, and PAX8, demonstrated an aberrant p53 null staining pattern with positive internal controls, and was negative for CK20, CDX2, TTF1, and GATA3. CD117 and DOG1 were not assessed. The documented history of ovarian serous carcinoma, concordance between the historical microscopic description and current tumor morphology, and absence of an identified new gynecologic primary favored an exceptionally late recurrence. However, the original staging records and archival histologic material were unavailable, precluding direct histologic and molecular comparison; therefore, an independent Müllerian primary could not be definitively excluded. This case emphasizes the diagnostic and therapeutic importance of considering remote ovarian malignancy when evaluating unusual gastrointestinal masses, even after more than two decades.",
+ "authors": [
+  "Jafarnezhad S",
+  "Tizhoosh A",
+  "Pourasghary S"
+ ],
+ "categories": [
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "case",
+ "first_seen": "2027-01-01",
+ "history": [
+  {
+   "date": "2027-01-01",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43261331",
+ "importance": 0.61,
+ "key_points_ko": [],
+ "last_updated": "2027-01-01",
+ "links": {
+  "doi": "10.2147/IMCRJ.S651575",
+  "nct": [],
+  "pmcid": "PMC13926214",
+  "pmid": "43261331"
+ },
+ "pub_types": [
+  "Case Reports",
+  "Journal Article"
+ ],
+ "published_at": "2026-12-26",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Int Med Case Rep J",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43261331/"
+ },
+ "summary_ko": "Very late recurrence of epithelial ovarian carcinoma is exceptionally uncommon, and involvement of the stomach and pancreas may create substantial diagnostic challenges by mimicking primary gastrointestinal or pancreatic neoplasms. We report a 44-year-old woman who presented with hematemesis and hemodynamic instability approximately 23 years after bilateral oophorectomy and omentectomy for ovarian serous carcinoma with omental involvement.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "Probable Very Late Recurrence of Ovarian Serous Carcinoma After 23-Years Presenting as a Hemorrhagic Gastric Mass with Pancreatic Involvement Mimicking a Gastrointestinal Stromal Tumor: A Case Report",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

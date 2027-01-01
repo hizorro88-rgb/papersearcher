@@ -1,0 +1,61 @@
+{
+ "abstract": "Skeletal muscle wasting (SMW) is a debilitating co-morbidity associated with pancreatic ductal adenocarcinoma (PDAC). Currently, the etiology of SMW is unknown but is characterized as a metabolic syndrome that is frequently compounded by intestinal damage and malabsorption in patients with PDAC. Here, we show that a validated non-metastatic murine KCKO model of PDAC-associated SMW experiences significant perturbations to intestinal health, with reductions in colon length and increases in fecal moisture content. We find that levels of glutathione (GSH), an antioxidant shown to support whole-body metabolism, were significantly decreased in the intestines of tumor-bearing animals compared to controls. Transcriptional profiling of intestinal tissue revealed a reduction in genes associated with GSH production. Supplementation of PDAC animals with N-Acetyl-Cysteine (NAC), which has been shown to enhance GSH synthesis, resulted in improved intestinal health, including improved morphology, and rescue of colon length and fecal moisture content. Despite improved intestinal health, mice receiving NAC did not exhibit attenuation of SMW outcomes or improved overall survival. These data indicate that while PDAC tumors promote intestinal distress, it is not associated with the development of PDAC-associated SMW. Nonetheless, the addition of antioxidant therapy to standard of care treatment may alleviate intestinal dysfunction and potentially improve quality of life.",
+ "authors": [
+  "Sechrist Z",
+  "Tuttle E",
+  "Asantewaa G",
+  "Harris I",
+  "Cole C."
+ ],
+ "categories": [
+  "supportive",
+  "basic",
+  "diagnosis",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2027-01-01",
+ "history": [
+  {
+   "date": "2027-01-01",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.64898/2026.12.23.775276",
+ "importance": 0.56,
+ "key_points_ko": [
+  "췌장암 모델 마우스의 장 조직에서 항산화제인 글루타치온(GSH) 수치와 관련 유전자 발현이 유의하게 감소했습니다.",
+  "N-Acetyl-Cysteine(NAC) 보충은 장 형태를 회복시키고 대장 길이 및 대변 수분 상태를 정상화하여 장 건강을 개선했습니다.",
+  "장 건강 개선에도 불구하고 NAC 투여에 따른 골격근 소모 완화나 전체 생존율 향상은 관찰되지 않았습니다."
+ ],
+ "last_updated": "2027-01-01",
+ "links": {
+  "doi": "10.64898/2026.12.23.775276",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-29",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "bioRxiv",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1406199"
+ },
+ "summary_ko": "췌장관선암종(PDAC) 관련 골격근 소모(SMW) 마우스 모델을 대상으로 항산화제인 N-Acetyl-Cysteine(NAC, N-아세틸시스테인)의 효과를 평가한 전임상 연구입니다. 종양 보유 마우스에서는 글루타치온(GSH) 감소와 함께 대장 길이 단축 및 분변 수분 증가 등 장 건강 손상이 관찰되었습니다. NAC를 투여했을 때 장 조직 형태와 대장 길이 등이 회복되어 장 건강이 개선되었습니다. 하지만 장 건강의 개선에도 불구하고 골격근 소모 완화나 전체 생존기간(OS) 향상으로 이어지지는 않았습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "N-Acetyl-Cysteine supplementation improves intestinal health but fails to ameliorate skeletal muscle wasting in a murine model of PDAC",
+ "title_ko": "N-아세틸시스테인 보충은 췌장암 마우스 모델에서 장 건강을 개선하지만 골격근 소모는 완화하지 못함",
+ "trial": null,
+ "type": "preprint"
+}

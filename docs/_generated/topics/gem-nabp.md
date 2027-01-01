@@ -22,7 +22,7 @@ search:
 | 시험 | 단계 | 상태 | 국내 |
 |---|---|---|---|
 | [CLDN18.2 양성 진행성 췌장암 1차 치료로서 IBI343과 항암화학요법 병용요법 임상 3상 연구](../trials/NCT07973394.md) | 3상 | 모집 예정 | - |
-| [새로 진단된 전이성 췌장관암종 환자를 대상으로 VS-7375를 평가하는 3상 임상시험](../trials/NCT07963059.md) | 3상 | 모집 중 | - |
+| [새로 진단된 전이성 췌관선암 환자를 대상으로 VS-7375를 평가하는 3상 임상시험](../trials/NCT07963059.md) | 3상 | 모집 중 | - |
 | [국소 진행성 췌장암 환자를 대상으로 한 nimotuzumab, serplulimab 및 항암화학요법 병용 임상 2상 시험](../trials/NCT07961447.md) | 2상 | 모집 예정 | - |
 | [젬시타빈 및 냅-파클리탁셀과 병행하는 변조 전기고주파온열치료(mEHT)의 2/3상 임상시험](../trials/NCT07952802.md) | 2상/3상 | 철회 | - |
 | [국소진행성 췌장암 환자의 1차 치료로서 QL1706(iparomlimab 및 tuvonralimab 주사)과 항암화학요법(A…](../trials/NCT07938658.md) | 2상 | 진행 중(모집 종료) | - |
@@ -137,8 +137,8 @@ search:
 | [진행성 췌장암 환자에서 NaliCap(리포조말 리리노테칸/카페시타빈) 대 NAPOLI(리포조말 이리노테칸/5-FU/LV) 비…](../trials/NCT04371224.md) | 2상 | 진행 중(모집 종료) | 2 |
 | [위장관·췌장 및 원발부위 불명의 전이성 3등급 저분화 신경내분비암종 환자를 대상으로 한 항암화학요법 2상 임상시험](../trials/NCT04325425.md) | 2상 | 모집 중 | - |
 | [PRIMUS 001: 전이성 췌장암 환자를 대상으로 두 가지 항암화학요법 요법을 비교하는 연구](../trials/NCT04151277.md) | 2상 | 완료 | - |
-| [전이성 췌장암 치료를 위한 젬시타빈과 냅-파클리탁셀의 생물학적 최적화 투여 일정 연구](../trials/NCT04115163.md) | 2상 | 진행 중(모집 종료) | - |
-| [진행성 췌장암 환자의 체중 안정화를 위한 Telotristat Ethyl 임상시험](../trials/NCT03910387.md) | 2상 | 완료 | - |
+| [전이성 췌장암 환자를 위한 젬시타빈 및 냅-파클리탁셀의 생물학적 최적화 투여 일정 2상 임상시험](../trials/NCT04115163.md) | 2상 | 진행 중(모집 종료) | - |
+| [진행성 췌장암 환자의 체중 안정성을 높이기 위한 텔로트리스타트 에틸의 2상 임상시험](../trials/NCT03910387.md) | 2상 | 완료 | - |
 | [전이성 췌장암 성인 환자를 대상으로 한 졸베툭시맙(zolbetuximab) 연구](../trials/NCT03816163.md) | 2상 | 완료 | 10 |
 | [수술 전 젬시타빈,  nab-paclitaxel 및 방사선 치료를 병용하는 수술 가능 췌장암 2상 임상시험](../trials/NCT03492671.md) | 2상 | 모집 중 | - |
 | [전이성 췌장암 환자를 위한 1차 치료 임상시험](../trials/NCT03487016.md) | 2상 | 완료 | - |
@@ -148,21 +148,34 @@ search:
 ## 타임라인 (56)
 
 <a id="pmid-43254516"></a>
-#### [Heterogeneity in Observed Survival Associations With Gemcitabine Plus Nab-paclitaxel Versus Gemcitabine in Older Patients With Advanced Pancreatic Cancer](https://pubmed.ncbi.nlm.nih.gov/43254516/)
-`논문` `관찰연구` `신약·치료제` `치료 전반` · 2027-01-01 · PubMed · Anticancer Res · 중요도 0.69
+#### [고령 진행성 췌장암 환자에서 젬시타빈+nab-파클리탁셀과 젬시타빈 단독 요법의 생존 연관성 분석](https://pubmed.ncbi.nlm.nih.gov/43254516/)
+<small>Heterogeneity in Observed Survival Associations With Gemcitabine Plus Nab-paclitaxel Versus Gemcitabine in Older Patients With Advanced Pancreatic Cancer</small>
 
-BACKGROUND/AIM: The association between chemotherapy regimen and survival may differ among older patients with advanced pancreatic cancer (APC). We explored variation in observed survival associations for gemcitabine plus nab-paclitaxel (GnP) versus gemcitabine monotherapy (GEM) according to age, performance status (PS), and Geriatric 8 (G8) score.
+`논문` `관찰연구` `치료 전반` `신약·치료제` · 2027-01-01 · PubMed · Anticancer Res · 중요도 0.69
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43254516/) · [DOI](https://doi.org/10.21873/anticanres.18554) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43254516)</small>
+75세 이상의 고령 진행성 췌장암 환자 122명을 대상으로 1차 항암치료로 젬시타빈+nab-파클리탁셀(GnP) 병용요법과 젬시타빈(GEM) 단독요법의 경과를 후향적으로 분석했습니다. 전체 환자의 중앙 전체 생존기간(OS)은 GnP군 11.4개월, GEM군 9.1개월로 나타났습니다. GnP군은 반응률이 더 높았으나 부작용으로 인한 치료 중단 빈도 또한 더 높았습니다. 특히 80세 이상이면서 전신수행능력이 양호한 환자에서는 노인 평가 도구인 G8 점수에 따라 치료별 생존 연관성에 차이가 관찰되었습니다.
+
+- 중앙 전체 생존기간(OS)은 GnP군 11.4개월, GEM군 9.1개월이었습니다(위험비 0.80; 95% 신뢰구간 0.56-1.16).
+- 객관적 반응률(ORR)은 GnP군이 37%로 GEM군(6%)보다 유의하게 높았습니다(p<0.001).
+- 부작용으로 인한 치료 중단율은 GnP군 32%, GEM군 15%로 병용요법에서 더 높았습니다(p=0.033).
+- 80세 이상이면서 전신수행상태(PS)가 0-1인 환자군에서 G8 점수와 치료법 간의 유의미한 상호작용이 관찰되었습니다(p=0.005).
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43254516/) · [DOI](https://doi.org/10.21873/anticanres.18554) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43254516)</small>
 
 ---
 <a id="pmid-43254732"></a>
-#### [Pathologic Predictors of Survival in Pancreatic Ductal Adenocarcinoma After Neoadjuvant Chemotherapy and Upfront Surgery](https://pubmed.ncbi.nlm.nih.gov/43254732/)
-`논문` `관찰연구` `치료 전반` `수술` · 2026-12-29 · PubMed · J Surg Oncol · 중요도 0.75
+#### [선행항암화학요법 후 및 즉각 수술 후 췌관선암의 생존을 예측하는 병리학적 요인](https://pubmed.ncbi.nlm.nih.gov/43254732/)
+<small>Pathologic Predictors of Survival in Pancreatic Ductal Adenocarcinoma After Neoadjuvant Chemotherapy and Upfront Surgery</small>
 
-INTRODUCTION: Neoadjuvant chemotherapy (NAC) has been utilized to improve outcomes of patients with pancreatic ductal adenocarcinoma. It is unknown whether having favorable pathologic characteristics after NAC is equivalent to having them present at the time of upfront surgery (US).
+`논문` `관찰연구` `수술` `치료 전반` · 2026-12-29 · PubMed · J Surg Oncol · 중요도 0.75
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43254732/) · [DOI](https://doi.org/10.1002/jso.70505) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43254732)</small>
+2010년부터 2022년 사이 췌관선암으로 췌장 절제술을 받은 환자 781명을 대상으로 선행항암화학요법(NAC)과 즉각 수술(US) 후 병리학적 특성과 생존 결과를 비교 분석한 연구입니다. NAC를 받은 439명의 환자는 대부분 FOLFIRINOX(폴피리녹스) 또는 젬시타빈/납-파클리탁셀을 2개월 이상 투여받았습니다. NAC를 받은 환자들은 진단 시 더 진행된 상태였으나 최종 수술 병리에서는 더 양호한 병기를 보였습니다. 동일한 병리학적 조건에서 NAC군은 즉각 수술군과 비교하여 동등하거나 더 우수한 생존 결과를 나타냈습니다.
+
+- 절제술 환자 781명 중 439명(56.2%)이 2개월 이상의 선행항암 치료를 받았으며, 95.1%가 FOLFIRINOX 또는 젬시타빈/납-파클리탁셀을 투여받았습니다.
+- 선행항암을 받은 환자들은 임상적으로 더 진행된 종양이었음에도 최종 병리 검사에서 더 양호한 병기를 기록했습니다.
+- 병리학적 림프절 병기 및 절제연 상태는 선행항암군과 즉각 수술군 모두에서 전체 생존기간(OS)을 예측하는 유의미한 인자였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43254732/) · [DOI](https://doi.org/10.1002/jso.70505) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43254732)</small>
 
 ---
 <a id="doi-10.21203-rs.3.rs-12000233-v1"></a>

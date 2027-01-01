@@ -1,0 +1,63 @@
+{
+ "abstract": "PURPOSE: To evaluate outcomes and prognostic factors of definitive hypofractionated proton beam therapy (PBT) in older patients (aged ≥70 years) with locally advanced pancreatic cancer (LAPC) who were medically ineligible for induction or maintenance systemic chemotherapy.\nMATERIALS AND METHODS: This retrospective study included 36 patients with unresectable or medically inoperable pancreatic adenocarcinoma treated with PBT of 45-50 Gy [relative biological effectiveness (RBE)] in 10 fractions between 2013 and 2024. Overall survival (OS), progression-free survival (PFS), and local failure were analyzed using Cox and Fine-Gray regression. The association between pretreatment carbohydrate antigen 19-9 (CA19-9) and early distant metastasis within 3 months after PBT was evaluated via logistic regression and receiver operating characteristic analysis.\nRESULTS: After a median follow-up of 9.4 months (95% confidence interval, 6.7-12.4), median OS and PFS were 9.3 and 6.0 months, respectively. Treatment with 50 Gy(RBE) was associated with a lower cumulative incidence of local failure (p = 0.030) and was independently associated with longer PFS (hazard ratio for 45 Gy[RBE], 4.44; 95% confidence interval, 1.72-11.42; p = 0.002). Among 24 patients with progression, 21 (87.5%) developed distant metastasis. Pretreatment CA19-9 predicted early distant metastasis (area under the curve, 0.84), and patients with early distant metastasis had shorter OS (4.5 vs. 9.9 months; p < 0.001). No grade 4 or 5 treatment-related toxicities were observed.\nCONCLUSIONS: Definitive hypofractionated PBT may offer meaningful locoregional benefit for older patients with LAPC ineligible for systemic chemotherapy. Dose escalation to 50 Gy(RBE) was associated with better local control and longer PFS, whereas survival remained limited by early distant metastasis. Pretreatment CA19-9 may help identify patients at high risk of early distant metastasis.",
+ "authors": [
+  "Chung JH",
+  "Kim TH",
+  "Chun JW",
+  "Woo SM",
+  "Lee SU",
+  "Suh YG",
+  "Moon SH",
+  "Kim SS"
+ ],
+ "categories": [
+  "treatment",
+  "trial"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2027-01-01",
+ "history": [
+  {
+   "date": "2027-01-01",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43260016",
+ "importance": 0.66,
+ "key_points_ko": [
+  "전체 환자의 중앙 전체 생존기간(OS)은 9.3개월, 무진행 생존기간(PFS)은 6.0개월이었습니다.",
+  "50 Gy(RBE) 조사군은 45 Gy(RBE)군 대비 무진행 생존기간이 유의하게 연장되었고 국소 제어율이 높았습니다(위험비 4.44, p=0.002).",
+  "치료 후 질병이 진행된 24명 중 21명(87.5%)에서 원격 전이가 발생했으며, 치료 전 CA19-9 수치가 조기 원격 전이 예측과 관련이 있었습니다.",
+  "치료와 관련된 4등급 또는 5등급의 중증 독성은 관찰되지 않았습니다."
+ ],
+ "last_updated": "2027-01-01",
+ "links": {
+  "doi": "10.3389/fonc.2026.2005576",
+  "nct": [],
+  "pmcid": "PMC13919892",
+  "pmid": "43260016"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-16",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Front Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43260016/"
+ },
+ "summary_ko": "전신 항암화학요법(항암치료)을 받기 어려운 70세 이상 고령의 국소 진행성 췌관선암 환자 36명을 대상으로 저분할 양성자치료(PBT)의 치료 성적을 분석한 후향적 연구입니다. 양성자치료를 총 10회에 걸쳐 45~50 Gy(RBE) 용량으로 시행했을 때 중앙 전체 생존기간(OS)은 9.3개월, 무진행 생존기간(PFS)은 6.0개월이었습니다. 50 Gy(RBE)를 투여받은 환자군이 국소 재발률이 유의하게 낮고 무진행 생존기간이 더 길었습니다. 4등급 이상의 심각한 치료 관련 부작용은 관찰되지 않았으나, 진행을 보인 환자의 87.5%에서 원격 전이가 나타났습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Definitive hypofractionated proton beam therapy in older patients with locally advanced pancreatic cancer ineligible for systemic chemotherapy",
+ "title_ko": "전신 항암화학요법이 불가능한 고령의 국소 진행성 췌장암 환자에서 완치 목적의 저분할 양성자치료",
+ "trial": null,
+ "type": "paper"
+}

@@ -23,7 +23,7 @@ search:
 
 | 시험 | 단계 | 상태 | 국내 |
 |---|---|---|---|
-| [정위체부방사선치료(SBRT)를 통한 효과적인 RAS 억제 유지](../trials/NCT08018530.md) | 1상/2상 | 모집 예정 | - |
+| [전이성 췌장암 환자에서 다락소나십과 체부 정위 방사선 치료 병용요법의 안전성을 평가하는 1/2상 임상시험](../trials/NCT08018530.md) | 1상/2상 | 모집 예정 | - |
 | [췌장암 환자를 위한 종양 연관 항원 특이적 세포독성 T 림프구(TACTOPS 2.0) 임상시험](../trials/NCT08014110.md) | 1상 | 모집 예정 | - |
 | [수술 가능한 췌관선암 환자를 대상으로 한 다락소나십(daraxonrasib)의 1상 임상시험](../trials/NCT07898813.md) | 1상 | 모집 중 | - |
 | [췌장암 환자에서 daraxonrasib(다락소나십) 유발 피부 독성에 대한 ivermectin(이베르멕틴) 병용 표준 예방…](../trials/NCT07895498.md) | 2상 | 모집 중 | - |
@@ -37,8 +37,24 @@ search:
 | [이전 치료 경험이 있는 전이성 췌장관선암 환자를 대상으로 한 daraxonrasib(다락소나십, RMC-6236)의 3상 임…](../trials/NCT06625320.md) | 3상 | 진행 중(모집 종료) | - |
 | [특정 RAS 변이가 있는 진행성 고형암 환자를 대상으로 한 RMC-6236 연구](../trials/NCT05379985.md) | 1상/2상 | 모집 중 | - |
 
-## 타임라인 (23)
+## 타임라인 (24)
 
+<a id="doi-10.20944-preprints202612.3270.v1"></a>
+#### [췌관선암종: 역학, 진단, 치료 및 병기별 생존율](https://europepmc.org/article/PPR/PPR1404851)
+<small>Pancreatic Ductal Adenocarcinoma: Epidemiology, Diagnosis, Treatment, and Stage-Specific Survival</small>
+
+`프리프린트` `종설` `치료 전반` `수술` `신약·치료제` `진단·조기발견` · 2026-12-29 · Europe PMC (preprint) · Preprints.org · 중요도 0.57
+
+췌관선암종 환자의 위험도 평가부터 증상 검사, 치료, 재발 및 지지요법까지의 과정을 종합적으로 정리한 종설(narrative review)입니다. 임상시험, 관찰 코호트, 등록자료 및 가이드라인을 분석하여 질환 상태와 치료 시점에 따른 중앙 전체 생존기간(mOS) 기준을 정리했습니다. 즉각적인 수술 코호트, 수술 후 보조요법, 경계성 절제 가능 및 국소 진행성 병기, 그리고 전이성 병기에서의 주요 생존 수치를 비교했습니다. 환자 상담 시에는 환자의 병기, 치료 이력, 전신 상태 및 현재 치료 시점에 부합하는 수치를 참조하도록 권고했습니다.
+
+- 수술 후 PRODIGE 24 임상시험에 등록된 환자의 중앙 전체 생존기간은 수정된 FOLFIRINOX(mFOLFIRINOX)군 53.5개월, gemcitabine(젬시타빈)군 35.5개월이었습니다.
+- 선행 수술을 받은 영국 코호트 411명의 수술 후 중앙 전체 생존기간은 21개월이었습니다.
+- 조직 진단 시점부터 (수정된) FOLFIRINOX 치료를 받은 환자의 중앙 전체 생존기간은 경계성 절제 가능 질환 23.2개월, 국소 진행성 질환 18.7개월이었습니다.
+- 이전 치료를 받은 전이성 췌장암 대상의 RASolute 302 연구에서 중앙 전체 생존기간은 daraxonrasib(다락소나십)군 13.2개월, 연구자 선택 항암치료군 6.7개월이었습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1404851) · [DOI](https://doi.org/10.20944/preprints202612.3270.v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.20944/preprints202612.3270.v1)</small>
+
+---
 <a id="pmid-43248269"></a>
 #### [췌장관선암에서의 정밀 표적 치료: 종양 의존성과 표적 접근성 및 약물 노출의 조화](https://pubmed.ncbi.nlm.nih.gov/43248269/)
 <small>Precision targeting in pancreatic ductal adenocarcinoma: matching tumor dependency with target accessibility and drug exposure</small>

@@ -16,12 +16,95 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 798건 · 최근 30일 256건
+전체 805건 · 최근 30일 253건
 
-월별 보기: [2026-12](basic/2026-12.md) · [2026-11](basic/2026-11.md) · [2026-10](basic/2026-10.md)
+월별 보기: [2027-01](basic/2027-01.md) · [2026-12](basic/2026-12.md) · [2026-11](basic/2026-11.md) · [2026-10](basic/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43261331"></a>
+#### [Probable Very Late Recurrence of Ovarian Serous Carcinoma After 23-Years Presenting as a Hemorrhagic Gastric Mass with Pancreatic Involvement Mimicking a Gastrointestinal Stromal Tumor: A Case Report](https://pubmed.ncbi.nlm.nih.gov/43261331/)
+`논문` `증례` `기초연구` · 2026-12-26 · PubMed · Int Med Case Rep J · 중요도 0.61
+
+Very late recurrence of epithelial ovarian carcinoma is exceptionally uncommon, and involvement of the stomach and pancreas may create substantial diagnostic challenges by mimicking primary gastrointestinal or pancreatic neoplasms. We report a 44-year-old woman who presented with hematemesis and hemodynamic instability approximately 23 years after bilateral oophorectomy and omentectomy for ovarian serous carcinoma with omental involvement.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43261331/) · [DOI](https://doi.org/10.2147/IMCRJ.S651575) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13926214/) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43261331)</small>
+
+---
+<a id="pmid-43262595"></a>
+#### [과분극 13C-피루브산 자기공명분광법을 통해 확인한 산성 환경 적응 췌장암의 생체 내 대사 활성 증가](https://pubmed.ncbi.nlm.nih.gov/43262595/)
+<small>Hyperpolarized 1 3C-Pyruvate Reveals Enhanced Metabolic Activity in Acid-Adapted Pancreatic Tumors in Vivo</small>
+
+`논문` `전임상` `기초연구` · 2026-12-31 · PubMed · Adv Sci (Weinh) · 중요도 0.57
+
+산성 종양 미세환경이 췌장암 대사에 미치는 영향을 평가하기 위해 과분극 13C 자기공명분광법(MRS)을 활용한 전임상 연구가 진행되었습니다. 연구진은 췌장암 세포를 장기간 산성 환경(pH 6.7)에 적응시킨 후 생리적 산도(pH 7.4)에 다시 노출시켜 전이나 혈관 재형성 상태를 모사했습니다. 실험 결과, 산성에 적응했던 췌장암 세포는 생리적 산도에 다시 노출되었을 때 해당 작용과 미토콘드리아 호흡 능력이 대조군보다 크게 증가했습니다. 마우스 동물 모델에서도 산성 적응 종양이 피루브산에서 젖산 및 알라닌으로의 전환율이 높아져 생체 내 대사 활성이 현저히 증가함을 확인했습니다.
+
+- 산성 환경(pH 6.7)에 적응된 췌장암 세포는 생리적 정상 산도(pH 7.4)로 복귀 시 해당능과 미토콘드리아 호흡이 대조군 수준 이상으로 현저히 증가했습니다.
+- 마우스 체내 실험에서 과분극 13C-MRS 분석 결과, 산성 적응 유래 췌장암 조직에서 피루브산이 젖산 및 알라닌으로 전환되는 대사 교환 흐름이 크게 증가했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43262595/) · [DOI](https://doi.org/10.1002/advs.79222) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43262595)</small>
+
+---
+<a id="doi-10.64898-2026.12.23.775276"></a>
+#### [N-아세틸시스테인 보충은 췌장암 마우스 모델에서 장 건강을 개선하지만 골격근 소모는 완화하지 못함](https://europepmc.org/article/PPR/PPR1406199)
+<small>N-Acetyl-Cysteine supplementation improves intestinal health but fails to ameliorate skeletal muscle wasting in a murine model of PDAC</small>
+
+`프리프린트` `전임상` `지지요법·삶의질` `기초연구` `진단·조기발견` `치료 전반` · 2026-12-29 · Europe PMC (preprint) · bioRxiv · 중요도 0.56
+
+췌장관선암종(PDAC) 관련 골격근 소모(SMW) 마우스 모델을 대상으로 항산화제인 N-Acetyl-Cysteine(NAC, N-아세틸시스테인)의 효과를 평가한 전임상 연구입니다. 종양 보유 마우스에서는 글루타치온(GSH) 감소와 함께 대장 길이 단축 및 분변 수분 증가 등 장 건강 손상이 관찰되었습니다. NAC를 투여했을 때 장 조직 형태와 대장 길이 등이 회복되어 장 건강이 개선되었습니다. 하지만 장 건강의 개선에도 불구하고 골격근 소모 완화나 전체 생존기간(OS) 향상으로 이어지지는 않았습니다.
+
+- 췌장암 모델 마우스의 장 조직에서 항산화제인 글루타치온(GSH) 수치와 관련 유전자 발현이 유의하게 감소했습니다.
+- N-Acetyl-Cysteine(NAC) 보충은 장 형태를 회복시키고 대장 길이 및 대변 수분 상태를 정상화하여 장 건강을 개선했습니다.
+- 장 건강 개선에도 불구하고 NAC 투여에 따른 골격근 소모 완화나 전체 생존율 향상은 관찰되지 않았습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1406199) · [DOI](https://doi.org/10.64898/2026.12.23.775276) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.23.775276)</small>
+
+---
+<a id="doi-10.64898-2026.12.24.776637"></a>
+#### [췌관선암종에서 기저형(Basal-like) 전사체 표현형과 연관된 KRAS 대립유전자 불균형 패턴](https://europepmc.org/article/PPR/PPR1406570)
+<small>KRAS allelic imbalance defines recurrent allelic-ratio patterns associated with basal-like transcriptional phenotypes in pancreatic ductal adenocarcinoma</small>
+
+`프리프린트` `전임상` `기초연구` `신약·치료제` `치료 전반` · 2026-12-30 · Europe PMC (preprint) · bioRxiv · 중요도 0.52
+
+본 연구는 환자 유래 이종이식(PDX) 118개 및 오가노이드(PDO) 135개 모델을 활용하여 췌관선암(PDAC) 내 변이 KRAS 대립유전자 불균형(AI)을 분석했습니다. 분석 결과 KRAS 대립유전자 비율은 4가지 반복되는 패턴을 보였으며, 이는 PDX와 PDO 간에 85% 이상(61개 쌍 중 52개) 일치하여 안정적으로 유지되었습니다. 또한 높은 KRAS AI는 분화도가 낮은 상태 및 예후가 불량한 기저형(Basal-like) 종양 표현형과 유의하게 연관되어 있었습니다. 전이성 환자 유래 PDX 코호트 탐색 분석에서 높은 KRAS AI는 균형에 가까운 군 대비 유의하게 짧은 전체 생존기간(OS)과 연관을 보였습니다.
+
+- 118개 PDX 및 135개 PDO 모델을 분석하여 4가지 반복적인 KRAS 대립유전자 비율 패턴을 확인했습니다.
+- 높은 KRAS 대립유전자 불균형(AI)은 여러 분류 체계 전반에서 고전형(classical)보다 예후가 나쁜 기저형(basal-like) 종양과 유의미하게 연관되었습니다.
+- 전이성 PDX 코호트 탐색적 분석 결과 높은 KRAS AI군은 대립유전자가 균형을 이룬 군에 비해 전체 생존기간이 유의하게 짧았습니다(위험비 2.82, 95% 신뢰구간 1.05-7.58, p = 0.040).
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1406570) · [DOI](https://doi.org/10.64898/2026.12.24.776637) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.24.776637)</small>
+
+---
+<a id="doi-10.64898-2026.12.18.775249"></a>
+#### [후성유전학적 역동성이 췌장암 관련 섬유아세포의 전이와 활성화를 조절한다](https://europepmc.org/article/PPR/PPR1405545)
+<small>Epigenetic dynamics regulate the transition and activation of pancreatic cancer-associated fibroblasts</small>
+
+`프리프린트` `전임상` `기초연구` `치료 전반` · 2026-12-30 · Europe PMC (preprint) · bioRxiv · 중요도 0.52
+
+암 관련 섬유아세포(CAF)는 췌관선암(PDAC)의 섬유화 반응을 촉진하여 치료 반응을 떨어뜨리는 주요 요인입니다. 본 연구는 단일세포 다중오믹스(single-cell multiomics) 분석을 통해 염증성 섬유아세포에서 근섬유아세포로 전환(IMT)되는 과정에 후성유전학적 조절이 중요함을 밝혔습니다. 특히 전사인자 RUNX1/2가 TGFβ 기반의 후기 근섬유아세포 발생을 주도하는 핵심 조절자임을 확인했습니다. 전임상 모델에서 RUNX1/2를 억제한 결과 종양 기질의 섬유화가 완화되고 세포독성 T세포의 침윤이 늘어나며 췌장암 진행이 억제되었습니다.
+
+- 단일세포 다중오믹스 분석을 통해 암 관련 섬유아세포(CAF) 활성화의 핵심 전사인자로 RUNX1/2를 규명했습니다.
+- RUNX1/2를 억제했을 때 췌장암 기질의 섬유화가 감소하고 세포독성 T세포의 종양 침윤이 증가했습니다.
+- RUNX1/2 억제를 통해 췌관선암(PDAC)의 종양 진행을 억제할 수 있음을 전임상 모델에서 확인했습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1405545) · [DOI](https://doi.org/10.64898/2026.12.18.775249) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.18.775249)</small>
+
+---
+<a id="doi-10.64898-2026.12.28.777185"></a>
+#### [췌장암에서 간질-면역 상호작용 및 면역치료 반응의 정량적 시스템 약리학 모델링](https://europepmc.org/article/PPR/PPR1405388)
+<small>Quantitative systems pharmacology modeling of stromal--immune interactions and immunotherapy response in pancreatic cancer</small>
+
+`프리프린트` `전임상` `기초연구` · 2026-12-30 · Europe PMC (preprint) · bioRxiv · 중요도 0.52
+
+췌관선암(PDAC)의 복잡한 면역 및 기질 이질성과 제한적인 면역치료 효과를 규명하기 위해 정량적 시스템 약리학(QSP) 컴퓨터 모델을 개발했습니다. 연구진은 93개의 임상 통계를 활용하여 가상 환자 집단을 구축하고, 기질 및 골수성 면역세포 조절이 cyclophosphamide(사이클로포스파미드)에 GVAX 백신을 병용하는 치료에 미치는 영향을 시뮬레이션했습니다. 분석 결과 콜라겐 생성을 감소시키면 백신의 치료 이득이 증가하는 것으로 나타났습니다. 또한 M1 대식세포로의 전환은 암 부담을 줄였으나 GVAX 병용에 따른 추가 이득에는 큰 영향을 미치지 않았습니다.
+
+- 93개의 임상 통계 데이터를 바탕으로 가상 환자군을 보정했으며, 84개 수치가 90% 사후 예측 구간에 포함되었습니다.
+- 시뮬레이션에서 콜라겐 생성을 억제했을 때 GVAX 백신의 예상 치료 효과가 유의하게 증가했습니다.
+- 대식세포를 M1 방향으로 전환시키면 종양 부담은 줄었으나 GVAX 백신 추가에 따른 상대적 이점은 거의 변하지 않았습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1405388) · [DOI](https://doi.org/10.64898/2026.12.28.777185) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.28.777185)</small>
+
+---
 <a id="nct-nct07906691"></a>
 #### [건강한 참가자를 대상으로 정맥 투여된 HRS-4642의 약동학에 미치는 Itraconazole의 영향을 평가하기 위한 연구](https://clinicaltrials.gov/study/NCT07906691)
 <small>A Study to Assess the Effect of Itraconazole on the Pharmacokinetics of HRS-4642 Following Intravenous Infusion in Healthy Participants</small>
@@ -82,6 +165,21 @@ search:
 - 세포가 제거된 기질 플랫폼 상에서 BxPC-3 췌장암 세포주가 11일 동안 지속적으로 성장했습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43255412/) · [DOI](https://doi.org/10.21203/rs.3.rs-11950111/v1) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13916822/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43255412)</small>
+
+---
+<a id="pmid-43254457"></a>
+#### [췌장암 진단 및 영상 유도 수술 절제를 위한 황화수소와 점도 이중 영상화 비오틴 표적 근적외선 형광 탐침](https://pubmed.ncbi.nlm.nih.gov/43254457/)
+<small>Biotin-targeted NIR fluorescent probe for dual imaging of H2S and viscosity in pancreatic tumor detection and image-guided resection</small>
+
+`논문` `전임상` `진단·조기발견` `수술` `기초연구` · 2026-12-11 · PubMed · Anal Chim Acta · 중요도 0.57
+
+췌장암 세포의 특성인 높은 황화수소(H2S) 농도와 점도를 동시에 감지하는 비오틴(biotin) 표적 근적외선(NIR) 형광 탐침 BHV-N3가 개발되었습니다. 이 탐침은 H2S와 높은 점도 조건에 동시에 노출될 때 690nm 파장에서 강한 형광 신호를 방출하도록 설계되었습니다. 세포 및 동물 실험을 통해 비오틴 수용체를 통해 췌장암 세포에 선택적으로 축적되며 정밀 진단 및 형광 유도 수술 절제가 가능함을 확인했습니다. 이 연구 결과는 췌장암의 정확한 시각화와 완전한 수술 절제를 위한 새로운 전략을 제시합니다.
+
+- H2S 반응성 아지드(azido) 기와 점도 민감성 구조를 결합한 비오틴 표적 형광 탐침 BHV-N3를 개발했습니다.
+- H2S 존재 및 고점도 환경이 동시에 갖춰지면 690nm 파장에서 형광이 크게 증폭되는 특성을 보입니다.
+- 세포 및 동물 모델 실험(in vitro 및 in vivo)에서 췌장암 조직에 선택적으로 축적되어 정확한 진단과 형광 유도 수술 절제를 지원했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43254457/) · [DOI](https://doi.org/10.1016/j.aca.2026.346674) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43254457)</small>
 
 ---
 <a id="pmid-43251713"></a>
@@ -2183,110 +2281,5 @@ Molecules 저널은 XYL-1과 olaparib(올라파립)의 췌장암 성장 억제 �
 - 암세포의 TLR4 신호전달을 억제하면 HMGB1에 의한 자가포식이 차단되고 FIRINOX 치료 감수성이 향상되었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43167816/) · [DOI](https://doi.org/10.1186/s13046-026-03882-5) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13857105/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43167816)</small>
-
----
-<a id="pmid-43172738"></a>
-#### [고속 대량 면역 선택을 통해 밝혀낸 TCR-T 세포 공격에서 살아남는 KRAS 변이 췌장암의 어그레파지 연관 증식 상태](https://pubmed.ncbi.nlm.nih.gov/43172738/)
-<small>High-throughput immune selection uncovers an aggrephagy-associated proliferative state in KRAS-mutant PDAC that survives TCR-T cell pressure</small>
-
-`논문` `전임상` `신약·치료제` `기초연구` · 2026-12-10 · PubMed · J Immunother Cancer · 중요도 0.64
-
-본 연구는 KRAS G12V 변이 췌장관선암(PDAC) 3차원 스페로이드 모델을 활용하여 KRAS 표적 T세포 수용체(TCR)-T 세포 치료 공격에서 살아남는 암세포의 내성 기전을 분석했습니다. 연구진은 33,000개 이상의 미세 공동을 추적하는 대규모 스크리닝 플랫폼을 구축해 순차적 T세포 공격 후 생존한 종양 세포를 분석했습니다. 그 결과, T세포 공격을 반복적으로 견뎌낸 세포들은 TUBA1B 및 어그레파지(aggrephagy, 응집 단백질 자가포식) 관련 단백질 항상성 프로그램과 E2F 증식 유전자 발현이 풍부해지는 상태로 전환되었습니다. 특히 이러한 내성 세포들은 파클리탁셀(Paclitaxel) 처리에 대해 모세포보다 더 강한 증식 억제 반응을 보였습니다.
-
-- 1차 T세포 공격 후 약 17%의 종양 세포가 생존했고, 2차 재공격 후에는 6.6%만이 생존했습니다.
-- 살아남은 내성 세포는 TUBA1B, VIM, HSP90AA1 등 어그레파지(aggrephagy) 및 단백질 항상성 유지 유전자를 높게 발현하는 증식성 군집을 형성했습니다.
-- TCR-T 치료 후 생존한 내성 췌장암 세포는 파클리탁셀(Paclitaxel) 약제 투여 시 대조군 암세포보다 더 큰 세포 증식 억제 효과를 나타냈습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43172738/) · [DOI](https://doi.org/10.1136/jitc-2026-016066) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43172738)</small>
-
----
-<a id="doi-10.20944-preprints202612.1181.v1"></a>
-#### [췌장암과 칼슘 신호 전달: 기본적 고찰](https://europepmc.org/article/PPR/PPR1390429)
-<small>Pancreatic Cancer and Calcium Signaling: Fundamental Considerations</small>
-
-`프리프린트` `종설` `기초연구` · 2026-12-10 · Europe PMC (preprint) · Preprints.org · 중요도 0.63
-
-최근 후향적 임상 연구에서 항암화학요법과 함께 고혈압 치료제인 전압 개폐 칼슘 통로(VGCC) 차단제를 복용한 췌장암 환자가 항암화학요법만 받은 환자보다 유의미하게 오래 생존한 것으로 나타났습니다. 정상 췌장 외분비 세포에는 전압 개폐 칼슘 통로가 없지만 췌장암 세포에는 존재하며, 이는 세포 밖 칼슘 유입을 통해 세포 내 칼슘 농도를 전반적으로 상승시킵니다. 또한 췌장암 조직의 신경 분포 증가와 가성 시냅스 형성은 다양한 신경전달물질을 통해 칼슘 신호 생성을 더욱 자극합니다. 연구진은 이러한 과도한 칼슘 신호 생성이 췌장암의 진행을 유도하는 주요 요인이라고 제시했습니다.
-
-- 항암치료에 칼슘 통로 차단제를 병용한 고혈압 동반 췌장암 환자의 생존기간이 유의미하게 더 길었다는 후향적 임상 보고가 있습니다.
-- 정상 췌장 세포와 달리 췌장암 세포에는 전압 개폐 칼슘 통로(VGCC)가 발현되어 과도한 세포 내 칼슘 유입을 유발합니다.
-- 췌장암 조직의 비정상적인 신경 분포와 자극이 칼슘 신호 생성을 촉진하여 암 진행을 유도하는 기전으로 작용합니다.
-
-<small>[원문](https://europepmc.org/article/PPR/PPR1390429) · [DOI](https://doi.org/10.20944/preprints202612.1181.v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.20944/preprints202612.1181.v1)</small>
-
----
-<a id="pmid-43169268"></a>
-#### [암종 전반에 걸친 암 연관 섬유아세포 프로그램: 췌관선암에서의 기능적 축과 양날의 검 역할](https://pubmed.ncbi.nlm.nih.gov/43169268/)
-<small>Cancer-associated fibroblast programs across cancers: Functional axes and double-edged roles in pancreatic ductal adenocarcinoma</small>
-
-`논문` `종설` `기초연구` `치료 전반` · 2026-06-09 · PubMed · Genes Dis · 중요도 0.62
-
-본 종설 연구는 췌관선암(PDAC)을 포함한 고형암에서 암 연관 섬유아세포(CAF)의 복합적인 생물학적 역할을 종합적으로 분석했습니다. CAF는 세포외 기질 리모델링, 면역 조절, 대사 조절, 치료 적응이라는 4가지 핵심 기능 축을 통해 종양 미세환경을 형성합니다. 특정 CAF 프로그램은 종양 억제 작용을 하는 반면 다른 프로그램은 면역 회피와 약물 저항성을 촉진하는 양날의 검 역할을 수행합니다. 이에 따라 무분별한 기질 제거가 아닌, 기질을 선택적으로 조절하고 재설계하는 정밀 치료 전략의 필요성을 강조했습니다.
-
-- 암 연관 섬유아세포(CAF)는 기질 리모델링, 면역 조절, 대사 조절, 치료 적응의 4가지 주요 축으로 종양 미세환경에 영향을 미칩니다.
-- CAF 프로그램은 종양 증식을 억제하는 이로운 역할과 면역 회피 및 약물 저항성을 유발하는 해로운 역할을 모두 가집니다.
-- 무차별적인 기질 제거 치료의 실패 원인을 설명하고, 기질 재설계(리프로그래밍) 기반 표적 치료 전략을 제시했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43169268/) · [DOI](https://doi.org/10.1016/j.gendis.2026.102275) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13852697/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43169268)</small>
-
----
-<a id="pmid-43172613"></a>
-#### [Piezo1의 기질 강도 감지를 통한 IL-1β 신호전달 및 췌장암 면역 회피 유도 기전 연구](https://pubmed.ncbi.nlm.nih.gov/43172613/)
-<small>Piezo1 transduces matrix stiffness to drive fibroblast-mediated immune evasion in pancreatic cancer via IL-1β signaling</small>
-
-`논문` `전임상` `기초연구` `치료 전반` · 2026-12-11 · PubMed · Cancer Lett · 중요도 0.61
-
-본 연구는 기계자극 수용체인 Piezo1이 췌장암의 딱딱한 세포외 기질 강도를 감지하여 면역 억제 환경을 유도하는 기전을 규명했습니다. 높은 기질 강도로 활성화된 Piezo1은 YAP 단백질의 핵 이동을 유발하여 인터루킨-1β(IL-1β) 발현을 촉진했습니다. 분비된 IL-1β는 암 관련 섬유아세포를 변형시켜 CD8+ T세포 고갈을 초래하는 면역 회피 환경을 조성했습니다. 동물 실험 결과, Piezo1 억제제인 GsMTx4와 항-PD-1 항체를 병용 투여했을 때 우수한 항암 효과를 확인했습니다.
-
-- Piezo1의 높은 발현은 딱딱한 기질 형태의 췌장암 및 불량한 예후와 연관성을 보였습니다.
-- Piezo1 활성화는 YAP-TEAD4 복합체를 통해 IL-1β 분비를 촉진하고 섬유아세포 중심의 면역 회피 환경을 형성했습니다.
-- Piezo1 약물 억제제 GsMTx4와 항-PD-1 면역항암제 병용 시 병용 치료 효과가 향상되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43172613/) · [DOI](https://doi.org/10.1016/j.canlet.2026.219036) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43172613)</small>
-
----
-<a id="pmid-43170318"></a>
-#### ['당뇨전단계에서 낮은 혈당 상태가 췌장암 위험과 연관된다' 연구에 대한 코멘트 답변](https://pubmed.ncbi.nlm.nih.gov/43170318/)
-<small>Response to comment on &#x27;Lower glycemic status was associated with pancreatic cancer risk in prediabetes&#x27;</small>
-
-`논문` `기타` `기초연구` `진단·조기발견` `지지요법·삶의질` · 2026-12-11 · PubMed · J Diabetes Investig · 중요도 0.60
-
-본 논문은 당뇨전단계(prediabetes) 환자의 혈당 상태와 췌장암 발병 위험의 연관성을 다룬 기존 논문에 대해 제기된 코멘트에 대한 답변입니다. 연구진은 이전 연구 결과와 관련된 학술적 질의에 대해 논의를 진행했습니다. 구체적인 추가 데이터나 핵심 수치는 초록에 명시되지 않았습니다.
-
-- 당뇨전단계 환자의 혈당 수준과 췌장암 위험 간의 연관성 연구에 대한 독자의 의견에 답변하는 글입니다.
-- 구체적인 임상 수치나 수술·치료 관련 결과는 초록에 명시되지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43170318/) · [DOI](https://doi.org/10.1111/jdi.70520) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13856952/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43170318)</small>
-
----
-<a id="doi-10.64898-2026.12.09.772646"></a>
-#### [BET 및 MNK 억제제 병용을 통한 췌장암 내 Myc 표적화 효과](https://europepmc.org/article/PPR/PPR1391009)
-<small>Effective targeting of Myc in pancreatic cancer with the combination of BET and MNK inhibitors</small>
-
-`프리프린트` `전임상` `기초연구` `신약·치료제` · 2026-12-11 · Europe PMC (preprint) · bioRxiv · 중요도 0.56
-
-본 연구는 췌관선암(PDAC)에서 BET 억제제와 MNK 억제제를 함께 사용하여 Myc 암유전자를 효과적으로 억제하는 기전을 밝힌 전임상 연구입니다. BET 억제제 단독 투여 시 보상 기전으로 인해 Myc 단백질 수준이 유지되는 한계가 있었으나, Mnk2-eIF4E 축을 추가로 억제하면 Myc 번역이 줄어들어 세포사멸(apoptosis)이 유도되었습니다. KPC 마우스 모델 및 pan-RAS 억제제인 daraxonrasib(다락소나십) 내성 췌관선암 모델에서 두 억제제의 병용 투여 효능이 확인되었습니다.
-
-- Mnk2 결핍은 Myc mRNA 번역을 억제하여 BET 억제제에 대한 민감도를 높이고 암세포 사멸을 유도했습니다.
-- BET 억제제와 MNK 억제제의 병용 투여는 KPC 마우스 모델에서 Myc 수준을 낮추고 세포사멸을 유발했습니다.
-- pan-RAS 억제제인 daraxonrasib(다락소나십)에 획득 내성을 보이는 췌관선암 모델에서도 병용 치료의 효과가 입증되었습니다.
-
-<small>[원문](https://europepmc.org/article/PPR/PPR1391009) · [DOI](https://doi.org/10.64898/2026.12.09.772646) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.09.772646)</small>
-
----
-<a id="pmid-43167316"></a>
-#### [다중오믹스와 이종 그래프 학습을 통한 췌장관선암의 골수계 세포 주도 생태계 분석](https://pubmed.ncbi.nlm.nih.gov/43167316/)
-<small>Dissecting the myeloid cell-driven ecosystems through multi-omics and heterogeneous graph learning in pancreatic ductal adenocarcinoma</small>
-
-`논문` `기타` `기초연구` `치료 전반` · 2026-09-01 · PubMed · NPJ Precis Oncol · 중요도 0.56
-
-이 연구는 췌장관선암(PDAC) 미세환경 내 골수계 세포의 이질성을 분석하기 위해 환자 맞춤형 종양 및 혈액 샘플에서 유래한 45,705개의 고품질 골수계 세포를 분석했습니다. 연구진은 종양 촉진 특성을 가진 두 가지 하위 집단인 GBP5⁺ 중성구와 THBS1⁺ 단세포를 규명했습니다. 또한, 다중오믹스 프로파일과 골수계 세포 풍부도를 통합한 이종 그래프  трансформа터인 moGT를 개발하여 PDAC를 4가지 분자 아형으로 분류했습니다. 이번 교차 구획 분석은 골수계 세포 구조와 임상적 이질성을 연결하여 정밀 종양학 프레임워크를 제공합니다.
-
-- 환자 맞춤형 종양 및 혈액 샘플에서 45,705개의 고품질 골수계 세포를 분석했습니다.
-- 지속적인 염증 회로를 유지하는 GBP5⁺ 중성구와 Amphiregulin 구동 분화 차단을 통한 면역억제를 조율하는 THBS1⁺ 단세포 등 두 가지 종양 촉진 하위 집단을 발견했습니다.
-- moGT 모델을 통해 PDAC를 골수계 생태계에 따라 4가지 분자 아형으로 분류했습니다.
-- 아형 2는 유리한 '고전적' 표현형에도 불구하고 GBP5⁺ 중성구로 인해 예후가 나쁜 것으로 나타났고, 공격적인 아형 4는 THBS1⁺ 단세포가 주도하며 미세소관 표적 약물에 대한 예측 감수성을 보였습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43167316/) · [DOI](https://doi.org/10.1038/s41698-026-01673-x) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13855934/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43167316)</small>
 
 ---

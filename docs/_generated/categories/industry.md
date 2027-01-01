@@ -16,25 +16,25 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 84건 · 최근 30일 28건
+전체 84건 · 최근 30일 27건
 
-월별 보기: [2026-12](industry/2026-12.md) · [2026-11](industry/2026-11.md) · [2026-10](industry/2026-10.md)
+월별 보기: [2027-01](industry/2027-01.md) · [2026-12](industry/2026-12.md) · [2026-11](industry/2026-11.md) · [2026-10](industry/2026-10.md)
 
 ## 최근 30일
 
 <a id="nct-nct07671937"></a>
-#### [다학제 암 위원회에서 체계적인 환자 보고 평가 통합: INSPIRE 연구](https://clinicaltrials.gov/study/NCT07671937)
+#### [다학제 종양 위원회 내 체계적 환자 보고 평가 통합: INSPIRE 임상연구](https://clinicaltrials.gov/study/NCT07671937)
 <small>INtegrating Systematic PatIent-Reported Evaluations in Multi-Disciplinary Tumor Boards: The INSPIRE Study</small>
 
 `임상시험` `기타` `지지요법·삶의질` `치료 전반` `제약사·규제` · 2026-06-26 · ClinicalTrials.gov · University of Alabama at Birmingham · 중요도 0.65
 
 **NCT07671937** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07671937.md)
 
-이 연구는 다학제 암 위원회(multidisciplinary tumor board, MDTB)에서 전자 환자 보고 성과(ePROs)를 활용하는 INSPIRE 중재의 영향을 평가하기 위한 임상시험입니다. 췌장암, 유방암, 부인과 암 등 다양한 암 환자 2,748명을 대상으로 진행됩니다. 환자는 설문조사를 통해 건강, 신체 기능, 삶의 질 등을 보고하며, 이 정보는 다학제 암 위원회 논의에 활용됩니다.
+본 연구는 다학제 종양 위원회(MDTB) 논의 과정에 전자 환자 보고 결과(ePRO)를 통합하는 INSPIRE 중재의 효과를 평가하기 위한 연구입니다. 췌장암, 유방암, 부인과 암 환자 2,748명을 대상으로 전향적 관찰 코호트 연구 및 무작위 대조 임상시험을 진행합니다. 연구 참여 환자는 초기, 3개월, 6개월 시점에 일상 기능, 노쇠도, 치료 선호도 등에 관한 설문조사를 작성하게 됩니다. 중재군에 배정된 환자의 ePRO 결과는 다학제 종양 위원회 발표 시 의료진에게 제공되어 치료 권고 및 의료 이용 등에 미치는 영향을 검증합니다.
 
-- 목표 인원은 총 2,748명입니다.
-- 췌장암, 유방암, 부인과 암 등 다양한 병기의 환자가 참여합니다.
-- 환자 보고 성과(ePROs)를 다학제 암 위원회 논의에 통합하여 치료 권고사항, 의료 이용 등을 평가합니다.
+- 췌장암, 유방암, 부인과 암(모든 병기 및 재발 포함) 환자 2,748명을 대상으로 시행되는 연구입니다.
+- 전자 환자 보고 결과(ePRO)를 다학제 종양 위원회(MDTB) 논의에 활용하여 치료 권고 및 환자 삶의 질에 미치는 영향을 평가합니다.
+- 참여 환자는 초기, 3개월, 6개월 시점에 건강 상태 및 치료 선호도 관련 설문에 참여합니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07671937) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07671937)</small>
 
@@ -433,20 +433,5 @@ search:
 - 계층적 요약 수신자 작동 특성(HSROC) 곡선 아래 면적(AUC)은 0.951이었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43113975/) · [DOI](https://doi.org/10.1007/s10278-026-02541-7) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43113975)</small>
-
----
-<a id="pmid-43106688"></a>
-#### [췌장암 환자에서 진단 전 고강도 신체활동과 생존율의 연관성: 대사적 예후 지표를 포함한 전국 규모 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43106688/)
-<small>Association of Pre-Diagnosis Vigorous-Intensity Physical Activity With Survival in Pancreatic Cancer: A Nationwide Cohort Study With Metabolic Prognostic Markers</small>
-
-`논문` `관찰연구` `지지요법·삶의질` `치료 전반` `진단·조기발견` `제약사·규제` · 2026-12-01 · PubMed · Cancer Rep (Hoboken) · 중요도 0.77
-
-이 연구는 국민건강보험공단 데이터베이스를 이용하여 췌관선암(PDAC) 환자 2,820명을 대상으로 진단 전 신체활동 강도와 모든 원인에 의한 사망률 간의 연관성을 조사했습니다. 분석 결과, 진단 전 고강도 신체활동은 사망 위험 감소와 연관성이 있었으나, 관찰 연구의 한계로 인해 인과관계로 해석할 수는 없습니다. 대사 지표와 동반 질환 관련 지표들도 추가적인 예후 정보를 제공했습니다.
-
-- 총 2,820명의 췌관선암(PDAC) 환자가 포함된 코호트에서 4.5년의 중간 추적 관찰 기간 동안 1,230건의 사망이 발생했습니다.
-- 다변량 보정 후 고강도 신체활동은 모든 원인에 의한 사망 위험 감소와 연관되었습니다(위험비[HR] 0.64, 95% 신뢰구간 0.56-0.73).
-- 중등도 신체활동은 통계적으로 유의하지 않았습니다(위험비[HR] 0.85, 95% 신뢰구간 0.71-1.03).
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43106688/) · [DOI](https://doi.org/10.1002/cnr2.70777) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13816339/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43106688)</small>
 
 ---

@@ -1,0 +1,63 @@
+{
+ "abstract": "Mutant KRAS dosage has been associated with disease progression and survival in pancreatic ductal adenocarcinoma (PDAC), but its distribution across patient-derived models remains poorly characterized. We quantified KRAS allelic imbalance (AI) using droplet digital PCR in a large panel of patient-derived models, including 118 patient-derived xenografts (PDX) and 135 patient-derived organoids (PDO), and integrated these measurements with transcriptomic and clinical data. Gaussian mixture modeling identified four recurrent modes of KRAS allelic ratios. These allelic-ratio classes were concordant in 52 of 61 matched PDX/PDO pairs, supporting relative stability during sequential model derivation. In 108 transcriptionally characterized PDX, higher KRAS AI was associated with less differentiated transcriptional states. Basal-like tumors displayed significantly higher KRAS AI than classical tumors across multiple published classification systems. KRAS AI also inversely correlated with PAMG differentiation scores. In metastatic disease, exploratory analyses associated high versus near-balanced KRAS AI with shorter overall survival in the PDX cohort (HR = 2.82, 95% CI 1.05-7.58, p = 0.040). KRAS allelic imbalance identifies recurrent allelic-ratio patterns associated with basal-like transcriptional phenotypes in PDAC. These findings support the evaluation of KRAS AI as a quantitative stratification variable in clinical and translational studies, while its prognostic and therapeutic relevance requires further validation.",
+ "authors": [
+  "Chauvin A",
+  "Chanez B",
+  "Silvy F",
+  "Roques J",
+  "Moubri L",
+  "Moussard P",
+  "Gayet O",
+  "Adelaide J"
+ ],
+ "categories": [
+  "basic",
+  "drug",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2027-01-01",
+ "history": [
+  {
+   "date": "2027-01-01",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.64898/2026.12.24.776637",
+ "importance": 0.52,
+ "key_points_ko": [
+  "118개 PDX 및 135개 PDO 모델을 분석하여 4가지 반복적인 KRAS 대립유전자 비율 패턴을 확인했습니다.",
+  "높은 KRAS 대립유전자 불균형(AI)은 여러 분류 체계 전반에서 고전형(classical)보다 예후가 나쁜 기저형(basal-like) 종양과 유의미하게 연관되었습니다.",
+  "전이성 PDX 코호트 탐색적 분석 결과 높은 KRAS AI군은 대립유전자가 균형을 이룬 군에 비해 전체 생존기간이 유의하게 짧았습니다(위험비 2.82, 95% 신뢰구간 1.05-7.58, p = 0.040)."
+ ],
+ "last_updated": "2027-01-01",
+ "links": {
+  "doi": "10.64898/2026.12.24.776637",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-30",
+ "relevance": 0.8,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "bioRxiv",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1406570"
+ },
+ "summary_ko": "본 연구는 환자 유래 이종이식(PDX) 118개 및 오가노이드(PDO) 135개 모델을 활용하여 췌관선암(PDAC) 내 변이 KRAS 대립유전자 불균형(AI)을 분석했습니다. 분석 결과 KRAS 대립유전자 비율은 4가지 반복되는 패턴을 보였으며, 이는 PDX와 PDO 간에 85% 이상(61개 쌍 중 52개) 일치하여 안정적으로 유지되었습니다. 또한 높은 KRAS AI는 분화도가 낮은 상태 및 예후가 불량한 기저형(Basal-like) 종양 표현형과 유의하게 연관되어 있었습니다. 전이성 환자 유래 PDX 코호트 탐색 분석에서 높은 KRAS AI는 균형에 가까운 군 대비 유의하게 짧은 전체 생존기간(OS)과 연관을 보였습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "KRAS allelic imbalance defines recurrent allelic-ratio patterns associated with basal-like transcriptional phenotypes in pancreatic ductal adenocarcinoma",
+ "title_ko": "췌관선암종에서 기저형(Basal-like) 전사체 표현형과 연관된 KRAS 대립유전자 불균형 패턴",
+ "trial": null,
+ "type": "preprint"
+}

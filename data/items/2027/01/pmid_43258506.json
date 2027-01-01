@@ -1,0 +1,62 @@
+{
+ "abstract": "BACKGROUND: Metastatic pancreatic ductal adenocarcinoma has been treated as a uniformly lethal disease; yet the anatomic site of metastasis may reflect distinct tumor biology. Whether the first site of recurrence carries independent prognostic weight, and whether subsequent dissemination modifies it, remain poorly defined.\nMETHODS: In this single-center retrospective cohort study, consecutive patients with localized pancreatic ductal adenocarcinoma who completed neoadjuvant therapy and curative-intent pancreatectomy between January 1, 2008 and June 30, 2024 and developed metachronous recurrence were stratified by site of first recurrence. Postprogression overall survival was compared using Kaplan-Meier and log-rank tests; subsequent dissemination was modeled as a time-dependent covariate, and multivariable Cox regression was used to identify independent predictors.\nRESULTS: Of 451 patients, 103 (23%) first recurred in the lung and 348 (77%) first recurred at nonpulmonary or multiple sites. Lung-first recurrence was associated with longer progression-free survival (median, 18.1 vs 8.96 months; P < .001), postprogression overall survival (24.7 vs 10.3 months; P < .001), and overall survival from diagnosis (51.4 vs 24.0 months for liver-first recurrence). The advantage persisted after extrapulmonary spread (lung-then-other 28.8 vs liver-first 10.7 months) and after excluding patients who underwent metastasectomy. Therapeutic pulmonary metastasectomy was performed in 20 (19%) of the 103 lung-first patients, with a median postprogression overall survival of 40.6 months. Progression beyond the lung increased the hazard of death (hazard ratio, 4.25; 95% confidence interval, 2.22-8.14); lung-first recurrence remained the strongest independent predictor of postprogression overall survival (hazard ratios for other sites, 1.81-3.57).\nCONCLUSION: The first site of recurrence is a major, independent determinant of survival in resected pancreatic ductal adenocarcinoma. Lung-first recurrence identifies a biologically favorable phenotype whose advantage persists despite later spread, and this pattern may help select patients for metastasis-directed therapy and biologically informed trials.",
+ "authors": [
+  "Gaur KS",
+  "Mohydin S",
+  "Yun B",
+  "Aldakkak M",
+  "Saitis F",
+  "Kleinertz A",
+  "Deb A",
+  "Yang K"
+ ],
+ "categories": [
+  "surgery",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2027-01-01",
+ "history": [
+  {
+   "date": "2027-01-01",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43258506",
+ "importance": 0.65,
+ "key_points_ko": [
+  "첫 재발이 폐에 발생한 환자는 비폐 부위 재발 환자에 비해 재발 후 전체 생존기간 중앙값이 24.7개월 대 10.3개월로 유의하게 길었습니다(P < .001).",
+  "진단 시점부터의 전체 생존기간 중앙값 역시 폐 첫 재발 환자가 51.4개월로, 간 첫 재발 환자의 24.0개월보다 두 배 이상 길었습니다.",
+  "폐 첫 재발 환자 중 폐 전이 절제술을 시행받은 20명(19%)의 재발 후 전체 생존기간 중앙값은 40.6개월이었습니다."
+ ],
+ "last_updated": "2027-01-01",
+ "links": {
+  "doi": "10.1016/j.surg.2026.110854",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43258506"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-26",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Surgery",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43258506/"
+ },
+ "summary_ko": "수술 전 선행요법을 받고 근치적 절제술을 시행한 후 재발을 겪은 국소 췌관선암 환자 451명을 대상으로 첫 재발 부위와 생존율의 관계를 후향적으로 분석한 연구입니다. 첫 재발이 폐에 발생한 환자(23%)는 비폐 또는 다발성 부위에 재발한 환자(77%)에 비해 무진행 생존기간과 재발 후 전체 생존기간이 유의하게 길었습니다. 폐에 먼저 재발한 환자는 이후 다른 장기로 전이되더라도 간 첫 재발 환자보다 생존기간이 더 길게 유지되었습니다. 연구진은 폐 첫 재발이 생물학적으로 예후가 좋은 유형을 나타내며, 전이 절제술 등 적극적인 국소 치료를 고려하는 데 도움이 될 수 있다고 결론지었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Lung as the first site of recurrence predicts long-term survival after neoadjuvant therapy and resection of pancreatic adenocarcinoma",
+ "title_ko": "선행요법 및 수술 후 췌장암 환자에서 첫 재발 부위로서의 폐 전이가 장기 생존에 미치는 영향",
+ "trial": null,
+ "type": "paper"
+}

@@ -8,10 +8,12 @@
   "Esfahani SA"
  ],
  "categories": [
-  "diagnosis"
+  "drug",
+  "diagnosis",
+  "treatment"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "review",
  "first_seen": "2026-12-31",
  "history": [
   {
@@ -21,8 +23,12 @@
   }
  ],
  "id": "pmid:43254554",
- "importance": 0.7,
- "key_points_ko": [],
+ "importance": 0.72,
+ "key_points_ko": [
+  "테라노스틱스는 생물학적 표적을 공유하는 진단제와 치료제 쌍을 사용하는 정밀의학 치료 전략입니다.",
+  "방사성의약품 기반의 다양한 표적을 대상으로 전임상 및 초기 임상 연구가 진행 중입니다.",
+  "대부분의 전략은 아직 연구 단계이나 리간드 엔지니어링 및 종양 체류능 개선 등을 통해 차세대 임상 시험으로 나아가고 있습니다."
+ ],
  "last_updated": "2026-12-31",
  "links": {
   "doi": "10.2967/jnumed.126.272675",
@@ -44,11 +50,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43254554/"
  },
- "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) remains one of the most lethal malignancies, characterized by late-stage diagnosis, aggressive biologic behavior, and poor prognosis despite treatment. There is an unmet clinical need to improve the diagnostic and therapeutic armamentarium in combating PDAC.",
- "summary_source": "excerpt",
+ "summary_ko": "이 논문은 췌관선암(PDAC)에서 진단과 치료를 결합한 테라노스틱스(theranostics)의 최신 발전 현황과 전망을 정리한 종설입니다. 방사성의약품(radiopharmaceuticals)을 활용하여 표적을 영상화하고 동시에 치료하는 전임상 및 초기 임상 연구 데이터를 다룹니다. 현재 대부분의 접근법은 연구 단계에 있으나, 리간드 조작 기술 발전과 병용 전략을 통해 임상 진입이 가속화되고 있습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Pancreatic Ductal Adenocarcinoma Theranostics: Progress and Prospects",
- "title_ko": null,
+ "title_ko": "췌관선암 테라노스틱스의 진전과 전망",
  "trial": null,
  "type": "paper"
 }

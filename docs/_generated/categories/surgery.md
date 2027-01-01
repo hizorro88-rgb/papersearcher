@@ -16,12 +16,63 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 550건 · 최근 30일 160건
+전체 552건 · 최근 30일 158건
 
-월별 보기: [2026-12](surgery/2026-12.md) · [2026-11](surgery/2026-11.md) · [2026-10](surgery/2026-10.md)
+월별 보기: [2027-01](surgery/2027-01.md) · [2026-12](surgery/2026-12.md) · [2026-11](surgery/2026-11.md) · [2026-10](surgery/2026-10.md)
 
 ## 최근 30일
 
+<a id="nct-nct07283705"></a>
+#### [MTAP 결손 췌장암 환자를 대상으로 BMS-986504를 평가하는 2상 임상시험](https://clinicaltrials.gov/study/NCT07283705)
+<small>A Phase II Study Evaluating BMS-986504 in MTAP-deleted Pancreatic Cancer</small>
+
+`임상시험` `2상` `신약·치료제` `치료 전반` `수술` · 2025-12-16 · ClinicalTrials.gov · M.D. Anderson Cancer Center · 중요도 0.90
+
+**NCT07283705** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07283705.md)
+
+To find out if the combination of BMS-986504 plus neoadjuvant/adjuvant chemotherapy and surgery (Cohort 1) or BMS-986504 plus standard of care chemotherapy (Cohorts 2 and 3) can help to control pancreatic cancer. Primary Objectives
+
+* Cohort 1: To evaluate the safety and tolerability of BMS-986504 in combination with neoadjuvant/adjuvant chemotherapy and as maintenance therapy in participants with resectable/borderline resectable PDAC.
+
+- 대상 질환은 NGS로 확인된 동형접합 MTAP 결손이 있는 췌장암(PDAC)입니다.
+- 코호트 1은 수술 가능 및 경계성 절제 가능 환자를 대상으로 수술 전후 항암화학요법 및 BMS-986504를 평가합니다.
+- 코호트 2(국소 진행성)와 코호트 3(전이성)은 표준 치료 항암화학요법과 BMS-986504 병용 치료 후 6개월 시점의 무진행 생존기간(PFS)을 평가합니다.
+- 목표 인원은 총 60명입니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT07283705) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07283705)</small>
+
+---
+<a id="pmid-43258506"></a>
+#### [선행요법 및 수술 후 췌장암 환자에서 첫 재발 부위로서의 폐 전이가 장기 생존에 미치는 영향](https://pubmed.ncbi.nlm.nih.gov/43258506/)
+<small>Lung as the first site of recurrence predicts long-term survival after neoadjuvant therapy and resection of pancreatic adenocarcinoma</small>
+
+`논문` `관찰연구` `수술` `치료 전반` · 2026-11-26 · PubMed · Surgery · 중요도 0.65
+
+수술 전 선행요법을 받고 근치적 절제술을 시행한 후 재발을 겪은 국소 췌관선암 환자 451명을 대상으로 첫 재발 부위와 생존율의 관계를 후향적으로 분석한 연구입니다. 첫 재발이 폐에 발생한 환자(23%)는 비폐 또는 다발성 부위에 재발한 환자(77%)에 비해 무진행 생존기간과 재발 후 전체 생존기간이 유의하게 길었습니다. 폐에 먼저 재발한 환자는 이후 다른 장기로 전이되더라도 간 첫 재발 환자보다 생존기간이 더 길게 유지되었습니다. 연구진은 폐 첫 재발이 생물학적으로 예후가 좋은 유형을 나타내며, 전이 절제술 등 적극적인 국소 치료를 고려하는 데 도움이 될 수 있다고 결론지었습니다.
+
+- 첫 재발이 폐에 발생한 환자는 비폐 부위 재발 환자에 비해 재발 후 전체 생존기간 중앙값이 24.7개월 대 10.3개월로 유의하게 길었습니다(P < .001).
+- 진단 시점부터의 전체 생존기간 중앙값 역시 폐 첫 재발 환자가 51.4개월로, 간 첫 재발 환자의 24.0개월보다 두 배 이상 길었습니다.
+- 폐 첫 재발 환자 중 폐 전이 절제술을 시행받은 20명(19%)의 재발 후 전체 생존기간 중앙값은 40.6개월이었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43258506/) · [DOI](https://doi.org/10.1016/j.surg.2026.110854) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43258506)</small>
+
+---
+<a id="doi-10.20944-preprints202612.3270.v1"></a>
+#### [췌관선암종: 역학, 진단, 치료 및 병기별 생존율](https://europepmc.org/article/PPR/PPR1404851)
+<small>Pancreatic Ductal Adenocarcinoma: Epidemiology, Diagnosis, Treatment, and Stage-Specific Survival</small>
+
+`프리프린트` `종설` `치료 전반` `수술` `신약·치료제` `진단·조기발견` · 2026-12-29 · Europe PMC (preprint) · Preprints.org · 중요도 0.57
+
+췌관선암종 환자의 위험도 평가부터 증상 검사, 치료, 재발 및 지지요법까지의 과정을 종합적으로 정리한 종설(narrative review)입니다. 임상시험, 관찰 코호트, 등록자료 및 가이드라인을 분석하여 질환 상태와 치료 시점에 따른 중앙 전체 생존기간(mOS) 기준을 정리했습니다. 즉각적인 수술 코호트, 수술 후 보조요법, 경계성 절제 가능 및 국소 진행성 병기, 그리고 전이성 병기에서의 주요 생존 수치를 비교했습니다. 환자 상담 시에는 환자의 병기, 치료 이력, 전신 상태 및 현재 치료 시점에 부합하는 수치를 참조하도록 권고했습니다.
+
+- 수술 후 PRODIGE 24 임상시험에 등록된 환자의 중앙 전체 생존기간은 수정된 FOLFIRINOX(mFOLFIRINOX)군 53.5개월, gemcitabine(젬시타빈)군 35.5개월이었습니다.
+- 선행 수술을 받은 영국 코호트 411명의 수술 후 중앙 전체 생존기간은 21개월이었습니다.
+- 조직 진단 시점부터 (수정된) FOLFIRINOX 치료를 받은 환자의 중앙 전체 생존기간은 경계성 절제 가능 질환 23.2개월, 국소 진행성 질환 18.7개월이었습니다.
+- 이전 치료를 받은 전이성 췌장암 대상의 RASolute 302 연구에서 중앙 전체 생존기간은 daraxonrasib(다락소나십)군 13.2개월, 연구자 선택 항암치료군 6.7개월이었습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1404851) · [DOI](https://doi.org/10.20944/preprints202612.3270.v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.20944/preprints202612.3270.v1)</small>
+
+---
 <a id="nct-nct07824960"></a>
 #### [췌장선암 환자를 대상으로 한 선행화학요법 아부토메티닙/데팩티닙 및 mFOLFIRINOX 병용요법 임상시험](https://clinicaltrials.gov/study/NCT07824960)
 <small>Neoadjuvant Avutometinib/Defactinib and mFOLFIRINOX Combination Therapy in Pancreatic Adenocarcinoma</small>
@@ -90,24 +141,6 @@ search:
 <small>[원문](https://clinicaltrials.gov/study/NCT04858334) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT04858334)</small>
 
 ---
-<a id="nct-nct07283705"></a>
-#### [MTAP 결손 췌장암 환자를 대상으로 BMS-986504를 평가하는 2상 임상시험](https://clinicaltrials.gov/study/NCT07283705)
-<small>A Phase II Study Evaluating BMS-986504 in MTAP-deleted Pancreatic Cancer</small>
-
-`임상시험` `2상` `신약·치료제` `치료 전반` `수술` · 2025-12-16 · ClinicalTrials.gov · M.D. Anderson Cancer Center · 중요도 0.90
-
-**NCT07283705** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07283705.md)
-
-본 임상시험은 MTAP 결손이 있는 췌장암(PDAC) 환자를 대상으로 신약 BMS-986504와 항암화학요법의 병용 치료 효과를 평가합니다. 수술 가능 환자(코호트 1), 국소 진행성 환자(코호트 2), 전이성 환자(코호트 3)를 대상으로 안전성, 내인성, 주요 병리학적 반응(MPR), 무진행 생존기간(PFS), 전체 반응률(ORR) 등을 확인합니다. 총 목표 인원은 60명이며, M.D. 앤더슨 암센터에서 진행됩니다.
-
-- 대상 질환은 NGS로 확인된 동형접합 MTAP 결손이 있는 췌장암(PDAC)입니다.
-- 코호트 1은 수술 가능 및 경계성 절제 가능 환자를 대상으로 수술 전후 항암화학요법 및 BMS-986504를 평가합니다.
-- 코호트 2(국소 진행성)와 코호트 3(전이성)은 표준 치료 항암화학요법과 BMS-986504 병용 치료 후 6개월 시점의 무진행 생존기간(PFS)을 평가합니다.
-- 목표 인원은 총 60명입니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07283705) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07283705)</small>
-
----
 <a id="nct-nct07619521"></a>
 #### [진행성 췌장관선암에서 selumetinib과 trastuzumab deruxtecan(DS-8201a) 병용 요법의 임상 1/2상 시험](https://clinicaltrials.gov/study/NCT07619521)
 <small>Testing the Combination of Anti-Cancer Drugs, Selumetinib and DS-8201a (Trastuzumab Deruxtecan), for Advanced Pancreatic Ductal Adenocarcinoma</small>
@@ -161,12 +194,18 @@ search:
 
 ---
 <a id="pmid-43254732"></a>
-#### [Pathologic Predictors of Survival in Pancreatic Ductal Adenocarcinoma After Neoadjuvant Chemotherapy and Upfront Surgery](https://pubmed.ncbi.nlm.nih.gov/43254732/)
-`논문` `관찰연구` `치료 전반` `수술` · 2026-12-29 · PubMed · J Surg Oncol · 중요도 0.75
+#### [선행항암화학요법 후 및 즉각 수술 후 췌관선암의 생존을 예측하는 병리학적 요인](https://pubmed.ncbi.nlm.nih.gov/43254732/)
+<small>Pathologic Predictors of Survival in Pancreatic Ductal Adenocarcinoma After Neoadjuvant Chemotherapy and Upfront Surgery</small>
 
-INTRODUCTION: Neoadjuvant chemotherapy (NAC) has been utilized to improve outcomes of patients with pancreatic ductal adenocarcinoma. It is unknown whether having favorable pathologic characteristics after NAC is equivalent to having them present at the time of upfront surgery (US).
+`논문` `관찰연구` `수술` `치료 전반` · 2026-12-29 · PubMed · J Surg Oncol · 중요도 0.75
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43254732/) · [DOI](https://doi.org/10.1002/jso.70505) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43254732)</small>
+2010년부터 2022년 사이 췌관선암으로 췌장 절제술을 받은 환자 781명을 대상으로 선행항암화학요법(NAC)과 즉각 수술(US) 후 병리학적 특성과 생존 결과를 비교 분석한 연구입니다. NAC를 받은 439명의 환자는 대부분 FOLFIRINOX(폴피리녹스) 또는 젬시타빈/납-파클리탁셀을 2개월 이상 투여받았습니다. NAC를 받은 환자들은 진단 시 더 진행된 상태였으나 최종 수술 병리에서는 더 양호한 병기를 보였습니다. 동일한 병리학적 조건에서 NAC군은 즉각 수술군과 비교하여 동등하거나 더 우수한 생존 결과를 나타냈습니다.
+
+- 절제술 환자 781명 중 439명(56.2%)이 2개월 이상의 선행항암 치료를 받았으며, 95.1%가 FOLFIRINOX 또는 젬시타빈/납-파클리탁셀을 투여받았습니다.
+- 선행항암을 받은 환자들은 임상적으로 더 진행된 종양이었음에도 최종 병리 검사에서 더 양호한 병기를 기록했습니다.
+- 병리학적 림프절 병기 및 절제연 상태는 선행항암군과 즉각 수술군 모두에서 전체 생존기간(OS)을 예측하는 유의미한 인자였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43254732/) · [DOI](https://doi.org/10.1002/jso.70505) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43254732)</small>
 
 ---
 <a id="pmid-43245206"></a>
@@ -220,12 +259,18 @@ INTRODUCTION: Neoadjuvant chemotherapy (NAC) has been utilized to improve outcom
 
 ---
 <a id="pmid-43254457"></a>
-#### [Biotin-targeted NIR fluorescent probe for dual imaging of H2S and viscosity in pancreatic tumor detection and image-guided resection](https://pubmed.ncbi.nlm.nih.gov/43254457/)
-`논문` `기타` `진단·조기발견` `수술` · 2026-12-11 · PubMed · Anal Chim Acta · 중요도 0.63
+#### [췌장암 진단 및 영상 유도 수술 절제를 위한 황화수소와 점도 이중 영상화 비오틴 표적 근적외선 형광 탐침](https://pubmed.ncbi.nlm.nih.gov/43254457/)
+<small>Biotin-targeted NIR fluorescent probe for dual imaging of H2S and viscosity in pancreatic tumor detection and image-guided resection</small>
 
-BACKGROUND: Accurate detection and precise surgical resection of pancreatic cancer are essential for improving patient survival outcomes. Research has demonstrated that cancer cells exhibit markedly elevated intracellular H2S levels/viscosity relative to normal cells, suggesting these parameters have potential utility as diagnostic biomarkers for cancer.
+`논문` `전임상` `진단·조기발견` `수술` `기초연구` · 2026-12-11 · PubMed · Anal Chim Acta · 중요도 0.57
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43254457/) · [DOI](https://doi.org/10.1016/j.aca.2026.346674) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43254457)</small>
+췌장암 세포의 특성인 높은 황화수소(H2S) 농도와 점도를 동시에 감지하는 비오틴(biotin) 표적 근적외선(NIR) 형광 탐침 BHV-N3가 개발되었습니다. 이 탐침은 H2S와 높은 점도 조건에 동시에 노출될 때 690nm 파장에서 강한 형광 신호를 방출하도록 설계되었습니다. 세포 및 동물 실험을 통해 비오틴 수용체를 통해 췌장암 세포에 선택적으로 축적되며 정밀 진단 및 형광 유도 수술 절제가 가능함을 확인했습니다. 이 연구 결과는 췌장암의 정확한 시각화와 완전한 수술 절제를 위한 새로운 전략을 제시합니다.
+
+- H2S 반응성 아지드(azido) 기와 점도 민감성 구조를 결합한 비오틴 표적 형광 탐침 BHV-N3를 개발했습니다.
+- H2S 존재 및 고점도 환경이 동시에 갖춰지면 690nm 파장에서 형광이 크게 증폭되는 특성을 보입니다.
+- 세포 및 동물 모델 실험(in vitro 및 in vivo)에서 췌장암 조직에 선택적으로 축적되어 정확한 진단과 형광 유도 수술 절제를 지원했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43254457/) · [DOI](https://doi.org/10.1016/j.aca.2026.346674) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43254457)</small>
 
 ---
 <a id="nct-nct05846516"></a>
@@ -2339,36 +2384,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - GS 요법과 G 요법 간의 DFS 보정 위험비(HR)는 1.36입니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43128769/) · [DOI](https://doi.org/10.3389/fonc.2026.1969731) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13823709/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43128769)</small>
-
----
-<a id="pmid-43128327"></a>
-#### [췌장선암으로 오인된 급성 비대림프종: 내시경적 진단 및 동시성 위출구 및 담도 폐쇄의 최소침습적 관리](https://pubmed.ncbi.nlm.nih.gov/43128327/)
-<small>Rapidly Enlarging Lymphoma Mimicking Pancreatic Adenocarcinoma: Endoscopic Diagnosis and Minimally Invasive Management of Concurrent Gastric Outlet and Biliary Obstructions</small>
-
-`논문` `증례` `진단·조기발견` `치료 전반` `지지요법·삶의질` `수술` · 2026-12-02 · PubMed · ACG Case Rep J · 중요도 0.64
-
-이 논문은 췌장선암과 유사하게 나타난 희귀한 원발성 췌장 및 췌장 주위 림프종 사례를 보고했습니다. 6주 만에 4.2cm에서 약 15cm로 급격히 커진 고등급 B세포 림프종(high-grade B-cell lymphoma) 환자를 대상으로 했습니다. 초음파내시경 유도하 중심 생검(Endoscopic ultrasound-guided core biopsy)으로 진단하고, 내시경 초음파 유도하 위공장문합술(Endoscopic ultrasound-guided gastrojejunostomy)을 시행했습니다. 그 결과 영양 통로를 회복하고 항암 치료를 시작할 수 있었으며, 추적 검사에서 방사선학적 거의 완전한 관해와 대사적 완전 관해를 확인했습니다.
-
-- 췌장 주위 종괴가 6주 만에 4.2cm에서 거의 15cm까지 급격히 자란 고등급 B세포 림프종 사례입니다.
-- 완전한 십이지장 협착(duodenal stenosis)으로 인해 내시경역행담췌관조영술(ERCP)은 실패했으나 초음파내시경 유도하 중심 생검으로 진단했습니다.
-- 내시경 초음파 유도하 위공장문합술과 관상 금속 스텐트(lumen-apposing metal stent)를 통해 장 경로를 복원하고 항암 치료를 시작했습니다.
-- 세포유전학 검사에서 MYC, BCL2, BCL6 재배열이 확인되었으며, 추적 영상 검사에서 거의 완전한 방사선학적 반응과 완전한 대사적 반응을 보였습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43128327/) · [DOI](https://doi.org/10.14309/crj.0000000000002428) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13823234/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43128327)</small>
-
----
-<a id="pmid-43127715"></a>
-#### [수술 가능한 췌장암에서 다모달 치료 후 병리학적 반응 및 무재발 생존기간을 예측하는 치료 전 조영증강 조화 초음파에 대한 논평](https://pubmed.ncbi.nlm.nih.gov/43127715/)
-<small>Comment on &quot;Pretreatment Contrast-Enhanced Harmonic EUS Predicts Pathological Response and Recurrence-Free Survival After Multimodal Treatment in Resectable Pancreatic Cancer&quot;</small>
-
-`논문` `종설` `진단·조기발견` `치료 전반` `수술` · 2026-12-02 · PubMed · J Hepatobiliary Pancreat Sci · 중요도 0.62
-
-본 문헌은 수술 가능한 췌장암 환자에서 다모달 치료(multimodal treatment) 후의 병리학적 반응(pathological response)과 무재발 생존기간(recurrence-free survival)을 예측하는 치료 전 조영증강 조화 초음파(contrast-enhanced harmonic EUS)에 관한 논평입니다. 초록에 명시된 구체적인 환자 수나 수치는 없습니다. 초록에 명시되지 않은 결과나 효과는 초록에 명시되지 않았습니다.
-
-- 수술 가능한 췌장암 환자를 대상으로 한 다모달 치료 후 결과를 예측하는 방법에 대한 논평입니다.
-- 치료 전 조영증강 조화 초음파의 유용성을 다루고 있습니다.
-- 구체적인 수치나 환자 결과는 초록에 명시되지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43127715/) · [DOI](https://doi.org/10.1002/jhbp.70239) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43127715)</small>
 
 ---

@@ -23,11 +23,11 @@
  "id": "nct:NCT08018530",
  "importance": 0.87,
  "key_points_ko": [
-  "목표 인원은 최대 24명의 전이성 췌관선암(PDAC) 환자입니다.",
-  "daraxonrasib 300 mg 1일 1회 투여와 반복적인 다발성 SBRT 병용의 안전성을 평가합니다.",
-  "1상에서는 첫 6명의 환자를 대상으로 급성 독성과 용량 제한 독성(DLT)을 평가합니다."
+  "전이성 췌관선암 환자 24명을 대상으로 다락소나십과 반복적 SBRT 병용의 안전성을 평가합니다.",
+  "1상 단계에서는 환자 6명을 대상으로 1회 방사선 치료 후 급성 독성 및 DLT 발생을 평가합니다.",
+  "DLT가 2명 이하인 경우 2상 단계로 진행하여 18명의 환자를 추가 등록합니다."
  ],
- "last_updated": "2026-12-31",
+ "last_updated": "2027-01-01",
  "links": {
   "doi": null,
   "nct": [
@@ -50,11 +50,11 @@
   "name": "ClinicalTrials.gov",
   "url": "https://clinicaltrials.gov/study/NCT08018530"
  },
- "summary_ko": "이 1/2상 임상시험은 전이성 췌관선암(PDAC) 환자를 대상으로 지속적인 daraxonrasib 치료와 반복적인 정위체부방사선치료(SBRT)의 병용 안전성을 평가합니다. 환자들은 표준 치료로 daraxonrasib 300 mg을 1일 1회 복용하며, 질병 진행이나 투여 중단 전까지 약 3개월마다 반복적인 다발성 SBRT를 받게 됩니다. 연구는 2단계로 진행되며, 총 24명의 환자를 모집하여 안전성과 내림 용량 독성(DLT)을 평가합니다.",
+ "summary_ko": "본 연구는 전이성 췌관선암(PDAC) 환자를 대상으로 지속적인 daraxonrasib(다락소나십) 투여와 반복적인 체부 정위 방사선 치료(SBRT) 병용요법의 안전성을 평가하는 1/2상 임상시험입니다. 참가자는 표준 치료인 다락소나십 300mg을 1일 1회 복용하며, 병이 진행하기 전까지 약 3개월마다 다부위 SBRT를 받게 됩니다. 총 24명의 환자를 모집하여 방사선 치료와 RAS 억제제 병용에 따른 용량 제한 독성(DLT) 및 안전성을 확인할 예정입니다.",
  "summary_source": "llm",
  "tags": [],
  "title": "Preserving Effective RAS Inhibition Via Stereotactic Body Radiation Therapy",
- "title_ko": "정위체부방사선치료(SBRT)를 통한 효과적인 RAS 억제 유지",
+ "title_ko": "전이성 췌장암 환자에서 다락소나십과 체부 정위 방사선 치료 병용요법의 안전성을 평가하는 1/2상 임상시험",
  "trial": {
   "conditions": [
    "PDAC",
@@ -72,7 +72,7 @@
     "phone": null
    }
   ],
-  "eligibility_ko": "선정 기준: \n- 만 18세 이상 \n- ECOG 수행능력 0~2 \n- 조직학적 또는 세포학적으로 확진된 전이성 췌관선암(PDAC) \n- 표준 치료로서 daraxonrasib 1일 1회 복용 중이거나 투여 시작 예정인 환자 \n- RECIST 1.1 기준에 따른 최소 1개의 측정 가능한 전이 병변 보유 \n- 적절한 피임 방법에 동의한 자 \n- 서면 동의서를 이해하고 작성할 의향이 있는 자\n\n제외 기준: \n- 동의 시점에 복막암종증이 있는 환자 \n- 이전에 RAS 억제제로 치료받은 적이 있는 환자 \n- 연구자의 판단에 참여가 위험할 수 있는 조절되지 않는 동반 질환이 있는 환자 \n- 임산부 또는 수유 중인 여성 \n- 다른 중재적 임상시험에 참여 중인 환자",
+  "eligibility_ko": "선정 기준:\n• 만 18세 이상\n• ECOG 수행능력 평가(ECOG performance status) 점수 0~2점\n• 조직학적 또는 세포학적으로 확진된 전이성 췌관선암(PDAC)\n• 현재 표준 치료로 daraxonrasib(다락소나십)을 복용 중이거나 시작할 예정인 환자 (첫 투여 후 4개월 이내 등록 가능)\n• 기저 CT 검사상 RECIST 1.1 기준 최소 1개 이상의 측정 가능한 전이성 병변 보유\n\n제외 기준:\n• 동의 시점에 복막 암종증(Peritoneal carcinomatosis)이 확인된 환자\n• 이전에 RAS 억제제(RAS inhibitor) 치료를 받은 적이 있는 환자\n• 연구자의 판단으로 연구 참여가 위험하다고 간주되는 조절되지 않는 동반 질환\n• 임신 중이거나 수유 중인 여성",
   "eligibility_text": "Inclusion Criteria:\n\n1. Age ≥18 years.\n2. ECOG performance status 0-2.\n3. Histologically or cytologically confirmed metastatic pancreatic ductal adenocarcinoma (PDAC).\n4. Currently receiving daraxonrasib QD as standard of care OR planned to initiate daraxonrasib.\n\n   a. Note: Patients may enroll at any point from the time of daraxonrasib initiation up to 4 months after the first daraxonrasib dose. Enrollment after this window requires PI approval.\n5. At least one measurable metastatic lesion per RECIST 1.1 on baseline CT imaging obtained prior to initiation of daraxonrasib.\n\n   a. Note: Any CT imaging obtained up to 3 months prior to initiation of daraxonrasib is acceptable.\n6. Women of child-bearing potential and men must agree to use adequate contraception prior to study entry and for the duration of study participation.\n7. Ability to understand and willingness to sign a written informed consent document.\n\nExclusion Criteria:\n\n1. Peritoneal carcinomatosis at time of consent.\n2. Previously treated with a RAS inhibitor.\n3. Patients with uncontrolled intercurrent illness that would make participation unreasonably hazardous, in the Investigator's opinion.\n4. Pregnant or breastfeeding women.\n5. Patients currently enrolled in another interventional clinical trial that would conflict with the PERSIST protocol in the opinion of the Investigator.",
   "enrollment": 24,
   "has_results": false,
@@ -90,14 +90,15 @@
    "biomarkers_required": [],
    "ecog_max": 2,
    "key_exclusions_ko": [
-    "복막암종증이 있는 경우",
-    "이전에 RAS 억제제를 투여받은 적이 있는 경우",
-    "임산부 또는 수유 중인 경우"
+    "복막 암종증(복막 전이)",
+    "이전 RAS 억제제 치료 경험",
+    "조절되지 않는 심각한 동반 질환",
+    "임신 또는 수유 중"
    ],
    "max_prior_lines": null,
    "measurable_required": true,
    "min_prior_lines": null,
-   "notes_ko": "daraxonrasib 치료를 받거나 시작할 예정인 전이성 췌관선암 환자",
+   "notes_ko": "daraxonrasib(다락소나십) 치료를 복용 중이거나 개시 예정인 전이성 췌장암 환자",
    "prior_excluded": [
     "KRAS_inhibitor"
    ],

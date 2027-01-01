@@ -16,12 +16,61 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 354건 · 최근 30일 120건
+전체 355건 · 최근 30일 117건
 
-월별 보기: [2026-12](supportive/2026-12.md) · [2026-11](supportive/2026-11.md) · [2026-10](supportive/2026-10.md)
+월별 보기: [2027-01](supportive/2027-01.md) · [2026-12](supportive/2026-12.md) · [2026-11](supportive/2026-11.md) · [2026-10](supportive/2026-10.md)
 
 ## 최근 30일
 
+<a id="nct-nct03910387"></a>
+#### [진행성 췌장암 환자의 체중 안정성을 높이기 위한 텔로트리스타트 에틸의 2상 임상시험](https://clinicaltrials.gov/study/NCT03910387)
+<small>Telotristat Ethyl to Promote Weight Stability in Patients With Advanced Stage Pancreatic Cancer</small>
+
+`임상시험` `2상` `신약·치료제` `지지요법·삶의질` `치료 전반` · 2019-04-10 · ClinicalTrials.gov · Emory University · 중요도 0.87
+
+**NCT03910387** · 2상 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT03910387.md)
+
+본 2상 임상시험은 진행성 췌장암 환자를 대상으로 텔로트리스타트 에틸(telotristat ethyl)의 체중 안정화 효과를 평가했습니다. 텔로트리스타트 에틸은 장 운동을 줄여 체중 유지 및 증량을 돕고, 항암 치료의 내약성 및 생존율 개선을 도모하기 위해 개발되었습니다. 10% 이상의 상당한 체중 감소를 경험한 환자(그룹 1)에게 젬시타빈(gemcitabine) 및 나브-팍리탁셀(nab-paclitaxel) 항암제와 텔로트리스타트 에틸을 함께 투여하며 효과를 평가했습니다. 체중 감소가 10% 미만인 환자(그룹 2)는 대조군으로 함께 관찰되었습니다.
+
+- 10% 이상의 체중 감소가 있는 전이성 또는 재발성 췌장암 환자를 대상으로 텔로트리스타트 에틸의 체중 안정화 효과를 평가했습니다.
+- 그룹 1 환자들은 젬시타빈/나브-팍리탁셀 1차 항암 화학요법과 함께 텔로트리스타트 에틸을 병용 투여받았습니다.
+- 총 23명의 환자를 대상으로 시행된 2상 임상시험입니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT03910387) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT03910387)</small>
+
+---
+<a id="nct-nct07671937"></a>
+#### [다학제 종양 위원회 내 체계적 환자 보고 평가 통합: INSPIRE 임상연구](https://clinicaltrials.gov/study/NCT07671937)
+<small>INtegrating Systematic PatIent-Reported Evaluations in Multi-Disciplinary Tumor Boards: The INSPIRE Study</small>
+
+`임상시험` `기타` `지지요법·삶의질` `치료 전반` `제약사·규제` · 2026-06-26 · ClinicalTrials.gov · University of Alabama at Birmingham · 중요도 0.65
+
+**NCT07671937** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07671937.md)
+
+본 연구는 다학제 종양 위원회(MDTB) 논의 과정에 전자 환자 보고 결과(ePRO)를 통합하는 INSPIRE 중재의 효과를 평가하기 위한 연구입니다. 췌장암, 유방암, 부인과 암 환자 2,748명을 대상으로 전향적 관찰 코호트 연구 및 무작위 대조 임상시험을 진행합니다. 연구 참여 환자는 초기, 3개월, 6개월 시점에 일상 기능, 노쇠도, 치료 선호도 등에 관한 설문조사를 작성하게 됩니다. 중재군에 배정된 환자의 ePRO 결과는 다학제 종양 위원회 발표 시 의료진에게 제공되어 치료 권고 및 의료 이용 등에 미치는 영향을 검증합니다.
+
+- 췌장암, 유방암, 부인과 암(모든 병기 및 재발 포함) 환자 2,748명을 대상으로 시행되는 연구입니다.
+- 전자 환자 보고 결과(ePRO)를 다학제 종양 위원회(MDTB) 논의에 활용하여 치료 권고 및 환자 삶의 질에 미치는 영향을 평가합니다.
+- 참여 환자는 초기, 3개월, 6개월 시점에 건강 상태 및 치료 선호도 관련 설문에 참여합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT07671937) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07671937)</small>
+
+---
+<a id="doi-10.64898-2026.12.23.775276"></a>
+#### [N-아세틸시스테인 보충은 췌장암 마우스 모델에서 장 건강을 개선하지만 골격근 소모는 완화하지 못함](https://europepmc.org/article/PPR/PPR1406199)
+<small>N-Acetyl-Cysteine supplementation improves intestinal health but fails to ameliorate skeletal muscle wasting in a murine model of PDAC</small>
+
+`프리프린트` `전임상` `지지요법·삶의질` `기초연구` `진단·조기발견` `치료 전반` · 2026-12-29 · Europe PMC (preprint) · bioRxiv · 중요도 0.56
+
+췌장관선암종(PDAC) 관련 골격근 소모(SMW) 마우스 모델을 대상으로 항산화제인 N-Acetyl-Cysteine(NAC, N-아세틸시스테인)의 효과를 평가한 전임상 연구입니다. 종양 보유 마우스에서는 글루타치온(GSH) 감소와 함께 대장 길이 단축 및 분변 수분 증가 등 장 건강 손상이 관찰되었습니다. NAC를 투여했을 때 장 조직 형태와 대장 길이 등이 회복되어 장 건강이 개선되었습니다. 하지만 장 건강의 개선에도 불구하고 골격근 소모 완화나 전체 생존기간(OS) 향상으로 이어지지는 않았습니다.
+
+- 췌장암 모델 마우스의 장 조직에서 항산화제인 글루타치온(GSH) 수치와 관련 유전자 발현이 유의하게 감소했습니다.
+- N-Acetyl-Cysteine(NAC) 보충은 장 형태를 회복시키고 대장 길이 및 대변 수분 상태를 정상화하여 장 건강을 개선했습니다.
+- 장 건강 개선에도 불구하고 NAC 투여에 따른 골격근 소모 완화나 전체 생존율 향상은 관찰되지 않았습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1406199) · [DOI](https://doi.org/10.64898/2026.12.23.775276) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.23.775276)</small>
+
+---
 <a id="nct-nct03487016"></a>
 #### [전이성 췌장암 환자를 위한 1차 치료 임상시험](https://clinicaltrials.gov/study/NCT03487016)
 <small>First-line Therapy in Metastatic PDAC</small>
@@ -39,24 +88,6 @@ search:
 <small>[원문](https://clinicaltrials.gov/study/NCT03487016) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT03487016)</small>
 
 ---
-<a id="nct-nct03910387"></a>
-#### [진행성 췌장암 환자의 체중 안정화를 위한 Telotristat Ethyl 임상시험](https://clinicaltrials.gov/study/NCT03910387)
-<small>Telotristat Ethyl to Promote Weight Stability in Patients With Advanced Stage Pancreatic Cancer</small>
-
-`임상시험` `2상` `신약·치료제` `지지요법·삶의질` `치료 전반` · 2019-04-10 · ClinicalTrials.gov · Emory University · 중요도 0.87
-
-**NCT03910387** · 2상 · 완료 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT03910387.md)
-
-이 2상 임상시험은 진행성 췌장암 환자에서 telotristat ethyl(텔로트리스타트 에틸)이 체중 안정화에 미치는 효과를 평가합니다. 체중 감소가 10% 이상 발생한 환자군(그룹 1)에게 gemcitabine(젬시타빈) 및 nab-paclitaxel(납-파클리탁셀) 병용 항암치료와 함께 telotristat ethyl을 투여합니다. 연구를 통해 체중 안정화가 항암치료 내성과 생존 기간에 미치는 영향, 그리고 세로토닌 대사 물질(5-HIAA)의 변화를 확인하고자 합니다. 목표 환자 수는 23명이며, 완료된 연구입니다.
-
-- 목표 인원은 총 23명이며, 2상 단계로 완료된 임상시험입니다.
-- 그룹 1 환자들은 체중이 10% 이상 감소한 진행성 췌장암 환자로 구성되었습니다.
-- 치료는 gemcitabine, nab-paclitaxel 병용요법과 telotristat ethyl 경구 투여를 포함합니다.
-- 주요 평가지표로 3개월 후의 체중 안정화 여부 및 5-HIAA 수치 변화를 평가합니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT03910387) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT03910387)</small>
-
----
 <a id="pmid-43254651"></a>
 #### [췌장암 질환 영향 점수(PACADI)의 효용성 측정 - EQ-5D-3L과의 매핑](https://pubmed.ncbi.nlm.nih.gov/43254651/)
 <small>Utility measures of the Pancreatic Cancer Disease Impact (PACADI) score - mapping with EQ-5D-3L</small>
@@ -69,23 +100,6 @@ search:
 - 구체적인 수치 및 세부 결론은 제공된 초록에 명시되지 않았습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43254651/) · [DOI](https://doi.org/10.1016/j.pan.2026.12.007) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43254651)</small>
-
----
-<a id="nct-nct07671937"></a>
-#### [다학제 암 위원회에서 체계적인 환자 보고 평가 통합: INSPIRE 연구](https://clinicaltrials.gov/study/NCT07671937)
-<small>INtegrating Systematic PatIent-Reported Evaluations in Multi-Disciplinary Tumor Boards: The INSPIRE Study</small>
-
-`임상시험` `기타` `지지요법·삶의질` `치료 전반` `제약사·규제` · 2026-06-26 · ClinicalTrials.gov · University of Alabama at Birmingham · 중요도 0.65
-
-**NCT07671937** · 해당 없음 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07671937.md)
-
-이 연구는 다학제 암 위원회(multidisciplinary tumor board, MDTB)에서 전자 환자 보고 성과(ePROs)를 활용하는 INSPIRE 중재의 영향을 평가하기 위한 임상시험입니다. 췌장암, 유방암, 부인과 암 등 다양한 암 환자 2,748명을 대상으로 진행됩니다. 환자는 설문조사를 통해 건강, 신체 기능, 삶의 질 등을 보고하며, 이 정보는 다학제 암 위원회 논의에 활용됩니다.
-
-- 목표 인원은 총 2,748명입니다.
-- 췌장암, 유방암, 부인과 암 등 다양한 병기의 환자가 참여합니다.
-- 환자 보고 성과(ePROs)를 다학제 암 위원회 논의에 통합하여 치료 권고사항, 의료 이용 등을 평가합니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07671937) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07671937)</small>
 
 ---
 <a id="pmid-43252435"></a>
@@ -1834,67 +1848,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 겨우살이 추출물이라는 식물성 치료제의 특성은 일부 환자에게 의미 있는 참여 동기로 작용했습니다.
 
 <small>[원문](https://europepmc.org/article/PPR/PPR1382463) · [DOI](https://doi.org/10.21203/rs.3.rs-10830975/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-10830975/v1)</small>
-
----
-<a id="pmid-43106688"></a>
-#### [췌장암 환자에서 진단 전 고강도 신체활동과 생존율의 연관성: 대사적 예후 지표를 포함한 전국 규모 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43106688/)
-<small>Association of Pre-Diagnosis Vigorous-Intensity Physical Activity With Survival in Pancreatic Cancer: A Nationwide Cohort Study With Metabolic Prognostic Markers</small>
-
-`논문` `관찰연구` `지지요법·삶의질` `치료 전반` `진단·조기발견` `제약사·규제` · 2026-12-01 · PubMed · Cancer Rep (Hoboken) · 중요도 0.77
-
-이 연구는 국민건강보험공단 데이터베이스를 이용하여 췌관선암(PDAC) 환자 2,820명을 대상으로 진단 전 신체활동 강도와 모든 원인에 의한 사망률 간의 연관성을 조사했습니다. 분석 결과, 진단 전 고강도 신체활동은 사망 위험 감소와 연관성이 있었으나, 관찰 연구의 한계로 인해 인과관계로 해석할 수는 없습니다. 대사 지표와 동반 질환 관련 지표들도 추가적인 예후 정보를 제공했습니다.
-
-- 총 2,820명의 췌관선암(PDAC) 환자가 포함된 코호트에서 4.5년의 중간 추적 관찰 기간 동안 1,230건의 사망이 발생했습니다.
-- 다변량 보정 후 고강도 신체활동은 모든 원인에 의한 사망 위험 감소와 연관되었습니다(위험비[HR] 0.64, 95% 신뢰구간 0.56-0.73).
-- 중등도 신체활동은 통계적으로 유의하지 않았습니다(위험비[HR] 0.85, 95% 신뢰구간 0.71-1.03).
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43106688/) · [DOI](https://doi.org/10.1002/cnr2.70777) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13816339/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43106688)</small>
-
----
-<a id="pmid-43111558"></a>
-#### [유도 항암치료 후 절제 불가능한 국소 진행성 췌장암 환자에서 자기공명영상 유도 적응 방사선치료와 온열치료의 병합: HOTPANC 전향적 1상 임상시험](https://pubmed.ncbi.nlm.nih.gov/43111558/)
-<small>Consolidative MRI-guided adaptive radiotherapy combined with hyperthermia in locally advanced pancreatic cancer patients unsuitable for resection after induction chemotherapy (HOTPANC): a prospective phase I trial</small>
-
-`논문` `1상` `임상시험` `치료 전반` `지지요법·삶의질` `수술` · 2026-11-30 · PubMed · Strahlenther Onkol · 중요도 0.71
-
-본 연구는 유도 항암치료 후 질병 진행이 없고 수술이 불가능한 국소 진행성 췌장암(LAPC) 환자를 대상으로 자기공명영상 유도 온라인 적응 방사선치료(MRIgRT)와 지역 온열치료(RHT)를 결합한 1상 임상시험입니다. 총 16명의 환자가 등록되며, 치료의 타당성과 내인성을 평가하기 위한 전향적 단일군 연구입니다. 1차 평가변수는 치료 관련 3등급 이상의 독성 발생 여부입니다. 본 연구는 MRIgRT와 RHT를 병합하여 안전한 선량 증가와 국소 종양 제어 향상을 목표로 합니다.
-
-- 총 16명의 절제 불가능한 국소 진행성 췌장암 환자가 등록 대상입니다.
-- 자기공명영상 유도 온라인 적응 방사선치료(MRIgRT)와 지역 온열치료(RHT)를 병합합니다.
-- 1차 평가변수는 치료 시작부터 완료 후 12개월까지의 치료 관련 3등급 이상의 독성입니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43111558/) · [DOI](https://doi.org/10.1007/s00066-026-02624-y) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43111558)</small>
-
----
-<a id="doi-10.21203-rs.3.rs-10861230-v1"></a>
-#### [호주 내 고령 췌장암 환자의 치료 양상 및 임상 결과: 실제 임상 데이터 분석](https://europepmc.org/article/PPR/PPR1380878)
-<small>Patterns of care and clinical outcomes for elderly patients in Australia with pancreatic cancer: analysis of real-world data</small>
-
-`프리프린트` `관찰연구` `치료 전반` `지지요법·삶의질` `수술` · 2026-11-30 · Europe PMC (preprint) · Research Square · 중요도 0.64
-
-이 연구는 호주의 23개 센터에서 수집된 데이터를 바탕으로 70세 이상의 고령 췌장암(pancreatic cancer, PC) 환자 2,232명을 대상으로 치료 양상과 결과를 분석했습니다. 환자들은 70~79세 그룹과 80세 이상 그룹으로 나누어 비교되었습니다. 분석 결과, 적극적인 치료를 받은 고령 환자들은 최적지지요법(best supportive care)만을 받은 환자들에 비해 전체 생존기간이 유의하게 더 높았습니다. 저자들은 나이 자체가 적극적인 치료 여부를 결정하는 유일한 기준이 되어야 하는 것은 아니라고 결론지었습니다.
-
-- 총 2,232명의 70세 이상 환자가 포함되었으며, 1,428명(64.0%)은 70~79세, 804명(36.0%)은 80세 이상이었습니다.
-- 진단 당시 수술 가능(resectable) 24.8%, 경계성 수술 가능(borderline resectable) 11.2%, 국소 진행성(unresectable locally advanced) 19.9%, 전이성(metastatic) 41.8%였습니다.
-- 70~79세 환자의 73.4%와 80세 이상 환자의 48.9%가 초기 수술을 받았습니다.
-- 모든 그룹에서 gemcitabine + nab-paclitaxel 병용요법이 가장 흔한 완화적 항암화학요법이었습니다.
-
-<small>[원문](https://europepmc.org/article/PPR/PPR1380878) · [DOI](https://doi.org/10.21203/rs.3.rs-10861230/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-10861230/v1)</small>
-
----
-<a id="pmid-43111442"></a>
-#### [급성 운동 및 단기 트레이닝 후 채취한 혈청이 체외 췌장암 세포에 미치는 영향: 두 건의 탐색적 짝지은 분석](https://pubmed.ncbi.nlm.nih.gov/43111442/)
-<small>Effects of Serum Collected After Acute Exercise and Short-Term Training on Pancreatic Cancer Cells in Vitro: Two Exploratory Paired Analyses</small>
-
-`논문` `전임상` `기초연구` `지지요법·삶의질` · 2026-11-30 · PubMed · Cancer Control · 중요도 0.61
-
-본 연구는 간담췌 수술을 앞둔 환자들을 대상으로 급성 운동 또는 4~5주의 단기 운동 프로그램 전후에 채취한 혈청이 체외 췌장암 세포주(MiaPaCa-2 및 PANC-1)에 미치는 영향을 조사했습니다. 급성 운동 직후에 채취한 혈청은 세포 생존력을 유의하게 감소시켰으나 세포 이동이나 침윤에는 영향을 주지 않았습니다. 반면 4~5주의 단기 트레이닝 프로그램 전후에 채취한 혈청은 세포 생존력, 이동, 침윤, 사이토카인 수치에 변화를 보이지 않았습니다. 초록에 명시되지 않은 결과는 초록에 명시되지 않았습니다.
-
-- 급성 운동 후 채취한 혈청은 MiaPaCa-2 세포의 생존력을 25.9%에서 17.6%로 감소시켰습니다 (p = 0.002).
-- 급성 운동 후 채취한 혈청은 PANC-1 세포의 생존력을 52.9%에서 39.6%로 감소시켰습니다 (p = 0.015).
-- 급성 운동은 CCL11, Flt3-L, CXCL1, CXCL2, IL-1α, IL-1RA, IL-7, CXCL10, CCL19, PD-L1, CCL5, TNF-α, TNF-β, TRAIL, VEGF의 혈청 수치를 유의하게 증가시켰습니다.
-- 4~5주의 단기 트레이닝 프로그램 전후의 혈청은 세포 생존력이나 사이토카인 수치에 차이를 보이지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43111442/) · [DOI](https://doi.org/10.1177/10732748261511115) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43111442)</small>
 
 ---

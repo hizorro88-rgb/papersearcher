@@ -24,7 +24,11 @@
  ],
  "id": "pmid:43257636",
  "importance": 0.81,
- "key_points_ko": [],
+ "key_points_ko": [
+  "만성 C형 간염 환자 178,579명 중 DAA 치료를 받은 환자는 115,877명(65%), 치료를 받지 않은 환자는 62,702명(35%)이었습니다.",
+  "DAA 치료는 췌장암 발생 위험 감소와 유의한 연관성을 보였습니다(조정된 위험비[AHR] 0.84, 95% 신뢰구간 0.74-0.96).",
+  "추적 관찰 4년 시점에서 DAA 치료군의 미치료군 대비 절대 위험 차이는 0.06%였으며, 이는 14.06%의 상대적 위험 감소에 해당했습니다."
+ ],
  "last_updated": "2026-12-31",
  "links": {
   "doi": "10.1001/jamaoncol.2026.5513",
@@ -46,11 +50,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43257636/"
  },
- "summary_ko": "IMPORTANCE: Pancreatic ductal adenocarcinoma (PDAC) has few modifiable risk factors. Hepatitis C virus (HCV), an oncovirus, is associated with PDAC in observational studies, but it is unclear whether treating HCV with curative direct-acting antiviral (DAA) therapy is associated with lower PDAC risk.",
- "summary_source": "excerpt",
+ "summary_ko": "만성 C형 간염 환자에서 직접작용 항바이러스제(DAA) 치료가 췌관선암(PDAC) 발생 위험 감소와 관련이 있는지 확인하기 위해 미국 재향군인건강관리국(VA)의 전자의무기록(2014~2022년)을 분석했습니다. 만성 C형 간염 환자 178,579명 중 DAA 치료를 받은 115,877명과 치료를 받지 않은 62,702명을 비교 분석했습니다. 분석 결과, DAA 치료를 받은 환자군은 치료를 받지 않은 환자군에 비해 췌장암 발생 위험이 유의하게 낮았습니다. 연구진은 C형 간염 치료가 췌장암 위험을 낮추는 조절 가능한 위험 인자인지 추가 연구가 필요하다고 결론지었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Risk of Pancreatic Cancer After Treatment of Hepatitis C Virus With Direct-Acting Antivirals",
- "title_ko": null,
+ "title_ko": "직접작용 항바이러스제(DAA)를 이용한 C형 간염 치료 후 췌장암 발생 위험",
  "trial": null,
  "type": "paper"
 }

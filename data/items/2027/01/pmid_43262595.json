@@ -1,0 +1,60 @@
+{
+ "abstract": "The acidic tumor microenvironment is a key driver of cancer aggressiveness, yet its impact on tumor metabolism in vivo remains incompletely understood. To address this, hyperpolarized 1 3C magnetic resonance spectroscopy (MRS) was used to monitor real-time metabolic conversion of [1-1 3C]pyruvate in pancreatic tumors. The hypothesis was tested that long-term adaptation of pancreatic cancer cells (Panc02) to extracellular acidosis (pH 6.7), followed by acute re-exposure to physiological pH 7.4 (mimicking conditions such as metastasis or revascularization) induces a hypermetabolic phenotype that persists in vivo. In vitro, long-term acid adaptation induced morphological remodeling of Panc02 cells without altering the mesenchymal phenotype. Both acute and chronic exposure to acidic conditions reduced glycolytic activity. However, upon re-exposure to physiological pH, acid-adapted cells exhibited a marked increase in glycolytic capacity and mitochondrial respiration, exceeding control levels and indicating pronounced metabolic plasticity. To validate these findings in vivo, control and acid-adapted Panc02 cells were orthotopically implanted into syngeneic mice. Tumors derived from acid-adapted cells showed increased pyruvate-to-lactate and pyruvate-to-alanine conversion as assessed by hyperpolarized 1 3C-MRS, demonstrating enhanced metabolic exchange flux in vivo. Collectively, these results indicate that adaptation to extracellular acidosis induces a latent metabolic state that drives increased metabolic activity upon re-exposure to physiological pH.",
+ "authors": [
+  "Fries LM",
+  "Mitrega J",
+  "Hune TLK",
+  "Napp J",
+  "Boshnakovska A",
+  "Pethö Z",
+  "Santi MD",
+  "Rehling P"
+ ],
+ "categories": [
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2027-01-01",
+ "history": [
+  {
+   "date": "2027-01-01",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43262595",
+ "importance": 0.57,
+ "key_points_ko": [
+  "산성 환경(pH 6.7)에 적응된 췌장암 세포는 생리적 정상 산도(pH 7.4)로 복귀 시 해당능과 미토콘드리아 호흡이 대조군 수준 이상으로 현저히 증가했습니다.",
+  "마우스 체내 실험에서 과분극 13C-MRS 분석 결과, 산성 적응 유래 췌장암 조직에서 피루브산이 젖산 및 알라닌으로 전환되는 대사 교환 흐름이 크게 증가했습니다."
+ ],
+ "last_updated": "2027-01-01",
+ "links": {
+  "doi": "10.1002/advs.79222",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43262595"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-31",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Adv Sci (Weinh)",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43262595/"
+ },
+ "summary_ko": "산성 종양 미세환경이 췌장암 대사에 미치는 영향을 평가하기 위해 과분극 13C 자기공명분광법(MRS)을 활용한 전임상 연구가 진행되었습니다. 연구진은 췌장암 세포를 장기간 산성 환경(pH 6.7)에 적응시킨 후 생리적 산도(pH 7.4)에 다시 노출시켜 전이나 혈관 재형성 상태를 모사했습니다. 실험 결과, 산성에 적응했던 췌장암 세포는 생리적 산도에 다시 노출되었을 때 해당 작용과 미토콘드리아 호흡 능력이 대조군보다 크게 증가했습니다. 마우스 동물 모델에서도 산성 적응 종양이 피루브산에서 젖산 및 알라닌으로의 전환율이 높아져 생체 내 대사 활성이 현저히 증가함을 확인했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Hyperpolarized 1 3C-Pyruvate Reveals Enhanced Metabolic Activity in Acid-Adapted Pancreatic Tumors in Vivo",
+ "title_ko": "과분극 13C-피루브산 자기공명분광법을 통해 확인한 산성 환경 적응 췌장암의 생체 내 대사 활성 증가",
+ "trial": null,
+ "type": "paper"
+}

@@ -1,0 +1,62 @@
+{
+ "abstract": "This narrative review follows patients with pancreatic ductal adenocarcinoma from risk assessment and investigation of symptoms through treatment, recurrence, and supportive care. We examined clinical trials, observational cohorts, registries, and guidelines identified by targeted searches through November 27, 2026. A stage-specific reference table pairs each median overall survival estimate with the study population, treatment setting, and starting point for follow-up. In a UK cohort of 411 consecutive patients undergoing upfront resection, median overall survival was 21 months from surgery. In PRODIGE 24, patients fit for trial entry 3–12 weeks after resection had median overall survival of 53.5 months with modified FOLFIRINOX and 35.5 months with gemcitabine, measured from postoperative randomization. At five referral centers, median overall survival from tissue diagnosis among patients starting FOLFIRINOX or modified FOLFIRINOX was 23.2 months for borderline resectable disease and 18.7 months for locally advanced disease. In previously treated metastatic disease, median overall survival from randomization in RASolute 302 was 13.2 months with daraxonrasib and 6.7 months with investigator-selected chemotherapy in the overall trial population. For counseling, select the estimate that matches the patient’s disease extent, treatment history, fitness, and current point in care.",
+ "authors": [
+  "Singh S",
+  "Singh N."
+ ],
+ "categories": [
+  "treatment",
+  "surgery",
+  "drug",
+  "diagnosis"
+ ],
+ "entities": [
+  "daraxonrasib",
+  "folfirinox"
+ ],
+ "evidence": "review",
+ "first_seen": "2027-01-01",
+ "history": [
+  {
+   "date": "2027-01-01",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "doi:10.20944/preprints202612.3270.v1",
+ "importance": 0.57,
+ "key_points_ko": [
+  "수술 후 PRODIGE 24 임상시험에 등록된 환자의 중앙 전체 생존기간은 수정된 FOLFIRINOX(mFOLFIRINOX)군 53.5개월, gemcitabine(젬시타빈)군 35.5개월이었습니다.",
+  "선행 수술을 받은 영국 코호트 411명의 수술 후 중앙 전체 생존기간은 21개월이었습니다.",
+  "조직 진단 시점부터 (수정된) FOLFIRINOX 치료를 받은 환자의 중앙 전체 생존기간은 경계성 절제 가능 질환 23.2개월, 국소 진행성 질환 18.7개월이었습니다.",
+  "이전 치료를 받은 전이성 췌장암 대상의 RASolute 302 연구에서 중앙 전체 생존기간은 daraxonrasib(다락소나십)군 13.2개월, 연구자 선택 항암치료군 6.7개월이었습니다."
+ ],
+ "last_updated": "2027-01-01",
+ "links": {
+  "doi": "10.20944/preprints202612.3270.v1",
+  "nct": [],
+  "pmcid": null,
+  "pmid": null
+ },
+ "pub_types": [
+  "Preprint"
+ ],
+ "published_at": "2026-12-29",
+ "relevance": 0.6,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Preprints.org",
+  "name": "Europe PMC (preprint)",
+  "url": "https://europepmc.org/article/PPR/PPR1404851"
+ },
+ "summary_ko": "췌관선암종 환자의 위험도 평가부터 증상 검사, 치료, 재발 및 지지요법까지의 과정을 종합적으로 정리한 종설(narrative review)입니다. 임상시험, 관찰 코호트, 등록자료 및 가이드라인을 분석하여 질환 상태와 치료 시점에 따른 중앙 전체 생존기간(mOS) 기준을 정리했습니다. 즉각적인 수술 코호트, 수술 후 보조요법, 경계성 절제 가능 및 국소 진행성 병기, 그리고 전이성 병기에서의 주요 생존 수치를 비교했습니다. 환자 상담 시에는 환자의 병기, 치료 이력, 전신 상태 및 현재 치료 시점에 부합하는 수치를 참조하도록 권고했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Pancreatic Ductal Adenocarcinoma: Epidemiology, Diagnosis, Treatment, and Stage-Specific Survival",
+ "title_ko": "췌관선암종: 역학, 진단, 치료 및 병기별 생존율",
+ "trial": null,
+ "type": "preprint"
+}

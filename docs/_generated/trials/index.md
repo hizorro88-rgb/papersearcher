@@ -74,7 +74,7 @@ search:
 | [수술 전후 고위험 절제 가능 및 경계성 절제 가능 췌장암 환자를 위한 HRS-4642 병용요법 3상 임상시험](NCT07900789.md) | 3상 | 모집 중 | HRS -4642 + SHR-1316+ Gemcitabine Hydrochloride for Injectio | - | 2026-12-10 |
 | [TROP2 CAR-NK 세포와 belzutifan 병용 요법을 평가하는 췌장암 1/2상 임상시험](NCT07377526.md) | 1상/2상 | 모집 중 | TGFBR2 KO CAR27/IL-15 NK cells | - | 2026-12-09 |
 | [진행성 췌장암 환자를 대상으로 하는 GKL-006 주사제에 대한 연구](NCT07777211.md) | 1상/2상 | 모집 중 | GKL-006 injection, Nab-paclitaxel and Gemcitabine | - | 2026-11-04 |
-| [새로 진단된 전이성 췌장관암종 환자를 대상으로 VS-7375를 평가하는 3상 임상시험](NCT07963059.md) | 3상 | 모집 중 | VS-7375, Cetuximab (EGFR inhibitor), gemcitabine + nab-pacli | - | 2026-12-29 |
+| [새로 진단된 전이성 췌관선암 환자를 대상으로 VS-7375를 평가하는 3상 임상시험](NCT07963059.md) | 3상 | 모집 중 | VS-7375, Cetuximab (EGFR inhibitor), gemcitabine + nab-pacli | - | 2026-12-29 |
 | [전이성 췌장암 2차 치료에서 글루포스파미드 대 5-FU 비교 3상 임상시험](NCT01954992.md) | 3상 | 모집 중 | Glufosfamide, Fluorouracil | - | 2026-10-07 |
 | [췌장암 선별검사 연구-5 (CAPS5)](NCT02000089.md) | 3상 | 모집 중 | Secretin, MRI, Tumor marker gene test with CA19-9 | - | 2026-10-22 |
 | [소수전이성 췌장암 환자를 위한 전이 병변 국소 치료(EXPAND) 3상 무작위 배정 임상시험](NCT06593431.md) | 3상 | 모집 중 | Consolidative Radiation | - | 2026-10-06 |
@@ -172,7 +172,7 @@ search:
 | [국소 진행성 췌장암 환자를 대상으로 한 nimotuzumab, serplulimab 및 항암화학요법 병용 임상 2상 시험](NCT07961447.md) | 2상 | 모집 예정 | Nimotuzumab, Serplulimab, Gemcitabine+Albumin-bound paclitax | - | 2026-11-27 |
 | [진행성 또는 전이성 고형암 환자에서 PidnaruleX(CX-5461)와 Tislelizumab 병용 투여 연구](NCT08004295.md) | 1상/2상 | 모집 예정 | Pidnarulex (at a lower dose), Pidnarulex (at a medium dose), | - | 2026-12-21 |
 | [간 전이 췌장암 환자에서 전신 항암 치료와 간 전이 소락술 병행 치료 대 항암 단독 치료의 2상 임상시험](NCT08008832.md) | 2상 | 모집 예정 | Systemic chemotherapy alone, Microwave Ablation, Cryoablatio | - | 2026-12-22 |
-| [정위체부방사선치료(SBRT)를 통한 효과적인 RAS 억제 유지](NCT08018530.md) | 1상/2상 | 모집 예정 | Daraxonrasib, Radiation Therapy- Metronomic, multi-site SBRT | - | 2026-12-29 |
+| [전이성 췌장암 환자에서 다락소나십과 체부 정위 방사선 치료 병용요법의 안전성을 평가하는 1/2상 임상시험](NCT08018530.md) | 1상/2상 | 모집 예정 | Daraxonrasib, Radiation Therapy- Metronomic, multi-site SBRT | - | 2026-12-29 |
 | [수술을 받은 췌장암 환자에서 HR070803+oxaliplatin+5-fluorouracil/LV 병용요법과 gemcitab…](NCT06217042.md) | 3상 | 모집 예정 | HR070803; Oxaliplatin; 5Fluorouracil; Calcium folinate, gemc | - | 2024-01-22 |
 | [췌장암 수술 후 보조치료로서 리포조말 이리노테칸+옥살리플라틴+S-1 병용요법과 젬시타빈+카페시타빈 병용요법을 비교하는 3상…](NCT06571461.md) | 3상 | 모집 예정 | Liposomal Irinotecan, Oxaliplatin, S-1, Gemcitabine, Capecit | - | 2024-08-27 |
 | [고령 환자 대상 주요 간절제술 및 췌십이지장절제술에서 포괄적 노인 관리가 이병률 및 삶의 질에 미치는 영향](NCT06999512.md) | 2상/3상 | 모집 예정 | Comprehensive Geriatric Assessment | - | 2025-05-31 |
@@ -199,7 +199,7 @@ search:
 | [수술 전 ASP2138 투여 및 수술 후 보조 항암화학요법을 평가하는 췌관선암 환자 대상 1상 임상시험](NCT07024615.md) | 1상 | 모집 중 | ASP2138, Oxaliplatin, Leucovorin, 5-FU, Irinotecan, Gemcitab | - | 2026-11-13 |
 | [복강 내 paclitaxel 및 NALIRIFOX 병용요법을 이용한 복막 전이 췌관선암 임상시험](NCT07030283.md) | 1상 | 모집 중 | Paclitaxel, NALIRIFOX | - | 2026-11-24 |
 | [국소 진행성 또는 전이성 췌장암 환자를 위한 Myc 저해제 OMO-103 초기 임상시험](NCT07089940.md) | 초기 1상 | 모집 중 | Biopsy Procedure, Biospecimen Collection, Computed Tomograph | - | 2026-10-06 |
-| [진행성 고형암 환자를 대상으로 한 연구 치료제 PF-08046876에 관한 연구](NCT07090499.md) | 1상 | 모집 중 | PF-08046876, Pembrolizumab, Cisplatin, Carboplatin | - | 2026-12-29 |
+| [진행성 고형암 환자를 대상으로 한 신약 PF-08046876의 1상 임상시험](NCT07090499.md) | 1상 | 모집 중 | PF-08046876, Pembrolizumab, Cisplatin, Carboplatin | - | 2026-12-29 |
 | [불응성 또는 재발성 전이성 암 성인 환자를 대상으로 한 STRO-004 연구](NCT07227168.md) | 1상 | 모집 중 | STRO-004, Pembrolizumab | - | 2026-12-16 |
 | [췌장암 환자에서 약물 반응의 체내 평가를 위한 이식형 마이크로디바이스 파일럿 연구](NCT07254091.md) | 초기 1상 | 모집 중 | Device Arm with Therapeutic Agents | - | 2026-10-29 |
 | [진행성 KRAS G12V 변이 고형암 환자를 대상으로 하는 RMC-5127 연구](NCT07349537.md) | 1상 | 모집 중 | RMC-5127, daraxonrasib, cetuximab, pembrolizumab | - | 2026-12-17 |
@@ -369,10 +369,10 @@ search:
 
 | 시험명 | 단계 | 상태 | 시험 약물 | 국내 기관 | 갱신 |
 |---|---|---|---|---|---|
-| [진행성 불응성 고형암, 림프종 또는 다발성 골수종 환자를 위한 유전자 검사 기반 맞춤형 치료 임상시험 (MATCH 스크리닝…](NCT02465060.md) | 2상 | 진행 중(모집 종료) | Adavosertib, Afatinib, Afatinib Dimaleate, Binimetinib, Biop | - | 2026-12-29 |
-| [진행성 췌장암 환자의 체중 안정화를 위한 Telotristat Ethyl 임상시험](NCT03910387.md) | 2상 | 완료 | Gemcitabine, Nab-paclitaxel, Telotristat Ethyl | - | 2026-12-29 |
-| [악성 고형암 환자를 대상으로 한 GEN1042의 안전성 및 항암 활성 임상시험](NCT04083599.md) | 1상/2상 | 완료 | GEN1042, Pembrolizumab, Cisplatin, Carboplatin, 5-FU, Gemcit | 7곳 | 2026-12-29 |
-| [전이성 췌장암 치료를 위한 젬시타빈과 냅-파클리탁셀의 생물학적 최적화 투여 일정 연구](NCT04115163.md) | 2상 | 진행 중(모집 종료) | Gemcitabine, Nab-paclitaxel | - | 2026-12-29 |
+| [진행성 난치성 고형암, 림프종 또는 다발성 골수종 환자 대상 유전자 검사 기반 표적 치료 임상시험 (MATCH 스크리닝 연구)](NCT02465060.md) | 2상 | 진행 중(모집 종료) | Adavosertib, Afatinib, Afatinib Dimaleate, Binimetinib, Biop | - | 2026-12-29 |
+| [진행성 췌장암 환자의 체중 안정성을 높이기 위한 텔로트리스타트 에틸의 2상 임상시험](NCT03910387.md) | 2상 | 완료 | Gemcitabine, Nab-paclitaxel, Telotristat Ethyl | - | 2026-12-29 |
+| [악성 고형암 환자를 대상으로 한 GEN1042의 안전성 및 항종양 활성 임상시험](NCT04083599.md) | 1상/2상 | 완료 | GEN1042, Pembrolizumab, Cisplatin, Carboplatin, 5-FU, Gemcit | 7곳 | 2026-12-29 |
+| [전이성 췌장암 환자를 위한 젬시타빈 및 냅-파클리탁셀의 생물학적 최적화 투여 일정 2상 임상시험](NCT04115163.md) | 2상 | 진행 중(모집 종료) | Gemcitabine, Nab-paclitaxel | - | 2026-12-29 |
 | [전이성 췌장암 환자를 대상으로 한 EDV 나노셀 치료제와 젬시타빈 및 냅-파클리탁셀 병용요법 평가 임상시험](NCT07049055.md) | 1상/2상 | 일시 중단 | E-EDV-D682, EDV-GC, Gemcitabine, Nab paclitaxel. | - | 2026-12-28 |
 | [건강한 참가자를 대상으로 정맥 투여된 HRS-4642의 약동학에 미치는 Itraconazole의 영향을 평가하기 위한 연구](NCT07906691.md) | 1상 | 진행 중(모집 종료) | HRS4642, Itraconazole Capsules | - | 2026-12-28 |
 | [전이성 췌장암 환자를 위한 1차 치료 임상시험](NCT03487016.md) | 2상 | 완료 | Gemcitabine, Nab-paclitaxel, 5-FU, Irinotecan Liposomal Inje | - | 2026-12-28 |

@@ -8,8 +8,8 @@
   "Furukawa M"
  ],
  "categories": [
-  "drug",
-  "treatment"
+  "treatment",
+  "drug"
  ],
  "entities": [
   "gem-nabp"
@@ -25,7 +25,12 @@
  ],
  "id": "pmid:43254516",
  "importance": 0.69,
- "key_points_ko": [],
+ "key_points_ko": [
+  "중앙 전체 생존기간(OS)은 GnP군 11.4개월, GEM군 9.1개월이었습니다(위험비 0.80; 95% 신뢰구간 0.56-1.16).",
+  "객관적 반응률(ORR)은 GnP군이 37%로 GEM군(6%)보다 유의하게 높았습니다(p<0.001).",
+  "부작용으로 인한 치료 중단율은 GnP군 32%, GEM군 15%로 병용요법에서 더 높았습니다(p=0.033).",
+  "80세 이상이면서 전신수행상태(PS)가 0-1인 환자군에서 G8 점수와 치료법 간의 유의미한 상호작용이 관찰되었습니다(p=0.005)."
+ ],
  "last_updated": "2026-12-31",
  "links": {
   "doi": "10.21873/anticanres.18554",
@@ -47,11 +52,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43254516/"
  },
- "summary_ko": "BACKGROUND/AIM: The association between chemotherapy regimen and survival may differ among older patients with advanced pancreatic cancer (APC). We explored variation in observed survival associations for gemcitabine plus nab-paclitaxel (GnP) versus gemcitabine monotherapy (GEM) according to age, performance status (PS), and Geriatric 8 (G8) score.",
- "summary_source": "excerpt",
+ "summary_ko": "75세 이상의 고령 진행성 췌장암 환자 122명을 대상으로 1차 항암치료로 젬시타빈+nab-파클리탁셀(GnP) 병용요법과 젬시타빈(GEM) 단독요법의 경과를 후향적으로 분석했습니다. 전체 환자의 중앙 전체 생존기간(OS)은 GnP군 11.4개월, GEM군 9.1개월로 나타났습니다. GnP군은 반응률이 더 높았으나 부작용으로 인한 치료 중단 빈도 또한 더 높았습니다. 특히 80세 이상이면서 전신수행능력이 양호한 환자에서는 노인 평가 도구인 G8 점수에 따라 치료별 생존 연관성에 차이가 관찰되었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Heterogeneity in Observed Survival Associations With Gemcitabine Plus Nab-paclitaxel Versus Gemcitabine in Older Patients With Advanced Pancreatic Cancer",
- "title_ko": null,
+ "title_ko": "고령 진행성 췌장암 환자에서 젬시타빈+nab-파클리탁셀과 젬시타빈 단독 요법의 생존 연관성 분석",
  "trial": null,
  "type": "paper"
 }

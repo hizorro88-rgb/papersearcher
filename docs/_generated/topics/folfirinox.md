@@ -22,7 +22,7 @@ search:
 | 시험 | 단계 | 상태 | 국내 |
 |---|---|---|---|
 | [국소 진행성 췌장암 환자에서 전신 항암화학요법과 정위적 자기공명유도 적응방사선치료(SMART)를 비교하는 제3상 임상시험(M…](../trials/NCT07983924.md) | 3상 | 모집 예정 | - |
-| [새로 진단된 전이성 췌장관암종 환자를 대상으로 VS-7375를 평가하는 3상 임상시험](../trials/NCT07963059.md) | 3상 | 모집 중 | - |
+| [새로 진단된 전이성 췌관선암 환자를 대상으로 VS-7375를 평가하는 3상 임상시험](../trials/NCT07963059.md) | 3상 | 모집 중 | - |
 | [췌장 췌관선암 환자의 췌십이지장절제술 시 전중췌장절제술의 효과를 평가하는 임상시험](../trials/NCT07946380.md) | 해당 없음 | 모집 중 | - |
 | [MTAP 결손 췌장암 환자에서 수술 전후 navlimetostat와 변형 FOLFIRINOX 병용요법에 대한 연구](../trials/NCT07905131.md) | 1상/2상 | 모집 예정 | - |
 | [췌장암 치료를 위한 항말라리아제 메플로퀸(Mefloquine) 약물 재창출 1상 임상시험](../trials/NCT07875907.md) | 1상 | 모집 예정 | - |
@@ -109,15 +109,37 @@ search:
 | [진행성 췌장선암 치료에서 항암화학요법과 비가역적 전기천공법(IRE)](../trials/NCT03484299.md) | 1상 | 모집 중 | - |
 | [경계성 절제 가능 췌장암 환자에서 방사선치료와 병용한 수술 전 선행치료로서 CAN-2409의 2상 임상시험](../trials/NCT02446093.md) | 2상 | 완료 | - |
 
-## 타임라인 (52)
+## 타임라인 (53)
 
 <a id="pmid-43254732"></a>
-#### [Pathologic Predictors of Survival in Pancreatic Ductal Adenocarcinoma After Neoadjuvant Chemotherapy and Upfront Surgery](https://pubmed.ncbi.nlm.nih.gov/43254732/)
-`논문` `관찰연구` `치료 전반` `수술` · 2026-12-29 · PubMed · J Surg Oncol · 중요도 0.75
+#### [선행항암화학요법 후 및 즉각 수술 후 췌관선암의 생존을 예측하는 병리학적 요인](https://pubmed.ncbi.nlm.nih.gov/43254732/)
+<small>Pathologic Predictors of Survival in Pancreatic Ductal Adenocarcinoma After Neoadjuvant Chemotherapy and Upfront Surgery</small>
 
-INTRODUCTION: Neoadjuvant chemotherapy (NAC) has been utilized to improve outcomes of patients with pancreatic ductal adenocarcinoma. It is unknown whether having favorable pathologic characteristics after NAC is equivalent to having them present at the time of upfront surgery (US).
+`논문` `관찰연구` `수술` `치료 전반` · 2026-12-29 · PubMed · J Surg Oncol · 중요도 0.75
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43254732/) · [DOI](https://doi.org/10.1002/jso.70505) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43254732)</small>
+2010년부터 2022년 사이 췌관선암으로 췌장 절제술을 받은 환자 781명을 대상으로 선행항암화학요법(NAC)과 즉각 수술(US) 후 병리학적 특성과 생존 결과를 비교 분석한 연구입니다. NAC를 받은 439명의 환자는 대부분 FOLFIRINOX(폴피리녹스) 또는 젬시타빈/납-파클리탁셀을 2개월 이상 투여받았습니다. NAC를 받은 환자들은 진단 시 더 진행된 상태였으나 최종 수술 병리에서는 더 양호한 병기를 보였습니다. 동일한 병리학적 조건에서 NAC군은 즉각 수술군과 비교하여 동등하거나 더 우수한 생존 결과를 나타냈습니다.
+
+- 절제술 환자 781명 중 439명(56.2%)이 2개월 이상의 선행항암 치료를 받았으며, 95.1%가 FOLFIRINOX 또는 젬시타빈/납-파클리탁셀을 투여받았습니다.
+- 선행항암을 받은 환자들은 임상적으로 더 진행된 종양이었음에도 최종 병리 검사에서 더 양호한 병기를 기록했습니다.
+- 병리학적 림프절 병기 및 절제연 상태는 선행항암군과 즉각 수술군 모두에서 전체 생존기간(OS)을 예측하는 유의미한 인자였습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43254732/) · [DOI](https://doi.org/10.1002/jso.70505) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43254732)</small>
+
+---
+<a id="doi-10.20944-preprints202612.3270.v1"></a>
+#### [췌관선암종: 역학, 진단, 치료 및 병기별 생존율](https://europepmc.org/article/PPR/PPR1404851)
+<small>Pancreatic Ductal Adenocarcinoma: Epidemiology, Diagnosis, Treatment, and Stage-Specific Survival</small>
+
+`프리프린트` `종설` `치료 전반` `수술` `신약·치료제` `진단·조기발견` · 2026-12-29 · Europe PMC (preprint) · Preprints.org · 중요도 0.57
+
+췌관선암종 환자의 위험도 평가부터 증상 검사, 치료, 재발 및 지지요법까지의 과정을 종합적으로 정리한 종설(narrative review)입니다. 임상시험, 관찰 코호트, 등록자료 및 가이드라인을 분석하여 질환 상태와 치료 시점에 따른 중앙 전체 생존기간(mOS) 기준을 정리했습니다. 즉각적인 수술 코호트, 수술 후 보조요법, 경계성 절제 가능 및 국소 진행성 병기, 그리고 전이성 병기에서의 주요 생존 수치를 비교했습니다. 환자 상담 시에는 환자의 병기, 치료 이력, 전신 상태 및 현재 치료 시점에 부합하는 수치를 참조하도록 권고했습니다.
+
+- 수술 후 PRODIGE 24 임상시험에 등록된 환자의 중앙 전체 생존기간은 수정된 FOLFIRINOX(mFOLFIRINOX)군 53.5개월, gemcitabine(젬시타빈)군 35.5개월이었습니다.
+- 선행 수술을 받은 영국 코호트 411명의 수술 후 중앙 전체 생존기간은 21개월이었습니다.
+- 조직 진단 시점부터 (수정된) FOLFIRINOX 치료를 받은 환자의 중앙 전체 생존기간은 경계성 절제 가능 질환 23.2개월, 국소 진행성 질환 18.7개월이었습니다.
+- 이전 치료를 받은 전이성 췌장암 대상의 RASolute 302 연구에서 중앙 전체 생존기간은 daraxonrasib(다락소나십)군 13.2개월, 연구자 선택 항암치료군 6.7개월이었습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1404851) · [DOI](https://doi.org/10.20944/preprints202612.3270.v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.20944/preprints202612.3270.v1)</small>
 
 ---
 <a id="pmid-43251416"></a>

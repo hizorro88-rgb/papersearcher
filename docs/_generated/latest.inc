@@ -1,6 +1,6 @@
-<div class="ps-stats"><div class="ps-stat"><b>2,099</b><span>누적 수집<br><small>논문·소식 1,399 · 임상시험 700</small></span></div><div class="ps-stat"><b>+13</b><span>오늘 신규<br><small>갱신 36건</small></span></div><div class="ps-stat"><b>34</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
+<div class="ps-stats"><div class="ps-stat"><b>2,108</b><span>누적 수집<br><small>논문·소식 1,408 · 임상시험 700</small></span></div><div class="ps-stat"><b>+9</b><span>오늘 신규<br><small>갱신 9건</small></span></div><div class="ps-stat"><b>34</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
 
-최근 수집일: [2026-12-31](_generated/daily/2026/12/31.md)
+최근 수집일: [2027-01-01](_generated/daily/2027/01/01.md)
 
 <a id="nct-nct07409272"></a>
 #### [KRAS G12D 변이 전이성 췌장암 환자를 대상으로 mFOLFIRINOX 또는 NALIRIFOX 병용 setidegrasib의 유효성 및 안전성을 평가하는 3상 임상시험](https://clinicaltrials.gov/study/NCT07409272)

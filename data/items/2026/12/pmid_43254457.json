@@ -12,10 +12,11 @@
  ],
  "categories": [
   "diagnosis",
-  "surgery"
+  "surgery",
+  "basic"
  ],
  "entities": [],
- "evidence": "other",
+ "evidence": "preclinical",
  "first_seen": "2026-12-31",
  "history": [
   {
@@ -25,8 +26,12 @@
   }
  ],
  "id": "pmid:43254457",
- "importance": 0.63,
- "key_points_ko": [],
+ "importance": 0.57,
+ "key_points_ko": [
+  "H2S 반응성 아지드(azido) 기와 점도 민감성 구조를 결합한 비오틴 표적 형광 탐침 BHV-N3를 개발했습니다.",
+  "H2S 존재 및 고점도 환경이 동시에 갖춰지면 690nm 파장에서 형광이 크게 증폭되는 특성을 보입니다.",
+  "세포 및 동물 모델 실험(in vitro 및 in vivo)에서 췌장암 조직에 선택적으로 축적되어 정확한 진단과 형광 유도 수술 절제를 지원했습니다."
+ ],
  "last_updated": "2026-12-31",
  "links": {
   "doi": "10.1016/j.aca.2026.346674",
@@ -48,11 +53,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43254457/"
  },
- "summary_ko": "BACKGROUND: Accurate detection and precise surgical resection of pancreatic cancer are essential for improving patient survival outcomes. Research has demonstrated that cancer cells exhibit markedly elevated intracellular H2S levels/viscosity relative to normal cells, suggesting these parameters have potential utility as diagnostic biomarkers for cancer.",
- "summary_source": "excerpt",
+ "summary_ko": "췌장암 세포의 특성인 높은 황화수소(H2S) 농도와 점도를 동시에 감지하는 비오틴(biotin) 표적 근적외선(NIR) 형광 탐침 BHV-N3가 개발되었습니다. 이 탐침은 H2S와 높은 점도 조건에 동시에 노출될 때 690nm 파장에서 강한 형광 신호를 방출하도록 설계되었습니다. 세포 및 동물 실험을 통해 비오틴 수용체를 통해 췌장암 세포에 선택적으로 축적되며 정밀 진단 및 형광 유도 수술 절제가 가능함을 확인했습니다. 이 연구 결과는 췌장암의 정확한 시각화와 완전한 수술 절제를 위한 새로운 전략을 제시합니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Biotin-targeted NIR fluorescent probe for dual imaging of H2S and viscosity in pancreatic tumor detection and image-guided resection",
- "title_ko": null,
+ "title_ko": "췌장암 진단 및 영상 유도 수술 절제를 위한 황화수소와 점도 이중 영상화 비오틴 표적 근적외선 형광 탐침",
  "trial": null,
  "type": "paper"
 }
