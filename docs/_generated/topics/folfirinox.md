@@ -40,7 +40,7 @@ search:
 | [경계성 절제 가능 췌장암 환자에서 선행치료 후 동맥내 미세관류 젬시타빈(gemcitabine)을 평가하는 제1/2상 PRIS…](../trials/NCT07477418.md) | 1상/2상 | 초대 모집 | - |
 | [CLDN18.2 양성 국소 진행성 절제 불가능 또는 전이성 췌장암 환자를 위한 화학요법과 병용한 ANO31905 1/2상 임…](../trials/NCT07444541.md) | 1상/2상 | 모집 중 | - |
 | [KRAS G12D 변이 전이성 췌장암 환자를 대상으로 mFOLFIRINOX 또는 NALIRIFOX 병용 setidegrasi…](../trials/NCT07409272.md) | 3상 | 모집 중 | 10 |
-| [MTAP 결손 췌장암 환자를 대상으로 BMS-986504를 평가하는 2상 임상시험](../trials/NCT07283705.md) | 2상 | 모집 중 | - |
+| [MTAP 결손 췌장암 환자를 대상으로 한 BMS-986504의 2상 임상시험](../trials/NCT07283705.md) | 2상 | 모집 중 | - |
 | [전이성 췌장암 환자를 위한 종양치료전자기장(TTFields)과 화학요법(modFOLFIRINOX) 병용 임상시험](../trials/NCT07284277.md) | 1상/2상 | 모집 중 | - |
 | [전이성 췌장암 환자에서 펠세타코플란과 mFOLFIRINOX 병용 요법을 평가하는 1/2상 임상시험](../trials/NCT07214298.md) | 1상/2상 | 모집 중 | - |
 | [경계성 절제 가능 및 국소 진행성 췌장암 환자에서 PD-L1 항체와 병용한 AG 요법 후 FOLFIRINOX 요법을 시행하는…](../trials/NCT07208539.md) | 2상 | 모집 예정 | - |
@@ -109,8 +109,23 @@ search:
 | [진행성 췌장선암 치료에서 항암화학요법과 비가역적 전기천공법(IRE)](../trials/NCT03484299.md) | 1상 | 모집 중 | - |
 | [경계성 절제 가능 췌장암 환자에서 방사선치료와 병용한 수술 전 선행치료로서 CAN-2409의 2상 임상시험](../trials/NCT02446093.md) | 2상 | 완료 | - |
 
-## 타임라인 (53)
+## 타임라인 (54)
 
+<a id="pmid-43262803"></a>
+#### [췌관선암에서 폴피리녹스(FOLFIRINOX) 치료 후 잔존 암과 관련된 조직 특이적 전사 특징 및 추정 ceRNA 유사 네트워크 분석](https://pubmed.ncbi.nlm.nih.gov/43262803/)
+<small>Tissue-specific transcriptional features and putative ceRNA-Like networks associated with residual disease following FOLFIRINOX in pancreatic ductal adenocarcinoma</small>
+
+`논문` `전임상` `치료 전반` `기초연구` `신약·치료제` `수술` · 2026-12-31 · PubMed · Transl Oncol · 중요도 0.61
+
+본 연구는 수술 전 선행치료로 폴피리녹스(FOLFIRINOX) 8주기를 투여받은 후 수술 시 잔존 암세포가 확인된 췌관선암 환자와 치료를 받지 않은 환자의 원발암 조직 및 환자 유래 오가노이드 전사체 데이터를 통합 분석했습니다. 분석 결과, 실제 종양 조직과 오가노이드 간의 전사 반응은 일치도가 낮았습니다. 종양 미세환경(TME)과 연관된 FGB 유전자가 잔존 암 조직에서 유의하게 조절되었으며, CR2 및 CXCR2에서도 강한 경향성이 관찰되었습니다. 또한 AL034397.3 및 AC090340.1과 같은 긴 비암호화 RNA(lncRNA)가 관여하는 ceRNA 유사 조절 축이 확인되어 향후 치료 반응 및 잔존 암 연구를 위한 기초 가설을 제시했습니다.
+
+- 폴피리녹스 치료 후 잔존 암 조직과 오가노이드 간의 전사체 반응 일치도는 제한적이었습니다.
+- 상호작용 검정 결과 종양 구획 특이적 조절 유전자로 FGB(FDR 보정 p < 0.05)가 유의하게 확인되었고, CR2(FDR = 0.054) 및 CXCR2(FDR = 0.063)가 경향성을 보였습니다.
+- AL034397.3 및 AC090340.1 lncRNA와 let-7 패밀리, miR-23a-3p 등의 마이크로RNA(miRNA)가 연결된 추정 ceRNA 유사 조절 네트워크가 확인되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43262803/) · [DOI](https://doi.org/10.1016/j.tranon.2026.103191) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43262803)</small>
+
+---
 <a id="pmid-43254732"></a>
 #### [선행항암화학요법 후 및 즉각 수술 후 췌관선암의 생존을 예측하는 병리학적 요인](https://pubmed.ncbi.nlm.nih.gov/43254732/)
 <small>Pathologic Predictors of Survival in Pancreatic Ductal Adenocarcinoma After Neoadjuvant Chemotherapy and Upfront Surgery</small>

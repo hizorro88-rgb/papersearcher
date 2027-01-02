@@ -6,6 +6,9 @@
   "Pourasghary S"
  ],
  "categories": [
+  "diagnosis",
+  "surgery",
+  "treatment",
   "basic"
  ],
  "entities": [],
@@ -20,7 +23,11 @@
  ],
  "id": "pmid:43261331",
  "importance": 0.61,
- "key_points_ko": [],
+ "key_points_ko": [
+  "난소암 수술 후 약 23년 만에 혈색소(헤모글로빈) 수치가 11.7g/dL에서 7.5g/dL로 급격히 감소하는 위 출혈 증상이 발생했습니다.",
+  "종양 크기는 77×93mm로 위와 췌장을 연속적으로 침범하였으며, 국소 림프절 10개 중 2개에서 전이가 확인되었습니다.",
+  "면역조직화학 검사에서 CK7, WT1, PAX8 양성 및 p53 비정상 음성 패턴을 보여 난소 기원의 장액성 암종 재발에 부합했습니다."
+ ],
  "last_updated": "2027-01-01",
  "links": {
   "doi": "10.2147/IMCRJ.S651575",
@@ -43,11 +50,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43261331/"
  },
- "summary_ko": "Very late recurrence of epithelial ovarian carcinoma is exceptionally uncommon, and involvement of the stomach and pancreas may create substantial diagnostic challenges by mimicking primary gastrointestinal or pancreatic neoplasms. We report a 44-year-old woman who presented with hematemesis and hemodynamic instability approximately 23 years after bilateral oophorectomy and omentectomy for ovarian serous carcinoma with omental involvement.",
- "summary_source": "excerpt",
+ "summary_ko": "23년 전 난소 장액성 암종으로 양측 난소절제술 등을 받았던 44세 여성이 대량 토혈과 혈역학적 불안정으로 내원한 증례입니다. 초기 내시경 및 CT 검사에서 췌장을 침범한 위장관기질종양(GIST)이 의심되는 77×93mm 크기의 위 종괴가 발견되었습니다. 내시경 지혈에 실패하여 위전절제술, 췌장 아전절제술, 비장절제술을 응급으로 시행했습니다. 조직병리 검사 결과 위와 췌장을 침범한 고등급 장액성 암종으로 확인되어, 23년 만의 극히 드문 난소암 지연 재발로 판단되었습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Probable Very Late Recurrence of Ovarian Serous Carcinoma After 23-Years Presenting as a Hemorrhagic Gastric Mass with Pancreatic Involvement Mimicking a Gastrointestinal Stromal Tumor: A Case Report",
- "title_ko": null,
+ "title_ko": "위장관기질종양(GIST)으로 오인된 위 출혈 및 췌장 침범을 동반한 난소 장액성 암종의 23년 만의 초지연 재발 추정 증례 보고",
  "trial": null,
  "type": "paper"
 }

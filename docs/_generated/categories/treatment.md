@@ -16,12 +16,96 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 1479건 · 최근 30일 446건
+전체 1484건 · 최근 30일 441건
 
 월별 보기: [2027-01](treatment/2027-01.md) · [2026-12](treatment/2026-12.md) · [2026-11](treatment/2026-11.md) · [2026-10](treatment/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43257636"></a>
+#### [직접작용 항바이러스제(DAA)를 이용한 C형 간염 치료 후 췌장암 발생 위험](https://pubmed.ncbi.nlm.nih.gov/43257636/)
+<small>Risk of Pancreatic Cancer After Treatment of Hepatitis C Virus With Direct-Acting Antivirals</small>
+
+`논문` `관찰연구` `치료 전반` · 2026-12-30 · PubMed · JAMA Oncol · 중요도 0.81
+
+만성 C형 간염 환자에서 직접작용 항바이러스제(DAA) 치료가 췌관선암(PDAC) 발생 위험 감소와 관련이 있는지 확인하기 위해 미국 재향군인건강관리국(VA)의 전자의무기록(2014~2022년)을 분석했습니다. 만성 C형 간염 환자 178,579명 중 DAA 치료를 받은 115,877명과 치료를 받지 않은 62,702명을 비교 분석했습니다. 분석 결과, DAA 치료를 받은 환자군은 치료를 받지 않은 환자군에 비해 췌장암 발생 위험이 유의하게 낮았습니다. 연구진은 C형 간염 치료가 췌장암 위험을 낮추는 조절 가능한 위험 인자인지 추가 연구가 필요하다고 결론지었습니다.
+
+- 만성 C형 간염 환자 178,579명 중 DAA 치료를 받은 환자는 115,877명(65%), 치료를 받지 않은 환자는 62,702명(35%)이었습니다.
+- DAA 치료는 췌장암 발생 위험 감소와 유의한 연관성을 보였습니다(조정된 위험비[AHR] 0.84, 95% 신뢰구간 0.74-0.96).
+- 추적 관찰 4년 시점에서 DAA 치료군의 미치료군 대비 절대 위험 차이는 0.06%였으며, 이는 14.06%의 상대적 위험 감소에 해당했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43257636/) · [DOI](https://doi.org/10.1001/jamaoncol.2026.5513) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13930948/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43257636)</small>
+
+---
+<a id="pmid-43265361"></a>
+#### ['항상 롤러코스터를 탄 채 내리지 못하는 기분이라고 말합니다': 췌장암 환자의 디스트레스 및 심리적 지원 서비스에 대한 의료진의 질적 연구](https://pubmed.ncbi.nlm.nih.gov/43265361/)
+<small>&#x27;I Always Say It&#x27;s Like Being on a Big Dipper, and You Can&#x27;t Get Off.&#x27; A Qualitative Study Exploring Clinicians&#x27; Perspectives on Distress in Patients With Pancreatic Cancer, and Psychological Support Services Available</small>
+
+`논문` `관찰연구` `지지요법·삶의질` `치료 전반` · 2027-02-01 · PubMed · Health Expect · 중요도 0.71
+
+이 연구는 영국 의료진 29명을 대상으로 췌장암 환자가 겪는 심리적 디스트레스(distress, 고통)의 식별과 관리에 관한 경험을 분석한 질적 연구입니다. 의료진들은 환자의 디스트레스가 치료 중과 치료 후에 크게 변동하며 다양한 방식으로 나타난다고 보고했습니다. 또한 일반적인 디스트레스와 전문 치료가 필요한 우울증을 구별하는 데 어려움을 느끼고 있었습니다. 대도시 대형 병원에 정신종양학(psycho-oncology) 서비스가 집중되어 있는 등 지역별 지원 서비스의 격차도 확인되었습니다.
+
+- 영국의 외과의사 4명, 임상전문간호사 16명, 종양내과 의사 1명, 일반의 2명, 보건의료전문가 6명 등 총 29명의 의료진을 심층 인터뷰했습니다.
+- 의료진들은 일반적인 심리적 고통과 추가 치료가 필요한 우울증을 명확히 구분하는 것에 불확실성을 느꼈습니다.
+- 정신종양학 서비스 접근성이 대도시 병원에 편중되어 지역 간 지원 격차가 존재했으며 의료진 자신도 정서적 부담을 겪고 있었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43265361/) · [DOI](https://doi.org/10.1111/hex.71011) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43265361)</small>
+
+---
+<a id="pmid-43262910"></a>
+#### [The gut microbiota affects mortality risk in pancreatic cancer patients and drives disease progression in xenografted mice](https://pubmed.ncbi.nlm.nih.gov/43262910/)
+`논문` `관찰연구` `치료 전반` · 2026-12-31 · PubMed · Biomed Pharmacother · 중요도 0.71
+
+Pancreatic cancer (PC) is characterized by poor prognosis and limited response to available therapies. Growing evidence indicates that gut microbiota may influence PC onset, progression, and patients' survival.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43262910/) · [DOI](https://doi.org/10.1016/j.biopha.2026.120133) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43262910)</small>
+
+---
+<a id="pmid-43258506"></a>
+#### [선행요법 및 수술 후 췌장암 환자에서 첫 재발 부위로서의 폐 전이가 장기 생존에 미치는 영향](https://pubmed.ncbi.nlm.nih.gov/43258506/)
+<small>Lung as the first site of recurrence predicts long-term survival after neoadjuvant therapy and resection of pancreatic adenocarcinoma</small>
+
+`논문` `관찰연구` `수술` `치료 전반` · 2026-11-26 · PubMed · Surgery · 중요도 0.65
+
+수술 전 선행요법을 받고 근치적 절제술을 시행한 후 재발을 겪은 국소 췌관선암 환자 451명을 대상으로 첫 재발 부위와 생존율의 관계를 후향적으로 분석한 연구입니다. 첫 재발이 폐에 발생한 환자(23%)는 비폐 또는 다발성 부위에 재발한 환자(77%)에 비해 무진행 생존기간과 재발 후 전체 생존기간이 유의하게 길었습니다. 폐에 먼저 재발한 환자는 이후 다른 장기로 전이되더라도 간 첫 재발 환자보다 생존기간이 더 길게 유지되었습니다. 연구진은 폐 첫 재발이 생물학적으로 예후가 좋은 유형을 나타내며, 전이 절제술 등 적극적인 국소 치료를 고려하는 데 도움이 될 수 있다고 결론지었습니다.
+
+- 첫 재발이 폐에 발생한 환자는 비폐 부위 재발 환자에 비해 재발 후 전체 생존기간 중앙값이 24.7개월 대 10.3개월로 유의하게 길었습니다(P < .001).
+- 진단 시점부터의 전체 생존기간 중앙값 역시 폐 첫 재발 환자가 51.4개월로, 간 첫 재발 환자의 24.0개월보다 두 배 이상 길었습니다.
+- 폐 첫 재발 환자 중 폐 전이 절제술을 시행받은 20명(19%)의 재발 후 전체 생존기간 중앙값은 40.6개월이었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43258506/) · [DOI](https://doi.org/10.1016/j.surg.2026.110854) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13930564/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43258506)</small>
+
+---
+<a id="pmid-43263881"></a>
+#### [파키스탄의 췌장암 연구 현황 및 연구 격차 분석](https://pubmed.ncbi.nlm.nih.gov/43263881/)
+<small>Pancreatic cancer in Pakistan: A lens into the research landscape</small>
+
+`논문` `종설` `치료 전반` `수술` · 2026-11-01 · PubMed · J Pak Med Assoc · 중요도 0.62
+
+1998년부터 2021년까지 파키스탄 인구를 대상으로 수행된 췌장암 관련 연구의 현황과 부족한 연구 분야를 파악하기 위해 진행된 범위 고찰(scoping review) 논문입니다. 확인된 3,120건의 연구 중 84건이 최종 분석에 포함되었으며, 기술 연구(30%)와 증례 보고(23%)가 가장 높은 비중을 차지했습니다. 연구 주제는 주로 췌장 두부 종양(38%)과 수술적 절제술(50%)에 편중되어 있었습니다. 분석 결과 파키스탄 내 췌장암 연구는 발병 기전, 역학, 치료, 장기 예후 등 전반적인 분야에서 데이터가 매우 부족한 것으로 나타났습니다.
+
+- 1998년부터 2021년까지 발표된 파키스탄 췌장암 논문 84건을 분석한 결과, 연간 논문 수는 2011~2013년 2~4건에서 2021년 14건으로 증가 추세를 보였습니다.
+- 연구 유형은 기술 연구 25건(30%), 증례 보고 19건(23%), 후향적 코호트 연구 11건(13%) 순으로 많았습니다.
+- 치료 중재 연구 중에서는 수술적 절제가 42건(50%)으로 절반을 차지한 반면, 보조 및 선행 항암화학요법 연구는 8건(10%)에 불과했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43263881/) · [DOI](https://doi.org/10.47391/JPMA.10554) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43263881)</small>
+
+---
+<a id="pmid-43262803"></a>
+#### [췌관선암에서 폴피리녹스(FOLFIRINOX) 치료 후 잔존 암과 관련된 조직 특이적 전사 특징 및 추정 ceRNA 유사 네트워크 분석](https://pubmed.ncbi.nlm.nih.gov/43262803/)
+<small>Tissue-specific transcriptional features and putative ceRNA-Like networks associated with residual disease following FOLFIRINOX in pancreatic ductal adenocarcinoma</small>
+
+`논문` `전임상` `치료 전반` `기초연구` `신약·치료제` `수술` · 2026-12-31 · PubMed · Transl Oncol · 중요도 0.61
+
+본 연구는 수술 전 선행치료로 폴피리녹스(FOLFIRINOX) 8주기를 투여받은 후 수술 시 잔존 암세포가 확인된 췌관선암 환자와 치료를 받지 않은 환자의 원발암 조직 및 환자 유래 오가노이드 전사체 데이터를 통합 분석했습니다. 분석 결과, 실제 종양 조직과 오가노이드 간의 전사 반응은 일치도가 낮았습니다. 종양 미세환경(TME)과 연관된 FGB 유전자가 잔존 암 조직에서 유의하게 조절되었으며, CR2 및 CXCR2에서도 강한 경향성이 관찰되었습니다. 또한 AL034397.3 및 AC090340.1과 같은 긴 비암호화 RNA(lncRNA)가 관여하는 ceRNA 유사 조절 축이 확인되어 향후 치료 반응 및 잔존 암 연구를 위한 기초 가설을 제시했습니다.
+
+- 폴피리녹스 치료 후 잔존 암 조직과 오가노이드 간의 전사체 반응 일치도는 제한적이었습니다.
+- 상호작용 검정 결과 종양 구획 특이적 조절 유전자로 FGB(FDR 보정 p < 0.05)가 유의하게 확인되었고, CR2(FDR = 0.054) 및 CXCR2(FDR = 0.063)가 경향성을 보였습니다.
+- AL034397.3 및 AC090340.1 lncRNA와 let-7 패밀리, miR-23a-3p 등의 마이크로RNA(miRNA)가 연결된 추정 ceRNA 유사 조절 네트워크가 확인되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43262803/) · [DOI](https://doi.org/10.1016/j.tranon.2026.103191) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43262803)</small>
+
+---
 <a id="nct-nct07963059"></a>
 #### [새로 진단된 전이성 췌관선암 환자를 대상으로 VS-7375를 평가하는 3상 임상시험](https://clinicaltrials.gov/study/NCT07963059)
 <small>A Phase 3 Study to Evaluate VS-7375 in Participants With Newly Diagnosed Metastatic Pancreatic Ductal Adenocarcinoma</small>
@@ -57,23 +141,20 @@ search:
 
 ---
 <a id="nct-nct07283705"></a>
-#### [MTAP 결손 췌장암 환자를 대상으로 BMS-986504를 평가하는 2상 임상시험](https://clinicaltrials.gov/study/NCT07283705)
+#### [MTAP 결손 췌장암 환자를 대상으로 한 BMS-986504의 2상 임상시험](https://clinicaltrials.gov/study/NCT07283705)
 <small>A Phase II Study Evaluating BMS-986504 in MTAP-deleted Pancreatic Cancer</small>
 
 `임상시험` `2상` `신약·치료제` `치료 전반` `수술` · 2025-12-16 · ClinicalTrials.gov · M.D. Anderson Cancer Center · 중요도 0.90
 
 **NCT07283705** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07283705.md)
 
-To find out if the combination of BMS-986504 plus neoadjuvant/adjuvant chemotherapy and surgery (Cohort 1) or BMS-986504 plus standard of care chemotherapy (Cohorts 2 and 3) can help to control pancreatic cancer. Primary Objectives
+차세대 염기서열 분석(NGS)으로 MTAP 유전자 결손이 확인된 췌장암 환자를 대상으로 신약 BMS-986504와 표준 항암화학요법의 병용 및 유지요법을 평가하는 2상 임상시험입니다. 연구는 수술 가능/경계성 수술 가능(코호트 1), 국소 진행성(코호트 2), 전이성(코호트 3) 환자로 나누어 진행됩니다. 코호트 1은 수술 전후 안전성과 주요 병리학적 관해(MPR)를 확인하며, 코호트 2와 3은 6개월 무진행 생존기간(PFS)을 주요 목표로 평가합니다.
 
-* Cohort 1: To evaluate the safety and tolerability of BMS-986504 in combination with neoadjuvant/adjuvant chemotherapy and as maintenance therapy in participants with resectable/borderline resectable PDAC.
+- NGS 검사로 MTAP 동형접합 결손(Homozygous MTAP deletion)이 확인된 환자 60명을 대상으로 합니다.
+- 병기에 따라 수술 전후 보조요법 또는 표준 항암제(Gemcitabine+Nab-paclitaxel 또는 mFOLFIRINOX)와 병용 투여합니다.
+- 코호트 1은 안전성과 병리학적 반응, 코호트 2와 3은 6개월 시점의 무진행 생존율 및 질병통제율(DCR)을 평가합니다.
 
-- 대상 질환은 NGS로 확인된 동형접합 MTAP 결손이 있는 췌장암(PDAC)입니다.
-- 코호트 1은 수술 가능 및 경계성 절제 가능 환자를 대상으로 수술 전후 항암화학요법 및 BMS-986504를 평가합니다.
-- 코호트 2(국소 진행성)와 코호트 3(전이성)은 표준 치료 항암화학요법과 BMS-986504 병용 치료 후 6개월 시점의 무진행 생존기간(PFS)을 평가합니다.
-- 목표 인원은 총 60명입니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07283705) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07283705)</small>
+<small>[원문](https://clinicaltrials.gov/study/NCT07283705) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07283705)</small>
 
 ---
 <a id="nct-nct02465060"></a>
@@ -177,19 +258,19 @@ To find out if the combination of BMS-986504 plus neoadjuvant/adjuvant chemother
 <small>[원문](https://clinicaltrials.gov/study/NCT07671937) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07671937)</small>
 
 ---
-<a id="pmid-43258506"></a>
-#### [선행요법 및 수술 후 췌장암 환자에서 첫 재발 부위로서의 폐 전이가 장기 생존에 미치는 영향](https://pubmed.ncbi.nlm.nih.gov/43258506/)
-<small>Lung as the first site of recurrence predicts long-term survival after neoadjuvant therapy and resection of pancreatic adenocarcinoma</small>
+<a id="pmid-43261331"></a>
+#### [위장관기질종양(GIST)으로 오인된 위 출혈 및 췌장 침범을 동반한 난소 장액성 암종의 23년 만의 초지연 재발 추정 증례 보고](https://pubmed.ncbi.nlm.nih.gov/43261331/)
+<small>Probable Very Late Recurrence of Ovarian Serous Carcinoma After 23-Years Presenting as a Hemorrhagic Gastric Mass with Pancreatic Involvement Mimicking a Gastrointestinal Stromal Tumor: A Case Report</small>
 
-`논문` `관찰연구` `수술` `치료 전반` · 2026-11-26 · PubMed · Surgery · 중요도 0.65
+`논문` `증례` `진단·조기발견` `수술` `치료 전반` `기초연구` · 2026-12-26 · PubMed · Int Med Case Rep J · 중요도 0.61
 
-수술 전 선행요법을 받고 근치적 절제술을 시행한 후 재발을 겪은 국소 췌관선암 환자 451명을 대상으로 첫 재발 부위와 생존율의 관계를 후향적으로 분석한 연구입니다. 첫 재발이 폐에 발생한 환자(23%)는 비폐 또는 다발성 부위에 재발한 환자(77%)에 비해 무진행 생존기간과 재발 후 전체 생존기간이 유의하게 길었습니다. 폐에 먼저 재발한 환자는 이후 다른 장기로 전이되더라도 간 첫 재발 환자보다 생존기간이 더 길게 유지되었습니다. 연구진은 폐 첫 재발이 생물학적으로 예후가 좋은 유형을 나타내며, 전이 절제술 등 적극적인 국소 치료를 고려하는 데 도움이 될 수 있다고 결론지었습니다.
+23년 전 난소 장액성 암종으로 양측 난소절제술 등을 받았던 44세 여성이 대량 토혈과 혈역학적 불안정으로 내원한 증례입니다. 초기 내시경 및 CT 검사에서 췌장을 침범한 위장관기질종양(GIST)이 의심되는 77×93mm 크기의 위 종괴가 발견되었습니다. 내시경 지혈에 실패하여 위전절제술, 췌장 아전절제술, 비장절제술을 응급으로 시행했습니다. 조직병리 검사 결과 위와 췌장을 침범한 고등급 장액성 암종으로 확인되어, 23년 만의 극히 드문 난소암 지연 재발로 판단되었습니다.
 
-- 첫 재발이 폐에 발생한 환자는 비폐 부위 재발 환자에 비해 재발 후 전체 생존기간 중앙값이 24.7개월 대 10.3개월로 유의하게 길었습니다(P < .001).
-- 진단 시점부터의 전체 생존기간 중앙값 역시 폐 첫 재발 환자가 51.4개월로, 간 첫 재발 환자의 24.0개월보다 두 배 이상 길었습니다.
-- 폐 첫 재발 환자 중 폐 전이 절제술을 시행받은 20명(19%)의 재발 후 전체 생존기간 중앙값은 40.6개월이었습니다.
+- 난소암 수술 후 약 23년 만에 혈색소(헤모글로빈) 수치가 11.7g/dL에서 7.5g/dL로 급격히 감소하는 위 출혈 증상이 발생했습니다.
+- 종양 크기는 77×93mm로 위와 췌장을 연속적으로 침범하였으며, 국소 림프절 10개 중 2개에서 전이가 확인되었습니다.
+- 면역조직화학 검사에서 CK7, WT1, PAX8 양성 및 p53 비정상 음성 패턴을 보여 난소 기원의 장액성 암종 재발에 부합했습니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43258506/) · [DOI](https://doi.org/10.1016/j.surg.2026.110854) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43258506)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43261331/) · [DOI](https://doi.org/10.2147/IMCRJ.S651575) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13926214/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43261331)</small>
 
 ---
 <a id="doi-10.20944-preprints202612.3270.v1"></a>
@@ -223,21 +304,6 @@ To find out if the combination of BMS-986504 plus neoadjuvant/adjuvant chemother
 <small>[원문](https://europepmc.org/article/PPR/PPR1406199) · [DOI](https://doi.org/10.64898/2026.12.23.775276) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.23.775276)</small>
 
 ---
-<a id="doi-10.64898-2026.12.24.776637"></a>
-#### [췌관선암종에서 기저형(Basal-like) 전사체 표현형과 연관된 KRAS 대립유전자 불균형 패턴](https://europepmc.org/article/PPR/PPR1406570)
-<small>KRAS allelic imbalance defines recurrent allelic-ratio patterns associated with basal-like transcriptional phenotypes in pancreatic ductal adenocarcinoma</small>
-
-`프리프린트` `전임상` `기초연구` `신약·치료제` `치료 전반` · 2026-12-30 · Europe PMC (preprint) · bioRxiv · 중요도 0.52
-
-본 연구는 환자 유래 이종이식(PDX) 118개 및 오가노이드(PDO) 135개 모델을 활용하여 췌관선암(PDAC) 내 변이 KRAS 대립유전자 불균형(AI)을 분석했습니다. 분석 결과 KRAS 대립유전자 비율은 4가지 반복되는 패턴을 보였으며, 이는 PDX와 PDO 간에 85% 이상(61개 쌍 중 52개) 일치하여 안정적으로 유지되었습니다. 또한 높은 KRAS AI는 분화도가 낮은 상태 및 예후가 불량한 기저형(Basal-like) 종양 표현형과 유의하게 연관되어 있었습니다. 전이성 환자 유래 PDX 코호트 탐색 분석에서 높은 KRAS AI는 균형에 가까운 군 대비 유의하게 짧은 전체 생존기간(OS)과 연관을 보였습니다.
-
-- 118개 PDX 및 135개 PDO 모델을 분석하여 4가지 반복적인 KRAS 대립유전자 비율 패턴을 확인했습니다.
-- 높은 KRAS 대립유전자 불균형(AI)은 여러 분류 체계 전반에서 고전형(classical)보다 예후가 나쁜 기저형(basal-like) 종양과 유의미하게 연관되었습니다.
-- 전이성 PDX 코호트 탐색적 분석 결과 높은 KRAS AI군은 대립유전자가 균형을 이룬 군에 비해 전체 생존기간이 유의하게 짧았습니다(위험비 2.82, 95% 신뢰구간 1.05-7.58, p = 0.040).
-
-<small>[원문](https://europepmc.org/article/PPR/PPR1406570) · [DOI](https://doi.org/10.64898/2026.12.24.776637) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.24.776637)</small>
-
----
 <a id="doi-10.64898-2026.12.18.775249"></a>
 #### [후성유전학적 역동성이 췌장암 관련 섬유아세포의 전이와 활성화를 조절한다](https://europepmc.org/article/PPR/PPR1405545)
 <small>Epigenetic dynamics regulate the transition and activation of pancreatic cancer-associated fibroblasts</small>
@@ -251,6 +317,21 @@ To find out if the combination of BMS-986504 plus neoadjuvant/adjuvant chemother
 - RUNX1/2 억제를 통해 췌관선암(PDAC)의 종양 진행을 억제할 수 있음을 전임상 모델에서 확인했습니다.
 
 <small>[원문](https://europepmc.org/article/PPR/PPR1405545) · [DOI](https://doi.org/10.64898/2026.12.18.775249) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.18.775249)</small>
+
+---
+<a id="doi-10.64898-2026.12.24.776637"></a>
+#### [췌관선암종에서 기저형(Basal-like) 전사체 표현형과 연관된 KRAS 대립유전자 불균형 패턴](https://europepmc.org/article/PPR/PPR1406570)
+<small>KRAS allelic imbalance defines recurrent allelic-ratio patterns associated with basal-like transcriptional phenotypes in pancreatic ductal adenocarcinoma</small>
+
+`프리프린트` `전임상` `기초연구` `신약·치료제` `치료 전반` · 2026-12-30 · Europe PMC (preprint) · bioRxiv · 중요도 0.52
+
+본 연구는 환자 유래 이종이식(PDX) 118개 및 오가노이드(PDO) 135개 모델을 활용하여 췌관선암(PDAC) 내 변이 KRAS 대립유전자 불균형(AI)을 분석했습니다. 분석 결과 KRAS 대립유전자 비율은 4가지 반복되는 패턴을 보였으며, 이는 PDX와 PDO 간에 85% 이상(61개 쌍 중 52개) 일치하여 안정적으로 유지되었습니다. 또한 높은 KRAS AI는 분화도가 낮은 상태 및 예후가 불량한 기저형(Basal-like) 종양 표현형과 유의하게 연관되어 있었습니다. 전이성 환자 유래 PDX 코호트 탐색 분석에서 높은 KRAS AI는 균형에 가까운 군 대비 유의하게 짧은 전체 생존기간(OS)과 연관을 보였습니다.
+
+- 118개 PDX 및 135개 PDO 모델을 분석하여 4가지 반복적인 KRAS 대립유전자 비율 패턴을 확인했습니다.
+- 높은 KRAS 대립유전자 불균형(AI)은 여러 분류 체계 전반에서 고전형(classical)보다 예후가 나쁜 기저형(basal-like) 종양과 유의미하게 연관되었습니다.
+- 전이성 PDX 코호트 탐색적 분석 결과 높은 KRAS AI군은 대립유전자가 균형을 이룬 군에 비해 전체 생존기간이 유의하게 짧았습니다(위험비 2.82, 95% 신뢰구간 1.05-7.58, p = 0.040).
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1406570) · [DOI](https://doi.org/10.64898/2026.12.24.776637) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.24.776637)</small>
 
 ---
 <a id="nct-nct07409272"></a>
@@ -526,21 +607,6 @@ To find out if the combination of BMS-986504 plus neoadjuvant/adjuvant chemother
 <small>[원문](https://clinicaltrials.gov/study/NCT08014110) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT08014110)</small>
 
 ---
-<a id="pmid-43257636"></a>
-#### [직접작용 항바이러스제(DAA)를 이용한 C형 간염 치료 후 췌장암 발생 위험](https://pubmed.ncbi.nlm.nih.gov/43257636/)
-<small>Risk of Pancreatic Cancer After Treatment of Hepatitis C Virus With Direct-Acting Antivirals</small>
-
-`논문` `관찰연구` `치료 전반` · 2026-12-30 · PubMed · JAMA Oncol · 중요도 0.81
-
-만성 C형 간염 환자에서 직접작용 항바이러스제(DAA) 치료가 췌관선암(PDAC) 발생 위험 감소와 관련이 있는지 확인하기 위해 미국 재향군인건강관리국(VA)의 전자의무기록(2014~2022년)을 분석했습니다. 만성 C형 간염 환자 178,579명 중 DAA 치료를 받은 115,877명과 치료를 받지 않은 62,702명을 비교 분석했습니다. 분석 결과, DAA 치료를 받은 환자군은 치료를 받지 않은 환자군에 비해 췌장암 발생 위험이 유의하게 낮았습니다. 연구진은 C형 간염 치료가 췌장암 위험을 낮추는 조절 가능한 위험 인자인지 추가 연구가 필요하다고 결론지었습니다.
-
-- 만성 C형 간염 환자 178,579명 중 DAA 치료를 받은 환자는 115,877명(65%), 치료를 받지 않은 환자는 62,702명(35%)이었습니다.
-- DAA 치료는 췌장암 발생 위험 감소와 유의한 연관성을 보였습니다(조정된 위험비[AHR] 0.84, 95% 신뢰구간 0.74-0.96).
-- 추적 관찰 4년 시점에서 DAA 치료군의 미치료군 대비 절대 위험 차이는 0.06%였으며, 이는 14.06%의 상대적 위험 감소에 해당했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43257636/) · [DOI](https://doi.org/10.1001/jamaoncol.2026.5513) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43257636)</small>
-
----
 <a id="nct-nct08013499"></a>
 #### [RAS 변이가 있는 진행성 고형암 성인을 대상(췌장관선암 포함)으로 하는 KT-300 연구](https://clinicaltrials.gov/study/NCT08013499)
 <small>A Study of KT-300 in Adults With Advanced Solid Tumors That Have a RAS Mutation</small>
@@ -754,12 +820,18 @@ To find out if the combination of BMS-986504 plus neoadjuvant/adjuvant chemother
 
 ---
 <a id="pmid-43257164"></a>
-#### [Single-Cell Analysis Reveals Ductal Cell Heterogeneity and Stemness-Associated Remodeling During PDAC Metastatic Progression](https://pubmed.ncbi.nlm.nih.gov/43257164/)
-`논문` `관찰연구` `치료 전반` · 2026-11-27 · PubMed · J Vis Exp · 중요도 0.63
+#### [단일 세포 분석을 통해 밝혀낸 췌장관선암 전이 진행 과정에서의 도관 세포 이질성 및 줄기세포능 리모델링](https://pubmed.ncbi.nlm.nih.gov/43257164/)
+<small>Single-Cell Analysis Reveals Ductal Cell Heterogeneity and Stemness-Associated Remodeling During PDAC Metastatic Progression</small>
 
-Pancreatic ductal adenocarcinoma (PDAC) is a highly aggressive malignancy with a poor prognosis. To investigate the cellular and molecular dynamics underlying progression, an integrated single-cell RNA sequencing analysis was performed on 156,611 cells derived from 26 treatment-na&#239;ve patients (accession numbers: GSE202051, GSE231535, GSE197177, and GSE281288), stratified into non-metastatic, lymph node-metastatic, and distant-metastasis cohorts.
+`논문` `전임상` `기초연구` `치료 전반` · 2026-11-27 · PubMed · J Vis Exp · 중요도 0.50
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43257164/) · [DOI](https://doi.org/10.3791/75215) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43257164)</small>
+치료를 받지 않은 췌장관선암(PDAC) 환자 26명의 156,611개 세포를 대상으로 단일 세포 RNA 시퀀싱(scRNA-seq) 데이터를 통합 분석한 기초 연구입니다. 비전이성, 림프절 전이, 원격 전이 환자군을 비교하여 7개의 도관 세포 군집을 분류하고 악성 세포의 유전적 변화를 확인했습니다. 연구 결과 암 진행에 따라 초기에는 NR5A2 양성 줄기세포 유사 도관 세포가 우세했으나 원격 전이 단계에서는 TFF1 양성 줄기세포 유사 도관 세포로 전환되는 양상을 보였습니다. 또한 원격 전이군 악성 도관 세포에서는 GDF 및 PAR 경로의 자가분비 신호와 산화적 인산화 대사가 활성화되는 특징이 나타났습니다.
+
+- 치료 경험이 없는 환자 26명의 156,611개 세포 분석을 통해 7개의 도관 세포 군집을 확인했습니다.
+- 암 진행에 따라 초기 NR5A2 양성 세포에서 원격 전이 단계의 TFF1 양성 줄기세포 유사 도관 세포로의 전환이 관찰되었습니다.
+- 원격 전이군 도관 세포에서 GDF 및 PAR 경로 중심의 세포 신호 전달과 산화적 인산화 대사 적응이 확인되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43257164/) · [DOI](https://doi.org/10.3791/75215) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43257164)</small>
 
 ---
 <a id="nct-nct05846516"></a>
@@ -2303,81 +2375,5 @@ FOLFIRINOX 등 oxaliplatin(옥살리플라틴) 기반 항암요법 후 췌장절
 - 치료로 인한 종양 변화를 반영하는 델타 라디오믹스 기법을 활용해 수술 전 위험도 평가 및 환자 선별의 개선 가능성을 확인했습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43210384/) · [DOI](https://doi.org/10.1186/s41747-026-00872-2) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13886211/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43210384)</small>
-
----
-<a id="pmid-43214094"></a>
-#### [췌관선암에서 선행요법 의도부터 실제 수술 절제까지: 단일기관 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43214094/)
-<small>From neoadjuvant intent to actual resection in pancreatic ductal adenocarcinoma: A single-center retrospective cohort study</small>
-
-`논문` `관찰연구` `수술` `치료 전반` · 2026-12-14 · PubMed · Ther Adv Med Oncol · 중요도 0.77
-
-수술 전 선행요법을 시행한 경계성 절제 가능(BRPC) 및 국소진행형(LAPC) 췌관선암 환자 86명을 대상으로 실제 수술 절제율과 관련 요인을 분석한 연구입니다. 전체 환자 중 수술적 탐색을 받은 비율은 40.7%(35명), 실제 종양 절제에 도달한 비율은 30.2%(26명)였습니다. 절제율은 경계성 환자가 37.3%, 국소진행 전환 목적 환자가 5.3%로 큰 차이를 보였으며, 절제를 받은 환자의 80.8%(21명)에서 현미경적 완전절제(R0)를 달성했습니다. 치료 후 CA19-9 수치의 정상화 및 영상학적 종양 반응이 실제 수술 절제 성공률을 높이는 주요 요인으로 확인되었습니다.
-
-- 선행요법 의도로 치료받은 86명 중 실제 절제에 성공한 환자는 30.2%(경계성 37.3%, 국소진행 전환 5.3%)였습니다.
-- 절제 수술을 받은 26명 중 80.8%(21명)에서 암세포가 남지 않는 완전절제(R0)를 달성했습니다.
-- 치료 후 CA19-9 수치 정상화(조정 오즈비 4.98)와 영상학적 객관적 반응(조정 오즈비 4.19)은 수술 절제 성공 확률을 높였습니다.
-- 수술 절제율은 FOLFIRINOX 기반 요법(39.5%)이 젬시타빈(gemcitabine) 기반 요법(23.9%)보다 수치상 높았습니다(p=0.157).
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43214094/) · [DOI](https://doi.org/10.1177/17588359261511584) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13882278/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43214094)</small>
-
----
-<a id="pmid-43214620"></a>
-#### [췌장암의 수술 전 담즙 배액술에서 6mm 및 10mm 완전피복형 자가팽창성 금속 스텐트와 플라스틱 스텐트의 비교: 다기관 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43214620/)
-<small>Comparison of 6-mm and 10-mm Fully Covered Self-Expandable Metal Stents and Plastic Stents for Preoperative Biliary Drainage in Pancreatic Cancer: A Multicenter Retrospective Cohort Study</small>
-
-`논문` `관찰연구` `지지요법·삶의질` `치료 전반` `수술` · 2026-12-18 · PubMed · DEN Open · 중요도 0.71
-
-수술 전 선행치료(NAT)를 받는 절제 가능 및 경계성 절제 가능 췌장암 환자 206명을 대상으로 수술 전 담즙 배액술(PBD)에 사용된 스텐트 종류를 비교 분석한 다기관 후향적 연구입니다. 플라스틱 스텐트(PS, 155명), 6mm 완전피복형 자가팽창성 금속 스텐트(FCSEMS, 17명), 10mm FCSEMS(34명)의 임상적 결과를 평가했습니다. 스텐트 관련 문제 없이 치료를 마친 비율(NER)은 10mm FCSEMS군에서 가장 높았고 플라스틱 스텐트군에서 가장 낮았습니다. 플라스틱 스텐트는 이상반응 발생률이 낮았으나 재발성 담도 폐쇄(RBO) 위험은 훨씬 높았습니다. 따라서 수술 전 선행치료를 받는 췌장암 환자에게는 FCSEMS 사용이 더 선호될 수 있습니다.
-
-- 스텐트 관련 무사건 비율(NER)은 10mm FCSEMS(70.6%), 6mm FCSEMS(47.1%), 플라스틱 스텐트(29.0%) 순으로 높았습니다.
-- 재발성 담도 폐쇄(RBO) 발생률은 플라스틱 스텐트군이 66.5%로, 6mm FCSEMS(29.4%) 및 10mm FCSEMS(20.6%)군에 비해 높았습니다.
-- 스텐트 관련 이상반응은 플라스틱 스텐트군(6.5%)이 FCSEMS군(6mm 23.5%, 10mm 20.6%)보다 적었으나, 6mm FCSEMS는 스텐트 이탈 위험 증가와 관련이 있었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43214620/) · [DOI](https://doi.org/10.1002/deo2.70489) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13883847/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43214620)</small>
-
----
-<a id="pmid-43217511"></a>
-#### [췌장암에서 암줄기세포 유래 엑소좀과 공학적 나노소포체: 현재의 근거, 중개 연구의 과제 및 향후 방향](https://pubmed.ncbi.nlm.nih.gov/43217511/)
-<small>Cancer Stem Cell-Derived Exosomes and Engineered Nanovesicles in Pancreatic Cancer: Current Evidence, Translational Challenges, and Future Directions</small>
-
-`논문` `종설` `기초연구` `신약·치료제` `진단·조기발견` `치료 전반` · 2026-12-15 · PubMed · Int J Nanomedicine · 중요도 0.71
-
-췌장관선암(PDAC)에서 암줄기세포(CSC) 유래 엑소좀(exosome)의 역할과 이를 활용한 치료용 나노 전달 기술을 고찰한 종설 논문입니다. 암줄기세포가 분비하는 소포체가 종양 미세환경(TME) 상호작용, 면역 조절, 전이 환경 형성에 미치는 영향을 평가했습니다. 공학적으로 조작된 세포외 소포체(EV)와 하이브리드 리포좀 시스템 등의 최신 약물 전달 전략도 함께 분석했습니다. 다만 엑소좀의 표준화된 분리, 췌장암 특유의 두꺼운 섬유성 기질 투과, 대량 생산 공정 확립 등 임상 중개를 위해 해결해야 할 과제가 많음을 지적했습니다.
-
-- 암줄기세포 유래 엑소좀은 종양의 치료 저항성, 전이 환경 형성, 면역 조절에 관여하는 핵심 소포체로 주목받고 있습니다.
-- 조작된 세포외 소포체(EV), 세포 유래 나노소포체, 엑소좀-리포좀 융합체 등이 새로운 치료제 전달 플랫폼으로 연구되고 있습니다.
-- 정밀한 엑소좀 분리, 섬유성 기질 통과 전달, 대량 제조 공정 및 체계적인 생체 안전성 검증이 주요 과제로 남아 있습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43217511/) · [DOI](https://doi.org/10.2147/IJN.S670677) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13888362/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43217511)</small>
-
----
-<a id="pmid-43213321"></a>
-#### [췌장암에서 가족 내 유전자 검사를 강화하기 위한 부모 유래 기반 유전체 분석: 인구 기반 연구](https://pubmed.ncbi.nlm.nih.gov/43213321/)
-<small>Parent-Of-Origin-Aware Genomic Analysis to Enhance Cascade Testing in Pancreatic Cancer: A Population-Based Study</small>
-
-`논문` `관찰연구` `진단·조기발견` `치료 전반` · 2026-12-01 · PubMed · J Genet Couns · 중요도 0.70
-
-췌관선암(PDAC) 환자에서 생식세포 병원성 변이를 확인하는 것은 환자의 치료뿐만 아니라 가족들의 유전 검사(cascade genetic testing)에도 중요합니다. 이 연구는 새로운 기법인 부모 유래 인식 유전체 분석(POAga)을 활용하여 가족 위험도 평가와 가족 검사를 개선할 수 있는 잠재적 유용성을 평가했습니다. 100명의 유전성 췌관선암 환자 데이터를 바탕으로 분석한 결과, POAga를 통해 변이가 모계 또는 부계 중 어느 쪽에서 유래했는지 정확히 구분할 수 있었습니다. 이를 진단 시점에 적용했다면 최소 188명의 친척에 대해 위험 평가를 즉각적으로 정밀화할 수 있었을 것으로 나타났습니다.
-
-- 2014년 3월부터 2023년 12월까지 유전성 췌관선암 환자 100명의 실제 가족 유전자 검사 비율을 분석했습니다.
-- POAga 분석을 진행한 9명의 환자 전원에서 변이의 부모 유래(부계 또는 모계)가 성공적으로 규명되었습니다.
-- 진단 시점에 이 기술을 적용했다면 최소 188명의 친척에게 유전적 위험도 평가를 즉시 명확히 제공할 수 있었을 것으로 확인되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43213321/) · [DOI](https://doi.org/10.1002/jgc4.70346) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13887082/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43213321)</small>
-
----
-<a id="pmid-43214444"></a>
-#### [숨겨진 부담 매핑: 미국의 환경 및 사회적 결정요인과 췌장암 발생률 및 사망률의 연관성에 관한 지리공간적 분석](https://pubmed.ncbi.nlm.nih.gov/43214444/)
-<small>Mapping the hidden burden: a geospatial analysis of environmental and social determinants and their association with pancreatic cancer incidence and mortality in the United States</small>
-
-`논문` `관찰연구` `기초연구` `진단·조기발견` `치료 전반` · 2026-12-08 · PubMed · Lancet Reg Health Am · 중요도 0.70
-
-미국 전역의 군(county) 단위를 대상으로 환경적 노출, 행동 위험 요인, 사회적 취약성이 췌장암 발생률 및 사망률에 미치는 영향을 분석한 관찰 연구입니다. 2017년부터 2022년까지의 데이터를 활용하여 완전한 정보를 가진 1,683개 군을 다변량 분석에 포함했습니다. 연구 결과 췌장암 발생률과 사망률 모두 특정 지역(남부, 아팔라치아, 중서부 등)에 집중되는 공간적 군집을 보였습니다. 초미세먼지(PM2.5), 비만, 사회취약지수(SVI), 도시 거주는 발생률과 사망률 모두와 유의한 양의 상관관계를 나타냈으며, 폭음은 사망률과 추가적인 연관성을 보였습니다.
-
-- 미국 1,683개 군 분석에서 연령 표준화 췌장암 발생률 중앙값은 10만 명당 13.8명, 사망률 중앙값은 10만 명당 7.65명이었습니다.
-- 초미세먼지(PM2.5), 비만, 사회취약지수(SVI), 도시 거주는 췌장암 발생률 및 사망률 증가와 모두 유의하게 연관되어 있었습니다.
-- 폭음(binge drinking)은 췌장암 사망률과 유의한 양의 상관관계(β = 13.59, 95% CI 2.72-24.46)를 보였습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43214444/) · [DOI](https://doi.org/10.1016/j.lana.2026.101723) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13883099/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43214444)</small>
 
 ---

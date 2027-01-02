@@ -1,0 +1,59 @@
+{
+ "abstract": "OBJECTIVE: To identify and categorise the types of research conducted on pancreatic cancer in Pakistan, to analyse gaps in the knowledge and focus areas within the existing research, and to prioritise research areas requiring immediate attention to improve patient care.\nMETHODS: The scoping review comprised literature search on PubMed, ScienceDirect, GoogleScholar and PakMedinet databases for research on pancreatic cancer done in the Pakistani population and published between January 1, 1998, and December 1, 2021. Key words included 'pancreatic neoplasms', 'pancreatic cancer', 'Pakistan' and their medical subject heading derivatives. Data about type of study, research methodology, geospatial location of the study site, date of publication and level of evidence was extracted by two independent evaluators. Cancer-specific variables included tumour location and histology. Interventions studied were grouped into surgical resections, systemic therapeutics and diagnostic modalities.\nRESULTS: Of 3,120 studies identified, 84(0.02%) were analysed. The most common study types were descriptive studies 25(30%), case reports 19(23%) and retrospective cohorts 11(13%). The trend of research showed an overall increase from 2-4 articles per annum in 2011-13 to 14 in 2021. The most studied neoplasm was located in the pancreatic head 32(38%), followed by neoplasms of the periampullary region 24(29%). Most studies were on surgical intervention 42(50%), followed by adjuvant and neoadjuvant chemotherapy 8(10%).\nCONCLUSION: There was found to be little data about pancreatic cancer in Pakistan along all aspects of the disease process, including mechanistic, epidemiological, treatment, or outcome elements. Most research was found to be focussed on surgical care and short-term outcomes.",
+ "authors": [
+  "Pasha SA",
+  "Ahmed KS",
+  "Kazi M",
+  "Aziz N",
+  "Zafar SN"
+ ],
+ "categories": [
+  "treatment",
+  "surgery"
+ ],
+ "entities": [],
+ "evidence": "review",
+ "first_seen": "2027-01-02",
+ "history": [
+  {
+   "date": "2027-01-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43263881",
+ "importance": 0.62,
+ "key_points_ko": [
+  "1998년부터 2021년까지 발표된 파키스탄 췌장암 논문 84건을 분석한 결과, 연간 논문 수는 2011~2013년 2~4건에서 2021년 14건으로 증가 추세를 보였습니다.",
+  "연구 유형은 기술 연구 25건(30%), 증례 보고 19건(23%), 후향적 코호트 연구 11건(13%) 순으로 많았습니다.",
+  "치료 중재 연구 중에서는 수술적 절제가 42건(50%)으로 절반을 차지한 반면, 보조 및 선행 항암화학요법 연구는 8건(10%)에 불과했습니다."
+ ],
+ "last_updated": "2027-01-02",
+ "links": {
+  "doi": "10.47391/JPMA.10554",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43263881"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-11-01",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "J Pak Med Assoc",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43263881/"
+ },
+ "summary_ko": "1998년부터 2021년까지 파키스탄 인구를 대상으로 수행된 췌장암 관련 연구의 현황과 부족한 연구 분야를 파악하기 위해 진행된 범위 고찰(scoping review) 논문입니다. 확인된 3,120건의 연구 중 84건이 최종 분석에 포함되었으며, 기술 연구(30%)와 증례 보고(23%)가 가장 높은 비중을 차지했습니다. 연구 주제는 주로 췌장 두부 종양(38%)과 수술적 절제술(50%)에 편중되어 있었습니다. 분석 결과 파키스탄 내 췌장암 연구는 발병 기전, 역학, 치료, 장기 예후 등 전반적인 분야에서 데이터가 매우 부족한 것으로 나타났습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Pancreatic cancer in Pakistan: A lens into the research landscape",
+ "title_ko": "파키스탄의 췌장암 연구 현황 및 연구 격차 분석",
+ "trial": null,
+ "type": "paper"
+}

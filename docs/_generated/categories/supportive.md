@@ -16,12 +16,27 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 355건 · 최근 30일 117건
+전체 356건 · 최근 30일 110건
 
 월별 보기: [2027-01](supportive/2027-01.md) · [2026-12](supportive/2026-12.md) · [2026-11](supportive/2026-11.md) · [2026-10](supportive/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43265361"></a>
+#### ['항상 롤러코스터를 탄 채 내리지 못하는 기분이라고 말합니다': 췌장암 환자의 디스트레스 및 심리적 지원 서비스에 대한 의료진의 질적 연구](https://pubmed.ncbi.nlm.nih.gov/43265361/)
+<small>&#x27;I Always Say It&#x27;s Like Being on a Big Dipper, and You Can&#x27;t Get Off.&#x27; A Qualitative Study Exploring Clinicians&#x27; Perspectives on Distress in Patients With Pancreatic Cancer, and Psychological Support Services Available</small>
+
+`논문` `관찰연구` `지지요법·삶의질` `치료 전반` · 2027-02-01 · PubMed · Health Expect · 중요도 0.71
+
+이 연구는 영국 의료진 29명을 대상으로 췌장암 환자가 겪는 심리적 디스트레스(distress, 고통)의 식별과 관리에 관한 경험을 분석한 질적 연구입니다. 의료진들은 환자의 디스트레스가 치료 중과 치료 후에 크게 변동하며 다양한 방식으로 나타난다고 보고했습니다. 또한 일반적인 디스트레스와 전문 치료가 필요한 우울증을 구별하는 데 어려움을 느끼고 있었습니다. 대도시 대형 병원에 정신종양학(psycho-oncology) 서비스가 집중되어 있는 등 지역별 지원 서비스의 격차도 확인되었습니다.
+
+- 영국의 외과의사 4명, 임상전문간호사 16명, 종양내과 의사 1명, 일반의 2명, 보건의료전문가 6명 등 총 29명의 의료진을 심층 인터뷰했습니다.
+- 의료진들은 일반적인 심리적 고통과 추가 치료가 필요한 우울증을 명확히 구분하는 것에 불확실성을 느꼈습니다.
+- 정신종양학 서비스 접근성이 대도시 병원에 편중되어 지역 간 지원 격차가 존재했으며 의료진 자신도 정서적 부담을 겪고 있었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43265361/) · [DOI](https://doi.org/10.1111/hex.71011) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43265361)</small>
+
+---
 <a id="nct-nct03910387"></a>
 #### [진행성 췌장암 환자의 체중 안정성을 높이기 위한 텔로트리스타트 에틸의 2상 임상시험](https://clinicaltrials.gov/study/NCT03910387)
 <small>Telotristat Ethyl to Promote Weight Stability in Patients With Advanced Stage Pancreatic Cancer</small>
@@ -1726,127 +1741,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 시술 5일 후 아급성 좌전하행지(LAD) 스텐트 혈전증이 발생하여 풍선 혈관성형술을 통한 재시술을 받았습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43128777/) · [DOI](https://doi.org/10.3389/fcvm.2026.1981876) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13823704/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43128777)</small>
-
----
-<a id="pmid-43109529"></a>
-#### [헬리코박터 파일로리 제균 치료 후 간담췌암 발생률 및 사망률 감소](https://pubmed.ncbi.nlm.nih.gov/43109529/)
-<small>Reduced Incidence and Mortality of Hepatopancreatobiliary Cancers Following Helicobacter pylori Eradication</small>
-
-`논문` `관찰연구` `진단·조기발견` `지지요법·삶의질` `기초연구` · 2026-12-01 · PubMed · Yonsei Med J · 중요도 0.73
-
-이 연구는 헬리코박터 파일로리 제균 치료(Helicobacter pylori eradication, HPE)를 받은 20세 이상 성인 929,395명을 대상으로 간담췌암(hepatopancreatobiliary cancers)의 발생률과 사망률을 일반 인구와 비교했습니다. 중앙 12.4년의 추적 관찰 기간 동안, 제균 치료를 받은 사람들은 일반 인구에 비해 간담췌암 발생률과 사망률이 유의하게 낮았습니다. 췌장암의 경우 표준화 발생비(SIR)는 0.63, 표준화 사망비(SMR)는 0.91로 나타났습니다. 이 결과는 헬리코박터 파일로리 제균 치료가 위암 예방을 넘어 간담췌암 예방을 위한 잠재적 수단임을 보여줍니다.
-
-- 총 929,395명의 헬리코박터 파일로리 제균 치료 환자를 대상으로 인구 기반 연구를 수행했습니다.
-- 중앙 12.4년 추적 관찰 결과, 전체 간담췌암의 표준화 발생비(SIR)는 0.73, 표준화 사망비(SMR)는 0.73이었습니다.
-- 췌장암의 경우 표준화 발생비(SIR)는 0.63(95% 신뢰구간 0.60-0.66), 표준화 사망비(SMR)는 0.91(95% 신뢰구간 0.87-0.95)이었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43109529/) · [DOI](https://doi.org/10.3349/ymj.2025.0524) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13821014/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43109529)</small>
-
----
-<a id="pmid-43120876"></a>
-#### [폐암 및 췌장암 환자의 외래 완화의료 과정과 임종기 결과에 대한 탐색적 연구](https://pubmed.ncbi.nlm.nih.gov/43120876/)
-<small>An Exploratory Study of Outpatient Palliative Care Processes and End-of-Life Outcomes in Patients With Lung and Pancreatic Cancer</small>
-
-`논문` `관찰연구` `지지요법·삶의질` `치료 전반` · 2026-12-01 · PubMed · Am J Hosp Palliat Care · 중요도 0.69
-
-이 연구는 폐암 및 췌장암 환자(n=81)를 대상으로 외래 완화의료(outpatient palliative care, OPC)의 실행 과정을 이해하고, 권장 기준에 부합하는 완화의료 제공 정도가 임종기(end-of-life, EOL) 결과에 미치는 차이를 확인하고자 했습니다. 연구 결과 환자의 27%는 저용량(4회 미만), 73%는 표준용량(4회 이상)의 OPC를 받았습니다. 두 그룹 간 완화의료 영역 완수율은 높았으나, 임종기 결과나 치료 과정에서 통계적으로 유의미한 차이는 발견되지 않았습니다. 초록에 명시된 바와 같이, 실제 임상 현장에서 임종기 결과에 가장 큰 영향을 미치는 OPC의 요소를 파악하기 위해 추가적인 연구가 필요합니다.
-
-- 총 81명의 폐암 및 췌장암 환자가 연구에 포함되었습니다.
-- 환자의 27%는 저용량 OPC를, 73%는 표준용량 OPC를 받았습니다.
-- 표준용량 환자군은 삶의 마지막 30일 동안 급성기 및 입원 일수가 더 적었으나 통계적으로 유의하지 않았습니다.
-- 호스피스 등록 오즈비(odds ratio, OR)는 1.72 (95% 신뢰구간: 0.76-3.92, P = .20)였습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43120876/) · [DOI](https://doi.org/10.1177/10499091261513598) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43120876)</small>
-
----
-<a id="pmid-43108260"></a>
-#### [췌장 선암종의 췌장 절제술 및 완화적 위장관 우회술 후 초기 지질-단백질 리모델링: 후향적 코호트 연구](https://pubmed.ncbi.nlm.nih.gov/43108260/)
-<small>Early lipid-protein remodeling after pancreatic resection and palliative gastrointestinal bypass in pancreatic adenocarcinoma: a retrospective cohort study</small>
-
-`논문` `관찰연구` `수술` `치료 전반` `지지요법·삶의질` · 2026-09-08 · PubMed · Lipids Health Dis · 중요도 0.67
-
-이 연구는 췌장 선암종(pancreatic adenocarcinoma) 환자 213명을 대상으로 췌장 절제술 또는 완화적 위장관 수술 후 초기 30일 동안의 지질 및 단백질 변화를 평가한 후향적 단일기관 코호트 연구입니다. 수술 후 30일에 알부민(albumin), 고밀도 지단백 콜레스테롤(HDL cholesterol), 총 단백질이 유의하게 감소한 반면, 중성지방(triglycerides)은 특히 췌장 절제술 후 증가했습니다. 알부민 저하 현상은 완화적 위장관 문합술 후 85.3%, 췌장십이지장절제술(pancreaticoduodenectomy) 후 67.7%에서 나타났습니다. 연구 결과는 수술 후 대사 및 영양 상태 변화를 파악하기 위해 지질 수치를 활용할 수 있음을 시사합니다.
-
-- 수술 후 30일에 알부민은 8.65 g/L 감소했고, HDL 콜레스테롤은 9.0 mg/dL 감소했습니다.
-- 중성지방은 34.5 mg/dL 증가했으며, 주로 췌장 절제술 후 두드러진 변화를 보였습니다.
-- 저알부민혈증은 완화적 위장관문합술 환자의 85.3%와 췌장십이지장절제술 환자의 67.7%에서 발생했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43108260/) · [DOI](https://doi.org/10.1186/s12944-026-03040-y) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13818184/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43108260)</small>
-
----
-<a id="pmid-43114431"></a>
-#### [소아에서 발생한 췌장 고형 가유두상 종양](https://pubmed.ncbi.nlm.nih.gov/43114431/)
-<small>Solid pseudopapillary neoplasm of the pancreas in children</small>
-
-`논문` `관찰연구` `수술` `치료 전반` `지지요법·삶의질` `진단·조기발견` · 2026-09-09 · PubMed · World J Surg Oncol · 중요도 0.67
-
-이 연구는 소아 췌장 고형 가유두상 종양(SPN) 환자 5명을 대상으로 임상적 특징과 수술 치료 결과를 후향적으로 분석했습니다. 9세에서 13세 사이의 소아 환자 5명 중 3명은 우연히 발견되었고 2명은 복통과 구토 증상을 보였습니다. 환자들은 종양 위치에 따라 종양 적출술, 췌장 비장 보존 절제술 등을 받았으며 모두 수술 후 양호하게 회복되었습니다. 결론적으로 소아 SPN은 예후가 좋은 저등급 악성 종양이며 췌장 기능을 보존하는 보존적 수술 전략이 좋은 결과를 나타냅니다.
-
-- 환자 5명(여아 3명, 남아 2명, 연령 9~13세)의 임상 데이터를 분석했습니다.
-- 종양의 위치는 췌장头부 2명, 췌장 경부 1명, 체미부 2명이었습니다.
-- 모든 환자가 수술 후 만족스럽게 회복되었으며 추적 관찰 기간 동안 증상이 없었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43114431/) · [DOI](https://doi.org/10.1186/s12957-026-04573-3) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13818411/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43114431)</small>
-
----
-<a id="pmid-43115550"></a>
-#### [췌관선암에서 세포외 소포체 저산소-응고 시그니처와 혈전 위험의 연관성](https://pubmed.ncbi.nlm.nih.gov/43115550/)
-<small>Extracellular vesicle hypoxia-coagulation signature is associated with thrombotic risk in pancreatic ductal adenocarcinoma</small>
-
-`논문` `전임상` `기초연구` `신약·치료제` `지지요법·삶의질` · 2026-11-29 · PubMed · Bioeng Transl Med · 중요도 0.64
-
-췌관선암(PDAC) 환자를 대상으로 세포외 소포체(EV) 기반의 저산소-응고 시그니처와 혈전 발생 위험의 연관성을 조사했습니다. 연구 결과, 과응고 상태의 췌관선암은 순환하는 EV miR-378h 증가, 조직 인자(tissue factor) 활성 및 D-dimer 상승 등을 특징으로 보였습니다. 저산소 상태는 암세포와 EV에서 miR-378h의 양을 증가시켰으며, 이는 조직 인자 발현을 높이고 응고 활성을 강화했습니다. 쥐 모델 실험에서 miR-378h를 억제했을 때 조직 인자 활성이 줄어들고 생존 기간이 향상되었습니다.
-
-- 과응고 상태의 췌관선암은 순환하는 EV miR-378h 증가와 높은 조직 인자(tissue factor) 활성을 보였습니다.
-- EV 연관 miR-378h는 ZBTB40과 ING5를 억제하여 조직 인자 발현과 응고 촉진 활성을 증가시켰습니다.
-- 혈전 유발 췌관선암 마우스 모델에서 miR-378h 억제는 면역혈전 활성을 완화하고 생존율을 개선했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43115550/) · [DOI](https://doi.org/10.1002/btm2.70200) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13817254/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43115550)</small>
-
----
-<a id="pmid-43117766"></a>
-#### [췌장 성상세포 활성화를 통한 췌장 섬유화에 관여하는 IL-18/IL-18R1](https://pubmed.ncbi.nlm.nih.gov/43117766/)
-<small>IL-18/IL-18R1 Involved in Pancreatic Fibrosis via Activating Pancreatic Stellate Cells</small>
-
-`논문` `전임상` `기초연구` `수술` `지지요법·삶의질` · 2026-11-30 · PubMed · Dig Dis · 중요도 0.64
-
-만성 췌장염(CP) 환자와 정상 췌장 조직을 분석하여 IL-18R1 발현을 평가했습니다. 쥐의 췌장에서 분리한 췌장 성상세포(PSC)를 배양하여 재조합 IL-18이 세포 활성화에 미치는 영향을 조사했습니다. 연구 결과, 만성 췌장염 조직에서 IL-18R1 발현이 유의하게 증가했으며 섬유화 심각성과 상관관계를 보였습니다. 또한 IL-18/IL-18R1 경로를 차단하면 췌장 성상세포의 활성화가 감소하는 것으로 나타났습니다.
-
-- 만성 췌장염 조직 69개와 정상 췌장 조직 32개를 분석했습니다.
-- 만성 췌장염 조직에서 IL-18R1 발현이 유의하게 증가했고 섬유화 심각성과 상관관계를 보였습니다.
-- 재조합 IL-18 처리는 췌장 성상세포의 알파-평활근 알파(alpha-SMA) 발현을 용량 의존적으로 증가시켰습니다.
-- IL-18 결합 단백질(IL-18BP) 및 IL-18R1 항체 처리는 췌장 성상세포의 활성화를 감소시켰습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43117766/) · [DOI](https://doi.org/10.1159/ddi/acnag004) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43117766)</small>
-
----
-<a id="pmid-43107961"></a>
-#### [행동, 대사, 임상, 유전, 환경 및 사회적 영역에 걸친 췌장암 위험 요인: 범위 문헌 고찰](https://pubmed.ncbi.nlm.nih.gov/43107961/)
-<small>Pancreatic cancer risk factors across behavioral, metabolic, clinical, genetic, environmental, and social domains: a scoping review</small>
-
-`논문` `종설` `진단·조기발견` `기초연구` `지지요법·삶의질` · 2026-09-08 · PubMed · BMC Cancer · 중요도 0.62
-
-이 연구는 췌장암(pancreatic cancer, PC) 위험과 관련된 다양한 요인을 조사한 기존 관찰 연구들을 검토한 범위 문헌 고찰(scoping review)입니다. 2001년부터 2026년 사이에 발표된 총 130편의 연구가 포함되었습니다. 흡연, 당뇨병(diabetes mellitus), 만성 췌장염(chronic pancreatitis), 비만 관련 지표, 고령, 췌장암 가족력이 가장 빈번하게 보고된 위험 요인으로 나타났습니다. 약물, 감염원, 환경 노출 등 다른 영역의 요인들은 상대적으로 연구가 적고 이질적이었습니다.
-
-- 2001년부터 2026년 사이에 발표된 총 130편의 관찰 연구가 포함되었습니다.
-- 췌장암 위험 요인과 관련하여 16가지 주요 주제가 확인되었습니다.
-- 흡연, 당뇨병, 만성 췌장염, 비만 관련 지표, 고령, 췌장암 가족력이 가장 자주 연구된 위험 요인입니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43107961/) · [DOI](https://doi.org/10.1186/s12885-026-16945-9) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13818403/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43107961)</small>
-
----
-<a id="doi-10.21203-rs.3.rs-10830975-v1"></a>
-#### [진행성 췌장암 환자의 겨우살이 추출물 위장 대조 임상시험 참여 경험에 관한 질적 연구](https://europepmc.org/article/PPR/PPR1382463)
-<small>Patients’ experiences of participation in a randomized placebo controlled clinical trial with mistletoe extract in the context of pancreatic cancer: a qualitative study</small>
-
-`프리프린트` `관찰연구` `지지요법·삶의질` `치료 전반` `임상시험` · 2026-12-01 · Europe PMC (preprint) · Research Square · 중요도 0.61
-
-본 연구는 진행성 췌장암 환자를 대상으로 표준 항암 치료에 겨우살이(mistletoe) 추출물을 추가하는 무작위 위장 대조 임상시험(MISTRAL)에 참여한 환자들의 경험과 동기를 분석한 질적 연구입니다. 임상시험에 등록된 290명 중 31명의 참가자를 대상으로 반구조화된 인터뷰를 진행했습니다. 분석 결과 참가자들의 결정은 이타적 동기와 개인적 이점 등 다양한 개인적, 시스템적 요인의 영향을 받은 것으로 나타났습니다. 약물의 식물성 특성은 대부분의 참가자에게 중심적 요인은 아니었으나, 일부 환자에게는 의미 있는 동기 부여가 되었습니다.
-
-- 임상시험(MISTRAL)에 참여한 290명 중 31명의 환자를 대상으로 질적 인터뷰를 진행했습니다.
-- 참가자들은 이타적 목표와 개인적 이점 등 다양한 개인적 동기로 임상시험에 참여했습니다.
-- 겨우살이 추출물이라는 식물성 치료제의 특성은 일부 환자에게 의미 있는 참여 동기로 작용했습니다.
-
-<small>[원문](https://europepmc.org/article/PPR/PPR1382463) · [DOI](https://doi.org/10.21203/rs.3.rs-10830975/v1) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.21203/rs.3.rs-10830975/v1)</small>
 
 ---

@@ -16,32 +16,12 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 552건 · 최근 30일 158건
+전체 555건 · 최근 30일 155건
 
 월별 보기: [2027-01](surgery/2027-01.md) · [2026-12](surgery/2026-12.md) · [2026-11](surgery/2026-11.md) · [2026-10](surgery/2026-10.md)
 
 ## 최근 30일
 
-<a id="nct-nct07283705"></a>
-#### [MTAP 결손 췌장암 환자를 대상으로 BMS-986504를 평가하는 2상 임상시험](https://clinicaltrials.gov/study/NCT07283705)
-<small>A Phase II Study Evaluating BMS-986504 in MTAP-deleted Pancreatic Cancer</small>
-
-`임상시험` `2상` `신약·치료제` `치료 전반` `수술` · 2025-12-16 · ClinicalTrials.gov · M.D. Anderson Cancer Center · 중요도 0.90
-
-**NCT07283705** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07283705.md)
-
-To find out if the combination of BMS-986504 plus neoadjuvant/adjuvant chemotherapy and surgery (Cohort 1) or BMS-986504 plus standard of care chemotherapy (Cohorts 2 and 3) can help to control pancreatic cancer. Primary Objectives
-
-* Cohort 1: To evaluate the safety and tolerability of BMS-986504 in combination with neoadjuvant/adjuvant chemotherapy and as maintenance therapy in participants with resectable/borderline resectable PDAC.
-
-- 대상 질환은 NGS로 확인된 동형접합 MTAP 결손이 있는 췌장암(PDAC)입니다.
-- 코호트 1은 수술 가능 및 경계성 절제 가능 환자를 대상으로 수술 전후 항암화학요법 및 BMS-986504를 평가합니다.
-- 코호트 2(국소 진행성)와 코호트 3(전이성)은 표준 치료 항암화학요법과 BMS-986504 병용 치료 후 6개월 시점의 무진행 생존기간(PFS)을 평가합니다.
-- 목표 인원은 총 60명입니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07283705) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07283705)</small>
-
----
 <a id="pmid-43258506"></a>
 #### [선행요법 및 수술 후 췌장암 환자에서 첫 재발 부위로서의 폐 전이가 장기 생존에 미치는 영향](https://pubmed.ncbi.nlm.nih.gov/43258506/)
 <small>Lung as the first site of recurrence predicts long-term survival after neoadjuvant therapy and resection of pancreatic adenocarcinoma</small>
@@ -54,7 +34,69 @@ To find out if the combination of BMS-986504 plus neoadjuvant/adjuvant chemother
 - 진단 시점부터의 전체 생존기간 중앙값 역시 폐 첫 재발 환자가 51.4개월로, 간 첫 재발 환자의 24.0개월보다 두 배 이상 길었습니다.
 - 폐 첫 재발 환자 중 폐 전이 절제술을 시행받은 20명(19%)의 재발 후 전체 생존기간 중앙값은 40.6개월이었습니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43258506/) · [DOI](https://doi.org/10.1016/j.surg.2026.110854) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43258506)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43258506/) · [DOI](https://doi.org/10.1016/j.surg.2026.110854) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13930564/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43258506)</small>
+
+---
+<a id="pmid-43263881"></a>
+#### [파키스탄의 췌장암 연구 현황 및 연구 격차 분석](https://pubmed.ncbi.nlm.nih.gov/43263881/)
+<small>Pancreatic cancer in Pakistan: A lens into the research landscape</small>
+
+`논문` `종설` `치료 전반` `수술` · 2026-11-01 · PubMed · J Pak Med Assoc · 중요도 0.62
+
+1998년부터 2021년까지 파키스탄 인구를 대상으로 수행된 췌장암 관련 연구의 현황과 부족한 연구 분야를 파악하기 위해 진행된 범위 고찰(scoping review) 논문입니다. 확인된 3,120건의 연구 중 84건이 최종 분석에 포함되었으며, 기술 연구(30%)와 증례 보고(23%)가 가장 높은 비중을 차지했습니다. 연구 주제는 주로 췌장 두부 종양(38%)과 수술적 절제술(50%)에 편중되어 있었습니다. 분석 결과 파키스탄 내 췌장암 연구는 발병 기전, 역학, 치료, 장기 예후 등 전반적인 분야에서 데이터가 매우 부족한 것으로 나타났습니다.
+
+- 1998년부터 2021년까지 발표된 파키스탄 췌장암 논문 84건을 분석한 결과, 연간 논문 수는 2011~2013년 2~4건에서 2021년 14건으로 증가 추세를 보였습니다.
+- 연구 유형은 기술 연구 25건(30%), 증례 보고 19건(23%), 후향적 코호트 연구 11건(13%) 순으로 많았습니다.
+- 치료 중재 연구 중에서는 수술적 절제가 42건(50%)으로 절반을 차지한 반면, 보조 및 선행 항암화학요법 연구는 8건(10%)에 불과했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43263881/) · [DOI](https://doi.org/10.47391/JPMA.10554) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43263881)</small>
+
+---
+<a id="pmid-43262803"></a>
+#### [췌관선암에서 폴피리녹스(FOLFIRINOX) 치료 후 잔존 암과 관련된 조직 특이적 전사 특징 및 추정 ceRNA 유사 네트워크 분석](https://pubmed.ncbi.nlm.nih.gov/43262803/)
+<small>Tissue-specific transcriptional features and putative ceRNA-Like networks associated with residual disease following FOLFIRINOX in pancreatic ductal adenocarcinoma</small>
+
+`논문` `전임상` `치료 전반` `기초연구` `신약·치료제` `수술` · 2026-12-31 · PubMed · Transl Oncol · 중요도 0.61
+
+본 연구는 수술 전 선행치료로 폴피리녹스(FOLFIRINOX) 8주기를 투여받은 후 수술 시 잔존 암세포가 확인된 췌관선암 환자와 치료를 받지 않은 환자의 원발암 조직 및 환자 유래 오가노이드 전사체 데이터를 통합 분석했습니다. 분석 결과, 실제 종양 조직과 오가노이드 간의 전사 반응은 일치도가 낮았습니다. 종양 미세환경(TME)과 연관된 FGB 유전자가 잔존 암 조직에서 유의하게 조절되었으며, CR2 및 CXCR2에서도 강한 경향성이 관찰되었습니다. 또한 AL034397.3 및 AC090340.1과 같은 긴 비암호화 RNA(lncRNA)가 관여하는 ceRNA 유사 조절 축이 확인되어 향후 치료 반응 및 잔존 암 연구를 위한 기초 가설을 제시했습니다.
+
+- 폴피리녹스 치료 후 잔존 암 조직과 오가노이드 간의 전사체 반응 일치도는 제한적이었습니다.
+- 상호작용 검정 결과 종양 구획 특이적 조절 유전자로 FGB(FDR 보정 p < 0.05)가 유의하게 확인되었고, CR2(FDR = 0.054) 및 CXCR2(FDR = 0.063)가 경향성을 보였습니다.
+- AL034397.3 및 AC090340.1 lncRNA와 let-7 패밀리, miR-23a-3p 등의 마이크로RNA(miRNA)가 연결된 추정 ceRNA 유사 조절 네트워크가 확인되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43262803/) · [DOI](https://doi.org/10.1016/j.tranon.2026.103191) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43262803)</small>
+
+---
+<a id="nct-nct07283705"></a>
+#### [MTAP 결손 췌장암 환자를 대상으로 한 BMS-986504의 2상 임상시험](https://clinicaltrials.gov/study/NCT07283705)
+<small>A Phase II Study Evaluating BMS-986504 in MTAP-deleted Pancreatic Cancer</small>
+
+`임상시험` `2상` `신약·치료제` `치료 전반` `수술` · 2025-12-16 · ClinicalTrials.gov · M.D. Anderson Cancer Center · 중요도 0.90
+
+**NCT07283705** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07283705.md)
+
+차세대 염기서열 분석(NGS)으로 MTAP 유전자 결손이 확인된 췌장암 환자를 대상으로 신약 BMS-986504와 표준 항암화학요법의 병용 및 유지요법을 평가하는 2상 임상시험입니다. 연구는 수술 가능/경계성 수술 가능(코호트 1), 국소 진행성(코호트 2), 전이성(코호트 3) 환자로 나누어 진행됩니다. 코호트 1은 수술 전후 안전성과 주요 병리학적 관해(MPR)를 확인하며, 코호트 2와 3은 6개월 무진행 생존기간(PFS)을 주요 목표로 평가합니다.
+
+- NGS 검사로 MTAP 동형접합 결손(Homozygous MTAP deletion)이 확인된 환자 60명을 대상으로 합니다.
+- 병기에 따라 수술 전후 보조요법 또는 표준 항암제(Gemcitabine+Nab-paclitaxel 또는 mFOLFIRINOX)와 병용 투여합니다.
+- 코호트 1은 안전성과 병리학적 반응, 코호트 2와 3은 6개월 시점의 무진행 생존율 및 질병통제율(DCR)을 평가합니다.
+
+<small>[원문](https://clinicaltrials.gov/study/NCT07283705) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07283705)</small>
+
+---
+<a id="pmid-43261331"></a>
+#### [위장관기질종양(GIST)으로 오인된 위 출혈 및 췌장 침범을 동반한 난소 장액성 암종의 23년 만의 초지연 재발 추정 증례 보고](https://pubmed.ncbi.nlm.nih.gov/43261331/)
+<small>Probable Very Late Recurrence of Ovarian Serous Carcinoma After 23-Years Presenting as a Hemorrhagic Gastric Mass with Pancreatic Involvement Mimicking a Gastrointestinal Stromal Tumor: A Case Report</small>
+
+`논문` `증례` `진단·조기발견` `수술` `치료 전반` `기초연구` · 2026-12-26 · PubMed · Int Med Case Rep J · 중요도 0.61
+
+23년 전 난소 장액성 암종으로 양측 난소절제술 등을 받았던 44세 여성이 대량 토혈과 혈역학적 불안정으로 내원한 증례입니다. 초기 내시경 및 CT 검사에서 췌장을 침범한 위장관기질종양(GIST)이 의심되는 77×93mm 크기의 위 종괴가 발견되었습니다. 내시경 지혈에 실패하여 위전절제술, 췌장 아전절제술, 비장절제술을 응급으로 시행했습니다. 조직병리 검사 결과 위와 췌장을 침범한 고등급 장액성 암종으로 확인되어, 23년 만의 극히 드문 난소암 지연 재발로 판단되었습니다.
+
+- 난소암 수술 후 약 23년 만에 혈색소(헤모글로빈) 수치가 11.7g/dL에서 7.5g/dL로 급격히 감소하는 위 출혈 증상이 발생했습니다.
+- 종양 크기는 77×93mm로 위와 췌장을 연속적으로 침범하였으며, 국소 림프절 10개 중 2개에서 전이가 확인되었습니다.
+- 면역조직화학 검사에서 CK7, WT1, PAX8 양성 및 p53 비정상 음성 패턴을 보여 난소 기원의 장액성 암종 재발에 부합했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43261331/) · [DOI](https://doi.org/10.2147/IMCRJ.S651575) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13926214/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43261331)</small>
 
 ---
 <a id="doi-10.20944-preprints202612.3270.v1"></a>
@@ -2338,51 +2380,5 @@ NALIRIFOX 또는 AG(nab-paclitaxel + gemcitabine, 냅파클리탁셀+젬시타�
 - 평가 항목에는 수술 후 합병증, 이상 반응, 항암 치료 시작 시기, 전체 생존기간(OS)이 포함됩니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT07796997) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07796997)</small>
-
----
-<a id="pmid-43123262"></a>
-#### [중증도 병원에서의 췌십이지장절제술 결과 벤치마킹: 수술 건수를 넘어선 실패 구조화의 역할](https://pubmed.ncbi.nlm.nih.gov/43123262/)
-<small>Benchmarking pancreatoduodenectomy outcomes in a medium-volume centre: the role of failure-to-rescue beyond caseload</small>
-
-`논문` `관찰연구` `수술` `치료 전반` · 2026-12-02 · PubMed · Updates Surg · 중요도 0.77
-
-이탈리아의 한 중증도 간담췌(HPB) 센터에서 2013년 7월부터 2023년 7월까지 시행된 췌십이지장절제술(PD) 코호트를 대상으로 국제적 벤치마크 기준 충족 여부를 후향적으로 분석했습니다. 전체 130명 중 저위험 벤치마크 하위그룹 60명과 췌장관선암(PDAC) 하위그룹 45명이 선정되었습니다. 연구 결과, 수술 건수가 많지 않음에도 불구하고 입원 사망률은 1.7%, 실패 구조화(failure-to-rescue)는 7.7%로 국제적 기준을 충족했습니다. 또한 췌장관선암 환자의 절제면 음성률(R1), 림프절 획득 수, 1년 및 3년 무병 생존율(disease-free survival)은 종양학적 기준을 상회했습니다.
-
-- 저위험 벤치마크 환자군에서 입원 사망률은 1.7%로 국제 기준(≤1.6%)과 유사했습니다.
-- 합병증 발생 후 사망으로 이어지는 비율인 실패 구조화(failure-to-rescue)는 7.7%였습니다.
-- 췌장관선암 환자의 1년 및 3년 무병 생존율은 종양학적 벤치마크 기준을 초과했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43123262/) · [DOI](https://doi.org/10.1007/s13304-026-02982-3) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43123262)</small>
-
----
-<a id="pmid-43112077"></a>
-#### [화학요법을 받은 절제 불가능한 췌장관선암 환자의 생존 예측을 위한 CT 라디오믹스: 후향적 연구](https://pubmed.ncbi.nlm.nih.gov/43112077/)
-<small>CT radiomics for predicting survival in patients with unresectable pancreatic ductal adenocarcinoma after chemotherapy: A retrospective study</small>
-
-`논문` `관찰연구` `진단·조기발견` `치료 전반` `수술` · 2026-11-30 · PubMed · Medicine (Baltimore) · 중요도 0.71
-
-이 연구는 화학요법을 받은 절제 불가능한 췌장관선암(pancreatic ductal adenocarcinoma) 환자 146명의 임상·방사선 자료와 CT 라디오믹스(radiomics) 특징을 후향적으로 분석했습니다. 855개의 라디오믹스 특징 중 15개를 선정하여 생존 예측 모델을 개발하고 검증했습니다. 라디오믹스 위험 점수와 임상 지표를 결합한 모델은 검증 세트에서 0.949의 C-지수(C-index)를 기록하며 전체 생존기간(overall survival)을 우수하게 예측했습니다. 결론적으로 라디오믹스 서명은 환자의 전체 생존을 예측하는 강력한 지표입니다.
-
-- 총 146명의 환자(훈련 코호트 102명, 테스트 코호트 44명)의 데이터가 분석되었습니다.
-- 결합 모델은 검증 세트에서 0.949(95% 신뢰구간 0.889-1.000)의 C-지수를 기록했습니다.
-- 라디오믹스 모델 단독의 C-지수는 0.901이었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43112077/) · [DOI](https://doi.org/10.1097/MD.0000000000051628) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13829033/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43112077)</small>
-
----
-<a id="pmid-43128769"></a>
-#### [절제 가능한 췌관선암 환자의 수술 후 보조 항암화학요법: 단일 기관 후향적 연구](https://pubmed.ncbi.nlm.nih.gov/43128769/)
-<small>Adjuvant chemotherapy for resectable pancreatic ductal adenocarcinoma: a single-center retrospective study</small>
-
-`논문` `관찰연구` `치료 전반` `수술` · 2026-11-18 · PubMed · Front Oncol · 중요도 0.68
-
-이 연구는 절제 가능한 췌관선암(PDAC) 환자를 대상으로 gemcitabine 단독요법(G)과 gemcitabine 및 S-1 병용요법(GS)의 수술 후 보조 항암화학요법 효과를 비교했습니다. 베이징대학교 제1병원에서 2010년 1월부터 2022년 4월까지 근치적 절제술을 받은 환자 245명을 후향적으로 평가했습니다. 전체 생존기간(OS) 중앙값은 30.00개월이었고 무병 생존기간(DFS) 중앙값은 15.93개월이었습니다. GS 요법과 G 요법 간의 전체 생존기간 및 무병 생존기간에서 유의미한 차이는 관찰되지 않았습니다.
-
-- 전체 환자 코호트의 중앙값 전체 생존기간(OS)은 30.00개월입니다.
-- 전체 환자 코호트의 중앙값 무병 생존기간(DFS)은 15.93개월입니다.
-- gemcitabine plus S-1(GS) 요법과 gemcitabine 단독요법(G) 간의 OS 보정 위험비(HR)는 1.28입니다.
-- GS 요법과 G 요법 간의 DFS 보정 위험비(HR)는 1.36입니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43128769/) · [DOI](https://doi.org/10.3389/fonc.2026.1969731) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13823709/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43128769)</small>
 
 ---

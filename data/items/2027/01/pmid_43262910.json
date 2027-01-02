@@ -1,0 +1,57 @@
+{
+ "abstract": "Pancreatic cancer (PC) is characterized by poor prognosis and limited response to available therapies. Growing evidence indicates that gut microbiota may influence PC onset, progression, and patients' survival. In this study, 16S rRNA sequencing was used to analyze the gut microbiota composition of a cohort of 64 newly diagnosed, treatment-naïve PC patients. A multivariable Cox proportional hazards model to assess the effect of relative microbial abundance on mortality risk revealed that a higher abundance of Euryarchaeota, families belonging to Proteobacteria (such as Campylobacteraceae and Moraxellaceae) and two Fusobacterium species (F. mortiferum and F. necrogenes) correlated with increased mortality, whereas other bacteria including Duodenibacillus massiliensis and Alistipes onderdonkii were associated with a reduced risk of death. Fecal microbiota transplantation (FMT) from short overall survival (SOS) and long overall survival (LOS) patients into two different xenografted PDAC mouse models suggested a potential causal link: mice receiving FMT from LOS patients exhibited prolonged survival and a more favourable tumor histology: an upregulation of E-cadherin expression and a downregulation of N-cadherin, with slight differences between the two models and in response to chemotherapy. PC xenografted mice displayed different gut microbial composition, with mice receiving FMT from SOS patients showing a general enrichment of pro-inflammatory and potentially pathogenic bacteria while a decrease in beneficial ones as compared to mice receiving FMT from LOS donors. Our findings suggest that gut microbial profile may influence PC survival, highlighting a future potential for microbiota-based prognostic tools and therapeutic interventions in the clinical management of PC.",
+ "authors": [
+  "Panebianco C",
+  "Villani A",
+  "Fontana A",
+  "Cocomazzi G",
+  "Pisati F",
+  "Frigo E",
+  "Andolfo A",
+  "Drago D"
+ ],
+ "categories": [
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2027-01-02",
+ "history": [
+  {
+   "date": "2027-01-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43262910",
+ "importance": 0.71,
+ "key_points_ko": [],
+ "last_updated": "2027-01-02",
+ "links": {
+  "doi": "10.1016/j.biopha.2026.120133",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43262910"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-31",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Biomed Pharmacother",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43262910/"
+ },
+ "summary_ko": "Pancreatic cancer (PC) is characterized by poor prognosis and limited response to available therapies. Growing evidence indicates that gut microbiota may influence PC onset, progression, and patients' survival.",
+ "summary_source": "excerpt",
+ "tags": [],
+ "title": "The gut microbiota affects mortality risk in pancreatic cancer patients and drives disease progression in xenografted mice",
+ "title_ko": null,
+ "trial": null,
+ "type": "paper"
+}

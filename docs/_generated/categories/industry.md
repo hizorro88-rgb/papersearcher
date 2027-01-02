@@ -16,7 +16,7 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 84건 · 최근 30일 27건
+전체 84건 · 최근 30일 26건
 
 월별 보기: [2027-01](industry/2027-01.md) · [2026-12](industry/2026-12.md) · [2026-11](industry/2026-11.md) · [2026-10](industry/2026-10.md)
 
@@ -418,20 +418,5 @@ search:
 - 아스텔라스사는 2025년 10월 최종 전체 생존기간 분석 후 2025년 12월부터 췌장암 개발 프로그램을 종료합니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT03816163) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT03816163)</small>
-
----
-<a id="pmid-43113975"></a>
-#### [컴퓨터단층촬영(CT)을 이용한 췌장암 딥러닝 진단: 체계적 문헌고찰 및 진단 정확도 메타분석](https://pubmed.ncbi.nlm.nih.gov/43113975/)
-<small>Deep Learning for CT Detection of Pancreatic Ductal Adenocarcinoma: A Systematic Review and Diagnostic Test Accuracy Meta-analysis</small>
-
-`논문` `종설` `진단·조기발견` `기초연구` `제약사·규제` · 2026-11-30 · PubMed · J Imaging Inform Med · 중요도 0.72
-
-이 연구는 컴퓨터단층촬영(CT) 영상 기반의 췌관선암(PDAC) 진단에서 딥러닝(DL) 모델의 진단 정확도를 평가하기 위한 체계적 문헌고찰 및 메타분석입니다. 총 7개의 연구에서 11,328명의 환자(PDAC 환자 5,049명, 대조군 6,279명) 데이터를 분석했습니다. 딥러닝 모델은 민감도 90.0%, 특이도 96.2%로 높은 진단 정확도를 보였습니다. 저자들은 임상 도입을 위해 표준화된 프로토콜을 사용한 전향적 다기관 연구가 필요하다고 결론지었습니다.
-
-- 총 7개 연구의 11,328명 환자 데이터를 분석한 결과, 딥러닝 모델의 통합 민감도는 90.0%(95% CI, 86.9-92.5%)였습니다.
-- 통합 특이도는 96.2%(95% CI, 91.9-98.2%)를 기록했습니다.
-- 계층적 요약 수신자 작동 특성(HSROC) 곡선 아래 면적(AUC)은 0.951이었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43113975/) · [DOI](https://doi.org/10.1007/s10278-026-02541-7) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43113975)</small>
 
 ---

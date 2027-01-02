@@ -7,10 +7,11 @@
   "Wang X"
  ],
  "categories": [
+  "basic",
   "treatment"
  ],
  "entities": [],
- "evidence": "observational",
+ "evidence": "preclinical",
  "first_seen": "2026-12-31",
  "history": [
   {
@@ -20,8 +21,12 @@
   }
  ],
  "id": "pmid:43257164",
- "importance": 0.63,
- "key_points_ko": [],
+ "importance": 0.5,
+ "key_points_ko": [
+  "치료 경험이 없는 환자 26명의 156,611개 세포 분석을 통해 7개의 도관 세포 군집을 확인했습니다.",
+  "암 진행에 따라 초기 NR5A2 양성 세포에서 원격 전이 단계의 TFF1 양성 줄기세포 유사 도관 세포로의 전환이 관찰되었습니다.",
+  "원격 전이군 도관 세포에서 GDF 및 PAR 경로 중심의 세포 신호 전달과 산화적 인산화 대사 적응이 확인되었습니다."
+ ],
  "last_updated": "2026-12-31",
  "links": {
   "doi": "10.3791/75215",
@@ -44,11 +49,11 @@
   "name": "PubMed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43257164/"
  },
- "summary_ko": "Pancreatic ductal adenocarcinoma (PDAC) is a highly aggressive malignancy with a poor prognosis. To investigate the cellular and molecular dynamics underlying progression, an integrated single-cell RNA sequencing analysis was performed on 156,611 cells derived from 26 treatment-na&#239;ve patients (accession numbers: GSE202051, GSE231535, GSE197177, and GSE281288), stratified into non-metastatic, lymph node-metastatic, and distant-metastasis cohorts.",
- "summary_source": "excerpt",
+ "summary_ko": "치료를 받지 않은 췌장관선암(PDAC) 환자 26명의 156,611개 세포를 대상으로 단일 세포 RNA 시퀀싱(scRNA-seq) 데이터를 통합 분석한 기초 연구입니다. 비전이성, 림프절 전이, 원격 전이 환자군을 비교하여 7개의 도관 세포 군집을 분류하고 악성 세포의 유전적 변화를 확인했습니다. 연구 결과 암 진행에 따라 초기에는 NR5A2 양성 줄기세포 유사 도관 세포가 우세했으나 원격 전이 단계에서는 TFF1 양성 줄기세포 유사 도관 세포로 전환되는 양상을 보였습니다. 또한 원격 전이군 악성 도관 세포에서는 GDF 및 PAR 경로의 자가분비 신호와 산화적 인산화 대사가 활성화되는 특징이 나타났습니다.",
+ "summary_source": "llm",
  "tags": [],
  "title": "Single-Cell Analysis Reveals Ductal Cell Heterogeneity and Stemness-Associated Remodeling During PDAC Metastatic Progression",
- "title_ko": null,
+ "title_ko": "단일 세포 분석을 통해 밝혀낸 췌장관선암 전이 진행 과정에서의 도관 세포 이질성 및 줄기세포능 리모델링",
  "trial": null,
  "type": "paper"
 }

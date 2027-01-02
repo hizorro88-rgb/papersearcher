@@ -16,12 +16,27 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 854건 · 최근 30일 241건
+전체 856건 · 최근 30일 234건
 
 월별 보기: [2027-01](diagnosis/2027-01.md) · [2026-12](diagnosis/2026-12.md) · [2026-11](diagnosis/2026-11.md) · [2026-10](diagnosis/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43263581"></a>
+#### [췌관선암에서 통합 ceRNA 네트워크 분석을 통한 조기 진단 바이오마커 발굴](https://pubmed.ncbi.nlm.nih.gov/43263581/)
+<small>Identification of Early-stage Biomarkers Through Integrative Putative ceRNA Network Analysis in Pancreatic Ductal Adenocarcinoma</small>
+
+`논문` `전임상` `진단·조기발견` `기초연구` · 2027-01-01 · PubMed · Cancer Genomics Proteomics · 중요도 0.64
+
+췌관선암(PDAC)은 신뢰할 수 있는 조기 진단 바이오마커가 부족하여 생존율이 낮습니다. 본 연구는 생물정보학 데이터 분석을 통해 조기 단계부터 일관되게 변화하는 ceRNA(경쟁적 내인성 RNA) 축을 발굴하고 조직 기반 바이오마커로서의 가능성을 평가했습니다. 분석 결과 lncRNA인 LINC00857과 UCA1, mRNA인 LAMC2, SLC16A3, FAM83A는 발현이 증가하고 miR-375는 감소하는 패턴이 확인되었습니다. 이러한 변화는 1기 췌장암 조직에서도 뚜렷하게 관찰되어 조기 병기 바이오마커로서의 활용 가능성을 보였습니다.
+
+- 생물정보학 분석을 통해 LINC00857/miR-375/LAMC2, LINC00857/miR-375/SLC16A3, UCA1/miR-375/FAM83A의 3개 ceRNA 핵심 축이 도출되었습니다.
+- 해당 RNA 및 단백질 발현 변화는 정상 조직과 비교하여 1기 췌관선암 조직에서부터 뚜렷하게 확인되었습니다.
+- 조직 판별 분석(ROC)에서 우수한 성능을 나타내었으나 실제 임상 조기 진단에 적용하기 위해서는 추가적인 임상 검증이 필요합니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43263581/) · [DOI](https://doi.org/10.21873/cgp.20630) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43263581)</small>
+
+---
 <a id="nct-nct02465060"></a>
 #### [진행성 난치성 고형암, 림프종 또는 다발성 골수종 환자 대상 유전자 검사 기반 표적 치료 임상시험 (MATCH 스크리닝 연구)](https://clinicaltrials.gov/study/NCT02465060)
 <small>Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma (The MATCH Screening Trial)</small>
@@ -71,6 +86,21 @@ search:
 - DLT가 2명 이하인 경우 2상 단계로 진행하여 18명의 환자를 추가 등록합니다.
 
 <small>[원문](https://clinicaltrials.gov/study/NCT08018530) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT08018530)</small>
+
+---
+<a id="pmid-43261331"></a>
+#### [위장관기질종양(GIST)으로 오인된 위 출혈 및 췌장 침범을 동반한 난소 장액성 암종의 23년 만의 초지연 재발 추정 증례 보고](https://pubmed.ncbi.nlm.nih.gov/43261331/)
+<small>Probable Very Late Recurrence of Ovarian Serous Carcinoma After 23-Years Presenting as a Hemorrhagic Gastric Mass with Pancreatic Involvement Mimicking a Gastrointestinal Stromal Tumor: A Case Report</small>
+
+`논문` `증례` `진단·조기발견` `수술` `치료 전반` `기초연구` · 2026-12-26 · PubMed · Int Med Case Rep J · 중요도 0.61
+
+23년 전 난소 장액성 암종으로 양측 난소절제술 등을 받았던 44세 여성이 대량 토혈과 혈역학적 불안정으로 내원한 증례입니다. 초기 내시경 및 CT 검사에서 췌장을 침범한 위장관기질종양(GIST)이 의심되는 77×93mm 크기의 위 종괴가 발견되었습니다. 내시경 지혈에 실패하여 위전절제술, 췌장 아전절제술, 비장절제술을 응급으로 시행했습니다. 조직병리 검사 결과 위와 췌장을 침범한 고등급 장액성 암종으로 확인되어, 23년 만의 극히 드문 난소암 지연 재발로 판단되었습니다.
+
+- 난소암 수술 후 약 23년 만에 혈색소(헤모글로빈) 수치가 11.7g/dL에서 7.5g/dL로 급격히 감소하는 위 출혈 증상이 발생했습니다.
+- 종양 크기는 77×93mm로 위와 췌장을 연속적으로 침범하였으며, 국소 림프절 10개 중 2개에서 전이가 확인되었습니다.
+- 면역조직화학 검사에서 CK7, WT1, PAX8 양성 및 p53 비정상 음성 패턴을 보여 난소 기원의 장액성 암종 재발에 부합했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43261331/) · [DOI](https://doi.org/10.2147/IMCRJ.S651575) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13926214/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43261331)</small>
 
 ---
 <a id="doi-10.20944-preprints202612.3270.v1"></a>
@@ -2369,35 +2399,5 @@ search:
 - 공초점 형광 현미경과 RT-qPCR을 활용해 세포 내 실시간 위치 확인 및 유전자 억제 효율을 측정했습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43170869/) · [DOI](https://doi.org/10.1007/978-1-0716-5715-7_4) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43170869)</small>
-
----
-<a id="pmid-43161258"></a>
-#### [고양이 췌장암의 컴퓨터단층촬영(CT) 영상 특징](https://pubmed.ncbi.nlm.nih.gov/43161258/)
-<small>Computed Tomographic Features of Feline Pancreatic Carcinoma</small>
-
-`논문` `관찰연구` `진단·조기발견` `치료 전반` · 2027-01-01 · PubMed · Vet Radiol Ultrasound · 중요도 0.77
-
-본 연구는 췌장암으로 진단된 고양이 18마리의 컴퓨터단층촬영(CT) 소견을 분석한 후향적 연구입니다. 모든 병변은 불규칙한 경계를 가졌으며 정상 췌장 조직에 비해 저감쇄(hypoattenuation)되는 특징을 보였습니다. 또한 림프절 종대, 복막 결절, 복수 및 문맥 침범 등의 국소 및 원격 이상 소견이 흔하게 발견되었습니다. 이 결과는 고양이 췌장암 환자의 병변 평가 및 수술 계획 수립에 유용한 정보를 제공합니다.
-
-- 대상 고양이 18마리 모두에서 종양이 인접 췌장 실질(parenchyma)에 비해 저감쇄 소견을 보였습니다.
-- 좌측 췌장엽 침범이 14마리(77.8%)로 가장 많았으며, 림프절 종대(77.8%), 복수(55.6%), 복막 결절(50.0%)이 자주 확인되었습니다.
-- 문맥 침범은 33.3%, 문맥 혈전은 38.9%, 측한 혈관(collateral vessels) 형성은 38.9%에서 관찰되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43161258/) · [DOI](https://doi.org/10.1111/vru.70273) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13852170/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43161258)</small>
-
----
-<a id="pmid-43162274"></a>
-#### [췌장암 다학제·다중 양식 치료 수용의 사회경제적 및 인구통계학적 격차: SEER-Medicare 분석](https://pubmed.ncbi.nlm.nih.gov/43162274/)
-<small>Socioeconomic and Demographic Disparities in Multimodal Treatment for Pancreatic Cancer: A SEER-Medicare Analysis</small>
-
-`논문` `관찰연구` `치료 전반` `진단·조기발견` · 2026-12-09 · PubMed · J Surg Oncol · 중요도 0.77
-
-2008년부터 2019년 사이에 진단받은 66세 이상 췌장암 환자 23,562명을 대상으로 치료 형태 수용 요인을 분석한 관찰 연구입니다. 전체 환자 중 40.4%는 암 치료를 받지 않았으며, 37.1%는 단일 요법, 22.5%는 다중 양식 치료(multimodal therapy)를 받았습니다. 고령, 동반질환, 낮은 소득 및 교육 수준, 미혼 상태 등 사회경제적·인구통계학적 요인이 치료 미수용과 유의하게 연관되어 있었습니다.
-
-- 분석 대상 췌장암 환자 23,562명 중 40.4%가 암 치료를 받지 않았고, 22.5%만이 다중 양식 치료(multimodal therapy)를 받았습니다.
-- 고령, 높은 동반질환 부담, 비히스패닉 흑인, 미혼, 낮은 지역 소득 및 교육 수준이 치료를 받지 않을 확률을 높였습니다.
-- 미국 남부 및 북중부 지역 거주 환자가 북동부 지역 환자에 비해 치료를 받지 않을 가능성이 높았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43162274/) · [DOI](https://doi.org/10.1002/jso.70482) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43162274)</small>
 
 ---

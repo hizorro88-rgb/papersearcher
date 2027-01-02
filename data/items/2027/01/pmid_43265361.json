@@ -1,0 +1,61 @@
+{
+ "abstract": "INTRODUCTION: Pancreatic cancer is the 10th most common cancer in the United Kingdom, with high mortality. Many patients will develop difficulties in managing illness, including psychological distress, but this may not meet criteria for a psychiatric disorder. This qualitative study explored clinicians' experiences of identifying and managing psychological distress in patients with pancreatic cancer. It also explored clinicians' perspectives on support available for patients and whether additional interventions are needed.\nDESIGN: Qualitative descriptive study using inductive thematic analysis.\nMETHODS: Twenty-nine UK clinicians were purposively sampled. This included four surgeons, 16 clinical nurse specialists, 1 oncologist, 2 GPs and 6 allied health professionals (AHPs). Qualitative semi-structured interviews were undertaken, and the transcripts were analysed using inductive thematic analysis.\nRESULTS: Two main themes were derived. The first theme explored distress itself: participants reported that distress was a significant issue that they managed themselves, and that patients expressed distress in a variety of different ways. Distress often fluctuated during and after treatment. However, participants often felt unsure of how to distinguish between distress and depression that may need greater input. The second theme explored support services available. It was clear that there was variation in services available, with larger city hospitals more likely to have psycho-oncology services. Healthcare professionals reflected that they themselves struggle emotionally with the burden of caring for this patient group.\nCONCLUSIONS: All healthcare professionals have a crucial role in supporting patients, and every contact should count. While it may be difficult to eliminate postcode variation in services, additional training for clinicians focusing on recognition and management of distress could improve care for patients. Further research should explore patients' perspectives on psychological support, and what future interventions could look like.",
+ "authors": [
+  "Taylor AK",
+  "Alderson S",
+  "Geraghty AWA",
+  "Rees A",
+  "Fusai G",
+  "Wallace D",
+  "Guthrie E"
+ ],
+ "categories": [
+  "supportive",
+  "treatment"
+ ],
+ "entities": [],
+ "evidence": "observational",
+ "first_seen": "2027-01-02",
+ "history": [
+  {
+   "date": "2027-01-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43265361",
+ "importance": 0.71,
+ "key_points_ko": [
+  "영국의 외과의사 4명, 임상전문간호사 16명, 종양내과 의사 1명, 일반의 2명, 보건의료전문가 6명 등 총 29명의 의료진을 심층 인터뷰했습니다.",
+  "의료진들은 일반적인 심리적 고통과 추가 치료가 필요한 우울증을 명확히 구분하는 것에 불확실성을 느꼈습니다.",
+  "정신종양학 서비스 접근성이 대도시 병원에 편중되어 지역 간 지원 격차가 존재했으며 의료진 자신도 정서적 부담을 겪고 있었습니다."
+ ],
+ "last_updated": "2027-01-02",
+ "links": {
+  "doi": "10.1111/hex.71011",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43265361"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2027-02-01",
+ "relevance": 0.7,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Health Expect",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43265361/"
+ },
+ "summary_ko": "이 연구는 영국 의료진 29명을 대상으로 췌장암 환자가 겪는 심리적 디스트레스(distress, 고통)의 식별과 관리에 관한 경험을 분석한 질적 연구입니다. 의료진들은 환자의 디스트레스가 치료 중과 치료 후에 크게 변동하며 다양한 방식으로 나타난다고 보고했습니다. 또한 일반적인 디스트레스와 전문 치료가 필요한 우울증을 구별하는 데 어려움을 느끼고 있었습니다. 대도시 대형 병원에 정신종양학(psycho-oncology) 서비스가 집중되어 있는 등 지역별 지원 서비스의 격차도 확인되었습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "'I Always Say It's Like Being on a Big Dipper, and You Can't Get Off.' A Qualitative Study Exploring Clinicians' Perspectives on Distress in Patients With Pancreatic Cancer, and Psychological Support Services Available",
+ "title_ko": "'항상 롤러코스터를 탄 채 내리지 못하는 기분이라고 말합니다': 췌장암 환자의 디스트레스 및 심리적 지원 서비스에 대한 의료진의 질적 연구",
+ "trial": null,
+ "type": "paper"
+}

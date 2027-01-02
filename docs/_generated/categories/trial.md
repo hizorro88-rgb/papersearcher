@@ -16,7 +16,7 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 765건 · 최근 30일 200건
+전체 765건 · 최근 30일 199건
 
 월별 보기: [2027-01](trial/2027-01.md) · [2026-12](trial/2026-12.md) · [2026-11](trial/2026-11.md) · [2026-10](trial/2026-10.md)
 
@@ -57,23 +57,20 @@ search:
 
 ---
 <a id="nct-nct07283705"></a>
-#### [MTAP 결손 췌장암 환자를 대상으로 BMS-986504를 평가하는 2상 임상시험](https://clinicaltrials.gov/study/NCT07283705)
+#### [MTAP 결손 췌장암 환자를 대상으로 한 BMS-986504의 2상 임상시험](https://clinicaltrials.gov/study/NCT07283705)
 <small>A Phase II Study Evaluating BMS-986504 in MTAP-deleted Pancreatic Cancer</small>
 
 `임상시험` `2상` `신약·치료제` `치료 전반` `수술` · 2025-12-16 · ClinicalTrials.gov · M.D. Anderson Cancer Center · 중요도 0.90
 
 **NCT07283705** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07283705.md)
 
-To find out if the combination of BMS-986504 plus neoadjuvant/adjuvant chemotherapy and surgery (Cohort 1) or BMS-986504 plus standard of care chemotherapy (Cohorts 2 and 3) can help to control pancreatic cancer. Primary Objectives
+차세대 염기서열 분석(NGS)으로 MTAP 유전자 결손이 확인된 췌장암 환자를 대상으로 신약 BMS-986504와 표준 항암화학요법의 병용 및 유지요법을 평가하는 2상 임상시험입니다. 연구는 수술 가능/경계성 수술 가능(코호트 1), 국소 진행성(코호트 2), 전이성(코호트 3) 환자로 나누어 진행됩니다. 코호트 1은 수술 전후 안전성과 주요 병리학적 관해(MPR)를 확인하며, 코호트 2와 3은 6개월 무진행 생존기간(PFS)을 주요 목표로 평가합니다.
 
-* Cohort 1: To evaluate the safety and tolerability of BMS-986504 in combination with neoadjuvant/adjuvant chemotherapy and as maintenance therapy in participants with resectable/borderline resectable PDAC.
+- NGS 검사로 MTAP 동형접합 결손(Homozygous MTAP deletion)이 확인된 환자 60명을 대상으로 합니다.
+- 병기에 따라 수술 전후 보조요법 또는 표준 항암제(Gemcitabine+Nab-paclitaxel 또는 mFOLFIRINOX)와 병용 투여합니다.
+- 코호트 1은 안전성과 병리학적 반응, 코호트 2와 3은 6개월 시점의 무진행 생존율 및 질병통제율(DCR)을 평가합니다.
 
-- 대상 질환은 NGS로 확인된 동형접합 MTAP 결손이 있는 췌장암(PDAC)입니다.
-- 코호트 1은 수술 가능 및 경계성 절제 가능 환자를 대상으로 수술 전후 항암화학요법 및 BMS-986504를 평가합니다.
-- 코호트 2(국소 진행성)와 코호트 3(전이성)은 표준 치료 항암화학요법과 BMS-986504 병용 치료 후 6개월 시점의 무진행 생존기간(PFS)을 평가합니다.
-- 목표 인원은 총 60명입니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07283705) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07283705)</small>
+<small>[원문](https://clinicaltrials.gov/study/NCT07283705) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07283705)</small>
 
 ---
 <a id="nct-nct02465060"></a>

@@ -16,19 +16,40 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 805건 · 최근 30일 253건
+전체 810건 · 최근 30일 244건
 
 월별 보기: [2027-01](basic/2027-01.md) · [2026-12](basic/2026-12.md) · [2026-11](basic/2026-11.md) · [2026-10](basic/2026-10.md)
 
 ## 최근 30일
 
-<a id="pmid-43261331"></a>
-#### [Probable Very Late Recurrence of Ovarian Serous Carcinoma After 23-Years Presenting as a Hemorrhagic Gastric Mass with Pancreatic Involvement Mimicking a Gastrointestinal Stromal Tumor: A Case Report](https://pubmed.ncbi.nlm.nih.gov/43261331/)
-`논문` `증례` `기초연구` · 2026-12-26 · PubMed · Int Med Case Rep J · 중요도 0.61
+<a id="pmid-43263581"></a>
+#### [췌관선암에서 통합 ceRNA 네트워크 분석을 통한 조기 진단 바이오마커 발굴](https://pubmed.ncbi.nlm.nih.gov/43263581/)
+<small>Identification of Early-stage Biomarkers Through Integrative Putative ceRNA Network Analysis in Pancreatic Ductal Adenocarcinoma</small>
 
-Very late recurrence of epithelial ovarian carcinoma is exceptionally uncommon, and involvement of the stomach and pancreas may create substantial diagnostic challenges by mimicking primary gastrointestinal or pancreatic neoplasms. We report a 44-year-old woman who presented with hematemesis and hemodynamic instability approximately 23 years after bilateral oophorectomy and omentectomy for ovarian serous carcinoma with omental involvement.
+`논문` `전임상` `진단·조기발견` `기초연구` · 2027-01-01 · PubMed · Cancer Genomics Proteomics · 중요도 0.64
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43261331/) · [DOI](https://doi.org/10.2147/IMCRJ.S651575) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13926214/) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43261331)</small>
+췌관선암(PDAC)은 신뢰할 수 있는 조기 진단 바이오마커가 부족하여 생존율이 낮습니다. 본 연구는 생물정보학 데이터 분석을 통해 조기 단계부터 일관되게 변화하는 ceRNA(경쟁적 내인성 RNA) 축을 발굴하고 조직 기반 바이오마커로서의 가능성을 평가했습니다. 분석 결과 lncRNA인 LINC00857과 UCA1, mRNA인 LAMC2, SLC16A3, FAM83A는 발현이 증가하고 miR-375는 감소하는 패턴이 확인되었습니다. 이러한 변화는 1기 췌장암 조직에서도 뚜렷하게 관찰되어 조기 병기 바이오마커로서의 활용 가능성을 보였습니다.
+
+- 생물정보학 분석을 통해 LINC00857/miR-375/LAMC2, LINC00857/miR-375/SLC16A3, UCA1/miR-375/FAM83A의 3개 ceRNA 핵심 축이 도출되었습니다.
+- 해당 RNA 및 단백질 발현 변화는 정상 조직과 비교하여 1기 췌관선암 조직에서부터 뚜렷하게 확인되었습니다.
+- 조직 판별 분석(ROC)에서 우수한 성능을 나타내었으나 실제 임상 조기 진단에 적용하기 위해서는 추가적인 임상 검증이 필요합니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43263581/) · [DOI](https://doi.org/10.21873/cgp.20630) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43263581)</small>
+
+---
+<a id="pmid-43262803"></a>
+#### [췌관선암에서 폴피리녹스(FOLFIRINOX) 치료 후 잔존 암과 관련된 조직 특이적 전사 특징 및 추정 ceRNA 유사 네트워크 분석](https://pubmed.ncbi.nlm.nih.gov/43262803/)
+<small>Tissue-specific transcriptional features and putative ceRNA-Like networks associated with residual disease following FOLFIRINOX in pancreatic ductal adenocarcinoma</small>
+
+`논문` `전임상` `치료 전반` `기초연구` `신약·치료제` `수술` · 2026-12-31 · PubMed · Transl Oncol · 중요도 0.61
+
+본 연구는 수술 전 선행치료로 폴피리녹스(FOLFIRINOX) 8주기를 투여받은 후 수술 시 잔존 암세포가 확인된 췌관선암 환자와 치료를 받지 않은 환자의 원발암 조직 및 환자 유래 오가노이드 전사체 데이터를 통합 분석했습니다. 분석 결과, 실제 종양 조직과 오가노이드 간의 전사 반응은 일치도가 낮았습니다. 종양 미세환경(TME)과 연관된 FGB 유전자가 잔존 암 조직에서 유의하게 조절되었으며, CR2 및 CXCR2에서도 강한 경향성이 관찰되었습니다. 또한 AL034397.3 및 AC090340.1과 같은 긴 비암호화 RNA(lncRNA)가 관여하는 ceRNA 유사 조절 축이 확인되어 향후 치료 반응 및 잔존 암 연구를 위한 기초 가설을 제시했습니다.
+
+- 폴피리녹스 치료 후 잔존 암 조직과 오가노이드 간의 전사체 반응 일치도는 제한적이었습니다.
+- 상호작용 검정 결과 종양 구획 특이적 조절 유전자로 FGB(FDR 보정 p < 0.05)가 유의하게 확인되었고, CR2(FDR = 0.054) 및 CXCR2(FDR = 0.063)가 경향성을 보였습니다.
+- AL034397.3 및 AC090340.1 lncRNA와 let-7 패밀리, miR-23a-3p 등의 마이크로RNA(miRNA)가 연결된 추정 ceRNA 유사 조절 네트워크가 확인되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43262803/) · [DOI](https://doi.org/10.1016/j.tranon.2026.103191) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43262803)</small>
 
 ---
 <a id="pmid-43262595"></a>
@@ -42,7 +63,51 @@ Very late recurrence of epithelial ovarian carcinoma is exceptionally uncommon, 
 - 산성 환경(pH 6.7)에 적응된 췌장암 세포는 생리적 정상 산도(pH 7.4)로 복귀 시 해당능과 미토콘드리아 호흡이 대조군 수준 이상으로 현저히 증가했습니다.
 - 마우스 체내 실험에서 과분극 13C-MRS 분석 결과, 산성 적응 유래 췌장암 조직에서 피루브산이 젖산 및 알라닌으로 전환되는 대사 교환 흐름이 크게 증가했습니다.
 
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43262595/) · [DOI](https://doi.org/10.1002/advs.79222) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43262595)</small>
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43262595/) · [DOI](https://doi.org/10.1002/advs.79222) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13932309/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43262595)</small>
+
+---
+<a id="doi-10.64898-2026.12.20.775538"></a>
+#### [IGF2BP1 표적을 통한 췌관선암의 종양 고유 면역 회피 극복](https://europepmc.org/article/PPR/PPR1407244)
+<small>Targeting IGF2BP1 reverses tumor-intrinsic immune evasion in pancreatic ductal adenocarcinoma</small>
+
+`프리프린트` `전임상` `기초연구` `신약·치료제` · 2026-12-30 · Europe PMC (preprint) · bioRxiv · 중요도 0.56
+
+본 연구는 췌관선암(PDAC) 세포가 T세포 면역치료에 저항하는 기전으로 RNA 결합 단백질인 IGF2BP1의 역할을 규명했습니다. 환자 데이터 및 단일세포 분석 결과, IGF2BP1은 주로 악성 도관세포에서 발현되며 세포독성 T 림프구(CTL)가 풍부한 종양에서 불량한 예후와 연관되어 있었습니다. IGF2BP1을 유전적 또는 약물로 억제하면 항원 제시 분자(MHC-I)가 증가하고 면역관문 단백질(PD-L1)이 감소하여 종양세포 살상 능력이 향상되었습니다. 췌장암 모델을 이용한 실험에서 IGF2BP1 억제제와 면역세포를 병용했을 때 종양 오가노이드의 유의미한 퇴행이 유도되었습니다.
+
+- IGF2BP1 발현은 면역세포 침윤이 배제된 종양(CTL-excluded)에서 가장 높았으며 불량한 치료 결과와 관련이 있었습니다.
+- IGF2BP1을 억제하면 MDM2가 감소하고 IRF1 및 MHC-I 발현이 증가하는 반면 PD-L1은 감소하여 면역 감시를 회피하는 신호를 차단했습니다.
+- 실험실 모델에서 IGF2BP1 억제와 종양 자극 비장세포의 병용은 췌장암 오가노이드의 완전한 퇴행 효과를 보였습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1407244) · [DOI](https://doi.org/10.64898/2026.12.20.775538) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.20.775538)</small>
+
+---
+<a id="doi-10.64898-2026.12.30.777566"></a>
+#### [환자 유래 췌장암 기질세포가 종양의 환자 간 이질성을 유발하는 기계적 원인에 관한 연구](https://europepmc.org/article/PPR/PPR1407160)
+<small>Human pancreatic cancer-derived stromal cells as a mechanical cause of tumor interpatient heterogeneity</small>
+
+`프리프린트` `전임상` `기초연구` · 2026-12-31 · Europe PMC (preprint) · bioRxiv · 중요도 0.56
+
+본 연구는 수술로 절제된 췌장암 환자의 종양에서 분리한 일차 기질세포(SC)를 활용하여 환자별 종양 특성의 차이를 규명하고자 했습니다. 연구진은 환자 유래 기질세포와 암세포주를 2차원 및 3차원 시험관 내(in vitro) 모델에서 함께 배양하고 원자간력현미경(AFM) 및 콜라겐 침윤 분석을 수행했습니다. 그 결과, 암세포 자체의 특성뿐만 아니라 환자별 기질세포가 암세포를 물리적으로 붙잡아두는 능력에 뚜렷한 차이가 있음을 확인했습니다. 또한 기질세포와 암세포 간의 상호작용이 3차원 스페로이드 모델의 경화(stiffening)를 크게 촉진하는 것으로 나타났습니다.
+
+- 췌장암 환자에서 유래한 기질세포는 개별 환자에 따라 암세포를 물리적으로 억제하고 붙잡아두는 능력에 뚜렷한 차이를 보였습니다.
+- 기질세포와 암세포 사이의 상호작용은 3차원 종양 모델의 기계적 경화도를 크게 증가시키는 주된 원인이었습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1407160) · [DOI](https://doi.org/10.64898/2026.12.30.777566) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.30.777566)</small>
+
+---
+<a id="pmid-43261331"></a>
+#### [위장관기질종양(GIST)으로 오인된 위 출혈 및 췌장 침범을 동반한 난소 장액성 암종의 23년 만의 초지연 재발 추정 증례 보고](https://pubmed.ncbi.nlm.nih.gov/43261331/)
+<small>Probable Very Late Recurrence of Ovarian Serous Carcinoma After 23-Years Presenting as a Hemorrhagic Gastric Mass with Pancreatic Involvement Mimicking a Gastrointestinal Stromal Tumor: A Case Report</small>
+
+`논문` `증례` `진단·조기발견` `수술` `치료 전반` `기초연구` · 2026-12-26 · PubMed · Int Med Case Rep J · 중요도 0.61
+
+23년 전 난소 장액성 암종으로 양측 난소절제술 등을 받았던 44세 여성이 대량 토혈과 혈역학적 불안정으로 내원한 증례입니다. 초기 내시경 및 CT 검사에서 췌장을 침범한 위장관기질종양(GIST)이 의심되는 77×93mm 크기의 위 종괴가 발견되었습니다. 내시경 지혈에 실패하여 위전절제술, 췌장 아전절제술, 비장절제술을 응급으로 시행했습니다. 조직병리 검사 결과 위와 췌장을 침범한 고등급 장액성 암종으로 확인되어, 23년 만의 극히 드문 난소암 지연 재발로 판단되었습니다.
+
+- 난소암 수술 후 약 23년 만에 혈색소(헤모글로빈) 수치가 11.7g/dL에서 7.5g/dL로 급격히 감소하는 위 출혈 증상이 발생했습니다.
+- 종양 크기는 77×93mm로 위와 췌장을 연속적으로 침범하였으며, 국소 림프절 10개 중 2개에서 전이가 확인되었습니다.
+- 면역조직화학 검사에서 CK7, WT1, PAX8 양성 및 p53 비정상 음성 패턴을 보여 난소 기원의 장액성 암종 재발에 부합했습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43261331/) · [DOI](https://doi.org/10.2147/IMCRJ.S651575) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13926214/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43261331)</small>
 
 ---
 <a id="doi-10.64898-2026.12.23.775276"></a>
@@ -60,21 +125,6 @@ Very late recurrence of epithelial ovarian carcinoma is exceptionally uncommon, 
 <small>[원문](https://europepmc.org/article/PPR/PPR1406199) · [DOI](https://doi.org/10.64898/2026.12.23.775276) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.23.775276)</small>
 
 ---
-<a id="doi-10.64898-2026.12.24.776637"></a>
-#### [췌관선암종에서 기저형(Basal-like) 전사체 표현형과 연관된 KRAS 대립유전자 불균형 패턴](https://europepmc.org/article/PPR/PPR1406570)
-<small>KRAS allelic imbalance defines recurrent allelic-ratio patterns associated with basal-like transcriptional phenotypes in pancreatic ductal adenocarcinoma</small>
-
-`프리프린트` `전임상` `기초연구` `신약·치료제` `치료 전반` · 2026-12-30 · Europe PMC (preprint) · bioRxiv · 중요도 0.52
-
-본 연구는 환자 유래 이종이식(PDX) 118개 및 오가노이드(PDO) 135개 모델을 활용하여 췌관선암(PDAC) 내 변이 KRAS 대립유전자 불균형(AI)을 분석했습니다. 분석 결과 KRAS 대립유전자 비율은 4가지 반복되는 패턴을 보였으며, 이는 PDX와 PDO 간에 85% 이상(61개 쌍 중 52개) 일치하여 안정적으로 유지되었습니다. 또한 높은 KRAS AI는 분화도가 낮은 상태 및 예후가 불량한 기저형(Basal-like) 종양 표현형과 유의하게 연관되어 있었습니다. 전이성 환자 유래 PDX 코호트 탐색 분석에서 높은 KRAS AI는 균형에 가까운 군 대비 유의하게 짧은 전체 생존기간(OS)과 연관을 보였습니다.
-
-- 118개 PDX 및 135개 PDO 모델을 분석하여 4가지 반복적인 KRAS 대립유전자 비율 패턴을 확인했습니다.
-- 높은 KRAS 대립유전자 불균형(AI)은 여러 분류 체계 전반에서 고전형(classical)보다 예후가 나쁜 기저형(basal-like) 종양과 유의미하게 연관되었습니다.
-- 전이성 PDX 코호트 탐색적 분석 결과 높은 KRAS AI군은 대립유전자가 균형을 이룬 군에 비해 전체 생존기간이 유의하게 짧았습니다(위험비 2.82, 95% 신뢰구간 1.05-7.58, p = 0.040).
-
-<small>[원문](https://europepmc.org/article/PPR/PPR1406570) · [DOI](https://doi.org/10.64898/2026.12.24.776637) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.24.776637)</small>
-
----
 <a id="doi-10.64898-2026.12.18.775249"></a>
 #### [후성유전학적 역동성이 췌장암 관련 섬유아세포의 전이와 활성화를 조절한다](https://europepmc.org/article/PPR/PPR1405545)
 <small>Epigenetic dynamics regulate the transition and activation of pancreatic cancer-associated fibroblasts</small>
@@ -88,6 +138,21 @@ Very late recurrence of epithelial ovarian carcinoma is exceptionally uncommon, 
 - RUNX1/2 억제를 통해 췌관선암(PDAC)의 종양 진행을 억제할 수 있음을 전임상 모델에서 확인했습니다.
 
 <small>[원문](https://europepmc.org/article/PPR/PPR1405545) · [DOI](https://doi.org/10.64898/2026.12.18.775249) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.18.775249)</small>
+
+---
+<a id="doi-10.64898-2026.12.24.776637"></a>
+#### [췌관선암종에서 기저형(Basal-like) 전사체 표현형과 연관된 KRAS 대립유전자 불균형 패턴](https://europepmc.org/article/PPR/PPR1406570)
+<small>KRAS allelic imbalance defines recurrent allelic-ratio patterns associated with basal-like transcriptional phenotypes in pancreatic ductal adenocarcinoma</small>
+
+`프리프린트` `전임상` `기초연구` `신약·치료제` `치료 전반` · 2026-12-30 · Europe PMC (preprint) · bioRxiv · 중요도 0.52
+
+본 연구는 환자 유래 이종이식(PDX) 118개 및 오가노이드(PDO) 135개 모델을 활용하여 췌관선암(PDAC) 내 변이 KRAS 대립유전자 불균형(AI)을 분석했습니다. 분석 결과 KRAS 대립유전자 비율은 4가지 반복되는 패턴을 보였으며, 이는 PDX와 PDO 간에 85% 이상(61개 쌍 중 52개) 일치하여 안정적으로 유지되었습니다. 또한 높은 KRAS AI는 분화도가 낮은 상태 및 예후가 불량한 기저형(Basal-like) 종양 표현형과 유의하게 연관되어 있었습니다. 전이성 환자 유래 PDX 코호트 탐색 분석에서 높은 KRAS AI는 균형에 가까운 군 대비 유의하게 짧은 전체 생존기간(OS)과 연관을 보였습니다.
+
+- 118개 PDX 및 135개 PDO 모델을 분석하여 4가지 반복적인 KRAS 대립유전자 비율 패턴을 확인했습니다.
+- 높은 KRAS 대립유전자 불균형(AI)은 여러 분류 체계 전반에서 고전형(classical)보다 예후가 나쁜 기저형(basal-like) 종양과 유의미하게 연관되었습니다.
+- 전이성 PDX 코호트 탐색적 분석 결과 높은 KRAS AI군은 대립유전자가 균형을 이룬 군에 비해 전체 생존기간이 유의하게 짧았습니다(위험비 2.82, 95% 신뢰구간 1.05-7.58, p = 0.040).
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1406570) · [DOI](https://doi.org/10.64898/2026.12.24.776637) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.24.776637)</small>
 
 ---
 <a id="doi-10.64898-2026.12.28.777185"></a>
@@ -195,6 +260,21 @@ Very late recurrence of epithelial ovarian carcinoma is exceptionally uncommon, 
 - HIF-1α는 Mif 촉진자 부위에 결합하며, 약리학적 억제 및 보충 실험을 통해 ENO2 관련 WNT/c-Myc-HIF-1α/MIF 조절 축이 확인되었습니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43251713/) · [DOI](https://doi.org/10.1002/ctm2.70915) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13918005/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43251713)</small>
+
+---
+<a id="pmid-43257164"></a>
+#### [단일 세포 분석을 통해 밝혀낸 췌장관선암 전이 진행 과정에서의 도관 세포 이질성 및 줄기세포능 리모델링](https://pubmed.ncbi.nlm.nih.gov/43257164/)
+<small>Single-Cell Analysis Reveals Ductal Cell Heterogeneity and Stemness-Associated Remodeling During PDAC Metastatic Progression</small>
+
+`논문` `전임상` `기초연구` `치료 전반` · 2026-11-27 · PubMed · J Vis Exp · 중요도 0.50
+
+치료를 받지 않은 췌장관선암(PDAC) 환자 26명의 156,611개 세포를 대상으로 단일 세포 RNA 시퀀싱(scRNA-seq) 데이터를 통합 분석한 기초 연구입니다. 비전이성, 림프절 전이, 원격 전이 환자군을 비교하여 7개의 도관 세포 군집을 분류하고 악성 세포의 유전적 변화를 확인했습니다. 연구 결과 암 진행에 따라 초기에는 NR5A2 양성 줄기세포 유사 도관 세포가 우세했으나 원격 전이 단계에서는 TFF1 양성 줄기세포 유사 도관 세포로 전환되는 양상을 보였습니다. 또한 원격 전이군 악성 도관 세포에서는 GDF 및 PAR 경로의 자가분비 신호와 산화적 인산화 대사가 활성화되는 특징이 나타났습니다.
+
+- 치료 경험이 없는 환자 26명의 156,611개 세포 분석을 통해 7개의 도관 세포 군집을 확인했습니다.
+- 암 진행에 따라 초기 NR5A2 양성 세포에서 원격 전이 단계의 TFF1 양성 줄기세포 유사 도관 세포로의 전환이 관찰되었습니다.
+- 원격 전이군 도관 세포에서 GDF 및 PAR 경로 중심의 세포 신호 전달과 산화적 인산화 대사 적응이 확인되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43257164/) · [DOI](https://doi.org/10.3791/75215) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43257164)</small>
 
 ---
 <a id="pmid-43251564"></a>
@@ -2207,79 +2287,5 @@ Molecules 저널은 XYL-1과 olaparib(올라파립)의 췌장암 성장 억제 �
 - 대장암에서는 50세 미만 그룹에서 TP53 변이 비율이 높았고(조정 오즈비 1.31), BRAF 변이 비율은 낮았습니다(조정 오즈비 0.53).
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43173784/) · [DOI](https://doi.org/10.3390/cancers18233732) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13858541/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43173784)</small>
-
----
-<a id="pmid-43176246"></a>
-#### [레티노산 수용체 감마(RARγ) 과다발현이 공격적인 암과 불량한 예후에 영향을 미치는가?](https://pubmed.ncbi.nlm.nih.gov/43176246/)
-<small>Does RARγ Overexpression Play a Role in Aggressive Cancers Leading to Poor Prognosis?</small>
-
-`논문` `종설` `기초연구` `치료 전반` · 2026-11-28 · PubMed · Int J Mol Sci · 중요도 0.54
-
-본 논문은 레티노산 수용체 감마(RARγ)의 과다발현이 췌장암, 담도암, 위암 등 다양한 암종에서 확인되었음을 정리한 종설 연구입니다. 조직 검사 분석 결과 췌장암의 전암성 병변과 암 조직에서 높은 RARγ 단백질 발현이 관찰되었습니다. 담도암, 위암, 난소암 및 췌장암 연구 결과 RARγ의 높은 발현은 환자의 불량한 전체 생존율을 예측하는 인자로 나타났습니다. 세포 수준 연구에서는 RARγ가 암세포 증식 및 줄기세포 유지에 관여하여 암의 공격성을 높이는 것으로 밝혀졌습니다.
-
-- 췌장암, 담도암, 위암, 난소암 등 다양한 암종에서 레티노산 수용체 감마(RARγ)의 과다발현이 관찰되었습니다.
-- 췌장암을 포함한 주요 암 연구에서 높은 RARγ 발현은 환자의 짧은 전체 생존기간(OS)과 연관되었습니다.
-- 세포 실험 연구에 따르면 활성화된 RARγ는 암세포의 증식 및 줄기세포 유지 역할을 수행합니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43176246/) · [DOI](https://doi.org/10.3390/ijms272310809) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13859362/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43176246)</small>
-
----
-<a id="pmid-43172155"></a>
-#### [통합 전사체 분석을 통해 밝혀낸 원발성 및 전이성 췌관선암의 유전체 변이와 면역 미세환경 재프로그래밍의 차이](https://pubmed.ncbi.nlm.nih.gov/43172155/)
-<small>Integrative transcriptomics analysis reveals the differences of genomic alteration and immune microenvironment reprogramming between primary and metastatic PDAC</small>
-
-`논문` `관찰연구` `기초연구` `치료 전반` · 2026-12-11 · PubMed · Transl Oncol · 중요도 0.75
-
-본 연구는 대규모 유전체, 임상 데이터 및 공개 단일세포 전사체 데이터를 통합 분석하여 원발성 췌장암과 전이성 췌장암의 유전적 및 면역 미세환경 차이를 비교했습니다. 분석 결과 전이성 병변은 원발암에 비해 KRAS 변이 용량, 유전자 복제수 변이, 유전체 변형 비율이 더 높았습니다. 또한 KRT17 양성 악성 상피세포의 발현이 높은 환자는 병기가 더 진행되고 생존율이 더 낮았습니다. 아울러 전이성 부위는 T세포 및 NK세포의 독성 기능이 저하되고 소진 상태를 보였으며 SPP1 양성 대식세포가 풍부하게 관찰되었습니다.
-
-- 전이성 췌관선암은 원발암에 비해 KRAS 변이 용량, 복제수 변이, 추정 종양 순도가 더 높았습니다.
-- KRT17 양성 악성 상피세포는 가장 높은 염색체 불안정성을 보였으며 높은 KRT17 발현은 진행성 병기 및 불량한 생존율과 연관되었습니다.
-- 전이성 병변에서는 T세포 및 자연살해세포(NK-cell)의 세포독성이 손상되고 소진 상태가 강화되었으며 SPP1 양성 대식세포가 유의하게 축적되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43172155/) · [DOI](https://doi.org/10.1016/j.tranon.2026.103148) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43172155)</small>
-
----
-<a id="pmid-43170669"></a>
-#### [정정: 치료 전 KRAS 변이 순환 종양 DNA로 정의된 췌장암 조직의 DNA 저메틸화와 불량한 예후의 연관성](https://pubmed.ncbi.nlm.nih.gov/43170669/)
-<small>Erratum: DNA Hypomethylation in Pancreatic Cancer Tissues before Treatment, Defined by KRAS-mutated Circulating Tumor DNA, is Associated With Poor Prognosis</small>
-
-`논문` `관찰연구` `기초연구` `진단·조기발견` `신약·치료제` `치료 전반` · 2027-01-01 · PubMed · Pancreas · 중요도 0.67
-
-본 텍스트는 치료 전 KRAS 변이 순환 종양 DNA(ctDNA)로 정의된 췌장암 조직의 DNA 저메틸화(DNA Hypomethylation)와 예후의 연관성을 연구한 논문의 정정(Erratum) 고지입니다. 제공된 텍스트에 세부 초록 내용이 포함되어 있지 않습니다. 환자 수, 생존기간, 위험비 등 세부 수치 및 결론은 초록에 명시되지 않았습니다.
-
-- KRAS 변이 순환 종양 DNA(ctDNA) 분석 관련 췌장암 예후 연구의 정정 고지입니다.
-- 세부적인 수치, 분석 데이터 및 결과는 초록에 명시되지 않았습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43170669/) · [DOI](https://doi.org/10.1097/MPA.0000000000002701) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43170669)</small>
-
----
-<a id="pmid-43165240"></a>
-#### [AHNAK 단백질의 R-루프 항상성 및 지방 대사 재편성 조절을 통한 췌관선암 진행 촉진 연구](https://pubmed.ncbi.nlm.nih.gov/43165240/)
-<small>AHNAK Coordinates R-Loop Homeostasis and Lipid Metabolic Reprogramming to Promote Pancreatic Ductal Adenocarcinoma Progression</small>
-
-`논문` `전임상` `기초연구` `치료 전반` · 2026-12-31 · PubMed · FASEB J · 중요도 0.64
-
-본 연구는 췌관선암(PDAC) 데이터베이스 분석을 통해 R-루프(R-loop) 상태와 지방 대사 사이의 상호작용을 조사했습니다. 분석 결과, R-루프 수준이 낮은 암세포는 면역 세포 침윤이 적고 지방 대사가 활성화되어 예후가 나쁜 특징을 보였습니다. 췌장암 세포주 실험에서 AHNAK 유전자를 억제한 결과 암세포 증식이 줄고 세포 사멸과 R-루프 축적이 증가했습니다. 연구진은 AHNAK 단백질이 R-루프 항상성을 유지하고 지방 대사를 조절하여 췌장암 악성 진행을 유도함을 규명했습니다.
-
-- 24개 췌관선암 조직에서 추출한 49,653개 세포 중 15,235개 악성 췌관세포의 유전체를 분석했습니다.
-- AHNAK, LDHA, RSL1D1으로 구성된 3개 유전자 조합이 환자 예후 예측 모델로 구축되었습니다.
-- 췌장암 세포주(PANC-1, MIA PaCa-2)에서 AHNAK 억제 시 증식·이주·침윤이 억제되고 중성지방 및 콜레스테롤 수준이 감소했습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43165240/) · [DOI](https://doi.org/10.1096/fj.202603868R) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13854851/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43165240)</small>
-
----
-<a id="pmid-43167816"></a>
-#### [골수성 세포 유래 HMGB1 단백질의 췌장암 FIRINOX 항암제 저항성 매개 기전](https://pubmed.ncbi.nlm.nih.gov/43167816/)
-<small>Myeloid cell-derived HMGB1 mediates resistance to FIRINOX chemotherapy in pancreatic cancer</small>
-
-`논문` `전임상` `기초연구` `치료 전반` `신약·치료제` · 2026-12-08 · PubMed · J Exp Clin Cancer Res · 중요도 0.64
-
-췌장암은 높은 자가포식(autophagy) 작용으로 인해 항암 치료에 대한 저항성을 흔히 보입니다. 본 연구진은 골수성 세포에서 분비되는 HMGB1 단백질이 췌장암 세포의 자가포식을 촉진하여 FIRINOX(5-fluorouracil, irinotecan, oxaliplatin) 항암제 저항성을 유발하는지 검증했습니다. 동물실험 모델에서 골수성 세포의 HMGB1을 결손시켰을 때 항암제로 유발되는 자가포식이 줄어들고 종양 성장이 억제되었습니다. 또한 HMGB1은 암세포의 TLR4(Toll-like receptor 4) 신호전달 경로를 통해 이러한 저항성을 유발하는 것으로 확인되었습니다.
-
-- 골수성 세포 유래 HMGB1 단백질이 췌장암 세포의 자가포식을 촉진하여 FIRINOX 항암 화학요법에 대한 저항성을 유발합니다.
-- 골수성 세포의 HMGB1을 제거한 마우스 모델에서 FIRINOX 치료 시 종양 증식이 억제되고 종양 무게가 감소했습니다.
-- 암세포의 TLR4 신호전달을 억제하면 HMGB1에 의한 자가포식이 차단되고 FIRINOX 치료 감수성이 향상되었습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43167816/) · [DOI](https://doi.org/10.1186/s13046-026-03882-5) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13857105/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43167816)</small>
 
 ---

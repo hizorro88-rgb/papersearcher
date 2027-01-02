@@ -1,6 +1,6 @@
-<div class="ps-stats"><div class="ps-stat"><b>2,108</b><span>누적 수집<br><small>논문·소식 1,408 · 임상시험 700</small></span></div><div class="ps-stat"><b>+9</b><span>오늘 신규<br><small>갱신 9건</small></span></div><div class="ps-stat"><b>34</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
+<div class="ps-stats"><div class="ps-stat"><b>2,115</b><span>누적 수집<br><small>논문·소식 1,415 · 임상시험 700</small></span></div><div class="ps-stat"><b>+7</b><span>오늘 신규<br><small>갱신 3건</small></span></div><div class="ps-stat"><b>34</b><span>국내 모집 중 임상시험<br><small><a href="_generated/trials/">목록 보기</a></small></span></div></div>
 
-최근 수집일: [2027-01-01](_generated/daily/2027/01/01.md)
+최근 수집일: [2027-01-02](_generated/daily/2027/01/02.md)
 
 <a id="nct-nct07409272"></a>
 #### [KRAS G12D 변이 전이성 췌장암 환자를 대상으로 mFOLFIRINOX 또는 NALIRIFOX 병용 setidegrasib의 유효성 및 안전성을 평가하는 3상 임상시험](https://clinicaltrials.gov/study/NCT07409272)
@@ -19,21 +19,21 @@
 <small>[원문](https://clinicaltrials.gov/study/NCT07409272) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07409272)</small>
 
 ---
-<a id="nct-nct07565155"></a>
-#### [상동 재조합 결함(HRD)이 있는 췌장선암 환자를 대상 Lorigerlimab(로리겔리맙)의 2상 임상시험](https://clinicaltrials.gov/study/NCT07565155)
-<small>Lorigerlimab (MGD019) in Patients With Pancreatic Adenocarcinoma and Homologous Recombination Deficiency</small>
+<a id="nct-nct07621718"></a>
+#### [KRAS G12D 변이 전이성 췌관선암 환자의 1차 치료로서 zoldonrasib(졸돈라십) 및 연구자 선택 항암화학요법 병용요법 평가 3상 임상시험 (RASolute 305)](https://clinicaltrials.gov/study/NCT07621718)
+<small>Study of Zoldonrasib + Chemo of Investigator&#x27;s Choice vs Placebo + Chemo of Investigator&#x27;s Choice as First-line Treatment in Metastatic KRAS G12D-mutated Pancreatic Adenocarcinoma ( RASolute 305 )</small>
 
-`임상시험` `2상` `신약·치료제` `치료 전반` `진단·조기발견` · 2026-05-04 · ClinicalTrials.gov · Peter Hosein, MD · 중요도 1.00
+`임상시험` `3상` `신약·치료제` `치료 전반` `진단·조기발견` · 2026-06-02 · ClinicalTrials.gov · Revolution Medicines, Inc. · 중요도 1.00
 
-**NCT07565155** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](_generated/trials/NCT07565155.md)
+**NCT07621718** · 3상 · 모집 중 · 국내 7곳 · [참여 조건·기관 보기](_generated/trials/NCT07621718.md)
 
-이 연구는 상동 재조합 결함(HRD)을 가진 전이성 췌장선암(PDAC) 환자에서 Lorigerlimab(로리겔리맙)의 치료 효과와 안전성을 평가하는 2상 임상시험입니다. 백금 기반 항암화학요법(platinum-based chemotherapy) 치료 후 진행된 환자를 대상으로 합니다. 대상 환자는 BRCA1, BRCA2, PALB2, RAD51C, RAD51D 유전자의 생식세포 변이(germline mutation)를 보유해야 합니다. 총 40명의 환자를 모집할 예정입니다.
+이 연구는 치료 경험이 없는 KRAS G12D 변이 전이성 췌관선암(PDAC) 환자를 대상으로 진행되는 3상 임상시험입니다. 연구자 선택 항암화학요법(mFFX 또는 GnP)에 zoldonrasib(졸돈라십) 또는 위약을 추가하여 무진행 생존기간(PFS) 및 전체 생존기간(OS) 개선 효과를 비교 평가합니다. 전체 목표 대상자 수는 670명입니다.
 
-- 최소 1가지 이상의 백금 기반 항암화학요법 치료 후 진행된 전이성 췌장암 환자 40명을 대상으로 합니다.
-- BRCA1, BRCA2, PALB2, RAD51C, RAD51D 생식세포 변이가 확인된 환자만 참여할 수 있습니다.
-- 이전 PARP 억제제(PARP inhibitor) 치료 경험이 있는 환자도 참여 가능합니다.
+- 치료 경험이 없는 KRAS G12D 변이 전이성 췌장암 환자 670명을 대상으로 하는 1차 치료 3상 임상시험입니다.
+- 연구자 선택 항암화학요법(mFFX 또는 GnP)과 zoldonrasib 또는 위약의 병용 효과를 무작위 배정으로 비교합니다.
+- 한국 내 7개 기관을 포함한 글로벌 임상시험으로 환자를 모집 중입니다.
 
-<small>[원문](https://clinicaltrials.gov/study/NCT07565155) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07565155)</small>
+<small>[원문](https://clinicaltrials.gov/study/NCT07621718) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07621718)</small>
 
 ---
 <a id="pmid-43241240"></a>

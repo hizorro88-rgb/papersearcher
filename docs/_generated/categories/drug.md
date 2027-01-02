@@ -16,12 +16,42 @@ search:
 !!! warning "안내"
     이 페이지는 자동 수집·AI 요약된 정보입니다. 의료 조언이 아니며, 치료 결정은 반드시 담당 의료진과 상의하세요. 응급 상황은 [응급 가이드](../../guides/emergency/index.md) 또는 119.
 
-전체 1094건 · 최근 30일 304건
+전체 1096건 · 최근 30일 300건
 
 월별 보기: [2027-01](drug/2027-01.md) · [2026-12](drug/2026-12.md) · [2026-11](drug/2026-11.md) · [2026-10](drug/2026-10.md)
 
 ## 최근 30일
 
+<a id="pmid-43262803"></a>
+#### [췌관선암에서 폴피리녹스(FOLFIRINOX) 치료 후 잔존 암과 관련된 조직 특이적 전사 특징 및 추정 ceRNA 유사 네트워크 분석](https://pubmed.ncbi.nlm.nih.gov/43262803/)
+<small>Tissue-specific transcriptional features and putative ceRNA-Like networks associated with residual disease following FOLFIRINOX in pancreatic ductal adenocarcinoma</small>
+
+`논문` `전임상` `치료 전반` `기초연구` `신약·치료제` `수술` · 2026-12-31 · PubMed · Transl Oncol · 중요도 0.61
+
+본 연구는 수술 전 선행치료로 폴피리녹스(FOLFIRINOX) 8주기를 투여받은 후 수술 시 잔존 암세포가 확인된 췌관선암 환자와 치료를 받지 않은 환자의 원발암 조직 및 환자 유래 오가노이드 전사체 데이터를 통합 분석했습니다. 분석 결과, 실제 종양 조직과 오가노이드 간의 전사 반응은 일치도가 낮았습니다. 종양 미세환경(TME)과 연관된 FGB 유전자가 잔존 암 조직에서 유의하게 조절되었으며, CR2 및 CXCR2에서도 강한 경향성이 관찰되었습니다. 또한 AL034397.3 및 AC090340.1과 같은 긴 비암호화 RNA(lncRNA)가 관여하는 ceRNA 유사 조절 축이 확인되어 향후 치료 반응 및 잔존 암 연구를 위한 기초 가설을 제시했습니다.
+
+- 폴피리녹스 치료 후 잔존 암 조직과 오가노이드 간의 전사체 반응 일치도는 제한적이었습니다.
+- 상호작용 검정 결과 종양 구획 특이적 조절 유전자로 FGB(FDR 보정 p < 0.05)가 유의하게 확인되었고, CR2(FDR = 0.054) 및 CXCR2(FDR = 0.063)가 경향성을 보였습니다.
+- AL034397.3 및 AC090340.1 lncRNA와 let-7 패밀리, miR-23a-3p 등의 마이크로RNA(miRNA)가 연결된 추정 ceRNA 유사 조절 네트워크가 확인되었습니다.
+
+<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43262803/) · [DOI](https://doi.org/10.1016/j.tranon.2026.103191) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43262803)</small>
+
+---
+<a id="doi-10.64898-2026.12.20.775538"></a>
+#### [IGF2BP1 표적을 통한 췌관선암의 종양 고유 면역 회피 극복](https://europepmc.org/article/PPR/PPR1407244)
+<small>Targeting IGF2BP1 reverses tumor-intrinsic immune evasion in pancreatic ductal adenocarcinoma</small>
+
+`프리프린트` `전임상` `기초연구` `신약·치료제` · 2026-12-30 · Europe PMC (preprint) · bioRxiv · 중요도 0.56
+
+본 연구는 췌관선암(PDAC) 세포가 T세포 면역치료에 저항하는 기전으로 RNA 결합 단백질인 IGF2BP1의 역할을 규명했습니다. 환자 데이터 및 단일세포 분석 결과, IGF2BP1은 주로 악성 도관세포에서 발현되며 세포독성 T 림프구(CTL)가 풍부한 종양에서 불량한 예후와 연관되어 있었습니다. IGF2BP1을 유전적 또는 약물로 억제하면 항원 제시 분자(MHC-I)가 증가하고 면역관문 단백질(PD-L1)이 감소하여 종양세포 살상 능력이 향상되었습니다. 췌장암 모델을 이용한 실험에서 IGF2BP1 억제제와 면역세포를 병용했을 때 종양 오가노이드의 유의미한 퇴행이 유도되었습니다.
+
+- IGF2BP1 발현은 면역세포 침윤이 배제된 종양(CTL-excluded)에서 가장 높았으며 불량한 치료 결과와 관련이 있었습니다.
+- IGF2BP1을 억제하면 MDM2가 감소하고 IRF1 및 MHC-I 발현이 증가하는 반면 PD-L1은 감소하여 면역 감시를 회피하는 신호를 차단했습니다.
+- 실험실 모델에서 IGF2BP1 억제와 종양 자극 비장세포의 병용은 췌장암 오가노이드의 완전한 퇴행 효과를 보였습니다.
+
+<small>[원문](https://europepmc.org/article/PPR/PPR1407244) · [DOI](https://doi.org/10.64898/2026.12.20.775538) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=doi:10.64898/2026.12.20.775538)</small>
+
+---
 <a id="nct-nct07963059"></a>
 #### [새로 진단된 전이성 췌관선암 환자를 대상으로 VS-7375를 평가하는 3상 임상시험](https://clinicaltrials.gov/study/NCT07963059)
 <small>A Phase 3 Study to Evaluate VS-7375 in Participants With Newly Diagnosed Metastatic Pancreatic Ductal Adenocarcinoma</small>
@@ -57,23 +87,20 @@ search:
 
 ---
 <a id="nct-nct07283705"></a>
-#### [MTAP 결손 췌장암 환자를 대상으로 BMS-986504를 평가하는 2상 임상시험](https://clinicaltrials.gov/study/NCT07283705)
+#### [MTAP 결손 췌장암 환자를 대상으로 한 BMS-986504의 2상 임상시험](https://clinicaltrials.gov/study/NCT07283705)
 <small>A Phase II Study Evaluating BMS-986504 in MTAP-deleted Pancreatic Cancer</small>
 
 `임상시험` `2상` `신약·치료제` `치료 전반` `수술` · 2025-12-16 · ClinicalTrials.gov · M.D. Anderson Cancer Center · 중요도 0.90
 
 **NCT07283705** · 2상 · 모집 중 · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT07283705.md)
 
-To find out if the combination of BMS-986504 plus neoadjuvant/adjuvant chemotherapy and surgery (Cohort 1) or BMS-986504 plus standard of care chemotherapy (Cohorts 2 and 3) can help to control pancreatic cancer. Primary Objectives
+차세대 염기서열 분석(NGS)으로 MTAP 유전자 결손이 확인된 췌장암 환자를 대상으로 신약 BMS-986504와 표준 항암화학요법의 병용 및 유지요법을 평가하는 2상 임상시험입니다. 연구는 수술 가능/경계성 수술 가능(코호트 1), 국소 진행성(코호트 2), 전이성(코호트 3) 환자로 나누어 진행됩니다. 코호트 1은 수술 전후 안전성과 주요 병리학적 관해(MPR)를 확인하며, 코호트 2와 3은 6개월 무진행 생존기간(PFS)을 주요 목표로 평가합니다.
 
-* Cohort 1: To evaluate the safety and tolerability of BMS-986504 in combination with neoadjuvant/adjuvant chemotherapy and as maintenance therapy in participants with resectable/borderline resectable PDAC.
+- NGS 검사로 MTAP 동형접합 결손(Homozygous MTAP deletion)이 확인된 환자 60명을 대상으로 합니다.
+- 병기에 따라 수술 전후 보조요법 또는 표준 항암제(Gemcitabine+Nab-paclitaxel 또는 mFOLFIRINOX)와 병용 투여합니다.
+- 코호트 1은 안전성과 병리학적 반응, 코호트 2와 3은 6개월 시점의 무진행 생존율 및 질병통제율(DCR)을 평가합니다.
 
-- 대상 질환은 NGS로 확인된 동형접합 MTAP 결손이 있는 췌장암(PDAC)입니다.
-- 코호트 1은 수술 가능 및 경계성 절제 가능 환자를 대상으로 수술 전후 항암화학요법 및 BMS-986504를 평가합니다.
-- 코호트 2(국소 진행성)와 코호트 3(전이성)은 표준 치료 항암화학요법과 BMS-986504 병용 치료 후 6개월 시점의 무진행 생존기간(PFS)을 평가합니다.
-- 목표 인원은 총 60명입니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT07283705) · ⏳ 한국어 요약 재시도 예정 (영어 초록 발췌 임시 표시) · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07283705)</small>
+<small>[원문](https://clinicaltrials.gov/study/NCT07283705) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT07283705)</small>
 
 ---
 <a id="nct-nct02465060"></a>
@@ -2408,38 +2435,5 @@ KRAS 변이는 췌관선암(PDAC)의 90% 이상에서 발견되는 핵심 발암
 - 이소로이신 대사 조절 유전자 서명은 췌장암 종양에서 농축되어 있으며 불량한 임상 결과와 연관됩니다.
 
 <small>[원문](https://pubmed.ncbi.nlm.nih.gov/43193648/) · [DOI](https://doi.org/10.1038/s42255-026-01664-z) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43193648)</small>
-
----
-<a id="nct-nct05038254"></a>
-#### [항암화학요법 관련 부작용으로 인한 응급 의료 이용을 줄이기 위한 강화된 외래 증상 관리](https://clinicaltrials.gov/study/NCT05038254)
-<small>Enhanced Outpatient Symptom Management to Reduce Acute Care Visits Due to Chemotherapy-Related Adverse Events</small>
-
-`임상시험` `기타` `지지요법·삶의질` `치료 전반` `신약·치료제` · 2021-09-09 · ClinicalTrials.gov · M.D. Anderson Cancer Center · 중요도 0.71
-
-**NCT05038254** · 해당 없음 · 진행 중(모집 종료) · 국내 기관 없음 · [참여 조건·기관 보기](../../_generated/trials/NCT05038254.md)
-
-이 임상시험은 원격 의료(telemedicine)와 원격 환자 모니터링(remote patient monitoring)을 결합한 강화된 외래 증상 관리가 항암 치료 관련 부작용으로 인한 응급 의료 방문을 줄일 수 있는지 평가합니다. 대상 질환은 초록에 명시되지 않음(식도암, 위암 등 타 암종 포함이나 췌장암은 초록에 명시되지 않음)이며, 표준 치료군과 원격 모니터링 병행군을 비교합니다. 이를 통해 응급실 방문 및 입원 감소, 삶의 질 향상, 증상 완화 등의 임상적 유효성을 확인하고자 합니다. 목표 인원은 750명입니다.
-
-- 목표 인원은 750명입니다.
-- 원격 환자 모니터링(RPM)이 임상 결과 개선에 미치는 유효성을 평가합니다.
-- 응급실 방문 및 입원 감소, 삶의 질 향상 등을 주요 결과로 측정합니다.
-
-<small>[원문](https://clinicaltrials.gov/study/NCT05038254) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=nct:NCT05038254)</small>
-
----
-<a id="pmid-43191835"></a>
-#### [분자 조립체를 이용한 세포 S-아실화 탈취로 췌장암 세포 사멸을 위한 암호호성 신호 재배선](https://pubmed.ncbi.nlm.nih.gov/43191835/)
-<small>Hijacking Cellular S-Acylation With Molecular Assemblies Rewires Oncogenic Signaling for Killing Pancreatic Cancer Cells</small>
-
-`논문` `전임상` `기초연구` `신약·치료제` · 2026-12-28 · PubMed · Chembiochem · 중요도 0.56
-
-본 연구는 KRAS 변이 췌장암 세포(PANC-1)에서 내생적 지방화 기전(endogenous lipidation machinery)을 활용해 신호전달을 교란하고 암세포를 사멸하는 새로운 접근법을 조사했습니다. 티오에스터(thioester) 기반 펩타이드 전구체인 화합물 1(Stb-DPhe-DPhe-SAc)은 PANC-1 세포의 생존력을 강력하게 감소시켰습니다. 형광 유사체 2는 골지체(Golgi)에 축적되었으며, 화합물 1은 세포막 연관 KRAS 염색과 ERK/AKT 인산화를 증가시키고 LC3B 및 p62 리모델링을 유도했습니다. 이러한 결과는 세포 S-아실화가 소기관에 국한된 분자 조립을 유도하여 암 신호전달을 교란함을 보여줍니다.
-
-- 티오에스터 기반 펩타이드 전구체 화합물 1은 PANC-1 세포의 생존력을 강력하게 감소시켰습니다.
-- 화합물 1은 세포막 연관 KRAS 염색과 ERK/AKT 인산화를 증가시켰습니다.
-- 화합물 1은 뚜렷한 LC3B 및 p62 리모델링을 유도했습니다.
-- 팔미토일화(palmitoylation) 억제는 골지체 축적을 억제하고 세포 생존력을 회복시켰습니다.
-
-<small>[원문](https://pubmed.ncbi.nlm.nih.gov/43191835/) · [DOI](https://doi.org/10.1002/cbic.70640) · [무료 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13873025/) · AI 한국어 요약 · 원문 확인 필요 · [수정 제안](https://github.com/hizorro88-rgb/papersearcher/issues/new?template=correction.yml&title=pmid:43191835)</small>
 
 ---

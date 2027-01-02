@@ -1,0 +1,59 @@
+{
+ "abstract": "BACKGROUND/AIM: Pancreatic ductal adenocarcinoma (PDAC) has a low survival rate because reliable biomarkers for early diagnosis are lacking. This study aimed to identify and validate hub competing endogenous RNA (ceRNA) axes consistently dysregulated across disease stages and evaluate their potential roles as tissue-based biomarkers through integrated bioinformatics analysis.\nMATERIALS AND METHODS: Selected pancreatic cancer tissue datasets were analyzed to identify hub ceRNA axes. Survival and correlation analyses assessed prognostic associations and relationships among candidate RNAs. Expression patterns were validated using CPTAC transcriptomic and proteomic data and an independent GEO dataset. Stage-specific expression and receiver operating characteristic (ROC) analyses evaluated their ability to distinguish stage I PDAC tissues from normal tissues.\nRESULTS: Two lncRNAs (LINC00857 and UCA1), three mRNAs (LAMC2, SLC16A3, and FAM83A), and one miRNA (hsa-miR-375) were consistently dysregulated in PDAC tissues. Survival analysis identified five lncRNAs and three mRNAs significantly associated with poor prognosis. LINC00857 and UCA1 were selected based on their strong interrelationship and showed strong positive correlations with LAMC2, SLC16A3, and FAM83A within the miR-375-associated ceRNA network. Validation confirmed increased expression of LINC00857, UCA1, LAMC2, SLC16A3, and FAM83A and decreased miR-375 expression. These alterations were evident in stage I tissues, and ROC analyses indicated strong diagnostic performance in tissue samples. Three putative hub ceRNA axes, LINC00857/miR-375/LAMC2, LINC00857/miR-375/SLC16A3, and UCA1/miR-375/FAM83A, were consistently dysregulated from early-stage disease.\nCONCLUSION: Consistent dysregulation and strong tissue-discriminating performance of these putative axis components at the transcriptomic level, along with the proteomic performance of LAMC2 and SLC16A3, suggest their potential as tissue-based biomarkers for early-stage PDAC. Further clinical validation is required to establish their utility for early diagnosis.",
+ "authors": [
+  "Yoon G",
+  "Kang J",
+  "Jeon J",
+  "Roh J",
+  "Kim W"
+ ],
+ "categories": [
+  "diagnosis",
+  "basic"
+ ],
+ "entities": [],
+ "evidence": "preclinical",
+ "first_seen": "2027-01-02",
+ "history": [
+  {
+   "date": "2027-01-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43263581",
+ "importance": 0.64,
+ "key_points_ko": [
+  "생물정보학 분석을 통해 LINC00857/miR-375/LAMC2, LINC00857/miR-375/SLC16A3, UCA1/miR-375/FAM83A의 3개 ceRNA 핵심 축이 도출되었습니다.",
+  "해당 RNA 및 단백질 발현 변화는 정상 조직과 비교하여 1기 췌관선암 조직에서부터 뚜렷하게 확인되었습니다.",
+  "조직 판별 분석(ROC)에서 우수한 성능을 나타내었으나 실제 임상 조기 진단에 적용하기 위해서는 추가적인 임상 검증이 필요합니다."
+ ],
+ "last_updated": "2027-01-02",
+ "links": {
+  "doi": "10.21873/cgp.20630",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43263581"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2027-01-01",
+ "relevance": 1.0,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Cancer Genomics Proteomics",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43263581/"
+ },
+ "summary_ko": "췌관선암(PDAC)은 신뢰할 수 있는 조기 진단 바이오마커가 부족하여 생존율이 낮습니다. 본 연구는 생물정보학 데이터 분석을 통해 조기 단계부터 일관되게 변화하는 ceRNA(경쟁적 내인성 RNA) 축을 발굴하고 조직 기반 바이오마커로서의 가능성을 평가했습니다. 분석 결과 lncRNA인 LINC00857과 UCA1, mRNA인 LAMC2, SLC16A3, FAM83A는 발현이 증가하고 miR-375는 감소하는 패턴이 확인되었습니다. 이러한 변화는 1기 췌장암 조직에서도 뚜렷하게 관찰되어 조기 병기 바이오마커로서의 활용 가능성을 보였습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Identification of Early-stage Biomarkers Through Integrative Putative ceRNA Network Analysis in Pancreatic Ductal Adenocarcinoma",
+ "title_ko": "췌관선암에서 통합 ceRNA 네트워크 분석을 통한 조기 진단 바이오마커 발굴",
+ "trial": null,
+ "type": "paper"
+}

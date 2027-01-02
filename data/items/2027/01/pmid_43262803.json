@@ -1,0 +1,60 @@
+{
+ "abstract": "BACKGROUND: Pancreatic ductal adenocarcinoma (PDAC) is a highly lethal malignancy characterized by late diagnosis, aggressive progression, and profound therapeutic resistance. Although the FOLFIRINOX regimen has improved outcomes for eligible patients, residual disease after treatment remains clinical challenge, and the molecular features associated with this residual disease remain incompletely understood. The molecular features associated with residual disease following FOLFIRINOX remain incompletely understood, particularly regarding the contribution of the tumor microenvironment (TME) versus tumor cell-intrinsic programs.\nMETHODS: We performed an integrative bioinformatics analysis using RNA-sequencing data from matched primary PDAC tissues and patient-derived organoids (GSE169321), comparing treatment-naïve patients with those who received eight cycles of neoadjuvant FOLFIRINOX and had residual viable tumor cells at surgery. Differential expression analysis, functional enrichment, immune cell deconvolution, and ceRNA network inference were applied to identify tissue-specific transcriptional programs and putative regulatory axes associated with treatment exposure and residual disease.\nRESULTS: Differential expression analysis revealed limited overlap between tissue and organoid transcriptional responses, While differential expression analysis identified 41 tissue-enriched candidates, formal statistical interaction testing confirmed significant compartment-specific regulation for FGB (FDR-adjusted interaction p < 0.05), with strong trends observed for CR2 and CXCR2 (interaction FDR = 0.054 and 0.063, respectively), likely reflecting limited sample size. These genes, together with the co-expressed lncRNAs AL034397.3 and AC090340.1 (exploratory correlative findings), formed the basis for a putative ceRNA-like network associated with residual disease. Functional enrichment identified TME-associated pathways including lymphocyte differentiation (CR2), neutrophil degranulation (CXCR1/CXCR2), and extracellular matrix organization (FGB), which were exclusively enriched in tumor tissues. Co-expression analysis identified two tissue-specific lncRNAs, AL034397.3 and AC090340.1, that showed strong positive correlations with selected microenvironment-associated genes. Integrative ceRNA network reconstruction identified putative ceRNA-like regulatory axes involving AL034397.3, AC090340.1, and several miRNAs, including let-7 family members, miR-23a-3p, miR-17-5p, and miR-182-5p, with potential links to CR2, CXCR1, CXCR2, and FGB. Immune deconvolution identified several nominal positive correlations between selected microenvironment-associated genes and xCell-derived immune-cell enrichment scores, including associations involving B cells, macrophages, eosinophils, and overall immune score. However, none of these correlations remained statistically significant after multiple-testing correction, and the xCell findings were therefore considered exploratory associations with inferred immune-cell enrichment.\nCONCLUSION: Our findings identify a tissue-specific transcriptional program associated with residual PDAC following FOLFIRINOX, involving coordinated changes in a putative ceRNA-like network centered on AL034397.3, AC090340.1, and the microenvironment-associated genes CR2 and FGB. The observed transcriptional changes were associated with immune-, stromal-, and inflammatory-related pathways in residual tumor tissue, although the underlying mechanisms and functional consequences remain to be determined. These findings provide a hypothesis-generating framework for future studies investigating the role of TME-associated pathways and candidate biomarkers in treatment response.",
+ "authors": [
+  "Mayeli A",
+  "Ghafouri-Fard S"
+ ],
+ "categories": [
+  "treatment",
+  "basic",
+  "drug",
+  "surgery"
+ ],
+ "entities": [
+  "folfirinox"
+ ],
+ "evidence": "preclinical",
+ "first_seen": "2027-01-02",
+ "history": [
+  {
+   "date": "2027-01-02",
+   "detail": null,
+   "event": "created"
+  }
+ ],
+ "id": "pmid:43262803",
+ "importance": 0.61,
+ "key_points_ko": [
+  "폴피리녹스 치료 후 잔존 암 조직과 오가노이드 간의 전사체 반응 일치도는 제한적이었습니다.",
+  "상호작용 검정 결과 종양 구획 특이적 조절 유전자로 FGB(FDR 보정 p < 0.05)가 유의하게 확인되었고, CR2(FDR = 0.054) 및 CXCR2(FDR = 0.063)가 경향성을 보였습니다.",
+  "AL034397.3 및 AC090340.1 lncRNA와 let-7 패밀리, miR-23a-3p 등의 마이크로RNA(miRNA)가 연결된 추정 ceRNA 유사 조절 네트워크가 확인되었습니다."
+ ],
+ "last_updated": "2027-01-02",
+ "links": {
+  "doi": "10.1016/j.tranon.2026.103191",
+  "nct": [],
+  "pmcid": null,
+  "pmid": "43262803"
+ },
+ "pub_types": [
+  "Journal Article"
+ ],
+ "published_at": "2026-12-31",
+ "relevance": 0.9,
+ "review": {
+  "note": null,
+  "status": "auto"
+ },
+ "source": {
+  "journal": "Transl Oncol",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43262803/"
+ },
+ "summary_ko": "본 연구는 수술 전 선행치료로 폴피리녹스(FOLFIRINOX) 8주기를 투여받은 후 수술 시 잔존 암세포가 확인된 췌관선암 환자와 치료를 받지 않은 환자의 원발암 조직 및 환자 유래 오가노이드 전사체 데이터를 통합 분석했습니다. 분석 결과, 실제 종양 조직과 오가노이드 간의 전사 반응은 일치도가 낮았습니다. 종양 미세환경(TME)과 연관된 FGB 유전자가 잔존 암 조직에서 유의하게 조절되었으며, CR2 및 CXCR2에서도 강한 경향성이 관찰되었습니다. 또한 AL034397.3 및 AC090340.1과 같은 긴 비암호화 RNA(lncRNA)가 관여하는 ceRNA 유사 조절 축이 확인되어 향후 치료 반응 및 잔존 암 연구를 위한 기초 가설을 제시했습니다.",
+ "summary_source": "llm",
+ "tags": [],
+ "title": "Tissue-specific transcriptional features and putative ceRNA-Like networks associated with residual disease following FOLFIRINOX in pancreatic ductal adenocarcinoma",
+ "title_ko": "췌관선암에서 폴피리녹스(FOLFIRINOX) 치료 후 잔존 암과 관련된 조직 특이적 전사 특징 및 추정 ceRNA 유사 네트워크 분석",
+ "trial": null,
+ "type": "paper"
+}
